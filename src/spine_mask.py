@@ -33,6 +33,9 @@ def app():
  ap.add_argument('--starts',type=int,default=6);ap.add_argument('--maxiter',type=int,default=145)
  ap.add_argument('--geometry',type=Path,default=None)
  ap.add_argument('--mask-core',type=float,default=0.0)
+ ap.add_argument('--disk',action='store_true',help='Thin aligned exponential disk plus rounder bulge')
+ ap.add_argument('--fixed-geometry',type=Path,help='Use parameters fit in the reference band; fit amplitudes and sky only')
+ ap.add_argument('--tau-f356',type=float,default=0.,help='Sensitivity only: peak 3.56 micron optical depth of a fixed screen')
  ap.add_argument('--fg',choices=['one','two'],default='two')
  return ap.parse_args()
 def main(o):
@@ -96,9 +99,14 @@ def main(o):
   zb[5]=(1.,1.);z0[5]=1.
   if cfg:
    zb[2]=(.10,1.);zb[7]=(.10,1.);z0[2]=.45;z0[7]=.35;z0[8]=2.3
+  if o.disk:
+   if o.fg!='two': raise ValueError('--disk requires two foreground components')
+   pa=cfg['spine_angle_radians']
+   zb[2]=(.40,1.);zb[7]=(.045,.35);zb[8]=(pa-.32,pa+.32)
+   z0[2]=.80;z0[7]=.17;z0[8]=pa
   if o.fg=='one':
    for b0 in (7,8,9):zb[b0]=(z0[b0],z0[b0])
-  opts=[minimize(fgloss,z0*np.array(zs),bounds=zb,method='L-BFGS-B',options={'maxiter':180,'ftol':3e-9}) for zs in (np.ones(10),[1,1,.86,-1,2,1,1.35,1,-1,1.4])]
+  opts=[minimize(fgloss,z0*np.array(zs),bounds=zb,method='L-BFGS-B',options={'maxiter':180,'ftol':3e-9}) for zs in (np.ones(10),[1,1,.86,-1,2,1,1.35,1,1 if o.disk else -1,1.4])]
   best=min(opts,key=lambda q:q.fun);pred,am=fgloss(best.x,True);fore.append(pred)
   fgout[f]={'params':best.x.tolist(),'amp_sigma':am.tolist(),'foreground_loss':float(best.fun),'bin_noise_MJy_sr':s,'subtracted_sky_MJy_sr':bg}
   print('foreground',f,round(best.fun,2),best.x,am,flush=True)
@@ -154,11 +162,20 @@ def main(o):
     dx,dy=pp0[1]-pp0[0]; cx,cy=pp0[:2].mean(axis=0); return [cx,cy,float(np.arctan2(dy,dx)),.3,.27,.18,.11,.12,float(np.hypot(dx,dy))],[(cx-.45,cx+.45),(cy-.45,cy+.45),(-np.pi,np.pi),(-2,2),(.06,.68),(.06,.68),(.045,.29),(.045,.29),(.4,1.85)]
    return [1.73,.45,1.38,-.5,.24,.15,.13,.12,.79],[(1.28,2.19),(.18,.77),(-np.pi,np.pi),(-2,2),(.06,.55),(.06,.55),(.045,.28),(.045,.28),(.35,1.18)]
   return [1.34,.08,.01,.025,.025,0,0,.39,.22,.12,.79,1.3],[(.48,2.20),(-.25,.25),(-.25,.25),(-.16,.16),(-.16,.16),(-.13,.13),(-.13,.13),(-.8,1.05),(-.65,.96),(.035,.55),(.21,1.),(-np.pi,np.pi)]
+ if not 0<=o.tau_f356<=.5: raise ValueError('screen sensitivity restricted to 0 <= tau_3.56 <= 0.5')
+ trans=[]
+ for f in fs:
+  if o.tau_f356:
+   a=cfg['spine_angle_radians']; u=x*np.cos(a)+y*np.sin(a);w=-x*np.sin(a)+y*np.cos(a)
+   # A smooth midplane screen. Filter-center law used only as a bounded stress test.
+   wave=float(f[1:4])/100.
+   trans.append(np.exp(-o.tau_f356*(wave/3.56)**-1.7*np.exp(-.5*(w/.12)**2-np.abs(u)/1.3)))
+  else: trans.append(1.)
  def solve_one(kind,p,ret=False):
   if kind.startswith('sie') and np.hypot(p[1],p[2])>.33:return 1e7+1e6*np.hypot(p[1],p[2])
   shs=shapes(kind,p);allm=[];pred=[];ampall=[];loss=0
   for j,kern in enumerate(psfs):
-   ims=np.stack([conv(q,kern) for q in shs],axis=-1)
+   ims=np.stack([conv(q*trans[j],kern) for q in shs],axis=-1)
    M=ims[train];M0=M-B@(bi@M)
    coef=np.linalg.lstsq(M0,v0[j],rcond=None)[0]
    keep=coef>0
@@ -190,6 +207,12 @@ def main(o):
      scale=max(.10,1.88-p[0]);p[7]=scale*.87+rng.normal(0,.14);p[8]=scale*.42+rng.normal(0,.14);p[9]=[.10,.16,.22][q%3]
    alt[q]=np.clip(p,ll,hh)
   runs=[]
+  if o.fixed_geometry:
+   from scipy.optimize import OptimizeResult
+   ref=json.loads(o.fixed_geometry.read_text())
+   best_params=np.asarray(ref['models'][kind]['params'])
+   runs.append(OptimizeResult(x=best_params,fun=solve_one(kind,best_params),success=False,nit=0,message='Geometry frozen from reference-band fit'))
+   alt=[]
   for q,p in enumerate(alt):
    t0=time.monotonic()
    r=minimize(lambda zz:solve_one(kind,zz),p,method='L-BFGS-B',bounds=bounds,options={'maxiter':o.maxiter,'ftol':1e-8,'maxls':30,'gtol':1e-4})
@@ -198,11 +221,15 @@ def main(o):
   best=min(runs,key=lambda r:r.fun)
   loss,pred,sig,amps=solve_one(kind,best.x,True);res=z-pred
   region={'A':apers[0]<.30,'B':apers[1]<.35,'C':apers[2]<.29,'arc':sector&(rad>1.20)&(rad<2.20),'center':rad<.45,'background':skyreg}
+  test=use&(xb<=-.35)
+  region['opposite_off_spine']=test
   rst={k:{'rmse':[float(np.sqrt(np.mean(q[m]**2))) for q in res],'flux_data_sigma':[float(q[m].sum()) for q in z],'flux_model_sigma':[float(q[m].sum()) for q in sig]} for k,m in region.items()}
+  ix=np.argmax(np.where(test,sig[-1],-np.inf)); ij=np.unravel_index(ix,xb.shape)
+  rst['predicted_test_peak']={'x':float(xb[ij]),'y':float(yb[ij]),'signal_sigma':float(sig[-1][ij])}
   combos[kind]={'training_SSE':float(loss),'train_pixels_per_band':int(train.sum()),'params':best.x.tolist(),'amps':amps,'regions':rst,'runs':[{'success':bool(ro.success),'loss':float(ro.fun),'params':ro.x.tolist(),'iterations':int(ro.nit),'message':str(ro.message)} for ro in runs]}
   fits_img[kind]=np.array([pred,sig,res],np.float32)
   print('BEST',kind,round(loss,1),'C',rst['C'],'params',np.round(best.x,3),flush=True)
  pfx=f'{o.mode}_{o.fg}{o.psf}'
- (o.output/(pfx+'.json')).write_text(json.dumps({'bands':fs,'foreground':fgout,'models':combos,'normalization_bin':k,'geometry':cfg,'points_model_arcsec':pp0.tolist(),'core_exclusion_arcsec':o.mask_core},indent=2))
+ (o.output/(pfx+'.json')).write_text(json.dumps({'bands':fs,'foreground':fgout,'models':combos,'normalization_bin':k,'geometry':cfg,'thin_disk':o.disk,'screen_tau_3p56':o.tau_f356,'geometry_frozen':bool(o.fixed_geometry),'points_model_arcsec':pp0.tolist(),'core_exclusion_arcsec':o.mask_core},indent=2))
  np.savez_compressed(o.output/(pfx+'.npz'),X=xb,Y=yb,data=D,foreground=FG,train=train,norm_MJy_sr=noise,bands=np.array(fs),**fits_img)
 if __name__=='__main__':main(app())

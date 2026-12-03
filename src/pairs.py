@@ -1,4 +1,5 @@
-exec(open('scan.py').read().split('for folder in sys.argv[1:]:')[0])
+from pathlib import Path
+exec(Path(__file__).with_name('scan.py').read_text().split('for folder in sys.argv[1:]:')[0])
 from astropy.table import Table
 for folder in sys.argv[1:]:
  d=pathlib.Path(folder); h,t,w=read(glob1(d,'*F150W_drz_sci.fits')); h2,u,w2=read(glob1(d,'*F356W_drz_sci.fits')); ims=[t,u]

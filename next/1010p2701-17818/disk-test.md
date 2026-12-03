@@ -1,0 +1,16 @@
+# 17818: disk and fixed-geometry stress test
+**Disposition:** Park as inconclusive and move the archive search forward. The common-source families improve residual RMS over the simple nulls, but do not give a stable, distinct counterimage prediction. No lens parameters adopted; this is neither a discovery nor evidence that the object cannot lens.
+
+- Native empirical PSFs and identical masks across lens and nonlens families. Fit a PSF-convolved rounder Sérsic bulge plus aligned thin exponential disk, with two starting foreground geometries. The F356W scale of the disk reaches the 1.3″ bound; foreground was fit with masks on both sides. Only **source** fitting was withheld from the other side; this is not a blind raw-image test.
+- Fit source geometry and foreground-subtracted models on the near half using F356W; exclude central 0.28″ and the 0.22″ disk spine. Freeze all source/mass geometry and refit only nonnegative per-band amplitudes and sky terms on the same near side in F150W/F277W/F356W. Repeat with identical disk-aligned attenuation applied to lens and null source components (central optical depth at 3.56 μm of 0, 0.25, or 0.50; 0.12″ scale height; wavelength exponent −1.7). This is a prespecified stress grid, **not** an extinction estimate. The disk spine mask deliberately removes the highest-opacity region; off-spine results are nearly unchanged under this specific screen. It cannot rule out different geometries or stronger/unmodeled dust.
+- Against the opposite off-spine area, fixed-geometry no-screen RMS in estimated per-bin noise units is 2.24 / 7.46 / 7.10 for curved morphology, 1.99 / 6.04 / 5.39 for SIS, 2.05 / 6.29 / 5.77 for SIE and 2.15 / 6.63 / 5.88 for two-knot SIE. Independent projected components give 4.00 / 10.65 / 10.92. These are descriptive; foreground structure and drizzle covariance prevent a calibrated significance comparison. Better residuals do not imply successful reproduction of additional images.
+- The brighter apparent F356W predictions of the one-source models occur right at the opposite-side scoring boundary (x≈−0.35 to −0.37″), with different y values (−0.63″ SIS vs −0.91″ SIE). They are not isolated, agreed counterimage peaks. The best-training two-knot model predicts a very weak opposite-side peak (≈0.38 per-bin noise at x≈−0.36″, y≈−0.29″) and the strongest runs hit iteration/shear/source-size bounds. All lens models predict negligible light at the catalog-chosen C; the light there is also foreground-sensitive and cannot be adjudicated by this comparison. No fresh spectrum or novelty claim.
+
+Reproduction (run from repo root; native input filenames documented in the dossier):
+```bash
+D=next/1010p2701-17818
+python src/spine_mask.py --geometry "$D/far-side-withheld-config.json" --inputs "$D/inputs" --output "$D/disk-reference" --bands F356W --mask-core .28 --models projection,curved,sis,sie,sie2 --disk --starts 4 --maxiter 155
+for setting in 0:0 .25:025 .5:050; do
+  python src/spine_mask.py --geometry "$D/far-side-withheld-config.json" --inputs "$D/inputs" --output "$D/dust-${setting#*:}" --bands F150W,F277W,F356W --mask-core .28 --models projection,curved,sis,sie,sie2 --disk --fixed-geometry "$D/disk-reference/holdout_two.json" --tau-f356 "${setting%:*}"
+done
+```
