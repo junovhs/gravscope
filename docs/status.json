@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:37:32.339Z",
+  "observed_at": "2026-12-03T17:38:38.463Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -44,15 +44,8 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 15,
+  "completed_agents": 16,
   "agents": [
-    {
-      "id": "euclid",
-      "title": "Euclid × JWST overlap",
-      "assignment": "Crossmatching published lens rankings against public JWST coverage to select targets for native-image checks.",
-      "state": "running",
-      "changed_at": "2026-12-03T17:30:37.553Z"
-    },
     {
       "id": "jwst",
       "title": "Next unpiloted BEACON field",
@@ -66,15 +59,16 @@
       "assignment": "Parked both 0332−2745 groupings. Five published anchors checked; a real foreground spectrum did not rescue the northern pair geometry.",
       "state": "finished",
       "changed_at": "2026-12-03T17:37:32.339Z"
+    },
+    {
+      "id": "euclid",
+      "title": "Euclid × JWST overlap",
+      "assignment": "Crossmatched 26,662 published Euclid positions; reviewed 17 native images. No new lens. A published system needs unclipped coverage.",
+      "state": "finished",
+      "changed_at": "2026-12-03T17:38:38.463Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:01:05.226Z",
-      "agent": "JWST candidate search",
-      "event": "Finished",
-      "detail": "Screened 108 morphology and 22 pair stamps in 0227−5319. None passed the lens evidence gate."
-    },
     {
       "at": "2026-12-03T17:01:33.976Z",
       "agent": "JWST candidate search",
@@ -212,6 +206,12 @@
       "agent": "Southern BEACON candidate pairs",
       "event": "Finished",
       "detail": "Parked both 0332−2745 groupings. Five published anchors checked; a real foreground spectrum did not rescue the northern pair geometry."
+    },
+    {
+      "at": "2026-12-03T17:38:38.463Z",
+      "agent": "Euclid × JWST overlap",
+      "event": "Finished",
+      "detail": "Crossmatched 26,662 published Euclid positions; reviewed 17 native images. No new lens. A published system needs unclipped coverage."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
