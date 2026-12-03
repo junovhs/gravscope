@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:31:56.999Z",
+  "observed_at": "2026-12-03T17:35:25.500Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -44,15 +44,8 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 13,
+  "completed_agents": 14,
   "agents": [
-    {
-      "id": "jwst",
-      "title": "Fresh BEACON field",
-      "assignment": "Inspecting native multiband images in an unscreened deep BEACON field, starting with 0502−4338.",
-      "state": "running",
-      "changed_at": "2026-12-03T17:30:06.577Z"
-    },
     {
       "id": "euclid",
       "title": "Euclid × JWST overlap",
@@ -66,6 +59,13 @@
       "assignment": "Checking published distant galaxy pairs in BEACON 0332−2745 against native JWST images and indexed spectra.",
       "state": "running",
       "changed_at": "2026-12-03T17:30:49.505Z"
+    },
+    {
+      "id": "jwst",
+      "title": "Fresh BEACON field",
+      "assignment": "Completed 0502−4338: 108 morphology stamps, 57 pair stamps and 12 six-band neighborhoods reviewed; no candidate advanced.",
+      "state": "finished",
+      "changed_at": "2026-12-03T17:35:25.500Z"
     }
   ],
   "agent_events": [
@@ -206,6 +206,12 @@
       "agent": "Southern BEACON candidate pairs",
       "event": "Started",
       "detail": "Checking published distant galaxy pairs in BEACON 0332−2745 against native JWST images and indexed spectra."
+    },
+    {
+      "at": "2026-12-03T17:35:25.500Z",
+      "agent": "Fresh BEACON field",
+      "event": "Finished",
+      "detail": "Completed 0502−4338: 108 morphology stamps, 57 pair stamps and 12 six-band neighborhoods reviewed; no candidate advanced."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
