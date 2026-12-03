@@ -23,6 +23,8 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0303+0060 | 905 | Pilot; dropout pair did not advance, used for detector development |
 | 0217−0508 | 729 | Pilot; source-first spectral anchors and pair triage |
 | 0227−5319 | 925 | Frozen holdout, then separate visual pilot; no candidate advanced |
+| 0442−4613 | 1,294 | Visual pilot and explicit stellar-artifact negatives |
+| 0227−5319 | 925 | Frozen holdout followed by independent visual review |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -68,3 +70,7 @@ MAST CAOM query returned COMPLETE, 44 distinct image field rows under BEACON pro
 - **14/36 published fields visually pilot-screened** (14/44 total archive entries), **13,132 morphology-screenable centers** in those pilot fields. In 0227−5319, separately from the frozen benchmark, inspected 108 morphology and 22 pair cutouts and checked all four published early-galaxy sources. None of 13 geometry hypotheses passed the combined evidence gate. Ordinary 13675 remains in reserve with inconsistent extractions and unverified ordering. [Post-calibration report](fields/0227-5319/post-calibration/README.md).
 - **COSMOS/BEACON 0959+0200**: reviewed six published early-galaxy directions, no new sky area counted. Pair 14138/14363 near 13811 has plausible positions but long-band B/A ≈1.35–1.59 in F444W vs 2.12–2.75 in F356W across empirical PSF variants; no extracted spectrum verified. Keep as a reserve, not a detection. A genuinely withheld companion test is underway. [Image and catalog checks](fields/0959+0200/14138/euclid-second-pass.md).
 - **EGS**: confirmed 7298's public z = 7.175885 spectrum but no evidence that nearby 7386 is its counterimage, and confirmed a z = 5.01332 foreground neighbor next to the published z = 11.4712 source 105. Both remain valuable spectroscopic references rather than lens finds. [EGS evidence](fields/egs-spectroscopic-anchors/README.md).
+
+### 9:08 a.m. PST checkpoint: fresh field and blind COSMOS result
+- **15/36 published fields visually pilot-screened** (15/44 archive rows, 14,426 morphology-screenable centers, not unique area). In 0442−4613, reviewed 108 morphology and all 10 pair-ranked stamps, six-band auxiliary source selections and focused neighbors. None met the evidence gate. 59 of the 108 top morphology stamps showed stellar artifacts or saturation; two instrumental pair structures pass positional lens fits, an empirical warning against geometry alone. No lens promoted. [Field report and retained negative labels](fields/0442-4613/README.md).
+- **14138/14363 held-out result:** a broad prior generated plausible opposite-parity B images in 25 of 16,000 A-only outer-image-compatible draws, but none in the bounded 100–330 km/s family. An independently fitted post-reveal compact projection describes B better than even the best-after-reveal predictions. The trial model can match morphology approximately in F444W, so this does not prove no lens; cross-filter flux ratios remain inconsistent with the simplest model. Park pending independent host mass, source-specific spectra or repeated structure. No measured Einstein radius/magnification adopted. [Frozen protocol, outcomes and provenance](fields/0959+0200/14138/heldout/heldout-result.md).
