@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:53:07.374Z",
-  "valid_until": "2026-12-03T18:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-03T18:28:57.780Z",
+  "valid_until": "2026-12-03T19:03:57.780Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 18,
@@ -53,7 +53,7 @@
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/euclid-ranked-overlap/README.md"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 20,
   "agents": [
     {
@@ -224,5 +224,11 @@
       "detail": "Reviewed 108 morphology stamps, all 87 shortlisted pairs and six native neighborhoods. No candidate advanced."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T18:30:00Z"
+  "next_checkpoint_at": "2026-12-03T19:30:00Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Starting three independent Webb searches and checking the latest public archive and results.",
+    "changed_at": "2026-12-03T18:28:57.780Z",
+    "valid_until": "2026-12-03T19:03:57.780Z"
+  }
 }
