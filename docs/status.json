@@ -1,65 +1,65 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T23:42:30.253Z",
-  "valid_until": "2026-12-04T00:16:28.991Z",
-  "state": "working",
+  "observed_at": "2026-12-03T23:49:23.925Z",
+  "valid_until": "2026-12-04T00:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
-    "visual_fields": 29,
+    "visual_fields": 31,
     "published_fields": 36,
     "archive_fields": 44
   },
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "1420+5253 fresh Webb field",
-      "state": "complete",
-      "detail": "147 centers. Top candidate failed withheld-image comparison; archival spectroscopy changed foreground redshift to 2.148."
+      "title": "Remaining BEACON fields",
+      "state": "queued",
+      "detail": "Check actual overlap in 1526+3559 and +3560 before counting distinct sky."
     },
     {
-      "title": "0332−2749 wider Webb search",
-      "state": "complete",
-      "detail": "117 centers and 70 seven-band views; no repeated source passed. Evidence preserved."
+      "title": "Complementary BEACON review",
+      "state": "queued",
+      "detail": "Choose an earlier field with sufficient native long-band data and clear prior exclusions."
     },
     {
-      "title": "PRIMER-UDS spectrum-first pilot",
-      "state": "complete",
-      "detail": "One measured foreground within 2 arcsec of 17 sources. Four native bands did not support the predicted repeat."
+      "title": "High-redshift spectroscopy search",
+      "state": "queued",
+      "detail": "Join a fresh set of secure redshift anchors and test native counterimage predictions."
     }
   ],
   "results": [
     {
-      "title": "2346+1256 wider Webb search",
-      "detail": "122 distinct center IDs. The strongest arc-like feature remained connected rather than repeated.",
-      "at": "2026-12-03T22:40:34.048Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2346+1256/visual/README.md"
+      "title": "1420+5253 wider Webb search",
+      "detail": "147 distinct centers. Image prediction failed; archived spectrum corrected the proposed deflector redshift.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1420+5253/visual/README.md",
+      "at": "2026-12-03T23:49:23.925Z"
     },
     {
-      "title": "1114+3235 wider Webb search",
-      "detail": "115 distinct centers. Apparent repeats fail color, brightness or resolved morphology.",
-      "at": "2026-12-03T22:40:34.048Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1114+3235/visual/README.md"
+      "title": "0332−2749 wider Webb search",
+      "detail": "117 reviewed centers and 70 focused views. No repeat passed the checks.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0332-2749/visual/README.md",
+      "at": "2026-12-03T23:49:23.925Z"
     },
     {
-      "title": "1420+5252 deeper review",
-      "detail": "104 additional centers and nine other high-redshift targets; the strongest apparent repeat failed held-out extra-image checks.",
-      "at": "2026-12-03T22:40:34.048Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1420+5252/second-pass/README.md"
+      "title": "0055−3749 complementary review",
+      "detail": "84 new visual centers; previously reserved compact double is still unresolved.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0055-3749/second-pass/README.md",
+      "at": "2026-12-03T23:49:23.925Z"
     },
     {
-      "title": "GOODS-S independent spectra",
-      "detail": "27 secure-redshift pairs and 162 filter views. Similar spectra did not make the best pair a real lens.",
-      "at": "2026-12-03T22:40:34.048Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/goods-s-spectroscopic-pilot/README.md"
+      "title": "PRIMER-UDS independent spectra",
+      "detail": "One nearby spectroscopic foreground among 17 targets. Native images did not support the predicted bright repeat.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/primer-uds-spectroscopic-pilot/README.md",
+      "at": "2026-12-03T23:49:23.925Z"
     },
     {
-      "title": "29 preliminary fields, four deeper reviews",
-      "detail": "Seven published BEACON fields remain without a preliminary review. No confirmed new lens.",
-      "at": "2026-12-03T22:40:34.048Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1430.md"
+      "title": "31 preliminary fields, five deeper reviews",
+      "detail": "Five published fields remain without a preliminary pass. No confirmed new lens.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1530.md",
+      "at": "2026-12-03T23:49:23.925Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 42,
   "agents": [
     {
@@ -343,10 +343,5 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Verifying and publishing field reviews, the compact-double reserve, and the spectroscopic test.",
-    "changed_at": "2026-12-03T23:31:28.991Z",
-    "valid_until": "2026-12-04T00:16:28.991Z"
-  }
+  "coordinator": null
 }

@@ -1,0 +1,983 @@
+[
+  {
+    "anchor": "UDS-74581",
+    "anchor_z": 8.5003,
+    "srcid": "38542",
+    "ra": "34.5131539663",
+    "dec": "-5.26367163795",
+    "sep": 10.482116359956505,
+    "z": 0.88868,
+    "grade": 3,
+    "root": "capers-uds31-v4",
+    "comment": "",
+    "files": [
+      "capers-uds31-v4_prism-clear_6368_38542.spec.fits"
+    ],
+    "zs": [
+      0.88868
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-89601",
+    "anchor_z": 8.8225,
+    "srcid": "89251",
+    "ra": "34.41876866085",
+    "dec": "-5.22863114886",
+    "sep": 2.9765388142225873,
+    "z": 2.47564,
+    "grade": 3,
+    "root": "capers-uds35-v4",
+    "comment": "",
+    "files": [
+      "capers-uds35-v4_prism-clear_6368_89251.spec.fits"
+    ],
+    "zs": [
+      2.47564
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-89601",
+    "anchor_z": 8.8225,
+    "srcid": "30481",
+    "ra": "34.41789655704",
+    "dec": "-5.22650297916",
+    "sep": 5.9872585015855,
+    "z": 3.8180168,
+    "grade": 3,
+    "root": "capers-udsp5-v4",
+    "comment": "Redshift matches capers-udsp5-v3_prism-clear_6368_30481 z=3.8118",
+    "files": [
+      "capers-udsp5-v4_prism-clear_6368_30481.spec.fits"
+    ],
+    "zs": [
+      3.8180168
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-28597",
+    "anchor_z": 9.2083,
+    "srcid": "29001",
+    "ra": "34.46306146241",
+    "dec": "-5.22003398138",
+    "sep": 11.14148381648725,
+    "z": 0.75116,
+    "grade": 3,
+    "root": "capers-udsp5-v4",
+    "comment": "",
+    "files": [
+      "capers-udsp5-v4_prism-clear_6368_29001.spec.fits"
+    ],
+    "zs": [
+      0.75116
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-146485",
+    "anchor_z": 9.264,
+    "srcid": "12018",
+    "ra": "34.24845002109",
+    "dec": "-5.14080704134",
+    "sep": 6.704587913102745,
+    "z": 4.115439,
+    "grade": 3,
+    "root": "capers-udsp3-v4",
+    "comment": "Redshift matches capers-udsp3-v3_prism-clear_6368_12018 z=4.1084",
+    "files": [
+      "capers-udsp3-v4_prism-clear_6368_12018.spec.fits"
+    ],
+    "zs": [
+      4.115439
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-146485",
+    "anchor_z": 9.264,
+    "srcid": "11854",
+    "ra": "34.24964656879",
+    "dec": "-5.14007189965",
+    "sep": 7.337458767913288,
+    "z": 2.9962728,
+    "grade": 3,
+    "root": "capers-udsp3-v4",
+    "comment": "Redshift matches capers-udsp3-v3_prism-clear_6368_11854 z=3.0079",
+    "files": [
+      "capers-udsp3-v4_prism-clear_6368_11854.spec.fits"
+    ],
+    "zs": [
+      2.9962728
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-146485",
+    "anchor_z": 9.264,
+    "srcid": "144641",
+    "ra": "34.24725743195",
+    "dec": "-5.14299704439",
+    "sep": 9.635054594438612,
+    "z": 2.2733502,
+    "grade": 3,
+    "root": "mom-uds02-v4",
+    "comment": "Redshift matches mom-uds02-v3_prism-clear_5224_144641 z=2.2785",
+    "files": [
+      "mom-uds02-v4_prism-clear_5224_144641.spec.fits"
+    ],
+    "zs": [
+      2.2733502
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-142042",
+    "anchor_z": 9.2581,
+    "srcid": "153338",
+    "ra": "34.25063275217",
+    "dec": "-5.13055805264",
+    "sep": 4.536594403486758,
+    "z": 2.995687,
+    "grade": 3,
+    "root": "mom-uds02-v4",
+    "comment": "Redshift matches mom-uds02-v3_prism-clear_5224_153338 z=2.9836",
+    "files": [
+      "mom-uds02-v4_prism-clear_5224_153338.spec.fits"
+    ],
+    "zs": [
+      2.995687
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-22431",
+    "anchor_z": 9.271,
+    "srcid": "4503",
+    "ra": "34.45862715370511",
+    "dec": "-5.183926654078619",
+    "sep": 7.011436886290651,
+    "z": 2.31308,
+    "grade": 3,
+    "root": "gto-wide-uds11-v4",
+    "comment": "",
+    "files": [
+      "gto-wide-uds11-v4_prism-clear_1215_4503.spec.fits",
+      "gto-wide-uds11-v4_g235h-f170lp_1215_4503.spec.fits"
+    ],
+    "zs": [
+      2.31308,
+      2.303401
+    ],
+    "grades": [
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-22431",
+    "anchor_z": 9.271,
+    "srcid": "4638",
+    "ra": "34.46235749837467",
+    "dec": "-5.185686256777557",
+    "sep": 7.922367941457108,
+    "z": 3.0417764,
+    "grade": 3,
+    "root": "gto-wide-uds11-v4",
+    "comment": "Redshift matches gto-wide-uds11-v4_g235h-f170lp_1215_4638 z=3.0385",
+    "files": [
+      "gto-wide-uds11-v4_prism-clear_1215_4638.spec.fits",
+      "gto-wide-uds11-v4_g235h-f170lp_1215_4638.spec.fits"
+    ],
+    "zs": [
+      3.0417764,
+      3.0385444
+    ],
+    "grades": [
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-22431",
+    "anchor_z": 9.271,
+    "srcid": "106041",
+    "ra": "34.45941523995",
+    "dec": "-5.18758991688",
+    "sep": 9.789689625177301,
+    "z": 3.6995342,
+    "grade": 3,
+    "root": "capers-udsp1-v4",
+    "comment": "Redshift matches capers-udsp1-v3_prism-clear_6368_106041 z=3.7062",
+    "files": [
+      "capers-udsp1-v4_prism-clear_6368_106041.spec.fits"
+    ],
+    "zs": [
+      3.6995342
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-127376",
+    "anchor_z": 9.276,
+    "srcid": "73982",
+    "ra": "34.437231445",
+    "dec": "-5.10198094719",
+    "sep": 4.67019053889313,
+    "z": 1.9146909,
+    "grade": 3,
+    "root": "valentino-obs19-v4",
+    "comment": "Redshift matches rubies-uds31-v3_prism-clear_4233_173982 z=1.9155",
+    "files": [
+      "valentino-obs19-v4_g235m-f170lp_3567_73982.spec.fits",
+      "rubies-uds31-v4_g395m-f290lp_4233_173982.spec.fits",
+      "rubies-uds31-v4_prism-clear_4233_173982.spec.fits"
+    ],
+    "zs": [
+      1.9146909,
+      1.9150795,
+      1.915822427596419
+    ],
+    "grades": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-127376",
+    "anchor_z": 9.276,
+    "srcid": "3540",
+    "ra": "34.4368856628",
+    "dec": "-5.10257158812",
+    "sep": 5.108133533951627,
+    "z": 1.3971047,
+    "grade": 3,
+    "root": "capers-udsp2-v4",
+    "comment": "Redshift matches capers-udsp2-v3_prism-clear_6368_3540 z=1.3986",
+    "files": [
+      "capers-udsp2-v4_prism-clear_6368_3540.spec.fits"
+    ],
+    "zs": [
+      1.3971047
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-127376",
+    "anchor_z": 9.276,
+    "srcid": "969257",
+    "ra": "34.4374995",
+    "dec": "-5.1041688",
+    "sep": 11.175395523413748,
+    "z": 6.637904,
+    "grade": 3,
+    "root": "valentino-obs19-v4",
+    "comment": "Redshift matches rubies-uds31-v3_g395m-f290lp_4233_969257 z=6.6360",
+    "files": [
+      "valentino-obs19-v4_g235m-f170lp_3567_969257.spec.fits",
+      "rubies-uds31-v4_g395m-f290lp_4233_969257.spec.fits",
+      "rubies-uds31-v4_prism-clear_4233_969257.spec.fits"
+    ],
+    "zs": [
+      6.637904,
+      6.637904,
+      6.645036
+    ],
+    "grades": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-60476",
+    "anchor_z": 9.3054,
+    "srcid": "44611",
+    "ra": "34.51872013706",
+    "dec": "-5.29246127629",
+    "sep": 8.119777901622896,
+    "z": 0.8396542,
+    "grade": 3,
+    "root": "capers-uds31-v4",
+    "comment": "",
+    "files": [
+      "capers-uds31-v4_prism-clear_6368_44611.spec.fits"
+    ],
+    "zs": [
+      0.8396542
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-60476",
+    "anchor_z": 9.3054,
+    "srcid": "44392",
+    "ra": "34.5196530854",
+    "dec": "-5.29040729951",
+    "sep": 9.442435365827377,
+    "z": 2.25333,
+    "grade": 3,
+    "root": "capers-uds31-v4",
+    "comment": "",
+    "files": [
+      "capers-uds31-v4_prism-clear_6368_44392.spec.fits"
+    ],
+    "zs": [
+      2.25333
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-96334",
+    "anchor_z": 9.5947,
+    "srcid": "27929",
+    "ra": "34.29454895616",
+    "dec": "-5.21420563716",
+    "sep": 6.765586759161049,
+    "z": 0.87569,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_27929.spec.fits"
+    ],
+    "zs": [
+      0.87569
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-96334",
+    "anchor_z": 9.5947,
+    "srcid": "57180",
+    "ra": "34.2930617",
+    "dec": "-5.21486950000002",
+    "sep": 8.02441428038801,
+    "z": 4.25604,
+    "grade": 3,
+    "root": "rubies-uds3-v4",
+    "comment": "",
+    "files": [
+      "rubies-uds3-v4_prism-clear_4233_57180.spec.fits"
+    ],
+    "zs": [
+      4.25604
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-96334",
+    "anchor_z": 9.5947,
+    "srcid": "27623",
+    "ra": "34.29597606094",
+    "dec": "-5.21256694544",
+    "sep": 9.050234399568357,
+    "z": 2.79346,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "red",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_27623.spec.fits"
+    ],
+    "zs": [
+      2.79346
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-96334",
+    "anchor_z": 9.5947,
+    "srcid": "27210",
+    "ra": "34.29473831978",
+    "dec": "-5.210411571",
+    "sep": 9.35929301406524,
+    "z": 1.3805846817039702,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "interactive fit -1 300 1.3 11 molecular H2 lines",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_27210.spec.fits"
+    ],
+    "zs": [
+      1.3805846817039702
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-96334",
+    "anchor_z": 9.5947,
+    "srcid": "27872",
+    "ra": "34.29088593173",
+    "dec": "-5.21385140405",
+    "sep": 10.134145357459847,
+    "z": 3.47085,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_27872.spec.fits"
+    ],
+    "zs": [
+      3.47085
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-96334",
+    "anchor_z": 9.5947,
+    "srcid": "18440",
+    "ra": "34.2906875",
+    "dec": "-5.214067199999988",
+    "sep": 11.112607096403481,
+    "z": 1.530683,
+    "grade": 3,
+    "root": "glazebrook-v4",
+    "comment": "Redshift matches glazebrook-v3_prism-clear_2565_18440 z=1.5325",
+    "files": [
+      "glazebrook-v4_prism-clear_2565_18440.spec.fits"
+    ],
+    "zs": [
+      1.530683
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "anchor_z": 9.84,
+    "srcid": "39987",
+    "ra": "34.4671510273",
+    "dec": "-5.26952201669",
+    "sep": 1.4599496380353638,
+    "z": 0.93765,
+    "grade": 3,
+    "root": "capers-uds76-v4",
+    "comment": "",
+    "files": [
+      "capers-uds76-v4_prism-clear_6368_39987.spec.fits"
+    ],
+    "zs": [
+      0.93765
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "anchor_z": 9.84,
+    "srcid": "71130",
+    "ra": "34.46730863548",
+    "dec": "-5.2687413342",
+    "sep": 4.218126138885995,
+    "z": 2.87629,
+    "grade": 3,
+    "root": "capers-uds31-v4",
+    "comment": "",
+    "files": [
+      "capers-uds31-v4_prism-clear_6368_71130.spec.fits"
+    ],
+    "zs": [
+      2.87629
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "anchor_z": 9.84,
+    "srcid": "70626",
+    "ra": "34.46554985034",
+    "dec": "-5.26985072391",
+    "sep": 4.829424211951631,
+    "z": 3.72883,
+    "grade": 3,
+    "root": "capers-uds76-v4",
+    "comment": "LAE",
+    "files": [
+      "capers-uds76-v4_prism-clear_6368_70626.spec.fits"
+    ],
+    "zs": [
+      3.72883
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "anchor_z": 9.84,
+    "srcid": "71244",
+    "ra": "34.4671847788",
+    "dec": "-5.26851838927",
+    "sep": 4.864838778981823,
+    "z": 5.5455,
+    "grade": 3,
+    "root": "capers-uds76-v4",
+    "comment": "",
+    "files": [
+      "capers-uds76-v4_prism-clear_6368_71244.spec.fits"
+    ],
+    "zs": [
+      5.5455
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "anchor_z": 9.84,
+    "srcid": "69542",
+    "ra": "34.46822192747",
+    "dec": "-5.27224187565",
+    "sep": 9.868485210131944,
+    "z": 6.37634,
+    "grade": 3,
+    "root": "capers-uds31-v4",
+    "comment": "",
+    "files": [
+      "capers-uds31-v4_prism-clear_6368_69542.spec.fits"
+    ],
+    "zs": [
+      6.37634
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "anchor_z": 9.84,
+    "srcid": "40591",
+    "ra": "34.46503134447",
+    "dec": "-5.27199771667",
+    "sep": 10.252958071600228,
+    "z": 3.12134,
+    "grade": 3,
+    "root": "capers-uds76-v4",
+    "comment": "",
+    "files": [
+      "capers-uds76-v4_prism-clear_6368_40591.spec.fits"
+    ],
+    "zs": [
+      3.12134
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-136645",
+    "anchor_z": 10.562,
+    "srcid": "159340",
+    "ra": "34.45624925413",
+    "dec": "-5.12250521429",
+    "sep": 2.150465768112292,
+    "z": 2.256302,
+    "grade": 3,
+    "root": "valentino-obs19-v4",
+    "comment": "Redshift matches valentino-obs19-v3_g235m-f170lp_3567_159340 z=2.2564",
+    "files": [
+      "valentino-obs19-v4_g235m-f170lp_3567_159340.spec.fits"
+    ],
+    "zs": [
+      2.256302
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-136645",
+    "anchor_z": 10.562,
+    "srcid": "7348",
+    "ra": "34.45428433756",
+    "dec": "-5.12068100203",
+    "sep": 7.733128004007012,
+    "z": 2.628135327536302,
+    "grade": 3,
+    "root": "capers-udsp2-v4",
+    "comment": "neighbor seems to be at z 8.33048",
+    "files": [
+      "capers-udsp2-v4_prism-clear_6368_7348.spec.fits"
+    ],
+    "zs": [
+      2.628135327536302
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-136645",
+    "anchor_z": 10.562,
+    "srcid": "7353",
+    "ra": "34.45780042187",
+    "dec": "-5.1207065517",
+    "sep": 7.792313249345424,
+    "z": 3.5935943,
+    "grade": 3,
+    "root": "capers-udsp2-v4",
+    "comment": "Redshift matches capers-udsp2-v3_prism-clear_6368_7353 z=3.5992",
+    "files": [
+      "capers-udsp2-v4_prism-clear_6368_7353.spec.fits",
+      "rubies-uds32-v4_g395m-f290lp_4233_160483.spec.fits"
+    ],
+    "zs": [
+      3.5935943,
+      3.5949545
+    ],
+    "grades": [
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-136645",
+    "anchor_z": 10.562,
+    "srcid": "137678",
+    "ra": "34.4541474072",
+    "dec": "-5.12062446115",
+    "sep": 8.250346357488594,
+    "z": 2.619953,
+    "grade": 3,
+    "root": "capers-udsp2-v4",
+    "comment": "Redshift matches capers-udsp2-v3_prism-clear_6368_137678 z=2.6164",
+    "files": [
+      "capers-udsp2-v4_prism-clear_6368_137678.spec.fits"
+    ],
+    "zs": [
+      2.619953
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-111893",
+    "anchor_z": 12.98,
+    "srcid": "19570",
+    "ra": "34.29115190563",
+    "dec": "-5.17286780139",
+    "sep": 5.5173193965415,
+    "z": 0.56843,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_19570.spec.fits"
+    ],
+    "zs": [
+      0.56843
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-111893",
+    "anchor_z": 12.98,
+    "srcid": "20283",
+    "ra": "34.29116679296",
+    "dec": "-5.17565124758",
+    "sep": 6.224027429420633,
+    "z": 4.1355,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "reddened continuum.  FUV absorption",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_20283.spec.fits",
+      "rubies-uds22-v4_g395m-f290lp_4233_120807.spec.fits",
+      "rubies-uds22-v4_prism-clear_4233_120807.spec.fits"
+    ],
+    "zs": [
+      4.1355,
+      4.1314106,
+      4.132608
+    ],
+    "grades": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-111893",
+    "anchor_z": 12.98,
+    "srcid": "121875",
+    "ra": "34.29025235581",
+    "dec": "-5.17420045421",
+    "sep": 6.305492406925956,
+    "z": 2.7915785,
+    "grade": 3,
+    "root": "rubies-uds22-v4",
+    "comment": "Redshift matches rubies-uds22-v3_prism-clear_4233_121875 z=2.7893",
+    "files": [
+      "rubies-uds22-v4_g395m-f290lp_4233_121875.spec.fits",
+      "rubies-uds22-v4_prism-clear_4233_121875.spec.fits",
+      "capers-uds37-v4_prism-clear_6368_19895.spec.fits"
+    ],
+    "zs": [
+      2.7915785,
+      2.793222,
+      2.79422
+    ],
+    "grades": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-111893",
+    "anchor_z": 12.98,
+    "srcid": "19892",
+    "ra": "34.29001268964",
+    "dec": "-5.17410336924",
+    "sep": 7.162232525626793,
+    "z": 2.80105,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_19892.spec.fits"
+    ],
+    "zs": [
+      2.80105
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "UDS-111893",
+    "anchor_z": 12.98,
+    "srcid": "19439",
+    "ra": "34.29342254543",
+    "dec": "-5.17229955224",
+    "sep": 8.339507561939769,
+    "z": 3.19745,
+    "grade": 3,
+    "root": "capers-uds37-v4",
+    "comment": "",
+    "files": [
+      "capers-uds37-v4_prism-clear_6368_19439.spec.fits"
+    ],
+    "zs": [
+      3.19745
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "RUBIES-UDS-29385",
+    "anchor_z": 9.31,
+    "srcid": "29680",
+    "ra": "34.43401116317",
+    "dec": "-5.27069433984",
+    "sep": 3.7389492681540726,
+    "z": 4.735778,
+    "grade": 3,
+    "root": "rubies-uds41-v4",
+    "comment": "Redshift matches rubies-uds41-v3_g395m-f290lp_4233_29680 z=4.7256",
+    "files": [
+      "rubies-uds41-v4_prism-clear_4233_29680.spec.fits",
+      "rubies-uds41-v4_g395m-f290lp_4233_29680.spec.fits"
+    ],
+    "zs": [
+      4.735778,
+      4.727753
+    ],
+    "grades": [
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "RUBIES-UDS-29385",
+    "anchor_z": 9.31,
+    "srcid": "834749",
+    "ra": "34.435085",
+    "dec": "-5.2694667",
+    "sep": 5.96433601403385,
+    "z": 6.3902073,
+    "grade": 3,
+    "root": "rubies-uds41-v4",
+    "comment": "Redshift matches rubies-uds41-v3_g395m-f290lp_4233_834749 z=6.3903",
+    "files": [
+      "rubies-uds41-v4_g395m-f290lp_4233_834749.spec.fits",
+      "rubies-uds41-v4_prism-clear_4233_834749.spec.fits",
+      "rubies-uds33-v4_g395m-f290lp_4233_834749.spec.fits",
+      "rubies-uds33-v4_prism-clear_4233_834749.spec.fits"
+    ],
+    "zs": [
+      6.3902073,
+      6.3939033,
+      6.3902073,
+      6.386513
+    ],
+    "grades": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "RUBIES-UDS-29385",
+    "anchor_z": 9.31,
+    "srcid": "40165",
+    "ra": "34.43331822089",
+    "dec": "-5.27030076337",
+    "sep": 6.591029522203907,
+    "z": 0.98591,
+    "grade": 3,
+    "root": "capers-uds76-v4",
+    "comment": "",
+    "files": [
+      "capers-uds76-v4_prism-clear_6368_40165.spec.fits"
+    ],
+    "zs": [
+      0.98591
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "RUBIES-UDS-29385",
+    "anchor_z": 9.31,
+    "srcid": "69216",
+    "ra": "34.43578482759",
+    "dec": "-5.27298536991",
+    "sep": 7.3364386975255655,
+    "z": 3.45523,
+    "grade": 3,
+    "root": "capers-uds76-v4",
+    "comment": "",
+    "files": [
+      "capers-uds76-v4_prism-clear_6368_69216.spec.fits"
+    ],
+    "zs": [
+      3.45523
+    ],
+    "grades": [
+      3
+    ]
+  },
+  {
+    "anchor": "RUBIES-UDS-29385",
+    "anchor_z": 9.31,
+    "srcid": "27969",
+    "ra": "34.43547550679",
+    "dec": "-5.27336181428",
+    "sep": 8.280517542737119,
+    "z": 4.552882762860773,
+    "grade": 3,
+    "root": "rubies-uds33-v4",
+    "comment": "interactive fit -1 19 1.3 11",
+    "files": [
+      "rubies-uds33-v4_g395m-f290lp_4233_27969.spec.fits",
+      "capers-uds76-v4_prism-clear_6368_40923.spec.fits"
+    ],
+    "zs": [
+      4.552882762860773,
+      4.55615
+    ],
+    "grades": [
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "RUBIES-UDS-29385",
+    "anchor_z": 9.31,
+    "srcid": "29523",
+    "ra": "34.43234027325",
+    "dec": "-5.27098051903",
+    "sep": 9.415097102097079,
+    "z": 3.2473218,
+    "grade": 3,
+    "root": "rubies-uds33-v4",
+    "comment": "Redshift matches rubies-uds33-nod-v3_prism-clear_4233_29523 z=3.2419",
+    "files": [
+      "rubies-uds33-v4_prism-clear_4233_29523.spec.fits",
+      "rubies-uds33-v4_g395m-f290lp_4233_29523.spec.fits",
+      "capers-uds76-v4_prism-clear_6368_40327.spec.fits"
+    ],
+    "zs": [
+      3.2473218,
+      3.2406728,
+      3.24301
+    ],
+    "grades": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "anchor": "RUBIES-UDS-29385",
+    "anchor_z": 9.31,
+    "srcid": "30948",
+    "ra": "34.43262510109",
+    "dec": "-5.26867795862",
+    "sep": 12.143449079543382,
+    "z": 3.9758499,
+    "grade": 3,
+    "root": "rubies-uds33-v4",
+    "comment": "Redshift matches rubies-uds33-v4_prism-clear_4233_30948 z=3.9802",
+    "files": [
+      "rubies-uds33-v4_g395m-f290lp_4233_30948.spec.fits",
+      "rubies-uds33-v4_prism-clear_4233_30948.spec.fits"
+    ],
+    "zs": [
+      3.9758499,
+      3.98024
+    ],
+    "grades": [
+      3,
+      3
+    ]
+  }
+]

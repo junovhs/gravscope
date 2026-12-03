@@ -1,0 +1,238 @@
+[
+  {
+    "file": "capers-uds76-v4_prism-clear_6368_39987.spec.fits",
+    "qualifying_npix": 468,
+    "source_id": "39987",
+    "fixed_catalog_redshift_line_checks": {
+      "OII": {
+        "lambda_um": 0.7222590375000001,
+        "fixed_amplitude_microJy": 0.014199110035054408,
+        "formal_snr": 0.9647953101243092
+      },
+      "Hb": {
+        "lambda_um": 0.9422210655,
+        "fixed_amplitude_microJy": 0.06181539575932087,
+        "formal_snr": 4.511713175647752
+      },
+      "OIII_4960": {
+        "lambda_um": 0.9611325295,
+        "fixed_amplitude_microJy": 0.1054116539220007,
+        "formal_snr": 7.425339669563795
+      },
+      "OIII_5008": {
+        "lambda_um": 0.9704216236000002,
+        "fixed_amplitude_microJy": 0.0811822715127156,
+        "formal_snr": 5.563253244427648
+      },
+      "Ha": {
+        "lambda_um": 1.27199165665,
+        "fixed_amplitude_microJy": 0.0729832069004557,
+        "formal_snr": 6.076936250178182
+      }
+    }
+  },
+  {
+    "file": "capers-uds31-v4_prism-clear_6368_70629.spec.fits",
+    "qualifying_npix": 467,
+    "source_id": "70629",
+    "break_window_checks": {
+      "published_blue": {
+        "lambda_um": [
+          1.15778628,
+          1.29278628
+        ],
+        "N": 7,
+        "weighted_flux_microJy": -0.0018070292946936997,
+        "formal_error_microJy": 0.00179325524919932
+      },
+      "published_red": {
+        "lambda_um": [
+          1.3427862799999999,
+          1.47778628
+        ],
+        "N": 7,
+        "weighted_flux_microJy": 0.0562928456084813,
+        "formal_error_microJy": 0.0021506259479756483
+      },
+      "dja_blue": {
+        "lambda_um": [
+          1.1734745013499999,
+          1.3084745013499999
+        ],
+        "N": 7,
+        "weighted_flux_microJy": -0.0014864496077381408,
+        "formal_error_microJy": 0.0017827258824469356
+      },
+      "dja_red": {
+        "lambda_um": [
+          1.3584745013499997,
+          1.4934745013499997
+        ],
+        "N": 7,
+        "weighted_flux_microJy": 0.05774485985925228,
+        "formal_error_microJy": 0.0021666466596072347
+      }
+    }
+  },
+  {
+    "file": "capers-uds76-v4_prism-clear_6368_70629.spec.fits",
+    "qualifying_npix": 467,
+    "source_id": "70629",
+    "break_window_checks": {
+      "published_blue": {
+        "lambda_um": [
+          1.15778628,
+          1.29278628
+        ],
+        "N": 7,
+        "weighted_flux_microJy": 0.0007364488519805446,
+        "formal_error_microJy": 0.0023667311614276394
+      },
+      "published_red": {
+        "lambda_um": [
+          1.3427862799999999,
+          1.47778628
+        ],
+        "N": 7,
+        "weighted_flux_microJy": 0.051926092716939286,
+        "formal_error_microJy": 0.0026624394055342194
+      },
+      "dja_blue": {
+        "lambda_um": [
+          1.17238769237,
+          1.30738769237
+        ],
+        "N": 7,
+        "weighted_flux_microJy": -0.0005706456822890728,
+        "formal_error_microJy": 0.002376835361523332
+      },
+      "dja_red": {
+        "lambda_um": [
+          1.35738769237,
+          1.49238769237
+        ],
+        "N": 7,
+        "weighted_flux_microJy": 0.05337891532341576,
+        "formal_error_microJy": 0.0027129782548389087
+      }
+    }
+  },
+  {
+    "file": "capers-udsp2-v4_prism-clear_6368_136645.spec.fits",
+    "qualifying_npix": 468,
+    "source_id": "136645",
+    "break_window_checks": {
+      "published_blue": {
+        "lambda_um": [
+          1.245557654,
+          1.380557654
+        ],
+        "N": 7,
+        "weighted_flux_microJy": -0.002657830606039413,
+        "formal_error_microJy": 0.0033757954466751886
+      },
+      "published_red": {
+        "lambda_um": [
+          1.4305576539999998,
+          1.5655576539999998
+        ],
+        "N": 7,
+        "weighted_flux_microJy": 0.05734279251645417,
+        "formal_error_microJy": 0.0037819280305737848
+      },
+      "dja_blue": {
+        "lambda_um": [
+          1.245049139239,
+          1.380049139239
+        ],
+        "N": 7,
+        "weighted_flux_microJy": -0.002657830606039413,
+        "formal_error_microJy": 0.0033757954466751886
+      },
+      "dja_red": {
+        "lambda_um": [
+          1.4300491392389998,
+          1.5650491392389998
+        ],
+        "N": 7,
+        "weighted_flux_microJy": 0.05734279251645417,
+        "formal_error_microJy": 0.0037819280305737848
+      }
+    }
+  },
+  {
+    "file": "capers-uds35-v4_prism-clear_6368_89251.spec.fits",
+    "qualifying_npix": 468,
+    "source_id": "89251",
+    "fixed_catalog_redshift_line_checks": {
+      "OII": {
+        "lambda_um": 1.29554481,
+        "fixed_amplitude_microJy": -0.00194930268335963,
+        "formal_snr": -0.20137299487046925
+      },
+      "Hb": {
+        "lambda_um": 1.6900994628,
+        "fixed_amplitude_microJy": -0.0388692584725219,
+        "formal_snr": -3.422663840401597
+      },
+      "OIII_4960": {
+        "lambda_um": 1.7240217092,
+        "fixed_amplitude_microJy": 0.08120052389331026,
+        "formal_snr": 7.0498137753564984
+      },
+      "OIII_5008": {
+        "lambda_um": 1.74068392736,
+        "fixed_amplitude_microJy": 0.11732520933893646,
+        "formal_snr": 9.897247503529972
+      },
+      "Ha": {
+        "lambda_um": 2.28162211004,
+        "fixed_amplitude_microJy": 0.08263181120468698,
+        "formal_snr": 6.070878783861691
+      }
+    }
+  },
+  {
+    "file": "capers-udsp5-v4_prism-clear_6368_89601.spec.fits",
+    "qualifying_npix": 468,
+    "source_id": "89601",
+    "break_window_checks": {
+      "published_blue": {
+        "lambda_um": [
+          1.0340918575,
+          1.1690918575
+        ],
+        "N": 8,
+        "weighted_flux_microJy": -0.009767793209313735,
+        "formal_error_microJy": 0.005035426551079025
+      },
+      "published_red": {
+        "lambda_um": [
+          1.2190918574999998,
+          1.3540918574999998
+        ],
+        "N": 8,
+        "weighted_flux_microJy": 0.01951920044323152,
+        "formal_error_microJy": 0.004914500898869247
+      },
+      "dja_blue": {
+        "lambda_um": [
+          1.034195797285,
+          1.169195797285
+        ],
+        "N": 8,
+        "weighted_flux_microJy": -0.009767793209313735,
+        "formal_error_microJy": 0.005035426551079025
+      },
+      "dja_red": {
+        "lambda_um": [
+          1.2191957972849998,
+          1.3541957972849998
+        ],
+        "N": 8,
+        "weighted_flux_microJy": 0.01951920044323152,
+        "formal_error_microJy": 0.004914500898869247
+      }
+    }
+  }
+]

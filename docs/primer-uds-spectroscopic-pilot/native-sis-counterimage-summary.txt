@@ -1,0 +1,7 @@
+UDS-70629 A [('F200W', 1.56, 13.4), ('F277W', 0.28, 8.5), ('F356W', 0.22, 14.7), ('F444W', 0.25, 6.7)]
+trial all-band sig≥3 counts 0
+F200W 25 (-0.238, 0.24) max upper 0.62
+F277W 25 (-0.187, 0.118) max upper 0.404
+F356W 25 (-0.155, 0.18) max upper 0.539
+F444W 25 (-0.283, 0.228) max upper 0.764
+strict excluded two longwave 22

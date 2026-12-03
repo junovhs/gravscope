@@ -1,0 +1,198 @@
+[
+  {
+    "anchor": "UDS-70629",
+    "filter": "f090w",
+    "archive": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f090w_i2d.fits",
+    "error": "bounded stripe exceeds limit"
+  },
+  {
+    "anchor": "UDS-70629",
+    "filter": "f150w",
+    "archive": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f150w_i2d.fits",
+    "error": "bounded stripe exceeds limit"
+  },
+  {
+    "anchor": "UDS-70629",
+    "filter": "f200w",
+    "archive": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f200w_i2d.fits",
+    "valid": 1.0,
+    "central_5p2_square_coverage": 1.0,
+    "scale": 0.031225239932671907,
+    "sha256": "b070bbe69042c58c3f7c881ae11855efe276c0e40ddb4bf1249e0ba71dd719dc",
+    "coverage_at_anchor": true,
+    "file": "UDS-70629-MAST-f200w.fits",
+    "version": "3.0.0",
+    "crds": "jwst_1584.pmap",
+    "bounds": [
+      7530,
+      7811,
+      26148,
+      26429
+    ],
+    "ranges": [
+      [
+        2621438256,
+        2649609067
+      ],
+      [
+        45617830896,
+        45646001707
+      ]
+    ],
+    "extensions": [
+      [
+        "ERR",
+        3307464000,
+        2880
+      ],
+      [
+        "CON",
+        6614881920,
+        2880
+      ],
+      [
+        "WHT",
+        42996438720,
+        2880
+      ]
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "filter": "f277w",
+    "archive": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f277w_i2d.fits",
+    "valid": 1.0,
+    "central_5p2_square_coverage": 1.0,
+    "scale": 0.06290028601917516,
+    "sha256": "3fe65e9ad0bd73b176d2b41a160160af3f8b340cfb479663a9890aaaeb5a647a",
+    "coverage_at_anchor": true,
+    "file": "UDS-70629-MAST-f277w.fits",
+    "version": "3.0.0",
+    "crds": "jwst_1584.pmap",
+    "bounds": [
+      3680,
+      3857,
+      12958,
+      13135
+    ],
+    "ranges": [
+      [
+        636842512,
+        645540999
+      ],
+      [
+        4650200272,
+        4658898759
+      ]
+    ],
+    "extensions": [
+      [
+        "ERR",
+        802704960,
+        2880
+      ],
+      [
+        "CON",
+        1605378240,
+        2880
+      ],
+      [
+        "WHT",
+        4013389440,
+        2880
+      ]
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "filter": "f356w",
+    "archive": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f356w_i2d.fits",
+    "valid": 1.0,
+    "central_5p2_square_coverage": 1.0,
+    "scale": 0.06289994218169916,
+    "sha256": "951c1a792194671c5d003175aa1bcf9d8c962a7face448883fa2e639a372ee68",
+    "coverage_at_anchor": true,
+    "file": "UDS-70629-MAST-f356w.fits",
+    "version": "3.0.0",
+    "crds": "jwst_1584.pmap",
+    "bounds": [
+      3681,
+      3858,
+      12957,
+      13134
+    ],
+    "ranges": [
+      [
+        636845196,
+        645544391
+      ],
+      [
+        4650286476,
+        4658985671
+      ]
+    ],
+    "extensions": [
+      [
+        "ERR",
+        802722240,
+        2880
+      ],
+      [
+        "CON",
+        1605412800,
+        2880
+      ],
+      [
+        "WHT",
+        4013472960,
+        2880
+      ]
+    ]
+  },
+  {
+    "anchor": "UDS-70629",
+    "filter": "f444w",
+    "archive": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f444w_i2d.fits",
+    "valid": 1.0,
+    "central_5p2_square_coverage": 1.0,
+    "scale": 0.06290471284773948,
+    "sha256": "20178fdec4f88548817e3fff092d7b09b927bf0a5c6494b02919e2f0627d84ef",
+    "coverage_at_anchor": true,
+    "file": "UDS-70629-MAST-f444w.fits",
+    "version": "3.0.0",
+    "crds": "jwst_1584.pmap",
+    "bounds": [
+      3681,
+      3858,
+      12957,
+      13134
+    ],
+    "ranges": [
+      [
+        636793368,
+        645491855
+      ],
+      [
+        4649661528,
+        4658360015
+      ]
+    ],
+    "extensions": [
+      [
+        "ERR",
+        802607040,
+        2880
+      ],
+      [
+        "CON",
+        1605182400,
+        2880
+      ],
+      [
+        "WHT",
+        4012899840,
+        2880
+      ]
+    ]
+  }
+]

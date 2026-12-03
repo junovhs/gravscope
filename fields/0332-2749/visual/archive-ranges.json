@@ -1,0 +1,964 @@
+[
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "bbb5816a1c91c0ebee1cc3141599d0a5fb3310e7579bdbc6e690ad1cdc8d7ab9",
+    "y0": 0,
+    "y1": 2510,
+    "nx": 10700,
+    "ny": 7331,
+    "blocks": [
+      {
+        "y": [
+          0,
+          256
+        ],
+        "range": [
+          28800,
+          10985599
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          256,
+          512
+        ],
+        "range": [
+          10985600,
+          21942399
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          512,
+          768
+        ],
+        "range": [
+          21942400,
+          32899199
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          768,
+          1024
+        ],
+        "range": [
+          32899200,
+          43855999
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          1024,
+          1280
+        ],
+        "range": [
+          43856000,
+          54812799
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          1280,
+          1536
+        ],
+        "range": [
+          54812800,
+          65769599
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          1536,
+          1792
+        ],
+        "range": [
+          65769600,
+          76726399
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          1792,
+          2048
+        ],
+        "range": [
+          76726400,
+          87683199
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          2048,
+          2304
+        ],
+        "range": [
+          87683200,
+          98639999
+        ],
+        "sha256": "155994ceb7082dedf24c05d08cb6661c1da0f3218b63ec04b74ce5df5fac5338"
+      },
+      {
+        "y": [
+          2304,
+          2510
+        ],
+        "range": [
+          98640000,
+          107456799
+        ],
+        "sha256": "2f782708fa90cb79c5b2c5430c6d3e07b1e8b1472ac00c05388a5545750669d3"
+      }
+    ],
+    "native_bytes": 107456800,
+    "path": "0332-2749/0332-2745_NIRCAM_F356W_drz_rms.fits",
+    "sha256_native_crop": "23a5f4440e03521889c00079c420956b9fd9feb2ebf27b5fb1e9120a8910d939"
+  },
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "94aab4457e0795f5f649282f6d130e6562a3001d043e868f5b555a2b5ccb3390",
+    "y0": 0,
+    "y1": 2510,
+    "nx": 10700,
+    "ny": 7331,
+    "blocks": [
+      {
+        "y": [
+          0,
+          256
+        ],
+        "range": [
+          28800,
+          10985599
+        ],
+        "sha256": "033443c8120acca8968879782c2d52eb30e409440a426bfb7d334014296d1f1f"
+      },
+      {
+        "y": [
+          256,
+          512
+        ],
+        "range": [
+          10985600,
+          21942399
+        ],
+        "sha256": "4622adf77af874e6ef30292674b83b1356b4d1df3c5e38977d31d7b5ca2bd800"
+      },
+      {
+        "y": [
+          512,
+          768
+        ],
+        "range": [
+          21942400,
+          32899199
+        ],
+        "sha256": "4d6edf4297d990d779d85904a3c920b6243aac0f807e9bede63b3052f20f538b"
+      },
+      {
+        "y": [
+          768,
+          1024
+        ],
+        "range": [
+          32899200,
+          43855999
+        ],
+        "sha256": "3d068322ae2a48f559b048b9b9620cce29be8af5af77cbd4bc90271cfb18edd2"
+      },
+      {
+        "y": [
+          1024,
+          1280
+        ],
+        "range": [
+          43856000,
+          54812799
+        ],
+        "sha256": "bf4f605760b2e01699f89fa28fae710b630160fb6d508294d768b6f5fc84b641"
+      },
+      {
+        "y": [
+          1280,
+          1536
+        ],
+        "range": [
+          54812800,
+          65769599
+        ],
+        "sha256": "7655d303b5fd4ca208b40bfe1656f91a7100de9074ea67380335e5564623f670"
+      },
+      {
+        "y": [
+          1536,
+          1792
+        ],
+        "range": [
+          65769600,
+          76726399
+        ],
+        "sha256": "861fd6772993a6b9fb9c24a081612f0b97527321bea43b2732967d6e2762f574"
+      },
+      {
+        "y": [
+          1792,
+          2048
+        ],
+        "range": [
+          76726400,
+          87683199
+        ],
+        "sha256": "c02383551a649064d978eb30f043103fe8abfd3ce7bc405dc46fb8ba2e9889e4"
+      },
+      {
+        "y": [
+          2048,
+          2304
+        ],
+        "range": [
+          87683200,
+          98639999
+        ],
+        "sha256": "701492b4174974629cac31712a33ee56160fb616cdc36ef631ce7085b088b6ed"
+      },
+      {
+        "y": [
+          2304,
+          2510
+        ],
+        "range": [
+          98640000,
+          107456799
+        ],
+        "sha256": "ebaf7a78e9eb4c6454b918f755ec2318ef3d0a4d15e220d04faff8b004e382ae"
+      }
+    ],
+    "native_bytes": 107456800,
+    "path": "0332-2749/0332-2745_NIRCAM_F444W_drz_rms.fits",
+    "sha256_native_crop": "7b95779a6ebba2ac790cf1042dd45864544fcd6db7c0617ee242b04a2b54c0b0"
+  },
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "526241d715343aa4a63b7e51ba048ad13a3dfa4580b87dcfcf4a56908fdef76c",
+    "y0": 900,
+    "y1": 3100,
+    "nx": 9812,
+    "ny": 4344,
+    "blocks": [
+      {
+        "y": [
+          900,
+          1156
+        ],
+        "range": [
+          35352000,
+          45399487
+        ],
+        "sha256": "2a4c87d1344b79cf9348f033148bd51eb02c5aa0407ebab4e5d09243f7ee7617"
+      },
+      {
+        "y": [
+          1156,
+          1412
+        ],
+        "range": [
+          45399488,
+          55446975
+        ],
+        "sha256": "60bb08cfac65bc2d310f96b267fcc1d31d413b277c405741cb4cf3c400645e98"
+      },
+      {
+        "y": [
+          1412,
+          1668
+        ],
+        "range": [
+          55446976,
+          65494463
+        ],
+        "sha256": "540e22e151a0bd00482a75cc8d98cb6995132c90c29c1914a07f6bd291eb6496"
+      },
+      {
+        "y": [
+          1668,
+          1924
+        ],
+        "range": [
+          65494464,
+          75541951
+        ],
+        "sha256": "7595fe00759cf02f7273260adae0b93cd075763a0d7de6c5a47f4f4b37c41dba"
+      },
+      {
+        "y": [
+          1924,
+          2180
+        ],
+        "range": [
+          75541952,
+          85589439
+        ],
+        "sha256": "545334c8e276461b38f902736d1a1192aabbeb2164c3f6b24763ac89ebca87bb"
+      },
+      {
+        "y": [
+          2180,
+          2436
+        ],
+        "range": [
+          85589440,
+          95636927
+        ],
+        "sha256": "96d262c08b6128dcfa06cc184770661dcbf990b995e68e8424f53c9674c443cb"
+      },
+      {
+        "y": [
+          2436,
+          2692
+        ],
+        "range": [
+          95636928,
+          105684415
+        ],
+        "sha256": "081929a6cabfda948e4b18086da3cd4b3f26703c70a730c7654b09fe5fafa5af"
+      },
+      {
+        "y": [
+          2692,
+          2948
+        ],
+        "range": [
+          105684416,
+          115731903
+        ],
+        "sha256": "0bc7dc2b91ba73146a7ab71dfa0078bcb4d811ab6ee7e2109e058225b16e9313"
+      },
+      {
+        "y": [
+          2948,
+          3100
+        ],
+        "range": [
+          115731904,
+          121697599
+        ],
+        "sha256": "150e8410a278e40d7ef4e74ddf85be3d96cfacfd7db71c7b985cdb0f4c0de478"
+      }
+    ],
+    "native_bytes": 86374400,
+    "path": "0332-2749/0332-2749_NIRCAM_F150W_drz_rms.fits",
+    "sha256_native_crop": "3848035db083b1ec52cc88d62f14e8ad6fd1e8ca08aabdee65866a65612dd581"
+  },
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "526241d715343aa4a63b7e51ba048ad13a3dfa4580b87dcfcf4a56908fdef76c",
+    "y0": 900,
+    "y1": 3100,
+    "nx": 9812,
+    "ny": 4344,
+    "blocks": [
+      {
+        "y": [
+          900,
+          1156
+        ],
+        "range": [
+          35352000,
+          45399487
+        ],
+        "sha256": "c7186f8c949a09b6ef3a8c7effb4fea9e55330f1602b3b0e251a45ba50e8dc11"
+      },
+      {
+        "y": [
+          1156,
+          1412
+        ],
+        "range": [
+          45399488,
+          55446975
+        ],
+        "sha256": "fa6e405a74f51dc98ab739e4d9d54858513fc3ee3e074a38dbe0df39a151fbb1"
+      },
+      {
+        "y": [
+          1412,
+          1668
+        ],
+        "range": [
+          55446976,
+          65494463
+        ],
+        "sha256": "ea79176c06fe77b047b2b423bd1e31c676fd5287cb1a38e8d34e276dff1c9812"
+      },
+      {
+        "y": [
+          1668,
+          1924
+        ],
+        "range": [
+          65494464,
+          75541951
+        ],
+        "sha256": "40862bc00ecfa34d1c1db0a8b2f48e5a9751ddde6eb48afcca6dd8b519ced76e"
+      },
+      {
+        "y": [
+          1924,
+          2180
+        ],
+        "range": [
+          75541952,
+          85589439
+        ],
+        "sha256": "8af2a27647f415a2ed36a07bb8082fbb8672bd6b28b3cc0e8bff84d2cf1b49b0"
+      },
+      {
+        "y": [
+          2180,
+          2436
+        ],
+        "range": [
+          85589440,
+          95636927
+        ],
+        "sha256": "ac2a3abfd0f282f49070dd9c4857ad1ed72224fe7370e5aa877c0963aec3170e"
+      },
+      {
+        "y": [
+          2436,
+          2692
+        ],
+        "range": [
+          95636928,
+          105684415
+        ],
+        "sha256": "d3a8b4e39dfc018f02e05329914666e09438812c43681579e39a22c27f41de99"
+      },
+      {
+        "y": [
+          2692,
+          2948
+        ],
+        "range": [
+          105684416,
+          115731903
+        ],
+        "sha256": "7f3ba5e81901b62e955e8ac6a8221fab44d64cb34cd0d83467dca249011e2af9"
+      },
+      {
+        "y": [
+          2948,
+          3100
+        ],
+        "range": [
+          115731904,
+          121697599
+        ],
+        "sha256": "29dfc47d5be5059fd9f1d402b7dba21ed8ba46638a9b9144d3c5e2c0b406cce5"
+      }
+    ],
+    "native_bytes": 86374400,
+    "path": "0332-2749/0332-2749_NIRCAM_F150W_drz_sci.fits",
+    "sha256_native_crop": "7cbad550cf24e88af7abc152c820be348529b3dbc5af4e44fca3f184a5d85445"
+  },
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "40f231493a2b005f0e220e2fc0ee9bdd89395e8dd64f7f7b54c00cede2421872",
+    "y0": 900,
+    "y1": 3100,
+    "nx": 9812,
+    "ny": 4344,
+    "blocks": [
+      {
+        "y": [
+          900,
+          1156
+        ],
+        "range": [
+          35352000,
+          45399487
+        ],
+        "sha256": "4e07b0d2cf494e4a78a1442ad828540d3a08185cc29b77e58cad5e49015cda82"
+      },
+      {
+        "y": [
+          1156,
+          1412
+        ],
+        "range": [
+          45399488,
+          55446975
+        ],
+        "sha256": "55c05e83a131b85fc4824f4b2e753789e6c4f5cb374850b63736bca73c822d74"
+      },
+      {
+        "y": [
+          1412,
+          1668
+        ],
+        "range": [
+          55446976,
+          65494463
+        ],
+        "sha256": "57ae6fb981b2de483f666569c9ade4cab8dc1ac2221fa65f9c8de3e583b024dd"
+      },
+      {
+        "y": [
+          1668,
+          1924
+        ],
+        "range": [
+          65494464,
+          75541951
+        ],
+        "sha256": "b2c3ecbca680797d8ec6296b100fd856f8efef1f0022afe8cabffa79be3137a2"
+      },
+      {
+        "y": [
+          1924,
+          2180
+        ],
+        "range": [
+          75541952,
+          85589439
+        ],
+        "sha256": "12ecf4a5aa9b5be183f81301c5b023a9a4052bb76fa940d7aac645f4decbbe1f"
+      },
+      {
+        "y": [
+          2180,
+          2436
+        ],
+        "range": [
+          85589440,
+          95636927
+        ],
+        "sha256": "a2abdae14a123e5970f05a9fca7e7af05788de8186834d95596f7592a78e09d3"
+      },
+      {
+        "y": [
+          2436,
+          2692
+        ],
+        "range": [
+          95636928,
+          105684415
+        ],
+        "sha256": "d90f61727b43d66876b8f48686bc52caf98aa679bf96c0e506c5dcea29d52e62"
+      },
+      {
+        "y": [
+          2692,
+          2948
+        ],
+        "range": [
+          105684416,
+          115731903
+        ],
+        "sha256": "7caa519c8131e84b43ece21873d5adb52a0d99f310660d2ca0bdec96db5e22b5"
+      },
+      {
+        "y": [
+          2948,
+          3100
+        ],
+        "range": [
+          115731904,
+          121697599
+        ],
+        "sha256": "5897b93f0204220d56ec8629ec66b355ed46b08ae894e56b54281480d36a315b"
+      }
+    ],
+    "native_bytes": 86374400,
+    "path": "0332-2749/0332-2749_NIRCAM_F277W_drz_rms.fits",
+    "sha256_native_crop": "555acabc387bf6ce3238511aef5473a4fdaf8567fa7b50b0ba132048c543864c"
+  },
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "40f231493a2b005f0e220e2fc0ee9bdd89395e8dd64f7f7b54c00cede2421872",
+    "y0": 900,
+    "y1": 3100,
+    "nx": 9812,
+    "ny": 4344,
+    "blocks": [
+      {
+        "y": [
+          900,
+          1156
+        ],
+        "range": [
+          35352000,
+          45399487
+        ],
+        "sha256": "237b733e51bd5e36344e064971f456434f88d338c55c6306b9e0ee41d1c374e7"
+      },
+      {
+        "y": [
+          1156,
+          1412
+        ],
+        "range": [
+          45399488,
+          55446975
+        ],
+        "sha256": "2e117826408749075b37822ccd5965e84e79a97fd47e2eb623830b6348f67bef"
+      },
+      {
+        "y": [
+          1412,
+          1668
+        ],
+        "range": [
+          55446976,
+          65494463
+        ],
+        "sha256": "7a2964223ecc9237621c4775d7586a02e0ea135322d0c9494bdf389f109f81ed"
+      },
+      {
+        "y": [
+          1668,
+          1924
+        ],
+        "range": [
+          65494464,
+          75541951
+        ],
+        "sha256": "a03686ba82334ea814b18efd7759f42c0e3a415bba121b130c4cb99873f7c936"
+      },
+      {
+        "y": [
+          1924,
+          2180
+        ],
+        "range": [
+          75541952,
+          85589439
+        ],
+        "sha256": "43d1a105868a310f9056b9a381cd30994a47d777421a83d41571b251873ef338"
+      },
+      {
+        "y": [
+          2180,
+          2436
+        ],
+        "range": [
+          85589440,
+          95636927
+        ],
+        "sha256": "15ee63b7ceb28068e968909c3c2f5de31ef3460ee631ee62b8f2f0bce3296bdd"
+      },
+      {
+        "y": [
+          2436,
+          2692
+        ],
+        "range": [
+          95636928,
+          105684415
+        ],
+        "sha256": "2cd3d43e19ec83e20c3886e9513370c3fb3b848d3f11cb431a41f4696cc0ea97"
+      },
+      {
+        "y": [
+          2692,
+          2948
+        ],
+        "range": [
+          105684416,
+          115731903
+        ],
+        "sha256": "e8e4c26a96bf3d020433084eb346cf578a105de7e4b074f7804ab98c9c1e888c"
+      },
+      {
+        "y": [
+          2948,
+          3100
+        ],
+        "range": [
+          115731904,
+          121697599
+        ],
+        "sha256": "070e1f2d61ae95535978d6e2e5932132683adfe728586887046002a3d3ba635d"
+      }
+    ],
+    "native_bytes": 86374400,
+    "path": "0332-2749/0332-2749_NIRCAM_F277W_drz_sci.fits",
+    "sha256_native_crop": "ef9942f5e4a5994ce14c1c54e9a81acdafed808ad4efc56c420fa2e43b53d139"
+  },
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "28e75e6cb29150aa2f4327c71242e90099cae0160b25e36c1766284c68ea30ca",
+    "y0": 900,
+    "y1": 3100,
+    "nx": 9812,
+    "ny": 4344,
+    "blocks": [
+      {
+        "y": [
+          900,
+          1156
+        ],
+        "range": [
+          35352000,
+          45399487
+        ],
+        "sha256": "eb7f2660252277fd5b03463f7bbe1c02e1ed72494b2d32b5b0035e4bedcaaabd"
+      },
+      {
+        "y": [
+          1156,
+          1412
+        ],
+        "range": [
+          45399488,
+          55446975
+        ],
+        "sha256": "4dd1c2ee26bf04f768043b94a0f58e754b77da008ef29ecf2a1d6abdfad72582"
+      },
+      {
+        "y": [
+          1412,
+          1668
+        ],
+        "range": [
+          55446976,
+          65494463
+        ],
+        "sha256": "ac178f1566ae34819e580bb462b642382f4541fb4e6960688b2f12398ff28061"
+      },
+      {
+        "y": [
+          1668,
+          1924
+        ],
+        "range": [
+          65494464,
+          75541951
+        ],
+        "sha256": "baf9fc369c9e1b6b8ce9d591397dbfaf1ee4fec5a822848681c2d83b3e33cd1e"
+      },
+      {
+        "y": [
+          1924,
+          2180
+        ],
+        "range": [
+          75541952,
+          85589439
+        ],
+        "sha256": "a80cbf598e43676536817ab4fcde205e1af8837374076e4596b33bd6b6eb6376"
+      },
+      {
+        "y": [
+          2180,
+          2436
+        ],
+        "range": [
+          85589440,
+          95636927
+        ],
+        "sha256": "57d401a971fe8a5ade2b84cbbc3e5ffb786d06a86f5ea4ea684f754279114fe8"
+      },
+      {
+        "y": [
+          2436,
+          2692
+        ],
+        "range": [
+          95636928,
+          105684415
+        ],
+        "sha256": "023ffa550f50409afec7097e30b7b4486ef8521ca54ca26d82fb6aac42559348"
+      },
+      {
+        "y": [
+          2692,
+          2948
+        ],
+        "range": [
+          105684416,
+          115731903
+        ],
+        "sha256": "5cc38ed98e523802028b11b176e9c6a74809feefeb62c3d407cb39b502c8260b"
+      },
+      {
+        "y": [
+          2948,
+          3100
+        ],
+        "range": [
+          115731904,
+          121697599
+        ],
+        "sha256": "07f0fcbf7ddb34fae5a311020b7fb0dce1abe85ce4ffddf8d9cdd09b9879d2bd"
+      }
+    ],
+    "native_bytes": 86374400,
+    "path": "0332-2749/0332-2749_NIRCAM_F356W_drz_rms.fits",
+    "sha256_native_crop": "df5970927ca0b6629f7e75c80573acfd4ace5b95cf772e4c4f241fd8234b06ea"
+  },
+  {
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+    "header_range": [
+      0,
+      28799
+    ],
+    "header_sha256": "28e75e6cb29150aa2f4327c71242e90099cae0160b25e36c1766284c68ea30ca",
+    "y0": 900,
+    "y1": 3100,
+    "nx": 9812,
+    "ny": 4344,
+    "blocks": [
+      {
+        "y": [
+          900,
+          1156
+        ],
+        "range": [
+          35352000,
+          45399487
+        ],
+        "sha256": "31ed8145d650f3ccb447894f355754918b7d1595d680555027a5e48746a0f46f"
+      },
+      {
+        "y": [
+          1156,
+          1412
+        ],
+        "range": [
+          45399488,
+          55446975
+        ],
+        "sha256": "27837db52737910d4e05f371c41cb146afe03f7dbf2d34ab4f1967c9ffe0aebb"
+      },
+      {
+        "y": [
+          1412,
+          1668
+        ],
+        "range": [
+          55446976,
+          65494463
+        ],
+        "sha256": "6dddce57d8c3a0106f15d68918ef376d382cdb0c96045714033c03651186804f"
+      },
+      {
+        "y": [
+          1668,
+          1924
+        ],
+        "range": [
+          65494464,
+          75541951
+        ],
+        "sha256": "9a0ec2210315727da82978702691ea1becab01e5d6841b5a01d6f8449e3cc1c3"
+      },
+      {
+        "y": [
+          1924,
+          2180
+        ],
+        "range": [
+          75541952,
+          85589439
+        ],
+        "sha256": "4c1c8f368ef714c53713efccd4528ae80653a879bfa3eb0ddbe5ce06d1c3adc5"
+      },
+      {
+        "y": [
+          2180,
+          2436
+        ],
+        "range": [
+          85589440,
+          95636927
+        ],
+        "sha256": "14c42b083b6ea7f6559459ef6a8278f30111d93668ad30fad41d68fdbfd5f9f8"
+      },
+      {
+        "y": [
+          2436,
+          2692
+        ],
+        "range": [
+          95636928,
+          105684415
+        ],
+        "sha256": "ff48bb00ee78e004ef96d195e01021a7cc3edb0f82a07eb9c9637080bd976550"
+      },
+      {
+        "y": [
+          2692,
+          2948
+        ],
+        "range": [
+          105684416,
+          115731903
+        ],
+        "sha256": "6f160d164a69b388540b7f77c5fcacd40b62cfb785eb7ddcd7cf5701be593bf7"
+      },
+      {
+        "y": [
+          2948,
+          3100
+        ],
+        "range": [
+          115731904,
+          121697599
+        ],
+        "sha256": "1fa529a2bb54752a6cb844406d5194ab6caacdfb30220f1b47b656bbc4591893"
+      }
+    ],
+    "native_bytes": 86374400,
+    "path": "0332-2749/0332-2749_NIRCAM_F356W_drz_sci.fits",
+    "sha256_native_crop": "502b708454e9fe459099062d1971cf3f94ba163f78e1bc378d24074c13a87c78"
+  },
+  {
+    "path": "0332-2749/beacon_0332-2749_master.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/photometry/beacon_0332-2749_master.fits",
+    "archived_bytes": 37860480,
+    "sha256": "5d6aa78191ff50dd48d0e9f4aeb1fb81608eb65be0849e94fc4fbbaa41587f8c"
+  },
+  {
+    "path": "0332-2749/beacon_0332-2749_master_eazy.zout",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0332-2749/eazy/beacon_0332-2749_master_eazy.zout",
+    "archived_bytes": 4363817,
+    "sha256": "1b19a6156aa7cd6ba7431dd7ae5506105da649f83ce6a777edbb2cccf29dd9d2"
+  }
+]

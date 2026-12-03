@@ -15,7 +15,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 1010+2701 | 1,368 | Pilot; 17818 parked |
 | 0860+3857 | 975 | [Bounded L2 complementary pass](fields/0860+3857/second-pass/README.md); no advance |
 | 0959+0200 | 935 | Pilot; overlaps heavily searched COSMOS, low novelty priority |
-| 0055−3749 | 1,094 | Pilot; 33254 in reserve |
+| 0055−3749 | 1,094 | [Bounded L2 complementary pass](fields/0055-3749/second-pass/README.md); 33254 still in reserve |
 | 0240−0253 | 1,254 | Pilot; 17606/18230 red-source watchlist only |
 | 0447−2637 | 991 | Pilot; 4844 and 5285 in reserve |
 | 0217−0504 | 553 | Pilot; source-first stamp inspection completed |
@@ -38,6 +38,8 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 2304−6250 | 2,853 | [Wider preliminary visual pilot](fields/2304-6250/visual/README.md); no advance |
 | 2346+1256 | 862 | [Wider preliminary visual pilot](fields/2346+1256/visual/README.md); no advance |
 | 1114+3235 | 860 | [Wider preliminary visual pilot](fields/1114+3235/visual/README.md); no advance |
+| 1420+5253 | 810 | [Preliminary native visual pilot](fields/1420+5253/visual/README.md); no advance |
+| 0332−2749 | 357 | [Preliminary native strip pilot](fields/0332-2749/visual/README.md); no advance |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -47,6 +49,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 1010+2701/17818 | 152.46267700, +27.05597115 | Parked after thin-disk follow-up (see below). Edge-on galaxy; separate elongated feature 22930 at similar radius to 22887. Photo-z foreground 0.773 (68% 0.740–0.863); 22930 1.693 (1.489–1.813); 22887 1.438 (1.146–2.138). Projection of an unrelated disk is a credible null. LensCat nearest entry 822.83 arcsec at candidate center; fresh catalog search needed. Native three-band cutouts, field PSFs and geometry preserved. First C-withheld PSF-convolved fit completed: SIS residual objective 452,722 vs curved morphology 490,749; strongest SIS reached iteration/mass-center bounds and did not predict the selected counterimage. This is a triage indication, not a lens preference; dominant thin-disk residuals and an alternate off-axis background disk must be tested. |
 | 1420+5252/11807 | 215.13278198, +52.87615967 | Reserve; two roughly opposite spectrally unconfirmed objects near similar photo-z, but foreground redshift very broad and chance alignments likely. |
 | 0860+3857/1657 | 134.97315979, +38.92213058 | Deprioritize: prominent elongated feature has lower photometric best fit than proposed foreground. |
+| 0055−3749/33254 | 13.8898372650, −37.8257369995 | Two compact sources, PSF-template ratio nearly constant, but no resolved repeat or independently ordered redshifts. Optical flux ratio sensitive to host/seeing. [Unconfirmed reserve](fields/0055-3749/second-pass/README.md), not a measurement of magnification or a novelty claim. |
 | PEARLS J172238.9+655143 | Published control | Author-supplied PSF/RMS, active calibration. Recovered a conditional 0.876-arcsec radius versus published 0.92 arcsec, with major residuals/optimizer caveats. Does not establish completeness or specificity. |
 | CEERS J141855.6+524527 | Published ambiguous control | Data staged; test whether the method correctly leaves it ambiguous. |
 
@@ -198,3 +201,10 @@ Next: a fresh BEACON native sample (2304−6250 or 0338−0454), independent ear
 - [1420+5252](fields/1420+5252/second-pass/README.md): 104 additional centers, five separate EAZY-targeted and four previously published sources independently checked. No measured overlap with the adjacent +5253 in tested two-band samples; no lens advanced.
 - [JADES GOODS-S](docs/goods-s-spectroscopic-pilot/README.md): 27 distinct projected pairs in 162 native science+weight views. Similar spectroscopy alone did not overcome mismatched broadband morphology/ratios and missing or unsupported counterimages.
 - [Coverage and next fields](docs/beacon-coverage-1430.md): 29/36 published L1 (29/44 archive), four bounded L2, 32,383 raw ranks, no confirmed lens. Real archive listings check all seven remaining published rows. Website layout, Sidequest, lens scoring and workflows untouched in this primary research commit.
+
+## 3:30 p.m. PST hourly checkpoint · 2026-12-03
+**31/36 published BEACON L1 fields (31/44 archive), five bounded L2 passes, 33,550 raw legacy ranks. No confirmed new lens.** [Measured coverage and next work](docs/beacon-coverage-1530.md).
+- **1420+5253:** 147 distinct reviewed IDs over 0.85680 arcmin² sampled with zero measured overlap against +5252 in the accepted stamps; 96 focused native views. The best 11597 held-out F356W lens loss 373.7 loses to the ordinary-neighbor 80.8. Original WIDE line data confirm center z≈2.148, behind both companion photo-z point estimates. [Evidence](fields/1420+5253/visual/README.md).
+- **0332−2749:** 117 distinct reviews, 70 native views; 0.612382 arcmin² after measured earlier and adjacent exclusions. 18982 looks connected/disk-like, and 16437 and 5997 fail extra-image or brightness checks. [Evidence](fields/0332-2749/visual/README.md).
+- **0055−3749 L2:** 84 new visual centers out of 4,914 scored, 0.28814 arcmin² outside matched previous windows. Prior 33254 passes conditional positions and one-band brightness but both image profiles can be unresolved. Existing coarse optical data are inconclusive; no extension of the evidence gate. [Evidence](fields/0055-3749/second-pass/README.md).
+- **PRIMER-UDS:** 17 published anchors, 37 independently cataloged lower-redshift groups within 10″; only UDS-70629 has a spectroscopic foreground within 2″. Native four-band SCI/WHT checks disfavor a bright comparable-color counterimage in the tested grid. The other two spectroscopic geometries within 3″ are inconclusive. [Evidence](docs/primer-uds-spectroscopic-pilot/README.md).

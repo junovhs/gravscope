@@ -1,0 +1,357 @@
+{
+  "jades_dr4_file_sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+  "jades_dr4_rows": 5190,
+  "lenscat_rows": 32838,
+  "lenscat_sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+  "jades_url": "https://jades.herts.ac.uk/DR4/",
+  "lenscat_url": "https://github.com/ajshajib/lenscat/",
+  "match": {
+    "5752": {
+      "jades_dr4_nearest_sep_arcsec": 11.291981261019389,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 389.21965931088147,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "5827": {
+      "jades_dr4_nearest_sep_arcsec": 9.849343043228775,
+      "jades_dr4_all_within_10_arcsec": [
+        {
+          "catalog_id": "goods-s-mediumjwst_91285",
+          "nirspec": 91285,
+          "pid": 1286,
+          "flag": "{4, 6, 7, 8}",
+          "zspec": 5.73108519448922,
+          "sep_arcsec": 9.849343043228775,
+          "ra": 53.0623116,
+          "dec": -27.8268943
+        }
+      ],
+      "lenscat_nearest": {
+        "sep_arcsec": 388.89207025416437,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "5997": {
+      "jades_dr4_nearest_sep_arcsec": 10.897461629562283,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 389.3067709877484,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "8178": {
+      "jades_dr4_nearest_sep_arcsec": 29.461344224329093,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 355.38536995092284,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "8247": {
+      "jades_dr4_nearest_sep_arcsec": 29.826436989506302,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 352.6645596709631,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "9479": {
+      "jades_dr4_nearest_sep_arcsec": 29.80325405859192,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 354.2904041062014,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "10090": {
+      "jades_dr4_nearest_sep_arcsec": 37.91237290354538,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 356.7778464185142,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "10434": {
+      "jades_dr4_nearest_sep_arcsec": 37.55042601615863,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 359.4710629957934,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "11877": {
+      "jades_dr4_nearest_sep_arcsec": 38.19216253090055,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 357.6161437128983,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "12550": {
+      "jades_dr4_nearest_sep_arcsec": 45.00878413613268,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 424.0244061264033,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "13146": {
+      "jades_dr4_nearest_sep_arcsec": 46.21856115353054,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 422.9887725553344,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "13941": {
+      "jades_dr4_nearest_sep_arcsec": 45.41484103564617,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 423.5689684950123,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "15513": {
+      "jades_dr4_nearest_sep_arcsec": 101.98854657510574,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 483.6778388625558,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "15700": {
+      "jades_dr4_nearest_sep_arcsec": 105.20666314545345,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 486.5822095915354,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "16437": {
+      "jades_dr4_nearest_sep_arcsec": 103.40351034159728,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 485.0429397559894,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "16891": {
+      "jades_dr4_nearest_sep_arcsec": 92.85146143545732,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 479.96917772073874,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "17624": {
+      "jades_dr4_nearest_sep_arcsec": 89.88828771096652,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 477.2179288561182,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "17776": {
+      "jades_dr4_nearest_sep_arcsec": 91.40362400268364,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 478.6356112262934,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "17941": {
+      "jades_dr4_nearest_sep_arcsec": 70.80916951953199,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 356.5188268403029,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "18396": {
+      "jades_dr4_nearest_sep_arcsec": 71.5170444305626,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 357.974570219361,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "18982": {
+      "jades_dr4_nearest_sep_arcsec": 71.20343060465216,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 357.2367100077527,
+        "name": "WFC3J033245.17-274940.46 | 3",
+        "RA [deg]": "53.18821",
+        "DEC [deg]": "-27.82791",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "20769": {
+      "jades_dr4_nearest_sep_arcsec": 122.32701242215464,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 507.2045444512079,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "21490": {
+      "jades_dr4_nearest_sep_arcsec": 119.88301986275704,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 504.90690399888354,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    "21657": {
+      "jades_dr4_nearest_sep_arcsec": 120.46657440543915,
+      "jades_dr4_all_within_10_arcsec": [],
+      "lenscat_nearest": {
+        "sep_arcsec": 505.3906543374655,
+        "name": "WFC3J033227.44-275520.42 | 2",
+        "RA [deg]": "53.11433",
+        "DEC [deg]": "-27.92234",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    }
+  }
+}

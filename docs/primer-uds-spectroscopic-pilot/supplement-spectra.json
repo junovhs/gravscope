@@ -1,0 +1,37 @@
+[
+  {
+    "file": "valentino-obs19-v4_g235m-f170lp_3567_159340.spec.fits",
+    "fixed_redshift": 2.256302,
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/valentino-obs19-v4/valentino-obs19-v4_g235m-f170lp_3567_159340.spec.fits",
+    "sha256": "cd08bb9c9998b078643d3fb96d2fe308cff1d77bf6dcf29b84f45be6c06587f5",
+    "line_checks": {
+      "OIII_5008": {
+        "center_um": 1.6308341928480001,
+        "samples": 12,
+        "formal_template_snr": 50.976804701309916
+      },
+      "Ha": {
+        "center_um": 2.1376352672219996,
+        "samples": 12,
+        "formal_template_snr": 91.07791471535411
+      },
+      "SIII_9533": {
+        "center_um": 3.1043010789419996,
+        "samples": 12,
+        "formal_template_snr": 22.546008975202273
+      }
+    }
+  },
+  {
+    "file": "rubies-uds33-v4_g395m-f290lp_4233_833482.spec.fits",
+    "fixed_redshift": 9.299092,
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/rubies-uds33-v4/rubies-uds33-v4_g395m-f290lp_4233_833482.spec.fits",
+    "error": "[Errno 2] No such file or directory: 'in/rubies-uds33-v4_g395m-f290lp_4233_833482.spec.fits'"
+  },
+  {
+    "file": "rubies-uds33-v4_prism-clear_4233_833482.spec.fits",
+    "fixed_redshift": 9.303556,
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/rubies-uds33-v4/rubies-uds33-v4_prism-clear_4233_833482.spec.fits",
+    "error": "[Errno 2] No such file or directory: 'in/rubies-uds33-v4_prism-clear_4233_833482.spec.fits'"
+  }
+]

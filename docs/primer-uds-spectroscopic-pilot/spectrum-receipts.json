@@ -1,0 +1,61 @@
+[
+  {
+    "anchor": "UDS-70629",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-uds76-v4/capers-uds76-v4_prism-clear_6368_39987.spec.fits",
+    "file": "capers-uds76-v4_prism-clear_6368_39987.spec.fits",
+    "sha256": "6ce5bacffb59b32631908f052e30db31c38fa345d10f9777014a5ff200a8b8cd",
+    "size": 673920,
+    "srcid": "39987",
+    "z": "0.93765"
+  },
+  {
+    "anchor": "UDS-70629",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-uds31-v4/capers-uds31-v4_prism-clear_6368_70629.spec.fits",
+    "file": "capers-uds31-v4_prism-clear_6368_70629.spec.fits",
+    "sha256": "1588475f2e1012cc79594ce410ca400b0a36ac87461d9c5fc0a9eafbb5016df3",
+    "size": 694080,
+    "srcid": "70629",
+    "z": "9.96905"
+  },
+  {
+    "anchor": "UDS-70629",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-uds76-v4/capers-uds76-v4_prism-clear_6368_70629.spec.fits",
+    "file": "capers-uds76-v4_prism-clear_6368_70629.spec.fits",
+    "sha256": "0f0e1c27467ff63b29e272dbf507dad7e01c436f0edc7a1e818ec5627d98aa40",
+    "size": 688320,
+    "srcid": "70629",
+    "z": "9.96011"
+  },
+  {
+    "anchor": "UDS-136645",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-udsp2-v4/capers-udsp2-v4_prism-clear_6368_136645.spec.fits",
+    "file": "capers-udsp2-v4_prism-clear_6368_136645.spec.fits",
+    "sha256": "f4db53e6a073cbab815a2958d577156677a0198e3e8ea5dd20d3294d534d6508",
+    "size": 691200,
+    "srcid": "136645",
+    "z": "10.557817"
+  },
+  {
+    "anchor": "UDS-89601",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-uds35-v4/capers-uds35-v4_prism-clear_6368_89251.spec.fits",
+    "file": "capers-uds35-v4_prism-clear_6368_89251.spec.fits",
+    "sha256": "72330a345ad4700785dac54df3333e8c3d52da8a17d15f1985d66b0ad0b19451",
+    "size": 673920,
+    "srcid": "89251",
+    "z": "2.47564"
+  },
+  {
+    "anchor": "UDS-89601",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-udsp5-v4/capers-udsp5-v4_prism-clear_6368_89601.spec.fits",
+    "file": "capers-udsp5-v4_prism-clear_6368_89601.spec.fits",
+    "sha256": "51bb4664599f1668e3338d87131b4c7b7a0591448dab2c3b23c4bd3006bd63e4",
+    "size": 673920,
+    "srcid": "89601",
+    "z": "8.823355"
+  },
+  {
+    "anchor": "UDS-89601",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-uds35-v4/capers-uds35-v4_prism-clear_6368_89601.spec.fits",
+    "error": "curl: (28) Connection timed out after 10005 milliseconds\n"
+  }
+]

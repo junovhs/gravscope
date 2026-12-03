@@ -1,0 +1,160 @@
+{
+  "query": {
+    "service": "Mast.Caom.Filtered",
+    "params": {
+      "columns": "obsid,obs_id,s_ra,s_dec,proposal_id",
+      "filters": [
+        {
+          "paramName": "obs_id",
+          "values": [
+            "hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h",
+            "hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h",
+            "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism"
+          ]
+        }
+      ]
+    },
+    "format": "json",
+    "pagesize": 50,
+    "page": 1
+  },
+  "reply": {
+    "status": "COMPLETE",
+    "msg": "",
+    "data": [
+      {
+        "obsid": 229865024,
+        "proposal_id": "1213",
+        "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism",
+        "s_ra": 214.943171,
+        "s_dec": 52.923881
+      },
+      {
+        "obsid": 229863600,
+        "proposal_id": "1213",
+        "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h",
+        "s_ra": 214.943171,
+        "s_dec": 52.923881
+      },
+      {
+        "obsid": 229864313,
+        "proposal_id": "1213",
+        "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h",
+        "s_ra": 214.943171,
+        "s_dec": 52.923881
+      }
+    ],
+    "fields": [
+      {
+        "name": "obsid",
+        "type": "string"
+      },
+      {
+        "name": "proposal_id",
+        "type": "string"
+      },
+      {
+        "name": "obs_id",
+        "type": "string"
+      },
+      {
+        "name": "s_ra",
+        "type": "float"
+      },
+      {
+        "name": "s_dec",
+        "type": "float"
+      }
+    ],
+    "paging": {
+      "page": 1,
+      "pageSize": 50,
+      "pagesFiltered": 1,
+      "rows": 3,
+      "rowsFiltered": 3,
+      "rowsTotal": 3
+    }
+  },
+  "products": [
+    {
+      "observation": {
+        "obsid": 229865024,
+        "proposal_id": "1213",
+        "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism",
+        "s_ra": 214.943171,
+        "s_dec": 52.923881
+      },
+      "files": [
+        {
+          "productFilename": "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism_v1.0_2nod-spec1d.fits",
+          "dataURI": "mast:HLSP/wide/nod2/1D/prism_clear/hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism_v1.0_2nod-spec1d.fits",
+          "size": 48960
+        },
+        {
+          "productFilename": "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism_v1.0_3nod-spec1d.fits",
+          "dataURI": "mast:HLSP/wide/nod3/1D/prism_clear/hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism_v1.0_3nod-spec1d.fits",
+          "size": 48960
+        }
+      ],
+      "query": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "229865024"
+        },
+        "format": "json",
+        "pagesize": 100,
+        "page": 1
+      }
+    },
+    {
+      "observation": {
+        "obsid": 229863600,
+        "proposal_id": "1213",
+        "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h",
+        "s_ra": 214.943171,
+        "s_dec": 52.923881
+      },
+      "files": [
+        {
+          "productFilename": "hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h_v1.0_2nod-spec1d.fits",
+          "dataURI": "mast:HLSP/wide/nod2/1D/g235h_f170lp/hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h_v1.0_2nod-spec1d.fits",
+          "size": 198720
+        }
+      ],
+      "query": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "229863600"
+        },
+        "format": "json",
+        "pagesize": 100,
+        "page": 1
+      }
+    },
+    {
+      "observation": {
+        "obsid": 229864313,
+        "proposal_id": "1213",
+        "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h",
+        "s_ra": 214.943171,
+        "s_dec": 52.923881
+      },
+      "files": [
+        {
+          "productFilename": "hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h_v1.0_2nod-spec1d.fits",
+          "dataURI": "mast:HLSP/wide/nod2/1D/g395h_f290lp/hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h_v1.0_2nod-spec1d.fits",
+          "size": 192960
+        }
+      ],
+      "query": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "229864313"
+        },
+        "format": "json",
+        "pagesize": 100,
+        "page": 1
+      }
+    }
+  ]
+}

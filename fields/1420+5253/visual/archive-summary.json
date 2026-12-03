@@ -1,0 +1,858 @@
+{
+  "cutout_dja_live_query": [
+    {
+      "id": 4987,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.91033701%2C52.90069410&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 5275,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.91136173%2C52.90131801&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 4982,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.91079357%2C52.90096898&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 11389,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.94356975%2C52.92378463&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 11787,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.94289918%2C52.92400356&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 11597,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.94315916%2C52.92390012&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 1598,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.88970984%2C52.86273342&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 1546,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.89003627%2C52.86193097&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 1455,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.88972592%2C52.86222010&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 10128,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.95758008%2C52.90703763&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 10333,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.95806286%2C52.90767779&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "id": 9700,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=214.95778414%2C52.90730451&size=6&output=csv",
+      "error": "TimeoutError('The read operation timed out')"
+    }
+  ],
+  "mast": [
+    {
+      "id": 4987,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.910337007, 52.900694104, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 169,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 25.600695353195164,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s01071_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.600695353195164,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00596_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.600695353195164,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00920_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.600695353195164,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00733_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        }
+      ]
+    },
+    {
+      "id": 5275,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.911361729, 52.901318009, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 148,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 25.081186686050813,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s01071_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.081186686050813,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00596_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.081186686050813,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00920_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.081186686050813,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00733_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        }
+      ]
+    },
+    {
+      "id": 4982,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.91079357, 52.900968978, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 148,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 25.315426150393233,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s01071_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.315426150393233,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00596_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.315426150393233,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00920_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        },
+        {
+          "separation_arcsec": 25.315426150393233,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "3426",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw03426-o001_s00733_nirspec_f170lp-g235h",
+          "s_ra": 214.92036,
+          "s_dec": 52.89695
+        }
+      ]
+    },
+    {
+      "id": 11389,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.943569752, 52.923784628, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 190,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 0.9323855965159934,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 0.9323855965159934,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 0.9323855965159934,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 6.0120733453668365,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003485_f170lp-g235h",
+          "s_ra": 214.941367,
+          "s_dec": 52.922772
+        }
+      ]
+    },
+    {
+      "id": 11787,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.942899181, 52.924003565, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 189,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 0.7366939977618653,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 0.7366939977618653,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 0.7366939977618653,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 5.5421246298605045,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003485_f170lp-g235h",
+          "s_ra": 214.941367,
+          "s_dec": 52.922772
+        }
+      ]
+    },
+    {
+      "id": 11597,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.94315916, 52.923900115, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 189,
+      "results_within_0p5": 3,
+      "nearest": [
+        {
+          "separation_arcsec": 0.07345542895207065,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f170lp-g235h",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 0.07345542895207065,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_f290lp-g395h",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 0.07345542895207065,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003492_clear-prism",
+          "s_ra": 214.943171,
+          "s_dec": 52.923881
+        },
+        {
+          "separation_arcsec": 5.62339501916864,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HLSP",
+          "proposal_id": "1213",
+          "instrument_name": "NIRSpec",
+          "obs_id": "hlsp_wide_jwst_nirspec_aegis-2019003485_f170lp-g235h",
+          "s_ra": 214.941367,
+          "s_dec": 52.922772
+        }
+      ]
+    },
+    {
+      "id": 1598,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.88970984, 52.862733416, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 117,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 5.316671053354685,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj39040",
+          "s_ra": 214.8900752415,
+          "s_dec": 52.86127313196
+        },
+        {
+          "separation_arcsec": 5.316686133692809,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj69040",
+          "s_ra": 214.8900752874,
+          "s_dec": 52.86127313191
+        },
+        {
+          "separation_arcsec": 13.00417019275875,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "4106",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw04106-o008_s000051460_nirspec_clear-prism",
+          "s_ra": 214.8863704166667,
+          "s_dec": 52.85973611111111
+        },
+        {
+          "separation_arcsec": 13.00417019275875,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "4106",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw04106-o008_s000051460_nirspec_f290lp-g395m",
+          "s_ra": 214.8863704166667,
+          "s_dec": 52.85973611111111
+        }
+      ]
+    },
+    {
+      "id": 1546,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.890036271, 52.861930969, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 121,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 2.369727546806863,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj39040",
+          "s_ra": 214.8900752415,
+          "s_dec": 52.86127313196
+        },
+        {
+          "separation_arcsec": 2.369731294526039,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj69040",
+          "s_ra": 214.8900752874,
+          "s_dec": 52.86127313191
+        },
+        {
+          "separation_arcsec": 11.221218437217546,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "4106",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw04106-o008_s000051460_nirspec_clear-prism",
+          "s_ra": 214.8863704166667,
+          "s_dec": 52.85973611111111
+        },
+        {
+          "separation_arcsec": 11.221218437217546,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "4106",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw04106-o008_s000051460_nirspec_f290lp-g395m",
+          "s_ra": 214.8863704166667,
+          "s_dec": 52.85973611111111
+        }
+      ]
+    },
+    {
+      "id": 1455,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.889725921, 52.862220098, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 120,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 3.492597566403329,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj39040",
+          "s_ra": 214.8900752415,
+          "s_dec": 52.86127313196
+        },
+        {
+          "separation_arcsec": 3.492619429672332,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj69040",
+          "s_ra": 214.8900752874,
+          "s_dec": 52.86127313191
+        },
+        {
+          "separation_arcsec": 11.539212058210788,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "4106",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw04106-o008_s000051460_nirspec_clear-prism",
+          "s_ra": 214.8863704166667,
+          "s_dec": 52.85973611111111
+        },
+        {
+          "separation_arcsec": 11.539212058210788,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "4106",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw04106-o008_s000051460_nirspec_f290lp-g395m",
+          "s_ra": 214.8863704166667,
+          "s_dec": 52.85973611111111
+        }
+      ]
+    },
+    {
+      "id": 10128,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.957580076, 52.907037633, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 80,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 12.17127219216142,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj48040",
+          "s_ra": 214.9631079731,
+          "s_dec": 52.90759928708
+        },
+        {
+          "separation_arcsec": 36.8800149671217,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "2279",
+          "instrument_name": "NIRCAM/GRISM",
+          "obs_id": "jw02279-o001_t001_nircam_f444w-grismr",
+          "s_ra": 214.9692804166667,
+          "s_dec": 52.89961111111111
+        },
+        {
+          "separation_arcsec": 56.11862671693669,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "7957",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw07957-o001_s000517137_nirspec_f290lp-g395m",
+          "s_ra": 214.94673083333333,
+          "s_dec": 52.89288888888889
+        },
+        {
+          "separation_arcsec": 56.11862671693669,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "7957",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw07957-o001_s000517137_nirspec_f170lp-g235m",
+          "s_ra": 214.94673083333333,
+          "s_dec": 52.89288888888889
+        }
+      ]
+    },
+    {
+      "id": 10333,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.958062864, 52.907677791, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 87,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 10.957404330539097,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj48040",
+          "s_ra": 214.9631079731,
+          "s_dec": 52.90759928708
+        },
+        {
+          "separation_arcsec": 37.901154498870156,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "2279",
+          "instrument_name": "NIRCAM/GRISM",
+          "obs_id": "jw02279-o001_t001_nircam_f444w-grismr",
+          "s_ra": 214.9692804166667,
+          "s_dec": 52.89961111111111
+        },
+        {
+          "separation_arcsec": 58.650188077642795,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "7957",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw07957-o001_s000517137_nirspec_f290lp-g395m",
+          "s_ra": 214.94673083333333,
+          "s_dec": 52.89288888888889
+        },
+        {
+          "separation_arcsec": 58.650188077642795,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "7957",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw07957-o001_s000517137_nirspec_f170lp-g235m",
+          "s_ra": 214.94673083333333,
+          "s_dec": 52.89288888888889
+        }
+      ]
+    },
+    {
+      "id": 9700,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "214.957784144, 52.907304513, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "results_within_request": 87,
+      "results_within_0p5": 0,
+      "nearest": [
+        {
+          "separation_arcsec": 11.607615016833654,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "HST",
+          "proposal_id": "12177",
+          "instrument_name": "WFC3/IR",
+          "obs_id": "ibhj48040",
+          "s_ra": 214.9631079731,
+          "s_dec": 52.90759928708
+        },
+        {
+          "separation_arcsec": 37.28416624554696,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "2279",
+          "instrument_name": "NIRCAM/GRISM",
+          "obs_id": "jw02279-o001_t001_nircam_f444w-grismr",
+          "s_ra": 214.9692804166667,
+          "s_dec": 52.89961111111111
+        },
+        {
+          "separation_arcsec": 57.176575230694326,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "7957",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw07957-o001_s000517137_nirspec_f290lp-g395m",
+          "s_ra": 214.94673083333333,
+          "s_dec": 52.89288888888889
+        },
+        {
+          "separation_arcsec": 57.176575230694326,
+          "dataproduct_type": "spectrum",
+          "obs_collection": "JWST",
+          "proposal_id": "7957",
+          "instrument_name": "NIRSPEC/MSA",
+          "obs_id": "jw07957-o001_s000517137_nirspec_f170lp-g235m",
+          "s_ra": 214.94673083333333,
+          "s_dec": 52.89288888888889
+        }
+      ]
+    }
+  ]
+}

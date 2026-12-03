@@ -1,0 +1,425 @@
+{
+  "F150W_full": {
+    "A_flux": 37.95785848489891,
+    "A_fit": [
+      0.1214283845189436,
+      0.24713520358151353,
+      1.3103637207101784,
+      -0.867500546633587,
+      3.294577630343359
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 597.3023359933709,
+        "unweighted_inner_rms": 0.02728789188431012,
+        "observed_inner_flux": 2.2196128166788016,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 500.115262330618,
+        "unweighted_inner_rms": 0.02386955096621802,
+        "observed_inner_flux": 2.8247620595659537,
+        "predicted_inner_flux": 4.0810047630351916
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 427.483272919058,
+        "unweighted_inner_rms": 0.02266996388440662,
+        "observed_inner_flux": 2.509556237561239,
+        "predicted_inner_flux": 2.1150786717009527
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 232.98610765524708,
+        "unweighted_inner_rms": 0.01697109011459089,
+        "observed_inner_flux": 2.446749508855397,
+        "predicted_inner_flux": 1.4503687026985466
+      }
+    ]
+  },
+  "F150W_split0": {
+    "A_flux": 36.77425215226884,
+    "A_fit": [
+      0.09184669307616564,
+      0.22167375370930012,
+      1.2428316138547906,
+      -0.8675005677046927,
+      3.1255798230739265
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 597.3023359933709,
+        "unweighted_inner_rms": 0.02728789188431012,
+        "observed_inner_flux": 2.2196128166788016,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 508.71916562180456,
+        "unweighted_inner_rms": 0.024071627030002228,
+        "observed_inner_flux": 2.8224527717998225,
+        "predicted_inner_flux": 3.8422664192237823
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 400.6737302410366,
+        "unweighted_inner_rms": 0.02200470466248584,
+        "observed_inner_flux": 2.5111628372922845,
+        "predicted_inner_flux": 1.9863730833489548
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 257.11226416765027,
+        "unweighted_inner_rms": 0.017843914121528165,
+        "observed_inner_flux": 2.450154453614055,
+        "predicted_inner_flux": 1.3571509856863648
+      }
+    ]
+  },
+  "F150W_split1": {
+    "A_flux": 39.180699717977596,
+    "A_fit": [
+      0.11410329568781911,
+      0.21523456041696554,
+      1.3749172095040443,
+      -0.8675005677046825,
+      3.4995569341743797
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 597.3023359933709,
+        "unweighted_inner_rms": 0.02728789188431012,
+        "observed_inner_flux": 2.2196128166788016,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 543.4448032530778,
+        "unweighted_inner_rms": 0.02488429135709253,
+        "observed_inner_flux": 2.8251931912918153,
+        "predicted_inner_flux": 4.264605105634864
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 467.6290304828111,
+        "unweighted_inner_rms": 0.023665634181052556,
+        "observed_inner_flux": 2.5014357577976285,
+        "predicted_inner_flux": 2.2339382719654783
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 216.6474482333728,
+        "unweighted_inner_rms": 0.016312261826930675,
+        "observed_inner_flux": 2.4418820051882384,
+        "predicted_inner_flux": 1.5386389790688582
+      }
+    ]
+  },
+  "F277W_full": {
+    "A_flux": 26.712989154000255,
+    "A_fit": [
+      0.020402148467822245,
+      0.33306698852171535,
+      1.3239211401962698,
+      0.2854249607648913,
+      3.0862087209914586
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 1847.5535924149337,
+        "unweighted_inner_rms": 0.01763297172649881,
+        "observed_inner_flux": 1.4454514172569561,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 2707.989866912776,
+        "unweighted_inner_rms": 0.020724675392439704,
+        "observed_inner_flux": 1.7032062074310104,
+        "predicted_inner_flux": 3.4741195423201776
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 1225.278171185225,
+        "unweighted_inner_rms": 0.013647721137447487,
+        "observed_inner_flux": 1.5680830748658348,
+        "predicted_inner_flux": 1.7479109505880657
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 517.8518243827551,
+        "unweighted_inner_rms": 0.009020860732083464,
+        "observed_inner_flux": 1.544343170601797,
+        "predicted_inner_flux": 1.227877619434719
+      }
+    ]
+  },
+  "F277W_split0": {
+    "A_flux": 26.435273920087294,
+    "A_fit": [
+      0.03840357362503701,
+      0.3137290800151761,
+      1.3449803576096226,
+      0.44883370113563253,
+      3.0482332467010207
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 1847.5535924149337,
+        "unweighted_inner_rms": 0.01763297172649881,
+        "observed_inner_flux": 1.4454514172569561,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 2970.3293806612987,
+        "unweighted_inner_rms": 0.021766978283557996,
+        "observed_inner_flux": 1.6814322872439345,
+        "predicted_inner_flux": 3.4854001684133222
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 1088.3039422628688,
+        "unweighted_inner_rms": 0.012860716113468024,
+        "observed_inner_flux": 1.5591398044901235,
+        "predicted_inner_flux": 1.7537078171344727
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 530.7711201178547,
+        "unweighted_inner_rms": 0.009109635973936093,
+        "observed_inner_flux": 1.53740279010297,
+        "predicted_inner_flux": 1.2313681064657682
+      }
+    ]
+  },
+  "F277W_split1": {
+    "A_flux": 27.77303481542581,
+    "A_fit": [
+      0.15992134266906954,
+      0.42658720798458977,
+      1.252903802817199,
+      -0.20942071872870857,
+      3.1395056244758046
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 1847.5535924149337,
+        "unweighted_inner_rms": 0.01763297172649881,
+        "observed_inner_flux": 1.4454514172569561,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 2557.6659670649606,
+        "unweighted_inner_rms": 0.01994986554220628,
+        "observed_inner_flux": 1.7705234174417608,
+        "predicted_inner_flux": 3.4391492724875983
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 1447.0153082518486,
+        "unweighted_inner_rms": 0.014860531851363474,
+        "observed_inner_flux": 1.6036804894466037,
+        "predicted_inner_flux": 1.7289323567689199
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 452.68630237260027,
+        "unweighted_inner_rms": 0.008480835141753169,
+        "observed_inner_flux": 1.5704273077530644,
+        "predicted_inner_flux": 1.213809743791206
+      }
+    ]
+  },
+  "F356W_full": {
+    "A_flux": 28.860819025061264,
+    "A_fit": [
+      0.14828294008606002,
+      0.4086364461438533,
+      1.3303392216854901,
+      0.5289772616394205,
+      2.972674857605445
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 1752.4910014408072,
+        "unweighted_inner_rms": 0.01621259795208148,
+        "observed_inner_flux": 1.4230045523208936,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 3177.150943450879,
+        "unweighted_inner_rms": 0.021611019643283144,
+        "observed_inner_flux": 1.7515592730589995,
+        "predicted_inner_flux": 3.540684096372966
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 801.14529612942,
+        "unweighted_inner_rms": 0.010661365216260488,
+        "observed_inner_flux": 1.5823600523570658,
+        "predicted_inner_flux": 1.7809374595863383
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 373.65635162103547,
+        "unweighted_inner_rms": 0.0073003069617662095,
+        "observed_inner_flux": 1.5471077571716307,
+        "predicted_inner_flux": 1.252584381354218
+      }
+    ]
+  },
+  "F356W_split0": {
+    "A_flux": 28.959978196499872,
+    "A_fit": [
+      0.17451650846070635,
+      0.4271093973030853,
+      1.3411484250751506,
+      0.5813956762907219,
+      2.9758627034182443
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 1752.4910014408072,
+        "unweighted_inner_rms": 0.01621259795208148,
+        "observed_inner_flux": 1.4230045523208936,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 3380.96566153961,
+        "unweighted_inner_rms": 0.022335809380785526,
+        "observed_inner_flux": 1.7481247731393965,
+        "predicted_inner_flux": 3.558663245139762
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 804.2656682531787,
+        "unweighted_inner_rms": 0.010693655841578498,
+        "observed_inner_flux": 1.581674760337308,
+        "predicted_inner_flux": 1.7898646454849425
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 381.4796666174958,
+        "unweighted_inner_rms": 0.00736887644595578,
+        "observed_inner_flux": 1.5460619724737434,
+        "predicted_inner_flux": 1.2586186660184118
+      }
+    ]
+  },
+  "F356W_split1": {
+    "A_flux": 28.77797586114996,
+    "A_fit": [
+      0.15135548301864976,
+      0.3558222467311698,
+      1.3120545081166493,
+      0.44039520675042804,
+      2.9723029775934586
+    ],
+    "A_converged": true,
+    "B_inner_pixels": 111,
+    "B_outer_training_pixels": 612,
+    "test": [
+      {
+        "model": -1,
+        "ratio": 0.0,
+        "weighted_inner_loss": 1752.4910014408072,
+        "unweighted_inner_rms": 0.01621259795208148,
+        "observed_inner_flux": 1.4230045523208936,
+        "predicted_inner_flux": 0.0
+      },
+      {
+        "model": 3,
+        "ratio": 0.17247684672403757,
+        "weighted_inner_loss": 2945.13894180877,
+        "unweighted_inner_rms": 0.020754569455695423,
+        "observed_inner_flux": 1.7552327233387723,
+        "predicted_inner_flux": 3.516255241495437
+      },
+      {
+        "model": 7,
+        "ratio": 0.08712089222599748,
+        "weighted_inner_loss": 795.4867336607315,
+        "unweighted_inner_rms": 0.010620845541549568,
+        "observed_inner_flux": 1.5829097479957432,
+        "predicted_inner_flux": 1.771160312295809
+      },
+      {
+        "model": 10,
+        "ratio": 0.061944224936468846,
+        "weighted_inner_loss": 369.09265715988454,
+        "unweighted_inner_rms": 0.007270116847598308,
+        "observed_inner_flux": 1.5478004653763786,
+        "predicted_inner_flux": 1.2438541549886384
+      }
+    ]
+  }
+}

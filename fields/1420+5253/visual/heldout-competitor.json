@@ -1,0 +1,149 @@
+{
+  "full": {
+    "F277W_empirical_ratio": 0.08861631990574298,
+    "train_B_offsets": [
+      1.1849110602210426,
+      -0.5512753216753293
+    ],
+    "train_B_covariance": [
+      [
+        5.041823761867978,
+        -3.48908565222158
+      ],
+      [
+        -3.48908565222158,
+        2.590946652862029
+      ]
+    ],
+    "tests": {
+      "background": {
+        "weighted_loss": 1752.4910014408072,
+        "inner_pixels": 111,
+        "source_flux_inner": 0.0,
+        "observed_inner_after_outer_bg": 1.4230045523208936
+      },
+      "ordinary_neighbor": {
+        "weighted_loss": 80.80896914305266,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.7775657988401623,
+        "observed_inner_after_outer_bg": 1.6123549357211875
+      },
+      "3": {
+        "weighted_loss": 3177.150943450879,
+        "inner_pixels": 111,
+        "source_flux_inner": 3.540684096372966,
+        "observed_inner_after_outer_bg": 1.7515592730589995
+      },
+      "7": {
+        "weighted_loss": 801.14529612942,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.7809374595863383,
+        "observed_inner_after_outer_bg": 1.5823600523570658
+      },
+      "10": {
+        "weighted_loss": 373.65635162103547,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.252584381354218,
+        "observed_inner_after_outer_bg": 1.5471077571716307
+      }
+    }
+  },
+  "_split0": {
+    "F277W_empirical_ratio": 0.08583822192966087,
+    "train_B_offsets": [
+      1.2065896377721295,
+      -0.5711471078880875
+    ],
+    "train_B_covariance": [
+      [
+        5.485157483864171,
+        -3.451997202932382
+      ],
+      [
+        -3.451997202932382,
+        2.6376935893500137
+      ]
+    ],
+    "tests": {
+      "background": {
+        "weighted_loss": 1752.4910014408072,
+        "inner_pixels": 111,
+        "source_flux_inner": 0.0,
+        "observed_inner_after_outer_bg": 1.4230045523208936
+      },
+      "ordinary_neighbor": {
+        "weighted_loss": 66.42350379590587,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.7252197455657983,
+        "observed_inner_after_outer_bg": 1.606229086469731
+      },
+      "3": {
+        "weighted_loss": 3380.96566153961,
+        "inner_pixels": 111,
+        "source_flux_inner": 3.558663245139762,
+        "observed_inner_after_outer_bg": 1.7481247731393965
+      },
+      "7": {
+        "weighted_loss": 804.2656682531787,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.7898646454849425,
+        "observed_inner_after_outer_bg": 1.581674760337308
+      },
+      "10": {
+        "weighted_loss": 381.4796666174958,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.2586186660184118,
+        "observed_inner_after_outer_bg": 1.5460619724737434
+      }
+    }
+  },
+  "_split1": {
+    "F277W_empirical_ratio": 0.0994415426159968,
+    "train_B_offsets": [
+      1.2676707896474226,
+      -0.4966701767970458
+    ],
+    "train_B_covariance": [
+      [
+        4.5803450905137995,
+        -3.732552467254152
+      ],
+      [
+        -3.732552467254152,
+        3.2180808440174196
+      ]
+    ],
+    "tests": {
+      "background": {
+        "weighted_loss": 1752.4910014408072,
+        "inner_pixels": 111,
+        "source_flux_inner": 0.0,
+        "observed_inner_after_outer_bg": 1.4230045523208936
+      },
+      "ordinary_neighbor": {
+        "weighted_loss": 154.90743298036452,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.9622402400031393,
+        "observed_inner_after_outer_bg": 1.644431538419923
+      },
+      "3": {
+        "weighted_loss": 2945.13894180877,
+        "inner_pixels": 111,
+        "source_flux_inner": 3.516255241495437,
+        "observed_inner_after_outer_bg": 1.7552327233387723
+      },
+      "7": {
+        "weighted_loss": 795.4867336607315,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.771160312295809,
+        "observed_inner_after_outer_bg": 1.5829097479957432
+      },
+      "10": {
+        "weighted_loss": 369.09265715988454,
+        "inner_pixels": 111,
+        "source_flux_inner": 1.2438541549886384,
+        "observed_inner_after_outer_bg": 1.5478004653763786
+      }
+    }
+  }
+}

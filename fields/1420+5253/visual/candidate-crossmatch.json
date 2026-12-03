@@ -1,0 +1,122 @@
+{
+  "AnomalyMatch final table": {
+    "source": "https://doi.org/10.5281/zenodo.19147582",
+    "sha256": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+    "rows": 69,
+    "radius_arcsec": 10,
+    "matches": [
+      {
+        "host": "4982",
+        "ra": 214.91079357,
+        "dec": 52.900968978,
+        "nearest": "J000214.889+00052.884",
+        "nearest_sep_arcsec": 78.7175883789042,
+        "within10": 0
+      },
+      {
+        "host": "11597",
+        "ra": 214.94315916,
+        "dec": 52.923900115,
+        "nearest": "J000214.889+00052.884",
+        "nearest_sep_arcsec": 187.05311575978916,
+        "within10": 0
+      },
+      {
+        "host": "1455",
+        "ra": 214.889725921,
+        "dec": 52.862220098,
+        "nearest": "J000214.889+00052.884",
+        "nearest_sep_arcsec": 76.82049287460734,
+        "within10": 0
+      },
+      {
+        "host": "9700",
+        "ra": 214.957784144,
+        "dec": 52.907304513,
+        "nearest": "J000214.889+00052.884",
+        "nearest_sep_arcsec": 172.35226081977902,
+        "within10": 0
+      }
+    ]
+  },
+  "LensCat": {
+    "source": "https://lenscat.readthedocs.io/",
+    "sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+    "rows": 32838,
+    "radius_arcsec": 10,
+    "matches": [
+      {
+        "host": "4982",
+        "ra": 214.91079357,
+        "dec": 52.900968978,
+        "nearest": "CFHTLS-CL-J141903+525734",
+        "nearest_sep_arcsec": 381.9016927010803,
+        "within10": 0
+      },
+      {
+        "host": "11597",
+        "ra": 214.94315916,
+        "dec": 52.923900115,
+        "nearest": "CFHTLS-CL-J142024+525700",
+        "nearest_sep_arcsec": 356.58109712658097,
+        "within10": 0
+      },
+      {
+        "host": "1455",
+        "ra": 214.889725921,
+        "dec": 52.862220098,
+        "nearest": "CFHTLS-CL-J141903+525734",
+        "nearest_sep_arcsec": 444.1840720351589,
+        "within10": 0
+      },
+      {
+        "host": "9700",
+        "ra": 214.957784144,
+        "dec": 52.907304513,
+        "nearest": "CFHTLS-CL-J142024+525700",
+        "nearest_sep_arcsec": 348.1238674346418,
+        "within10": 0
+      }
+    ]
+  },
+  "Euclid ECLIPSE DR1": {
+    "source": "https://zenodo.org/records/19654904",
+    "sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+    "rows": 26662,
+    "radius_arcsec": 10,
+    "matches": [
+      {
+        "host": "4982",
+        "ra": 214.91079357,
+        "dec": 52.900968978,
+        "nearest": "EUCL-DR1-L017871",
+        "nearest_sep_arcsec": 27557.521306055456,
+        "within10": 0
+      },
+      {
+        "host": "11597",
+        "ra": 214.94315916,
+        "dec": 52.923900115,
+        "nearest": "EUCL-DR1-L017871",
+        "nearest_sep_arcsec": 27642.458711002433,
+        "within10": 0
+      },
+      {
+        "host": "1455",
+        "ra": 214.889725921,
+        "dec": 52.862220098,
+        "nearest": "EUCL-DR1-L017871",
+        "nearest_sep_arcsec": 27416.61877435482,
+        "within10": 0
+      },
+      {
+        "host": "9700",
+        "ra": 214.957784144,
+        "dec": 52.907304513,
+        "nearest": "EUCL-DR1-L017871",
+        "nearest_sep_arcsec": 27583.923385635717,
+        "within10": 0
+      }
+    ]
+  }
+}
