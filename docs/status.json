@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:01:05.226Z",
-  "valid_until": "2026-12-03T17:31:05.226Z",
+  "observed_at": "2026-12-03T17:01:33.976Z",
+  "valid_until": "2026-12-03T17:31:33.976Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "JWST candidate search",
-      "state": "review",
-      "detail": "Screened 108 morphology and 22 pair stamps in 0227−5319. None passed the lens evidence gate."
+      "state": "working",
+      "detail": "Screening a fresh, undersearched BEACON pointing: 0442−4613."
     },
     {
       "title": "Euclid × JWST",
@@ -57,9 +57,9 @@
     {
       "id": "jwst",
       "title": "JWST candidate search",
-      "state": "finished",
-      "assignment": "Screened 108 morphology and 22 pair stamps in 0227−5319. None passed the lens evidence gate.",
-      "changed_at": "2026-12-03T17:01:05.226Z"
+      "state": "running",
+      "assignment": "Screening a fresh, undersearched BEACON pointing: 0442−4613.",
+      "changed_at": "2026-12-03T17:01:33.976Z"
     },
     {
       "id": "euclid",
@@ -100,6 +100,12 @@
       "agent": "JWST candidate search",
       "event": "Finished",
       "detail": "Screened 108 morphology and 22 pair stamps in 0227−5319. None passed the lens evidence gate."
+    },
+    {
+      "at": "2026-12-03T17:01:33.976Z",
+      "agent": "JWST candidate search",
+      "event": "Started",
+      "detail": "Screening a fresh, undersearched BEACON pointing: 0442−4613."
     }
   ]
 }
