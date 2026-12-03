@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T22:34:03.266Z",
+  "observed_at": "2026-12-03T22:35:34.085Z",
   "valid_until": "2026-12-03T23:15:43.334Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 27,
     "published_fields": 36,
@@ -65,7 +65,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 36,
+  "completed_agents": 37,
   "agents": [
     {
       "id": "jwst",
@@ -161,9 +161,9 @@
     {
       "id": "beacon-2346-wave",
       "title": "BEACON 2346+1256 wider sky",
-      "assignment": "Applying the frozen ranking and reviewing actual native Webb fields beyond the earlier target.",
-      "state": "running",
-      "changed_at": "2026-12-03T22:31:53.650Z"
+      "assignment": "122 distinct centers and 72 focused native views reviewed; strongest configurations failed repeated structure or brightness tests.",
+      "state": "finished",
+      "changed_at": "2026-12-03T22:35:34.085Z"
     },
     {
       "id": "beacon-1420-wave",
@@ -181,12 +181,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T18:44:06.508Z",
-      "agent": "0015−3034 fresh field search",
-      "event": "Finished",
-      "detail": "Reviewed 108 morphology stamps, 44 pairs and ten published early-galaxy neighborhoods. No advance; one bounded two-image reserve."
-    },
     {
       "at": "2026-12-03T19:29:48.966Z",
       "agent": "BEACON second pass",
@@ -324,6 +318,12 @@
       "agent": "Southern JADES spectrum-first checks",
       "event": "Started",
       "detail": "Selecting close foreground and secure high-redshift spectroscopic anchors in new sky."
+    },
+    {
+      "at": "2026-12-03T22:35:34.085Z",
+      "agent": "BEACON 2346+1256 wider sky",
+      "event": "Finished",
+      "detail": "122 distinct centers and 72 focused native views reviewed; strongest configurations failed repeated structure or brightness tests."
     }
   ],
   "next_checkpoint_at": "2026-12-03T22:30:00Z",
