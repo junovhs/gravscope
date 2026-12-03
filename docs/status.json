@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T16:52:01.373Z",
-  "valid_until": "2026-12-03T17:50:00Z",
-  "state": "between_runs",
-  "active_agents": 0,
+  "observed_at": "2026-12-03T16:54:16.909Z",
+  "valid_until": "2026-12-03T17:24:16.909Z",
+  "state": "working",
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "JWST candidate search",
-      "state": "reviewed",
-      "detail": "3296 has a verified z≈9.25 spectrum, but no supported counterimage."
+      "state": "working",
+      "detail": "Reviewing 0227−5319 for actual lens candidates after the finished holdout experiment."
     },
     {
       "title": "Euclid × JWST",
@@ -28,8 +28,8 @@
     },
     {
       "title": "Public dashboard",
-      "state": "awaiting activation",
-      "detail": "Published source is on main; GitHub Pages requires a repository admin to activate the main /docs source."
+      "state": "live",
+      "detail": "GitHub Pages is serving the project dashboard; this status is published from main."
     }
   ],
   "results": [
@@ -49,6 +49,25 @@
       "title": "Next scheduled research run",
       "detail": "Hourly runs publish both validation and negative results.",
       "at": "2026-12-03T17:30:00Z"
+    }
+  ],
+  "coordinator_active": true,
+  "completed_agents": 3,
+  "agents": [
+    {
+      "id": "jwst",
+      "title": "JWST candidate search",
+      "state": "running",
+      "assignment": "Visually screen BEACON 0227−5319 after the frozen detector experiment.",
+      "changed_at": "2026-12-03T16:54:16.909Z"
+    }
+  ],
+  "agent_events": [
+    {
+      "at": "2026-12-03T16:54:16.909Z",
+      "agent": "JWST candidate search",
+      "event": "Started",
+      "detail": "Reviewing BEACON 0227−5319 for previously undocumented lenses."
     }
   ]
 }
