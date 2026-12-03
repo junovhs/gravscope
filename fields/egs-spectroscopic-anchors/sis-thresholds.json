@@ -1,0 +1,35 @@
+[
+  {
+    "id": 146,
+    "image_sep_arcsec": 1.042060995,
+    "z_deflector": 5.01332,
+    "redshift_provenance": "DJA CAPERS grade 3",
+    "z_source": 11.471203449478772,
+    "min_Einstein_arcsec": 0.5210304975,
+    "Dls_Ds": 0.19881376008755097,
+    "threshold_SIS_sigma_km_s": 301.44741021650594,
+    "threshold_projected_mass_Msol": 221763762099.88693
+  },
+  {
+    "id": 165,
+    "image_sep_arcsec": 2.269,
+    "z_deflector": 0.638,
+    "redshift_provenance": "BEACON photo-z best only",
+    "z_source": 11.471203449478772,
+    "min_Einstein_arcsec": 1.1345,
+    "Dls_Ds": 0.7591229940977807,
+    "threshold_SIS_sigma_km_s": 227.64042154354826,
+    "threshold_projected_mass_Msol": 303927406947.74835
+  },
+  {
+    "id": 61,
+    "image_sep_arcsec": 2.789,
+    "z_deflector": 0.654,
+    "redshift_provenance": "BEACON photo-z best only",
+    "z_source": 11.471203449478772,
+    "min_Einstein_arcsec": 1.3945,
+    "Dls_Ds": 0.7541672983542361,
+    "threshold_SIS_sigma_km_s": 253.20869512551522,
+    "threshold_projected_mass_Msol": 467159358167.2967
+  }
+]

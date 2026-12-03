@@ -1,0 +1,170 @@
+[
+  {
+    "source": "7298",
+    "adopted_archive_z": 7.175885,
+    "sha256": "676c9dde81a02cda7dc0408ffdde56c7930c3a8d5bb7b337214726c8b80b60d2",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/rubies-egs52-v4/rubies-egs52-v4_g395m-f290lp_4233_1538.spec.fits",
+    "source_slit_centers": [
+      [
+        215.03825970786,
+        52.87709503719
+      ]
+    ],
+    "OII_3727": {
+      "wavelength_um": 3.0475611337500004,
+      "peak": {
+        "mean_uJy": 0.17157680680136725,
+        "diag_stderr_uJy": 0.10670330775965257,
+        "n": 4
+      },
+      "sideband": {
+        "mean_uJy": 0.0852911811528328,
+        "diag_stderr_uJy": 0.07918260553774059,
+        "n": 10
+      },
+      "sideband_sub_flux_uJy": 0.08628562564853445,
+      "diag_snr": 0.64937965291951
+    },
+    "Hbeta": {
+      "wavelength_um": 3.9756875989500005,
+      "peak": {
+        "mean_uJy": 0.084672871739039,
+        "diag_stderr_uJy": 0.12940590386959938,
+        "n": 5
+      },
+      "sideband": {
+        "mean_uJy": 0.1230236101126649,
+        "diag_stderr_uJy": 0.08311553278855736,
+        "n": 9
+      },
+      "sideband_sub_flux_uJy": -0.0383507383736259,
+      "diag_snr": -0.24935650464542408
+    },
+    "OIII_5008": {
+      "wavelength_um": 4.094679429240001,
+      "peak": {
+        "mean_uJy": 1.2131536167944355,
+        "diag_stderr_uJy": 0.1292261292599724,
+        "n": 5
+      },
+      "sideband": {
+        "mean_uJy": 0.1628145585389608,
+        "diag_stderr_uJy": 0.10304802000710256,
+        "n": 9
+      },
+      "sideband_sub_flux_uJy": 1.0503390582554746,
+      "diag_snr": 6.354813136765611
+    }
+  },
+  {
+    "source": "105",
+    "adopted_archive_z": 11.471203449478772,
+    "sha256": "37057f7e4243a86e2276b0f1104df97e58c2c4a896590393c832d733d1a6942d",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/egs-nelsonx-v4/egs-nelsonx-v4_prism-clear_4106_60147.spec.fits",
+    "source_slit_centers": [
+      [
+        214.86169367953372,
+        52.861850185392605
+      ]
+    ],
+    "OII_3727": {
+      "wavelength_um": 4.648641085793212,
+      "peak": {
+        "mean_uJy": 0.03728742928394052,
+        "diag_stderr_uJy": 0.013358941940932165,
+        "n": 8
+      },
+      "sideband": {
+        "mean_uJy": 0.03562432166679787,
+        "diag_stderr_uJy": 0.010414864789227589,
+        "n": 16
+      },
+      "sideband_sub_flux_uJy": 0.0016631076171426534,
+      "diag_snr": 0.09818198646509513
+    },
+    "continuum": {
+      "below": {
+        "mean_uJy": -0.0016974730399271366,
+        "diag_stderr_uJy": 0.0030451311221193185,
+        "n": 8
+      },
+      "above": {
+        "mean_uJy": 0.018769143681826268,
+        "diag_stderr_uJy": 0.0023735328289623534,
+        "n": 17
+      }
+    }
+  },
+  {
+    "source": "146",
+    "adopted_archive_z": 5.01332,
+    "sha256": "a44108de720c083b47f354ccf42bb6807fc62f49e1e88e5618aabc060a793160",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/capers-egs53-v4/capers-egs53-v4_prism-clear_6368_88714.spec.fits",
+    "source_slit_centers": [
+      [
+        214.8618037,
+        52.8621314
+      ]
+    ],
+    "OII_3727": {
+      "wavelength_um": 2.24146503,
+      "peak": {
+        "mean_uJy": 0.031448901978098194,
+        "diag_stderr_uJy": 0.006002481550352983,
+        "n": 4
+      },
+      "sideband": {
+        "mean_uJy": 0.023224666815746822,
+        "diag_stderr_uJy": 0.004664035426905952,
+        "n": 7
+      },
+      "sideband_sub_flux_uJy": 0.008224235162351372,
+      "diag_snr": 1.0819207117826086
+    },
+    "Hbeta": {
+      "wavelength_um": 2.9240971164,
+      "peak": {
+        "mean_uJy": 0.0344499792086969,
+        "diag_stderr_uJy": 0.006862827429702467,
+        "n": 5
+      },
+      "sideband": {
+        "mean_uJy": 0.04396677997468487,
+        "diag_stderr_uJy": 0.005303063948217711,
+        "n": 9
+      },
+      "sideband_sub_flux_uJy": -0.009516800765987973,
+      "diag_snr": -1.0972908321097055
+    },
+    "OIII_5008": {
+      "wavelength_um": 3.0116149756800006,
+      "peak": {
+        "mean_uJy": 0.0596382328877771,
+        "diag_stderr_uJy": 0.008427845302177524,
+        "n": 4
+      },
+      "sideband": {
+        "mean_uJy": 0.03140891083338767,
+        "diag_stderr_uJy": 0.0054864949975339415,
+        "n": 8
+      },
+      "sideband_sub_flux_uJy": 0.02822932205438943,
+      "diag_snr": 2.807113722220224
+    },
+    "Halpha": {
+      "wavelength_um": 3.94751006052,
+      "peak": {
+        "mean_uJy": 0.07074405827145275,
+        "diag_stderr_uJy": 0.013646994572251386,
+        "n": 5
+      },
+      "sideband": {
+        "mean_uJy": 0.02215905025531655,
+        "diag_stderr_uJy": 0.0077905267610761785,
+        "n": 12
+      },
+      "sideband_sub_flux_uJy": 0.0485850080161362,
+      "diag_snr": 3.0918108458652753
+    }
+  }
+]

@@ -22,6 +22,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0217−0509 | 750 | Pilot; source-first stamp inspection completed |
 | 0303+0060 | 905 | Pilot; dropout pair did not advance, used for detector development |
 | 0217−0508 | 729 | Pilot; source-first spectral anchors and pair triage |
+| 0227−5319 | 925 | Frozen holdout, then separate visual pilot; no candidate advanced |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -62,3 +63,8 @@ MAST CAOM query returned COMPLETE, 44 distinct image field rows under BEACON pro
 - **First real-background validation of archived v2:** at the frozen thresholds coherent ellipse+veto localized 38, 71 and 95 of 216 red trials across three peak bins, while legacy had zero incremental red hits. Background alerts 3/72 and 4/72, respectively; legacy performed better on the strongest blue bin. [Report and per-host data](docs/real-foreground-results.md). Positive/ambiguous controls and re-deblending still needed. Do not claim a discovery or replace the ranker.
 - **Euclid DR1 + JWST works on a bounded archive sample.** Verified 24 native MER cutouts and a real complementary NIR-only deep-mode query. [Measured access pilot](docs/euclid-jwst-first-pilot.md) separates discovery footprint from catalog nonmatches and has initial utility records with explicit unknowns.
 - Acknowledged the latest maintainer update: discovery first, freely available tools, and no preference for neural or conventional methods when established methods suit the observation. Prioritize real targeted searches over additional benchmark development. Parallel research checked 3296's independent spectra and tested the actual published PEARLS positive: v2 missed it at the transferred thresholds, so use v2 only as a companion discovery route.
+
+### 9:05 a.m. PST checkpoint: spectroscopic anchors and native-image triage
+- **14/36 published fields visually pilot-screened** (14/44 total archive entries), **13,132 morphology-screenable centers** in those pilot fields. In 0227−5319, separately from the frozen benchmark, inspected 108 morphology and 22 pair cutouts and checked all four published early-galaxy sources. None of 13 geometry hypotheses passed the combined evidence gate. Ordinary 13675 remains in reserve with inconsistent extractions and unverified ordering. [Post-calibration report](fields/0227-5319/post-calibration/README.md).
+- **COSMOS/BEACON 0959+0200**: reviewed six published early-galaxy directions, no new sky area counted. Pair 14138/14363 near 13811 has plausible positions but long-band B/A ≈1.35–1.59 in F444W vs 2.12–2.75 in F356W across empirical PSF variants; no extracted spectrum verified. Keep as a reserve, not a detection. A genuinely withheld companion test is underway. [Image and catalog checks](fields/0959+0200/14138/euclid-second-pass.md).
+- **EGS**: confirmed 7298's public z = 7.175885 spectrum but no evidence that nearby 7386 is its counterimage, and confirmed a z = 5.01332 foreground neighbor next to the published z = 11.4712 source 105. Both remain valuable spectroscopic references rather than lens finds. [EGS evidence](fields/egs-spectroscopic-anchors/README.md).

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:05:48.922Z",
-  "valid_until": "2026-12-03T17:35:48.922Z",
+  "observed_at": "2026-12-03T17:07:14.639Z",
+  "valid_until": "2026-12-03T17:37:14.639Z",
   "state": "working",
   "active_agents": 3,
   "coverage": {
-    "visual_fields": 13,
+    "visual_fields": 14,
     "published_fields": 36,
     "archive_fields": 44
   },
@@ -34,6 +34,18 @@
   ],
   "results": [
     {
+      "title": "Visually screened 0227−5319",
+      "detail": "108 morphology stamps, 22 paired stamps, four published early-galaxy directions; none advanced.",
+      "at": "2026-12-03T17:07:14.639Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0227-5319/post-calibration/README.md"
+    },
+    {
+      "title": "Reviewed COSMOS and EGS high-redshift neighborhoods",
+      "detail": "COSMOS 14138/14363 remains in reserve; EGS provides verified spectra, not a verified lens.",
+      "at": "2026-12-03T17:07:14.639Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
+    },
+    {
       "title": "Three parallel research tracks returned results",
       "detail": "JWST candidates, Euclid overlap and detector controls.",
       "at": "2026-12-03T16:48:00Z",
@@ -44,11 +56,6 @@
       "detail": "13 visual field pilots. First red-arc recovery result on untouched real data, with a negative known-lens control.",
       "at": "2026-12-03T16:48:00Z",
       "href": "https://github.com/junovhs/gravscope/commit/8d8fdaa5d49f74655897e21ef2366e1d061dadad"
-    },
-    {
-      "title": "Next scheduled research run",
-      "detail": "Hourly runs publish both validation and negative results.",
-      "at": "2026-12-03T17:30:00Z"
     }
   ],
   "coordinator_active": true,

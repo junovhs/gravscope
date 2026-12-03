@@ -1,0 +1,260 @@
+{
+  "LensCat": [
+    {
+      "name": "7298",
+      "nearest": "ACSJ142028.48+525541.5 | 28",
+      "nearest_arcsec": 253.55072772151098,
+      "nearest_coordinates": [
+        "215.11867",
+        "52.92819"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "ACSJ142028.48+525541.5 | 28",
+        "RA [deg]": "215.11867",
+        "DEC [deg]": "52.92819",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    {
+      "name": "7386",
+      "nearest": "ACSJ142028.48+525541.5 | 28",
+      "nearest_arcsec": 253.8817652780445,
+      "nearest_coordinates": [
+        "215.11867",
+        "52.92819"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "ACSJ142028.48+525541.5 | 28",
+        "RA [deg]": "215.11867",
+        "DEC [deg]": "52.92819",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    {
+      "name": "midpoint",
+      "nearest": "ACSJ142028.48+525541.5 | 28",
+      "nearest_arcsec": 253.71404440132042,
+      "nearest_coordinates": [
+        "215.11867",
+        "52.92819"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "ACSJ142028.48+525541.5 | 28",
+        "RA [deg]": "215.11867",
+        "DEC [deg]": "52.92819",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M | Pawase et al. (2014) - arXiv:1206.3412"
+      }
+    },
+    {
+      "name": "105",
+      "nearest": "CFHTLS-CL-J141903+525734",
+      "nearest_arcsec": 410.7658217067865,
+      "nearest_coordinates": [
+        "214.76417",
+        "52.95964"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "CFHTLS-CL-J141903+525734",
+        "RA [deg]": "214.76417",
+        "DEC [deg]": "52.95964",
+        "zlens": "0.6",
+        "type": "galaxy",
+        "grading": "confident",
+        "ref": "Olsen et al. (2006) - arXiv:astro-ph/0609815"
+      }
+    }
+  ],
+  "LensCat_sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+  "ECLIPSE": [
+    {
+      "name": "7298",
+      "nearest": "EUCL-DR1-L017871",
+      "nearest_arcsec": 27482.612104090487,
+      "nearest_coordinates": [
+        "214.5507091047",
+        "45.2497100235"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L017871",
+        "euclj_name": "J141812.170+451458.95",
+        "RA_obj": "214.5507091047",
+        "DEC_obj": "45.2497100235",
+        "Expert_Grade": "B",
+        "Expert_Score": "1.993940806232329",
+        "grade_list": "['C', 'B', 'B', 'B', 'B', 'C', 'A', 'B', 'B']",
+        "Search_campaign": "Systematic",
+        "tile": "102141895",
+        "tile_origin": "Systematic",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.9865716695785522",
+        "NN2_score": "0.6483234",
+        "NN3_score": "0.8920832872390747",
+        "NN4_score": "0.5309675931930542",
+        "NN5_score": "",
+        "Ensemble_score": "0.0875244714592256",
+        "SWC_score": "0.9999999989310662",
+        "SWR_score": "0.4452019693021464",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "2145507091452497100",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102141895RA2145507091047DEC0452497100235"
+      }
+    },
+    {
+      "name": "7386",
+      "nearest": "EUCL-DR1-L017871",
+      "nearest_arcsec": 27483.75566823788,
+      "nearest_coordinates": [
+        "214.5507091047",
+        "45.2497100235"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L017871",
+        "euclj_name": "J141812.170+451458.95",
+        "RA_obj": "214.5507091047",
+        "DEC_obj": "45.2497100235",
+        "Expert_Grade": "B",
+        "Expert_Score": "1.993940806232329",
+        "grade_list": "['C', 'B', 'B', 'B', 'B', 'C', 'A', 'B', 'B']",
+        "Search_campaign": "Systematic",
+        "tile": "102141895",
+        "tile_origin": "Systematic",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.9865716695785522",
+        "NN2_score": "0.6483234",
+        "NN3_score": "0.8920832872390747",
+        "NN4_score": "0.5309675931930542",
+        "NN5_score": "",
+        "Ensemble_score": "0.0875244714592256",
+        "SWC_score": "0.9999999989310662",
+        "SWR_score": "0.4452019693021464",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "2145507091452497100",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102141895RA2145507091047DEC0452497100235"
+      }
+    },
+    {
+      "name": "midpoint",
+      "nearest": "EUCL-DR1-L017871",
+      "nearest_arcsec": 27483.183868708238,
+      "nearest_coordinates": [
+        "214.5507091047",
+        "45.2497100235"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L017871",
+        "euclj_name": "J141812.170+451458.95",
+        "RA_obj": "214.5507091047",
+        "DEC_obj": "45.2497100235",
+        "Expert_Grade": "B",
+        "Expert_Score": "1.993940806232329",
+        "grade_list": "['C', 'B', 'B', 'B', 'B', 'C', 'A', 'B', 'B']",
+        "Search_campaign": "Systematic",
+        "tile": "102141895",
+        "tile_origin": "Systematic",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.9865716695785522",
+        "NN2_score": "0.6483234",
+        "NN3_score": "0.8920832872390747",
+        "NN4_score": "0.5309675931930542",
+        "NN5_score": "",
+        "Ensemble_score": "0.0875244714592256",
+        "SWC_score": "0.9999999989310662",
+        "SWR_score": "0.4452019693021464",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "2145507091452497100",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102141895RA2145507091047DEC0452497100235"
+      }
+    },
+    {
+      "name": "105",
+      "nearest": "EUCL-DR1-L017871",
+      "nearest_arcsec": 27413.478921067566,
+      "nearest_coordinates": [
+        "214.5507091047",
+        "45.2497100235"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L017871",
+        "euclj_name": "J141812.170+451458.95",
+        "RA_obj": "214.5507091047",
+        "DEC_obj": "45.2497100235",
+        "Expert_Grade": "B",
+        "Expert_Score": "1.993940806232329",
+        "grade_list": "['C', 'B', 'B', 'B', 'B', 'C', 'A', 'B', 'B']",
+        "Search_campaign": "Systematic",
+        "tile": "102141895",
+        "tile_origin": "Systematic",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.9865716695785522",
+        "NN2_score": "0.6483234",
+        "NN3_score": "0.8920832872390747",
+        "NN4_score": "0.5309675931930542",
+        "NN5_score": "",
+        "Ensemble_score": "0.0875244714592256",
+        "SWC_score": "0.9999999989310662",
+        "SWR_score": "0.4452019693021464",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "2145507091452497100",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102141895RA2145507091047DEC0452497100235"
+      }
+    }
+  ],
+  "ECLIPSE_sha256": "5486e82867a0209767d542478b5375413f68bc8adf033f157da940b4c6f75438"
+}

@@ -1,0 +1,144 @@
+{
+  "rows": 261975,
+  "search": "finite original and corrected position spherical match at <=0.3 arcsec and <=1.0 arcsec; nearest also reported",
+  "coordinates": {
+    "14138": {
+      "query_ra_deg": 149.845947265625,
+      "query_dec_deg": 2.032689094543457,
+      "variants": {
+        "ra_corrected": {
+          "valid_total": 261975,
+          "within_point3_arcsec": 0,
+          "within_1_arcsec": 0,
+          "nearest_and_inside_1_arcsec": [
+            {
+              "distance_arcsec": 8.363078525774938,
+              "Id_specz": 214076,
+              "ra_corrected": 149.84473,
+              "dec_corrected": 2.03071,
+              "ra_original": 149.84473,
+              "dec_original": 2.03071,
+              "specz": 0.09135,
+              "flag": 4,
+              "Confidence_level": 97,
+              "public_or_private": 1,
+              "survey": 38
+            }
+          ]
+        },
+        "ra_original": {
+          "valid_total": 261975,
+          "within_point3_arcsec": 0,
+          "within_1_arcsec": 0,
+          "nearest_and_inside_1_arcsec": [
+            {
+              "distance_arcsec": 8.363078525774938,
+              "Id_specz": 214076,
+              "ra_corrected": 149.84473,
+              "dec_corrected": 2.03071,
+              "ra_original": 149.84473,
+              "dec_original": 2.03071,
+              "specz": 0.09135,
+              "flag": 4,
+              "Confidence_level": 97,
+              "public_or_private": 1,
+              "survey": 38
+            }
+          ]
+        }
+      }
+    },
+    "14363": {
+      "query_ra_deg": 149.84690856933594,
+      "query_dec_deg": 2.0328330993652344,
+      "variants": {
+        "ra_corrected": {
+          "valid_total": 261975,
+          "within_point3_arcsec": 0,
+          "within_1_arcsec": 0,
+          "nearest_and_inside_1_arcsec": [
+            {
+              "distance_arcsec": 10.9476405537368,
+              "Id_specz": 214076,
+              "ra_corrected": 149.84473,
+              "dec_corrected": 2.03071,
+              "ra_original": 149.84473,
+              "dec_original": 2.03071,
+              "specz": 0.09135,
+              "flag": 4,
+              "Confidence_level": 97,
+              "public_or_private": 1,
+              "survey": 38
+            }
+          ]
+        },
+        "ra_original": {
+          "valid_total": 261975,
+          "within_point3_arcsec": 0,
+          "within_1_arcsec": 0,
+          "nearest_and_inside_1_arcsec": [
+            {
+              "distance_arcsec": 10.9476405537368,
+              "Id_specz": 214076,
+              "ra_corrected": 149.84473,
+              "dec_corrected": 2.03071,
+              "ra_original": 149.84473,
+              "dec_original": 2.03071,
+              "specz": 0.09135,
+              "flag": 4,
+              "Confidence_level": 97,
+              "public_or_private": 1,
+              "survey": 38
+            }
+          ]
+        }
+      }
+    },
+    "13811": {
+      "query_ra_deg": 149.84617614746094,
+      "query_dec_deg": 2.0327601432800293,
+      "variants": {
+        "ra_corrected": {
+          "valid_total": 261975,
+          "within_point3_arcsec": 0,
+          "within_1_arcsec": 0,
+          "nearest_and_inside_1_arcsec": [
+            {
+              "distance_arcsec": 9.030046781229249,
+              "Id_specz": 214076,
+              "ra_corrected": 149.84473,
+              "dec_corrected": 2.03071,
+              "ra_original": 149.84473,
+              "dec_original": 2.03071,
+              "specz": 0.09135,
+              "flag": 4,
+              "Confidence_level": 97,
+              "public_or_private": 1,
+              "survey": 38
+            }
+          ]
+        },
+        "ra_original": {
+          "valid_total": 261975,
+          "within_point3_arcsec": 0,
+          "within_1_arcsec": 0,
+          "nearest_and_inside_1_arcsec": [
+            {
+              "distance_arcsec": 9.030046781229249,
+              "Id_specz": 214076,
+              "ra_corrected": 149.84473,
+              "dec_corrected": 2.03071,
+              "ra_original": 149.84473,
+              "dec_original": 2.03071,
+              "specz": 0.09135,
+              "flag": 4,
+              "Confidence_level": 97,
+              "public_or_private": 1,
+              "survey": 38
+            }
+          ]
+        }
+      }
+    }
+  }
+}
