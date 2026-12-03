@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T16:48:00Z",
-  "valid_until": "2026-12-03T17:18:00Z",
-  "state": "working",
-  "active_agents": 2,
+  "observed_at": "2026-12-03T16:52:01.373Z",
+  "valid_until": "2026-12-03T17:50:00Z",
+  "state": "between_runs",
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -14,10 +14,10 @@
     {
       "title": "JWST candidate search",
       "state": "reviewed",
-      "detail": "3296 has a verified z\u22489.25 spectrum, but no supported counterimage."
+      "detail": "3296 has a verified z≈9.25 spectrum, but no supported counterimage."
     },
     {
-      "title": "Euclid \u00d7 JWST",
+      "title": "Euclid × JWST",
       "state": "reviewed",
       "detail": "Deep-mode candidate selection and 24 archive cutouts verified. No confirmed lens."
     },
@@ -28,8 +28,8 @@
     },
     {
       "title": "Public dashboard",
-      "state": "working",
-      "detail": "Publishing timestamped status to GitHub Pages."
+      "state": "awaiting activation",
+      "detail": "Published source is on main; GitHub Pages requires a repository admin to activate the main /docs source."
     }
   ],
   "results": [
@@ -43,7 +43,7 @@
       "title": "Latest research checkpoint",
       "detail": "13 visual field pilots. First red-arc recovery result on untouched real data, with a negative known-lens control.",
       "at": "2026-12-03T16:48:00Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/real-foreground-results.md"
+      "href": "https://github.com/junovhs/gravscope/commit/8d8fdaa5d49f74655897e21ef2366e1d061dadad"
     },
     {
       "title": "Next scheduled research run",
