@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:01:33.976Z",
-  "valid_until": "2026-12-03T17:31:33.976Z",
+  "observed_at": "2026-12-03T17:04:26.056Z",
+  "valid_until": "2026-12-03T17:34:26.056Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -18,8 +18,8 @@
     },
     {
       "title": "Euclid × JWST",
-      "state": "working",
-      "detail": "Checking published COSMOS selections and native Euclid/JWST data for overlooked promising configurations."
+      "state": "review",
+      "detail": "Reviewed six COSMOS early-galaxy sources. Pair 14138/14363 remains in reserve after consistently different colors in split-PSF tests."
     },
     {
       "title": "Detector calibration",
@@ -52,7 +52,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 4,
+  "completed_agents": 5,
   "agents": [
     {
       "id": "jwst",
@@ -64,9 +64,9 @@
     {
       "id": "euclid",
       "title": "Euclid × JWST",
-      "state": "running",
-      "assignment": "Compare small, pre-existing COSMOS candidate lists with independent JWST coverage and known lenses.",
-      "changed_at": "2026-12-03T16:54:33Z"
+      "state": "finished",
+      "assignment": "Reviewed six COSMOS early-galaxy sources. Pair 14138/14363 remains in reserve after consistently different colors in split-PSF tests.",
+      "changed_at": "2026-12-03T17:04:26.056Z"
     },
     {
       "id": "egs",
@@ -106,6 +106,12 @@
       "agent": "JWST candidate search",
       "event": "Started",
       "detail": "Screening a fresh, undersearched BEACON pointing: 0442−4613."
+    },
+    {
+      "at": "2026-12-03T17:04:26.056Z",
+      "agent": "Euclid × JWST",
+      "event": "Finished",
+      "detail": "Reviewed six COSMOS early-galaxy sources. Pair 14138/14363 remains in reserve after consistently different colors in split-PSF tests."
     }
   ]
 }
