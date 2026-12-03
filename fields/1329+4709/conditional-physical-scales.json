@@ -1,0 +1,143 @@
+[
+  {
+    "host": 6904,
+    "photoz_lens": 1.059,
+    "z_source_anchor_average": 1.9315,
+    "sampled_SIE_angles_arcsec": [
+      1.527411624305317,
+      1.8115200917976997
+    ],
+    "Dls_over_Ds": 0.3195060260601203,
+    "projected_radius_kpc": [
+      12.75065242048236,
+      15.122356459568001
+    ],
+    "mass_solar": [
+      1543848348526.776,
+      2171594660090.049
+    ],
+    "equivalent_SIS_sigma_kms": [
+      407.1380790723079,
+      443.38934772410903
+    ]
+  },
+  {
+    "host": 9740,
+    "photoz_lens": 1.693,
+    "z_source_anchor_average": 1.9754999999999998,
+    "sampled_SIE_angles_arcsec": [
+      1.226949348477468,
+      1.6022627035147061
+    ],
+    "Dls_over_Ds": 0.08507037406500834,
+    "projected_radius_kpc": [
+      10.66230930886322,
+      13.923818909173928
+    ],
+    "mass_solar": [
+      3894886096267.8057,
+      6642153990012.761
+    ],
+    "equivalent_SIS_sigma_kms": [
+      707.1757346033678,
+      808.1293777800355
+    ]
+  },
+  {
+    "host": 6313,
+    "photoz_lens": 0.704,
+    "z_source_anchor_average": 1.9460000000000002,
+    "sampled_SIE_angles_arcsec": [
+      1.3223809160868767,
+      1.749302900264769
+    ],
+    "Dls_over_Ds": 0.5036881799585321,
+    "projected_radius_kpc": [
+      9.769470354652604,
+      12.923479624929596
+    ],
+    "mass_solar": [
+      649622450822.0305,
+      1136783893821.8806
+    ],
+    "equivalent_SIS_sigma_kms": [
+      301.71757686220866,
+      347.0202615001193
+    ]
+  },
+  {
+    "host": 8497,
+    "photoz_lens": 1.775,
+    "z_source_anchor_average": 1.9609999999999999,
+    "sampled_SIE_angles_arcsec": [
+      0.9148686724476469,
+      1.1573743337206763
+    ],
+    "Dls_over_Ds": 0.05529763639775532,
+    "projected_radius_kpc": [
+      7.933834049661501,
+      10.036867775252034
+    ],
+    "mass_solar": [
+      3324531809233.073,
+      5320600781992.474
+    ],
+    "equivalent_SIS_sigma_kms": [
+      757.4069715784615,
+      851.8965189234481
+    ]
+  },
+  {
+    "host": 31850,
+    "photoz_lens": 0.605,
+    "z_source_anchor_average": 4.543,
+    "sampled_SIE_angles_arcsec": [
+      0.947473076671218,
+      1.0314538289139943
+    ],
+    "Dls_over_Ds": 0.7015949503510329,
+    "projected_radius_kpc": [
+      6.564084079285474,
+      7.145901898003838
+    ],
+    "mass_solar": [
+      224517269163.4093,
+      266082051349.76898
+    ],
+    "equivalent_SIS_sigma_kms": [
+      216.3931037063576,
+      225.7796904208883
+    ]
+  },
+  {
+    "host": 8954,
+    "photoz_lens": 0.342,
+    "z_source_anchor_average": 1.8860000000000001,
+    "sampled_SIE_angles_arcsec": [
+      1.1468070985396064,
+      1.399431468603832
+    ],
+    "Dls_over_Ds": 0.7288649096820038,
+    "projected_radius_kpc": [
+      5.774104872951768,
+      7.046053405596676
+    ],
+    "mass_solar": [
+      230103481914.8556,
+      342646039640.846
+    ],
+    "equivalent_SIS_sigma_kms": [
+      233.57419970313384,
+      258.0212655364456
+    ]
+  },
+  {
+    "host": 17526,
+    "photoz_lens": 3.01,
+    "z_source_anchor_average": 1.917,
+    "sampled_SIE_angles_arcsec": [
+      1.8256830861133038,
+      1.9696489418778467
+    ]
+  }
+]

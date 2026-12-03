@@ -1,0 +1,306 @@
+{
+  "main": {
+    "forecast_count": 1400,
+    "prediction_cube_sha256": "ded3bc66db98345bc718c44228e7aae2ac581f67e9079e9ef39ac209b45ac9cc",
+    "position_flux_gate": {
+      "0.06": {
+        "prior_n": 3,
+        "A_weight": 0.001578997794229834,
+        "joint_colour_permissive_n": 0,
+        "joint_colour_permissive_A_weight": 0.0
+      },
+      "0.1": {
+        "prior_n": 4,
+        "A_weight": 0.0024495986342465883,
+        "joint_colour_permissive_n": 0,
+        "joint_colour_permissive_A_weight": 0.0
+      },
+      "0.2": {
+        "prior_n": 8,
+        "A_weight": 0.004713348039807719,
+        "joint_colour_permissive_n": 1,
+        "joint_colour_permissive_A_weight": 1.77138563246465e-05
+      },
+      "0.3": {
+        "prior_n": 35,
+        "A_weight": 0.015753711090828976,
+        "joint_colour_permissive_n": 3,
+        "joint_colour_permissive_A_weight": 0.00048579312597050935
+      }
+    },
+    "projection_scores": {
+      "label": "main",
+      "n": 18000,
+      "importance_patch_radius": 0.23,
+      "importance_patch_fraction": 0.84,
+      "normalization_estimate": 1.0076860219427026,
+      "independent_color": {
+        "score": 7.689996692823971,
+        "importance_ESS": 25.710950624753394,
+        "largest_integral_fraction": 0.09194920739584503,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          7.331787714642144,
+          7.649290237160612,
+          7.952782776334742
+        ]
+      },
+      "tied_color": {
+        "score": 9.186895657869009,
+        "importance_ESS": 64.20811145208577,
+        "largest_integral_fraction": 0.06849728871501926,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          8.999035754503096,
+          9.192706376361839,
+          9.390946221752301
+        ]
+      }
+    },
+    "lens_score_over_foreground": 0.6929528480286251,
+    "lens_score_conditioned_on_generic_counterimage": {
+      "prior_count": 834,
+      "a_weight": 0.5083646540378085,
+      "B_peak_within_point1_and_flux_count": 0,
+      "B_peak_within_point1_conditional_A_weight": 0.004818585664424271,
+      "B_pixel_score_contrast_conditional": 1.0873222744262954
+    },
+    "observed_B_over_A": [
+      0.16735680511861908,
+      0.30283489286185267,
+      0.4445464539778064
+    ],
+    "observed_B_over_A_lcl_affine": [
+      0.29001454543062627,
+      0.2882278651380777,
+      0.26333771022078445
+    ],
+    "min_sep_B_from_any_training_arcsec": 0.9642816081799885
+  },
+  "split0": {
+    "forecast_count": 840,
+    "prediction_cube_sha256": "eb75ee69ec1ae5571e2a198964438c927d3f9bb7b492c29b127031fe076258e7",
+    "position_flux_gate": {
+      "0.06": {
+        "prior_n": 1,
+        "A_weight": 0.0014759076663182875,
+        "joint_colour_permissive_n": 0,
+        "joint_colour_permissive_A_weight": 0.0
+      },
+      "0.1": {
+        "prior_n": 2,
+        "A_weight": 0.0029256641076921353,
+        "joint_colour_permissive_n": 0,
+        "joint_colour_permissive_A_weight": 0.0
+      },
+      "0.2": {
+        "prior_n": 14,
+        "A_weight": 0.011462966078029513,
+        "joint_colour_permissive_n": 1,
+        "joint_colour_permissive_A_weight": 0.00021114261995094956
+      },
+      "0.3": {
+        "prior_n": 23,
+        "A_weight": 0.018544658848103822,
+        "joint_colour_permissive_n": 3,
+        "joint_colour_permissive_A_weight": 0.002980672864366533
+      }
+    },
+    "projection_scores": {
+      "label": "split0",
+      "n": 18000,
+      "importance_patch_radius": 0.23,
+      "importance_patch_fraction": 0.84,
+      "normalization_estimate": 1.0076860219427026,
+      "independent_color": {
+        "score": 9.296949713130335,
+        "importance_ESS": 11.109805835778,
+        "largest_integral_fraction": 0.23486093092202287,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          8.719702057749833,
+          9.23420212891399,
+          9.734038855423128
+        ]
+      },
+      "tied_color": {
+        "score": 10.503626523240406,
+        "importance_ESS": 44.51119766195169,
+        "largest_integral_fraction": 0.1092906894681665,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          10.270259081898681,
+          10.508159768586552,
+          10.753994034137706
+        ]
+      }
+    },
+    "lens_score_over_foreground": 1.6134495078646829,
+    "lens_score_conditioned_on_generic_counterimage": {
+      "prior_count": 476,
+      "a_weight": 0.48435239605619773,
+      "B_peak_within_point1_and_flux_count": 0,
+      "B_peak_within_point1_conditional_A_weight": 0.006040362619270868,
+      "B_pixel_score_contrast_conditional": 2.230004885617312
+    },
+    "observed_B_over_A": [
+      0.21573184578349588,
+      0.3160614118444166,
+      0.47525485179624455
+    ],
+    "observed_B_over_A_lcl_affine": [
+      0.2348776915311239,
+      0.27539363100219866,
+      0.2767916163732552
+    ],
+    "min_sep_B_from_any_training_arcsec": 1.0311948488699099
+  },
+  "split1": {
+    "forecast_count": 840,
+    "prediction_cube_sha256": "69ef7fc00342771603b1d9fad213fd50908b0f7b33f33d3fb299fcbe09d1330e",
+    "position_flux_gate": {
+      "0.06": {
+        "prior_n": 1,
+        "A_weight": 0.0014805161849486405,
+        "joint_colour_permissive_n": 0,
+        "joint_colour_permissive_A_weight": 0.0
+      },
+      "0.1": {
+        "prior_n": 2,
+        "A_weight": 0.002939012089454191,
+        "joint_colour_permissive_n": 0,
+        "joint_colour_permissive_A_weight": 0.0
+      },
+      "0.2": {
+        "prior_n": 14,
+        "A_weight": 0.011889527839379826,
+        "joint_colour_permissive_n": 4,
+        "joint_colour_permissive_A_weight": 0.0005939155815622172
+      },
+      "0.3": {
+        "prior_n": 22,
+        "A_weight": 0.01876117780658991,
+        "joint_colour_permissive_n": 8,
+        "joint_colour_permissive_A_weight": 0.002229660811885396
+      }
+    },
+    "projection_scores": {
+      "label": "split1",
+      "n": 18000,
+      "importance_patch_radius": 0.23,
+      "importance_patch_fraction": 0.84,
+      "normalization_estimate": 1.0076860219427026,
+      "independent_color": {
+        "score": 2.2553271576753033,
+        "importance_ESS": 55.78941554949319,
+        "largest_integral_fraction": 0.08398908960004273,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          2.0283741567750977,
+          2.2421696484195506,
+          2.458726221038818
+        ]
+      },
+      "tied_color": {
+        "score": 4.466958329758523,
+        "importance_ESS": 93.32958271527446,
+        "largest_integral_fraction": 0.031978433481773615,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          4.298123329132079,
+          4.458441170659424,
+          4.620837649067216
+        ]
+      }
+    },
+    "lens_score_over_foreground": 0.12342622176268847,
+    "lens_score_conditioned_on_generic_counterimage": {
+      "prior_count": 481,
+      "a_weight": 0.49057358247919003,
+      "B_peak_within_point1_and_flux_count": 0,
+      "B_peak_within_point1_conditional_A_weight": 0.005990970966274693,
+      "B_pixel_score_contrast_conditional": 0.23729188382645816
+    },
+    "observed_B_over_A": [
+      0.22348366174058587,
+      0.14372875390884673,
+      0.24013449213796165
+    ],
+    "observed_B_over_A_lcl_affine": [
+      0.23798046064055137,
+      0.4163679421224708,
+      0.465650133883803
+    ],
+    "min_sep_B_from_any_training_arcsec": 1.1247524937723126
+  },
+  "core": {
+    "forecast_count": 1400,
+    "prediction_cube_sha256": "ab3cde393b9d50dcb11cdca4d7292d751bb90486ddbded31230b862571d55b5f",
+    "position_flux_gate": {
+      "0.06": {
+        "prior_n": 3,
+        "A_weight": 0.0015854530185373257,
+        "joint_colour_permissive_n": 1,
+        "joint_colour_permissive_A_weight": 4.188606958856475e-05
+      },
+      "0.1": {
+        "prior_n": 4,
+        "A_weight": 0.0024580461364257637,
+        "joint_colour_permissive_n": 1,
+        "joint_colour_permissive_A_weight": 4.188606958856475e-05
+      },
+      "0.2": {
+        "prior_n": 8,
+        "A_weight": 0.004732209923465354,
+        "joint_colour_permissive_n": 2,
+        "joint_colour_permissive_A_weight": 5.995837551901558e-05
+      },
+      "0.3": {
+        "prior_n": 35,
+        "A_weight": 0.015773845951802788,
+        "joint_colour_permissive_n": 8,
+        "joint_colour_permissive_A_weight": 0.002782827580349149
+      }
+    },
+    "projection_scores": {
+      "label": "core",
+      "n": 18000,
+      "importance_patch_radius": 0.23,
+      "importance_patch_fraction": 0.84,
+      "normalization_estimate": 1.0076860219427026,
+      "independent_color": {
+        "score": 7.563923180973298,
+        "importance_ESS": 19.92361259908171,
+        "largest_integral_fraction": 0.12979278654785212,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          7.096544453086251,
+          7.521012759096301,
+          7.850829606491987
+        ]
+      },
+      "tied_color": {
+        "score": 10.085882141637512,
+        "importance_ESS": 59.01968969541952,
+        "largest_integral_fraction": 0.07317650652220428,
+        "mc_bootstrap_Q05_Q50_Q95": [
+          9.889535731614334,
+          10.086826547655757,
+          10.300675161251592
+        ]
+      }
+    },
+    "lens_score_over_foreground": 0.9014561046342671,
+    "lens_score_conditioned_on_generic_counterimage": {
+      "prior_count": 834,
+      "a_weight": 0.5085418174415521,
+      "B_peak_within_point1_and_flux_count": 1,
+      "B_peak_within_point1_conditional_A_weight": 0.004833518212508202,
+      "B_pixel_score_contrast_conditional": 1.3551145960310045
+    },
+    "observed_B_over_A": [
+      0.24846554296417214,
+      0.3165241293573311,
+      0.38201113658189134
+    ],
+    "observed_B_over_A_lcl_affine": [
+      0.18565676259060626,
+      0.25592378202919336,
+      0.3312245662019912
+    ],
+    "min_sep_B_from_any_training_arcsec": 0.7204915625747206
+  }
+}
