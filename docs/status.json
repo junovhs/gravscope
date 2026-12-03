@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T21:33:40.583Z",
+  "observed_at": "2026-12-03T21:38:38.562Z",
   "valid_until": "2026-12-03T22:16:34.769Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 25,
     "published_fields": 36,
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 33,
+  "completed_agents": 34,
   "agents": [
     {
       "id": "jwst",
@@ -149,18 +149,12 @@
     {
       "id": "spectrum-first-wave",
       "title": "Independent spectrum-first Webb search",
-      "assignment": "Selecting secure high-redshift anchors and close foregrounds in disjoint public data.",
-      "state": "running",
-      "changed_at": "2026-12-03T21:32:35.220Z"
+      "assignment": "Reviewed 10 secure foreground/background pairs in 50 native-filter views. The strongest repeat did not survive foreground subtraction.",
+      "state": "finished",
+      "changed_at": "2026-12-03T21:38:38.562Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T18:35:58.707Z",
-      "agent": "0332−2749 distant galaxy neighborhoods",
-      "event": "Finished",
-      "detail": "Reviewed all eight published sources. Verified a published redshift; no repeated image warranted advancement."
-    },
     {
       "at": "2026-12-03T18:36:12.429Z",
       "agent": "1227+2157 first visual pilot",
@@ -298,6 +292,12 @@
       "agent": "Independent spectrum-first Webb search",
       "event": "Started",
       "detail": "Selecting secure high-redshift anchors and close foregrounds in disjoint public data."
+    },
+    {
+      "at": "2026-12-03T21:38:38.562Z",
+      "agent": "Independent spectrum-first Webb search",
+      "event": "Finished",
+      "detail": "Reviewed 10 secure foreground/background pairs in 50 native-filter views. The strongest repeat did not survive foreground subtraction."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
