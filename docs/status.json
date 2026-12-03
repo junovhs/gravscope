@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:43:01.722Z",
+  "observed_at": "2026-12-03T17:43:14.773Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
   "active_agents": 3,
   "coverage": {
-    "visual_fields": 16,
+    "visual_fields": 17,
     "published_fields": 36,
     "archive_fields": 44
   },
@@ -23,6 +23,12 @@
       "detail": "New BEACON field and targeted pairs reviewed, and published HST, JWST and Euclid selections applied to real archive data. No new lens confirmed.",
       "at": "2026-12-03T17:39:48.925Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
+    },
+    {
+      "title": "1230+2702 visual pilot verified",
+      "detail": "108 morphology stamps and 17 pairs reviewed. The best arrangement has unequal shapes and needs independent foreground mass evidence.",
+      "at": "2026-12-03T17:43:14.773Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1230%2B2702/README.md"
     },
     {
       "title": "0502−4338 native image review",
@@ -217,8 +223,8 @@
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Verifying the hourly science checkpoint and checking the active 1230+2702 follow-up against the lens evidence gate.",
-    "changed_at": "2026-12-03T17:39:48.925Z",
+    "assignment": "Reviewing why 1230+2702 failed to advance and prioritizing the three ongoing Webb searches.",
+    "changed_at": "2026-12-03T17:43:14.773Z",
     "valid_until": "2026-12-03T18:04:28.122Z"
   }
 }
