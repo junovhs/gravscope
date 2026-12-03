@@ -50,6 +50,33 @@
       "source_sha256": "0b8b951758fee6966628dd3bc62faeb1290be3becfb24e41eb6e86c60b3fd414"
     },
     {
+      "source": "fields/0015-3034/a-only/a-only-forecast-display.jpg",
+      "report": "fields/0015-3034/a-only/README.md",
+      "title": "The Webb counterimage prediction that did not match",
+      "caption": "Three native Webb filters show the bright A feature at bottom (green). A-only foreground and lens forecasts did not reproduce the separate B feature (cyan); the right column is a descriptive independent-source fit.",
+      "type": "analysis",
+      "asset": "images/9b2561103d2088405c52.webp",
+      "source_sha256": "9dabf2a5375ccb1efffc37af298e292fce0fa4c6f418c504ad31b09e69f037ff"
+    },
+    {
+      "source": "fields/0303+0060/second-pass/selected-observed.jpg",
+      "report": "fields/0303+0060/second-pass/README.md",
+      "title": "Three Webb neighborhoods from the BEACON second pass",
+      "caption": "F115W, F150W, F277W, F356W and F444W native science pixels, displayed with per-band stretches. Cyan marks the selected center; yellow marks catalog neighbors. None of these three regions met the criteria for a new gravitational lens.",
+      "type": "observation",
+      "asset": "images/b3830c1103c99151685d.webp",
+      "source_sha256": "3e1b3fed499b580e47fa003bd8da82c3f7578a59e9112af5cc395659ec53859e"
+    },
+    {
+      "source": "fields/1329+4709/exclusive-observed-display.jpg",
+      "report": "fields/1329+4709/README.md",
+      "title": "Three Webb lens lookalikes",
+      "caption": "Original F150W, F277W, and F444W images from BEACON 1329+4709. None advanced; the bottom example is a spiral-arm lookalike. Independent display stretches only.",
+      "type": "observation",
+      "asset": "images/f7d39c016db1f32cc117.webp",
+      "source_sha256": "fb1da9b18943a0cc68335791a3ca2d867790cfd05adc7e4211ee4942a6fbed7f"
+    },
+    {
       "source": "fields/2325-1203/visual/1061-native.jpg",
       "report": "fields/2325-1203/visual/README.md",
       "title": "One possible Webb double under eight filters",
