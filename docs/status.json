@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:35:25.500Z",
+  "observed_at": "2026-12-03T17:36:10.329Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -62,19 +62,13 @@
     },
     {
       "id": "jwst",
-      "title": "Fresh BEACON field",
-      "assignment": "Completed 0502−4338: 108 morphology stamps, 57 pair stamps and 12 six-band neighborhoods reviewed; no candidate advanced.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:35:25.500Z"
+      "title": "Next unpiloted BEACON field",
+      "assignment": "Opening 0447−2637 for a fresh visual search; checking native band coverage before choosing the review sample.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:36:10.329Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T16:54:16.909Z",
-      "agent": "JWST candidate search",
-      "event": "Started",
-      "detail": "Reviewing BEACON 0227−5319 for previously undocumented lenses."
-    },
     {
       "at": "2026-12-03T16:54:33Z",
       "agent": "Euclid × JWST",
@@ -212,6 +206,12 @@
       "agent": "Fresh BEACON field",
       "event": "Finished",
       "detail": "Completed 0502−4338: 108 morphology stamps, 57 pair stamps and 12 six-band neighborhoods reviewed; no candidate advanced."
+    },
+    {
+      "at": "2026-12-03T17:36:10.329Z",
+      "agent": "Next unpiloted BEACON field",
+      "event": "Started",
+      "detail": "Opening 0447−2637 for a fresh visual search; checking native band coverage before choosing the review sample."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
