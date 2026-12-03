@@ -1,0 +1,321 @@
+{
+  "field": "BEACON 1329+4709",
+  "object_id": 26948,
+  "classification": "spiral-arm lookalike; not a confirmed lens",
+  "center_icrs": [
+    202.22497558593747,
+    47.12165832519531
+  ],
+  "bands": [
+    "F090W",
+    "F115W",
+    "F150W",
+    "F200W",
+    "F277W",
+    "F356W",
+    "F444W"
+  ],
+  "color_mapping": {
+    "blue": [
+      "F090W",
+      "F115W",
+      "F150W"
+    ],
+    "green": [
+      "F200W",
+      "F277W"
+    ],
+    "red": [
+      "F356W",
+      "F444W"
+    ]
+  },
+  "excluded": {
+    "F410M": "incomplete coverage in archived cutout"
+  },
+  "source_credit": "JWST/NIRCam BEACON DR2 GO-3990; Morishita, Kreilgaard, Mason, STScI/MAST; CC BY 4.0",
+  "provenance": {
+    "F090W": {
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+      "verified_stamp_sha256": "b09ff0c12e770e93b6769e09c8af83fdbb9107d028fb92cc18069eff8ba1d00a",
+      "wide_byte_range": [
+        114387488,
+        126397091
+      ],
+      "wide_origin": [
+        9680,
+        2856
+      ],
+      "wide_sha256": "f436c2ea98cdc075d9359eb40204a5b2a4eee80defc5490209d229cef7b36fea"
+    },
+    "F115W": {
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+      "verified_stamp_sha256": "bd59b0eff80332ed3c8de8db2d4aa85da4a6b979623153ea089e7d149edd22ef",
+      "wide_byte_range": [
+        114387488,
+        126397091
+      ],
+      "wide_origin": [
+        9680,
+        2856
+      ],
+      "wide_sha256": "e79d9effb88e91f1fb8e1235bb2b290b8a047587893d16753f4e4633ba7df595"
+    },
+    "F150W": {
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+      "verified_stamp_sha256": "1ef829a1797325fe79771bfc7690ef507e72f084e87ad0c1e75f554b34de50d6",
+      "wide_byte_range": [
+        114387488,
+        126397091
+      ],
+      "wide_origin": [
+        9680,
+        2856
+      ],
+      "wide_sha256": "b436ce1d5d66b87e138a92ff2bae309526c6c00f2628d1643921ef1ac9f09559"
+    },
+    "F200W": {
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+      "verified_stamp_sha256": "e3c167f4dc9de805f5257fb00ae6a0d41ac7312c971d57318ee1046957364ce9",
+      "wide_byte_range": [
+        114387488,
+        126397091
+      ],
+      "wide_origin": [
+        9680,
+        2856
+      ],
+      "wide_sha256": "226850f324e89086d49b17bc0636f1466b33438e3d4d52144dc3afed2091fe50"
+    },
+    "F277W": {
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+      "verified_stamp_sha256": "33c1b9aca74c1f8b8ee8ee2b45ae8fff57d493d841f0bbca13a716e4f76d1936",
+      "wide_byte_range": [
+        114387488,
+        126397091
+      ],
+      "wide_origin": [
+        9680,
+        2856
+      ],
+      "wide_sha256": "12209b1c933de839ef57738f7b8d4d8ef329fabf58d8deaa05489b6d4761d832"
+    },
+    "F356W": {
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+      "verified_stamp_sha256": "d7c437aa8655689f8d3d51551970862896df6bd6a707b78a8393e06c09136548",
+      "wide_byte_range": [
+        114387488,
+        126397091
+      ],
+      "wide_origin": [
+        9680,
+        2856
+      ],
+      "wide_sha256": "9c38d5a340cae672a186c55cdf18c717e55cbd6ed47fe5fcb30538c2eb43b7c9"
+    },
+    "F444W": {
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+      "verified_stamp_sha256": "57a9ff52a34c8435929ef64fa55dfdc39f15cfaa96ff16ec8940a6e907862282",
+      "wide_byte_range": [
+        114387488,
+        126397091
+      ],
+      "wide_origin": [
+        9680,
+        2856
+      ],
+      "wide_sha256": "fad15b4433398bbf4798085e689f24e7c4daa37fcdaee75103a258815bd2f63d"
+    }
+  },
+  "products": [
+    {
+      "variant": "deep",
+      "coverage": 1.0,
+      "peak": 1.8987413659162538,
+      "softness": 0.045,
+      "chroma": 0.76,
+      "band_stats": [
+        {
+          "sky": -0.017378664575517178,
+          "sigma": 0.052629243298061186,
+          "display_scale": 0.6790875277519238
+        },
+        {
+          "sky": 0.007836436852812767,
+          "sigma": 0.054600008237734435,
+          "display_scale": 1.319964213371291
+        },
+        {
+          "sky": 0.012258536648005247,
+          "sigma": 0.042787772428058084,
+          "display_scale": 2.119183774948181
+        },
+        {
+          "sky": 0.028182493522763252,
+          "sigma": 0.04081581932818517,
+          "display_scale": 3.2396795673370473
+        },
+        {
+          "sky": 0.08760593459010124,
+          "sigma": 0.04870225163921713,
+          "display_scale": 4.484551139831617
+        },
+        {
+          "sky": 0.06926877796649933,
+          "sigma": 0.04220789640024304,
+          "display_scale": 4.038843261718801
+        },
+        {
+          "sky": 0.045624589547514915,
+          "sigma": 0.03327513266019523,
+          "display_scale": 2.754116106033358
+        }
+      ],
+      "file": "26948-stamp-deep.png",
+      "native_pixels": 155,
+      "export_pixels": 930
+    },
+    {
+      "variant": "balanced",
+      "coverage": 1.0,
+      "peak": 1.888741365916254,
+      "softness": 0.075,
+      "chroma": 0.58,
+      "band_stats": [
+        {
+          "sky": -0.017378664575517178,
+          "sigma": 0.052629243298061186,
+          "display_scale": 0.6790875277519238
+        },
+        {
+          "sky": 0.007836436852812767,
+          "sigma": 0.054600008237734435,
+          "display_scale": 1.319964213371291
+        },
+        {
+          "sky": 0.012258536648005247,
+          "sigma": 0.042787772428058084,
+          "display_scale": 2.119183774948181
+        },
+        {
+          "sky": 0.028182493522763252,
+          "sigma": 0.04081581932818517,
+          "display_scale": 3.2396795673370473
+        },
+        {
+          "sky": 0.08760593459010124,
+          "sigma": 0.04870225163921713,
+          "display_scale": 4.484551139831617
+        },
+        {
+          "sky": 0.06926877796649933,
+          "sigma": 0.04220789640024304,
+          "display_scale": 4.038843261718801
+        },
+        {
+          "sky": 0.045624589547514915,
+          "sigma": 0.03327513266019523,
+          "display_scale": 2.754116106033358
+        }
+      ],
+      "file": "26948-stamp-balanced.png",
+      "native_pixels": 155,
+      "export_pixels": 930
+    },
+    {
+      "variant": "deep",
+      "coverage": 0.9146321945213912,
+      "peak": 1.8703884754959916,
+      "softness": 0.045,
+      "chroma": 0.76,
+      "band_stats": [
+        {
+          "sky": -0.01840058993548155,
+          "sigma": 0.04842149856621399,
+          "display_scale": 0.48421498566213994
+        },
+        {
+          "sky": -0.01167973829433322,
+          "sigma": 0.045995823607686906,
+          "display_scale": 0.6165244603157075
+        },
+        {
+          "sky": -0.015260574407875538,
+          "sigma": 0.031054519584914668,
+          "display_scale": 0.9758912074566014
+        },
+        {
+          "sky": -0.008934364188462496,
+          "sigma": 0.026089181195944545,
+          "display_scale": 1.430712134838116
+        },
+        {
+          "sky": 0.002704149577766657,
+          "sigma": 0.01209173858743161,
+          "display_scale": 1.9134031367302164
+        },
+        {
+          "sky": 0.0009377510868944228,
+          "sigma": 0.013871468630991875,
+          "display_scale": 1.6387485480308694
+        },
+        {
+          "sky": 0.000730568659491837,
+          "sigma": 0.016972661508084273,
+          "display_scale": 1.1493634986877523
+        }
+      ],
+      "file": "26948-wide-deep.png",
+      "native_pixels": 285,
+      "export_pixels": 1710
+    },
+    {
+      "variant": "balanced",
+      "coverage": 0.9146321945213912,
+      "peak": 1.8603884754959914,
+      "softness": 0.075,
+      "chroma": 0.58,
+      "band_stats": [
+        {
+          "sky": -0.01840058993548155,
+          "sigma": 0.04842149856621399,
+          "display_scale": 0.48421498566213994
+        },
+        {
+          "sky": -0.01167973829433322,
+          "sigma": 0.045995823607686906,
+          "display_scale": 0.6165244603157075
+        },
+        {
+          "sky": -0.015260574407875538,
+          "sigma": 0.031054519584914668,
+          "display_scale": 0.9758912074566014
+        },
+        {
+          "sky": -0.008934364188462496,
+          "sigma": 0.026089181195944545,
+          "display_scale": 1.430712134838116
+        },
+        {
+          "sky": 0.002704149577766657,
+          "sigma": 0.01209173858743161,
+          "display_scale": 1.9134031367302164
+        },
+        {
+          "sky": 0.0009377510868944228,
+          "sigma": 0.013871468630991875,
+          "display_scale": 1.6387485480308694
+        },
+        {
+          "sky": 0.000730568659491837,
+          "sigma": 0.016972661508084273,
+          "display_scale": 1.1493634986877523
+        }
+      ],
+      "file": "26948-wide-balanced.png",
+      "native_pixels": 285,
+      "export_pixels": 1710
+    }
+  ],
+  "notes": "Display composite, not photometry. All seven original archived stamp hashes verified. Native pixel grid checked. No generative content, deconvolution or artificial detail. Export enlargement is Lanczos interpolation, not resolution enhancement."
+}
