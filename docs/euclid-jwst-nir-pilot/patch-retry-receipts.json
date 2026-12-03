@@ -1,0 +1,158 @@
+[
+  {
+    "tag": "F150W-rms",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+    "path": "patches/F150W-rms.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        24167423
+      ],
+      [
+        24167424,
+        31167423
+      ],
+      [
+        31167424,
+        38167423
+      ],
+      [
+        38167424,
+        45167423
+      ],
+      [
+        45167424,
+        52167423
+      ],
+      [
+        52167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "f742ea28807d7c34a1c3d3c425e4c7787dde0d685cc4379b71afee1eba1acf54",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F444W-rms",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+    "path": "patches/F444W-rms.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        24167423
+      ],
+      [
+        24167424,
+        31167423
+      ],
+      [
+        31167424,
+        38167423
+      ],
+      [
+        38167424,
+        45167423
+      ],
+      [
+        45167424,
+        52167423
+      ],
+      [
+        52167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "83682756bf3437e7f67656b48fb488c5e0a98d99b23af7a3ded0163582a01a3b",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F444W-sci",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+    "path": "patches/F444W-sci.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        24167423
+      ],
+      [
+        24167424,
+        31167423
+      ],
+      [
+        31167424,
+        38167423
+      ],
+      [
+        38167424,
+        45167423
+      ],
+      [
+        45167424,
+        52167423
+      ],
+      [
+        52167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "88e44a354f012628d26a601ca124ecc81d8d2719c62d35842ab343c0bbacafa8",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  }
+]

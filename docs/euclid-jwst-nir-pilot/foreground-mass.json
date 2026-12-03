@@ -1,0 +1,240 @@
+{
+  "FAST_source": "https://beacon-jwst.s3.amazonaws.com/beacon_0959p0200/fast/beacon_0959p0200_master_eazy.fout",
+  "FAST_SHA256": "2b98f127c71dfbef6a500c44bf36e600d79efb39229d0262e02588ac5565b789",
+  "COSMOS2020_columns": "lp_mass_med is log10 solar masses; recomputed angular separations from original coordinates instead of using field alias",
+  "source_id_results": {
+    "3005": {
+      "BEACON_Coords": [
+        149.8239288330078,
+        1.9816441535949707
+      ],
+      "FAST": {
+        "z": 1.7,
+        "lmass": 9.62,
+        "l68_lmass": 9.37,
+        "u68_lmass": 9.64,
+        "chi2": 0.1377415
+      },
+      "COSMOS2020": {
+        "cosmos2020c": [
+          {
+            "id": "585074",
+            "ra": "149.824016",
+            "dec": "1.981569",
+            "lp_zbest": "1.6754",
+            "lp_mass_med": "9.699",
+            "lp_mass_med_min68": "9.612",
+            "lp_mass_med_max68": "9.797",
+            "dist_deg": "0.414144",
+            "spherical_sep_arcsec": 0.4141887606210785
+          }
+        ],
+        "cosmos2020f": [
+          {
+            "id": "241198",
+            "ra": "149.823983",
+            "dec": "1.981615",
+            "lp_zbest": "1.7055",
+            "lp_mass_med": "9.834",
+            "lp_mass_med_min68": "9.774",
+            "lp_mass_med_max68": "9.886",
+            "dist_deg": "0.221577",
+            "spherical_sep_arcsec": 0.22134838954700387
+          }
+        ]
+      }
+    },
+    "3012": {
+      "BEACON_Coords": [
+        149.8241424560547,
+        1.98136568069458
+      ],
+      "FAST": {
+        "z": 1.9,
+        "lmass": 8.58,
+        "l68_lmass": 8.38,
+        "u68_lmass": 8.77,
+        "chi2": 0.5080445
+      },
+      "COSMOS2020": {
+        "cosmos2020c": [
+          {
+            "id": "585074",
+            "ra": "149.824016",
+            "dec": "1.981569",
+            "lp_zbest": "1.6754",
+            "lp_mass_med": "9.699",
+            "lp_mass_med_min68": "9.612",
+            "lp_mass_med_max68": "9.797",
+            "dist_deg": "0.862408",
+            "spherical_sep_arcsec": 0.8618279402578771
+          }
+        ],
+        "cosmos2020f": []
+      }
+    },
+    "3114": {
+      "BEACON_Coords": [
+        149.8241729736328,
+        1.9814326763153076
+      ],
+      "FAST": {
+        "z": 1.7,
+        "lmass": 7.16,
+        "l68_lmass": 6.94,
+        "u68_lmass": 7.44,
+        "chi2": 0.2439034
+      },
+      "COSMOS2020": {
+        "cosmos2020c": [
+          {
+            "id": "585074",
+            "ra": "149.824016",
+            "dec": "1.981569",
+            "lp_zbest": "1.6754",
+            "lp_mass_med": "9.699",
+            "lp_mass_med_min68": "9.612",
+            "lp_mass_med_max68": "9.797",
+            "dist_deg": "0.748263",
+            "spherical_sep_arcsec": 0.7482061888612521
+          }
+        ],
+        "cosmos2020f": []
+      }
+    },
+    "3144": {
+      "BEACON_Coords": [
+        149.82357788085938,
+        1.9818089008331299
+      ],
+      "FAST": {
+        "z": 0.8,
+        "lmass": 7.47,
+        "l68_lmass": 7.41,
+        "u68_lmass": 7.5,
+        "chi2": 0.2373864
+      },
+      "COSMOS2020": {
+        "cosmos2020c": [],
+        "cosmos2020f": []
+      }
+    },
+    "3175": {
+      "BEACON_Coords": [
+        149.8320770263672,
+        1.979543924331665
+      ],
+      "FAST": {
+        "z": 0.2,
+        "lmass": 7.47,
+        "l68_lmass": 7.28,
+        "u68_lmass": 7.52,
+        "chi2": 254.4512
+      },
+      "COSMOS2020": {}
+    },
+    "3230": {
+      "BEACON_Coords": [
+        149.83203125,
+        1.9794753789901733
+      ],
+      "FAST": {
+        "z": 5.3,
+        "lmass": 8.47,
+        "l68_lmass": 7.89,
+        "u68_lmass": 8.65,
+        "chi2": 261.1266
+      },
+      "COSMOS2020": {}
+    },
+    "4145": {
+      "BEACON_Coords": [
+        149.83651733398438,
+        1.9845856428146362
+      ],
+      "FAST": {
+        "z": 0.5,
+        "lmass": 8.39,
+        "l68_lmass": 8.33,
+        "u68_lmass": 8.41,
+        "chi2": 0.3784341
+      },
+      "COSMOS2020": {
+        "cosmos2020c": [
+          {
+            "id": "588761",
+            "ra": "149.836536",
+            "dec": "1.984586",
+            "lp_zbest": "0.6725",
+            "lp_mass_med": "8.793",
+            "lp_mass_med_min68": "8.751",
+            "lp_mass_med_max68": "8.840",
+            "dist_deg": "0.068309",
+            "spherical_sep_arcsec": 0.06716965889709485
+          }
+        ],
+        "cosmos2020f": [
+          {
+            "id": "279233",
+            "ra": "149.836531",
+            "dec": "1.984584",
+            "lp_zbest": "0.6692",
+            "lp_mass_med": "8.661",
+            "lp_mass_med_min68": "8.620",
+            "lp_mass_med_max68": "8.700",
+            "dist_deg": "0.049968",
+            "spherical_sep_arcsec": 0.04952255649344526
+          }
+        ]
+      }
+    },
+    "4226": {
+      "BEACON_Coords": [
+        149.83604431152344,
+        1.9841245412826538
+      ],
+      "FAST": {
+        "z": 1.7,
+        "lmass": 7.89,
+        "l68_lmass": 7.8,
+        "u68_lmass": 7.93,
+        "chi2": 0.5131118
+      },
+      "COSMOS2020": {
+        "cosmos2020c": [],
+        "cosmos2020f": []
+      }
+    },
+    "4266": {
+      "BEACON_Coords": [
+        149.83570861816406,
+        1.9845632314682007
+      ],
+      "FAST": {
+        "z": 0.5,
+        "lmass": 7.11,
+        "l68_lmass": 7.04,
+        "u68_lmass": 7.16,
+        "chi2": 2.000043
+      },
+      "COSMOS2020": {}
+    },
+    "4289": {
+      "BEACON_Coords": [
+        149.8368682861328,
+        1.9842004776000977
+      ],
+      "FAST": {
+        "z": 4.9,
+        "lmass": 8.09,
+        "l68_lmass": 7.8,
+        "u68_lmass": 8.26,
+        "chi2": 1.820578
+      },
+      "COSMOS2020": {
+        "cosmos2020c": [],
+        "cosmos2020f": []
+      }
+    }
+  }
+}

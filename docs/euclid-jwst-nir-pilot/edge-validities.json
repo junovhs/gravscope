@@ -1,0 +1,146 @@
+{
+  "F115W": {
+    "valid_dithers": 4,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.89624,
+      "south_quadrant": 0.7238,
+      "west_quadrant": 0.85297,
+      "sw_outer": 0.48325
+    },
+    "union": {
+      "circle2as": 0.9277,
+      "south_quadrant": 0.79854,
+      "west_quadrant": 0.90089,
+      "sw_outer": 0.61124
+    }
+  },
+  "F150W": {
+    "valid_dithers": 4,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.82633,
+      "south_quadrant": 0.55402,
+      "west_quadrant": 0.73193,
+      "sw_outer": 0.24163
+    },
+    "union": {
+      "circle2as": 0.92731,
+      "south_quadrant": 0.79691,
+      "west_quadrant": 0.90089,
+      "sw_outer": 0.60885
+    }
+  },
+  "F200W": {
+    "valid_dithers": 4,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.98546,
+      "south_quadrant": 0.96182,
+      "west_quadrant": 0.987,
+      "sw_outer": 0.93541
+    },
+    "union": {
+      "circle2as": 0.99064,
+      "south_quadrant": 0.96669,
+      "west_quadrant": 0.99431,
+      "sw_outer": 0.94378
+    }
+  },
+  "F277W": {
+    "valid_dithers": 4,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.6658,
+      "south_quadrant": 0.21608,
+      "west_quadrant": 0.44679,
+      "sw_outer": 0.0012
+    },
+    "union": {
+      "circle2as": 0.71579,
+      "south_quadrant": 0.30219,
+      "west_quadrant": 0.52315,
+      "sw_outer": 0.0311
+    }
+  },
+  "F300M": {
+    "valid_dithers": 4,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.51603,
+      "south_quadrant": 0.0,
+      "west_quadrant": 0.16978,
+      "sw_outer": 0.0
+    },
+    "union": {
+      "circle2as": 0.5704,
+      "south_quadrant": 0.02112,
+      "west_quadrant": 0.23883,
+      "sw_outer": 0.0
+    }
+  },
+  "F335M": {
+    "valid_dithers": 4,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.51842,
+      "south_quadrant": 0.00081,
+      "west_quadrant": 0.17303,
+      "sw_outer": 0.0
+    },
+    "union": {
+      "circle2as": 0.5722,
+      "south_quadrant": 0.02356,
+      "west_quadrant": 0.24208,
+      "sw_outer": 0.0
+    }
+  },
+  "F356W": {
+    "valid_dithers": 4,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.68791,
+      "south_quadrant": 0.27214,
+      "west_quadrant": 0.49066,
+      "sw_outer": 0.01794
+    },
+    "union": {
+      "circle2as": 0.70205,
+      "south_quadrant": 0.27214,
+      "west_quadrant": 0.49716,
+      "sw_outer": 0.01794
+    }
+  },
+  "F410M": {
+    "valid_dithers": 2,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.46505,
+      "south_quadrant": 0.0,
+      "west_quadrant": 0.07474,
+      "sw_outer": 0.0
+    },
+    "union": {
+      "circle2as": 0.56841,
+      "south_quadrant": 0.02112,
+      "west_quadrant": 0.23558,
+      "sw_outer": 0.0
+    }
+  },
+  "F444W": {
+    "valid_dithers": 0,
+    "n_dithers": 4,
+    "first": {
+      "circle2as": 0.0,
+      "south_quadrant": 0.0,
+      "west_quadrant": 0.0,
+      "sw_outer": 0.0
+    },
+    "union": {
+      "circle2as": 0.0,
+      "south_quadrant": 0.0,
+      "west_quadrant": 0.0,
+      "sw_outer": 0.0
+    }
+  }
+}

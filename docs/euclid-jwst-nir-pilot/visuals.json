@@ -1,0 +1,16 @@
+[
+  {
+    "source": "docs/euclid-jwst-nir-pilot/cosmos-focus-display.jpg",
+    "report": "docs/euclid-jwst-nir-pilot/README.md",
+    "title": "Webb resolves three Euclid infrared-selected neighborhoods",
+    "caption": "Observed COSMOS BEACON cutouts across five bands. Labels mark cataloged neighbors; white masks include missing short-wave coverage. No new lens was established.",
+    "type": "observation"
+  },
+  {
+    "source": "docs/euclid-jwst-nir-pilot/edge-f200w-dq-residual-display.jpg",
+    "report": "docs/euclid-jwst-nir-pilot/README.md",
+    "title": "New coverage test of published Euclid L009851",
+    "caption": "Four Webb F200W exposures, smooth foreground residuals, and valid-pixel coverage. A published candidate, not a new discovery.",
+    "type": "analysis"
+  }
+]

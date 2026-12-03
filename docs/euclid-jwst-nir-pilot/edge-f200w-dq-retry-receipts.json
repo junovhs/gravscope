@@ -1,0 +1,250 @@
+[
+  {
+    "id": "L009851-dither0",
+    "band": "F200W",
+    "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00002_nrca4_cal.fits",
+    "file": "stamps/L009851-dither0-F200W.fits",
+    "range": [
+      9577332,
+      12232447
+    ],
+    "bytes": 2770316,
+    "science_fraction": 0.976157234835649,
+    "sample_pixel_scale_arcsec": [
+      0.030866954883259766,
+      0.030955027912106265
+    ],
+    "observed_center_xy": [
+      161.71532819164895,
+      162.4446715016013
+    ],
+    "shape": [
+      325,
+      227
+    ],
+    "sha256": "fa6c64127c94a685ed7b09963aff4d1405f8e32d4fb96305f1ccd7b69183f702",
+    "extra_ranges": [
+      [
+        0,
+        115199
+      ],
+      [
+        10044504,
+        11765503
+      ],
+      [
+        16813440,
+        16842239
+      ],
+      [
+        26826264,
+        28547263
+      ],
+      [
+        33595200,
+        33623999
+      ],
+      [
+        43608024,
+        45329023
+      ]
+    ],
+    "extra_range_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00002_nrca4_cal.fits",
+    "edge_fits_native_bounds": [
+      1878,
+      2048,
+      1221,
+      1432
+    ],
+    "sample_scale": [
+      0.030866954883259766,
+      0.030955027912106265
+    ]
+  },
+  {
+    "id": "L009851-dither1",
+    "band": "F200W",
+    "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00004_nrca4_cal.fits",
+    "file": "stamps/L009851-dither1-F200W.fits",
+    "range": [
+      9593752,
+      12248831
+    ],
+    "bytes": 2770280,
+    "science_fraction": 0.9755681016231474,
+    "sample_pixel_scale_arcsec": [
+      0.030866954654058126,
+      0.030955027682267083
+    ],
+    "observed_center_xy": [
+      161.9049333679202,
+      161.7138643480423
+    ],
+    "shape": [
+      325,
+      218
+    ],
+    "sha256": "235ec1dd337e35e518631c9fdf026ada1d06560e695f9b25820b46ccc953483e",
+    "extra_ranges": [
+      [
+        0,
+        115199
+      ],
+      [
+        10060924,
+        11781887
+      ],
+      [
+        16813440,
+        16842239
+      ],
+      [
+        26842684,
+        28563647
+      ],
+      [
+        33595200,
+        33623999
+      ],
+      [
+        43624444,
+        45345407
+      ]
+    ],
+    "extra_range_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00004_nrca4_cal.fits",
+    "edge_fits_native_bounds": [
+      1887,
+      2048,
+      1223,
+      1434
+    ],
+    "sample_scale": [
+      0.030866954654058126,
+      0.030955027682267083
+    ]
+  },
+  {
+    "id": "L009851-dither2",
+    "band": "F200W",
+    "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00003_nrca4_cal.fits",
+    "file": "stamps/L009851-dither2-F200W.fits",
+    "range": [
+      9323396,
+      11978495
+    ],
+    "bytes": 2770300,
+    "science_fraction": 0.9760055191445326,
+    "sample_pixel_scale_arcsec": [
+      0.03086695476675169,
+      0.030955027795274273
+    ],
+    "observed_center_xy": [
+      161.85090268520753,
+      162.24206100463493
+    ],
+    "shape": [
+      325,
+      223
+    ],
+    "sha256": "0605ccc51bb126b86063b7ac813cd659024348fd8506da70fc30147912994e35",
+    "extra_ranges": [
+      [
+        0,
+        115199
+      ],
+      [
+        9790568,
+        11511551
+      ],
+      [
+        16813440,
+        16842239
+      ],
+      [
+        26572328,
+        28293311
+      ],
+      [
+        33595200,
+        33623999
+      ],
+      [
+        43354088,
+        45075071
+      ]
+    ],
+    "extra_range_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00003_nrca4_cal.fits",
+    "edge_fits_native_bounds": [
+      1882,
+      2048,
+      1190,
+      1401
+    ],
+    "sample_scale": [
+      0.03086695476675169,
+      0.030955027795274273
+    ]
+  },
+  {
+    "id": "L009851-dither3",
+    "band": "F200W",
+    "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00001_nrca4_cal.fits",
+    "file": "stamps/L009851-dither3-F200W.fits",
+    "range": [
+      9339816,
+      11994879
+    ],
+    "bytes": 2770264,
+    "science_fraction": 0.9753846153846154,
+    "sample_pixel_scale_arcsec": [
+      0.03086695500633059,
+      0.03095502803554687
+    ],
+    "observed_center_xy": [
+      162.0359493655635,
+      161.55426033116714
+    ],
+    "shape": [
+      325,
+      214
+    ],
+    "sha256": "b532474507ba076668c01d15c09ebd5bbaec72145e5ea54262161bc500d8818b",
+    "extra_ranges": [
+      [
+        0,
+        115199
+      ],
+      [
+        9806988,
+        11527935
+      ],
+      [
+        16813440,
+        16842239
+      ],
+      [
+        26588748,
+        28309695
+      ],
+      [
+        33595200,
+        33623999
+      ],
+      [
+        43370508,
+        45091455
+      ]
+    ],
+    "extra_range_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw10790/jw10790005001/jw10790005001_08201_00001_nrca4_cal.fits",
+    "edge_fits_native_bounds": [
+      1891,
+      2048,
+      1192,
+      1403
+    ],
+    "sample_scale": [
+      0.03086695500633059,
+      0.03095502803554687
+    ]
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "tag": "Euclid-VIS-science",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101542816-8828D4_20250809T013909.433423Z_00.00.fits",
+    "path": "patches/Euclid-VIS-science.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        164977532,
+        192683455
+      ]
+    ],
+    "native_bounds": [
+      4343,
+      5024,
+      4043,
+      4723
+    ],
+    "native_shape": [
+      680,
+      681
+    ],
+    "sha256": "a618045f44baaaeb859fe7079d4e1448304459b9f85cd9834cf3961287937d73",
+    "sample_scale": [
+      0.100000000000008,
+      0.100000000000008
+    ],
+    "bunit": "ADU/s",
+    "success": true
+  },
+  {
+    "tag": "Euclid-VIS-rms",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101542816-F3ABD4_20250516T193303.350745Z_00.00.fits",
+    "path": "patches/Euclid-VIS-rms.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        164977532,
+        192683455
+      ]
+    ],
+    "native_bounds": [
+      4343,
+      5024,
+      4043,
+      4723
+    ],
+    "native_shape": [
+      680,
+      681
+    ],
+    "sha256": "4d0e358893222e0a5823fd110f05934946927be80626ebcdcb92436137bb3a05",
+    "sample_scale": [
+      0.100000000000008,
+      0.100000000000008
+    ],
+    "bunit": "ADU/s",
+    "success": true
+  },
+  {
+    "tag": "Euclid-H-science",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101542816-F140F2_20250808T170736.646804Z_00.00.fits",
+    "path": "patches/Euclid-H-science.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        164977532,
+        192683455
+      ]
+    ],
+    "native_bounds": [
+      4343,
+      5024,
+      4043,
+      4723
+    ],
+    "native_shape": [
+      680,
+      681
+    ],
+    "sha256": "3379cc3fa02303a7aef14acb42f37b062a61093313a23a8bbf01139fca68b4a4",
+    "sample_scale": [
+      0.100000000000008,
+      0.100000000000008
+    ],
+    "bunit": "ELECTRON/s",
+    "success": true
+  },
+  {
+    "tag": "Euclid-H-rms",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101542816-CFA3A4_20250516T183653.987319Z_00.00.fits",
+    "path": "patches/Euclid-H-rms.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        164977532,
+        192683455
+      ]
+    ],
+    "native_bounds": [
+      4343,
+      5024,
+      4043,
+      4723
+    ],
+    "native_shape": [
+      680,
+      681
+    ],
+    "sha256": "36442c0428ed84236d7be88ca77567f5e14866c49a90021314e7220f645b8d15",
+    "sample_scale": [
+      0.100000000000008,
+      0.100000000000008
+    ],
+    "bunit": "ELECTRON/s",
+    "success": true
+  },
+  {
+    "tag": "F090W-rms",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F090W_drz_rms.fits",
+    "path": "patches/F090W-rms.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "e32fca564b3735260ad8184be9337fc7d43a972925c70ff36bed734b7d4f4811",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F090W-sci",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+    "path": "patches/F090W-sci.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "fcba5c0ea27b1f4171f28489ac68a8e3eba44335937003450a80bdb9da7e4a07",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F150W-rms",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+    "success": false,
+    "error": "<HTTPError 503: 'Service Unavailable'>"
+  },
+  {
+    "tag": "F150W-sci",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+    "path": "patches/F150W-sci.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "2fa7cd5e8e6564018ac5f2ca301d5124040f1fe19821b33a05beedb2cab9c33b",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F277W-rms",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+    "path": "patches/F277W-rms.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "0e286ab89d6b0c95155bbead02c2e1a0f06ad5fa3ff2abd213b36d24e89c8f6f",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F277W-sci",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+    "path": "patches/F277W-sci.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "27de3f8149bce52cdaf0602c61cec3f5fa0853f310c0d602ee476b0e87bf3736",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F356W-rms",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+    "path": "patches/F356W-rms.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "8a1e5a377bb54ff8796f1b31d859b09cc6760dfe7882b66bbd3c70df504d8afb",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F356W-sci",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+    "path": "patches/F356W-sci.fits",
+    "ranges": [
+      [
+        0,
+        28799
+      ],
+      [
+        17167424,
+        53749847
+      ]
+    ],
+    "native_bounds": [
+      1049,
+      3209,
+      1011,
+      3170
+    ],
+    "native_shape": [
+      2159,
+      2160
+    ],
+    "sha256": "199933c935da581aa15b94532a820bc91305666d456fb17b9e339669fe852bce",
+    "sample_scale": [
+      0.0315000000000001,
+      0.0315000000000001
+    ],
+    "bunit": "MJy/sr",
+    "success": true
+  },
+  {
+    "tag": "F444W-rms",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+    "success": false,
+    "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+    "tag": "F444W-sci",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0959p0200/beacon_0959p0200_DRZ_IMAGES/beacon_0959p0200_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+    "success": false,
+    "error": "URLError(TimeoutError('timed out'))"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "target": "3005",
+    "archive": "mast",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "payload": {
+      "service": "Mast.Caom.Filtered.Position",
+      "params": {
+        "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+        "position": "149.8239288330078, 1.9816441535949707, 0.004166666666666667",
+        "filters": [
+          {
+            "paramName": "dataproduct_type",
+            "values": [
+              "spectrum"
+            ]
+          }
+        ]
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "error": "The read operation timed out"
+  },
+  {
+    "target": "3005",
+    "archive": "dawn",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.8239288330078%2C1.9816441535949707&size=12&output=csv",
+    "payload": null,
+    "http_status": 200,
+    "bytes": 391,
+    "filename": "3005-dawn.csv",
+    "sha256": "7092b3d6f044b39ae187ccd875f6db36f91f3ea9848a2d58bbbf09e0ec874ea3",
+    "first_lines": [
+      "Nothing found for ",
+      "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+      "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+    ]
+  },
+  {
+    "target": "3012",
+    "archive": "mast",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "payload": {
+      "service": "Mast.Caom.Filtered.Position",
+      "params": {
+        "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+        "position": "149.8241424560547, 1.98136568069458, 0.004166666666666667",
+        "filters": [
+          {
+            "paramName": "dataproduct_type",
+            "values": [
+              "spectrum"
+            ]
+          }
+        ]
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "http_status": 200,
+    "bytes": 1890,
+    "filename": "3012-mast.json",
+    "sha256": "5d412f638cf003749dc0b4e6c4c13595f21ac1e53f4b55c43183de748ed2b0d3",
+    "archive_status": "COMPLETE",
+    "row_count": 8,
+    "paging": {
+      "page": 1,
+      "pageSize": 500,
+      "pagesFiltered": 1,
+      "rows": 8,
+      "rowsFiltered": 8,
+      "rowsTotal": 8
+    }
+  },
+  {
+    "target": "3012",
+    "archive": "dawn",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.8241424560547%2C1.98136568069458&size=12&output=csv",
+    "payload": null,
+    "http_status": 200,
+    "bytes": 391,
+    "filename": "3012-dawn.csv",
+    "sha256": "9a660d36f3f366e2f79bdd56e00080d8516c6f78a49fd33984a7da32e2e0cf8c",
+    "first_lines": [
+      "Nothing found for ",
+      "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+      "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+    ]
+  }
+]

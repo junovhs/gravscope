@@ -1,0 +1,342 @@
+[
+  {
+    "target": "3005",
+    "archive": "mast",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "payload": {
+      "service": "Mast.Caom.Filtered.Position",
+      "params": {
+        "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+        "position": "149.8239288330078, 1.9816441535949707, 0.004166666666666667",
+        "filters": [
+          {
+            "paramName": "dataproduct_type",
+            "values": [
+              "spectrum"
+            ]
+          }
+        ]
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "target": "3005",
+    "archive": "dawn",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.8239288330078%2C1.9816441535949707&size=12&output=csv",
+    "payload": null,
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "target": "3005",
+    "archive": "cosmos2020c",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8239288330078%2C1.9816441535949707%29%29+AS+dist_deg+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8239288330078%2C1.9816441535949707%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 137,
+    "filename": "3005-cosmos2020c.csv",
+    "sha256": "95a5a942eec09227c2fbcc5e69df42f1cf4edf2071c53b12e74515ed1ecdaf22",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg",
+      "585074,149.824016,1.981569,1.6754,9.699,9.612,9.797,0.414144"
+    ]
+  },
+  {
+    "target": "3005",
+    "archive": "cosmos2020f",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8239288330078%2C1.9816441535949707%29%29+AS+dist_deg+FROM+cosmos2020f+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8239288330078%2C1.9816441535949707%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 137,
+    "filename": "3005-cosmos2020f.csv",
+    "sha256": "69f37363781ab920e58a8e1d7c31cfce09125fe649636bda2cf6540c135917e0",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg",
+      "241198,149.823983,1.981615,1.7055,9.834,9.774,9.886,0.221577"
+    ]
+  },
+  {
+    "target": "3012",
+    "archive": "mast",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "payload": {
+      "service": "Mast.Caom.Filtered.Position",
+      "params": {
+        "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+        "position": "149.8241424560547, 1.98136568069458, 0.004166666666666667",
+        "filters": [
+          {
+            "paramName": "dataproduct_type",
+            "values": [
+              "spectrum"
+            ]
+          }
+        ]
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "target": "3012",
+    "archive": "dawn",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.8241424560547%2C1.98136568069458&size=12&output=csv",
+    "payload": null,
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "target": "3012",
+    "archive": "cosmos2020c",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8241424560547%2C1.98136568069458%29%29+AS+dist_deg+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8241424560547%2C1.98136568069458%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 137,
+    "filename": "3012-cosmos2020c.csv",
+    "sha256": "4474a8e779a6c7167438c346a4d4716794b08ea51be705b937404b0f120e8207",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg",
+      "585074,149.824016,1.981569,1.6754,9.699,9.612,9.797,0.862408"
+    ]
+  },
+  {
+    "target": "3012",
+    "archive": "cosmos2020f",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8241424560547%2C1.98136568069458%29%29+AS+dist_deg+FROM+cosmos2020f+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8241424560547%2C1.98136568069458%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "3012-cosmos2020f.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  },
+  {
+    "target": "3144",
+    "archive": "mast",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "payload": {
+      "service": "Mast.Caom.Filtered.Position",
+      "params": {
+        "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+        "position": "149.82357788085938, 1.9818089008331299, 0.004166666666666667",
+        "filters": [
+          {
+            "paramName": "dataproduct_type",
+            "values": [
+              "spectrum"
+            ]
+          }
+        ]
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "http_status": 200,
+    "bytes": 1890,
+    "filename": "3144-mast.json",
+    "sha256": "5d412f638cf003749dc0b4e6c4c13595f21ac1e53f4b55c43183de748ed2b0d3",
+    "archive_status": "COMPLETE",
+    "row_count": 8,
+    "paging": {
+      "page": 1,
+      "pageSize": 500,
+      "pagesFiltered": 1,
+      "rows": 8,
+      "rowsFiltered": 8,
+      "rowsTotal": 8
+    }
+  },
+  {
+    "target": "3144",
+    "archive": "dawn",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.82357788085938%2C1.9818089008331299&size=12&output=csv",
+    "payload": null,
+    "http_status": 200,
+    "bytes": 391,
+    "filename": "3144-dawn.csv",
+    "sha256": "4e7cb3672ee8acc6c960704bd5b76bf9a82feb6eea77cb6d52221652f7217d10",
+    "first_lines": [
+      "Nothing found for ",
+      "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+      "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+    ]
+  },
+  {
+    "target": "3144",
+    "archive": "cosmos2020c",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.82357788085938%2C1.9818089008331299%29%29+AS+dist_deg+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.82357788085938%2C1.9818089008331299%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "3144-cosmos2020c.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  },
+  {
+    "target": "3144",
+    "archive": "cosmos2020f",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.82357788085938%2C1.9818089008331299%29%29+AS+dist_deg+FROM+cosmos2020f+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.82357788085938%2C1.9818089008331299%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "3144-cosmos2020f.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  },
+  {
+    "target": "3114",
+    "archive": "mast",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "payload": {
+      "service": "Mast.Caom.Filtered.Position",
+      "params": {
+        "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+        "position": "149.8241729736328, 1.9814326763153076, 0.004166666666666667",
+        "filters": [
+          {
+            "paramName": "dataproduct_type",
+            "values": [
+              "spectrum"
+            ]
+          }
+        ]
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "http_status": 200,
+    "bytes": 1890,
+    "filename": "3114-mast.json",
+    "sha256": "5d412f638cf003749dc0b4e6c4c13595f21ac1e53f4b55c43183de748ed2b0d3",
+    "archive_status": "COMPLETE",
+    "row_count": 8,
+    "paging": {
+      "page": 1,
+      "pageSize": 500,
+      "pagesFiltered": 1,
+      "rows": 8,
+      "rowsFiltered": 8,
+      "rowsTotal": 8
+    }
+  },
+  {
+    "target": "3114",
+    "archive": "dawn",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.8241729736328%2C1.9814326763153076&size=12&output=csv",
+    "payload": null,
+    "http_status": 200,
+    "bytes": 391,
+    "filename": "3114-dawn.csv",
+    "sha256": "70a1e9373868cb3b159a1718b5b7415ca20b3fc6afff1730e2d9f12d530a1ea2",
+    "first_lines": [
+      "Nothing found for ",
+      "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+      "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+    ]
+  },
+  {
+    "target": "3114",
+    "archive": "cosmos2020c",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8241729736328%2C1.9814326763153076%29%29+AS+dist_deg+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8241729736328%2C1.9814326763153076%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 137,
+    "filename": "3114-cosmos2020c.csv",
+    "sha256": "5f4efa3dd8e70543b1360d128a049dd1cbf45dab822377fd8cadba5a721481e3",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg",
+      "585074,149.824016,1.981569,1.6754,9.699,9.612,9.797,0.748263"
+    ]
+  },
+  {
+    "target": "3114",
+    "archive": "cosmos2020f",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8241729736328%2C1.9814326763153076%29%29+AS+dist_deg+FROM+cosmos2020f+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8241729736328%2C1.9814326763153076%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "3114-cosmos2020f.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  },
+  {
+    "target": "4145",
+    "archive": "cosmos2020c",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.83651733398438%2C1.9845856428146362%29%29+AS+dist_deg+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.83651733398438%2C1.9845856428146362%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 137,
+    "filename": "4145-cosmos2020c.csv",
+    "sha256": "3dbc1ffeb5780459a79c7c18dd19adf6d18c07d5c648e27903bd9adecbfd88b0",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg",
+      "588761,149.836536,1.984586,0.6725,8.793,8.751,8.840,0.068309"
+    ]
+  },
+  {
+    "target": "4145",
+    "archive": "cosmos2020f",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.83651733398438%2C1.9845856428146362%29%29+AS+dist_deg+FROM+cosmos2020f+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.83651733398438%2C1.9845856428146362%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 137,
+    "filename": "4145-cosmos2020f.csv",
+    "sha256": "9534fe70841b2ee85a0553b2f39225293e1f19a127a5f6f6f61e6242962745db",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg",
+      "279233,149.836531,1.984584,0.6692,8.661,8.620,8.700,0.049968"
+    ]
+  },
+  {
+    "target": "4289",
+    "archive": "cosmos2020c",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8368682861328%2C1.9842004776000977%29%29+AS+dist_deg+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8368682861328%2C1.9842004776000977%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "4289-cosmos2020c.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  },
+  {
+    "target": "4289",
+    "archive": "cosmos2020f",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.8368682861328%2C1.9842004776000977%29%29+AS+dist_deg+FROM+cosmos2020f+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8368682861328%2C1.9842004776000977%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "4289-cosmos2020f.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  },
+  {
+    "target": "4226",
+    "archive": "cosmos2020c",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.83604431152344%2C1.9841245412826538%29%29+AS+dist_deg+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.83604431152344%2C1.9841245412826538%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "4226-cosmos2020c.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  },
+  {
+    "target": "4226",
+    "archive": "cosmos2020f",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+12+id%2Cra%2Cdec%2Clp_zbest%2Clp_mass_med%2Clp_mass_med_min68%2Clp_mass_med_max68%2CDISTANCE%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CPOINT%28%27ICRS%27%2C149.83604431152344%2C1.9841245412826538%29%29+AS+dist_deg+FROM+cosmos2020f+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.83604431152344%2C1.9841245412826538%2C0.00025%29%29%3D1+ORDER+BY+dist_deg",
+    "http_status": 200,
+    "bytes": 76,
+    "filename": "4226-cosmos2020f.csv",
+    "sha256": "d281518155b7778c34431cbe6bc821f672356f7bf2ae6aa0b8e29711ddc862fd",
+    "first_lines": [
+      "id,ra,dec,lp_zbest,lp_mass_med,lp_mass_med_min68,lp_mass_med_max68,dist_deg"
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "fit_params": [
+    {
+      "robust_residual": 0.01745540638249299,
+      "center_offset": [
+        -0.03,
+        -0.03
+      ],
+      "axis_ratio": 0.96,
+      "theta_image_rad": 1.5707963267948966
+    },
+    {
+      "robust_residual": 0.01791977618826962,
+      "center_offset": [
+        -0.03,
+        -0.06
+      ],
+      "axis_ratio": 0.96,
+      "theta_image_rad": 1.5707963267948966
+    },
+    {
+      "robust_residual": 0.017721742608299004,
+      "center_offset": [
+        -0.03,
+        -0.03
+      ],
+      "axis_ratio": 0.96,
+      "theta_image_rad": 1.5707963267948966
+    },
+    {
+      "robust_residual": 0.01781051937839971,
+      "center_offset": [
+        -0.03,
+        -0.03
+      ],
+      "axis_ratio": 0.96,
+      "theta_image_rad": 1.5707963267948966
+    }
+  ],
+  "north_arc": {
+    "mean": 0.42219528702625064,
+    "per_dither": [
+      0.45817511362677227,
+      0.42891911526016674,
+      0.4386291319828038,
+      0.4173955565349329
+    ]
+  },
+  "south_opposed": {
+    "mean": 0.0006032085688939303,
+    "per_dither": [
+      0.004493010325179863,
+      -0.010790728650871667,
+      0.0023514349816536025,
+      0.009183672381563219
+    ]
+  },
+  "south_inner": {
+    "mean": 0.397704715929972,
+    "per_dither": [
+      0.412000272016119,
+      0.2733047067657421,
+      0.3905840179232115,
+      0.41061456445954125
+    ]
+  },
+  "units": "cal SCI surface brightness, DQ bits 1, 2, 4, 8 masked; detection diagnostic not calibrated photometric error"
+}
