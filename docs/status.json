@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:04:49.556Z",
-  "valid_until": "2026-12-03T17:34:49.556Z",
+  "observed_at": "2026-12-03T17:05:27.687Z",
+  "valid_until": "2026-12-03T17:35:27.687Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -52,7 +52,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 5,
+  "completed_agents": 6,
   "agents": [
     {
       "id": "jwst",
@@ -71,9 +71,9 @@
     {
       "id": "egs",
       "title": "EGS early-galaxy pairs",
-      "state": "running",
-      "assignment": "Check candidate source geometry and public spectra near the 1420+5252 pair.",
-      "changed_at": "2026-12-03T16:55:48.481Z"
+      "state": "finished",
+      "assignment": "Verified public spectra for two early-galaxy anchors. Neither neighborhood supplied a defensible strong-lens candidate.",
+      "changed_at": "2026-12-03T17:05:27.687Z"
     }
   ],
   "agent_events": [
@@ -118,6 +118,12 @@
       "agent": "Euclid × JWST",
       "event": "Started",
       "detail": "Testing a withheld-image prediction for the COSMOS reserve 14138/14363."
+    },
+    {
+      "at": "2026-12-03T17:05:27.687Z",
+      "agent": "EGS early-galaxy pairs",
+      "event": "Finished",
+      "detail": "Verified public spectra for two early-galaxy anchors. Neither neighborhood supplied a defensible strong-lens candidate."
     }
   ]
 }
