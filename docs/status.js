@@ -21,23 +21,32 @@ function render(){
  $('fetch-status').textContent=fetchNote;
  if(!record){$('freshness').textContent='Unavailable';$('freshness').classList.add('warning');return;}
  const s=record, stale=Date.now()>Date.parse(s.valid_until);
- $('freshness').textContent=stale?'STATUS EXPIRED':s.state==='working'?'WORKING':'WORK QUEUED';
+ const c=s.coordinator, cHasExpiry=c&&Number.isFinite(Date.parse(c.valid_until));
+ const coordinating=Boolean(!stale&&(cHasExpiry?c.state==='working'&&Date.now()<=Date.parse(c.valid_until):s.coordinator_active===true));
+ $('freshness').textContent=stale?'STATUS EXPIRED':(coordinating||s.active_agents>0)?'WORKING':'WORK QUEUED';
  $('freshness').classList.toggle('warning',stale);
  $('snapshot').textContent='Recorded '+date(s.observed_at)+(stale?' · No current activity verified':'');
  $('next-run').textContent=Number.isFinite(Date.parse(s.next_checkpoint_at))?'Next scheduled run: '+date(s.next_checkpoint_at):'';
  $('agents').textContent=stale?'–':String(s.active_agents);
  $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':(Number.isInteger(s.completed_agents)?s.completed_agents+' research assignments completed. ':'')+
-   (s.coordinator_active?'Coordinator is also active.':'Coordinator is counted separately.');
+   (coordinating?'Dot is working separately.':'Only research helpers are counted here.');
  $('coverage').textContent=s.coverage.visual_fields+' / '+s.coverage.published_fields;
  $('coverage-note').textContent=s.coverage.visual_fields+' of '+s.coverage.archive_fields+' including supplementary archive entries.';
  $('confirmed').textContent=String(s.confirmed_lenses);
  const jobs=s.agents??[];
  const working=jobs.filter(j=>j.state==='running');
+ const helperCount=working.length;
  $('work-summary').textContent=stale?'Last known assignments. Live activity could not be verified.':
-   (working.length?working.length+' research assignment'+(working.length===1?'':'s')+' running.': 'Next assignments are queued; none is marked running.');
- const taskEntries=jobs.map(j=>line(j.title+(stale?'':' · '+j.state),j.assignment,j.changed_at));
- $('work').replaceChildren(...taskEntries,...s.workstreams.filter(w=>!jobs.some(j=>j.title===w.title))
-    .map(w=>line(w.title+(stale?'':' · '+w.state),w.detail)));
+   (coordinating?'Dot is working. ':'')+
+   (helperCount?helperCount+' research helper'+(helperCount===1?' is':'s are')+' running.':
+     coordinating?'No research helpers are running.':'No current work is verified. Next assignments are listed below.');
+ const taskEntries=[...working,...jobs.filter(j=>j.state!=='running')]
+   .map(j=>line(j.title+(stale?'':' · '+j.state),j.assignment,j.changed_at));
+ const dot=coordinating?[line('Dot · Working',cHasExpiry?c.assignment:'Coordinating the research and verifying results.',cHasExpiry?c.changed_at:s.observed_at)]:[];
+ const workstreams=s.workstreams.filter(w=>!jobs.some(j=>j.title===w.title))
+   .map(w=>line(w.title+(stale?'':' · '+w.state),w.detail));
+ const runningEntries=taskEntries.slice(0,helperCount), pastEntries=taskEntries.slice(helperCount);
+ $('work').replaceChildren(...dot,...runningEntries,...workstreams,...pastEntries);
  const events=[...(s.agent_events??[])].reverse();
  $('events').replaceChildren(...(events.length?events.map(e=>line(e.event+' · '+e.agent,e.detail,e.at)):
    [line('No events recorded','Agent starts and stops will appear here as they are logged.')]));
