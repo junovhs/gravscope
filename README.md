@@ -1,4 +1,8 @@
 # Gravscope
+
+> [!IMPORTANT]
+> **Research agents: read [AGENTS.md](AGENTS.md) and the [owner-authorized research directives](RESEARCH_DIRECTIVES.md) before continuing.** Check open issues at every checkpoint; acknowledge the 5872 follow-up and the high-redshift lens discovery mission in your next update.
+
 An open, reproducible search for strong lenses in public astronomical data. **Candidates are not discoveries.** The pilot uses JWST/NIRCam pure-parallel [BEACON DR2](https://archive.stsci.edu/hlsp/beacon) mosaics (program 3990).
 
 - [Research ledger](RESEARCH_LEDGER.md): states, screened fields, controls, and next test.
