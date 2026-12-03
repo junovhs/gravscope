@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T22:40:34.048Z",
-  "valid_until": "2026-12-03T23:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-03T23:31:28.991Z",
+  "valid_until": "2026-12-04T00:16:28.991Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 29,
@@ -12,19 +12,14 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Fresh BEACON visual search",
-      "state": "queued",
-      "detail": "Broaden 0332−2749 or 1526+3560, with masks to avoid re-counting adjacent fields."
+      "title": "BEACON field coverage",
+      "state": "working",
+      "detail": "Checking access to the remaining fields and preparing image and weight validation."
     },
     {
-      "title": "Complementary earlier-field review",
-      "state": "queued",
-      "detail": "Select earlier sky with frozen exclusions and usable red-band depth."
-    },
-    {
-      "title": "Independent spectroscopic and Euclid checks",
-      "state": "queued",
-      "detail": "Use a disjoint area, with exact public spectra and multiband footprint verification."
+      "title": "PRIMER-UDS spectrum-first search",
+      "state": "working",
+      "detail": "Joining published high-redshift targets to separately measured spectra."
     }
   ],
   "results": [
@@ -59,7 +54,7 @@
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1430.md"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 39,
   "agents": [
     {
@@ -321,6 +316,11 @@
       "detail": "104 additional centers and nine separate source-first neighborhoods. The strongest cases failed held-out or brightness predictions."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T23:30:00Z",
-  "coordinator": null
+  "next_checkpoint_at": "2026-12-04T00:30:00Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Checking fresh BEACON image access and testing published PRIMER-UDS targets against foreground spectroscopy.",
+    "changed_at": "2026-12-03T23:31:28.991Z",
+    "valid_until": "2026-12-04T00:16:28.991Z"
+  }
 }
