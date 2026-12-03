@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:19:30.983Z",
-  "valid_until": "2026-12-03T17:49:30.983Z",
+  "observed_at": "2026-12-03T17:21:01.790Z",
+  "valid_until": "2026-12-03T17:51:01.790Z",
   "state": "working",
   "active_agents": 1,
   "coverage": {
@@ -34,6 +34,12 @@
   ],
   "results": [
     {
+      "title": "Four targeted early-galaxy screens completed",
+      "detail": "Checked 0338−0454, 2325−1203, 2304−6250, and 1114+3235. None advanced; targeted checks do not increase full visual-pilot coverage.",
+      "at": "2026-12-03T17:21:01.790Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
+    },
+    {
       "title": "Fresh visual pilot of 0442−4613",
       "detail": "108 morphology and 10 paired cutouts inspected. None passed; stellar diffraction is a prominent failure mode.",
       "at": "2026-12-03T17:11:27.152Z",
@@ -50,12 +56,6 @@
       "detail": "108 morphology stamps, 22 paired stamps, four published early-galaxy directions; none advanced.",
       "at": "2026-12-03T17:07:14.639Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/fields/0227-5319/post-calibration/README.md"
-    },
-    {
-      "title": "Reviewed COSMOS and EGS high-redshift neighborhoods",
-      "detail": "COSMOS 14138/14363 remains in reserve; EGS provides verified spectra, not a verified lens.",
-      "at": "2026-12-03T17:07:14.639Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
     }
   ],
   "coordinator_active": true,

@@ -25,7 +25,7 @@ function render(){
  $('freshness').classList.toggle('warning',stale);
  $('snapshot').textContent='Recorded '+date(s.observed_at)+(stale?' · No current activity verified':'');
  $('agents').textContent=stale?'–':String(s.active_agents);
- $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':(Number.isInteger(s.completed_agents)?s.completed_agents+' research agents finished the last checkpoint. ':'')+
+ $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':(Number.isInteger(s.completed_agents)?s.completed_agents+' research assignments completed. ':'')+
    (s.coordinator_active?'Coordinator is also active.':'Coordinator is counted separately.');
  $('coverage').textContent=s.coverage.visual_fields+' / '+s.coverage.published_fields;
  $('coverage-note').textContent=s.coverage.visual_fields+' of '+s.coverage.archive_fields+' including supplementary archive entries.';

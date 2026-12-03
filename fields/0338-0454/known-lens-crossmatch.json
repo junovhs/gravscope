@@ -1,0 +1,134 @@
+{
+  "LensCat": [
+    {
+      "name": "702",
+      "nearest": "DESI-054.2674-04.8785",
+      "nearest_arcsec": 697.6392739263867,
+      "nearest_coordinates": [
+        "54.26742",
+        "-4.8785"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "DESI-054.2674-04.8785",
+        "RA [deg]": "54.26742",
+        "DEC [deg]": "-4.8785",
+        "zlens": "0.386",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Huang et al. (2021) - arXiv:2005.04730"
+      }
+    },
+    {
+      "name": "10032",
+      "nearest": "DESI-054.2674-04.8785",
+      "nearest_arcsec": 715.5250620788815,
+      "nearest_coordinates": [
+        "54.26742",
+        "-4.8785"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "DESI-054.2674-04.8785",
+        "RA [deg]": "54.26742",
+        "DEC [deg]": "-4.8785",
+        "zlens": "0.386",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Huang et al. (2021) - arXiv:2005.04730"
+      }
+    }
+  ],
+  "LensCat_sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+  "ECLIPSE": [
+    {
+      "name": "702",
+      "nearest": "EUCL-DR1-L003778",
+      "nearest_arcsec": 56565.22565286267,
+      "nearest_coordinates": [
+        "62.4494100892",
+        "-18.5741564527"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L003778",
+        "euclj_name": "J040947.858-183426.96",
+        "RA_obj": "62.4494100892",
+        "DEC_obj": "-18.5741564527",
+        "Expert_Grade": "A",
+        "Expert_Score": "2.990480538346702",
+        "grade_list": "['A', 'C', 'B', 'A', 'B', 'A', 'A', 'B', 'A', 'A']",
+        "Search_campaign": "Systematic",
+        "tile": "102056797",
+        "tile_origin": "Systematic",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.9929881691932678",
+        "NN2_score": "0.32380113",
+        "NN3_score": "0.7406969666481018",
+        "NN4_score": "0.7729955315589905",
+        "NN5_score": "0.7584270123",
+        "Ensemble_score": "0.9652521571293224",
+        "SWC_score": "0.9999902936224302",
+        "SWR_score": "0.9972629498342171",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "-624494100185741564",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102056797RA0624494100892DECNEG0185741564527"
+      }
+    },
+    {
+      "name": "10032",
+      "nearest": "EUCL-DR1-L003778",
+      "nearest_arcsec": 56745.062767633404,
+      "nearest_coordinates": [
+        "62.4494100892",
+        "-18.5741564527"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L003778",
+        "euclj_name": "J040947.858-183426.96",
+        "RA_obj": "62.4494100892",
+        "DEC_obj": "-18.5741564527",
+        "Expert_Grade": "A",
+        "Expert_Score": "2.990480538346702",
+        "grade_list": "['A', 'C', 'B', 'A', 'B', 'A', 'A', 'B', 'A', 'A']",
+        "Search_campaign": "Systematic",
+        "tile": "102056797",
+        "tile_origin": "Systematic",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.9929881691932678",
+        "NN2_score": "0.32380113",
+        "NN3_score": "0.7406969666481018",
+        "NN4_score": "0.7729955315589905",
+        "NN5_score": "0.7584270123",
+        "Ensemble_score": "0.9652521571293224",
+        "SWC_score": "0.9999902936224302",
+        "SWR_score": "0.9972629498342171",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "-624494100185741564",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102056797RA0624494100892DECNEG0185741564527"
+      }
+    }
+  ],
+  "ECLIPSE_sha256": "5486e82867a0209767d542478b5375413f68bc8adf033f157da940b4c6f75438"
+}
