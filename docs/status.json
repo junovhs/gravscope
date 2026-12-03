@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T16:54:16.909Z",
-  "valid_until": "2026-12-03T17:24:16.909Z",
+  "observed_at": "2026-12-03T16:55:02.139Z",
+  "valid_until": "2026-12-03T17:25:02.139Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -18,8 +18,8 @@
     },
     {
       "title": "Euclid × JWST",
-      "state": "reviewed",
-      "detail": "Deep-mode candidate selection and 24 archive cutouts verified. No confirmed lens."
+      "state": "working",
+      "detail": "Checking published COSMOS selections and native Euclid/JWST data for overlooked promising configurations."
     },
     {
       "title": "Detector calibration",
@@ -60,6 +60,13 @@
       "state": "running",
       "assignment": "Visually screen BEACON 0227−5319 after the frozen detector experiment.",
       "changed_at": "2026-12-03T16:54:16.909Z"
+    },
+    {
+      "id": "euclid",
+      "title": "Euclid × JWST",
+      "state": "running",
+      "assignment": "Compare small, pre-existing COSMOS candidate lists with independent JWST coverage and known lenses.",
+      "changed_at": "2026-12-03T16:54:33Z"
     }
   ],
   "agent_events": [
@@ -68,6 +75,12 @@
       "agent": "JWST candidate search",
       "event": "Started",
       "detail": "Reviewing BEACON 0227−5319 for previously undocumented lenses."
+    },
+    {
+      "at": "2026-12-03T16:54:33Z",
+      "agent": "Euclid × JWST",
+      "event": "Started",
+      "detail": "Compare small, pre-existing COSMOS candidate lists with independent JWST coverage and known lenses."
     }
   ]
 }

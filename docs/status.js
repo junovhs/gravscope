@@ -21,21 +21,32 @@ function render(){
  $('fetch-status').textContent=fetchNote;
  if(!record){$('freshness').textContent='Unavailable';$('freshness').classList.add('warning');return;}
  const s=record, stale=Date.now()>Date.parse(s.valid_until);
- $('freshness').textContent=stale?'STALE':s.state==='working'?'WORKING':'BETWEEN RUNS';
+ $('freshness').textContent=stale?'STATUS EXPIRED':s.state==='working'?'WORKING':'WORK QUEUED';
  $('freshness').classList.toggle('warning',stale);
  $('snapshot').textContent='Recorded '+date(s.observed_at)+(stale?' · No current activity verified':'');
  $('agents').textContent=stale?'–':String(s.active_agents);
- $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':'At the recorded check, including the coordinator when active.';
+ $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':(Number.isInteger(s.completed_agents)?s.completed_agents+' research agents finished the last checkpoint. ':'')+
+   (s.coordinator_active?'Coordinator is also active.':'Coordinator is counted separately.');
  $('coverage').textContent=s.coverage.visual_fields+' / '+s.coverage.published_fields;
  $('coverage-note').textContent=s.coverage.visual_fields+' of '+s.coverage.archive_fields+' including supplementary archive entries.';
  $('confirmed').textContent=String(s.confirmed_lenses);
- $('work').replaceChildren(...s.workstreams.map(w=>line(w.title+(stale?'':' · '+w.state),w.detail)));
+ const jobs=s.agents??[];
+ const working=jobs.filter(j=>j.state==='running');
+ $('work-summary').textContent=stale?'Last known assignments. Live activity could not be verified.':
+   (working.length?working.length+' research assignment'+(working.length===1?'':'s')+' running.': 'Next assignments are queued; none is marked running.');
+ const taskEntries=jobs.map(j=>line(j.title+(stale?'':' · '+j.state),j.assignment,j.changed_at));
+ $('work').replaceChildren(...taskEntries,...s.workstreams.filter(w=>!jobs.some(j=>j.title===w.title))
+    .map(w=>line(w.title+(stale?'':' · '+w.state),w.detail)));
+ const events=[...(s.agent_events??[])].reverse();
+ $('events').replaceChildren(...(events.length?events.map(e=>line(e.event+' · '+e.agent,e.detail,e.at)):
+   [line('No events recorded','Agent starts and stops will appear here as they are logged.')]));
+
  $('results').replaceChildren(...s.results.map(w=>line(w.title,w.detail,w.at,w.href)));
 }
 async function refresh(){
  for(const url of [REMOTE,new URL('status.json',location.href).href]){
   try{
-   const response=await fetch(url+'?t='+Math.floor(Date.now()/30000),{cache:'no-store',signal:AbortSignal.timeout(8000)});
+   const response=await fetch(url+'?t='+Math.floor(Date.now()/15000),{cache:'no-store',signal:AbortSignal.timeout(8000)});
    if(!response.ok)continue;
    const value=await response.json();
    if(!valid(value))continue;
@@ -47,5 +58,5 @@ async function refresh(){
  fetchNote='Unable to refresh from GitHub.';render();
 }
 refresh();
-setInterval(refresh,60000);
+setInterval(refresh,20000);
 setInterval(render,15000);
