@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T20:26:58.616Z",
+  "observed_at": "2026-12-03T20:33:31.243Z",
   "valid_until": "2026-12-03T21:12:00Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 24,
     "published_fields": 36,
@@ -71,7 +71,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 30,
+  "completed_agents": 32,
   "agents": [
     {
       "id": "jwst",
@@ -125,16 +125,16 @@
     {
       "id": "nexus1230",
       "title": "NEXUS and Euclid overlap",
-      "assignment": "Inspecting covered Webb and Euclid data around infrared-selected objects, optical comparisons and separate published controls.",
-      "state": "running",
-      "changed_at": "2026-12-03T20:26:17.871Z"
+      "assignment": "Reviewed six target and comparison neighborhoods and two published controls. The strongest apparent repeats failed.",
+      "state": "finished",
+      "changed_at": "2026-12-03T20:33:31.243Z"
     },
     {
       "id": "revisit1230",
       "title": "Earlier BEACON sky, second pass",
-      "assignment": "Searching for red, faint or one-sided features outside the original visual ranking.",
-      "state": "running",
-      "changed_at": "2026-12-03T20:26:39.297Z"
+      "assignment": "Reviewed 104 additional centers and one separate high-redshift neighborhood. No candidate passed native image checks.",
+      "state": "finished",
+      "changed_at": "2026-12-03T20:33:31.243Z"
     },
     {
       "id": "sky1230",
@@ -145,18 +145,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:51:35.819Z",
-      "agent": "BEACON 2059−4247 fresh field",
-      "event": "Finished",
-      "detail": "Reviewed 108 morphology stamps, all 87 shortlisted pairs and six native neighborhoods. No candidate advanced."
-    },
-    {
-      "at": "2026-12-03T18:29:36.849Z",
-      "agent": "2316−5910 first visual pilot",
-      "event": "Started",
-      "detail": "Screening native Webb images in an unpiloted southern BEACON field."
-    },
     {
       "at": "2026-12-03T18:29:51.225Z",
       "agent": "1227+2157 first visual pilot",
@@ -288,13 +276,25 @@
       "agent": "2252−1744 wider Webb search",
       "event": "Started",
       "detail": "Reviewing the first broad visual sample beyond this field’s previously checked distant galaxies."
+    },
+    {
+      "at": "2026-12-03T20:33:31.243Z",
+      "agent": "NEXUS and Euclid overlap",
+      "event": "Finished",
+      "detail": "Reviewed six target and comparison neighborhoods and two published controls. The strongest apparent repeats failed."
+    },
+    {
+      "at": "2026-12-03T20:33:31.243Z",
+      "agent": "Earlier BEACON sky, second pass",
+      "event": "Finished",
+      "detail": "Reviewed 104 additional centers and one separate high-redshift neighborhood. No candidate passed native image checks."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Selecting new Webb sky and checking NEXUS–Euclid sample quality before native image review.",
-    "changed_at": "2026-12-03T20:25:52.453Z",
+    "assignment": "Testing the two-band residual search on a known lens and integrating the new Webb and Euclid image checks.",
+    "changed_at": "2026-12-03T20:33:31.243Z",
     "valid_until": "2026-12-03T21:12:00Z"
   }
 }
