@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T23:40:50.025Z",
+  "observed_at": "2026-12-03T23:42:30.253Z",
   "valid_until": "2026-12-04T00:16:28.991Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 29,
     "published_fields": 36,
@@ -23,8 +23,8 @@
     },
     {
       "title": "PRIMER-UDS spectrum-first pilot",
-      "state": "working",
-      "detail": "Checking redshift-selected neighborhoods with native images and weights."
+      "state": "complete",
+      "detail": "One measured foreground within 2 arcsec of 17 sources. Four native bands did not support the predicted repeat."
     }
   ],
   "results": [
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 41,
+  "completed_agents": 42,
   "agents": [
     {
       "id": "jwst",
@@ -191,18 +191,12 @@
     {
       "id": "primer-1530",
       "title": "PRIMER-UDS spectrum-first pilot",
-      "assignment": "Checking redshift-selected neighborhoods with native images and weights.",
-      "state": "running",
-      "changed_at": "2026-12-03T23:32:04.959Z"
+      "assignment": "One measured foreground within 2 arcsec of 17 sources. Four native bands did not support the predicted repeat.",
+      "state": "finished",
+      "changed_at": "2026-12-03T23:42:30.253Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T19:42:22.872Z",
-      "agent": "Euclid and Webb overlap",
-      "event": "Finished",
-      "detail": "Reviewed nine infrared-only neighborhoods and nine optical comparisons. A published candidate gained coverage, but no grade changed and no new lens advanced."
-    },
     {
       "at": "2026-12-03T20:26:17.871Z",
       "agent": "NEXUS and Euclid overlap",
@@ -340,12 +334,18 @@
       "agent": "1420+5253 fresh Webb field",
       "event": "Finished",
       "detail": "147 centers. Top candidate failed withheld-image comparison; archival spectroscopy changed foreground redshift to 2.148."
+    },
+    {
+      "at": "2026-12-03T23:42:30.253Z",
+      "agent": "PRIMER-UDS spectrum-first pilot",
+      "event": "Finished",
+      "detail": "One measured foreground within 2 arcsec of 17 sources. Four native bands did not support the predicted repeat."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Verifying the 0055−3749 compact-double tests and assembling the scientific checkpoint.",
+    "assignment": "Verifying and publishing field reviews, the compact-double reserve, and the spectroscopic test.",
     "changed_at": "2026-12-03T23:31:28.991Z",
     "valid_until": "2026-12-04T00:16:28.991Z"
   }
