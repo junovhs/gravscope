@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T20:26:17.871Z",
+  "observed_at": "2026-12-03T20:26:39.297Z",
   "valid_until": "2026-12-03T21:12:00Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 24,
     "published_fields": 36,
@@ -128,15 +128,16 @@
       "assignment": "Inspecting covered Webb and Euclid data around infrared-selected objects, optical comparisons and separate published controls.",
       "state": "running",
       "changed_at": "2026-12-03T20:26:17.871Z"
+    },
+    {
+      "id": "revisit1230",
+      "title": "Earlier BEACON sky, second pass",
+      "assignment": "Searching for red, faint or one-sided features outside the original visual ranking.",
+      "state": "running",
+      "changed_at": "2026-12-03T20:26:39.297Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:44:21.923Z",
-      "agent": "BEACON 2252−1744 distant galaxies",
-      "event": "Finished",
-      "detail": "Reviewed all four published distant sources in six bands each. No credible geometry and visible counterimage combination."
-    },
     {
       "at": "2026-12-03T17:44:43.000Z",
       "agent": "BEACON 2346+1256 high-redshift sightline",
@@ -274,6 +275,12 @@
       "agent": "NEXUS and Euclid overlap",
       "event": "Started",
       "detail": "Inspecting covered Webb and Euclid data around infrared-selected objects, optical comparisons and separate published controls."
+    },
+    {
+      "at": "2026-12-03T20:26:39.297Z",
+      "agent": "Earlier BEACON sky, second pass",
+      "event": "Started",
+      "detail": "Searching for red, faint or one-sided features outside the original visual ranking."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
