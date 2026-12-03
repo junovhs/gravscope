@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:11:27.152Z",
-  "valid_until": "2026-12-03T17:41:27.152Z",
+  "observed_at": "2026-12-03T17:12:18.897Z",
+  "valid_until": "2026-12-03T17:42:18.897Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -59,7 +59,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 8,
+  "completed_agents": 9,
   "agents": [
     {
       "id": "euclid",
@@ -71,9 +71,9 @@
     {
       "id": "egs",
       "title": "BEACON source-first survey",
-      "assignment": "Inspect known early-galaxy neighborhoods in previously unpiloted field 0338−0454.",
-      "state": "running",
-      "changed_at": "2026-12-03T17:05:48.922Z"
+      "assignment": "Checked both high-redshift neighborhoods in 0338−0454. No additional image passed the brightness or mass plausibility checks.",
+      "state": "finished",
+      "changed_at": "2026-12-03T17:12:18.897Z"
     },
     {
       "id": "jwst",
@@ -155,6 +155,12 @@
       "agent": "JWST candidate search",
       "event": "Started",
       "detail": "Inspect published early-galaxy pair 1556/1602 and native neighbors in BEACON 2325−1203."
+    },
+    {
+      "at": "2026-12-03T17:12:18.897Z",
+      "agent": "BEACON source-first survey",
+      "event": "Finished",
+      "detail": "Checked both high-redshift neighborhoods in 0338−0454. No additional image passed the brightness or mass plausibility checks."
     }
   ]
 }
