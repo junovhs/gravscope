@@ -50,6 +50,24 @@
       "source_sha256": "0b8b951758fee6966628dd3bc62faeb1290be3becfb24e41eb6e86c60b3fd414"
     },
     {
+      "source": "docs/euclid-jwst-nir-pilot/cosmos-focus-display.jpg",
+      "report": "docs/euclid-jwst-nir-pilot/README.md",
+      "title": "Webb resolves three Euclid infrared-selected neighborhoods",
+      "caption": "Observed COSMOS BEACON cutouts across five bands. Labels mark cataloged neighbors; white masks include missing short-wave coverage. No new lens was established.",
+      "type": "observation",
+      "asset": "images/15f76ddb259df56e68bb.webp",
+      "source_sha256": "9f40b6a80fc469f8d30e97bc571069ec571407be27d76bfd36665bb930a9b8c0"
+    },
+    {
+      "source": "docs/euclid-jwst-nir-pilot/edge-f200w-dq-residual-display.jpg",
+      "report": "docs/euclid-jwst-nir-pilot/README.md",
+      "title": "New coverage test of published Euclid L009851",
+      "caption": "Four Webb F200W exposures, smooth foreground residuals, and valid-pixel coverage. A published candidate, not a new discovery.",
+      "type": "analysis",
+      "asset": "images/b76e9a17eaa3a23fe4a7.webp",
+      "source_sha256": "69e8a2db9e9f580278e963fb78250fb43af10cf3ea4db7dfd5b93240a05dd824"
+    },
+    {
       "source": "fields/0015-3034/a-only/a-only-forecast-display.jpg",
       "report": "fields/0015-3034/a-only/README.md",
       "title": "The Webb counterimage prediction that did not match",
