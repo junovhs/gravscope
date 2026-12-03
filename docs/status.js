@@ -57,14 +57,15 @@ function render(){
  $('coverage-note').textContent=s.coverage.visual_fields+' of '+s.coverage.archive_fields+' including supplementary archive entries.';
  $('confirmed').textContent=String(s.confirmed_lenses);
  const jobs=s.agents??[];
- const working=jobs.filter(j=>j.state==='running');
+ const helperRunning=j=>j.state==='running'||j.state==='working';
+ const working=jobs.filter(helperRunning);
  const helperCount=working.length;
  $('work-summary').textContent=stale?'Last known assignments. Live activity could not be verified.':
    (coordinating?'Dot is working. ':'')+
    (helperCount?helperCount+' research helper'+(helperCount===1?' is':'s are')+' running.':
      coordinating?'No research helpers are running.':'No current work is verified. Next assignments are listed below.');
- const taskEntries=[...working,...jobs.filter(j=>j.state!=='running')]
-   .map(j=>line(j.title,j.assignment,j.changed_at,null,stale?'':j.state,stale?'':j.state));
+ const taskEntries=[...working,...jobs.filter(j=>!helperRunning(j))]
+   .map(j=>{const state=helperRunning(j)?'running':j.state;return line(j.title,j.assignment,j.changed_at,null,stale?'':state,stale?'':state);});
  const dot=coordinating?[line('Dot',cHasExpiry?c.assignment:'Coordinating the research and verifying results.',cHasExpiry?c.changed_at:s.observed_at,null,'coordinator','Working')]:[];
  const workstreams=s.workstreams.filter(w=>!jobs.some(j=>j.title===w.title))
    .map(w=>line(w.title,w.detail,null,null,stale?'':w.state,stale?'':w.state));
@@ -84,18 +85,24 @@ function render(){
  window.GravscopeVisuals?.render(s);
 }
 async function refresh(){
- for(const url of [REMOTE,new URL('status.json',location.href).href]){
-  try{
-   const response=await fetch(url+'?t='+Math.floor(Date.now()/15000),{cache:'no-store',signal:AbortSignal.timeout(8000)});
-   if(!response.ok)continue;
+ const stamp='?t='+Math.floor(Date.now()/15000);
+ const choices=[REMOTE,new URL('status.json',location.href).href];
+ // GitHub Raw and the Pages build are cached independently. Render the first
+ // valid response, then replace it if the other endpoint has a newer snapshot.
+ const results=await Promise.allSettled(choices.map(async url=>{
+   const response=await fetch(url+stamp,{cache:'no-store',signal:AbortSignal.timeout(8000)});
+   if(!response.ok)throw Error('status '+response.status);
    const value=await response.json();
-   if(!valid(value))continue;
-   if(!record||Date.parse(value.observed_at)>Date.parse(record.observed_at))record=value;
-   fetchNote=url===REMOTE?'':'Showing the published snapshot; direct refresh unavailable.';
-   render();return;
-  }catch{}
- }
- fetchNote='Unable to refresh from GitHub.';render();
+   if(!valid(value))throw Error('invalid status');
+   if(!record||Date.parse(value.observed_at)>Date.parse(record.observed_at)){
+     record=value;
+     fetchNote=url===REMOTE?'':'Showing the newer published snapshot.';
+   }else if(Date.parse(value.observed_at)===Date.parse(record.observed_at)&&url===REMOTE){
+     fetchNote='';
+   }
+   render();
+ }));
+ if(results.every(x=>x.status==='rejected')){fetchNote='Unable to refresh from GitHub.';render();}
 }
 refresh();
 setInterval(refresh,20000);
