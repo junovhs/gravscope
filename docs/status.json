@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:18:58.199Z",
-  "valid_until": "2026-12-03T17:48:58.199Z",
+  "observed_at": "2026-12-03T17:19:30.983Z",
+  "valid_until": "2026-12-03T17:49:30.983Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "JWST candidate search",
-      "state": "review",
-      "detail": "Inspected all nine published sources and 20 geometry hypotheses in 2325−1203. No candidate advanced."
+      "state": "working",
+      "detail": "Review published early-galaxy candidates and potential deflectors in 1526+3560."
     },
     {
       "title": "Euclid × JWST",
@@ -62,13 +62,6 @@
   "completed_agents": 12,
   "agents": [
     {
-      "id": "jwst",
-      "title": "JWST candidate search",
-      "assignment": "Inspected all nine published sources and 20 geometry hypotheses in 2325−1203. No candidate advanced.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:14:47.584Z"
-    },
-    {
       "id": "euclid",
       "title": "Southern BEACON early-galaxy search",
       "assignment": "Screened all three published early-galaxy sources in 2304−6250 using 14 native cutouts. None passed the lens evidence gate.",
@@ -81,6 +74,13 @@
       "assignment": "Checked 4559 in six native JWST bands. Its proposed counterimages failed geometry, brightness, or foreground-mass tests.",
       "state": "finished",
       "changed_at": "2026-12-03T17:18:58.199Z"
+    },
+    {
+      "id": "jwst",
+      "title": "JWST candidate search",
+      "assignment": "Review published early-galaxy candidates and potential deflectors in 1526+3560.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:19:30.983Z"
     }
   ],
   "agent_events": [
@@ -191,6 +191,12 @@
       "agent": "BEACON source-first survey",
       "event": "Finished",
       "detail": "Checked 4559 in six native JWST bands. Its proposed counterimages failed geometry, brightness, or foreground-mass tests."
+    },
+    {
+      "at": "2026-12-03T17:19:30.983Z",
+      "agent": "JWST candidate search",
+      "event": "Started",
+      "detail": "Review published early-galaxy candidates and potential deflectors in 1526+3560."
     }
   ]
 }
