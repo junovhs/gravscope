@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:44:39.702Z",
-  "valid_until": "2026-12-03T20:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-03T20:25:52.453Z",
+  "valid_until": "2026-12-03T21:12:00Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 24,
@@ -70,7 +70,7 @@
       "href": "https://github.com/junovhs/gravscope/blob/main/fields/2325-1203/visual/README.md"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 30,
   "agents": [
     {
@@ -269,5 +269,11 @@
       "detail": "Reviewed nine infrared-only neighborhoods and nine optical comparisons. A published candidate gained coverage, but no grade changed and no new lens advanced."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T20:30:00Z"
+  "next_checkpoint_at": "2026-12-03T21:30:00Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Selecting new Webb sky and checking NEXUS–Euclid sample quality before native image review.",
+    "changed_at": "2026-12-03T20:25:52.453Z",
+    "valid_until": "2026-12-03T21:12:00Z"
+  }
 }
