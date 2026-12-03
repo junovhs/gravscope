@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:12:18.897Z",
-  "valid_until": "2026-12-03T17:42:18.897Z",
+  "observed_at": "2026-12-03T17:13:06.951Z",
+  "valid_until": "2026-12-03T17:43:06.951Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -62,13 +62,6 @@
   "completed_agents": 9,
   "agents": [
     {
-      "id": "euclid",
-      "title": "Euclid × JWST",
-      "state": "finished",
-      "assignment": "The withheld COSMOS image does not establish a lens. An independent compact source fits at least as well; the pair is parked in reserve.",
-      "changed_at": "2026-12-03T17:08:30.811Z"
-    },
-    {
       "id": "egs",
       "title": "BEACON source-first survey",
       "assignment": "Checked both high-redshift neighborhoods in 0338−0454. No additional image passed the brightness or mass plausibility checks.",
@@ -81,6 +74,13 @@
       "assignment": "Inspect published early-galaxy pair 1556/1602 and native neighbors in BEACON 2325−1203.",
       "state": "running",
       "changed_at": "2026-12-03T17:09:27.995Z"
+    },
+    {
+      "id": "euclid",
+      "title": "Southern BEACON early-galaxy search",
+      "assignment": "Check published source 25548 and possible foreground deflectors in undersearched 2304−6250.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:13:06.951Z"
     }
   ],
   "agent_events": [
@@ -161,6 +161,12 @@
       "agent": "BEACON source-first survey",
       "event": "Finished",
       "detail": "Checked both high-redshift neighborhoods in 0338−0454. No additional image passed the brightness or mass plausibility checks."
+    },
+    {
+      "at": "2026-12-03T17:13:06.951Z",
+      "agent": "Southern BEACON early-galaxy search",
+      "event": "Started",
+      "detail": "Check published source 25548 and possible foreground deflectors in undersearched 2304−6250."
     }
   ]
 }
