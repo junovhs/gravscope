@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="A timestamped research dashboard for Gravscope's public-data search for useful natural telescopes.">
-<title>Gravscope · Research status</title>
-<link rel="stylesheet" href="status.css?v=20261203-2">
+<meta name="description" content="Discover how gravity can turn galaxies into natural telescopes, and follow Gravscope’s open search for new windows into the early universe.">
+<title>Gravscope · Finding nature’s telescopes</title>
+<link rel="stylesheet" href="status.css?v=20261203-3">
 <script src="status.js?v=20261203-2" defer></script>
 </head>
 <body>
@@ -65,6 +65,8 @@ SOFTWARE.
  <div class="topbar">
   <a class="brand" href="./"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg><span>GRAVSCOPE</span><span class="brand-divider"></span><span class="brand-sub">Observation log</span></a>
   <nav class="links" aria-label="Project resources">
+   <a href="#about"><svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg>About the project</a>
+   <a href="#research-status"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg>Live research</a>
    <a href="https://github.com/junovhs/gravscope"><svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>Repository<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
    <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>Research ledger<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
   </nav>
@@ -72,7 +74,8 @@ SOFTWARE.
  <div class="hero-body">
   <div><p class="kicker"><span class="eyebrow-dot"></span> OPEN RESEARCH / GRAVITATIONAL LENSING</p>
    <h1>Looking for nature’s <em>telescopes.</em></h1>
-   <p class="lede">An open search for gravitational lenses that make otherwise inaccessible observations possible.</p>
+   <p class="lede">Some galaxies are so far away that even our best telescopes struggle to see them. What if the universe itself could help us look closer? We’re searching for places where gravity does exactly that.</p>
+   <div class="hero-actions"><a class="intro-button primary" href="#about">Discover how it works <svg class="icon" aria-hidden="true"><use href="#icon-chevron"></use></svg></a><a class="intro-button secondary" href="#research-status"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg>See live research</a></div>
   </div>
   <svg class="lens-art" viewBox="0 0 330 200" fill="none" aria-hidden="true">
    <defs><radialGradient id="lens-glow"><stop stop-color="#5cd9c3" stop-opacity=".19"/><stop offset="1" stop-color="#5cd9c3" stop-opacity="0"/></radialGradient></defs>
@@ -83,7 +86,111 @@ SOFTWARE.
   </svg>
  </div>
 </header>
-<section class="overview" aria-labelledby="status-heading">
+
+<section class="onboarding" id="about" aria-labelledby="about-heading">
+ <div class="intro-section-head">
+  <div><p class="kicker"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg> A FIELD GUIDE TO GRAVSCOPE</p><h2 id="about-heading">What if space came with its own magnifying glass?</h2><p class="intro-subtitle">The big idea, the science behind it, and how we’re putting it to work.</p></div>
+  <a class="intro-skip" href="#research-status">Skip to the research dashboard <svg class="icon" aria-hidden="true"><use href="#icon-chevron"></use></svg></a>
+ </div>
+ <nav class="intro-steps" aria-label="Four ways to understand Gravscope">
+  <a href="#big-idea"><span>01</span> The big idea</a>
+  <a href="#the-science"><span>02</span> The science</a>
+  <a href="#the-engine"><span>03</span> Under the hood</a>
+  <a href="#why-it-matters"><span>04</span> Why it matters</a>
+ </nav>
+ <article class="intro-chapter intro-plain" id="big-idea" aria-labelledby="idea-heading">
+  <div class="chapter-label"><span class="chapter-icon"><svg class="icon" aria-hidden="true"><use href="#icon-telescope"></use></svg></span><span>01 / THE BIG IDEA</span></div>
+  <h3 id="idea-heading">A closer look at things we thought we couldn’t see.</h3>
+  <div class="intro-prose">
+   <p>Imagine trying to read a sign from miles away. It’s too small and faint to make out. Now imagine someone hands you a magnifying glass that lets you see details you couldn’t see before.</p>
+   <p>Something a little like that happens in space. When a massive galaxy sits between us and something much farther away, its gravity can bend the light coming from behind it. If everything lines up just right, the distant object can appear bigger and brighter to us.</p>
+   <p>That matters because light takes time to travel. Looking at a galaxy billions of light-years away means seeing it as it was billions of years ago. A natural magnifying glass could help us see tiny, incredibly distant galaxies, the places where stars were forming, or even individual stars that we might otherwise miss.</p>
+  </div>
+  <p class="intro-emphasis">We’re looking for those rare cosmic alignments in telescope images that already exist. Finding a new one could give astronomers a new way to study the universe.</p>
+ </article>
+ <article class="intro-chapter intro-science" id="the-science" aria-labelledby="science-heading">
+  <div class="chapter-label"><span class="chapter-icon"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg></span><span>02 / THE SCIENCE</span></div>
+  <h3 id="science-heading">Gravity bends light. Sometimes it makes a telescope.</h3>
+  <div class="science-layout">
+   <div class="intro-prose">
+    <p>Einstein’s general theory of relativity tells us that mass curves spacetime. Light follows that curved spacetime. When light from a distant object passes a massive foreground galaxy or galaxy cluster, it can be deflected toward us.</p>
+    <p>This is called <strong>gravitational lensing</strong>. In strong lensing, we can sometimes see multiple images of the same object, stretched arcs, or a nearly complete ring. Gravity doesn’t create extra light, but a magnified image covers more of the sky and can deliver more total light to our telescope.</p>
+    <p>Gravscope searches public observations from the <strong>James Webb Space Telescope (JWST)</strong> and explores data from <strong>Euclid</strong>, a space telescope designed to map large areas of the sky. Their complementary views help us look for overlooked systems and test whether apparent lenses are real.</p>
+   </div>
+   <figure class="lensing-figure">
+    <svg viewBox="0 0 440 254" role="img" aria-labelledby="lens-diagram-title lens-diagram-desc" xmlns="http://www.w3.org/2000/svg">
+     <title id="lens-diagram-title">How a foreground galaxy bends light</title>
+     <desc id="lens-diagram-desc">Light from a distant background galaxy travels along two curved paths past a massive foreground galaxy and reaches a telescope. Dashed straight extensions illustrate the apparent directions of the two images.</desc>
+     <defs>
+      <radialGradient id="intro-source-glow"><stop stop-color="#9bc5fa" stop-opacity=".45"/><stop offset="1" stop-color="#9bc5fa" stop-opacity="0"/></radialGradient>
+      <radialGradient id="intro-lens-glow"><stop stop-color="#f3ca89" stop-opacity=".36"/><stop offset="1" stop-color="#f3ca89" stop-opacity="0"/></radialGradient>
+     </defs>
+     <path d="M38 124H402" stroke="#43596b" stroke-dasharray="3 7"/>
+     <circle cx="48" cy="124" r="28" fill="url(#intro-source-glow)"/>
+     <ellipse cx="48" cy="124" rx="12" ry="5" transform="rotate(-28 48 124)" fill="#9bc5fa"/>
+     <circle cx="220" cy="124" r="54" fill="url(#intro-lens-glow)"/>
+     <g fill="none" stroke="#f3ca89" stroke-opacity=".85"><ellipse cx="220" cy="124" rx="30" ry="13" transform="rotate(-30 220 124)"/><ellipse cx="220" cy="124" rx="19" ry="8" transform="rotate(25 220 124)"/><circle cx="220" cy="124" r="5" fill="#f3ca89"/></g>
+     <g fill="none" stroke="#83e6cf" stroke-width="2.5" stroke-linecap="round"><path d="M48 124Q132 40 220 65Q300 83 392 124"/><path d="M48 124Q132 208 220 183Q300 165 392 124"/></g>
+     <g fill="none" stroke="#83e6cf" stroke-opacity=".55" stroke-dasharray="5 5"><path d="M392 124 48 3"/><path d="M392 124 48 245"/></g>
+     <g fill="#83e6cf"><path d="m315 88 11 7-13-1Z"/><path d="m315 160 11-7-13 1Z"/></g>
+     <g stroke="#d9e7f3" stroke-width="2" fill="#152332" stroke-linecap="round" stroke-linejoin="round"><path d="m388 113 15-9 9 15-15 9Z"/><path d="m400 127-4 15m4-15 10 12"/></g>
+     <g font-family="system-ui,sans-serif" font-size="11" fill="#d9e7f3" text-anchor="middle"><text x="48" y="153">Distant</text><text x="48" y="167">galaxy</text><text x="220" y="143" fill="#f3ca89">Foreground</text><text x="220" y="157" fill="#f3ca89">galaxy</text><text x="397" y="161">Our telescope</text><text x="220" y="42" fill="#83e6cf">Bent light paths</text></g>
+    </svg>
+    <figcaption>Two possible light paths from the same distant source. A massive object in between bends the light toward us. Simplified illustration, not to scale.</figcaption>
+   </figure>
+  </div>
+  <div class="science-facts">
+   <div><strong><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg> Look further back</strong><p>Light from the early universe carries clues about how galaxies and stars formed.</p></div>
+   <div><strong><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg> See finer detail</strong><p>Magnification can help resolve smaller structures in some directions.</p></div>
+   <div><strong><svg class="icon" aria-hidden="true"><use href="#icon-layers"></use></svg> Find hidden objects</strong><p>A brighter image can make some otherwise inaccessible measurements possible.</p></div>
+  </div>
+ </article>
+ <article class="intro-chapter intro-technical" id="the-engine" aria-labelledby="engine-heading">
+  <div class="chapter-label"><span class="chapter-icon"><svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg></span><span>03 / UNDER THE HOOD</span></div>
+  <h3 id="engine-heading">A discovery engine, not just a lens detector.</h3>
+  <div class="intro-prose">
+   <p>Gravscope is an open, reproducible search and validation pipeline for previously undocumented strong gravitational lenses, optimized for conditional scientific utility rather than candidate volume. The initial survey uses JWST/NIRCam BEACON DR2 mosaics; the complementary Euclid + JWST route investigates footprint overlap and selection gaps using published rankings, public catalogs, existing models, and native multiband imaging.</p>
+  </div>
+  <ol class="engine-flow" aria-label="Research pipeline">
+   <li><span class="flow-index">01</span><strong>Preselect</strong><p>Catalog queries, footprint joins, published scores and source-first high-redshift selection.</p></li>
+   <li><span class="flow-index">02</span><strong>Screen</strong><p>Native multiband cutouts, PSF-aware morphology, photometry and artifact rejection.</p></li>
+   <li><span class="flow-index">03</span><strong>Validate</strong><p>Lens versus non-lens models, redshift ordering, parity, withheld-image predictions and novelty checks.</p></li>
+   <li><span class="flow-index">04</span><strong>Rank utility</strong><p>Finite-source magnification, directional source-plane resolution, attainable science and follow-up feasibility.</p></li>
+  </ol>
+  <details class="technical-details">
+   <summary><svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg><span>Technical methodology, physics and evidence gates</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+   <div class="tech-body">
+    <h4>Lens modeling &amp; falsification</h4>
+    <p>For a single thin lens, the lens equation is β = θ − α(θ), mapping image-plane coordinates θ to source-plane coordinates β through the reduced deflection α. The Jacobian A = ∂β/∂θ describes the local distortion, with point-source magnification |μ| = 1/|det A|. Compare PSF-convolved lens predictions against realistic unlensed projections, clumpy galaxies, blends and instrumental artifacts using matched masks and genuinely held-out pixels or images. Test repeated morphology, parity, source-plane correspondence, lens mass/light plausibility and consistent foreground/background redshift ordering.</p>
+    <h4>Scientific utility &amp; uncertainty</h4>
+    <p>Rank source redshift, finite-source magnification, anisotropic source-plane PSF/resolution, accessible spectral features and realistic follow-up SNR. Under ideal lensing, surface brightness is conserved; a total flux magnification μ gives an apparent magnitude gain of 2.5 log₁₀(μ), not an automatic μ-fold linear resolution or exposure-time gain. Propagate model degeneracies, source size, deblending, instrumental PSFs and photometric versus spectroscopic redshift uncertainty. Keep lens evidence, novelty, conditional utility and observational feasibility separate; missing values remain unknown.</p>
+    <h4>Search calibration &amp; reproducibility</h4>
+    <p>Use existing suitable free tools and published rankings before developing custom detectors. Benchmark at matched review budgets using independent published controls, realistic non-lenses and synthetic injections into real backgrounds; measure localized recovery and false positives across contrast, separation, morphology and color. Record selection functions, unique coverage, archive provenance, configurations, residuals and negative results. Crossmatch catalogs with footprint awareness: an unmatched object is not proof of novelty.</p>
+    <p><a href="https://github.com/junovhs/gravscope/blob/main/docs/natural-telescope-strategy.md">Full discovery strategy <svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a> · <a href="https://github.com/junovhs/gravscope/blob/main/docs/reproduce.md">Reproduction guide <svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a> · <a href="https://archive.stsci.edu/hlsp/beacon">BEACON archive <svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a></p>
+   </div>
+  </details>
+ </article>
+ <article class="intro-chapter intro-summary" id="why-it-matters" aria-labelledby="why-heading">
+  <div class="chapter-label"><span class="chapter-icon"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg></span><span>04 / BACK TO THE BIG PICTURE</span></div>
+  <h3 id="why-heading">We don’t need to build a bigger telescope to find a new window into space.</h3>
+  <div class="intro-prose">
+   <p>Nature may have already made one for us. We’re searching through real telescope images to find it. If we find a convincing new lens, it could help astronomers learn something about the universe that was previously out of reach.</p>
+   <p>That’s why the checks matter. Most promising-looking shapes won’t turn out to be lenses, and a candidate isn’t a discovery. Every careful check helps us understand what we’ve searched and what to look at next.</p>
+  </div>
+  <div class="dashboard-guide">
+   <h4>Follow the search as it happens</h4>
+   <div class="guide-grid">
+    <div><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg><strong>Active research agents</strong><p>Software assistants currently carrying out research tasks. The coordinator is tracked separately.</p></div>
+    <div><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg><strong>BEACON visual pilots</strong><p>How many published telescope fields have had a visual pilot review. A field is a patch of sky, not a single galaxy.</p></div>
+    <div><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg><strong>New confirmed lenses</strong><p>The count of genuinely confirmed new lenses, not interesting shapes or unverified leads.</p></div>
+   </div>
+   <p class="guide-note">The checkpoint explains what was learned; the activity log shows the work behind it. Follow the evidence links to see the underlying research, including results that ruled candidates out.</p>
+   <a class="intro-button primary" href="#research-status"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg> Explore the live research <svg class="icon" aria-hidden="true"><use href="#icon-chevron"></use></svg></a>
+  </div>
+ </article>
+</section>
+
+<section class="overview" id="research-status" aria-labelledby="status-heading">
  <div class="section-head overview-head">
   <div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-activity"></use></svg><h2 id="status-heading">Research status</h2><span id="freshness" class="badge" role="status">Loading</span></div>
   <div class="timestamps"><div><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><p id="snapshot" class="meta"></p></div><div><svg class="icon" aria-hidden="true"><use href="#icon-calendar"></use></svg><p id="next-run" class="meta"></p></div></div>
