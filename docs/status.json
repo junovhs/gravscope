@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T23:31:28.991Z",
+  "observed_at": "2026-12-03T23:32:04.959Z",
   "valid_until": "2026-12-04T00:16:28.991Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 29,
     "published_fields": 36,
@@ -12,14 +12,19 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "BEACON field coverage",
+      "title": "1420+5253 fresh Webb field",
       "state": "working",
-      "detail": "Checking access to the remaining fields and preparing image and weight validation."
+      "detail": "Checking official image coverage and screening unexplored morphologies."
     },
     {
-      "title": "PRIMER-UDS spectrum-first search",
+      "title": "0332−2749 wider Webb search",
       "state": "working",
-      "detail": "Joining published high-redshift targets to separately measured spectra."
+      "detail": "Screening the broader field beyond earlier targeted checks."
+    },
+    {
+      "title": "PRIMER-UDS spectrum-first pilot",
+      "state": "working",
+      "detail": "Checking redshift-selected neighborhoods with native images and weights."
     }
   ],
   "results": [
@@ -168,27 +173,30 @@
       "assignment": "Examined 27 secure-redshift pairs in 162 native FITS views. Even the best spectral pair failed repeated-image checks.",
       "state": "finished",
       "changed_at": "2026-12-03T22:39:18.480Z"
+    },
+    {
+      "id": "beacon5253-1530",
+      "title": "1420+5253 fresh Webb field",
+      "assignment": "Checking official image coverage and screening unexplored morphologies.",
+      "state": "running",
+      "changed_at": "2026-12-03T23:32:04.959Z"
+    },
+    {
+      "id": "beacon0332-1530",
+      "title": "0332−2749 wider Webb search",
+      "assignment": "Screening the broader field beyond earlier targeted checks.",
+      "state": "running",
+      "changed_at": "2026-12-03T23:32:04.959Z"
+    },
+    {
+      "id": "primer-1530",
+      "title": "PRIMER-UDS spectrum-first pilot",
+      "assignment": "Checking redshift-selected neighborhoods with native images and weights.",
+      "state": "running",
+      "changed_at": "2026-12-03T23:32:04.959Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T19:30:23.608Z",
-      "agent": "1329+4709 exclusive Webb sky",
-      "event": "Started",
-      "detail": "Screening the part of this field that was not already imaged in both bands by the neighboring pointing."
-    },
-    {
-      "at": "2026-12-03T19:30:38.368Z",
-      "agent": "Euclid and Webb overlap",
-      "event": "Started",
-      "detail": "Checking where both telescopes imaged the same sky, with priority on small or faint structures that visible-light searches can miss."
-    },
-    {
-      "at": "2026-12-03T19:36:21.480Z",
-      "agent": "1329+4709 exclusive Webb sky",
-      "event": "Finished",
-      "detail": "Reviewed 140 distinct centers in nonoverlapping stamps, then checked 12 neighborhoods in eight bands. No candidate advanced."
-    },
     {
       "at": "2026-12-03T19:37:45.301Z",
       "agent": "0015−3034 counterimage test",
@@ -314,12 +322,30 @@
       "agent": "Complementary 1420+5252 review",
       "event": "Finished",
       "detail": "104 additional centers and nine separate source-first neighborhoods. The strongest cases failed held-out or brightness predictions."
+    },
+    {
+      "at": "2026-12-03T23:32:04.959Z",
+      "agent": "1420+5253 fresh Webb field",
+      "event": "Started",
+      "detail": "Checking official image coverage and screening unexplored morphologies."
+    },
+    {
+      "at": "2026-12-03T23:32:04.959Z",
+      "agent": "0332−2749 wider Webb search",
+      "event": "Started",
+      "detail": "Screening the broader field beyond earlier targeted checks."
+    },
+    {
+      "at": "2026-12-03T23:32:04.959Z",
+      "agent": "PRIMER-UDS spectrum-first pilot",
+      "event": "Started",
+      "detail": "Checking redshift-selected neighborhoods with native images and weights."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Checking fresh BEACON image access and testing published PRIMER-UDS targets against foreground spectroscopy.",
+    "assignment": "Checking a complementary BEACON field and verifying the three parallel search lanes.",
     "changed_at": "2026-12-03T23:31:28.991Z",
     "valid_until": "2026-12-04T00:16:28.991Z"
   }
