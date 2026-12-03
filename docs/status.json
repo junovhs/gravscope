@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T21:41:26.290Z",
-  "valid_until": "2026-12-03T22:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-03T22:30:43.333Z",
+  "valid_until": "2026-12-03T23:15:43.334Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 27,
@@ -59,7 +59,7 @@
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1330.md"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 36,
   "agents": [
     {
@@ -301,5 +301,10 @@
     }
   ],
   "next_checkpoint_at": "2026-12-03T22:30:00Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Starting fresh BEACON field and independent spectroscopic searches from the 1:30 p.m. checkpoint.",
+    "changed_at": "2026-12-03T22:30:43.333Z",
+    "valid_until": "2026-12-03T23:15:43.334Z"
+  }
 }
