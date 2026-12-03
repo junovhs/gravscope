@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:41:51.186Z",
+  "observed_at": "2026-12-03T17:43:01.722Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 16,
     "published_fields": 36,
@@ -62,19 +62,13 @@
     },
     {
       "id": "jwst",
-      "title": "Next unpiloted BEACON field",
-      "assignment": "Reviewed 1230+2702: 108 morphology stamps, 17 selected pairs and 12 native neighborhoods. No candidate advanced.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:41:51.186Z"
+      "title": "BEACON 2059−4247 fresh field",
+      "assignment": "Opening a new BEACON field and screening its native Webb images for repeated arcs or compact counterimages.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:43:01.722Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:05:27.687Z",
-      "agent": "EGS early-galaxy pairs",
-      "event": "Finished",
-      "detail": "Verified public spectra for two early-galaxy anchors. Neither neighborhood supplied a defensible strong-lens candidate."
-    },
     {
       "at": "2026-12-03T17:05:48.922Z",
       "agent": "BEACON source-first survey",
@@ -212,6 +206,12 @@
       "agent": "Next unpiloted BEACON field",
       "event": "Finished",
       "detail": "Reviewed 1230+2702: 108 morphology stamps, 17 selected pairs and 12 native neighborhoods. No candidate advanced."
+    },
+    {
+      "at": "2026-12-03T17:43:01.722Z",
+      "agent": "BEACON 2059−4247 fresh field",
+      "event": "Started",
+      "detail": "Opening a new BEACON field and screening its native Webb images for repeated arcs or compact counterimages."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
