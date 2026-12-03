@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T23:38:02.484Z",
+  "observed_at": "2026-12-03T23:40:50.025Z",
   "valid_until": "2026-12-04T00:16:28.991Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 29,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "1420+5253 fresh Webb field",
-      "state": "working",
-      "detail": "Checking official image coverage and screening unexplored morphologies."
+      "state": "complete",
+      "detail": "147 centers. Top candidate failed withheld-image comparison; archival spectroscopy changed foreground redshift to 2.148."
     },
     {
       "title": "0332−2749 wider Webb search",
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 40,
+  "completed_agents": 41,
   "agents": [
     {
       "id": "jwst",
@@ -177,9 +177,9 @@
     {
       "id": "beacon5253-1530",
       "title": "1420+5253 fresh Webb field",
-      "assignment": "Checking official image coverage and screening unexplored morphologies.",
-      "state": "running",
-      "changed_at": "2026-12-03T23:32:04.959Z"
+      "assignment": "147 centers. Top candidate failed withheld-image comparison; archival spectroscopy changed foreground redshift to 2.148.",
+      "state": "finished",
+      "changed_at": "2026-12-03T23:40:50.025Z"
     },
     {
       "id": "beacon0332-1530",
@@ -197,12 +197,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T19:38:11.945Z",
-      "agent": "BEACON second pass",
-      "event": "Finished",
-      "detail": "Reviewed 104 newly selected Webb centers and three distant-source neighborhoods using a complementary red-feature search. No lens advanced."
-    },
     {
       "at": "2026-12-03T19:42:22.872Z",
       "agent": "Euclid and Webb overlap",
@@ -340,12 +334,18 @@
       "agent": "0332−2749 wider Webb search",
       "event": "Finished",
       "detail": "117 centers and 70 seven-band views; no repeated source passed. Evidence preserved."
+    },
+    {
+      "at": "2026-12-03T23:40:50.025Z",
+      "agent": "1420+5253 fresh Webb field",
+      "event": "Finished",
+      "detail": "147 centers. Top candidate failed withheld-image comparison; archival spectroscopy changed foreground redshift to 2.148."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Testing the archived 0055−3749 pair against independent point-source and lens models.",
+    "assignment": "Verifying the 0055−3749 compact-double tests and assembling the scientific checkpoint.",
     "changed_at": "2026-12-03T23:31:28.991Z",
     "valid_until": "2026-12-04T00:16:28.991Z"
   }
