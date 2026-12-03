@@ -26,6 +26,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0227−5319 | 925 | Frozen holdout followed by independent visual review |
 | 0502−4338 | 1,071 | Visual pilot; no advance, independent artifact controls |
 | 1230+2702 | 946 | Visual pilot; 24091 technical reserve only |
+| 2059−4247 | 2,081 | Visual pilot; chromatic/continuous structures, no advance |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -105,3 +106,11 @@ Added [1230+2702](fields/1230+2702/README.md), bringing coverage to **17/36 publ
 - [2252−1744](fields/2252-1744/README.md): checked all four published distant-source directions, 24 native science stamps, 190 neighborhood entries, 34 comparator rows and 25 physical-center hypotheses. Best color pairing 8478/8565 failed positional tests around all three sampled centers; tested cases around 567 and 12537 lacked sufficiently bright extra images at covered locations. No target advanced.
 - [2346+1256/15536](fields/2346+1256/README.md): checked six native bands and local empirical PSF variants. Proposed counterparts failed reproducible achromatic brightness or repeated shape, despite permissive positional fits. Indexed-spectrum checks did not verify a source spectrum; DESI service failure is not a negative.
 - Targeted sightlines are not field-wide coverage, and no physical lens estimates or novelties are claimed. Visual pilot count remains 17/36 published, 17/44 archive after these targeted checks.
+
+### 2026-12-03 · 2059−4247 visual pass and hourly handoff
+
+Added [2059−4247](fields/2059-4247/README.md), the third fresh sky-first field this run. **18/36 published visual pilots (18/44 archive), 18,524 cumulative ranked centers**, not unique sky area or completeness. This run's three new fields contributed 4,098 ranked centers, 324 top morphology stamps and 161 shortlisted pair stamps inspected, plus 30 six-band focused neighborhoods; the lists overlap. Target-only source checks remain separate.
+
+2059−4247 contributed 2,081 eligible centers, 108 top morphology stamps, 87 pair plates, 36 native cuts, 23 seeded positional hypotheses and 11 empirical PSF pair comparisons. The strongest nominal distant pairing sits along one continuous galaxy, has some unnaturally sharp peaks and fails cross-band flux consistency. 19164 remains an ordinary-redshift reserve, not a supported lens. No new lens established in this run.
+
+Next: fresh 2316−5910 and 1227+2157 visual fields if native depth/masks permit, plus source-first work on the eight published 0332−2749 objects (begin with the strongest distant candidates; account for neighboring −2745 geometry and Dima's separately cataloged row). Continue using released rankings/novelty and real native pixel validity before deciding which candidates deserve modeling.
