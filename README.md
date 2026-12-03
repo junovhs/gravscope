@@ -1,9 +1,9 @@
 # Gravscope
 
 > [!IMPORTANT]
-> **Research agents: read [AGENTS.md](AGENTS.md) and the [owner-authorized research directives](RESEARCH_DIRECTIVES.md) before continuing.** Check open issues at every checkpoint; acknowledge the 5872 follow-up and the high-redshift lens discovery mission in your next update.
+> **Research agents: read [AGENTS.md](AGENTS.md), the [research directives](RESEARCH_DIRECTIVES.md), and the [natural telescope strategy](docs/natural-telescope-strategy.md) before continuing.** Acknowledge [Issue #3](https://github.com/junovhs/gravscope/issues/3) at the next checkpoint and check open issues.
 
-An open, reproducible search for strong lenses in public astronomical data. **Candidates are not discoveries.** The pilot uses JWST/NIRCam pure-parallel [BEACON DR2](https://archive.stsci.edu/hlsp/beacon) mosaics (program 3990).
+An open, reproducible natural telescope discovery engine: find previously undocumented gravitational lenses and rank them by the scientific observations they could enable. Prioritize high-redshift sources, useful finite-source magnification and source-plane resolution, with evidence and uncertainty tracked separately. Expand toward Euclid and JWST through resource-efficient, physics-based searches. **Candidates are not discoveries.** The pilot uses JWST/NIRCam pure-parallel [BEACON DR2](https://archive.stsci.edu/hlsp/beacon) mosaics (program 3990).
 
 - [Research ledger](RESEARCH_LEDGER.md): states, screened fields, controls, and next test.
 - [BEACON 1138+5748 object 5872](docs/beacon-1138-5872.md): PSF-convolved lens vs. non-lens modeling, withheld-counterimage test, forced photometry, and caveats.
