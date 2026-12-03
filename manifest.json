@@ -91,6 +91,7 @@
       "title": "The Webb counterimage prediction that did not match",
       "caption": "Three native Webb filters show the bright A feature at bottom (green). A-only foreground and lens forecasts did not reproduce the separate B feature (cyan); the right column is a descriptive independent-source fit.",
       "type": "analysis",
+      "field": "0015-3034",
       "asset": "images/9b2561103d2088405c52.webp",
       "source_sha256": "9dabf2a5375ccb1efffc37af298e292fce0fa4c6f418c504ad31b09e69f037ff"
     },
@@ -100,6 +101,7 @@
       "title": "Three Webb neighborhoods from the BEACON second pass",
       "caption": "F115W, F150W, F277W, F356W and F444W native science pixels, displayed with per-band stretches. Cyan marks the selected center; yellow marks catalog neighbors. None of these three regions met the criteria for a new gravitational lens.",
       "type": "observation",
+      "field": "0303+0060",
       "asset": "images/b3830c1103c99151685d.webp",
       "source_sha256": "3e1b3fed499b580e47fa003bd8da82c3f7578a59e9112af5cc395659ec53859e"
     },
@@ -109,6 +111,7 @@
       "title": "Four checks from the Webb second-pass search",
       "caption": "Observed Webb mosaics, display stretches per filter. Cyan marks selected centers and yellow marks cataloged neighbors; none passed the evidence required for a new lens.",
       "type": "observation",
+      "field": "0843+0324",
       "asset": "images/637b3c8eabfc0a6cc9ef.webp",
       "source_sha256": "fdf6106354433cf3079a8f925763e2829fba4a1f9a22106724b186f3952babd4"
     },
@@ -118,6 +121,7 @@
       "title": "Three Webb lens lookalikes",
       "caption": "Original F150W, F277W, and F444W images from BEACON 1329+4709. None advanced; the bottom example is a spiral-arm lookalike. Independent display stretches only.",
       "type": "observation",
+      "field": "1329+4709",
       "asset": "images/f7d39c016db1f32cc117.webp",
       "source_sha256": "fb1da9b18943a0cc68335791a3ca2d867790cfd05adc7e4211ee4942a6fbed7f"
     },
@@ -127,6 +131,7 @@
       "title": "Three Webb lookalikes checked in six filters",
       "caption": "Original NIRCam pixels around 1618, 1225 and 13113, displayed with separate stretches. The dark left edges around 1225 are missing short-wave coverage. Markers show catalog positions, not confirmed lens images.",
       "type": "observation",
+      "field": "2252-1744",
       "asset": "images/704dd3391799938ffc79.webp",
       "source_sha256": "7078d4f590dce55712bc7d85e511ab33feb37a2fc6214abcc83fa5f129c89085"
     },
@@ -136,6 +141,7 @@
       "title": "One possible Webb double under eight filters",
       "caption": "Observed NIRCam F090W to F444W, each stretched separately. Positions can fit a lens, but the structures and measured brightness do not establish repeated images.",
       "type": "observation",
+      "field": "2325-1203",
       "asset": "images/421079b4f115a3b65d66.webp",
       "source_sha256": "3806ecf4dc0701055ed0e8944fd55924d5ee8758beca07a11597dbf60d08016b"
     },
@@ -144,10 +150,10 @@
       "report": "fields/2252-1744/visual/README.md",
       "field": "2252-1744",
       "title": "Webb field 2252-1744",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
+      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; white-balanced Lupton asinh composite with F150W destriping and sky chroma damping. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
       "type": "field",
-      "asset": "images/cebc8e44a0460aabd99d.webp",
-      "key": "cebc8e44a0460aabd99dc925c7c43762bc6d57cfab216a58d1c62b5d90ed777f",
+      "asset": "images/9eed1f781499bc9b1f8a.webp",
+      "key": "9eed1f781499bc9b1f8aed26394d95d84b339e94f5e9f58e3cf4d03332421d18",
       "provenance": [
         {
           "band": "F356W",
@@ -169,7 +175,8 @@
           "stretch": {
             "sky": 0.00019003349007107317,
             "sigma": 0.004492234192416071,
-            "high": 0.1758040776604308
+            "high": 0.214203458903123,
+            "destriped": false
           }
         },
         {
@@ -192,7 +199,8 @@
           "stretch": {
             "sky": 0.00024421210400760174,
             "sigma": 0.004989637680351734,
-            "high": 0.1639730188418179
+            "high": 0.20338512411897824,
+            "destriped": false
           }
         },
         {
@@ -214,11 +222,26 @@
           "valid_fraction": 1.0,
           "stretch": {
             "sky": 0.0003710468008648604,
-            "sigma": 0.009668110935593721,
-            "high": 0.11047962586139029
+            "sigma": 0.009624959708774986,
+            "high": 0.13378963708501,
+            "destriped": true
           }
         }
       ],
+      "composite": {
+        "method": "lupton-asinh-v2",
+        "white_balance": [
+          1.5,
+          0.96,
+          1.65
+        ],
+        "noise_floor_sigma": 4.0,
+        "hi_percentile": 99.85,
+        "sky_damp_sigma": 3.0,
+        "sigma_i": 0.005968081469968623,
+        "soft_flux": 0.023872325879874493,
+        "hi_flux": 0.3765101038228998
+      },
       "center_icrs": [
         342.9806212024993,
         -17.74839014703383
@@ -233,10 +256,10 @@
       "report": "fields/0843+0324/second-pass/README.md",
       "field": "0843+0324",
       "title": "Webb field 0843+0324",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
+      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; white-balanced Lupton asinh composite with F150W destriping and sky chroma damping. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
       "type": "field",
-      "asset": "images/105454a33efd9acac37b.webp",
-      "key": "105454a33efd9acac37bf4892e850048aa00572ac0cb5a79b6a8b545625c5dba",
+      "asset": "images/6d0ce9054aba7e36c65f.webp",
+      "key": "6d0ce9054aba7e36c65ffee2c0b8e24fcf242e1958412556dae38fd62c6eee4f",
       "provenance": [
         {
           "band": "F356W",
@@ -258,7 +281,8 @@
           "stretch": {
             "sky": 0.0004412767884787172,
             "sigma": 0.006758578533731633,
-            "high": 0.2665868360998561
+            "high": 0.358024735778794,
+            "destriped": false
           }
         },
         {
@@ -281,7 +305,8 @@
           "stretch": {
             "sky": 0.0004057478508912027,
             "sigma": 0.005747523631097283,
-            "high": 0.23632532409811155
+            "high": 0.2871764446296716,
+            "destriped": false
           }
         },
         {
@@ -303,11 +328,26 @@
           "valid_fraction": 0.9999886621315193,
           "stretch": {
             "sky": 0.0005673344130627811,
-            "sigma": 0.01357526352078421,
-            "high": 0.15809421503590168
+            "sigma": 0.013472305141808465,
+            "high": 0.19596478441365106,
+            "destriped": true
           }
         }
       ],
+      "composite": {
+        "method": "lupton-asinh-v2",
+        "white_balance": [
+          1.5,
+          0.96,
+          1.65
+        ],
+        "noise_floor_sigma": 4.0,
+        "hi_percentile": 99.85,
+        "sky_damp_sigma": 3.0,
+        "sigma_i": 0.008349068191713214,
+        "soft_flux": 0.03339627276685286,
+        "hi_flux": 0.686093476752351
+      },
       "center_icrs": [
         130.66829420463932,
         3.429469814203221
@@ -322,10 +362,10 @@
       "report": "fields/1329+4707/README.md",
       "field": "1329+4707",
       "title": "Webb field 1329+4707",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
+      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; white-balanced Lupton asinh composite with F150W destriping and sky chroma damping. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
       "type": "field",
-      "asset": "images/e2f9a18a126cae3bb44e.webp",
-      "key": "e2f9a18a126cae3bb44ef0931236956e098c9f956f2afa414656567820cbfb51",
+      "asset": "images/ea65cf85bc5f2234d952.webp",
+      "key": "ea65cf85bc5f2234d95211c6dd1baf8c03591cdf951d12be09dc6f4eb2d54262",
       "provenance": [
         {
           "band": "F356W",
@@ -347,7 +387,8 @@
           "stretch": {
             "sky": 0.0007411069236695766,
             "sigma": 0.007326853387104347,
-            "high": 0.07430744439735924
+            "high": 0.08158221754804217,
+            "destriped": false
           }
         },
         {
@@ -370,7 +411,8 @@
           "stretch": {
             "sky": 0.0008815006294753402,
             "sigma": 0.009380005948757751,
-            "high": 0.08427483600587328
+            "high": 0.0970969701653773,
+            "destriped": false
           }
         },
         {
@@ -392,11 +434,26 @@
           "valid_fraction": 1.0,
           "stretch": {
             "sky": -0.023037645034492016,
-            "sigma": 0.030459286189544944,
-            "high": 0.24367428951635955
+            "sigma": 0.029380037683155388,
+            "high": 0.2350403014652431,
+            "destriped": true
           }
         }
       ],
+      "composite": {
+        "method": "lupton-asinh-v2",
+        "white_balance": [
+          1.5,
+          0.96,
+          1.65
+        ],
+        "noise_floor_sigma": 4.0,
+        "hi_percentile": 99.85,
+        "sky_damp_sigma": 3.0,
+        "sigma_i": 0.016838772518847352,
+        "soft_flux": 0.06735509007538941,
+        "hi_flux": 0.33677545037694706
+      },
       "center_icrs": [
         202.27419763177116,
         47.129519092621365
@@ -405,629 +462,6 @@
       "selection": "off-center",
       "common_valid_fraction": 1.0,
       "coverage_locations_checked": 9
-    },
-    {
-      "source": "fields/0015-3034/native-inputs.json",
-      "report": "fields/0015-3034/README.md",
-      "field": "0015-3034",
-      "title": "Webb field 0015-3034",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/19f36fdf617bdf2f412a.webp",
-      "key": "19f36fdf617bdf2f412a2086e0218eec8cb91ab73c9500e973354cac8c72ebe1",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0015-3034/beacon_0015-3034_DRZ_IMAGES/beacon_0015-3034_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            26456872,
-            33588255
-          ],
-          "fetched_byte_range": [
-            26456872,
-            33599139
-          ],
-          "pixel_origin": [
-            556,
-            1553
-          ],
-          "pixel_sha256": "a0e75655c0788f59b3b197d3acdbb78b1ae5a7025152cfe4055e82f542ee2006",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0006402739963959903,
-            "sigma": 0.004152243290422484,
-            "high": 1.1497705739058859
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0015-3034/beacon_0015-3034_DRZ_IMAGES/beacon_0015-3034_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            26456872,
-            33588255
-          ],
-          "fetched_byte_range": [
-            26456872,
-            33599139
-          ],
-          "pixel_origin": [
-            556,
-            1553
-          ],
-          "pixel_sha256": "e327bb49eb3d80d237f5ae3cfb9fcf1e7c9aa10e651aa44fc324a64a59b93a41",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0006158481410238892,
-            "sigma": 0.0046979016766359565,
-            "high": 1.3030015675255544
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0015-3034/beacon_0015-3034_DRZ_IMAGES/beacon_0015-3034_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            26456872,
-            33588255
-          ],
-          "fetched_byte_range": [
-            26456872,
-            33599139
-          ],
-          "pixel_origin": [
-            556,
-            1553
-          ],
-          "pixel_sha256": "7ebb3d3c60df91609b42b8979aeb3448bee92bbfc95778f82eb9fb2695141bde",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0007838935707695782,
-            "sigma": 0.007672586862032767,
-            "high": 0.6948346886778924
-          }
-        }
-      ],
-      "center_icrs": [
-        3.70992621772299,
-        -30.576292073049416
-      ],
-      "native_pixels": 420,
-      "selection": "off-center",
-      "common_valid_fraction": 1.0,
-      "coverage_locations_checked": 9
-    },
-    {
-      "source": "fields/1329+4709/native-inputs.json",
-      "report": "fields/1329+4709/README.md",
-      "field": "1329+4709",
-      "title": "Webb field 1329+4709",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/96d2c69f99af83c493be.webp",
-      "key": "96d2c69f99af83c493bed46bcb289e2bb9f8ab813c585e5fb72c14edf079a795",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            22450844,
-            39224255
-          ],
-          "fetched_byte_range": [
-            22450844,
-            39249871
-          ],
-          "pixel_origin": [
-            1591,
-            560
-          ],
-          "pixel_sha256": "c6635c5de0b1ff6702c9cf61db739434f62c6f0b777259b2b4f27097a10eb4e1",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.002002629218623042,
-            "sigma": 0.011092701250361279,
-            "high": 0.639687653603028
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            22450844,
-            39224255
-          ],
-          "fetched_byte_range": [
-            22450844,
-            39249871
-          ],
-          "pixel_origin": [
-            1591,
-            560
-          ],
-          "pixel_sha256": "259c6fdf444b28f71c632535b7c9a151d0c70ad5455ca833c265c77b72126118",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0028668183367699385,
-            "sigma": 0.01029593179053627,
-            "high": 0.7209506987053793
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            22450844,
-            39224255
-          ],
-          "fetched_byte_range": [
-            22450844,
-            39249871
-          ],
-          "pixel_origin": [
-            1591,
-            560
-          ],
-          "pixel_sha256": "da65879efcaa31ee6888954293293a466ac5a4f6e1af05bafb73958b281b5255",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": -0.010673889424651861,
-            "sigma": 0.0322650715299882,
-            "high": 0.5959233005307492
-          }
-        }
-      ],
-      "center_icrs": [
-        202.32239514864673,
-        47.152102052423416
-      ],
-      "native_pixels": 420,
-      "selection": "off-center",
-      "common_valid_fraction": 1.0,
-      "coverage_locations_checked": 9
-    },
-    {
-      "source": "fields/0442-4613/native-inputs.json",
-      "report": "fields/0442-4613/README.md",
-      "field": "0442-4613",
-      "title": "Webb field 0442-4613",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/659ba2ad3b8259df341d.webp",
-      "key": "659ba2ad3b8259df341d21abb1e914ba79284bb59521203d70e78f9f49a5c157",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0442-4613/beacon_0442-4613_DRZ_IMAGES/beacon_0442-4613_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            155738168,
-            163677383
-          ],
-          "fetched_byte_range": [
-            155732104,
-            163683443
-          ],
-          "pixel_origin": [
-            2158,
-            8219
-          ],
-          "pixel_sha256": "1b5d4d38ef4ad7dba793db6ef50f952f37e316f68e6ee5bc23dc75e9cd89a918",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0006691326852887869,
-            "sigma": 0.011641981290047988,
-            "high": 0.3704362736586454
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0442-4613/beacon_0442-4613_DRZ_IMAGES/beacon_0442-4613_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            155738168,
-            163677383
-          ],
-          "fetched_byte_range": [
-            155732104,
-            163683443
-          ],
-          "pixel_origin": [
-            2158,
-            8219
-          ],
-          "pixel_sha256": "909a5a2eaf2de715714bddd3cab58524260e047fb4dca80084ff4d1a0a1f1d85",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0008019587257876992,
-            "sigma": 0.011514650869905017,
-            "high": 0.45029077775682186
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0442-4613/beacon_0442-4613_DRZ_IMAGES/beacon_0442-4613_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            155738168,
-            163677383
-          ],
-          "fetched_byte_range": [
-            155732104,
-            163683443
-          ],
-          "pixel_origin": [
-            2158,
-            8219
-          ],
-          "pixel_sha256": "5e1327d4de60310cc7254a0697b540ad91b39b4de73fc4c07a4206c018a2d83c",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0022741887951269746,
-            "sigma": 0.0347211127495626,
-            "high": 0.3124329389547888
-          }
-        }
-      ],
-      "center_icrs": [
-        70.41885759656637,
-        -46.19201713066707
-      ],
-      "native_pixels": 420,
-      "selection": "off-center",
-      "common_valid_fraction": 1.0,
-      "coverage_locations_checked": 9
-    },
-    {
-      "source": "fields/0502-4338/native-inputs.json",
-      "report": "fields/0502-4338/README.md",
-      "field": "0502-4338",
-      "title": "Webb field 0502-4338",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/17158c9aed504deb01d8.webp",
-      "key": "17158c9aed504deb01d853f9d43ed3d1c2ffb9110a796dcf0a4e68e1e332b491",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0502-4338/beacon_0502-4338_DRZ_IMAGES/beacon_0502-4338_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            22764024,
-            39299443
-          ],
-          "fetched_byte_range": [
-            22764024,
-            39324691
-          ],
-          "pixel_origin": [
-            1566,
-            576
-          ],
-          "pixel_sha256": "af7cd115eb5784d3b6a17b5ca6453f1d5633782e9209cc75e0836af5db8028eb",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.00034546245296951383,
-            "sigma": 0.006011825867570587,
-            "high": 0.17423502336779806
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0502-4338/beacon_0502-4338_DRZ_IMAGES/beacon_0502-4338_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            22764024,
-            39299443
-          ],
-          "fetched_byte_range": [
-            22764024,
-            39324691
-          ],
-          "pixel_origin": [
-            1566,
-            576
-          ],
-          "pixel_sha256": "979af0554a60fbcb07ad8c2423a6664aff7f5bb2d25c7ea068e500191615d939",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.00034359389974270016,
-            "sigma": 0.00671626504054293,
-            "high": 0.2130244361119084
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0502-4338/beacon_0502-4338_DRZ_IMAGES/beacon_0502-4338_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            22764024,
-            39299443
-          ],
-          "fetched_byte_range": [
-            22764024,
-            39324691
-          ],
-          "pixel_origin": [
-            1566,
-            576
-          ],
-          "pixel_sha256": "36d291e0eaf0ea8e7771cfa6ffcd2c1493218e5c78fa6f828f692267ab452186",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0006181850912980735,
-            "sigma": 0.012407451945310458,
-            "high": 0.1351341004488014
-          }
-        }
-      ],
-      "center_icrs": [
-        75.49811043636996,
-        -43.63659700353777
-      ],
-      "native_pixels": 420,
-      "selection": "off-center",
-      "common_valid_fraction": 1.0,
-      "coverage_locations_checked": 9
-    },
-    {
-      "source": "fields/1227+2157/native-inputs.json",
-      "report": "fields/1227+2157/README.md",
-      "field": "1227+2157",
-      "title": "Webb field 1227+2157",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/7c44565b42901b65e1ea.webp",
-      "key": "7c44565b42901b65e1ea1af8e5a1ca490a17c32d042d1f2c3230ef2c21144ff0",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1227p2157/beacon_1227p2157_DRZ_IMAGES/beacon_1227p2157_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            27318416,
-            34627455
-          ],
-          "fetched_byte_range": [
-            27307260,
-            34627455
-          ],
-          "pixel_origin": [
-            3364,
-            1564
-          ],
-          "pixel_sha256": "5cba0bd92accaa7897f62bcbb7d57be46d5cab9b9873ff6cb22d8e9f7895ceea",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 4.389669447846245e-05,
-            "sigma": 0.0029928784165083925,
-            "high": 0.10972247457057478
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1227p2157/beacon_1227p2157_DRZ_IMAGES/beacon_1227p2157_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            27318416,
-            34627455
-          ],
-          "fetched_byte_range": [
-            27307260,
-            34627455
-          ],
-          "pixel_origin": [
-            3364,
-            1564
-          ],
-          "pixel_sha256": "3ced40d926b29feceeba4ffdba5d120f0c38d686816ccaa0c394f26b1648781f",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 8.863093535182998e-05,
-            "sigma": 0.004302405913632537,
-            "high": 0.11375601365585945
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1227p2157/beacon_1227p2157_DRZ_IMAGES/beacon_1227p2157_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            27318416,
-            34627455
-          ],
-          "fetched_byte_range": [
-            27307260,
-            34627455
-          ],
-          "pixel_origin": [
-            3364,
-            1564
-          ],
-          "pixel_sha256": "67c484f39614a5516395c9cd065ae1534a65666dc1d5ad2603691f739cb412ab",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.00018440627900417894,
-            "sigma": 0.005882969169007265,
-            "high": 0.10930667756649198
-          }
-        }
-      ],
-      "center_icrs": [
-        186.7364713399671,
-        21.924604831057763
-      ],
-      "native_pixels": 420,
-      "selection": "off-center",
-      "common_valid_fraction": 1.0,
-      "coverage_locations_checked": 9
-    },
-    {
-      "source": "fields/1230+2702/native-inputs.json",
-      "report": "fields/1230+2702/README.md",
-      "field": "1230+2702",
-      "title": "Webb field 1230+2702",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/532e01b853e508bb656e.webp",
-      "key": "532e01b853e508bb656e6aa7e974785b80a0484d3961c5891b5f185ce67ff00e",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1230p2702/beacon_1230p2702_DRZ_IMAGES/beacon_1230p2702_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            26137040,
-            33224847
-          ],
-          "fetched_byte_range": [
-            26126220,
-            33224847
-          ],
-          "pixel_origin": [
-            3256,
-            1543
-          ],
-          "pixel_sha256": "ab7a58d3f870900f62f9faa5dd6c8a32e516c09e87460e9308fae9206820eb8b",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0005483904387801886,
-            "sigma": 0.01550799085102044,
-            "high": 0.22131879521347095
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1230p2702/beacon_1230p2702_DRZ_IMAGES/beacon_1230p2702_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            26137040,
-            33224847
-          ],
-          "fetched_byte_range": [
-            26126220,
-            33224847
-          ],
-          "pixel_origin": [
-            3256,
-            1543
-          ],
-          "pixel_sha256": "e53f17f972e6e216f1c5aa9a2076ccdab437abd1495a253fcb9e4b4ca56fb296",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0007694856612943113,
-            "sigma": 0.018138642688596156,
-            "high": 0.3476907856971911
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1230p2702/beacon_1230p2702_DRZ_IMAGES/beacon_1230p2702_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            26137040,
-            33224847
-          ],
-          "fetched_byte_range": [
-            26126220,
-            33224847
-          ],
-          "pixel_origin": [
-            3256,
-            1543
-          ],
-          "pixel_sha256": "e5feabf1a06fd312fa188afab41a2c53c9c814451d67e2dbcb1c6cde04a84f1f",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": -0.010750854853540659,
-            "sigma": 0.042083337721042335,
-            "high": 0.3366667017683387
-          }
-        }
-      ],
-      "center_icrs": [
-        187.44846700803194,
-        27.013885930519443
-      ],
-      "native_pixels": 420,
-      "selection": "off-center",
-      "common_valid_fraction": 1.0,
-      "coverage_locations_checked": 9
-    },
-    {
-      "source": "fields/2059-4247/native-inputs.json",
-      "report": "fields/2059-4247/README.md",
-      "field": "2059-4247",
-      "title": "Webb field 2059-4247",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Center sky cutout with 90% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/4cee51fe4a44051de851.webp",
-      "key": "4cee51fe4a44051de851acb633a38b919f220c35890f373b6891d2a1ed24ad37",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2059-4247/beacon_2059-4247_DRZ_IMAGES/beacon_2059-4247_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            142093704,
-            160881667
-          ],
-          "fetched_byte_range": [
-            142079356,
-            160896015
-          ],
-          "pixel_origin": [
-            5394,
-            3168
-          ],
-          "pixel_sha256": "6a41c5cd90d756cee4b9119019a3fbb1ee3995e057077b22c6585444d78b6a10",
-          "valid_fraction": 0.9011734693877551,
-          "stretch": {
-            "sky": 0.0010080732172355056,
-            "sigma": 0.009837173023237847,
-            "high": 0.761650220506828
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2059-4247/beacon_2059-4247_DRZ_IMAGES/beacon_2059-4247_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            142093704,
-            160881667
-          ],
-          "fetched_byte_range": [
-            142079356,
-            160896015
-          ],
-          "pixel_origin": [
-            5394,
-            3168
-          ],
-          "pixel_sha256": "a47152c03a991687ca037a53b792ae332bb816bd849eb35a9a71b0a1a4f15bc5",
-          "valid_fraction": 0.9029308390022676,
-          "stretch": {
-            "sky": 0.0011674987617880106,
-            "sigma": 0.010962251478200779,
-            "high": 1.196030855959283
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2059-4247/beacon_2059-4247_DRZ_IMAGES/beacon_2059-4247_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            142093704,
-            160881667
-          ],
-          "fetched_byte_range": [
-            142079356,
-            160896015
-          ],
-          "pixel_origin": [
-            5394,
-            3168
-          ],
-          "pixel_sha256": "1c149c5f00b18372b82b18f04d9bf375910ce49118d6ee017684a6407a2134f7",
-          "valid_fraction": 0.9998356009070295,
-          "stretch": {
-            "sky": 0.002399141201749444,
-            "sigma": 0.02510775638348423,
-            "high": 1.7837311040069925
-          }
-        }
-      ],
-      "center_icrs": [
-        314.6351456415918,
-        -42.78728365990631
-      ],
-      "native_pixels": 420,
-      "selection": "center",
-      "common_valid_fraction": 0.8997335600907029,
-      "coverage_locations_checked": 2
     },
     {
       "source": "fields/2316-5910/native-inputs.json",
@@ -1099,95 +533,6 @@
         -59.16009126686411
       ],
       "native_pixels": 420
-    },
-    {
-      "source": "fields/2325-1203/visual/native-inputs.json",
-      "report": "fields/2325-1203/visual/README.md",
-      "field": "2325-1203",
-      "title": "Webb field 2325-1203",
-      "caption": "JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. Off-center sky cutout with 100% common band coverage, not a candidate identification or lens measurement.",
-      "type": "field",
-      "asset": "images/f0c42e7463040a68167c.webp",
-      "key": "f0c42e7463040a68167c2dcd7c72655e451f7f4e6a284e5128705f5562206992",
-      "provenance": [
-        {
-          "band": "F356W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
-          "byte_range": [
-            27003588,
-            34282459
-          ],
-          "fetched_byte_range": [
-            27003588,
-            34293575
-          ],
-          "pixel_origin": [
-            571,
-            1553
-          ],
-          "pixel_sha256": "04b022594ea3a7c34b0784126be232cd19b61067a5b0dd386f61a859f495d333",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0013774586259387434,
-            "sigma": 0.005429467005212791,
-            "high": 2.097217894023733
-          }
-        },
-        {
-          "band": "F277W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
-          "byte_range": [
-            27003588,
-            34282459
-          ],
-          "fetched_byte_range": [
-            27003588,
-            34293575
-          ],
-          "pixel_origin": [
-            571,
-            1553
-          ],
-          "pixel_sha256": "731b72c369db7871bfca1b95ba8b6fc38adbe930e56e54b71d2302cecb4c3910",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0013799399603158236,
-            "sigma": 0.006174665410607121,
-            "high": 1.878844675851973
-          }
-        },
-        {
-          "band": "F150W",
-          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
-          "byte_range": [
-            27003588,
-            34282459
-          ],
-          "fetched_byte_range": [
-            27003588,
-            34293575
-          ],
-          "pixel_origin": [
-            571,
-            1553
-          ],
-          "pixel_sha256": "4b4db7ea06fa85d3ef396348c973c94060357f5dc3e29635bb009b6ca7137770",
-          "valid_fraction": 1.0,
-          "stretch": {
-            "sky": 0.0015790763427503407,
-            "sigma": 0.0105178302006796,
-            "high": 0.8826292368838502
-          }
-        }
-      ],
-      "center_icrs": [
-        351.3159512136899,
-        -12.068335506057537
-      ],
-      "native_pixels": 420,
-      "selection": "off-center",
-      "common_valid_fraction": 1.0,
-      "coverage_locations_checked": 9
     }
   ],
   "field_skips": {}
