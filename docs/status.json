@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:39:48.925Z",
+  "observed_at": "2026-12-03T17:40:27.711Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 16,
     "published_fields": 36,
@@ -54,27 +54,21 @@
       "changed_at": "2026-12-03T17:36:27.618Z"
     },
     {
-      "id": "egs",
-      "title": "Southern BEACON candidate pairs",
-      "assignment": "Parked both 0332−2745 groupings. Five published anchors checked; a real foreground spectrum did not rescue the northern pair geometry.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:37:32.339Z"
-    },
-    {
       "id": "euclid",
       "title": "Euclid × JWST overlap",
       "assignment": "Crossmatched 26,662 published Euclid positions; reviewed 17 native images. No new lens. A published system needs unclipped coverage.",
       "state": "finished",
       "changed_at": "2026-12-03T17:38:38.463Z"
+    },
+    {
+      "id": "egs",
+      "title": "BEACON 2252−1744 distant galaxies",
+      "assignment": "Screening four published distant sources, including bright source 8478, for a plausible foreground and repeated images.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:40:27.711Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:01:33.976Z",
-      "agent": "JWST candidate search",
-      "event": "Started",
-      "detail": "Screening a fresh, undersearched BEACON pointing: 0442−4613."
-    },
     {
       "at": "2026-12-03T17:04:26.056Z",
       "agent": "Euclid × JWST",
@@ -212,6 +206,12 @@
       "agent": "Euclid × JWST overlap",
       "event": "Finished",
       "detail": "Crossmatched 26,662 published Euclid positions; reviewed 17 native images. No new lens. A published system needs unclipped coverage."
+    },
+    {
+      "at": "2026-12-03T17:40:27.711Z",
+      "agent": "BEACON 2252−1744 distant galaxies",
+      "event": "Started",
+      "detail": "Screening four published distant sources, including bright source 8478, for a plausible foreground and repeated images."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
