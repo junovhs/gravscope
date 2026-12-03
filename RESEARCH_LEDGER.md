@@ -29,3 +29,6 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 
 ## Next batch
 Finish a thin-disk + bulge foreground sensitivity fit for 17818, check whether a physically plausible arc-only model predicts a fresh counterpart location without using the selected C, then calibrate detection and model scoring on independent confirmed and ambiguous controls. Measure false positives/synthetic recovery across separation, flux and blend bins. Avoid rewarding foreground PSF wings, detector stripes or spiral knots. After BEACON, compare public PANORAMIC field footprints with the ledger and exclude previously searched regions before selecting six-band fields. No schedule should report model-only changes as discovery.
+
+### Coverage checkpoint
+MAST CAOM query returned COMPLETE, 44 distinct image field rows under BEACON provenance; recorded coordinates, catalog footprints and wavelengths in [field manifest](inputs/BEACON-MAST-fields.tsv). This is an archive inventory, not screened sky area. Six of these fields were pilot-ranked; do not count them as exhausted. Unverified store-only prefixes were not used to inflate the count. The 17818 disk-spine and near-side-only trials are preserved in its dossier; fit comparison remains inconclusive.

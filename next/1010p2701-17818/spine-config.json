@@ -1,0 +1,25 @@
+{
+  "center": [
+    152.46267700195312,
+    27.055971145629883
+  ],
+  "points_arcsec": [
+    [
+      0.04892,
+      1.84021
+    ],
+    [
+      -1.32084,
+      1.33209
+    ],
+    [
+      0.29352,
+      -1.31149
+    ]
+  ],
+  "rotate90": true,
+  "foreground_radius": 1.55,
+  "spine_angle_radians": 1.8,
+  "spine_half_length": 1.9,
+  "spine_half_width": 0.22
+}
