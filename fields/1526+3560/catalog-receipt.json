@@ -1,0 +1,14 @@
+[
+  {
+    "path": "beacon_1526p3560_master_eazy.zout",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1526p3560/eazy/beacon_1526p3560_master_eazy.zout",
+    "size": 3427481,
+    "sha256": "40d5bb36bd5180825881c237a55d01535ad460a8c7fe62e9616927c272cd3de3"
+  },
+  {
+    "path": "beacon_1526p3560_master.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1526p3560/photometry/beacon_1526p3560_master.fits",
+    "size": 20698560,
+    "sha256": "20623cbfb9d882e6b9020085cc83fcfd1ee1c88c551f991d1732175511715c40"
+  }
+]

@@ -24,6 +24,7 @@ function render(){
  $('freshness').textContent=stale?'STATUS EXPIRED':s.state==='working'?'WORKING':'WORK QUEUED';
  $('freshness').classList.toggle('warning',stale);
  $('snapshot').textContent='Recorded '+date(s.observed_at)+(stale?' · No current activity verified':'');
+ $('next-run').textContent=Number.isFinite(Date.parse(s.next_checkpoint_at))?'Next scheduled run: '+date(s.next_checkpoint_at):'';
  $('agents').textContent=stale?'–':String(s.active_agents);
  $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':(Number.isInteger(s.completed_agents)?s.completed_agents+' research assignments completed. ':'')+
    (s.coordinator_active?'Coordinator is also active.':'Coordinator is counted separately.');

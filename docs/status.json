@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:23:15.294Z",
-  "valid_until": "2026-12-03T17:53:15.294Z",
-  "state": "working",
+  "observed_at": "2026-12-03T17:24:16.256Z",
+  "valid_until": "2026-12-03T17:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 15,
@@ -12,27 +12,33 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "JWST candidate search",
-      "state": "review",
-      "detail": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology."
+      "title": "Southern BEACON candidate pairs",
+      "state": "queued",
+      "detail": "Inspect cataloged close pairs in 0332−2745 using native bands and declutter ordinary blends."
     },
     {
-      "title": "Euclid × JWST",
-      "state": "review",
-      "detail": "The withheld COSMOS image does not establish a lens. An independent compact source fits at least as well; the pair is parked in reserve."
+      "title": "Fresh BEACON field",
+      "state": "queued",
+      "detail": "Expand coverage in an unpiloted pointing with substantial long-band depth, before model development."
     },
     {
-      "title": "Detector calibration",
-      "state": "reviewed",
-      "detail": "Red synthetic arcs recovered in real backgrounds. The detector missed the published PEARLS lens at the transferred threshold."
+      "title": "Euclid × JWST overlap",
+      "state": "queued",
+      "detail": "Use published candidate rankings and native archive images to find overlooked configurations."
     },
     {
       "title": "Public dashboard",
       "state": "live",
-      "detail": "GitHub Pages is serving the project dashboard; this status is published from main."
+      "detail": "GitHub Pages serves Pacific-time work assignments and agent start/stop events."
     }
   ],
   "results": [
+    {
+      "title": "1526+3560 targeted review completed",
+      "detail": "Two published distant sources and 21 lens configurations tested. No robust common image or credible deflector.",
+      "at": "2026-12-03T17:24:16.256Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1526+3560/README.md"
+    },
     {
       "title": "Four targeted early-galaxy screens completed",
       "detail": "Checked 0338−0454, 2325−1203, 2304−6250, and 1114+3235. None advanced; targeted checks do not increase full visual-pilot coverage.",
@@ -50,15 +56,9 @@
       "detail": "A compact projection matched the withheld image at least as well, and cross-filter flux ratios disagree.",
       "at": "2026-12-03T17:11:27.152Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/fields/0959+0200/14138/heldout/heldout-result.md"
-    },
-    {
-      "title": "Visually screened 0227−5319",
-      "detail": "108 morphology stamps, 22 paired stamps, four published early-galaxy directions; none advanced.",
-      "at": "2026-12-03T17:07:14.639Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0227-5319/post-calibration/README.md"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 13,
   "agents": [
     {
@@ -204,5 +204,6 @@
       "event": "Finished",
       "detail": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology."
     }
-  ]
+  ],
+  "next_checkpoint_at": "2026-12-03T17:30:00Z"
 }
