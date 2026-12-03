@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:36:12.429Z",
+  "observed_at": "2026-12-03T18:36:20.311Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 18,
     "published_fields": 36,
@@ -48,27 +48,21 @@
       "changed_at": "2026-12-03T18:35:26.452Z"
     },
     {
-      "id": "egs",
-      "title": "0332−2749 distant galaxy neighborhoods",
-      "assignment": "Reviewed all eight published sources. Verified a published redshift; no repeated image warranted advancement.",
-      "state": "finished",
-      "changed_at": "2026-12-03T18:35:58.707Z"
-    },
-    {
       "id": "euclid",
       "title": "1227+2157 first visual pilot",
       "assignment": "Reviewed 108 image stamps, 48 pair stamps and 64 native cuts. The strongest two-lobe pairing failed its withheld-image test.",
       "state": "finished",
       "changed_at": "2026-12-03T18:36:12.429Z"
+    },
+    {
+      "id": "egs",
+      "title": "0332−2745 remaining published sources",
+      "assignment": "Checking the nine as-yet unreviewed published early-galaxy candidates in this Webb field.",
+      "state": "running",
+      "changed_at": "2026-12-03T18:36:20.311Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:19:30.983Z",
-      "agent": "JWST candidate search",
-      "event": "Started",
-      "detail": "Review published early-galaxy candidates and potential deflectors in 1526+3560."
-    },
     {
       "at": "2026-12-03T17:23:15.294Z",
       "agent": "JWST candidate search",
@@ -206,6 +200,12 @@
       "agent": "1227+2157 first visual pilot",
       "event": "Finished",
       "detail": "Reviewed 108 image stamps, 48 pair stamps and 64 native cuts. The strongest two-lobe pairing failed its withheld-image test."
+    },
+    {
+      "at": "2026-12-03T18:36:20.311Z",
+      "agent": "0332−2745 remaining published sources",
+      "event": "Started",
+      "detail": "Checking the nine as-yet unreviewed published early-galaxy candidates in this Webb field."
     }
   ],
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
