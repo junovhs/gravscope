@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:30:04.483Z",
+  "observed_at": "2026-12-03T18:31:35.465Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
   "active_agents": 3,
@@ -211,8 +211,8 @@
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Starting three independent Webb searches and checking the latest public archive and results.",
-    "changed_at": "2026-12-03T18:28:57.780Z",
+    "assignment": "Measuring actual sky overlap in two adjacent Webb fields so shared pixels are not counted as independent search area.",
+    "changed_at": "2026-12-03T18:31:35.465Z",
     "valid_until": "2026-12-03T19:03:57.780Z"
   }
 }
