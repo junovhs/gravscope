@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:44:21.923Z",
+  "observed_at": "2026-12-03T17:44:43.000Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 17,
     "published_fields": 36,
@@ -50,15 +50,8 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 18,
+  "completed_agents": 19,
   "agents": [
-    {
-      "id": "euclid",
-      "title": "BEACON 2346+1256 high-redshift sightline",
-      "assignment": "Checking published source 15536 for a credible foreground deflector and repeated morphology in native Webb images.",
-      "state": "running",
-      "changed_at": "2026-12-03T17:41:34.502Z"
-    },
     {
       "id": "jwst",
       "title": "BEACON 2059−4247 fresh field",
@@ -72,15 +65,16 @@
       "assignment": "Reviewed all four published distant sources in six bands each. No credible geometry and visible counterimage combination.",
       "state": "finished",
       "changed_at": "2026-12-03T17:44:21.923Z"
+    },
+    {
+      "id": "euclid",
+      "title": "BEACON 2346+1256 high-redshift sightline",
+      "assignment": "Native bands and empirical PSFs found no supported counterimage for published source 15536. No lens advanced.",
+      "state": "finished",
+      "changed_at": "2026-12-03T17:44:43.000Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:08:02.707Z",
-      "agent": "JWST candidate search",
-      "event": "Finished",
-      "detail": "Screened 0442−4613: 108 morphology and 10 pair stamps; none advanced. Documented diffraction contamination and one ordinary reserve."
-    },
     {
       "at": "2026-12-03T17:08:30.811Z",
       "agent": "Euclid × JWST",
@@ -218,6 +212,12 @@
       "agent": "BEACON 2252−1744 distant galaxies",
       "event": "Finished",
       "detail": "Reviewed all four published distant sources in six bands each. No credible geometry and visible counterimage combination."
+    },
+    {
+      "at": "2026-12-03T17:44:43.000Z",
+      "agent": "BEACON 2346+1256 high-redshift sightline",
+      "event": "Finished",
+      "detail": "Native bands and empirical PSFs found no supported counterimage for published source 15536. No lens advanced."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
