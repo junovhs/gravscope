@@ -1,0 +1,180 @@
+{
+  "dawn": [
+    {
+      "id": 1942,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=342.98731097%2C-17.75225456&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 1676,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=342.98667016%2C-17.75300687&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 1618,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=342.98686941%2C-17.75254723&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 12990,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=342.96423188%2C-17.68572133&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 13014,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=342.96334713%2C-17.68628373&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 11853,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=342.96373630%2C-17.68605747&size=12&output=csv",
+      "rows": []
+    }
+  ],
+  "mast": [
+    {
+      "id": 1942,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "342.98731097001956, -17.752254561919443, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 1676,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "342.98667015799623, -17.753006871394476, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 1618,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "342.986869408707, -17.752547229331967, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 12990,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "342.96423187779703, -17.685721326524213, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 13014,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "342.9633471265702, -17.686283729522216, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 11853,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "342.96373629576004, -17.686057466367487, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    }
+  ]
+}

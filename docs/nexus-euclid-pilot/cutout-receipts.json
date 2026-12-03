@@ -1,0 +1,1224 @@
+[
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "VIS",
+    "kind": "science",
+    "file": "N1-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "native_xyxy": [
+      7088,
+      7208,
+      5281,
+      5401
+    ],
+    "row_bytes": 4924800,
+    "sha256": "5a8d5c5d23820a28809f0bf606c11e665c4293a81ae9500b8634a4bd3bac9379"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "N1-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "native_xyxy": [
+      7088,
+      7208,
+      5281,
+      5401
+    ],
+    "row_bytes": 4924800,
+    "sha256": "291ee8c2b6f5a018ff716d51ea1a6c65aa65c1388f54f8d426c7593e4a85316f"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "N1-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "native_xyxy": [
+      7088,
+      7208,
+      5281,
+      5401
+    ],
+    "row_bytes": 4924800,
+    "sha256": "57ebed40998d8aad464605b456b79ac324eca58a4c6aba82157b518613b987c4"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "H",
+    "kind": "science",
+    "file": "N1-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "native_xyxy": [
+      7088,
+      7208,
+      5281,
+      5401
+    ],
+    "row_bytes": 4924800,
+    "sha256": "bb54b93a990d1d2dec9df5d4b066019b8f39f37f902138555ad3d0959e716ae3"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "H",
+    "kind": "rms",
+    "file": "N1-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "native_xyxy": [
+      7088,
+      7208,
+      5281,
+      5401
+    ],
+    "row_bytes": 4924800,
+    "sha256": "df4ebf81f696f62e64518641b2b80377188a69304d5e6123dfefccadd48964aa"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "H",
+    "kind": "flag",
+    "file": "N1-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "native_xyxy": [
+      7088,
+      7208,
+      5281,
+      5401
+    ],
+    "row_bytes": 4924800,
+    "sha256": "f7f685bf5bf71857f4ef615507103edd894bf8fe14be3a3a92f05d3a7f57bc34"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "N1-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42788072&dec=65.25665174&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "2689bb539dbe47a87f119d8a467448906157850f258291c938b6aa7a7760879e"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "N1-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42788072&dec=65.25665174&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "b1609c9424c1b778cf009e7ad34e64a14f5007f02e524cf1f82bbac5198eeaa4"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "N1-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42788072&dec=65.25665174&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "317fb0f2f7d69d422728b7457cccf56ecf860e427e28c5b9f3588816e8c20f37"
+  },
+  {
+    "name": "N1",
+    "ra": 268.42788072,
+    "dec": 65.25665174,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "N1-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42788072&dec=65.25665174&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "07fd3d94fe642be81c704dde7d241637666decbe03859f9651cc41e308bd8393"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "VIS",
+    "kind": "science",
+    "file": "N2-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "native_xyxy": [
+      7064,
+      7184,
+      5270,
+      5390
+    ],
+    "row_bytes": 4924800,
+    "sha256": "d84da04ebe70fd2283094da2ec35f8558451cef05dfa189988462463f629e593"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "N2-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "native_xyxy": [
+      7064,
+      7184,
+      5270,
+      5390
+    ],
+    "row_bytes": 4924800,
+    "sha256": "ef28145842cea6756d4d84ab48070e5ff2606776da3a23233770fd3ff2434a86"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "N2-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "native_xyxy": [
+      7064,
+      7184,
+      5270,
+      5390
+    ],
+    "row_bytes": 4924800,
+    "sha256": "d9a2682e0b8a696470cb1ada2888f2c7324d3170e701c5adc1016a88d1070ca8"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "H",
+    "kind": "science",
+    "file": "N2-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "native_xyxy": [
+      7064,
+      7184,
+      5270,
+      5390
+    ],
+    "row_bytes": 4924800,
+    "sha256": "086e966bdbfdf9c624855679826be2bcef8970f49253e58f9a0a6a6af26a95ff"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "H",
+    "kind": "rms",
+    "file": "N2-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "native_xyxy": [
+      7064,
+      7184,
+      5270,
+      5390
+    ],
+    "row_bytes": 4924800,
+    "sha256": "9d17e5270e3a6eeaa74a1dd68950eeb73934147451645ea58e7940c02f2950d8"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "H",
+    "kind": "flag",
+    "file": "N2-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "native_xyxy": [
+      7064,
+      7184,
+      5270,
+      5390
+    ],
+    "row_bytes": 4924800,
+    "sha256": "1a5b2b389b9716b3547c9cc968f730ca1def23c74a124417908d959203bed9af"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "N2-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42951627&dec=65.25635463&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "174c726ff8431a3a7a58c9b0509e4ea2fa013637666a42ce2d8bdac89d2c85ba"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "N2-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42951627&dec=65.25635463&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "7ccbb2fa7bcdf27597bc58721df7d2f9629b3cce241a49b192c24e075db56360"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "N2-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42951627&dec=65.25635463&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "d1d87cbdf6df417dc67de130730a370b4ad0660afacbf20295237b0c32c522e2"
+  },
+  {
+    "name": "N2",
+    "ra": 268.42951627,
+    "dec": 65.25635463,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "N2-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.42951627&dec=65.25635463&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "81500a80654c4d36b5d3ae9eaa8b29f2953c47c1c6dd4aa3d128b6f637c99a3c"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "VIS",
+    "kind": "science",
+    "file": "N3-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "native_xyxy": [
+      6527,
+      6647,
+      5001,
+      5121
+    ],
+    "row_bytes": 4924800,
+    "sha256": "712acc84f870fe376f3b0293008bc4f2551feb8def9b1addb58e3825eaf1ee06"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "N3-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "native_xyxy": [
+      6527,
+      6647,
+      5001,
+      5121
+    ],
+    "row_bytes": 4924800,
+    "sha256": "8ff623b86d139287dc9360b0ff0e5236e313d240831308e33db248a015917a3b"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "N3-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "native_xyxy": [
+      6527,
+      6647,
+      5001,
+      5121
+    ],
+    "row_bytes": 4924800,
+    "sha256": "fbfaa9a31711e377d635f22860e84b100ffba6b6507c7466383117fe7988b375"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "H",
+    "kind": "science",
+    "file": "N3-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "native_xyxy": [
+      6527,
+      6647,
+      5001,
+      5121
+    ],
+    "row_bytes": 4924800,
+    "sha256": "b1c0cc19a37e082d060164e9bca2f914fa042204af19166dea5622248914fb56"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "H",
+    "kind": "rms",
+    "file": "N3-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "native_xyxy": [
+      6527,
+      6647,
+      5001,
+      5121
+    ],
+    "row_bytes": 4924800,
+    "sha256": "faa24a0e135f59690e211c571e1a23eab141335ea3887ec4b88201170acc1bd3"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "H",
+    "kind": "flag",
+    "file": "N3-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "native_xyxy": [
+      6527,
+      6647,
+      5001,
+      5121
+    ],
+    "row_bytes": 4924800,
+    "sha256": "5fdb3f1c3047a7c398aa01f0b1e73aa063d1fe16cadd127d10c0b6b46b33b97d"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "N3-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4651755&dec=65.24890616&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "ad16cfb152be184afd32538edb3eecab4d3b9fb8237f7e5cc3bf2009abfbfec9"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "N3-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4651755&dec=65.24890616&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "a49201102635bcf04c66b978d1da106a8fae33c7f64e5eb514e7d76f9d0fb26f"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "N3-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4651755&dec=65.24890616&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "0afcb8240e5b69651efc00bbedef7090941a677f20af793ffc50d17fc272d25b"
+  },
+  {
+    "name": "N3",
+    "ra": 268.4651755,
+    "dec": 65.24890616,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "N3-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4651755&dec=65.24890616&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "dd544d43a6bfd82f0ce27e8c009197de407a772248ce76f9f60520ca3e0e5d67"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "VIS",
+    "kind": "science",
+    "file": "V1-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "native_xyxy": [
+      7366,
+      7486,
+      5011,
+      5131
+    ],
+    "row_bytes": 4924800,
+    "sha256": "10b3df21722ff9be31236c4f648c4717dc9a17d2e820e0167b08f39fc1c88055"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "V1-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "native_xyxy": [
+      7366,
+      7486,
+      5011,
+      5131
+    ],
+    "row_bytes": 4924800,
+    "sha256": "a4dc08380bc8256243f747dcc56fb01053c813ced96f6820b5e50634ed1c2ab5"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "V1-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "native_xyxy": [
+      7366,
+      7486,
+      5011,
+      5131
+    ],
+    "row_bytes": 4924800,
+    "sha256": "30498d8e9ab09da810fb8b76bf442705f59e8ea1731842a9ef3f07b3b8efb233"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "H",
+    "kind": "science",
+    "file": "V1-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "native_xyxy": [
+      7366,
+      7486,
+      5011,
+      5131
+    ],
+    "row_bytes": 4924800,
+    "sha256": "c4047f27427737891dc9beb27eb16f75f2a947ad0c5a6ea601f970eea2197deb"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "H",
+    "kind": "rms",
+    "file": "V1-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "native_xyxy": [
+      7366,
+      7486,
+      5011,
+      5131
+    ],
+    "row_bytes": 4924800,
+    "sha256": "1fd09fb2bf693778cd120eda9f90ddd7858b6436237cfde6d8c1d177887cca85"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "H",
+    "kind": "flag",
+    "file": "V1-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "native_xyxy": [
+      7366,
+      7486,
+      5011,
+      5131
+    ],
+    "row_bytes": 4924800,
+    "sha256": "67a8324ce34aaf15bc7ae01e318a2049411d51f1ace1d65c4935d201cce37058"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "V1-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.40946331&dec=65.24913435&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "db6cfd8e541d43b052d3b90abcb7b216b485a65f2d9ae85031cb4b294e1f2740"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "V1-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.40946331&dec=65.24913435&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "a8357b8bff0a3c5486adeee38c0526b0de53ad37f21e5867c36193b7b4034d81"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "V1-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.40946331&dec=65.24913435&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "6753214355e58b3860979682ac09b8e28a99797f07c0d5f4770483351e33edb9"
+  },
+  {
+    "name": "V1",
+    "ra": 268.40946331,
+    "dec": 65.24913435,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "V1-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.40946331&dec=65.24913435&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "4083815be65278011a5e854a456d0072b26d49ea1ac9ad95db363f2bfb2a0903"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "VIS",
+    "kind": "science",
+    "file": "V2-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "native_xyxy": [
+      7292,
+      7412,
+      5363,
+      5483
+    ],
+    "row_bytes": 4924800,
+    "sha256": "c40670221ee1ead157683d6c86e105134f3c8fd68d1f93c8b1f2e530bd716fc0"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "V2-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "native_xyxy": [
+      7292,
+      7412,
+      5363,
+      5483
+    ],
+    "row_bytes": 4924800,
+    "sha256": "7ae13ddbcda6133614dd23c07a17565c06ef8e6cdb8f159cc961829590e9ff28"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "V2-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "native_xyxy": [
+      7292,
+      7412,
+      5363,
+      5483
+    ],
+    "row_bytes": 4924800,
+    "sha256": "7f81b41ef006de104af880a3214216d8ea43030a89d7ae9e499744ee1db0792a"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "H",
+    "kind": "science",
+    "file": "V2-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "native_xyxy": [
+      7292,
+      7412,
+      5363,
+      5483
+    ],
+    "row_bytes": 4924800,
+    "sha256": "cbc6df312a27f2eb0cd1f47ed80b68e0c1fee745193168d1f0fc5b5b7a7535a8"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "H",
+    "kind": "rms",
+    "file": "V2-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "native_xyxy": [
+      7292,
+      7412,
+      5363,
+      5483
+    ],
+    "row_bytes": 4924800,
+    "sha256": "ea6f55a3b06459ccf86868df5b3ce7b5cea7b91093c32e82154776182adad069"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "H",
+    "kind": "flag",
+    "file": "V2-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "native_xyxy": [
+      7292,
+      7412,
+      5363,
+      5483
+    ],
+    "row_bytes": 4924800,
+    "sha256": "75681b85bb574471516ae7c95a71c8b28093d885eaa59ec5e0c0d412406e4944"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "V2-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4143645&dec=65.25893754&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "1d2383a74bc42bb111eec84d21f8728c8eef6a6b2ebc7d65a86fd1cf5feb78be"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "V2-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4143645&dec=65.25893754&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "c5504b2c47b4ec988b1f82daa1d1cbf73a69d03db780af276fd0eafd5636490a"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "V2-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4143645&dec=65.25893754&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "6d3ce5febe90808d0f6187dc45e0c5f4958b0afbe581a4d64763a577cffcbddf"
+  },
+  {
+    "name": "V2",
+    "ra": 268.4143645,
+    "dec": 65.25893754,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "V2-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4143645&dec=65.25893754&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "0f2dd2a690665d57d513132c75d162e1dab467721f5211c5a0e3f87c803d7110"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "VIS",
+    "kind": "science",
+    "file": "V3-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "native_xyxy": [
+      6852,
+      6972,
+      4704,
+      4824
+    ],
+    "row_bytes": 4924800,
+    "sha256": "053a7eb39aea08be3c96d9db39946c789fbca6c3766543c1f6a915b8075c8eee"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "V3-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "native_xyxy": [
+      6852,
+      6972,
+      4704,
+      4824
+    ],
+    "row_bytes": 4924800,
+    "sha256": "dc01e58c4c1696389b7455d2b9f76699aa07e417b34dce9067b466def0b6cf91"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "V3-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "native_xyxy": [
+      6852,
+      6972,
+      4704,
+      4824
+    ],
+    "row_bytes": 4924800,
+    "sha256": "bb98282aaa046ad52eed70f04025355346d5ccbbbe360142a3bf4d00b21a7a52"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "H",
+    "kind": "science",
+    "file": "V3-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "native_xyxy": [
+      6852,
+      6972,
+      4704,
+      4824
+    ],
+    "row_bytes": 4924800,
+    "sha256": "e4ed035aca3b6d764ab7fefbef2f7660bf6efc43ee6e644f94d0067492e1a494"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "H",
+    "kind": "rms",
+    "file": "V3-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "native_xyxy": [
+      6852,
+      6972,
+      4704,
+      4824
+    ],
+    "row_bytes": 4924800,
+    "sha256": "5240111fad3fea6a2fa9feb92e5e638281b2d8a424fdf869b0cfd3c42811d86a"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "H",
+    "kind": "flag",
+    "file": "V3-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "native_xyxy": [
+      6852,
+      6972,
+      4704,
+      4824
+    ],
+    "row_bytes": 4924800,
+    "sha256": "90fd61c6039eea3e34bb72ba41c3770021cc9953c6583a35c886c2b128fa3d36"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "V3-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.44360437&dec=65.24064051&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "06793a60053c46bda64f1804f57f37fb891ac70e55e57153d3ec074d80b67741"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "V3-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.44360437&dec=65.24064051&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "a8099499684e89acb9f5ec1c9aa3d5072829fcab9c057a0e11a0ed3351c5ae1b"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "V3-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.44360437&dec=65.24064051&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "d0d845ec01a954c9beab091eb4decee0637d2ff654507bc50a16dedc65351259"
+  },
+  {
+    "name": "V3",
+    "ra": 268.44360437,
+    "dec": 65.24064051,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "V3-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.44360437&dec=65.24064051&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "d3573d1c61bebd2d7f29a51ca5f5466f4122b0fb099e5a68624d08398578de4c"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "VIS",
+    "kind": "science",
+    "file": "RING-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "sha256": "0d82c29a601a4416c593356a0be863852a7cd1ce48c0ba5165820f37eff1a298"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "RING-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "sha256": "3cb18a2b095316317bb33e071ba22b3754cc2a08c974dda4b2db59c3affe8543"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "RING-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "sha256": "9cae8067dcf5e500342cba2a6aea8d1e257fff4d6a7a1fdbd39d511c41190bd8"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "H",
+    "kind": "science",
+    "file": "RING-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "sha256": "2cc94f066ef82844f06555348b718ec46bfef3d77c2ea11001b370768c056c8f"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "H",
+    "kind": "rms",
+    "file": "RING-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "sha256": "eec2dfa4bdb5ebd59d7dfda81d67d314f6a4f95673c420ca4ecca64cf306ef09"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "H",
+    "kind": "flag",
+    "file": "RING-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "sha256": "cd4f90053021e33a0f224fc830ff8b2910d0d5490dd1969311488c680328503b"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "RING-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.3356869&dec=65.2678774&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "51233134acde2b1ac16532ec275d2a3d22ef757198475b0fcf2b1eb73000e505"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "RING-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.3356869&dec=65.2678774&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "d19be6f0238fb5111f2d58c4d368bb935d450a8c02b6a8f0f885c202b4b2584e"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "RING-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.3356869&dec=65.2678774&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "a728abcf5407a2b62268a3fa68c31810550e94bed867d4588846556b3da89226"
+  },
+  {
+    "name": "RING",
+    "ra": 268.3356869,
+    "dec": 65.2678774,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "RING-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.3356869&dec=65.2678774&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "249f7e8726e1611ff02980499122ab2abdc8b7346b188c1c93d56bef3205cadd"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "VIS",
+    "kind": "science",
+    "file": "PROJ-VIS-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101832245-FD106D_20250820T222717.556048Z_00.00.fits",
+    "native_xyxy": [
+      6262,
+      6382,
+      1829,
+      1949
+    ],
+    "row_bytes": 4924800,
+    "sha256": "38271392f2edaf8bf63c4d923c199e299b926bd9fcb0531fd731265b53edd883"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "VIS",
+    "kind": "rms",
+    "file": "PROJ-VIS-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101832245-46539C_20250820T145103.774995Z_00.00.fits",
+    "native_xyxy": [
+      6262,
+      6382,
+      1829,
+      1949
+    ],
+    "row_bytes": 4924800,
+    "sha256": "7c8c7f97122760b61174d4547f1919d537f01a1ee43d95c124e728c27aa04bf5"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "VIS",
+    "kind": "flag",
+    "file": "PROJ-VIS-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101832245-B22D1_20250820T145103.775012Z_00.00.fits",
+    "native_xyxy": [
+      6262,
+      6382,
+      1829,
+      1949
+    ],
+    "row_bytes": 4924800,
+    "sha256": "bdb9f4ee8544c243f3bdea6bf19ed3f2254daf58548df4c4eb0b20b309054d9e"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "H",
+    "kind": "science",
+    "file": "PROJ-H-science.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101832245-41BD2F_20250820T150646.315837Z_00.00.fits",
+    "native_xyxy": [
+      6262,
+      6382,
+      1829,
+      1949
+    ],
+    "row_bytes": 4924800,
+    "sha256": "e27900c58fbd06b77520e4d1d5ebe8896e79f3b8576cbfcdd0a0231e7f39945a"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "H",
+    "kind": "rms",
+    "file": "PROJ-H-rms.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101832245-C474D4_20250820T134825.010859Z_00.00.fits",
+    "native_xyxy": [
+      6262,
+      6382,
+      1829,
+      1949
+    ],
+    "row_bytes": 4924800,
+    "sha256": "34367d1772cc70c59d4a388645068d49284c75bf9ac8ef23a7499b7743f55e60"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "H",
+    "kind": "flag",
+    "file": "PROJ-H-flag.fits",
+    "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101832245/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101832245-210535_20250820T134825.010893Z_00.00.fits",
+    "native_xyxy": [
+      6262,
+      6382,
+      1829,
+      1949
+    ],
+    "row_bytes": 4924800,
+    "sha256": "c684b939fb76af06d4fb0289745da2c9d0e7b11779473894227050020789e33f"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "f090w",
+    "kind": "jwst",
+    "file": "PROJ-f090w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4829972&dec=65.1608117&size=8&filters=f090w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "f99350f9ff443ad9ec813ee0e4ca4ed95336ba1f83ebedea040d1ad8d695e3e5"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "f150w",
+    "kind": "jwst",
+    "file": "PROJ-f150w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4829972&dec=65.1608117&size=8&filters=f150w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "06705baf6a86811ffbe2038b73c67e6fe4add1d763fb5e41a0ed82fe95bc933d"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "f356w",
+    "kind": "jwst",
+    "file": "PROJ-f356w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4829972&dec=65.1608117&size=8&filters=f356w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "4db8d50357dd9598c61eaef2cb6b4212e771c50b107dbf2d3cd8918aa1e4171a"
+  },
+  {
+    "name": "PROJ",
+    "ra": 268.4829972,
+    "dec": 65.1608117,
+    "band": "f444w",
+    "kind": "jwst",
+    "file": "PROJ-f444w-jwst.fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=268.4829972&dec=65.1608117&size=8&filters=f444w-clear",
+    "shape": [
+      320,
+      320
+    ],
+    "sha256": "f0586321eaca337fbd5c8c35bfde76c8f028dfe9b782e172c9a12aa6cbe117fc"
+  }
+]

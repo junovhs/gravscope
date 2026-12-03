@@ -1,0 +1,75 @@
+{
+  "target": [
+    {
+      "band": "f277w",
+      "file": "dusty-f277w.fits",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=150.10010&dec=2.29709&size=8&filters=f277w-clear",
+      "sha256": "c028c88a21e78fd8a1f0e665b3d50461561b00ba21f089272001a22e45c07fee"
+    },
+    {
+      "band": "f356w",
+      "file": "dusty-f356w.retry.fits",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=150.10010&dec=2.29709&size=8&filters=f356w-clear",
+      "sha256": "ba0b4053cead7b614e7ba4aeffd0698129a9e5a6d4479f37bf244a68ab8d8d95"
+    }
+  ],
+  "galaxy_catalog_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+40+id%2Cra%2Cdec%2Clp_type%2Clp_zbest%2Clp_mass_med+FROM+cosmos2020c+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C150.100104%2C2.297094%2C0.035%29%29%3D1+AND+0.2%3Clp_zbest+AND+lp_zbest%3C0.8+AND+10.2%3Clp_mass_med+AND+lp_mass_med%3C11.6+ORDER+BY+lp_mass_med+DESC",
+  "psf_query": [
+    {
+      "key": "esa",
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+60+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cruwe%2Cpmra%2Cpmdec+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C150.100104%2C2.297094%2C0.085%29%29+AND+phot_g_mean_mag+BETWEEN+17.5+AND+21+AND+ruwe%3C1.4+ORDER+BY+phot_g_mean_mag",
+      "bytes": 6182,
+      "prefix": "source_id,ra,dec,phot_g_mean_mag,ruwe,pmra,pmdec\n3836261833849719168,150.17771241098959,2.2778007275581174,17.551418,1.062551,-4.259642124517907,-0.5970040215253378\n3836264621283934208,150.08904956189104,2.2886203499231224,17.581951,1.0324159,-10.093703160422374,-5.586062780012289\n3836264204672192512,150.02763750800725,2.3037670787022977,17.650303,1.0275804,-17.50038281701115,-4.182445658816718\n38"
+    },
+    {
+      "key": "irsa",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+60+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cruwe%2Cpmra%2Cpmdec+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C150.100104%2C2.297094%2C0.085%29%29+AND+phot_g_mean_mag+BETWEEN+17.5+AND+21+AND+ruwe%3C1.4+ORDER+BY+phot_g_mean_mag",
+      "bytes": 4304,
+      "prefix": "source_id,ra,dec,phot_g_mean_mag,ruwe,pmra,pmdec\n3836261833849719168,150.17771241099,2.27780072756,17.551418,1.063,-4.260,-0.597\n3836264621283934208,150.08904956189,2.28862034992,17.581951,1.032,-10.094,-5.586\n3836264204672192512,150.02763750801,2.30376707870,17.650303,1.028,-17.500,-4.182\n3836262662778849920,150.06295427327,2.22445330382,17.705494,1.068,-11.913,-8.210\n3836265441622771712,150.0773"
+    },
+    {
+      "key": "tapschema",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables+WHERE+table_name+LIKE+%27%25gaia%25dr3%25%27",
+      "bytes": 207,
+      "prefix": "table_name\ngaia_dr3_allwise_best_neighbour\ngaia_dr3_astrophys_param\ngaia_dr3_astrophys_supp\ngaia_dr3_source\ngaia_dr3_total_galactic_extinction_map\ngaia_dr3_total_galactic_extinction_map_opt\ngaia_edr3_source\n"
+    }
+  ],
+  "coords": {
+    "dusty-f277w.fits": {
+      "pixscale": [
+        0.049999999999996804,
+        0.0500000000000004
+      ],
+      "center": [
+        159.38762769873938,
+        160.48999436432496
+      ],
+      "headers": {
+        "FILTER": "F277W-CLEAR",
+        "BUNIT": "10.0*nanoJansky",
+        "EXPTIME": "27636.442000000003",
+        "MJD-OBS": "None",
+        "IMGMODE": "None",
+        "PROPOSID": "None"
+      }
+    },
+    "dusty-f356w.retry.fits": {
+      "pixscale": [
+        0.049999999999996804,
+        0.0500000000000004
+      ],
+      "center": [
+        159.38762769873938,
+        160.48999436432496
+      ],
+      "headers": {
+        "FILTER": "F356W-CLEAR",
+        "BUNIT": "10.0*nanoJansky",
+        "EXPTIME": "38094.05600000002",
+        "MJD-OBS": "None",
+        "IMGMODE": "None",
+        "PROPOSID": "None"
+      }
+    }
+  }
+}

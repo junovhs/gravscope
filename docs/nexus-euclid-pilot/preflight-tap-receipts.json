@@ -1,0 +1,42 @@
+[
+  {
+    "key": "deep",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+object_id%2Ctileid%2Cra%2Cdec%2Cvis_det%2Cmu_max%2Cmumax_minus_mag%2Cmag_stargal_sep%2Csegmentation_area%2Cdet_quality_flag%2Cflux_vis_3fwhm_aper%2Cflux_h_3fwhm_aper%2Cfluxerr_vis_3fwhm_aper%2Cfluxerr_h_3fwhm_aper+FROM+euclid_dr1_mer_catalogue_deep_mode+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C268.462500%2C65.19917%2C0.00833333%29%29%3D1+ORDER+BY+object_id%0A",
+    "query": "SELECT TOP 500 object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper FROM euclid_dr1_mer_catalogue_deep_mode WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',268.462500,65.19917,0.00833333))=1 ORDER BY object_id\n",
+    "status": 200,
+    "lines": 1,
+    "prefix": "object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper\n"
+  },
+  {
+    "key": "deep_survey",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+object_id%2Ctileid%2Cra%2Cdec%2Cvis_det%2Cmu_max%2Cmumax_minus_mag%2Cmag_stargal_sep%2Csegmentation_area%2Cdet_quality_flag%2Cflux_vis_3fwhm_aper%2Cflux_h_3fwhm_aper%2Cfluxerr_vis_3fwhm_aper%2Cfluxerr_h_3fwhm_aper+FROM+euclid_dr1_mer_catalogue_deep_survey+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C268.462500%2C65.19917%2C0.00833333%29%29%3D1+ORDER+BY+object_id%0A",
+    "query": "SELECT TOP 500 object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper FROM euclid_dr1_mer_catalogue_deep_survey WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',268.462500,65.19917,0.00833333))=1 ORDER BY object_id\n",
+    "status": 200,
+    "lines": 174,
+    "prefix": "object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper\n2684427613651995024,101832245,268.44276130,65.19950247,1,2.4019721985e+01,-2.8299942017e+00,2.6849716187e+01,25,0,7.4640743434e-02,3.9604267478e-01,1.8520744517e-02,6.5063990653e-02\n2684433484651990728,101832245,"
+  },
+  {
+    "key": "wide",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+object_id%2Ctileid%2Cra%2Cdec%2Cvis_det%2Cmu_max%2Cmumax_minus_mag%2Cmag_stargal_sep%2Csegmentation_area%2Cdet_quality_flag%2Cflux_vis_3fwhm_aper%2Cflux_h_3fwhm_aper%2Cfluxerr_vis_3fwhm_aper%2Cfluxerr_h_3fwhm_aper+FROM+euclid_dr1_mer_catalogue_wide_mode+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C268.462500%2C65.19917%2C0.00833333%29%29%3D1+ORDER+BY+object_id%0A",
+    "query": "SELECT TOP 500 object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper FROM euclid_dr1_mer_catalogue_wide_mode WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',268.462500,65.19917,0.00833333))=1 ORDER BY object_id\n",
+    "status": 200,
+    "lines": 501,
+    "prefix": "object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper\n2684427358651994999,102158584,268.44273581,65.19949993,1,2.4039999008e+01,-2.9053916931e+00,2.6945390701e+01,33,0,5.9995885938e-02,2.9216465354e-01,9.2100230977e-03,3.1334467232e-02\n2684427490651994998,102158584,"
+  },
+  {
+    "key": "wide_survey",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+object_id%2Ctileid%2Cra%2Cdec%2Cvis_det%2Cmu_max%2Cmumax_minus_mag%2Cmag_stargal_sep%2Csegmentation_area%2Cdet_quality_flag%2Cflux_vis_3fwhm_aper%2Cflux_h_3fwhm_aper%2Cfluxerr_vis_3fwhm_aper%2Cfluxerr_h_3fwhm_aper+FROM+euclid_dr1_mer_catalogue_wide_survey+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C268.462500%2C65.19917%2C0.00833333%29%29%3D1+ORDER+BY+object_id%0A",
+    "query": "SELECT TOP 500 object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper FROM euclid_dr1_mer_catalogue_wide_survey WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',268.462500,65.19917,0.00833333))=1 ORDER BY object_id\n",
+    "status": 200,
+    "lines": 1,
+    "prefix": "object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper\n"
+  },
+  {
+    "key": "tile",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+3+object_id%2Ctileid%2Cra%2Cdec+FROM+euclid_dr1_mer_catalogue_deep_mode+WHERE+tileid%3D101832245",
+    "query": "SELECT TOP 3 object_id,tileid,ra,dec FROM euclid_dr1_mer_catalogue_deep_mode WHERE tileid=101832245",
+    "status": 200,
+    "lines": 1,
+    "prefix": "object_id,tileid,ra,dec\n"
+  }
+]

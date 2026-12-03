@@ -1,0 +1,772 @@
+{
+  "lens_catalogs": {
+    "ECLIPSE": {
+      "rows": 26662,
+      "sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+      "url": "https://zenodo.org/records/19654904",
+      "result": {
+        "N1-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7412.333293608948,
+          "id": "EUCL-DR1-L003053"
+        },
+        "N1-source": {
+          "within_5_arcsec": 0,
+          "nearest": 7410.356411710635,
+          "id": "EUCL-DR1-L003053"
+        },
+        "N2-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7410.837669744503,
+          "id": "EUCL-DR1-L003053"
+        },
+        "N2-source": {
+          "within_5_arcsec": 0,
+          "nearest": 7410.249803970284,
+          "id": "EUCL-DR1-L003053"
+        },
+        "N3-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7374.968210471626,
+          "id": "EUCL-DR1-L003053"
+        },
+        "N3-source": {
+          "within_5_arcsec": 0,
+          "nearest": 7377.250507912386,
+          "id": "EUCL-DR1-L003053"
+        },
+        "V1-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7390.787137834769,
+          "id": "EUCL-DR1-L003053"
+        },
+        "V1-source": {
+          "within_5_arcsec": 0,
+          "nearest": 7390.792251711894,
+          "id": "EUCL-DR1-L003053"
+        },
+        "V2-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7424.120841519886,
+          "id": "EUCL-DR1-L003053"
+        },
+        "V2-source": {
+          "within_5_arcsec": 0,
+          "nearest": 7423.646807108778,
+          "id": "EUCL-DR1-L003053"
+        },
+        "V3-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7351.3798958075695,
+          "id": "EUCL-DR1-L003053"
+        },
+        "V3-source": {
+          "within_5_arcsec": 0,
+          "nearest": 7349.663228843305,
+          "id": "EUCL-DR1-L003053"
+        },
+        "RING-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7478.312226927543,
+          "id": "EUCL-DR1-L003053"
+        },
+        "PROJ-host": {
+          "within_5_arcsec": 0,
+          "nearest": 7058.002835713511,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-24185": {
+          "within_5_arcsec": 0,
+          "nearest": 7410.414322365625,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-24622": {
+          "within_5_arcsec": 0,
+          "nearest": 7412.345966211565,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-24781": {
+          "within_5_arcsec": 0,
+          "nearest": 7411.016743897196,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-24914": {
+          "within_5_arcsec": 0,
+          "nearest": 7410.081117692226,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-24737": {
+          "within_5_arcsec": 0,
+          "nearest": 7410.779193157963,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-26248": {
+          "within_5_arcsec": 0,
+          "nearest": 7374.964115955292,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-26166": {
+          "within_5_arcsec": 0,
+          "nearest": 7377.197191092659,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-26187": {
+          "within_5_arcsec": 0,
+          "nearest": 7377.045215896947,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-26382": {
+          "within_5_arcsec": 0,
+          "nearest": 7372.81513356176,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-24221": {
+          "within_5_arcsec": 0,
+          "nearest": 7423.85969234762,
+          "id": "EUCL-DR1-L003053"
+        },
+        "EDR-24086": {
+          "within_5_arcsec": 0,
+          "nearest": 7424.143911104374,
+          "id": "EUCL-DR1-L003053"
+        }
+      }
+    },
+    "Euclid-Q1": {
+      "rows": 2584,
+      "sha256": "ee5e60cd507413eabf3da8ffa37a3c527212da00feb29083cf516a86d6f26877",
+      "url": "https://zenodo.org/records/15025832",
+      "result": {
+        "N1-host": {
+          "within_5_arcsec": 0,
+          "nearest": 95.0230231382358,
+          "id": "102158584_2684833905652441360"
+        },
+        "N1-source": {
+          "within_5_arcsec": 0,
+          "nearest": 94.21031359383072,
+          "id": "102158584_2684833905652441360"
+        },
+        "N2-host": {
+          "within_5_arcsec": 0,
+          "nearest": 92.34624379410097,
+          "id": "102158584_2684833905652441360"
+        },
+        "N2-source": {
+          "within_5_arcsec": 0,
+          "nearest": 91.69240430578759,
+          "id": "102158584_2684833905652441360"
+        },
+        "N3-host": {
+          "within_5_arcsec": 0,
+          "nearest": 32.38472215185536,
+          "id": "102158584_2684833905652441360"
+        },
+        "N3-source": {
+          "within_5_arcsec": 0,
+          "nearest": 34.096189278312494,
+          "id": "102158584_2684833905652441360"
+        },
+        "V1-host": {
+          "within_5_arcsec": 0,
+          "nearest": 112.8788558143086,
+          "id": "102158584_2684833905652441360"
+        },
+        "V1-source": {
+          "within_5_arcsec": 0,
+          "nearest": 111.13493469417539,
+          "id": "102158584_2684833905652441360"
+        },
+        "V2-host": {
+          "within_5_arcsec": 0,
+          "nearest": 116.88116325573995,
+          "id": "102158584_2684833905652441360"
+        },
+        "V2-source": {
+          "within_5_arcsec": 0,
+          "nearest": 115.95095844505542,
+          "id": "102158584_2684833905652441360"
+        },
+        "V3-host": {
+          "within_5_arcsec": 0,
+          "nearest": 61.28777424567194,
+          "id": "102158584_2684833905652441360"
+        },
+        "V3-source": {
+          "within_5_arcsec": 0,
+          "nearest": 60.81727674772291,
+          "id": "102158584_2684833905652441360"
+        },
+        "RING-host": {
+          "within_5_arcsec": 1,
+          "nearest": 0.040339533258480706,
+          "id": "102158890_2683357136652678772"
+        },
+        "PROJ-host": {
+          "within_5_arcsec": 0,
+          "nearest": 299.9682130162418,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-24185": {
+          "within_5_arcsec": 0,
+          "nearest": 94.24786362496656,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-24622": {
+          "within_5_arcsec": 0,
+          "nearest": 95.02161618893139,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-24781": {
+          "within_5_arcsec": 0,
+          "nearest": 93.2078736605271,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-24914": {
+          "within_5_arcsec": 0,
+          "nearest": 91.28069384122439,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-24737": {
+          "within_5_arcsec": 0,
+          "nearest": 92.37134099900533,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-26248": {
+          "within_5_arcsec": 0,
+          "nearest": 32.39344388970095,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-26166": {
+          "within_5_arcsec": 0,
+          "nearest": 33.608087258752235,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-26187": {
+          "within_5_arcsec": 0,
+          "nearest": 34.30807533274797,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-26382": {
+          "within_5_arcsec": 0,
+          "nearest": 31.03139264757476,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-24221": {
+          "within_5_arcsec": 0,
+          "nearest": 115.27991777319286,
+          "id": "102158584_2684833905652441360"
+        },
+        "EDR-24086": {
+          "within_5_arcsec": 0,
+          "nearest": 116.85532431694546,
+          "id": "102158584_2684833905652441360"
+        }
+      }
+    },
+    "LensCat": {
+      "rows": 32838,
+      "sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+      "url": "https://github.com/lenscat/lenscat",
+      "result": {
+        "N1-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5818.042355696708,
+          "id": "PS1J1758+6342"
+        },
+        "N1-source": {
+          "within_5_arcsec": 0,
+          "nearest": 5816.144850552169,
+          "id": "PS1J1758+6342"
+        },
+        "N2-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5816.281610068479,
+          "id": "PS1J1758+6342"
+        },
+        "N2-source": {
+          "within_5_arcsec": 0,
+          "nearest": 5815.652816395464,
+          "id": "PS1J1758+6342"
+        },
+        "N3-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5774.7393958897665,
+          "id": "PS1J1758+6342"
+        },
+        "N3-source": {
+          "within_5_arcsec": 0,
+          "nearest": 5777.029088102434,
+          "id": "PS1J1758+6342"
+        },
+        "V1-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5800.686019243011,
+          "id": "PS1J1758+6342"
+        },
+        "V1-source": {
+          "within_5_arcsec": 0,
+          "nearest": 5800.457940391468,
+          "id": "PS1J1758+6342"
+        },
+        "V2-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5832.0404259621455,
+          "id": "PS1J1758+6342"
+        },
+        "V2-source": {
+          "within_5_arcsec": 0,
+          "nearest": 5831.469428193162,
+          "id": "PS1J1758+6342"
+        },
+        "V3-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5755.94630873057,
+          "id": "PS1J1758+6342"
+        },
+        "V3-source": {
+          "within_5_arcsec": 0,
+          "nearest": 5754.1752221247925,
+          "id": "PS1J1758+6342"
+        },
+        "RING-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5899.659379601951,
+          "id": "PS1J1758+6342"
+        },
+        "PROJ-host": {
+          "within_5_arcsec": 0,
+          "nearest": 5464.010942375179,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-24185": {
+          "within_5_arcsec": 0,
+          "nearest": 5816.202668335787,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-24622": {
+          "within_5_arcsec": 0,
+          "nearest": 5818.053450033379,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-24781": {
+          "within_5_arcsec": 0,
+          "nearest": 5816.578297224633,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-24914": {
+          "within_5_arcsec": 0,
+          "nearest": 5815.436808628156,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-24737": {
+          "within_5_arcsec": 0,
+          "nearest": 5816.23338986936,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-26248": {
+          "within_5_arcsec": 0,
+          "nearest": 5774.737227454562,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-26166": {
+          "within_5_arcsec": 0,
+          "nearest": 5776.8979499318475,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-26187": {
+          "within_5_arcsec": 0,
+          "nearest": 5776.8862143967535,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-26382": {
+          "within_5_arcsec": 0,
+          "nearest": 5772.609799396912,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-24221": {
+          "within_5_arcsec": 0,
+          "nearest": 5831.554371805652,
+          "id": "PS1J1758+6342"
+        },
+        "EDR-24086": {
+          "within_5_arcsec": 0,
+          "nearest": 5832.0570449457755,
+          "id": "PS1J1758+6342"
+        }
+      }
+    }
+  },
+  "native_spectrum_indices": {
+    "1": {
+      "rows": 779,
+      "sha256": "1265dd1ff83f82c50a4f6b644dc27835c475d03e1143532a5539b3ef1d2d2397",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep01_targets.fits",
+      "within_3_arcsec": {
+        "N1-host": [
+          {
+            "dist": 0.010870248663618258,
+            "id": 24622,
+            "z": 1.437,
+            "zconf": 2.0
+          }
+        ],
+        "N1-source": [
+          {
+            "dist": 2.0361297419103486,
+            "id": 24622,
+            "z": 1.437,
+            "zconf": 2.0
+          }
+        ],
+        "N2-host": [
+          {
+            "dist": 1.0680612923920711,
+            "id": 24914,
+            "z": 1.941,
+            "zconf": 2.0
+          },
+          {
+            "dist": 2.6918387359066918,
+            "id": 24622,
+            "z": 1.437,
+            "zconf": 2.0
+          }
+        ],
+        "N2-source": [
+          {
+            "dist": 0.4163762087886862,
+            "id": 24914,
+            "z": 1.941,
+            "zconf": 2.0
+          }
+        ],
+        "V3-host": [
+          {
+            "dist": 1.8084931608314738,
+            "id": 27473,
+            "z": 2.042,
+            "zconf": 2.0
+          }
+        ],
+        "V3-source": [
+          {
+            "dist": 0.007848641556261575,
+            "id": 27473,
+            "z": 2.042,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24185": [
+          {
+            "dist": 1.9808324552807364,
+            "id": 24622,
+            "z": 1.437,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24622": [
+          {
+            "dist": 0.027894083190286946,
+            "id": 24622,
+            "z": 1.437,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24781": [
+          {
+            "dist": 1.8336256181061363,
+            "id": 24622,
+            "z": 1.437,
+            "zconf": 2.0
+          },
+          {
+            "dist": 1.9478689890745087,
+            "id": 24914,
+            "z": 1.941,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24914": [
+          {
+            "dist": 0.02051810376083739,
+            "id": 24914,
+            "z": 1.941,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24737": [
+          {
+            "dist": 1.0853655189257332,
+            "id": 24914,
+            "z": 1.941,
+            "zconf": 2.0
+          },
+          {
+            "dist": 2.6599419026867857,
+            "id": 24622,
+            "z": 1.437,
+            "zconf": 2.0
+          }
+        ]
+      }
+    },
+    "2": {
+      "rows": 1006,
+      "sha256": "b758f861edc3322adcc1c2918ee421a219b3630c5a478c227b0034b897097df9",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep02_targets.fits",
+      "within_3_arcsec": {
+        "N2-host": [
+          {
+            "dist": 1.0680612923920711,
+            "id": 16078,
+            "z": 1.953,
+            "zconf": 2.0
+          }
+        ],
+        "N2-source": [
+          {
+            "dist": 0.4163762087886862,
+            "id": 16078,
+            "z": 1.953,
+            "zconf": 2.0
+          }
+        ],
+        "PROJ-host": [
+          {
+            "dist": 0.0,
+            "id": 5211,
+            "z": 1.43,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24781": [
+          {
+            "dist": 1.9478689890745087,
+            "id": 16078,
+            "z": 1.953,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24914": [
+          {
+            "dist": 0.02051810376083739,
+            "id": 16078,
+            "z": 1.953,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24737": [
+          {
+            "dist": 1.0853655189257332,
+            "id": 16078,
+            "z": 1.953,
+            "zconf": 2.0
+          }
+        ]
+      }
+    },
+    "3": {
+      "rows": 977,
+      "sha256": "d6956a28ef504c73bb18c3d2e19f6b6221a65c28ab66b2a41efdde4a64306c65",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep03_targets.fits",
+      "within_3_arcsec": {
+        "PROJ-host": [
+          {
+            "dist": 0.0,
+            "id": 5211,
+            "z": 1.43,
+            "zconf": 2.0
+          }
+        ]
+      }
+    },
+    "4": {
+      "rows": 968,
+      "sha256": "2018f2d804ffc807f56c175fc94b0468b74df3bb26a174e6288029cb287b84fb",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep04_targets.fits",
+      "within_3_arcsec": {
+        "V1-host": [
+          {
+            "dist": 0.1766293893934474,
+            "id": 17005,
+            "z": 1.457,
+            "zconf": 1.0
+          }
+        ],
+        "V1-source": [
+          {
+            "dist": 1.684193745732241,
+            "id": 17005,
+            "z": 1.457,
+            "zconf": 1.0
+          }
+        ]
+      }
+    },
+    "5": {
+      "rows": 954,
+      "sha256": "e7ef832b2f3ad78761a1294c4e533cd6f7c991b642198696a54daae921627349",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep05_targets.fits",
+      "within_3_arcsec": {
+        "N1-host": [
+          {
+            "dist": 2.6849101925110204,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          }
+        ],
+        "N1-source": [
+          {
+            "dist": 2.7660530369823837,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          }
+        ],
+        "N2-host": [
+          {
+            "dist": 0.03315119826832781,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          }
+        ],
+        "N2-source": [
+          {
+            "dist": 0.6817164371641297,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          },
+          {
+            "dist": 2.626276385782837,
+            "id": 15953,
+            "z": -1.0,
+            "zconf": 0.0
+          }
+        ],
+        "V3-host": [
+          {
+            "dist": 0.019854607908294294,
+            "id": 18922,
+            "z": 2.462,
+            "zconf": 2.0
+          }
+        ],
+        "V3-source": [
+          {
+            "dist": 1.7835389294697,
+            "id": 18922,
+            "z": 2.462,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24185": [
+          {
+            "dist": 2.759961348799124,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24622": [
+          {
+            "dist": 2.6823158008085284,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24781": [
+          {
+            "dist": 0.9622180088596427,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24914": [
+          {
+            "dist": 1.0676960359108325,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          },
+          {
+            "dist": 2.2541749664857886,
+            "id": 15953,
+            "z": -1.0,
+            "zconf": 0.0
+          },
+          {
+            "dist": 2.9536007887285214,
+            "id": 15924,
+            "z": 1.958,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-24737": [
+          {
+            "dist": 0.06725878363605522,
+            "id": 15952,
+            "z": 1.698,
+            "zconf": 2.0
+          }
+        ]
+      }
+    },
+    "6": {
+      "rows": 927,
+      "sha256": "4afab43a7e1266949e92c38bb08c8a9d9258d9f93fcfb48c0d2f335579cf5b68",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep06_targets.fits",
+      "within_3_arcsec": {}
+    },
+    "7": {
+      "rows": 859,
+      "sha256": "a2fd53427ea3fde9f0c461db1b9306d60d483bac97e49ad08f84838818ddc860",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep07_targets.fits",
+      "within_3_arcsec": {
+        "N3-host": [
+          {
+            "dist": 2.1556818846541574,
+            "id": 17226,
+            "z": 0.0,
+            "zconf": 2.0
+          }
+        ],
+        "V3-source": [
+          {
+            "dist": 2.2493854409481076,
+            "id": 32117,
+            "z": -1.0,
+            "zconf": 0.0
+          }
+        ],
+        "EDR-26248": [
+          {
+            "dist": 2.1512287842152276,
+            "id": 17226,
+            "z": 0.0,
+            "zconf": 2.0
+          }
+        ],
+        "EDR-26382": [
+          {
+            "dist": 0.0018250684047556134,
+            "id": 17226,
+            "z": 0.0,
+            "zconf": 2.0
+          }
+        ]
+      }
+    },
+    "8": {
+      "rows": 879,
+      "sha256": "1b37f4310493d730a5d4ca0f112838fa5af97b501f1cfdb48f965266f6164ca9",
+      "url": "https://ariel.astro.illinois.edu/nexus/qdr/nirspec/nexus_msa_deep_ep08_targets.fits",
+      "within_3_arcsec": {}
+    }
+  }
+}

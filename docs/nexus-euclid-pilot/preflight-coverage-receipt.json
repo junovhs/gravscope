@@ -1,0 +1,124 @@
+{
+  "catalog_sha": "20fa6ea105025f66af3992ef142b4d4a4679a9e9a5665026136de0d48989cf6e",
+  "rows": 36418,
+  "center": {
+    "coords": [
+      268.4625,
+      65.19917
+    ],
+    "bands": {
+      "f090w": {
+        "path": "f090w-small.fits",
+        "valid_samples": 863,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "6b1af90dff73c94abbe6d803103d8dc0dc26cd2edfb8df7a3017718bbc6856fc"
+      },
+      "f150w": {
+        "path": "f150w-small.fits",
+        "valid_samples": 849,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "72389f2d201ff7c6a24647778661a556ffb31588c819cdf5a45b18523875b5be"
+      },
+      "f356w": {
+        "path": "f356w-small.fits",
+        "valid_samples": 961,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "2cb40b75beb7229c3836d287248ef61cfc1694f513591d04888a9666aa0dddfd"
+      },
+      "f444w": {
+        "path": "f444w-small.fits",
+        "valid_samples": 961,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "999c842f9e8d3e3cc8dac59328bedacc935a41314f4bd4beb0deefde649ca301"
+      }
+    },
+    "grid_n": 961,
+    "joint_all4": 766,
+    "catalog_within30": 261,
+    "catalog_both_long_bands_sn_above5": 153
+  },
+  "ring": {
+    "coords": [
+      268.3356869,
+      65.2678774
+    ],
+    "bands": {
+      "f090w": {
+        "path": "ring-f090w.fits",
+        "valid_samples": 961,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "51233134acde2b1ac16532ec275d2a3d22ef757198475b0fcf2b1eb73000e505"
+      },
+      "f150w": {
+        "path": "ring-f150w.fits",
+        "valid_samples": 961,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "d19be6f0238fb5111f2d58c4d368bb935d450a8c02b6a8f0f885c202b4b2584e"
+      },
+      "f356w": {
+        "path": "ring-f356w.fits",
+        "valid_samples": 961,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "a728abcf5407a2b62268a3fa68c31810550e94bed867d4588846556b3da89226"
+      },
+      "f444w": {
+        "path": "ring-f444w.fits",
+        "valid_samples": 961,
+        "shape": [
+          320,
+          320
+        ],
+        "sha256": "249f7e8726e1611ff02980499122ab2abdc8b7346b188c1c93d56bef3205cadd"
+      }
+    },
+    "grid_n": 961,
+    "joint_all4": 961,
+    "catalog_within30": 327,
+    "catalog_both_long_bands_sn_above5": 204
+  },
+  "center-sia.data": {
+    "rows": 62,
+    "collections": {
+      "euclid_dr1_deep_DpdMerBksMosaic": 62
+    },
+    "tiles": {
+      "101832245": 62
+    }
+  },
+  "ring-deep.data": {
+    "prefix": "object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper\n"
+  },
+  "center-schema.data": {
+    "prefix": "table_name\neuclid_dr1_mer_catalogue_deep_mode\neuclid_dr1_mer_catalogue_deep_mode_photometry\neuclid_dr1_mer_catalogue_deep_survey\neuclid_dr1_mer_catalogue_deep_survey_photometry\neuclid_dr1_mer_catalogue_wide_mode\neuclid_dr1_mer_catalogue_wide_survey\n"
+  },
+  "ring-sia.data": {
+    "rows": 62,
+    "collections": {
+      "euclid_dr1_deep_DpdMerBksMosaic": 62
+    },
+    "tiles": {
+      "101832245": 62
+    }
+  }
+}

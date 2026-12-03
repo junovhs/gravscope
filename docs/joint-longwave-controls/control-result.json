@@ -1,0 +1,549 @@
+{
+  "psf_stars_accepted": [
+    "3836265441622771072",
+    "3836265957018332288",
+    "3836265785219641856",
+    "3836265269823635840"
+  ],
+  "psf_stars_attempted": {
+    "3836264754427581824": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "center_shift_px": [
+          -0.5221728002647391,
+          0.14543541846103766
+        ],
+        "peak_divide_core": 0.03544885292649269,
+        "within2_divide_core7": 0.3663593530654907,
+        "outer_peak_ratio": 0.006329663097858429,
+        "core_second_moment_px": 2.891796965446973
+      }
+    },
+    "3836264758722546560": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "failure": "coverage"
+      }
+    },
+    "3836264655643712256": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "failure": "coverage"
+      }
+    },
+    "3836265441622771072": {
+      "F277W": {
+        "center_shift_px": [
+          -0.10665357183712099,
+          -0.5448790961099144
+        ],
+        "peak_divide_core": 0.0404319204390049,
+        "within2_divide_core7": 0.3932451009750366,
+        "outer_peak_ratio": 0.005204935558140278,
+        "core_second_moment_px": 2.838069726015975
+      },
+      "F356W": {
+        "center_shift_px": [
+          -0.18194090239959626,
+          -0.6007610381041728
+        ],
+        "peak_divide_core": 0.035651881247758865,
+        "within2_divide_core7": 0.37310296297073364,
+        "outer_peak_ratio": 0.0054660579189658165,
+        "core_second_moment_px": 2.855414814117152
+      }
+    },
+    "3836265957018332288": {
+      "F277W": {
+        "center_shift_px": [
+          -0.530812412907977,
+          0.020308280323804606
+        ],
+        "peak_divide_core": 0.03918059542775154,
+        "within2_divide_core7": 0.4033540189266205,
+        "outer_peak_ratio": 0.005412220489233732,
+        "core_second_moment_px": 2.837293318419757
+      },
+      "F356W": {
+        "center_shift_px": [
+          -0.533030252865357,
+          -0.05000149629577599
+        ],
+        "peak_divide_core": 0.036588121205568314,
+        "within2_divide_core7": 0.37085938453674316,
+        "outer_peak_ratio": 0.005446719471365213,
+        "core_second_moment_px": 2.8803566593040903
+      }
+    },
+    "3836265785219733760": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "failure": "coverage"
+      }
+    },
+    "3836265785219641856": {
+      "F277W": {
+        "center_shift_px": [
+          -0.20909774152774815,
+          0.016900866786357095
+        ],
+        "peak_divide_core": 0.04206879436969757,
+        "within2_divide_core7": 0.4176550507545471,
+        "outer_peak_ratio": 0.0049194516614079475,
+        "core_second_moment_px": 2.778969225039511
+      },
+      "F356W": {
+        "center_shift_px": [
+          -0.21321565249763275,
+          -0.05264130558224386
+        ],
+        "peak_divide_core": 0.035914961248636246,
+        "within2_divide_core7": 0.37686821818351746,
+        "outer_peak_ratio": 0.005518828518688679,
+        "core_second_moment_px": 2.856381865366537
+      }
+    },
+    "3836265166744349696": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "failure": "coverage"
+      }
+    },
+    "3836263002081328640": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "failure": "coverage"
+      }
+    },
+    "3836265922658595968": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "failure": "coverage"
+      }
+    },
+    "3836266197536505472": {
+      "F277W": {
+        "failure": "coverage"
+      },
+      "F356W": {
+        "center_shift_px": [
+          -0.7266732305536676,
+          -0.13532809579365335
+        ],
+        "peak_divide_core": 0.0008474731585010886,
+        "within2_divide_core7": 0.03405168652534485,
+        "outer_peak_ratio": 0.9495042562484741,
+        "core_second_moment_px": 4.255546699745803,
+        "failure": "concentration or isolated core"
+      }
+    },
+    "3836265269823635840": {
+      "F277W": {
+        "center_shift_px": [
+          -0.9105062720875439,
+          1.2332700370733927
+        ],
+        "peak_divide_core": 0.09014393389225006,
+        "within2_divide_core7": 0.4231230914592743,
+        "outer_peak_ratio": 0.0052711088210344315,
+        "core_second_moment_px": 3.1378203889819987
+      },
+      "F356W": {
+        "center_shift_px": [
+          -0.3785447429451357,
+          0.08818623872951893
+        ],
+        "peak_divide_core": 0.027535252273082733,
+        "within2_divide_core7": 0.34251976013183594,
+        "outer_peak_ratio": 0.008349648676812649,
+        "core_second_moment_px": 2.9291132542551956
+      }
+    }
+  },
+  "reference_resampling_arcsec": 0.0315,
+  "results": [
+    {
+      "id": "COWLS-COSJ100024+021749",
+      "position": [
+        150.100104,
+        2.297094
+      ],
+      "role": "published comparison lens",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 8.095564842224121,
+          "x_px": -12.5,
+          "y_px": 20.5,
+          "r_arcsec": 1.5126561076464142,
+          "east_arcsec": 0.7875,
+          "north_arcsec": 1.2915,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 8.048871040344238,
+          "x_px": -12.5,
+          "y_px": 20.5,
+          "r_arcsec": 1.5126561076464142,
+          "east_arcsec": 0.7875,
+          "north_arcsec": 1.2915,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 7.836350917816162,
+          "x_px": -5.5,
+          "y_px": 23.5,
+          "r_arcsec": 1.5205073166545435,
+          "east_arcsec": 0.34650000000000003,
+          "north_arcsec": 1.4805,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    },
+    {
+      "id": "929516",
+      "position": [
+        150.098092,
+        2.293434
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 11.39699649810791,
+          "x_px": 15.5,
+          "y_px": -1.5,
+          "r_arcsec": 0.9810619246510385,
+          "east_arcsec": -0.9765,
+          "north_arcsec": -0.0945,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 11.350523948669434,
+          "x_px": 15.5,
+          "y_px": -1.5,
+          "r_arcsec": 0.9810619246510385,
+          "east_arcsec": -0.9765,
+          "north_arcsec": -0.0945,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 11.252747535705566,
+          "x_px": 15.5,
+          "y_px": -1.5,
+          "r_arcsec": 0.9810619246510385,
+          "east_arcsec": -0.9765,
+          "north_arcsec": -0.0945,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    },
+    {
+      "id": "931992",
+      "position": [
+        150.096105,
+        2.298559
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 2.7228376865386963,
+          "x_px": -2.5,
+          "y_px": -19.5,
+          "r_arcsec": 1.2385550048342626,
+          "east_arcsec": 0.1575,
+          "north_arcsec": -1.2285,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 2.6149468421936035,
+          "x_px": -2.5,
+          "y_px": -19.5,
+          "r_arcsec": 1.2385550048342626,
+          "east_arcsec": 0.1575,
+          "north_arcsec": -1.2285,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 2.849689483642578,
+          "x_px": -2.5,
+          "y_px": -19.5,
+          "r_arcsec": 1.2385550048342626,
+          "east_arcsec": 0.1575,
+          "north_arcsec": -1.2285,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    },
+    {
+      "id": "928761",
+      "position": [
+        150.094854,
+        2.297024
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 15.345735549926758,
+          "x_px": 17.5,
+          "y_px": 16.5,
+          "r_arcsec": 1.5152776973215174,
+          "east_arcsec": -1.1025,
+          "north_arcsec": 1.0395,
+          "upper_right_nominal_ridge_mask": true
+        },
+        "_split0": {
+          "stat": 15.607656478881836,
+          "x_px": 17.5,
+          "y_px": 16.5,
+          "r_arcsec": 1.5152776973215174,
+          "east_arcsec": -1.1025,
+          "north_arcsec": 1.0395,
+          "upper_right_nominal_ridge_mask": true
+        },
+        "_split1": {
+          "stat": 15.944803237915039,
+          "x_px": 17.5,
+          "y_px": 16.5,
+          "r_arcsec": 1.5152776973215174,
+          "east_arcsec": -1.1025,
+          "north_arcsec": 1.0395,
+          "upper_right_nominal_ridge_mask": true
+        }
+      }
+    },
+    {
+      "id": "938180",
+      "position": [
+        150.09506,
+        2.300488
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 10.288076400756836,
+          "x_px": -15.5,
+          "y_px": -1.5,
+          "r_arcsec": 0.9810619246510385,
+          "east_arcsec": 0.9765,
+          "north_arcsec": -0.0945,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 10.349518775939941,
+          "x_px": -15.5,
+          "y_px": -1.5,
+          "r_arcsec": 0.9810619246510385,
+          "east_arcsec": 0.9765,
+          "north_arcsec": -0.0945,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 10.431048393249512,
+          "x_px": -15.5,
+          "y_px": -1.5,
+          "r_arcsec": 0.9810619246510385,
+          "east_arcsec": 0.9765,
+          "north_arcsec": -0.0945,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    },
+    {
+      "id": "926705",
+      "position": [
+        150.099404,
+        2.290248
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 4.295503616333008,
+          "x_px": -4.5,
+          "y_px": -19.5,
+          "r_arcsec": 1.2607872540599385,
+          "east_arcsec": 0.2835,
+          "north_arcsec": -1.2285,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 4.095220565795898,
+          "x_px": -4.5,
+          "y_px": -19.5,
+          "r_arcsec": 1.2607872540599385,
+          "east_arcsec": 0.2835,
+          "north_arcsec": -1.2285,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 3.8070178031921387,
+          "x_px": -4.5,
+          "y_px": -19.5,
+          "r_arcsec": 1.2607872540599385,
+          "east_arcsec": 0.2835,
+          "north_arcsec": -1.2285,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    },
+    {
+      "id": "940968",
+      "position": [
+        150.107485,
+        2.302701
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 9.227926254272461,
+          "x_px": -8.5,
+          "y_px": -8.5,
+          "r_arcsec": 0.7573113626507924,
+          "east_arcsec": 0.5355,
+          "north_arcsec": -0.5355,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 9.43278694152832,
+          "x_px": -8.5,
+          "y_px": -8.5,
+          "r_arcsec": 0.7573113626507924,
+          "east_arcsec": 0.5355,
+          "north_arcsec": -0.5355,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 8.884058952331543,
+          "x_px": -8.5,
+          "y_px": -8.5,
+          "r_arcsec": 0.7573113626507924,
+          "east_arcsec": 0.5355,
+          "north_arcsec": -0.5355,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    },
+    {
+      "id": "938841",
+      "position": [
+        150.098328,
+        2.308257
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 14.832682609558105,
+          "x_px": -15.5,
+          "y_px": -4.5,
+          "r_arcsec": 1.0168207806688454,
+          "east_arcsec": 0.9765,
+          "north_arcsec": -0.2835,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 14.926403999328613,
+          "x_px": -15.5,
+          "y_px": -4.5,
+          "r_arcsec": 1.0168207806688454,
+          "east_arcsec": 0.9765,
+          "north_arcsec": -0.2835,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 14.559629440307617,
+          "x_px": -15.5,
+          "y_px": -4.5,
+          "r_arcsec": 1.0168207806688454,
+          "east_arcsec": 0.9765,
+          "north_arcsec": -0.2835,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    },
+    {
+      "id": "937152",
+      "position": [
+        150.102585,
+        2.308165
+      ],
+      "role": "catalog-selected galaxy comparison",
+      "coverage": {
+        "F277W": 1.0,
+        "F356W": 1.0
+      },
+      "scores": {
+        "median": {
+          "stat": 14.46309757232666,
+          "x_px": -7.5,
+          "y_px": -0.5,
+          "r_arcsec": 0.47354883591874664,
+          "east_arcsec": 0.47250000000000003,
+          "north_arcsec": -0.0315,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split0": {
+          "stat": 14.363715171813965,
+          "x_px": -11.5,
+          "y_px": -0.5,
+          "r_arcsec": 0.7251844592929443,
+          "east_arcsec": 0.7245,
+          "north_arcsec": -0.0315,
+          "upper_right_nominal_ridge_mask": false
+        },
+        "_split1": {
+          "stat": 15.45694637298584,
+          "x_px": -11.5,
+          "y_px": -0.5,
+          "r_arcsec": 0.7251844592929443,
+          "east_arcsec": 0.7245,
+          "north_arcsec": -0.0315,
+          "upper_right_nominal_ridge_mask": false
+        }
+      }
+    }
+  ]
+}

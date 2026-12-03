@@ -1,0 +1,140 @@
+{
+  "LensCat": [
+    {
+      "host": "1618",
+      "coords": [
+        342.986869408707,
+        -17.752547229331967
+      ],
+      "nearest": "PS1J2251-1738",
+      "separation_arcsec": 780.9820741170793,
+      "within10": 0,
+      "searched_rows": 32838
+    },
+    {
+      "host": "11853",
+      "coords": [
+        342.96373629576004,
+        -17.686057466367487
+      ],
+      "nearest": "PS1J2251-1738",
+      "separation_arcsec": 612.2807865182642,
+      "within10": 0,
+      "searched_rows": 32838
+    },
+    {
+      "host": "1225",
+      "coords": [
+        342.97000011220337,
+        -17.759232189363946
+      ],
+      "nearest": "PS1J2251-1738",
+      "separation_arcsec": 745.4787581648694,
+      "within10": 0,
+      "searched_rows": 32838
+    },
+    {
+      "host": "13113",
+      "coords": [
+        342.93227352535456,
+        -17.69667598166695
+      ],
+      "nearest": "PS1J2251-1738",
+      "separation_arcsec": 522.5206387563793,
+      "within10": 0,
+      "searched_rows": 32838
+    },
+    {
+      "host": "3089",
+      "coords": [
+        342.9592000031951,
+        -17.753491961316524
+      ],
+      "nearest": "PS1J2251-1738",
+      "separation_arcsec": 703.2954793931171,
+      "within10": 0,
+      "searched_rows": 32838
+    },
+    {
+      "host": "1203",
+      "coords": [
+        342.9569874314799,
+        -17.764915831247748
+      ],
+      "nearest": "PS1J2251-1738",
+      "separation_arcsec": 721.7984148917842,
+      "within10": 0,
+      "searched_rows": 32838
+    }
+  ],
+  "LensCat_sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+  "ECLIPSE": [
+    {
+      "host": "1618",
+      "coords": [
+        342.986869408707,
+        -17.752547229331967
+      ],
+      "nearest": "EUCL-DR1-L001625",
+      "separation_arcsec": 52393.90180002793,
+      "within10": 0,
+      "searched_rows": 26662
+    },
+    {
+      "host": "11853",
+      "coords": [
+        342.96373629576004,
+        -17.686057466367487
+      ],
+      "nearest": "EUCL-DR1-L001625",
+      "separation_arcsec": 52642.10307971266,
+      "within10": 0,
+      "searched_rows": 26662
+    },
+    {
+      "host": "1225",
+      "coords": [
+        342.97000011220337,
+        -17.759232189363946
+      ],
+      "nearest": "EUCL-DR1-L001625",
+      "separation_arcsec": 52400.42301654085,
+      "within10": 0,
+      "searched_rows": 26662
+    },
+    {
+      "host": "13113",
+      "coords": [
+        342.93227352535456,
+        -17.69667598166695
+      ],
+      "nearest": "EUCL-DR1-L001625",
+      "separation_arcsec": 52660.072965748775,
+      "within10": 0,
+      "searched_rows": 26662
+    },
+    {
+      "host": "3089",
+      "coords": [
+        342.9592000031951,
+        -17.753491961316524
+      ],
+      "nearest": "EUCL-DR1-L001625",
+      "separation_arcsec": 52436.294936240345,
+      "within10": 0,
+      "searched_rows": 26662
+    },
+    {
+      "host": "1203",
+      "coords": [
+        342.9569874314799,
+        -17.764915831247748
+      ],
+      "nearest": "EUCL-DR1-L001625",
+      "separation_arcsec": 52403.833437438116,
+      "within10": 0,
+      "searched_rows": 26662
+    }
+  ],
+  "ECLIPSE_sha256": "5486e82867a0209767d542478b5375413f68bc8adf033f157da940b4c6f75438"
+}
