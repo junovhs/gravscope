@@ -7,6 +7,7 @@ An open, reproducible search for strong lenses in public astronomical data. **Ca
 
 - [Research ledger](RESEARCH_LEDGER.md): states, screened fields, controls, and next test.
 - [BEACON 1138+5748 object 5872](docs/beacon-1138-5872.md): PSF-convolved lens vs. non-lens modeling, withheld-counterimage test, forced photometry, and caveats.
+- [Source-first high-redshift checks and detector calibration](docs/source-first-highz.md).
 - [Catalog crossmatches](docs/catalog-checks.md): coverage-aware prior detection / archival spectroscopy checks.
 - Code is under `src/`, model configuration, scalar fits and telemetry under `results/`, and provenance under `inputs/`. The evidence archive delivered with the checkpoint contains the actual fitted FITS cutouts and PSFs, prediction/residual arrays, and figures. Full-field mosaic URLs and hashes permit reconstruction without storing multi-gigabyte public data twice.
 

@@ -17,6 +17,9 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0959+0200 | 935 | Pilot; overlaps heavily searched COSMOS, low novelty priority |
 | 0055−3749 | 1,094 | Pilot; 33254 in reserve |
 | 0240−0253 | 1,254 | Pilot; 17606/18230 red-source watchlist only |
+| 0447−2637 | 991 | Pilot; 4844 and 5285 in reserve |
+| 0217−0504 | 553 | Pilot; source-first stamp inspection completed |
+| 0217−0509 | 750 | Pilot; source-first stamp inspection completed |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -45,3 +48,8 @@ MAST CAOM query returned COMPLETE, 44 distinct image field rows under BEACON pro
 - **5872 remains parked.** The [bounded independent review](docs/5872-independent-tests.md) finds that a simple dust screen helps colors but cannot fix the spatial predictions. Apparent two-knot recovery of B (86–94%) collapses to under 0.3% when the masks suppress the visible wings. A/B are not robust conjugate images.
 - **0240−0253** added 1,254 scored centers (8,279 across eight fields; none exhausted), with 108 morphology cutouts and all 20 pair-ranked cutouts visually reviewed. [17606/18230](fields/0240-0253/README.md) is a low-confidence faint red source watchlist entry, not a demonstrated dropout or a lens.
 - The [field-split injection pilot](docs/injection-pilot.md) exposed a severe loss of red-source sensitivity in the legacy pixel term and a saturated threshold for the trial modification. Do not deploy the modification or interpret a negative survey result as a useful red-source upper limit.
+
+### 14:30 UTC batch: source-first triage and independent shape check
+- **11/44 distinct field rows pilot-ranked**, 10,573 cumulative morphology-screenable centers (none exhaustive; not unique source count). Added 0447−2637, 0217−0504 and 0217−0509 (2,294 centers); 324 top morphology and 142 paired cutouts inspected, with overlap. 0447/4844 is a reserve candidate only. Earlier 5872 and 17818 classifications are unchanged.
+- **Independent route toward the high-redshift objective:** coordinate join of the 164 published dropout candidates found 19 pairs within 7″. Reviewed native six-band stamps around 32 sources in two fields and tested four compact pairs. No verified double: two fail color or short-band checks and geometry, and two have insufficient evidence for a shared lens mapping under the tested deflectors. The published nonunity magnifications are from the existing Abell 2744 model, not a discovery.
+- **Do not deploy the tangential pilot.** At matched test positions the legacy method's 42 red hits were all existing alerts. The new shape score yielded at most 3 incremental red injection hits and both variants missed the PEARLS positive using thresholds transferred naively from BEACON. See the [methods and caveats](docs/source-first-highz.md). Next: inspect the remaining close published-dropout pairs and their existing spectra where available, and benchmark an explicit foreground-subtracted search on a fresh held-out field. Maintain an independent uncataloged-source route and continue coverage.

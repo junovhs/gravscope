@@ -1,0 +1,5 @@
+# BEACON 0217−0509
+
+Pilot rank of 750 morphology-screenable centers; visually checked the top 108 morphology and all 47 pair cutouts, plus six filters around all 21 published early-galaxy candidates. The 336/435 and 12959/13052 source pairs remain below the lens advancement gate. Strong interactions and blends provide plausible null examples; e.g., 3966/3968 is a blue arc-like feature in a larger disturbed system and nearby catalog photo-z's do not favor a lens. The catalog-pair models around 414 and 1882 fit positions but do not show distinctive mirrored morphology. See [source-first experiments](../../docs/source-first-highz.md).
+
+Environment caution: the LensCat position of **2A** (34.24958°, −5.17750°) lies on valid science pixels in all six downloaded bands. Its original reference is a [photometric cluster catalog](https://arxiv.org/abs/astro-ph/0608624), not a confirmed strong lens. It is 47″ from rank host 1882 and 71″ from 414. Treat it as a possible environment check, not as a detection or a positive control.

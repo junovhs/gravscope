@@ -1,0 +1,3 @@
+# BEACON 0217−0504
+
+Pilot rank of 553 morphology-screenable centers; visually checked the top 108 morphology and all 47 pair cutouts, plus six filters around all 11 published early-galaxy candidates. The dropout pairs 6193/6307 and 3421/3515 fail the advancement gate. The former has different colors under local extraction, the latter has positive short-band signal and insufficient evidence of a deflector. Reserve ordinary pair 9252 for only low-cost review if clearer data merit it; the geometry is conditional and the cutout looks crowded. See [source-first experiments](../../docs/source-first-highz.md).

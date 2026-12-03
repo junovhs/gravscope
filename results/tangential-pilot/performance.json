@@ -1,0 +1,338 @@
+{
+  "development": "beacon_0447-2637",
+  "validation": "beacon_0217-0504",
+  "methods": {
+    "legacy_pixel": {
+      "cut": 10.59951469433744,
+      "validation": {
+        "none": {
+          "n": 72,
+          "hits": 7,
+          "incremental_hits": null,
+          "incremental_n": null,
+          "grid": []
+        },
+        "red": {
+          "n": 432,
+          "hits": 42,
+          "incremental_hits": 0,
+          "incremental_n": 390,
+          "grid": [
+            {
+              "r": 0.4,
+              "peak": 5.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 0.4,
+              "peak": 12.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 5.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 12.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 5.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 12.0,
+              "hits": 7,
+              "n": 72
+            }
+          ]
+        },
+        "blue": {
+          "n": 432,
+          "hits": 58,
+          "incremental_hits": 16,
+          "incremental_n": 390,
+          "grid": [
+            {
+              "r": 0.4,
+              "peak": 5.0,
+              "hits": 9,
+              "n": 72
+            },
+            {
+              "r": 0.4,
+              "peak": 12.0,
+              "hits": 11,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 5.0,
+              "hits": 11,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 12.0,
+              "hits": 12,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 5.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 12.0,
+              "hits": 8,
+              "n": 72
+            }
+          ]
+        }
+      }
+    },
+    "joint_tangent_one": {
+      "cut": 285.3122117219374,
+      "validation": {
+        "none": {
+          "n": 72,
+          "hits": 2,
+          "incremental_hits": null,
+          "incremental_n": null,
+          "grid": []
+        },
+        "red": {
+          "n": 432,
+          "hits": 12,
+          "incremental_hits": 0,
+          "incremental_n": 420,
+          "grid": [
+            {
+              "r": 0.4,
+              "peak": 5.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 0.4,
+              "peak": 12.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 5.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 12.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 5.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 12.0,
+              "hits": 2,
+              "n": 72
+            }
+          ]
+        },
+        "blue": {
+          "n": 432,
+          "hits": 12,
+          "incremental_hits": 0,
+          "incremental_n": 420,
+          "grid": [
+            {
+              "r": 0.4,
+              "peak": 5.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 0.4,
+              "peak": 12.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 5.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 12.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 5.0,
+              "hits": 2,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 12.0,
+              "hits": 2,
+              "n": 72
+            }
+          ]
+        }
+      }
+    },
+    "joint_tangent_opposite": {
+      "cut": 13.697317527988409,
+      "validation": {
+        "none": {
+          "n": 72,
+          "hits": 5,
+          "incremental_hits": null,
+          "incremental_n": null,
+          "grid": []
+        },
+        "red": {
+          "n": 432,
+          "hits": 32,
+          "incremental_hits": 3,
+          "incremental_n": 402,
+          "grid": [
+            {
+              "r": 0.4,
+              "peak": 5.0,
+              "hits": 6,
+              "n": 72
+            },
+            {
+              "r": 0.4,
+              "peak": 12.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 5.0,
+              "hits": 5,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 12.0,
+              "hits": 5,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 5.0,
+              "hits": 5,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 12.0,
+              "hits": 4,
+              "n": 72
+            }
+          ]
+        },
+        "blue": {
+          "n": 432,
+          "hits": 34,
+          "incremental_hits": 5,
+          "incremental_n": 402,
+          "grid": [
+            {
+              "r": 0.4,
+              "peak": 5.0,
+              "hits": 6,
+              "n": 72
+            },
+            {
+              "r": 0.4,
+              "peak": 12.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 5.0,
+              "hits": 5,
+              "n": 72
+            },
+            {
+              "r": 0.75,
+              "peak": 12.0,
+              "hits": 7,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 5.0,
+              "hits": 5,
+              "n": 72
+            },
+            {
+              "r": 1.25,
+              "peak": 12.0,
+              "hits": 4,
+              "n": 72
+            }
+          ]
+        }
+      }
+    }
+  },
+  "published_stamp_scores": {
+    "PEARLS172239+655143": {
+      "values": [
+        51.75929233179144,
+        9.408702577131598
+      ],
+      "pixel_scale_arcsec_nominal": 0.03,
+      "center_offsets_xy": [
+        1,
+        4
+      ],
+      "PSFs": [
+        "author PSF as supplied",
+        "author PSF as supplied"
+      ]
+    },
+    "CEERS141856+524528": {
+      "values": [
+        15.451063110589688,
+        9.479806127373521
+      ],
+      "pixel_scale_arcsec_nominal": 0.03,
+      "center_offsets_xy": [
+        0,
+        0
+      ],
+      "PSFs": [
+        "Gaussian approximation sigma=1.45 px; no supplied PSF",
+        "Gaussian approximation sigma=1.75 px; no supplied PSF"
+      ]
+    }
+  }
+}

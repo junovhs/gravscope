@@ -1,0 +1,5 @@
+# BEACON 0447−2637
+
+Pilot rank of 991 morphology-screenable centers; visually examined the top 108 morphology and top 48 of 52 pair-score cutouts. No rows from the published DR2 high-z catalog in this field; it remains valuable for finding sources absent from that sample. Ordinary groups, spiral structure, diffraction patterns and chance projections dominate.
+
+Reserve only: **4844** (ICRS 71.67500305°, −26.62688828°), with candidates 4802 and 5016 (catalog z best 2.42 and 2.25, foreground 1.69). A generic SIE+shear family can match the two positions, but the images look dissimilar and positional agreement is not a lens detection. Next advancement gate is PSF-subtracted shape and color per filter, realistic projected-morphology comparison, and a physically credible mass/light relation. **5285** at (71.68242645°, −26.62104225°) also fits two catalog positions for some models; one proposed counterpart is elongated and the other lies in projection very close to a much brighter neighbor. Do not promote based on photometric similarity. Inputs pinned in [manifest](../../inputs/BEACON-source-first-20261203.tsv).
