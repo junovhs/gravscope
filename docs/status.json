@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:41:56.308Z",
+  "observed_at": "2026-12-03T18:44:06.508Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 20,
     "published_fields": 36,
@@ -38,15 +38,8 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 25,
+  "completed_agents": 26,
   "agents": [
-    {
-      "id": "euclid",
-      "title": "0015−3034 fresh field search",
-      "assignment": "Screening a southern Webb field with ten published distant galaxies, while checking nearby known-lens coverage.",
-      "state": "running",
-      "changed_at": "2026-12-03T18:36:46.395Z"
-    },
     {
       "id": "jwst",
       "title": "1329+4707 visual pilot",
@@ -60,15 +53,16 @@
       "assignment": "All nine remaining published sources reviewed in 45 usable filter views. None passed geometry and counterimage checks.",
       "state": "finished",
       "changed_at": "2026-12-03T18:41:13.630Z"
+    },
+    {
+      "id": "euclid",
+      "title": "0015−3034 fresh field search",
+      "assignment": "Reviewed 108 morphology stamps, 44 pairs and ten published early-galaxy neighborhoods. No advance; one bounded two-image reserve.",
+      "state": "finished",
+      "changed_at": "2026-12-03T18:44:06.508Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:30:49.505Z",
-      "agent": "Southern BEACON candidate pairs",
-      "event": "Started",
-      "detail": "Checking published distant galaxy pairs in BEACON 0332−2745 against native JWST images and indexed spectra."
-    },
     {
       "at": "2026-12-03T17:35:25.500Z",
       "agent": "Fresh BEACON field",
@@ -206,6 +200,12 @@
       "agent": "0332−2745 remaining published sources",
       "event": "Finished",
       "detail": "All nine remaining published sources reviewed in 45 usable filter views. None passed geometry and counterimage checks."
+    },
+    {
+      "at": "2026-12-03T18:44:06.508Z",
+      "agent": "0015−3034 fresh field search",
+      "event": "Finished",
+      "detail": "Reviewed 108 morphology stamps, 44 pairs and ten published early-galaxy neighborhoods. No advance; one bounded two-image reserve."
     }
   ],
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
