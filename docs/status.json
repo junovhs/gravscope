@@ -1,22 +1,16 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:29:51.225Z",
+  "observed_at": "2026-12-03T18:30:04.483Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 18,
     "published_fields": 36,
     "archive_fields": 44
   },
   "confirmed_lenses": 0,
-  "workstreams": [
-    {
-      "title": "0332−2749 distant galaxy neighborhoods",
-      "state": "queued",
-      "detail": "Inspect the highest-priority among eight published distant objects and separate them from published lens coordinates and the adjacent field."
-    }
-  ],
+  "workstreams": [],
   "results": [
     {
       "title": "9:30 a.m. PST run: 18 visual pilots completed to date",
@@ -47,13 +41,6 @@
   "completed_agents": 20,
   "agents": [
     {
-      "id": "egs",
-      "title": "BEACON 2252−1744 distant galaxies",
-      "assignment": "Reviewed all four published distant sources in six bands each. No credible geometry and visible counterimage combination.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:44:21.923Z"
-    },
-    {
       "id": "jwst",
       "title": "2316−5910 first visual pilot",
       "assignment": "Screening native Webb images in an unpiloted southern BEACON field.",
@@ -66,15 +53,16 @@
       "assignment": "Screening an independent northern BEACON field in native Webb bands.",
       "state": "running",
       "changed_at": "2026-12-03T18:29:51.225Z"
+    },
+    {
+      "id": "egs",
+      "title": "0332−2749 distant galaxy neighborhoods",
+      "assignment": "Testing published high-redshift candidates for plausible deflectors and repeated structures.",
+      "state": "running",
+      "changed_at": "2026-12-03T18:30:04.483Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:13:06.951Z",
-      "agent": "Southern BEACON early-galaxy search",
-      "event": "Started",
-      "detail": "Check published source 25548 and possible foreground deflectors in undersearched 2304−6250."
-    },
     {
       "at": "2026-12-03T17:14:47.584Z",
       "agent": "JWST candidate search",
@@ -212,6 +200,12 @@
       "agent": "1227+2157 first visual pilot",
       "event": "Started",
       "detail": "Screening an independent northern BEACON field in native Webb bands."
+    },
+    {
+      "at": "2026-12-03T18:30:04.483Z",
+      "agent": "0332−2749 distant galaxy neighborhoods",
+      "event": "Started",
+      "detail": "Testing published high-redshift candidates for plausible deflectors and repeated structures."
     }
   ],
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
