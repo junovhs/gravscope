@@ -1,0 +1,194 @@
+{
+  "development": "beacon_0055-3749",
+  "validation": "beacon_0240-0253",
+  "methods": {
+    "legacy_pixel_score": {
+      "none": {
+        "cut": 9.370011542636384,
+        "hits": 2,
+        "n": 90,
+        "grid": []
+      },
+      "blue": {
+        "cut": 9.370011542636384,
+        "hits": 24,
+        "n": 540,
+        "grid": [
+          {
+            "radius": 0.4,
+            "peak": 5.0,
+            "hits": 2,
+            "n": 90
+          },
+          {
+            "radius": 0.4,
+            "peak": 12.0,
+            "hits": 6,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 5.0,
+            "hits": 2,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 12.0,
+            "hits": 8,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 5.0,
+            "hits": 2,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 12.0,
+            "hits": 4,
+            "n": 90
+          }
+        ]
+      },
+      "red": {
+        "cut": 9.370011542636384,
+        "hits": 13,
+        "n": 540,
+        "grid": [
+          {
+            "radius": 0.4,
+            "peak": 5.0,
+            "hits": 2,
+            "n": 90
+          },
+          {
+            "radius": 0.4,
+            "peak": 12.0,
+            "hits": 3,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 5.0,
+            "hits": 2,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 12.0,
+            "hits": 2,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 5.0,
+            "hits": 2,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 12.0,
+            "hits": 2,
+            "n": 90
+          }
+        ]
+      }
+    },
+    "two_sign_one_sided_score": {
+      "none": {
+        "cut": 20.0,
+        "hits": 0,
+        "n": 90,
+        "grid": []
+      },
+      "blue": {
+        "cut": 20.0,
+        "hits": 0,
+        "n": 540,
+        "grid": [
+          {
+            "radius": 0.4,
+            "peak": 5.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 0.4,
+            "peak": 12.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 5.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 12.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 5.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 12.0,
+            "hits": 0,
+            "n": 90
+          }
+        ]
+      },
+      "red": {
+        "cut": 20.0,
+        "hits": 0,
+        "n": 540,
+        "grid": [
+          {
+            "radius": 0.4,
+            "peak": 5.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 0.4,
+            "peak": 12.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 5.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 0.75,
+            "peak": 12.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 5.0,
+            "hits": 0,
+            "n": 90
+          },
+          {
+            "radius": 1.25,
+            "peak": 12.0,
+            "hits": 0,
+            "n": 90
+          }
+        ]
+      }
+    }
+  }
+}

@@ -16,6 +16,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0860+3857 | 975 | Pilot only |
 | 0959+0200 | 935 | Pilot; overlaps heavily searched COSMOS, low novelty priority |
 | 0055−3749 | 1,094 | Pilot; 33254 in reserve |
+| 0240−0253 | 1,254 | Pilot; 17606/18230 red-source watchlist only |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -32,9 +33,15 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 Calibrate detection and model scoring on independent confirmed and ambiguous controls; continue novel-field coverage. Measure false positives/synthetic recovery across separation, flux and blend bins. Avoid rewarding foreground PSF wings, detector stripes or spiral knots. After BEACON, compare public PANORAMIC field footprints with the ledger and exclude previously searched regions before selecting six-band fields. No schedule should report model-only changes as discovery.
 
 ### Coverage checkpoint
-MAST CAOM query returned COMPLETE, 44 distinct image field rows under BEACON provenance; recorded coordinates, catalog footprints and wavelengths in [field manifest](inputs/BEACON-MAST-fields.tsv). This is an archive inventory, not screened sky area. Seven of these fields were pilot-ranked as of this checkpoint; do not count them as exhausted. Unverified store-only prefixes were not used to inflate the count. The 17818 disk-spine and near-side-only trials are preserved in its dossier; fit comparison remains inconclusive.
+MAST CAOM query returned COMPLETE, 44 distinct image field rows under BEACON provenance; recorded coordinates, catalog footprints and wavelengths in [field manifest](inputs/BEACON-MAST-fields.tsv). This is an archive inventory, not screened sky area. Eight of these fields were pilot-ranked as of this checkpoint; do not count them as exhausted. Unverified store-only prefixes were not used to inflate the count. The 17818 disk-spine and near-side-only trials are preserved in its dossier; fit comparison remains inconclusive.
 
 ### Disk test and next field
 - **1010+2701/17818 parked as inconclusive.** The [thin-disk and frozen-geometry test](next/1010p2701-17818/disk-test.md) improved some residuals but did not produce an isolated, repeatable counterimage. A bounded attenuation test does not rescue that prediction. No physical lens properties claimed.
 - **0055−3749** is pilot-ranked: 1,094 more morphology centers (7,025 across seven fields, none exhausted). Top 108 morphology and top 48 pair-ranked images were inspected, with overlap. [Field notes](fields/0055-3749/README.md) place 33254 in reserve; no positive result from this field.
 - [COWLS COSJ100025+015245](controls/cowls-disk/README.md) inputs verified and pinned for chromatic-attenuation calibration, not modeled. Next: benchmark with the independent controls, improve injection/recovery tests, and advance an independent field rather than tuning parked candidates.
+
+### High-redshift search checkpoint
+- Read and recorded the scientific questions in [issue 1](https://github.com/junovhs/gravscope/issues/1) and [research directives](RESEARCH_DIRECTIVES.md). Both a high-redshift background and substantial lensing must be supported independently.
+- **5872 remains parked.** The [bounded independent review](docs/5872-independent-tests.md) finds that a simple dust screen helps colors but cannot fix the spatial predictions. Apparent two-knot recovery of B (86–94%) collapses to under 0.3% when the masks suppress the visible wings. A/B are not robust conjugate images.
+- **0240−0253** added 1,254 scored centers (8,279 across eight fields; none exhausted), with 108 morphology cutouts and all 20 pair-ranked cutouts visually reviewed. [17606/18230](fields/0240-0253/README.md) is a low-confidence faint red source watchlist entry, not a demonstrated dropout or a lens.
+- The [field-split injection pilot](docs/injection-pilot.md) exposed a severe loss of red-source sensitivity in the legacy pixel term and a saturated threshold for the trial modification. Do not deploy the modification or interpret a negative survey result as a useful red-source upper limit.

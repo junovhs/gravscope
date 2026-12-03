@@ -28,10 +28,12 @@ def app():
  ap=argparse.ArgumentParser()
  ap.add_argument('--inputs',type=Path,default=Path('inputs'));ap.add_argument('--output',type=Path,default=Path('results'))
  ap.add_argument('--psf',default='');ap.add_argument('--bands',default='F277W,F356W,F444W')
- ap.add_argument('--mode',choices=['holdout','all','holdoutB'],default='holdout')
+ ap.add_argument('--mode',choices=['holdout','all','holdoutB','holdoutBC'],default='holdout')
  ap.add_argument('--models',default='projection,curved,interaction,sis,sie')
  ap.add_argument('--starts',type=int,default=6);ap.add_argument('--maxiter',type=int,default=145)
  ap.add_argument('--geometry',type=Path,default=None)
+ ap.add_argument('--holdout-b-radius',type=float,default=.37)
+ ap.add_argument('--holdout-c-radius',type=float,default=.32)
  ap.add_argument('--mask-core',type=float,default=0.0)
  ap.add_argument('--fg',choices=['one','two'],default='two')
  return ap.parse_args()
@@ -57,6 +59,7 @@ def main(o):
  sector=np.abs(np.arctan2(yb,xb)-.27)<.85
  use=(rad<2.43)&(rad>=o.mask_core)&NB
  if o.mode=='holdout':train=use&(apers[2]>.32)
+ elif o.mode=='holdoutBC':train=use&(apers[1]>o.holdout_b_radius)&(apers[2]>o.holdout_c_radius)
  elif o.mode=='holdoutB':train=use&(apers[1]>.37)
  else:train=use
  skyreg=(rad>1.70)&~sector&NB
@@ -198,6 +201,6 @@ def main(o):
   fits_img[kind]=np.array([pred,sig,res],np.float32)
   print('BEST',kind,round(loss,1),'C',rst['C'],'params',np.round(best.x,3),flush=True)
  pfx=f'{o.mode}_{o.fg}{o.psf}'
- (o.output/(pfx+'.json')).write_text(json.dumps({'bands':fs,'foreground':fgout,'models':combos,'normalization_bin':k,'geometry':cfg,'points_model_arcsec':pp0.tolist(),'core_exclusion_arcsec':o.mask_core},indent=2))
+ (o.output/(pfx+'.json')).write_text(json.dumps({'bands':fs,'foreground':fgout,'models':combos,'normalization_bin':k,'holdout_b_arcsec':o.holdout_b_radius,'holdout_c_arcsec':o.holdout_c_radius,'geometry':cfg,'points_model_arcsec':pp0.tolist(),'core_exclusion_arcsec':o.mask_core},indent=2))
  np.savez_compressed(o.output/(pfx+'.npz'),X=xb,Y=yb,data=D,foreground=FG,train=train,norm_MJy_sr=noise,bands=np.array(fs),**fits_img)
 if __name__=='__main__':main(app())
