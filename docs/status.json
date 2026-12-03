@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:04:26.056Z",
-  "valid_until": "2026-12-03T17:34:26.056Z",
+  "observed_at": "2026-12-03T17:04:49.556Z",
+  "valid_until": "2026-12-03T17:34:49.556Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -18,8 +18,8 @@
     },
     {
       "title": "Euclid × JWST",
-      "state": "review",
-      "detail": "Reviewed six COSMOS early-galaxy sources. Pair 14138/14363 remains in reserve after consistently different colors in split-PSF tests."
+      "state": "working",
+      "detail": "Testing a withheld-image prediction for the COSMOS reserve 14138/14363."
     },
     {
       "title": "Detector calibration",
@@ -64,9 +64,9 @@
     {
       "id": "euclid",
       "title": "Euclid × JWST",
-      "state": "finished",
-      "assignment": "Reviewed six COSMOS early-galaxy sources. Pair 14138/14363 remains in reserve after consistently different colors in split-PSF tests.",
-      "changed_at": "2026-12-03T17:04:26.056Z"
+      "state": "running",
+      "assignment": "Testing a withheld-image prediction for the COSMOS reserve 14138/14363.",
+      "changed_at": "2026-12-03T17:04:49.556Z"
     },
     {
       "id": "egs",
@@ -112,6 +112,12 @@
       "agent": "Euclid × JWST",
       "event": "Finished",
       "detail": "Reviewed six COSMOS early-galaxy sources. Pair 14138/14363 remains in reserve after consistently different colors in split-PSF tests."
+    },
+    {
+      "at": "2026-12-03T17:04:49.556Z",
+      "agent": "Euclid × JWST",
+      "event": "Started",
+      "detail": "Testing a withheld-image prediction for the COSMOS reserve 14138/14363."
     }
   ]
 }
