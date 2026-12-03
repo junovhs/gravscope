@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:30:09.560Z",
+  "observed_at": "2026-12-03T19:30:23.608Z",
   "valid_until": "2026-12-03T20:14:00Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 22,
     "published_fields": 36,
@@ -90,15 +90,16 @@
       "assignment": "Fitting only the brighter object and foreground light, then testing what the model predicts where the second image was withheld.",
       "state": "working",
       "changed_at": "2026-12-03T19:30:09.560Z"
+    },
+    {
+      "id": "exclusive",
+      "title": "1329+4709 exclusive Webb sky",
+      "assignment": "Screening the part of this field that was not already imaged in both bands by the neighboring pointing.",
+      "state": "working",
+      "changed_at": "2026-12-03T19:30:23.608Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:36:27.618Z",
-      "agent": "Next unpiloted BEACON field",
-      "event": "Reassigned",
-      "detail": "Screening unpiloted 1230+2702. The initial field, 0447−2637, already had a pilot, so it was not counted again."
-    },
     {
       "at": "2026-12-03T17:37:32.339Z",
       "agent": "Southern BEACON candidate pairs",
@@ -236,6 +237,12 @@
       "agent": "0015−3034 counterimage test",
       "event": "Started",
       "detail": "Fitting only the brighter object and foreground light, then testing what the model predicts where the second image was withheld."
+    },
+    {
+      "at": "2026-12-03T19:30:23.608Z",
+      "agent": "1329+4709 exclusive Webb sky",
+      "event": "Started",
+      "detail": "Screening the part of this field that was not already imaged in both bands by the neighboring pointing."
     }
   ],
   "next_checkpoint_at": "2026-12-03T20:30:00Z",
