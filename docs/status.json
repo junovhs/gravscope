@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T20:38:41.273Z",
-  "valid_until": "2026-12-03T21:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-03T21:31:34.769Z",
+  "valid_until": "2026-12-03T22:16:34.769Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 25,
@@ -59,7 +59,7 @@
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1230.md"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 33,
   "agents": [
     {
@@ -279,5 +279,11 @@
       "detail": "Reviewed 127 distinct centers and 72 focused native cutouts. The strongest apparent double failed brightness and extra-image tests."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T21:30:00Z"
+  "next_checkpoint_at": "2026-12-03T21:30:00Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Checking which public Webb data cover the next unreviewed fields and preparing independent spectrum-first checks.",
+    "changed_at": "2026-12-03T21:31:34.769Z",
+    "valid_until": "2026-12-03T22:16:34.769Z"
+  }
 }
