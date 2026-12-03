@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:40:27.711Z",
+  "observed_at": "2026-12-03T17:41:34.502Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 16,
     "published_fields": 36,
@@ -54,27 +54,21 @@
       "changed_at": "2026-12-03T17:36:27.618Z"
     },
     {
-      "id": "euclid",
-      "title": "Euclid × JWST overlap",
-      "assignment": "Crossmatched 26,662 published Euclid positions; reviewed 17 native images. No new lens. A published system needs unclipped coverage.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:38:38.463Z"
-    },
-    {
       "id": "egs",
       "title": "BEACON 2252−1744 distant galaxies",
       "assignment": "Screening four published distant sources, including bright source 8478, for a plausible foreground and repeated images.",
       "state": "running",
       "changed_at": "2026-12-03T17:40:27.711Z"
+    },
+    {
+      "id": "euclid",
+      "title": "BEACON 2346+1256 high-redshift sightline",
+      "assignment": "Checking published source 15536 for a credible foreground deflector and repeated morphology in native Webb images.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:41:34.502Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:04:26.056Z",
-      "agent": "Euclid × JWST",
-      "event": "Finished",
-      "detail": "Reviewed six COSMOS early-galaxy sources. Pair 14138/14363 remains in reserve after consistently different colors in split-PSF tests."
-    },
     {
       "at": "2026-12-03T17:04:49.556Z",
       "agent": "Euclid × JWST",
@@ -212,6 +206,12 @@
       "agent": "BEACON 2252−1744 distant galaxies",
       "event": "Started",
       "detail": "Screening four published distant sources, including bright source 8478, for a plausible foreground and repeated images."
+    },
+    {
+      "at": "2026-12-03T17:41:34.502Z",
+      "agent": "BEACON 2346+1256 high-redshift sightline",
+      "event": "Started",
+      "detail": "Checking published source 15536 for a credible foreground deflector and repeated morphology in native Webb images."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
