@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T20:33:31.243Z",
+  "observed_at": "2026-12-03T20:34:27.333Z",
   "valid_until": "2026-12-03T21:12:00Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 24,
     "published_fields": 36,
@@ -71,7 +71,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 32,
+  "completed_agents": 33,
   "agents": [
     {
       "id": "jwst",
@@ -139,18 +139,12 @@
     {
       "id": "sky1230",
       "title": "2252−1744 wider Webb search",
-      "assignment": "Reviewing the first broad visual sample beyond this field’s previously checked distant galaxies.",
-      "state": "running",
-      "changed_at": "2026-12-03T20:26:58.616Z"
+      "assignment": "Reviewed 127 distinct centers and 72 focused native cutouts. The strongest apparent double failed brightness and extra-image tests.",
+      "state": "finished",
+      "changed_at": "2026-12-03T20:34:27.333Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T18:29:51.225Z",
-      "agent": "1227+2157 first visual pilot",
-      "event": "Started",
-      "detail": "Screening an independent northern BEACON field in native Webb bands."
-    },
     {
       "at": "2026-12-03T18:30:04.483Z",
       "agent": "0332−2749 distant galaxy neighborhoods",
@@ -288,13 +282,19 @@
       "agent": "Earlier BEACON sky, second pass",
       "event": "Finished",
       "detail": "Reviewed 104 additional centers and one separate high-redshift neighborhood. No candidate passed native image checks."
+    },
+    {
+      "at": "2026-12-03T20:34:27.333Z",
+      "agent": "2252−1744 wider Webb search",
+      "event": "Finished",
+      "detail": "Reviewed 127 distinct centers and 72 focused native cutouts. The strongest apparent double failed brightness and extra-image tests."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Testing the two-band residual search on a known lens and integrating the new Webb and Euclid image checks.",
-    "changed_at": "2026-12-03T20:33:31.243Z",
+    "assignment": "Publishing the first wider 2252−1744 review, an earlier-field revisit and a separate Euclid comparison; no lens passed.",
+    "changed_at": "2026-12-03T20:34:27.333Z",
     "valid_until": "2026-12-03T21:12:00Z"
   }
 }
