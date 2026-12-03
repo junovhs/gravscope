@@ -1,43 +1,59 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:44:06.508Z",
-  "valid_until": "2026-12-03T19:03:57.780Z",
-  "state": "working",
+  "observed_at": "2026-12-03T18:45:06.049Z",
+  "valid_until": "2026-12-03T19:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
-    "visual_fields": 20,
+    "visual_fields": 22,
     "published_fields": 36,
     "archive_fields": 44
   },
   "confirmed_lenses": 0,
-  "workstreams": [],
+  "workstreams": [
+    {
+      "title": "Independent check of 0015−3034/10240",
+      "state": "queued",
+      "detail": "Test the possible double without training on its second image; compare a separate foreground/background projection."
+    },
+    {
+      "title": "1329+4709 exclusive sky",
+      "state": "queued",
+      "detail": "Use native coverage masks before ranking to avoid repeating +4707 sky."
+    },
+    {
+      "title": "2325−1203 visual pilot",
+      "state": "queued",
+      "detail": "Run a wider image search beyond the already inspected published distant-source neighborhoods."
+    }
+  ],
   "results": [
     {
-      "title": "20 published BEACON fields have a visual pilot",
-      "detail": "Two fresh fields and eight targeted distant galaxies in this checkpoint. No lens advanced.",
-      "at": "2026-12-03T18:38:58.841Z",
+      "title": "10:30 a.m. PST run: 22 visual pilots to date",
+      "detail": "Four new fields and 17 targeted published source directions checked this run. No new lens advanced.",
+      "at": "2026-12-03T18:45:06.049Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
     },
     {
-      "title": "Shared Webb area measured from real pixels",
-      "detail": "Adjacent northern pointings overlap by about 34%, not the 49% suggested by their catalog outlines.",
-      "at": "2026-12-03T18:38:58.841Z",
+      "title": "Possible double passes positions but not the full evidence gate",
+      "detail": "10240’s proposed third image fails exact prediction. The two-image interpretation remains unvalidated.",
+      "at": "2026-12-03T18:45:06.049Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0015-3034/README.md"
+    },
+    {
+      "title": "Webb footprints overlap less than the catalog outlines suggest",
+      "detail": "34% shared two-band coverage in two adjacent pointings; 49% was the outline-only estimate.",
+      "at": "2026-12-03T18:45:06.049Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-native-overlap/README.md"
     },
     {
-      "title": "A convincing-looking split failed the withheld-image test",
-      "detail": "No trial correctly predicted the second knot in the 1227+2157 proposal at the prespecified tolerance.",
-      "at": "2026-12-03T18:38:58.841Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1227%2B2157/README.md"
-    },
-    {
-      "title": "Detector defects exposed in 2316−5910",
-      "detail": "Independent empirical point-spread functions helped reject several apparent high-redshift sources.",
-      "at": "2026-12-03T18:38:58.841Z",
+      "title": "2316−5910 artifact checks",
+      "detail": "Native images and independently checked point-spread functions separated detector artifacts from plausible sources.",
+      "at": "2026-12-03T18:45:06.049Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 26,
   "agents": [
     {
@@ -208,11 +224,5 @@
       "detail": "Reviewed 108 morphology stamps, 44 pairs and ten published early-galaxy neighborhoods. No advance; one bounded two-image reserve."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T19:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Checking public spectra and published lens catalogs for the leading 0015−3034 geometry, and verifying what the images actually support.",
-    "changed_at": "2026-12-03T18:41:56.308Z",
-    "valid_until": "2026-12-03T19:03:57.780Z"
-  }
+  "next_checkpoint_at": "2026-12-03T19:30:00Z"
 }
