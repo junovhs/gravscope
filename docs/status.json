@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:38:58.841Z",
+  "observed_at": "2026-12-03T18:40:28.290Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 20,
     "published_fields": 36,
@@ -38,15 +38,8 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 23,
+  "completed_agents": 24,
   "agents": [
-    {
-      "id": "jwst",
-      "title": "1329+4707 visual pilot",
-      "assignment": "Screening one northern Webb pointing while avoiding double-counting the newly measured neighboring overlap.",
-      "state": "running",
-      "changed_at": "2026-12-03T18:35:26.452Z"
-    },
     {
       "id": "egs",
       "title": "0332−2745 remaining published sources",
@@ -60,15 +53,16 @@
       "assignment": "Screening a southern Webb field with ten published distant galaxies, while checking nearby known-lens coverage.",
       "state": "running",
       "changed_at": "2026-12-03T18:36:46.395Z"
+    },
+    {
+      "id": "jwst",
+      "title": "1329+4707 visual pilot",
+      "assignment": "Reviewed 108 morphology and 18 pair stamps, with 96 eight-band native cuts. No advance; measured common sky only once.",
+      "state": "finished",
+      "changed_at": "2026-12-03T18:40:28.290Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:30:06.577Z",
-      "agent": "Fresh BEACON field",
-      "event": "Started",
-      "detail": "Inspecting native multiband images in an unscreened deep BEACON field, starting with 0502−4338."
-    },
     {
       "at": "2026-12-03T17:30:37.553Z",
       "agent": "Euclid × JWST overlap",
@@ -206,6 +200,12 @@
       "agent": "0015−3034 fresh field search",
       "event": "Started",
       "detail": "Screening a southern Webb field with ten published distant galaxies, while checking nearby known-lens coverage."
+    },
+    {
+      "at": "2026-12-03T18:40:28.290Z",
+      "agent": "1329+4707 visual pilot",
+      "event": "Finished",
+      "detail": "Reviewed 108 morphology and 18 pair stamps, with 96 eight-band native cuts. No advance; measured common sky only once."
     }
   ],
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
