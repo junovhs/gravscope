@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T16:55:02.139Z",
-  "valid_until": "2026-12-03T17:25:02.139Z",
+  "observed_at": "2026-12-03T16:55:48.481Z",
+  "valid_until": "2026-12-03T17:25:48.481Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -67,6 +67,13 @@
       "state": "running",
       "assignment": "Compare small, pre-existing COSMOS candidate lists with independent JWST coverage and known lenses.",
       "changed_at": "2026-12-03T16:54:33Z"
+    },
+    {
+      "id": "egs",
+      "title": "EGS early-galaxy pairs",
+      "state": "running",
+      "assignment": "Check candidate source geometry and public spectra near the 1420+5252 pair.",
+      "changed_at": "2026-12-03T16:55:48.481Z"
     }
   ],
   "agent_events": [
@@ -81,6 +88,12 @@
       "agent": "Euclid × JWST",
       "event": "Started",
       "detail": "Compare small, pre-existing COSMOS candidate lists with independent JWST coverage and known lenses."
+    },
+    {
+      "at": "2026-12-03T16:55:48.481Z",
+      "agent": "EGS early-galaxy pairs",
+      "event": "Started",
+      "detail": "Check candidate source geometry and public spectra near the 1420+5252 pair."
     }
   ]
 }

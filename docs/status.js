@@ -1,9 +1,9 @@
 'use strict';
 const REMOTE='https://raw.githubusercontent.com/junovhs/gravscope/main/docs/status.json';
 const $=id=>document.getElementById(id);
-const format=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'});
+const format=new Intl.DateTimeFormat('en-US',{year:'numeric',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/Los_Angeles',timeZoneName:'short'});
 let record=null, fetchNote='';
-function date(value){return format.format(new Date(value))+' UTC';}
+function date(value){return format.format(new Date(value));}
 function valid(s){
  return s&&s.version===1&&Number.isFinite(Date.parse(s.observed_at))&&Number.isFinite(Date.parse(s.valid_until))&&
    Number.isInteger(s.active_agents)&&s.active_agents>=0&&Array.isArray(s.workstreams)&&Array.isArray(s.results)&&
