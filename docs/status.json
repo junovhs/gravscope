@@ -1,65 +1,65 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T21:40:08.183Z",
-  "valid_until": "2026-12-03T22:16:34.769Z",
-  "state": "working",
+  "observed_at": "2026-12-03T21:41:26.290Z",
+  "valid_until": "2026-12-03T22:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
-    "visual_fields": 25,
+    "visual_fields": 27,
     "published_fields": 36,
     "archive_fields": 44
   },
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Two new deep Webb fields",
-      "state": "working",
-      "detail": "2304−6250 and 0338−0454: wider native-image searches beyond the previously targeted sources."
+      "title": "New deep Webb field",
+      "state": "queued",
+      "detail": "2346+1256 or 1114+3235 beyond previous targeted directions."
     },
     {
-      "title": "Early-field revisit",
-      "state": "working",
-      "detail": "0860+3857: reproduce and exclude the old visual sample before reviewing complementary candidates."
+      "title": "Complementary revisit",
+      "state": "queued",
+      "detail": "Rebuild original exclusions for 1420+5252 before inspecting new centers."
     },
     {
-      "title": "Spectrum-first Webb search",
-      "state": "working",
-      "detail": "Filter for independently measured high redshifts near plausible foregrounds in disjoint sky."
+      "title": "Spectrum-first checks",
+      "state": "queued",
+      "detail": "Review strong measured-redshift anchors in disjoint deep sky or a verified Euclid footprint."
     }
   ],
   "results": [
     {
-      "title": "2252−1744: first wider Webb review",
-      "detail": "127 distinct centers reviewed. The strongest apparent double failed brightness and extra-image checks.",
-      "at": "2026-12-03T20:38:41.273Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2252-1744/visual/README.md"
+      "title": "2304−6250 wider Webb search",
+      "detail": "205 distinct centers, 96 focused native views. The leading models predicted additional images absent from the data.",
+      "at": "2026-12-03T21:41:07.281Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2304-6250/visual/README.md"
     },
     {
-      "title": "0843+0324: a second complementary search",
-      "detail": "104 additional centers and one separate neighborhood checked; no candidate passed.",
-      "at": "2026-12-03T20:38:41.273Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0843+0324/second-pass/README.md"
+      "title": "0338−0454 wider Webb search",
+      "detail": "149 distinct centers, 72 focused native views. Continuous disk light or brightness inconsistency explains the strongest cases better.",
+      "at": "2026-12-03T21:41:07.281Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0338-0454/visual/README.md"
     },
     {
-      "title": "Euclid and Webb in the North Ecliptic Pole",
-      "detail": "Six study neighborhoods and two published controls. Spectroscopy and brightness ruled out the strongest apparent repeats in the tested interpretations.",
-      "at": "2026-12-03T20:38:41.273Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/nexus-euclid-pilot/README.md"
+      "title": "0860+3857 complementary review",
+      "detail": "104 new center IDs and one additional distant-source neighborhood. No case passed the native checks.",
+      "at": "2026-12-03T21:41:07.281Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0860+3857/second-pass/README.md"
     },
     {
-      "title": "Two-band score misses the strongest known arc feature",
-      "detail": "A published arc ranked below six of eight comparison galaxies. The method remains complementary.",
-      "at": "2026-12-03T20:38:41.273Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/joint-longwave-controls/README.md"
+      "title": "JADES GOODS-N spectrum-first check",
+      "detail": "Ten distinct-redshift neighborhoods tested. The strongest apparent repeat disappeared in a foreground-only test.",
+      "at": "2026-12-03T21:41:07.281Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/goods-n-spectroscopic-pilot/README.md"
     },
     {
-      "title": "25 preliminary fields, two deeper reviews",
-      "detail": "No lens confirmed. First-pass fields are not exhausted.",
-      "at": "2026-12-03T20:38:41.273Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1230.md"
+      "title": "27 preliminary fields, three deeper reviews",
+      "detail": "No confirmed new lens. Nine published BEACON fields remain without preliminary visual review.",
+      "at": "2026-12-03T21:41:07.281Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1330.md"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 36,
   "agents": [
     {
@@ -300,11 +300,6 @@
       "detail": "Reviewed 205 distinct centers and 96 focused native views. All leading models for the strongest case predicted additional images not seen."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T21:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Running the frozen rankers on new 0338−0454 native Webb sky and coordinating three independent tests.",
-    "changed_at": "2026-12-03T21:33:40.583Z",
-    "valid_until": "2026-12-03T22:16:34.769Z"
-  }
+  "next_checkpoint_at": "2026-12-03T22:30:00Z",
+  "coordinator": null
 }

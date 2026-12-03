@@ -1,0 +1,323 @@
+{
+  "LensCat": {
+    "rows": 32838,
+    "sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+    "url": "https://github.com/lenscat/lenscat",
+    "result": {
+      "S1-src": {
+        "nearest_arcsec": 138.82070710267521,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S1-deflector": {
+        "nearest_arcsec": 139.17484576240705,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S2-src": {
+        "nearest_arcsec": 349.04434699367533,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S2-deflector": {
+        "nearest_arcsec": 349.7574138031136,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S3-src": {
+        "nearest_arcsec": 206.5679201229401,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S3-deflector": {
+        "nearest_arcsec": 205.9454676155439,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S4-src": {
+        "nearest_arcsec": 357.2502992373852,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S4-deflector": {
+        "nearest_arcsec": 357.56133585021377,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S5-src": {
+        "nearest_arcsec": 24.354614423747414,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S5-deflector": {
+        "nearest_arcsec": 24.787797547931,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S6-src": {
+        "nearest_arcsec": 321.0856188574237,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S6-deflector": {
+        "nearest_arcsec": 319.9867263891197,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S7-src": {
+        "nearest_arcsec": 233.158818096366,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S7-deflector": {
+        "nearest_arcsec": 234.2030030487763,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S8-src": {
+        "nearest_arcsec": 227.25541796039477,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S8-deflector": {
+        "nearest_arcsec": 226.74741534585246,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S9-src": {
+        "nearest_arcsec": 206.764207309954,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S9-deflector": {
+        "nearest_arcsec": 208.14827321220065,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S10-src": {
+        "nearest_arcsec": 339.5252381411566,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      },
+      "S10-deflector": {
+        "nearest_arcsec": 337.9405170358344,
+        "id": "HSTJ12368+6212",
+        "within5": 0
+      }
+    }
+  },
+  "EuclidQ1": {
+    "rows": 2584,
+    "sha256": "ee5e60cd507413eabf3da8ffa37a3c527212da00feb29083cf516a86d6f26877",
+    "url": "https://zenodo.org/records/15025832",
+    "result": {
+      "S1-src": {
+        "nearest_arcsec": 108533.66224776374,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S1-deflector": {
+        "nearest_arcsec": 108533.31877929061,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S2-src": {
+        "nearest_arcsec": 108566.32735173989,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S2-deflector": {
+        "nearest_arcsec": 108566.28942120318,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S3-src": {
+        "nearest_arcsec": 108757.02275130998,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S3-deflector": {
+        "nearest_arcsec": 108756.09030755323,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S4-src": {
+        "nearest_arcsec": 108579.35391776772,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S4-deflector": {
+        "nearest_arcsec": 108580.19800917682,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S5-src": {
+        "nearest_arcsec": 108657.43179290707,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S5-deflector": {
+        "nearest_arcsec": 108656.35372061661,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S6-src": {
+        "nearest_arcsec": 108555.36867630211,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S6-deflector": {
+        "nearest_arcsec": 108555.79362811478,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S7-src": {
+        "nearest_arcsec": 108529.53731989104,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S7-deflector": {
+        "nearest_arcsec": 108529.49663769768,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S8-src": {
+        "nearest_arcsec": 108702.54515297242,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S8-deflector": {
+        "nearest_arcsec": 108700.9770985841,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S9-src": {
+        "nearest_arcsec": 108603.02035322257,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S9-deflector": {
+        "nearest_arcsec": 108601.7041772427,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S10-src": {
+        "nearest_arcsec": 108685.74568520584,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      },
+      "S10-deflector": {
+        "nearest_arcsec": 108686.49996203235,
+        "id": "102159481_2628710693667107790",
+        "within5": 0
+      }
+    }
+  },
+  "ECLIPSE": {
+    "rows": 26662,
+    "sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+    "url": "https://zenodo.org/records/19654904",
+    "result": {
+      "S1-src": {
+        "nearest_arcsec": 6024.488187087357,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S1-deflector": {
+        "nearest_arcsec": 6024.133594868098,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S2-src": {
+        "nearest_arcsec": 5985.461528742797,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S2-deflector": {
+        "nearest_arcsec": 5985.271609704407,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S3-src": {
+        "nearest_arcsec": 6296.886483910399,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S3-deflector": {
+        "nearest_arcsec": 6295.9204964089695,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S4-src": {
+        "nearest_arcsec": 5995.674986763809,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S4-deflector": {
+        "nearest_arcsec": 5996.390018706392,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S5-src": {
+        "nearest_arcsec": 6145.891922037062,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S5-deflector": {
+        "nearest_arcsec": 6144.886430198243,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S6-src": {
+        "nearest_arcsec": 5981.773243782628,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S6-deflector": {
+        "nearest_arcsec": 5982.405005896272,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S7-src": {
+        "nearest_arcsec": 5981.882438218017,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S7-deflector": {
+        "nearest_arcsec": 5981.547931100779,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S8-src": {
+        "nearest_arcsec": 6255.157455621963,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S8-deflector": {
+        "nearest_arcsec": 6253.572137206947,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S9-src": {
+        "nearest_arcsec": 6051.260853551952,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S9-deflector": {
+        "nearest_arcsec": 6049.748931026436,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S10-src": {
+        "nearest_arcsec": 6101.174954415297,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      },
+      "S10-deflector": {
+        "nearest_arcsec": 6102.243862766688,
+        "id": "EUCL-DR1-L025015",
+        "within5": 0
+      }
+    }
+  }
+}

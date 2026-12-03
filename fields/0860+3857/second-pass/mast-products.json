@@ -1,0 +1,125 @@
+{
+  "query_url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Products%22%2C+%22params%22%3A+%7B%22obsid%22%3A+%22453698361%22%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+200%2C+%22page%22%3A+1%7D",
+  "paging": {
+    "page": 1,
+    "pageSize": 200,
+    "pagesFiltered": 1,
+    "rows": 16,
+    "rowsFiltered": 16,
+    "rowsTotal": 16
+  },
+  "products": [
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f090w_v1_drz-rms.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f090w_v1_drz-rms.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f115w_v1_drz-rms.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f115w_v1_drz-rms.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f150w_v1_drz-rms.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f150w_v1_drz-rms.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f277w_v1_drz-rms.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f277w_v1_drz-rms.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f356w_v1_drz-rms.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f356w_v1_drz-rms.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f444w_v1_drz-rms.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f444w_v1_drz-rms.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f090w_v1_drz-sci.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f090w_v1_drz-sci.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f115w_v1_drz-sci.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f115w_v1_drz-sci.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f150w_v1_drz-sci.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f150w_v1_drz-sci.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f277w_v1_drz-sci.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f277w_v1_drz-sci.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f356w_v1_drz-sci.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f356w_v1_drz-sci.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/beacon-0860+3857_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-0860+3857_f444w_v1_drz-sci.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_f444w_v1_drz-sci.fits",
+      "size": 182105280,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/eazy/hlsp_beacon_jwst_nircam_beacon-0860+3857_multi_v1_sedfit-cat.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_multi_v1_sedfit-cat.fits",
+      "size": 2404800,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    },
+    {
+      "dataURI": "mast:HLSP/beacon/beacon-0860p3857/photometry/hlsp_beacon_jwst_nircam_beacon-0860+3857_multi_v1_phot-cat.fits",
+      "productFilename": "hlsp_beacon_jwst_nircam_beacon-0860+3857_multi_v1_phot-cat.fits",
+      "size": 18576000,
+      "project": "BEACON",
+      "dataRights": "PUBLIC",
+      "calib_level": 4
+    }
+  ]
+}

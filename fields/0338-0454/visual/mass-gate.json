@@ -1,0 +1,51 @@
+{
+  "fast_url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_0338-0454/fast/beacon_0338-0454_master_eazy.fout",
+  "sha256": "5aded767259ab317969a27bd1fb1366be52a0407cc6ca8154abfde4769837509",
+  "results": {
+    "10628": {
+      "zlens_trial": 0.215,
+      "zsource_trial": 1.748,
+      "theta_E_arcsec": [
+        0.9699804970791134,
+        1.051092946617544
+      ],
+      "radius_kpc": [
+        3.49634564520311,
+        3.7887197295990753
+      ],
+      "projected_mass_Msun": [
+        105238011176.06543,
+        123574502623.04605
+      ],
+      "FAST_model": {
+        "z": 0.2,
+        "lmass": 9.31,
+        "l68_lmass": 8.45,
+        "u68_lmass": 9.34
+      }
+    },
+    "334": {
+      "zlens_trial": 0.179,
+      "zsource_trial": 1.414,
+      "theta_E_arcsec": [
+        0.9225807617970119,
+        1.1596083673550384
+      ],
+      "radius_kpc": [
+        2.879729859465822,
+        3.619584299865824
+      ],
+      "projected_mass_Msun": [
+        81667607598.58533,
+        129021986964.93867
+      ],
+      "FAST_model": {
+        "z": 0.2,
+        "lmass": 6.71,
+        "l68_lmass": 6.64,
+        "u68_lmass": 7.61
+      }
+    }
+  },
+  "caveat": "Einstein aperture projected gravitating mass conditional on EAZY modes and point model; FAST stellar models are differently defined, and actual redshifts may be substantially different."
+}

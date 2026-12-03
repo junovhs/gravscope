@@ -1,0 +1,1402 @@
+[
+  {
+    "i": 0,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.25472523606166&dec=62.236760026657215&size=4&filters=f090w-clear",
+    "bytes": 241920,
+    "sha256": "2aa7fc914f0c99902bf76ffbdd76285765c0cdfbc8ee5daa49f4f235181f5dfb",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      57.48004086088622,
+      46.88003939288319
+    ],
+    "host_xy": [
+      53.15747752242896,
+      52.507866052445024
+    ],
+    "host_snr": 34.57802559897264,
+    "source_snr": 13.315391013573631
+  },
+  {
+    "i": 0,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.25472523606166&dec=62.236760026657215&size=4&filters=f150w-clear",
+    "bytes": 230400,
+    "sha256": "094e9728dff2d9b732da944476894c702971f5ebc0481d7836b93b2953e9fab7",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      57.48004086088622,
+      46.88003939288319
+    ],
+    "host_xy": [
+      53.15747752242896,
+      52.507866052445024
+    ],
+    "host_snr": 22.732254996554587,
+    "source_snr": 6.005196616459491
+  },
+  {
+    "i": 0,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.25472523606166&dec=62.236760026657215&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "6b79fd0c2750352dc173e4394d49853acfe790850d6647192e0d1438c04f103a",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      57.48004086088622,
+      46.88003939288319
+    ],
+    "host_xy": [
+      53.15747752242896,
+      52.507866052445024
+    ],
+    "host_snr": 29.035513963820282,
+    "source_snr": 23.32405021528202
+  },
+  {
+    "i": 0,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.25472523606166&dec=62.236760026657215&size=4&filters=f356w-clear",
+    "bytes": 230400,
+    "sha256": "82d8a2894a45718e77a5ed585e86208b486c76186ac1076aa95a771c1c367991",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      57.48004086088622,
+      46.88003939288319
+    ],
+    "host_xy": [
+      53.15747752242896,
+      52.507866052445024
+    ],
+    "host_snr": 31.76525738344023,
+    "source_snr": 14.958428942188913
+  },
+  {
+    "i": 0,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.25472523606166&dec=62.236760026657215&size=4&filters=f444w-clear",
+    "bytes": 241920,
+    "sha256": "46631bb6aa1f69d4a8564875fbb675c7fa283f57e2a3ebd0ae2c1d579b02c660",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      57.48004086088622,
+      46.88003939288319
+    ],
+    "host_xy": [
+      53.15747752242896,
+      52.507866052445024
+    ],
+    "host_snr": 33.001042484961424,
+    "source_snr": 18.0606017749636
+  },
+  {
+    "i": 1,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.12007278602493&dec=62.295024916679395&size=4&filters=f090w-clear",
+    "bytes": 224640,
+    "sha256": "9fc6ca24f6f0290745628ee5bc0859877e0528ed97d9382b2287050a47453441",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      44.415297992978594,
+      41.21616940316744
+    ],
+    "host_xy": [
+      52.859598601819016,
+      53.28300819519791
+    ],
+    "host_snr": 12.517567564253639,
+    "source_snr": 1.1811923307984313
+  },
+  {
+    "i": 1,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.12007278602493&dec=62.295024916679395&size=4&filters=f150w-clear",
+    "bytes": 224640,
+    "sha256": "8167ada0ccb4e91675ab357883b294598c260b713e8f4a968101dc5fdc70f51b",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      44.415297992978594,
+      41.21616940316744
+    ],
+    "host_xy": [
+      52.859598601819016,
+      53.28300819519791
+    ],
+    "host_snr": 15.524541311693243,
+    "source_snr": 3.361351242560948
+  },
+  {
+    "i": 1,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.12007278602493&dec=62.295024916679395&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "551359bcb7cc9ed370c956c89c47b3be1c9b736c6f9b0173ee408a944cb99761",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      44.415297992978594,
+      41.21616940316744
+    ],
+    "host_xy": [
+      52.859598601819016,
+      53.28300819519791
+    ],
+    "host_snr": 21.52126767883899,
+    "source_snr": 8.556832124794404
+  },
+  {
+    "i": 1,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.12007278602493&dec=62.295024916679395&size=4&filters=f356w-clear",
+    "bytes": 224640,
+    "sha256": "5b5e5a6efcc40d1207ded57f3006bdb204977df580f48e219e742c6915ccce12",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      44.415297992978594,
+      41.21616940316744
+    ],
+    "host_xy": [
+      52.859598601819016,
+      53.28300819519791
+    ],
+    "host_snr": 25.805176524643386,
+    "source_snr": 24.80457089869491
+  },
+  {
+    "i": 1,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.12007278602493&dec=62.295024916679395&size=4&filters=f444w-clear",
+    "bytes": 236160,
+    "sha256": "8aaa605bb92742f950676cb2cc810c563a1415cbf6cc7ab792c9c670a6d0a6db",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      44.415297992978594,
+      41.21616940316744
+    ],
+    "host_xy": [
+      52.859598601819016,
+      53.28300819519791
+    ],
+    "host_snr": 15.634516520886907,
+    "source_snr": 9.952176797096682
+  },
+  {
+    "i": 2,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.23845387085498&dec=62.1511862099402&size=4&filters=f090w-clear",
+    "bytes": 236160,
+    "sha256": "8116d9a1d27d861f6e23248cfbd1f5fe73aba83780908a89cf0fe5377ce7a78d",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      64.25767475889006,
+      37.171887227057596
+    ],
+    "host_xy": [
+      52.717278194759274,
+      52.68279083745438
+    ],
+    "host_snr": 52.03485675844465,
+    "source_snr": 19.8326306110844
+  },
+  {
+    "i": 2,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.23845387085498&dec=62.1511862099402&size=4&filters=f150w-clear",
+    "bytes": 230400,
+    "sha256": "0a42005d3d2b6f69e3a636a510f0523a90f11388c8fcaaca3a3ba0bdaf3065bc",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      64.25767475889006,
+      37.171887227057596
+    ],
+    "host_xy": [
+      52.717278194759274,
+      52.68279083745438
+    ],
+    "host_snr": 61.982048917912806,
+    "source_snr": 14.209802599381282
+  },
+  {
+    "i": 2,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.23845387085498&dec=62.1511862099402&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "f78b230bbd41755178b0932bd71b19986abb4312d6e44528197b83e261ad4f5d",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      64.25767475889006,
+      37.171887227057596
+    ],
+    "host_xy": [
+      52.717278194759274,
+      52.68279083745438
+    ],
+    "host_snr": 93.13824660779589,
+    "source_snr": 45.238508327555614
+  },
+  {
+    "i": 2,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.23845387085498&dec=62.1511862099402&size=4&filters=f356w-clear",
+    "bytes": 224640,
+    "sha256": "36271345079e62f9fd89f362a1d4f66925e0ec427f24b44eaf9d6cf0d0fe2d6d",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      64.25767475889006,
+      37.171887227057596
+    ],
+    "host_xy": [
+      52.717278194759274,
+      52.68279083745438
+    ],
+    "host_snr": 93.89211534285792,
+    "source_snr": 39.209022668730455
+  },
+  {
+    "i": 2,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.23845387085498&dec=62.1511862099402&size=4&filters=f444w-clear",
+    "bytes": 230400,
+    "sha256": "8a30edce00f97b4c0233f78fdfa1241358830a5bb9794346053f41a41207050b",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      64.25767475889006,
+      37.171887227057596
+    ],
+    "host_xy": [
+      52.717278194759274,
+      52.68279083745438
+    ],
+    "host_snr": 66.35449102046512,
+    "source_snr": 26.757622494307842
+  },
+  {
+    "i": 3,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.10908396102295&dec=62.295019608427495&size=4&filters=f090w-clear",
+    "bytes": 224640,
+    "sha256": "3e11ef6d8ce84e59cc483fed7990d03d2d7f59c7b0964d295d5910bb0da21ea1",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      32.63672086354927,
+      55.14246209767589
+    ],
+    "host_xy": [
+      52.60451201545948,
+      53.2812547107751
+    ],
+    "host_snr": 8.793661566988273,
+    "source_snr": 10.307696368815973
+  },
+  {
+    "i": 3,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.10908396102295&dec=62.295019608427495&size=4&filters=f150w-clear",
+    "bytes": 224640,
+    "sha256": "039156a07f44b0653f39e17188fd667a0f4f82a77207b3a9c76d5e8a6269cb1a",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      32.63672086354927,
+      55.14246209767589
+    ],
+    "host_xy": [
+      52.60451201545948,
+      53.2812547107751
+    ],
+    "host_snr": 14.151625562092319,
+    "source_snr": 9.488947153632306
+  },
+  {
+    "i": 3,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.10908396102295&dec=62.295019608427495&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "39a8df07e18ad200bc4c5bafb9f23a2d322721d39264dbf0ec9a24375b78b202",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      32.63672086354927,
+      55.14246209767589
+    ],
+    "host_xy": [
+      52.60451201545948,
+      53.2812547107751
+    ],
+    "host_snr": 31.05570502331077,
+    "source_snr": 9.118075492450021
+  },
+  {
+    "i": 3,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.10908396102295&dec=62.295019608427495&size=4&filters=f356w-clear",
+    "bytes": 224640,
+    "sha256": "f2c5e0a2e44a024facb6caedbc33f402e1e406862aea035c60ac4c82120532ad",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      32.63672086354927,
+      55.14246209767589
+    ],
+    "host_xy": [
+      52.60451201545948,
+      53.2812547107751
+    ],
+    "host_snr": 33.82788819415443,
+    "source_snr": 8.179457294205308
+  },
+  {
+    "i": 3,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.10908396102295&dec=62.295019608427495&size=4&filters=f444w-clear",
+    "bytes": 236160,
+    "sha256": "bb5cf10f97474a037ca1dedb6a8eb8028f3c7a14bd74cdc9050620b07f3707fa",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      32.63672086354927,
+      55.14246209767589
+    ],
+    "host_xy": [
+      52.60451201545948,
+      53.2812547107751
+    ],
+    "host_snr": 27.517419998212112,
+    "source_snr": 3.863600539490909
+  },
+  {
+    "i": 4,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2020154794345&dec=62.21292183046616&size=4&filters=f090w-clear",
+    "bytes": 236160,
+    "sha256": "d8c562456bb69d05175182d858510529ba8b6e038add82397d261661be01a465",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      72.34932555499836,
+      42.01521486933052
+    ],
+    "host_xy": [
+      53.49206760249217,
+      52.93044079456013
+    ],
+    "host_snr": 6.976718671257993,
+    "source_snr": 11.84280716082294
+  },
+  {
+    "i": 4,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2020154794345&dec=62.21292183046616&size=4&filters=f150w-clear",
+    "bytes": 230400,
+    "sha256": "e7b99c17548f8aef112cd0a52fed7a0c8fbcabb7c9e859b937664f566f617f24",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      72.34932555499836,
+      42.01521486933052
+    ],
+    "host_xy": [
+      53.49206760249217,
+      52.93044079456013
+    ],
+    "host_snr": 25.956032588958564,
+    "source_snr": 11.26484558018855
+  },
+  {
+    "i": 4,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2020154794345&dec=62.21292183046616&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "e5022110618a8b7a0d18f3e71b97d2b8706cef24ecb5969dd99e3a8934f5fc57",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      72.34932555499836,
+      42.01521486933052
+    ],
+    "host_xy": [
+      53.49206760249217,
+      52.93044079456013
+    ],
+    "host_snr": 39.395436773141356,
+    "source_snr": 21.692745280619047
+  },
+  {
+    "i": 4,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2020154794345&dec=62.21292183046616&size=4&filters=f356w-clear",
+    "bytes": 230400,
+    "sha256": "ed9cfd05d6b092e0d34bd4946d00404337c5f89eab0810ec29b0922648eb6762",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      72.34932555499836,
+      42.01521486933052
+    ],
+    "host_xy": [
+      53.49206760249217,
+      52.93044079456013
+    ],
+    "host_snr": 40.544425378763776,
+    "source_snr": 18.846556854756248
+  },
+  {
+    "i": 4,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2020154794345&dec=62.21292183046616&size=4&filters=f444w-clear",
+    "bytes": 241920,
+    "sha256": "9561a3787c8f0223c05ce1e42bb23e1148630808b17d173cb654d6e989c138eb",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      72.34932555499836,
+      42.01521486933052
+    ],
+    "host_xy": [
+      53.49206760249217,
+      52.93044079456013
+    ],
+    "host_snr": 35.22721952735034,
+    "source_snr": 14.522619831143997
+  },
+  {
+    "i": 5,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.1385334686832&dec=62.28957528041929&size=4&filters=f090w-clear",
+    "bytes": 224640,
+    "sha256": "eb6093d5b7bdebca042a0fe6656feb4c61fdf43db984c1caf2468456d9f1f2c3",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      59.15779601408576,
+      73.90980728228169
+    ],
+    "host_xy": [
+      53.37520354313892,
+      52.668407090430264
+    ],
+    "host_snr": 1.4380899196787884,
+    "source_snr": -1.2274390020171875
+  },
+  {
+    "i": 5,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.1385334686832&dec=62.28957528041929&size=4&filters=f150w-clear",
+    "bytes": 224640,
+    "sha256": "1132e0794654b8ae986388f4c3a896e9ce36463a747b7ac731cc1d802d5be6c8",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      59.15779601408576,
+      73.90980728228169
+    ],
+    "host_xy": [
+      53.37520354313892,
+      52.668407090430264
+    ],
+    "host_snr": 6.242783696158374,
+    "source_snr": 14.59957443057872
+  },
+  {
+    "i": 5,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.1385334686832&dec=62.28957528041929&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "9bcaf2ea25b2188d02f5cf08498d8b98ffe2d614cdc97a310068c3c2bf03265d",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      59.15779601408576,
+      73.90980728228169
+    ],
+    "host_xy": [
+      53.37520354313892,
+      52.668407090430264
+    ],
+    "host_snr": 14.591377696401842,
+    "source_snr": 12.111908020520628
+  },
+  {
+    "i": 5,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.1385334686832&dec=62.28957528041929&size=4&filters=f356w-clear",
+    "bytes": 224640,
+    "sha256": "2665c6bc9645b6aeecaa10ce62617babfbb9d2eb117416dd89efd49e16534231",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      59.15779601408576,
+      73.90980728228169
+    ],
+    "host_xy": [
+      53.37520354313892,
+      52.668407090430264
+    ],
+    "host_snr": 16.061942698007194,
+    "source_snr": 11.157525769193606
+  },
+  {
+    "i": 5,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.1385334686832&dec=62.28957528041929&size=4&filters=f444w-clear",
+    "bytes": 230400,
+    "sha256": "ad4576f5a5b8acccdd9254eb3cc3a1866accff0d25ba167ca15a4b9e4d0c8dd3",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      59.15779601408576,
+      73.90980728228169
+    ],
+    "host_xy": [
+      53.37520354313892,
+      52.668407090430264
+    ],
+    "host_snr": 13.257760689376358,
+    "source_snr": 8.468705750457639
+  },
+  {
+    "i": 6,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.19395871915944&dec=62.2709922875243&size=4&filters=f090w-clear",
+    "bytes": 230400,
+    "sha256": "80ac01556f851d2214b64e7ba8395cde30c0e91c96d75e7179672318d0f57cae",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      38.233335585318855,
+      32.38414350930543
+    ],
+    "host_xy": [
+      53.30042024390423,
+      52.985537044136436
+    ],
+    "host_snr": 18.27121575726456,
+    "source_snr": 5.495006454766252
+  },
+  {
+    "i": 6,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.19395871915944&dec=62.2709922875243&size=4&filters=f150w-clear",
+    "bytes": 230400,
+    "sha256": "d5e2231b5b06c72c016bb9d66c5e79b8c1dea183bcede35b125abf9e76ccbb61",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      38.233335585318855,
+      32.38414350930543
+    ],
+    "host_xy": [
+      53.30042024390423,
+      52.985537044136436
+    ],
+    "host_snr": 49.224274475431216,
+    "source_snr": 6.50092496743516
+  },
+  {
+    "i": 6,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.19395871915944&dec=62.2709922875243&size=4&filters=f277w-clear",
+    "bytes": 230400,
+    "sha256": "41847493cc673769b1fc34855a3b32b46099ff48c3890a85547bbd55a14e1465",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      38.233335585318855,
+      32.38414350930543
+    ],
+    "host_xy": [
+      53.30042024390423,
+      52.985537044136436
+    ],
+    "host_snr": 151.8353209126656,
+    "source_snr": 25.165196342508874
+  },
+  {
+    "i": 6,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.19395871915944&dec=62.2709922875243&size=4&filters=f356w-clear",
+    "bytes": 230400,
+    "sha256": "9df7712cd2121a8310f238266fa4a2c3d0bf1816f52e462b9f128addc12a7605",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      38.233335585318855,
+      32.38414350930543
+    ],
+    "host_xy": [
+      53.30042024390423,
+      52.985537044136436
+    ],
+    "host_snr": 111.14542809113911,
+    "source_snr": 16.022523245471454
+  },
+  {
+    "i": 6,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.19395871915944&dec=62.2709922875243&size=4&filters=f444w-clear",
+    "bytes": 236160,
+    "sha256": "3d5a993f104e660a1777c76f3feec6945fdbd9d3f470f50df8dafff3c079414e",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      38.233335585318855,
+      32.38414350930543
+    ],
+    "host_xy": [
+      53.30042024390423,
+      52.985537044136436
+    ],
+    "host_snr": 97.8700952605868,
+    "source_snr": 16.783993601639228
+  },
+  {
+    "i": 7,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2778841366073&dec=62.153349798767636&size=4&filters=f090w-clear",
+    "bytes": 247680,
+    "sha256": "222fb66beacdce16c7ea8b9942eea112daf0d286aa96ad7d2b5d9d6bf5de8575",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      74.31528609355155,
+      28.621156847919337
+    ],
+    "host_xy": [
+      53.22024389561557,
+      52.55594989158271
+    ],
+    "host_snr": 48.62438977458962,
+    "source_snr": 5.004211906187246
+  },
+  {
+    "i": 7,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2778841366073&dec=62.153349798767636&size=4&filters=f150w-clear",
+    "bytes": 224640,
+    "sha256": "56760b718649446c1b0d5c370843398ad39192dbf7acf187161fdbffa0b13df9",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      74.31528609355155,
+      28.621156847919337
+    ],
+    "host_xy": [
+      53.22024389561557,
+      52.55594989158271
+    ],
+    "host_snr": 46.2838696264423,
+    "source_snr": 1.8504164471339888
+  },
+  {
+    "i": 7,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2778841366073&dec=62.153349798767636&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "05c06a4c793e309be28ea8689e4787bc3ee2e6b10c4de3811740b08d48472a73",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      74.31528609355155,
+      28.621156847919337
+    ],
+    "host_xy": [
+      53.22024389561557,
+      52.55594989158271
+    ],
+    "host_snr": 92.02130269691409,
+    "source_snr": 6.941061727509593
+  },
+  {
+    "i": 7,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2778841366073&dec=62.153349798767636&size=4&filters=f356w-clear",
+    "bytes": 224640,
+    "sha256": "2d41cdab070ba5cf49b62eb84bfbbb97572d5e3323dc161dd736343d8a78b0aa",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      74.31528609355155,
+      28.621156847919337
+    ],
+    "host_xy": [
+      53.22024389561557,
+      52.55594989158271
+    ],
+    "host_snr": 88.77239202925131,
+    "source_snr": 6.042179280045414
+  },
+  {
+    "i": 7,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.2778841366073&dec=62.153349798767636&size=4&filters=f444w-clear",
+    "bytes": 241920,
+    "sha256": "1bb4beff74ba2fd2c5f94a1677cd6b9ac3b77366e0ca4807c662603724ff65a1",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      74.31528609355155,
+      28.621156847919337
+    ],
+    "host_xy": [
+      53.22024389561557,
+      52.55594989158271
+    ],
+    "host_snr": 70.733022885021,
+    "source_snr": 4.316259348120518
+  },
+  {
+    "i": 8,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.15785433101183&dec=62.259751834540964&size=4&filters=f090w-clear",
+    "bytes": 236160,
+    "sha256": "c3dd688c14f33b9f8869930107de913794477f88f115cbedd53df41b428b2ed7",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      61.32505665329518,
+      20.42075733539241
+    ],
+    "host_xy": [
+      53.04715513745032,
+      52.60753488242335
+    ],
+    "host_snr": 5.9180555351069914,
+    "source_snr": 6.249104377341414
+  },
+  {
+    "i": 8,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.15785433101183&dec=62.259751834540964&size=4&filters=f150w-clear",
+    "bytes": 224640,
+    "sha256": "ff9547f4bb66525e76679c6f3288a09009fa1a8fda34121b56f5b239340f2397",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      61.32505665329518,
+      20.42075733539241
+    ],
+    "host_xy": [
+      53.04715513745032,
+      52.60753488242335
+    ],
+    "host_snr": 7.740685446284375,
+    "source_snr": 5.147643506417812
+  },
+  {
+    "i": 8,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.15785433101183&dec=62.259751834540964&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "bc9c63284d282884873c5a3529a2136356f0d78bd4259e98c8704b816bfa47cc",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      61.32505665329518,
+      20.42075733539241
+    ],
+    "host_xy": [
+      53.04715513745032,
+      52.60753488242335
+    ],
+    "host_snr": 7.930470319439464,
+    "source_snr": 13.960734614091841
+  },
+  {
+    "i": 8,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.15785433101183&dec=62.259751834540964&size=4&filters=f356w-clear",
+    "bytes": 230400,
+    "sha256": "da7d1bf9fa1f6ab4033dd730f025dd98a1669b0b4a88699ac3805898c5542a0d",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      61.32505665329518,
+      20.42075733539241
+    ],
+    "host_xy": [
+      53.04715513745032,
+      52.60753488242335
+    ],
+    "host_snr": 8.401379186469445,
+    "source_snr": 14.72670441718277
+  },
+  {
+    "i": 8,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.15785433101183&dec=62.259751834540964&size=4&filters=f444w-clear",
+    "bytes": 236160,
+    "sha256": "9a950ea2b7bd50a4f5f54e812ae6ddcc1e9b390622164ce40d4116aa4a22796b",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      61.32505665329518,
+      20.42075733539241
+    ],
+    "host_xy": [
+      53.04715513745032,
+      52.60753488242335
+    ],
+    "host_snr": 6.554441457705708,
+    "source_snr": 14.003615327884644
+  },
+  {
+    "i": 9,
+    "band": "f090w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.06457656704686&dec=62.27381997484285&size=4&filters=f090w-clear",
+    "bytes": 230400,
+    "sha256": "0511b80518d9f8f32e1feff51b3ee02f67226218f2a4590f80fabeb5c2876a98",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      65.25722450259491,
+      86.32211738466867
+    ],
+    "host_xy": [
+      53.05535797160701,
+      52.609706198389176
+    ],
+    "host_snr": 225.09416345542328,
+    "source_snr": 16.352904323287802
+  },
+  {
+    "i": 9,
+    "band": "f150w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.06457656704686&dec=62.27381997484285&size=4&filters=f150w-clear",
+    "bytes": 224640,
+    "sha256": "ff5971cbe90899ef6407f543bda91ac3408733c727a246546ca47305270488da",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      65.25722450259491,
+      86.32211738466867
+    ],
+    "host_xy": [
+      53.05535797160701,
+      52.609706198389176
+    ],
+    "host_snr": 1348.77202830414,
+    "source_snr": 17.07098466085617
+  },
+  {
+    "i": 9,
+    "band": "f277w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.06457656704686&dec=62.27381997484285&size=4&filters=f277w-clear",
+    "bytes": 224640,
+    "sha256": "c937acf2a867ae18ff134991961dc105076f2319c132af773a79df66035cb5a1",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      65.25722450259491,
+      86.32211738466867
+    ],
+    "host_xy": [
+      53.05535797160701,
+      52.609706198389176
+    ],
+    "host_snr": 3549.226338767207,
+    "source_snr": 47.22504144890516
+  },
+  {
+    "i": 9,
+    "band": "f356w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.06457656704686&dec=62.27381997484285&size=4&filters=f356w-clear",
+    "bytes": 224640,
+    "sha256": "404c21e2080d964362a89c9487b61799bb4bd0b0444d5aa6162658704fe2337a",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      65.25722450259491,
+      86.32211738466867
+    ],
+    "host_xy": [
+      53.05535797160701,
+      52.609706198389176
+    ],
+    "host_snr": 3916.1421994620932,
+    "source_snr": 28.56838813379359
+  },
+  {
+    "i": 9,
+    "band": "f444w",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?output=fits_weight&ra=189.06457656704686&dec=62.27381997484285&size=4&filters=f444w-clear",
+    "bytes": 230400,
+    "sha256": "c33e361ce01aeb05bc288ffbfb9f889f84069e92e8fa84e8aea38d1ca21934ee",
+    "shape": [
+      107,
+      107
+    ],
+    "native_shape": [
+      160,
+      160
+    ],
+    "scale": 0.049999999999996804,
+    "coverage": 1,
+    "unit": "10.0*nanoJansky",
+    "source_xy": [
+      65.25722450259491,
+      86.32211738466867
+    ],
+    "host_xy": [
+      53.05535797160701,
+      52.609706198389176
+    ],
+    "host_snr": 2598.2924819801383,
+    "source_snr": 24.38378703559014
+  }
+]

@@ -13,7 +13,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 1138+5748 | 833 | Pilot; 5872 modeled and parked |
 | 0843+0324 | 1,004 | Pilot only |
 | 1010+2701 | 1,368 | Pilot; 17818 parked |
-| 0860+3857 | 975 | Pilot only |
+| 0860+3857 | 975 | [Bounded L2 complementary pass](fields/0860+3857/second-pass/README.md); no advance |
 | 0959+0200 | 935 | Pilot; overlaps heavily searched COSMOS, low novelty priority |
 | 0055−3749 | 1,094 | Pilot; 33254 in reserve |
 | 0240−0253 | 1,254 | Pilot; 17606/18230 red-source watchlist only |
@@ -34,6 +34,8 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 2325−1203 | 990 | Preliminary visual pilot; compact apparent double does not advance |
 | 1329+4709 | 1,363 | Preliminary visual pilot in exclusive two-band sky only |
 | 2252−1744 | 884 | Preliminary visual pilot beyond four earlier targeted directions; no advance |
+| 0338−0454 | 987 | [Wider preliminary visual pilot](fields/0338-0454/visual/README.md); no advance |
+| 2304−6250 | 2,853 | [Wider preliminary visual pilot](fields/2304-6250/visual/README.md); no advance |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -178,3 +180,11 @@ For **already-published Euclid L009851**, new F200W exposures provide 93.1% vali
 - [Matched F277W/F356W published arc comparison](docs/joint-longwave-controls/README.md): unchanged score on data with full positive weights at COSJ100024+021749 is 7.84–8.10 and ranks below six of eight fixed COSMOS comparisons in every local empirical PSF split. Its strongest feature is not in the obvious bright arc sector. Do not use this complementary score as a gate. No completeness estimate from one known arc.
 
 Next: a fresh BEACON native sample (2304−6250 or 0338−0454), independent earlier-field revisit (0860+3857 or 1420+5252 where native inputs and prior exclusions support it), and separate spectrum-first directions. Keep parked candidates closed unless materially new evidence appears.
+
+### 1:30 p.m. PST checkpoint: visual pilots and a spectrum-first test
+
+- [0338−0454](fields/0338-0454/visual/README.md): 149 distinct centers reviewed, 72 six-band focused views. Apparent same-color spots are embedded in continuous disk light; the strongly asymmetric proposed double fails B/A in all sampled two-root configurations.
+- [2304−6250](fields/2304-6250/visual/README.md): 205 distinct centers, 96 eight-band focused views, no re-count of the three previous targeted objects. All 12 leading geometries for the strongest case predict extra images much brighter than measured residuals.
+- [0860+3857](fields/0860+3857/second-pass/README.md) complementary pass: 104 additional centers, one separate zphot-selected neighborhood. Strongest candidate pairs failed native brightness/color or position checks.
+- [GOODS-N](docs/goods-n-spectroscopic-pilot/README.md): 10 spectroscopically distinct redshift pairs inspected using 50 science+weight cutouts. Strongest apparent inner repeat disappears in the foreground-only residual test; independently published z=9.30259 source has no matching counterpart in tested sectors.
+- [Coverage and next steps](docs/beacon-coverage-1330.md): 27/36 published preliminary L1 (27/44 archive), three bounded L2, 30,661 raw ranks, no confirmed new lens. No detector, primary priority, or website design change.
