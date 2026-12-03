@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:42:22.872Z",
-  "valid_until": "2026-12-03T20:14:00Z",
-  "state": "working",
+  "observed_at": "2026-12-03T19:44:39.702Z",
+  "valid_until": "2026-12-03T20:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 24,
@@ -12,59 +12,65 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Earlier Webb fields",
-      "state": "finished",
-      "detail": "First complementary pass done in 0303+0060. No candidate advanced."
+      "title": "Complementary search in an early BEACON field",
+      "state": "queued",
+      "detail": "Recheck a well-covered early field for red, faint or one-sided features that the original ranking could miss."
     },
     {
-      "title": "Exclusive Webb sky",
-      "state": "finished",
-      "detail": "140 distinct centers reviewed without double-counting overlapping Webb stamps."
+      "title": "Explore another deep Webb field",
+      "state": "queued",
+      "detail": "Open 2252−1744 beyond the previously inspected individual distant galaxies, if native coverage checks pass."
     },
     {
-      "title": "Withheld counterimage test",
-      "state": "finished",
-      "detail": "Independent prediction did not support the double."
+      "title": "Test the two-band search on a published lens",
+      "state": "queued",
+      "detail": "Use matching long-wave Webb cutouts to see whether the complementary method finds a real published example."
     },
     {
-      "title": "Euclid and Webb overlap",
-      "state": "finished",
-      "detail": "18 neighborhoods inspected and a published candidate rechecked; no advance."
+      "title": "Search a different Euclid and Webb overlap area",
+      "state": "queued",
+      "detail": "Use a distinct region with good visible and short-wave coverage."
     }
   ],
   "results": [
     {
-      "title": "2325−1203: wider Webb image review",
-      "detail": "Reviewed 108 image stamps, 60 pair views and 96 focused native cutouts. No candidate advanced.",
-      "at": "2026-12-03T19:36:05.897Z",
+      "title": "First deeper BEACON search",
+      "detail": "104 newly selected centers and three distant-source neighborhoods checked. No candidate advanced.",
+      "at": "2026-12-03T19:44:39.702Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0303+0060/second-pass/README.md"
+    },
+    {
+      "title": "24 of 36 fields have a preliminary review",
+      "detail": "Two new pilots bring the total to 24; only one has begun a complementary second pass. These fields are not exhausted.",
+      "at": "2026-12-03T19:44:39.702Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-audit.md"
+    },
+    {
+      "title": "1329+4709: new Webb sky without double-counting",
+      "detail": "140 centers inspected in image stamps with no shared valid pixels. No advance.",
+      "at": "2026-12-03T19:44:39.702Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1329+4709/README.md"
+    },
+    {
+      "title": "The proposed double did not pass an independent test",
+      "detail": "Three strict runs could not predict the second image’s location and brightness together.",
+      "at": "2026-12-03T19:44:39.702Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0015-3034/a-only/README.md"
+    },
+    {
+      "title": "Euclid infrared sources checked with Webb",
+      "detail": "Nine infrared-only neighborhoods and nine optical comparisons inspected. No new lens.",
+      "at": "2026-12-03T19:44:39.702Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/euclid-jwst-nir-pilot/README.md"
+    },
+    {
+      "title": "2325−1203: wider Webb search",
+      "detail": "108 morphology stamps and 60 pair views inspected. One apparent double did not advance.",
+      "at": "2026-12-03T19:44:39.702Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/fields/2325-1203/visual/README.md"
-    },
-    {
-      "title": "10:30 a.m. PST run: 22 visual pilots to date",
-      "detail": "Four new fields and 17 targeted published source directions checked this run. No new lens advanced.",
-      "at": "2026-12-03T18:45:06.049Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
-    },
-    {
-      "title": "Possible double passes positions but not the full evidence gate",
-      "detail": "10240’s proposed third image fails exact prediction. The two-image interpretation remains unvalidated.",
-      "at": "2026-12-03T18:45:06.049Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0015-3034/README.md"
-    },
-    {
-      "title": "Webb footprints overlap less than the catalog outlines suggest",
-      "detail": "34% shared two-band coverage in two adjacent pointings; 49% was the outline-only estimate.",
-      "at": "2026-12-03T18:45:06.049Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-native-overlap/README.md"
-    },
-    {
-      "title": "2316−5910 artifact checks",
-      "detail": "Native images and independently checked point-spread functions separated detector artifacts from plausible sources.",
-      "at": "2026-12-03T18:45:06.049Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 30,
   "agents": [
     {
@@ -263,11 +269,5 @@
       "detail": "Reviewed nine infrared-only neighborhoods and nine optical comparisons. A published candidate gained coverage, but no grade changed and no new lens advanced."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T20:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Verifying repository evidence, native-data archives, and the next priority fields.",
-    "changed_at": "2026-12-03T19:42:22.872Z",
-    "valid_until": "2026-12-03T20:14:00Z"
-  }
+  "next_checkpoint_at": "2026-12-03T20:30:00Z"
 }
