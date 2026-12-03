@@ -99,3 +99,9 @@ Both published early-galaxy sources were checked in six native bands. There was 
 ### 2026-12-03 · 1230+2702 follow-up to the 9:30 a.m. PST checkpoint
 
 Added [1230+2702](fields/1230+2702/README.md), bringing coverage to **17/36 published visual pilots (17/44 archival rows), 16,443 ranked centers**. Its 10 archival filters give useful color leverage but not unusually deep limits. Inspected 108 top morphology stamps, all 17 selected pairs and 12 native six-band neighborhoods. None advanced. Possible ordinary-redshift configuration 24091/23544/23750 has position and some brightness support, but uncertain redshift ordering, different resolved forms and demanding conditional mass; record as a technical reserve, not a confirmed or new lens. Published novelty catalog and spectrum nonmatches are scoped in the report.
+
+### 2026-12-03 · Additional southern and northern source-first checks
+
+- [2252−1744](fields/2252-1744/README.md): checked all four published distant-source directions, 24 native science stamps, 190 neighborhood entries, 34 comparator rows and 25 physical-center hypotheses. Best color pairing 8478/8565 failed positional tests around all three sampled centers; tested cases around 567 and 12537 lacked sufficiently bright extra images at covered locations. No target advanced.
+- [2346+1256/15536](fields/2346+1256/README.md): checked six native bands and local empirical PSF variants. Proposed counterparts failed reproducible achromatic brightness or repeated shape, despite permissive positional fits. Indexed-spectrum checks did not verify a source spectrum; DESI service failure is not a negative.
+- Targeted sightlines are not field-wide coverage, and no physical lens estimates or novelties are claimed. Visual pilot count remains 17/36 published, 17/44 archive after these targeted checks.

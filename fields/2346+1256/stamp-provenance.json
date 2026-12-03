@@ -1,0 +1,98 @@
+[
+  {
+    "id": 15536,
+    "band": "F090W",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2346p1256/beacon_2346p1256_DRZ_IMAGES/beacon_2346p1256_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+    "range_start": 149483444,
+    "range_end": 153379647,
+    "total_HTTP_bytes": 3925004,
+    "bbox_xy": [
+      2845,
+      3076,
+      8824,
+      9055
+    ],
+    "finite_nonzero": 1.0,
+    "sha256": "59160fb2845133918786ee93c769e8f38c625bbf209604ffa934ae59a88612bf"
+  },
+  {
+    "id": 15536,
+    "band": "F115W",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2346p1256/beacon_2346p1256_DRZ_IMAGES/beacon_2346p1256_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+    "range_start": 149483444,
+    "range_end": 153379647,
+    "total_HTTP_bytes": 3925004,
+    "bbox_xy": [
+      2845,
+      3076,
+      8824,
+      9055
+    ],
+    "finite_nonzero": 1.0,
+    "sha256": "c2081d5ffc2a92161fbaa790181eac0e7dafbacec13c04bef1dd0e64c937fa95"
+  },
+  {
+    "id": 15536,
+    "band": "F150W",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2346p1256/beacon_2346p1256_DRZ_IMAGES/beacon_2346p1256_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+    "range_start": 149483444,
+    "range_end": 153379647,
+    "total_HTTP_bytes": 3925004,
+    "bbox_xy": [
+      2845,
+      3076,
+      8824,
+      9055
+    ],
+    "finite_nonzero": 1.0,
+    "sha256": "88b8dfab1ba8416f537656985f5248395556c9d4822f1d41f28561c438381503"
+  },
+  {
+    "id": 15536,
+    "band": "F277W",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2346p1256/beacon_2346p1256_DRZ_IMAGES/beacon_2346p1256_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+    "range_start": 149483444,
+    "range_end": 153379647,
+    "total_HTTP_bytes": 3925004,
+    "bbox_xy": [
+      2845,
+      3076,
+      8824,
+      9055
+    ],
+    "finite_nonzero": 1.0,
+    "sha256": "9c60c9114bc6d1fec3837e4af61712cb26afb4c1d7e9f22601ea9bceba2f05fa"
+  },
+  {
+    "id": 15536,
+    "band": "F356W",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2346p1256/beacon_2346p1256_DRZ_IMAGES/beacon_2346p1256_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+    "range_start": 149483444,
+    "range_end": 153379647,
+    "total_HTTP_bytes": 3925004,
+    "bbox_xy": [
+      2845,
+      3076,
+      8824,
+      9055
+    ],
+    "finite_nonzero": 1.0,
+    "sha256": "233929e50ad5c615e5e272a92739b0f5d13b6b3006761e8f1a2f4c27a5b935eb"
+  },
+  {
+    "id": 15536,
+    "band": "F444W",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2346p1256/beacon_2346p1256_DRZ_IMAGES/beacon_2346p1256_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+    "range_start": 149483444,
+    "range_end": 153379647,
+    "total_HTTP_bytes": 3925004,
+    "bbox_xy": [
+      2845,
+      3076,
+      8824,
+      9055
+    ],
+    "finite_nonzero": 1.0,
+    "sha256": "879a29aaae9f27399568c6ebc5f480076d33f7364d54d42d697229208de46332"
+  }
+]

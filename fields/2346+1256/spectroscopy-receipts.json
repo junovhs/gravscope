@@ -1,0 +1,36 @@
+[
+  {
+    "source": "dawn",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=356.575745%2C12.970267&size=15&output=csv",
+    "payload": null,
+    "status": 200,
+    "path": "dawn-reply.csv",
+    "bytes": 395
+  },
+  {
+    "source": "mast",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "payload": {
+      "service": "Mast.Caom.Cone",
+      "params": {
+        "ra": 356.575745,
+        "dec": 12.970267,
+        "radius": 0.002777777777777778
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "status": 200,
+    "path": "mast-reply.json",
+    "bytes": 43646
+  },
+  {
+    "source": "sdss",
+    "url": "https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch?cmd=select+s.specObjID%2Cs.ra%2Cs.dec%2Cs.z%2Cs.zWarning+from+SpecObjAll+s+join+dbo.fGetNearbySpecObjEq%28356.575745%2C12.970267%2C0.25%29+n+on+s.specObjID%3Dn.specObjID&format=csv",
+    "payload": null,
+    "status": 200,
+    "path": "sdss-reply.csv",
+    "bytes": 36
+  }
+]
