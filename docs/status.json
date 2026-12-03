@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T21:39:15.641Z",
+  "observed_at": "2026-12-03T21:40:08.183Z",
   "valid_until": "2026-12-03T22:16:34.769Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 25,
     "published_fields": 36,
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 35,
+  "completed_agents": 36,
   "agents": [
     {
       "id": "jwst",
@@ -135,9 +135,9 @@
     {
       "id": "beacon-2304-wave",
       "title": "Fresh BEACON 2304−6250 field",
-      "assignment": "Checking the archive and existing rank inputs before broad native-image review.",
-      "state": "running",
-      "changed_at": "2026-12-03T21:32:35.220Z"
+      "assignment": "Reviewed 205 distinct centers and 96 focused native views. All leading models for the strongest case predicted additional images not seen.",
+      "state": "finished",
+      "changed_at": "2026-12-03T21:40:08.183Z"
     },
     {
       "id": "beacon-early-revisit-wave",
@@ -155,12 +155,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T18:36:20.311Z",
-      "agent": "0332−2745 remaining published sources",
-      "event": "Started",
-      "detail": "Checking the nine as-yet unreviewed published early-galaxy candidates in this Webb field."
-    },
     {
       "at": "2026-12-03T18:36:46.395Z",
       "agent": "0015−3034 fresh field search",
@@ -298,6 +292,12 @@
       "agent": "Complementary BEACON 0860+3857 review",
       "event": "Finished",
       "detail": "Reviewed 104 additional centers and one separate high-redshift neighborhood. The strongest apparent pairs did not pass brightness, color or position tests."
+    },
+    {
+      "at": "2026-12-03T21:40:08.183Z",
+      "agent": "Fresh BEACON 2304−6250 field",
+      "event": "Finished",
+      "detail": "Reviewed 205 distinct centers and 96 focused native views. All leading models for the strongest case predicted additional images not seen."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
