@@ -31,6 +31,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 1227+2157 | 1,032 | Visual pilot; strongest two-lobe case fails held-out knot test |
 | 1329+4707 | 1,151 | Visual pilot; shared pixels recorded, +4709 not double-counted |
 | 0015−3034 | 860 | Visual pilot; 10240 technical double reserve only |
+| 2325−1203 | 990 | Preliminary visual pilot; compact apparent double does not advance |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -142,3 +143,9 @@ The shared region contains 9,939 and 11,572 catalog entries, with 3,576 reciproc
 - [0332−2745 remainder](fields/0332-2745/remainder/README.md): all nine previously unchecked published anchors, 45 usable native views and six unavailable F200W crops. No candidate advanced. The strongest positional alternative near 18704 lacked expected bright images at all six tested covered locations. The original archived prism spectrum corroborates the foreground near 15094, not the source redshift. Combined with the previous five, the published list in this pointing now has 14 individually targeted checks, not a blanket exclusion.
 
 Next: if candidate A/B evidence warrants it, do one blind held-out image prediction and compare realistic non-lens models at 10240, without reviving rejected C via tuned geometry. Keep sky-first discoveries separate: review the exclusive area of 1329+4709 using the measured valid-pixel overlap, and run a visual pilot in 2325−1203 separate from its earlier source-only checks.
+
+### 2026-12-03 · 11:30 a.m. PST batch: first wider screen of 2325−1203
+
+[Fresh preliminary visual pilot](fields/2325-1203/visual/README.md) outside the previously checked published neighborhoods: 990 eligible rank centers, 108 top morphology and all 60 selected pair views, 12 neighborhoods followed in eight native bands (96 cuts). Seven fixed positional tests used catalog pixel astrometry rather than quantized catalog sky columns. 1061 has close nominal photo-redshifts for its possible pair and 1,830 sampled opposite-parity position fits; its native shapes do not repeat, and the compact B/A measurements depend on band and template. It does not advance. No confirmed lens.
+
+At this point **23/36 published fields have preliminary visual pilots (23/44 archive entries), with 24,574 cumulative scored centers before any overlap restriction**. This is neither independent sky area nor a completeness estimate. Per the [owner's second-pass directive](https://github.com/junovhs/gravscope/issues/4), existing visual pilots are preliminary; the complementary red/uncatalogued-feature lane is being checked separately this batch.

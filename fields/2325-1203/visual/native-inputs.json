@@ -1,0 +1,62 @@
+[
+  {
+    "path": "beacon_2325-1203_master_eazy.zout",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/eazy/beacon_2325-1203_master_eazy.zout",
+    "size": 2019807,
+    "sha256": "e49a643de25a952b7a3bd45869c5f7806e13e81790951f51a23960ae770e7582"
+  },
+  {
+    "path": "beacon_2325-1203_master.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/photometry/beacon_2325-1203_master.fits",
+    "size": 14423040,
+    "sha256": "f53afdf6d9f0371faa300ad43a0711062a3499af5e3e8401fcd05c35128a2139"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "17314fbf57e9e69552cd003abf208409f8d5adb46584afb095355faaddc25a91"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "891c363cf742ac2418514ce3cbff688c779ce3c5d92a17bffd4646b79d5f4c97"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "74fd838ca6a04ec2a87bbd815bfdc620b8868d7e165073997d56da6817bed3f0"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "792e5f117f9dac2768d92b58746fc369808c7cf484912df75473b17f18610dbc"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "d779821f8ca0ab9747028d00fa042e69c55fda62a340211607b109d8f3d75ef9"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "ce94d929fcba474d899bead61a16e2fe4f336c93a8af5dd0290ee0571b9a9aa9"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F410M_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F410M_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "ae5670027b46706fc4802ec47562ef6e1e8b93ab415989297b78a15ab5201a92"
+  },
+  {
+    "path": "beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_2325-1203/beacon_2325-1203_DRZ_IMAGES/beacon_2325-1203_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+    "size": 170150400,
+    "sha256": "d0f460392b0145a3faea1b57d361e551b4bd29bf769abf9abc48c0afe41a05e7"
+  }
+]
