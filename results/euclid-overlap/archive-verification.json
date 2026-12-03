@@ -1,0 +1,792 @@
+[
+  {
+    "target": "COWLS-disk",
+    "ra": 150.1067079,
+    "dec": 1.8792871,
+    "role": "published chromatic lens candidate, not new",
+    "sia_url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+150.1067079+1.8792871+0.003&COLLECTION=euclid_dr1_deep_DpdMerBksMosaic&COLLECTION=euclid_dr1_wide_DpdMerBksMosaic&MAXREC=240",
+    "cutouts": [
+      {
+        "band": "VIS",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101541377-F2592D_20250521T082011.138656Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101541377-F2592D_20250521T082011.138656Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.5921527777777778,
+        "nonzero": 1.0,
+        "data_units": "ADU/s",
+        "bytes": 60480,
+        "sha256": "29fd2da660fffe561108caf66d3dd8670ec5c602361eb554f97ce20b15bb2697"
+      },
+      {
+        "band": "VIS",
+        "type": "rms",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101541377-E0DE64_20250807T205754.374200Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101541377-E0DE64_20250807T205754.374200Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": "ADU/s",
+        "bytes": 60480,
+        "sha256": "2b265e739337f004cc0c5daeeab5fc63df42d7b7fc60154990b583d1b3cbf862",
+        "median_positive_rms": 0.0028555053286254406
+      },
+      {
+        "band": "VIS",
+        "type": "flag",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101541377-62C83B_20250807T205754.374223Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101541377-62C83B_20250807T205754.374223Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.5674305555555555,
+        "nonzero": 0.5674305555555555,
+        "data_units": null,
+        "bytes": 60480,
+        "sha256": "f3081a605bb0734352e47e81a330c44fa62bc3b969530c4777be91d1c80794b9"
+      },
+      {
+        "band": "Y",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE101541377-80585_20250520T194403.490818Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE101541377-80585_20250520T194403.490818Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.646875,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "c2323f8fe03a7c0aeb1bdb0e1c736dbfb18f93f0ce09a3cdf8084dc7b79fdc8c"
+      },
+      {
+        "band": "J",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101541377-9407C_20250807T205624.469886Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101541377-9407C_20250807T205624.469886Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.58125,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "cfd842de0a64535483ea5d0a3371771b38113f14425aec7e08a1279dd687e39d"
+      },
+      {
+        "band": "H",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101541377-E7A317_20250807T205622.467871Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101541377-E7A317_20250807T205622.467871Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.6216666666666667,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "457a15b4cb4f2a6a8707a1df61a04a0400ef5c92d70902cb6143209f32a2bd93"
+      },
+      {
+        "band": "H",
+        "type": "rms",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101541377-F2BF8E_20250520T173948.643392Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101541377-F2BF8E_20250520T173948.643392Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "2b50c2d5d02c69eea5aec14c245f846fd6dcc2d8fe856f9265fc6c2f11ebf4d7",
+        "median_positive_rms": 0.638800859451294
+      },
+      {
+        "band": "H",
+        "type": "flag",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101541377-DBC4E3_20250807T205354.390234Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101541377/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101541377-DBC4E3_20250807T205354.390234Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          3050,
+          3170,
+          9693,
+          9813
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.65993462838992,
+          60.37497624487787
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": null,
+        "bytes": 60480,
+        "sha256": "9db03e4c3314571a281e757b98c83a8c7830cda9d8a2c4fbc40f3635c19294c6"
+      }
+    ],
+    "query_capped_at_240": true,
+    "rows": 240,
+    "tile": "101541377",
+    "available_grid_psf": {
+      "VIS": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/VIS/EUC_MER_GRID-PSF-VIS_TILE101541377-602E5E_20250520T194304.675758Z_00.00.fits",
+      "Y": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_GRID-PSF-NIR-Y_TILE101541377-D58569_20250520T174008.303501Z_00.00.fits",
+      "J": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_GRID-PSF-NIR-J_TILE101541377-A8FAD4_20250807T205357.492241Z_00.00.fits",
+      "H": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101541377/NISP/EUC_MER_GRID-PSF-NIR-H_TILE101541377-F9F6FA_20250520T173948.643428Z_00.00.fits"
+    }
+  },
+  {
+    "target": "BEACON-0959+0200",
+    "ra": 149.831385,
+    "dec": 1.980043,
+    "role": "pointing inventory coordinate, not a candidate",
+    "sia_url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+149.831385+1.980043+0.003&COLLECTION=euclid_dr1_deep_DpdMerBksMosaic&COLLECTION=euclid_dr1_wide_DpdMerBksMosaic&MAXREC=240",
+    "cutouts": [
+      {
+        "band": "VIS",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101542816-8828D4_20250809T013909.433423Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101542816-8828D4_20250809T013909.433423Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.5654861111111111,
+        "nonzero": 1.0,
+        "data_units": "ADU/s",
+        "bytes": 60480,
+        "sha256": "224ebeb804ae506255b1c576440a2e4179f3aed3ca5fda2083c396ccac2c9190"
+      },
+      {
+        "band": "VIS",
+        "type": "rms",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101542816-F3ABD4_20250516T193303.350745Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101542816-F3ABD4_20250516T193303.350745Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": "ADU/s",
+        "bytes": 60480,
+        "sha256": "97c0f803024fba5759c90bb2e131c0d932ecd726f3c789789da15f261e16606c",
+        "median_positive_rms": 0.00109563407022506
+      },
+      {
+        "band": "VIS",
+        "type": "flag",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101542816-B906FA_20250808T150204.678506Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101542816-B906FA_20250808T150204.678506Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.9265277777777777,
+        "nonzero": 0.9265277777777777,
+        "data_units": null,
+        "bytes": 60480,
+        "sha256": "8281493630c2406df28eb75d75395f575f98894e12df103a4c96e90559acba60"
+      },
+      {
+        "band": "Y",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE101542816-A3CDB5_20250808T170717.430835Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE101542816-A3CDB5_20250808T170717.430835Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.6414583333333334,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "22504356b70ca55fb2b103eeccc53ca3a883aa20fa02ce919e01ad4925605ce0"
+      },
+      {
+        "band": "J",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101542816-C3C394_20250808T170410.723132Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101542816-C3C394_20250808T170410.723132Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.5879166666666666,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "590fbb21ab5453cea89cc211308bd09215676c82ee6189d90267769a91a25ec3"
+      },
+      {
+        "band": "H",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101542816-F140F2_20250808T170736.646804Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101542816-F140F2_20250808T170736.646804Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.6961111111111111,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "a1f8db4cfb441a98e520316b69f65afb6b7a56a34bf6de90dc2054780317240d"
+      },
+      {
+        "band": "H",
+        "type": "rms",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101542816-CFA3A4_20250516T183653.987319Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101542816-CFA3A4_20250516T183653.987319Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "62bc5308ca6e5933d64d9e53d2e90b093d0924f19cee50c02236fc28b91ef2c5",
+        "median_positive_rms": 0.6727133989334106
+      },
+      {
+        "band": "H",
+        "type": "flag",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101542816-7A4679_20250516T183653.987341Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101542816/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101542816-7A4679_20250516T183653.987341Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          4625,
+          4745,
+          4321,
+          4441
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.972413186077006,
+          59.549407520342356
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": null,
+        "bytes": 60480,
+        "sha256": "72bb0fad14ca80715450d08ecd62bfce2fc8a71b1720e230b6acdf588e13c7e0"
+      }
+    ],
+    "query_capped_at_240": false,
+    "rows": 184,
+    "tile": "101542816",
+    "available_grid_psf": {
+      "VIS": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/VIS/EUC_MER_GRID-PSF-VIS_TILE101542816-9992EA_20250808T150204.678523Z_00.00.fits",
+      "Y": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_GRID-PSF-NIR-Y_TILE101542816-6B0AA0_20250516T183651.258133Z_00.00.fits",
+      "J": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_GRID-PSF-NIR-J_TILE101542816-D1D24F_20250808T142607.924594Z_00.00.fits",
+      "H": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101542816/NISP/EUC_MER_GRID-PSF-NIR-H_TILE101542816-E5132C_20250516T183653.987362Z_00.00.fits"
+    }
+  },
+  {
+    "target": "BEACON-EGS-3083",
+    "ra": 214.893906,
+    "dec": 52.874592,
+    "role": "spectroscopic z=7.031 galaxy, not a lens control",
+    "sia_url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+214.893906+52.874592+0.003&COLLECTION=euclid_dr1_deep_DpdMerBksMosaic&COLLECTION=euclid_dr1_wide_DpdMerBksMosaic&MAXREC=240",
+    "cutouts": [
+      {
+        "band": "VIS",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101794875-70380E_20250501T152315.587498Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101794875-70380E_20250501T152315.587498Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.5191666666666667,
+        "nonzero": 1.0,
+        "data_units": "ADU/s",
+        "bytes": 60480,
+        "sha256": "826002c9f2034482175c8f877c0b186a59cbc961b23b4581e4a69016b7e1fdf4"
+      },
+      {
+        "band": "VIS",
+        "type": "rms",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101794875-6827A3_20250501T021432.315194Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE101794875-6827A3_20250501T021432.315194Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": "ADU/s",
+        "bytes": 60480,
+        "sha256": "584bb4cfc6e8ebfd4e769c0c12ddd043e0607cab92ad4c769b333acbe17a786d",
+        "median_positive_rms": 0.0009715496562421322
+      },
+      {
+        "band": "VIS",
+        "type": "flag",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101794875-37C9B2_20250501T021432.315215Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE101794875-37C9B2_20250501T021432.315215Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.9975,
+        "nonzero": 0.9975,
+        "data_units": null,
+        "bytes": 60480,
+        "sha256": "4717512397c66382a95840f277330c0631a8374447041267c4582f8cfda3effb"
+      },
+      {
+        "band": "Y",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE101794875-5FB3C4_20250501T033134.457895Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE101794875-5FB3C4_20250501T033134.457895Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.5774305555555556,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "0a6b6b99e8190939bba4b50f8231a6262547211053eac5b03b09221d3b784453"
+      },
+      {
+        "band": "J",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101794875-8EB8E5_20250501T030152.490922Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101794875-8EB8E5_20250501T030152.490922Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.6206944444444444,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "1b9d6ab5f5e5f738b4710613b121d0c7e5873526ed92953e222181486c892069"
+      },
+      {
+        "band": "H",
+        "type": "science",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101794875-97E52_20250501T030604.917890Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101794875-97E52_20250501T030604.917890Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 0.6039583333333334,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "eb4ff014dfc5d2e88ec0964b0dfc3105d386511664eed5bbf1fcc3e518f42008"
+      },
+      {
+        "band": "H",
+        "type": "rms",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101794875-3D0FDA_20250501T001554.530049Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE101794875-3D0FDA_20250501T001554.530049Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": "ELECTRON/s",
+        "bytes": 60480,
+        "sha256": "e4f1b1beb2a03899f37a4066d919e578f985151f86a63e18b07d5c06428f8adc",
+        "median_positive_rms": 0.6040036678314209
+      },
+      {
+        "band": "H",
+        "type": "flag",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101794875-C5B17A_20250501T001554.530073Z_00.00.fits",
+        "sia_access_url": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/101794875/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE101794875-C5B17A_20250501T001554.530073Z_00.00.fits",
+        "method": "public S3 byte ranges",
+        "row_strip_bytes": 4924800,
+        "native_xyxy": [
+          2572,
+          2692,
+          9526,
+          9646
+        ],
+        "shape": [
+          120,
+          120
+        ],
+        "pixel_scale_arcsec": 0.10000000000000793,
+        "center": [
+          59.88084694934105,
+          60.268170574338
+        ],
+        "center_in_image": true,
+        "finite": 1.0,
+        "positive": 1.0,
+        "nonzero": 1.0,
+        "data_units": null,
+        "bytes": 60480,
+        "sha256": "20786c14c637936e8e1062ac6a51173ebb9b24739e9771241f2cba2307802d06"
+      }
+    ],
+    "query_capped_at_240": false,
+    "rows": 64,
+    "tile": "101794875",
+    "available_grid_psf": {
+      "VIS": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/VIS/EUC_MER_GRID-PSF-VIS_TILE101794875-6F1891_20250501T021432.315234Z_00.00.fits",
+      "Y": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_GRID-PSF-NIR-Y_TILE101794875-4D3E94_20250501T001921.085218Z_00.00.fits",
+      "J": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_GRID-PSF-NIR-J_TILE101794875-F8130F_20250501T001536.425271Z_00.00.fits",
+      "H": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/101794875/NISP/EUC_MER_GRID-PSF-NIR-H_TILE101794875-841E5C_20250501T001554.530095Z_00.00.fits"
+    }
+  },
+  {
+    "target": "PEARLS-ring",
+    "ra": 260.6620833,
+    "dec": 65.8619444,
+    "role": "published spectroscopic lens",
+    "sia_url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+260.6620833+65.8619444+0.003&COLLECTION=euclid_dr1_deep_DpdMerBksMosaic&COLLECTION=euclid_dr1_wide_DpdMerBksMosaic&MAXREC=240",
+    "cutouts": [],
+    "query_capped_at_240": false,
+    "rows": 0
+  }
+]

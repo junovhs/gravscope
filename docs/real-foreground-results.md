@@ -1,0 +1,20 @@
+# Archived red-arc v2: first independently held-out BEACON field
+
+Acknowledges [issue 2](https://github.com/junovhs/gravscope/issues/2). First reran the unchanged upstream synthetic v2 source. Every original fixed-cut alert, incremental and localized count reproduced; floating thresholds differ by at most 0.000010, and the separately archived retrospective analysis is not overwritten.
+
+The [frozen development protocol](real-foreground-preregister.md) used 72 real hosts in 0303+0060 and independently tested 72 in 0227−5319. Compared the exact existing full score on uninjected data and held its catalog components fixed on the injection trials; this is not re-detection or re-deblending. For each peak level there are 216 trials (3 radii × 72 sampled foregrounds), not 216 independent backgrounds. Location must match the actual injected ridge, not another object in the stamp. Higher recovery must not be read as a completeness estimate for high-redshift lenses.
+
+| Method | Uninjected alerts /72 | Localized new red: peak 5 /216 | Peak 12 /216 | Peak 25 /216 |
+|---|---:|---:|---:|---:|
+| Legacy full, frozen catalog | 4 | 0 | 0 | 0 |
+| Archived ellipse + soft veto, average | 2 | 36 | 67 | 89 |
+| Archived ellipse + soft veto, coherent | 3 | 38 | 71 | 95 |
+
+At the high blue injection level the coherent method recovered 8/216 vs 19/216 for legacy. Preserve both rankers in follow-up; do not replace or color-gate the general search. Same PSFs for simulated images and matching is favorable, and catalog-conditioned completeness, one validation pointing, different achieved review rates, and no blinded real-positive recall establish only an initial result. The strongest claim is that **the previously missing red synthetic signals can be localized in real backgrounds** under this fixed experiment. No new astrophysical candidate is established by injections. See [all bins and alerts](../results/real-foreground/validation-summary.json) and [per-host records](../results/real-foreground/validate-samples.json.gz).
+
+ESA [AnomalyMatch](https://github.com/esa/AnomalyMatch) inspected at upstream commit `58d44f73ede20dc3b48c9709440488409d78e9aa`; source carries ESA-PL Permissive Type 3 v2.4, with separate dependencies/weights to check. Starter workflow uses FixMatch and EfficientNet with PyTorch; no CUDA device nodes were present on this selected machine. No training or inference run was claimed. Next optional step is independently pinned, small CPU-positive/ordinary-control import or embedding feasibility (not a reproduction of the learned JWST search); choose whichever accessible method gives the strongest discovery evidence; do not build or train a new model for its own sake.
+
+Reproduce the two phases with `src/real_foreground_benchmark.py calibrate beacon_0303+0060 psf0303 output`, then `... validate beacon_0227-5319 psf0227 output`. Use the recorded [BEACON input hashes](../inputs/BEACON-20261203-natural-telescope.tsv), native `src/scan.py` rankings and field empirical PSFs in F150W/F356W. Centers used for stellar stamp ordering: (45.72919°, −0.97221°) and (36.84210°, −53.29247°). Numbers above do not count the full automated 0227 ranking as a visual sky search.
+
+## Independent published-control transfer
+On author cutouts of the known spectroscopic PEARLS positive, archived v2 scores **5.217/5.802**, both below the frozen BEACON thresholds 16.691/17.736; zero of nine centering perturbations pass and trimming PSF wings did not rescue it. The published ambiguous CEERS stamp stays below both cuts in all 27 combinations of center and approximate PSF width (no supplied PSF), not a verified non-lens or specificity estimate. Author sampling is 0.030″/pixel, binned to 0.060″ vs benchmark 0.063″; a cross-instrument/field transfer check, not a comprehensive recall measure. [Per-trial values](../results/real-foreground/published-controls-v2.csv) and [provenance](../results/real-foreground/published-controls-v2.json). This is concrete reason **not** to use v2 as the sole lens detector despite its useful red-injection result.

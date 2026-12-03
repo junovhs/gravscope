@@ -1,0 +1,509 @@
+{
+  "legacy_full_frozen_catalog": {
+    "null_alerts": 4,
+    "n": 72,
+    "threshold": 7.796526347146565,
+    "bins": [
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 3,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 3,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 5,
+        "incremental": 1,
+        "localized_incremental": 1
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 12,
+        "incremental": 8,
+        "localized_incremental": 8
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 6,
+        "incremental": 2,
+        "localized_incremental": 2
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 14,
+        "incremental": 11,
+        "localized_incremental": 11
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 0,
+        "localized_incremental": 0
+      }
+    ]
+  },
+  "ellipse_veto_average": {
+    "null_alerts": 2,
+    "n": 72,
+    "threshold": 16.690680313110352,
+    "bins": [
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 5,
+        "incremental": 5,
+        "localized_incremental": 5
+      },
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 12,
+        "incremental": 11,
+        "localized_incremental": 11
+      },
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 22,
+        "incremental": 20,
+        "localized_incremental": 18
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 13,
+        "incremental": 11,
+        "localized_incremental": 10
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 29,
+        "incremental": 28,
+        "localized_incremental": 21
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 43,
+        "incremental": 42,
+        "localized_incremental": 27
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 25,
+        "incremental": 23,
+        "localized_incremental": 21
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 46,
+        "incremental": 44,
+        "localized_incremental": 35
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 61,
+        "incremental": 59,
+        "localized_incremental": 44
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 1,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 1,
+        "incremental": 1,
+        "localized_incremental": 1
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 0,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 2,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 3,
+        "incremental": 2,
+        "localized_incremental": 2
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 3,
+        "incremental": 3,
+        "localized_incremental": 3
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 2,
+        "localized_incremental": 2
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 6,
+        "incremental": 4,
+        "localized_incremental": 3
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 9,
+        "incremental": 8,
+        "localized_incremental": 6
+      }
+    ]
+  },
+  "ellipse_veto_coherent": {
+    "null_alerts": 3,
+    "n": 72,
+    "threshold": 17.73550033569336,
+    "bins": [
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 6,
+        "incremental": 5,
+        "localized_incremental": 5
+      },
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 15,
+        "incremental": 13,
+        "localized_incremental": 13
+      },
+      {
+        "color": 0.04,
+        "theta": 0.55,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 27,
+        "incremental": 25,
+        "localized_incremental": 23
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 13,
+        "incremental": 10,
+        "localized_incremental": 9
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 28,
+        "incremental": 26,
+        "localized_incremental": 20
+      },
+      {
+        "color": 0.04,
+        "theta": 0.85,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 47,
+        "incremental": 45,
+        "localized_incremental": 28
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 33,
+        "incremental": 30,
+        "localized_incremental": 24
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 51,
+        "incremental": 48,
+        "localized_incremental": 38
+      },
+      {
+        "color": 0.04,
+        "theta": 1.25,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 62,
+        "incremental": 59,
+        "localized_incremental": 44
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 2,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 2,
+        "incremental": 1,
+        "localized_incremental": 1
+      },
+      {
+        "color": 1.7,
+        "theta": 0.55,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 1,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 3,
+        "incremental": 0,
+        "localized_incremental": 0
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 2,
+        "incremental": 1,
+        "localized_incremental": 1
+      },
+      {
+        "color": 1.7,
+        "theta": 0.85,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 3,
+        "incremental": 3,
+        "localized_incremental": 2
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 5.0,
+        "n": 72,
+        "alerts": 4,
+        "incremental": 3,
+        "localized_incremental": 2
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 12.0,
+        "n": 72,
+        "alerts": 6,
+        "incremental": 5,
+        "localized_incremental": 4
+      },
+      {
+        "color": 1.7,
+        "theta": 1.25,
+        "peak": 25.0,
+        "n": 72,
+        "alerts": 8,
+        "incremental": 8,
+        "localized_incremental": 6
+      }
+    ]
+  }
+}

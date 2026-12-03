@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="A timestamped research dashboard for Gravscope's public-data search for useful natural telescopes.">
+<title>Gravscope · Research status</title>
+<link rel="stylesheet" href="status.css">
+<script src="status.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+ <p class="kicker">GRAVSCOPE / OBSERVATION LOG</p>
+ <h1>Looking for nature’s telescopes.</h1>
+ <p class="lede">An open search for gravitational lenses that make otherwise inaccessible observations possible.</p>
+ <p class="links"><a href="https://github.com/junovhs/gravscope">Repository ↗</a> <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger ↗</a></p>
+</header>
+<section aria-labelledby="status-heading">
+ <div class="section-head"><h2 id="status-heading">Research status</h2><span id="freshness" class="badge" role="status">Loading</span></div>
+ <p id="snapshot" class="meta"></p>
+ <p id="fetch-status" class="meta" aria-live="polite"></p>
+ <div class="metrics">
+  <article><span id="agents">–</span><h3>Active agents</h3><p id="agents-note">No verified count yet.</p></article>
+  <article><span id="coverage">–</span><h3>BEACON visual pilots</h3><p id="coverage-note">Field count, not unique sky area.</p></article>
+  <article><span id="confirmed">–</span><h3>New confirmed lenses</h3><p>Candidate rankings are not discoveries.</p></article>
+ </div>
+</section>
+<section aria-labelledby="work-heading"><h2 id="work-heading">Workstreams</h2><ul id="work"></ul></section>
+<section aria-labelledby="result-heading"><h2 id="result-heading">Latest checkpoint</h2><ul id="results"></ul></section>
+<footer><p>Updates are written to <code>main</code> on scheduled research runs. Agent counts reflect the last recorded check, not continuous telemetry. Times are shown in UTC.</p></footer>
+<noscript><p>JavaScript is off. Read the <a href="status.json">timestamped status JSON</a> or the <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">research ledger</a>.</p></noscript>
+</main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+'use strict';
+const REMOTE='https://raw.githubusercontent.com/junovhs/gravscope/main/docs/status.json';
+const $=id=>document.getElementById(id);
+const format=new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'});
+let record=null, fetchNote='';
+function date(value){return format.format(new Date(value))+' UTC';}
+function valid(s){
+ return s&&s.version===1&&Number.isFinite(Date.parse(s.observed_at))&&Number.isFinite(Date.parse(s.valid_until))&&
+   Number.isInteger(s.active_agents)&&s.active_agents>=0&&Array.isArray(s.workstreams)&&Array.isArray(s.results)&&
+   s.coverage&&Number.isInteger(s.coverage.visual_fields)&&Number.isInteger(s.confirmed_lenses);
+}
+function line(title,desc,timestamp,href){
+ const li=document.createElement('li'), label=document.createElement('strong'), p=document.createElement('p');
+ label.textContent=title; li.append(label);
+ if(timestamp&&Number.isFinite(Date.parse(timestamp))){const t=document.createElement('time');t.dateTime=timestamp;t.textContent=date(timestamp);li.append(t);}
+ p.textContent=desc;li.append(p);
+ if(href){try{const url=new URL(href);if(url.protocol==='https:'&&url.hostname==='github.com'&&url.pathname.startsWith('/junovhs/gravscope/')){const a=document.createElement('a');a.href=url;a.textContent='View evidence ↗';li.append(a);}}catch{}}
+ return li;
+}
+function render(){
+ $('fetch-status').textContent=fetchNote;
+ if(!record){$('freshness').textContent='Unavailable';$('freshness').classList.add('warning');return;}
+ const s=record, stale=Date.now()>Date.parse(s.valid_until);
+ $('freshness').textContent=stale?'STALE':s.state==='working'?'WORKING':'BETWEEN RUNS';
+ $('freshness').classList.toggle('warning',stale);
+ $('snapshot').textContent='Recorded '+date(s.observed_at)+(stale?' · No current activity verified':'');
+ $('agents').textContent=stale?'–':String(s.active_agents);
+ $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':'At the recorded check, including the coordinator when active.';
+ $('coverage').textContent=s.coverage.visual_fields+' / '+s.coverage.published_fields;
+ $('coverage-note').textContent=s.coverage.visual_fields+' of '+s.coverage.archive_fields+' including supplementary archive entries.';
+ $('confirmed').textContent=String(s.confirmed_lenses);
+ $('work').replaceChildren(...s.workstreams.map(w=>line(w.title+(stale?'':' · '+w.state),w.detail)));
+ $('results').replaceChildren(...s.results.map(w=>line(w.title,w.detail,w.at,w.href)));
+}
+async function refresh(){
+ for(const url of [REMOTE,new URL('status.json',location.href).href]){
+  try{
+   const response=await fetch(url+'?t='+Math.floor(Date.now()/30000),{cache:'no-store',signal:AbortSignal.timeout(8000)});
+   if(!response.ok)continue;
+   const value=await response.json();
+   if(!valid(value))continue;
+   if(!record||Date.parse(value.observed_at)>Date.parse(record.observed_at))record=value;
+   fetchNote=url===REMOTE?'':'Showing the published snapshot; direct refresh unavailable.';
+   render();return;
+  }catch{}
+ }
+ fetchNote='Unable to refresh from GitHub.';render();
+}
+refresh();
+setInterval(refresh,60000);
+setInterval(render,15000);

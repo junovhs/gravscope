@@ -1,0 +1,17 @@
+:root{color-scheme:dark;--bg:#0a1420;--panel:#111f30;--line:#34475b;--text:#ecf4fa;--sub:#b6c7d7;--mint:#81e3d0;--gold:#f3ca89;font:16px/1.55 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#17334a 0,transparent 38rem),var(--bg);color:var(--text)}
+main{max-width:1080px;margin:auto;padding:clamp(1.25rem,5vw,4rem)}
+header{padding:clamp(1.5rem,6vw,4.5rem) 0 2.25rem;border-bottom:1px solid var(--line)}
+.kicker,.badge{font:700 .76rem/1.3 ui-monospace,monospace;letter-spacing:.14em;color:var(--mint)}
+h1{max-width:18ch;margin:.25em 0;font-size:clamp(2.45rem,7vw,5.1rem);line-height:1.03;letter-spacing:-.052em}
+h2{font-size:1.33rem;margin:0}.lede{color:var(--sub);max-width:48ch;font-size:1.13rem}
+.links{display:flex;flex-wrap:wrap;gap:1.2rem}a{color:var(--mint);text-underline-offset:.22em}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+section{margin:2.35rem 0}.section-head{display:flex;align-items:center;gap:.85rem;flex-wrap:wrap}.badge{padding:.37rem .6rem;border:1px solid currentColor;border-radius:.55rem}.warning{color:var(--gold)}
+.meta{color:var(--sub);font-size:.9rem;margin:.35rem 0}.metrics{margin-top:1rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+article{border:1px solid var(--line);padding:1rem;border-radius:.9rem;background:var(--panel);min-width:0}
+article span{font:700 2rem/1.15 ui-monospace,monospace;color:var(--mint);overflow-wrap:anywhere}
+article h3{font-size:.97rem;margin:.5rem 0}.metrics p{margin:0;color:var(--sub);font-size:.87rem}
+ul{list-style:none;margin:.65rem 0;padding:0}li{display:flex;flex-wrap:wrap;column-gap:.85rem;border-bottom:1px solid var(--line);padding:.75rem 0;overflow-wrap:anywhere}
+li p{margin:0;color:var(--sub);flex-basis:100%}li time{color:var(--mint);font: .8rem/1.5 ui-monospace,monospace;align-self:center}
+footer{margin-top:3rem;border-top:1px solid var(--line);color:var(--sub);font-size:.9rem}
+@media(max-width:620px){.metrics{grid-template-columns:1fr}article{display:grid;grid-template-columns:auto 1fr;gap:.2rem .75rem;align-items:baseline}article p{grid-column:2}article h3{margin:0}}

@@ -1,0 +1,2110 @@
+{
+  "thresholds": [
+    16.690680313110352,
+    17.73550033569336
+  ],
+  "score_names": [
+    "ellipse_veto_average",
+    "ellipse_veto_coherent"
+  ],
+  "input_scale_arcsec": 0.03,
+  "binned_scale_arcsec": 0.06,
+  "benchmark_binned_scale_arcsec": 0.063,
+  "science_extension": 1,
+  "rms_extension": 2,
+  "input_byte_hashes": {
+    "L2_f150w.fits": "6b618248ced0f19298b5ad413ca6d07af57accaa3825ebb3ef86c1ab6ee64e68",
+    "L2_f356w.fits": "75e077ee05d1340dce09d25bf188506e956a02310c4f82938181150c3c01ee7b",
+    "F150W_psf_norm.fits": "0ecd4f1051bf7b7fd0aa1d7c106fd77bf16b3c089c5bb1f00bf1583316087b6f",
+    "F356W_psf_norm.fits": "43fb3a46cfccedb2e2fa7deada1d0ae7b25cfd343e5426a1596b8c7d416c8db0",
+    "CL2_f150w_v2.fits": "0ad1a17382d32c7acdae7d4046166c682de20dbb9946eeb76e0eab854f17c477",
+    "CL2_f356w_v2.fits": "6744dc3f195fffcd8027db0ee4b4504eaf464c08669eff9b3708134885025202"
+  },
+  "nominal_centers_xy": {
+    "PEARLS": [
+      151,
+      154
+    ],
+    "CEERS": [
+      150,
+      150
+    ]
+  },
+  "checks": {
+    "PEARLS": [
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          149,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.008961187080989393,
+          0.022794560439673518
+        ],
+        "scores": [
+          5.297676086425781,
+          6.012879371643066
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          151,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009138880913979092,
+          0.02258724018370588
+        ],
+        "scores": [
+          4.357052326202393,
+          4.860814094543457
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          153,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009275141206366595,
+          0.022395937360710848
+        ],
+        "scores": [
+          5.32507848739624,
+          5.908565521240234
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          276,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              6.853797478297563e-19,
+              0.9568041496157663
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          149,
+          154
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.008926383047632156,
+          0.022411862972582592
+        ],
+        "scores": [
+          6.109231472015381,
+          6.825434684753418
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          151,
+          154
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009107131407700406,
+          0.02232714565637425
+        ],
+        "scores": [
+          5.216891765594482,
+          5.802154541015625
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          276
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              6.853797478297563e-19,
+              0.9568041496157663
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          153,
+          154
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009205569159444697,
+          0.022326860917159623
+        ],
+        "scores": [
+          6.131946563720703,
+          7.000721454620361
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          276,
+          227
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              6.853797478297563e-19,
+              0.9568041496157663
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.22845351090000932,
+              0.8526001120762245
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          149,
+          156
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.008920628864676528,
+          0.021485713161648337
+        ],
+        "scores": [
+          7.768520832061768,
+          8.528091430664062
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          65,
+          67
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.23709255326961418,
+              -0.4106534060530991
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              -0.39
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.3352808161039642,
+              -0.33528081610396415
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              -0.32999999999999996
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          151,
+          156
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009035844434634057,
+          0.021561537214960357
+        ],
+        "scores": [
+          7.666431903839111,
+          7.869891166687012
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          61,
+          61
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              -7.677079950875137e-19,
+              -0.47418848233394334
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              -0.44999999999999996
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -7.677079950875137e-19,
+              -0.47418848233394334
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              -0.44999999999999996
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_full",
+        "center_xy": [
+          153,
+          156
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009156737204323652,
+          0.02180635346100856
+        ],
+        "scores": [
+          5.0367817878723145,
+          5.411334991455078
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          228,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              6.402824687210612e-19,
+              0.9446101798341601
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          149,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009315559625638252,
+          0.022388518922831984
+        ],
+        "scores": [
+          4.871704578399658,
+          5.5247955322265625
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          276
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              6.853797478297563e-19,
+              0.9568041496157663
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          151,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009533244229126412,
+          0.022302977563384344
+        ],
+        "scores": [
+          4.134287357330322,
+          4.762901782989502
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          153,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009539942800304747,
+          0.022156378235417544
+        ],
+        "scores": [
+          5.007444858551025,
+          5.541486740112305
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          275,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          149,
+          154
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009332665569691437,
+          0.021899769710187946
+        ],
+        "scores": [
+          5.538232326507568,
+          6.236098766326904
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          151,
+          154
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.00953901694647635,
+          0.022462008053494735
+        ],
+        "scores": [
+          4.830415725708008,
+          5.320938587188721
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          153,
+          154
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.00950980968348208,
+          0.02211829180860883
+        ],
+        "scores": [
+          5.876886367797852,
+          6.6284894943237305
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          276,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              6.853797478297563e-19,
+              0.9568041496157663
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          149,
+          156
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009364950121790616,
+          0.02176430889673409
+        ],
+        "scores": [
+          7.7775559425354,
+          8.476446151733398
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          65,
+          67
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.23709255326961418,
+              -0.4106534060530991
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              -0.39
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.3352808161039642,
+              -0.33528081610396415
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              -0.32999999999999996
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          151,
+          156
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.009516514448222137,
+          0.021950634326589006
+        ],
+        "scores": [
+          7.224540710449219,
+          7.602325439453125
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          61,
+          61
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              -7.677079950875137e-19,
+              -0.47418848233394334
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              -0.44999999999999996
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -7.677079950875137e-19,
+              -0.47418848233394334
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              -0.44999999999999996
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "supplied_49px_crop",
+        "center_xy": [
+          153,
+          156
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.00946839751916222,
+          0.022037110461574298
+        ],
+        "scores": [
+          4.8537983894348145,
+          5.304789066314697
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          228,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              6.402824687210612e-19,
+              0.9446101798341601
+            ],
+            "peak_xy_arcsec": [
+              -0.03,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      }
+    ],
+    "CEERS": [
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          148,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002545727818690745,
+          0.0019746110879793033
+        ],
+        "scores": [
+          12.906327247619629,
+          14.878241539001465
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          272,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.4784021184725804,
+              0.8286167751088477
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          150,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002515189228375349,
+          0.001953542354775628
+        ],
+        "scores": [
+          12.575164794921875,
+          13.57144832611084
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          273
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.44703551694583954,
+              0.7742882291165941
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          152,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002424507632263564,
+          0.0019087039382359983
+        ],
+        "scores": [
+          10.553228378295898,
+          10.406632423400879
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          148,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002510094422712963,
+          0.0020095667855871925
+        ],
+        "scores": [
+          11.913737297058105,
+          12.797863006591797
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          272,
+          179
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.4784021184725804,
+              0.8286167751088477
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.17628482297895823,
+              0.6579039169359318
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          150,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0024706806881742913,
+          0.0019820543307814344
+        ],
+        "scores": [
+          9.3246431350708,
+          10.481858253479004
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          274
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          152,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0023777310685376514,
+          0.001948774025382957
+        ],
+        "scores": [
+          8.537391662597656,
+          9.789958000183105
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          178,
+          177
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.1886543899082866,
+              0.7040670683796451
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.3405561248235156,
+              0.5898605077518485
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          148,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0024872137109413486,
+          0.0019700754124998628
+        ],
+        "scores": [
+          11.355969429016113,
+          12.467727661132812
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          175
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.4816190914584289,
+              0.481619091458429
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.51
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          150,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.00245695418190997,
+          0.0019545224165738893
+        ],
+        "scores": [
+          7.7904229164123535,
+          8.239224433898926
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          178
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.1886543899082866,
+              0.7040670683796451
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_0.8",
+        "center_xy": [
+          152,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0023792719216762597,
+          0.0019538965218308764
+        ],
+        "scores": [
+          6.198350429534912,
+          6.491143226623535
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          178,
+          356
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.1886543899082866,
+              0.7040670683796451
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              1.028221808760596,
+              -0.5936441432064575
+            ],
+            "peak_xy_arcsec": [
+              1.05,
+              -0.57
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          148,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0021781095787319045,
+          0.0018951588626084765
+        ],
+        "scores": [
+          13.459492683410645,
+          15.400030136108398
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          273,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.44703551694583954,
+              0.7742882291165941
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          150,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0021370272394122944,
+          0.0018588249850196143
+        ],
+        "scores": [
+          12.60840892791748,
+          13.717094421386719
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          273
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.44703551694583954,
+              0.7742882291165941
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          152,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0020787733391083416,
+          0.001801947301680682
+        ],
+        "scores": [
+          11.238723754882812,
+          11.230796813964844
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          148,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0021422669564988843,
+          0.001916365326641181
+        ],
+        "scores": [
+          11.857041358947754,
+          12.973244667053223
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          272,
+          175
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.4784021184725804,
+              0.8286167751088477
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.4816190914584289,
+              0.481619091458429
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.51
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          150,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0021078829024261977,
+          0.001883420180979755
+        ],
+        "scores": [
+          9.553659439086914,
+          10.753161430358887
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          179
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.17628482297895823,
+              0.6579039169359318
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          152,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002033812497949706,
+          0.0018484892790591862
+        ],
+        "scores": [
+          8.602246284484863,
+          9.935898780822754
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          178,
+          177
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.1886543899082866,
+              0.7040670683796451
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.3405561248235156,
+              0.5898605077518485
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          148,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002140022019335165,
+          0.0018698031590431582
+        ],
+        "scores": [
+          11.69284439086914,
+          12.996086120605469
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          175
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.4816190914584289,
+              0.481619091458429
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.51
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          150,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002113888840542041,
+          0.001857870283889999
+        ],
+        "scores": [
+          8.021660804748535,
+          8.507431030273438
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          179
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.17628482297895823,
+              0.6579039169359318
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.0",
+        "center_xy": [
+          152,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.002020108728996521,
+          0.0018456656497823512
+        ],
+        "scores": [
+          6.188056468963623,
+          6.808164119720459
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          178,
+          356
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.1886543899082866,
+              0.7040670683796451
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              1.028221808760596,
+              -0.5936441432064575
+            ],
+            "peak_xy_arcsec": [
+              1.05,
+              -0.57
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          148,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.001927219695466547,
+          0.0017792697948521728
+        ],
+        "scores": [
+          13.790165901184082,
+          15.629161834716797
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          273,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.44703551694583954,
+              0.7742882291165941
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          150,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0018874300267444635,
+          0.0017565641770990025
+        ],
+        "scores": [
+          12.855693817138672,
+          14.140188217163086
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          273
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.44703551694583954,
+              0.7742882291165941
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          152,
+          148
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.001810026651686852,
+          0.0017134496238346518
+        ],
+        "scores": [
+          11.558975219726562,
+          11.789243698120117
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          274,
+          277
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              -9.860950566029669e-19,
+              0.8940711129832505
+            ],
+            "peak_xy_arcsec": [
+              -0.09,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          148,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0018735879758834072,
+          0.0018136047701703324
+        ],
+        "scores": [
+          12.403617858886719,
+          13.435104370117188
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          272,
+          275
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.4784021184725804,
+              0.8286167751088477
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.8099999999999999
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.2314026331681053,
+              0.8636063840229596
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          150,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.001832264433861098,
+          0.0017963695406713375
+        ],
+        "scores": [
+          9.530938148498535,
+          10.911359786987305
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          274
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.24763913809121896,
+              0.9242018436125223
+            ],
+            "peak_xy_arcsec": [
+              0.27,
+              0.9299999999999999
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          152,
+          150
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0017638358190241673,
+          0.0017473559222401505
+        ],
+        "scores": [
+          8.611491203308105,
+          9.840117454528809
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          178,
+          177
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.1886543899082866,
+              0.7040670683796451
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.3405561248235156,
+              0.5898605077518485
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          148,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0018267023277115705,
+          0.0017742360385301506
+        ],
+        "scores": [
+          12.235791206359863,
+          13.66624927520752
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          175
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.4816190914584289,
+              0.481619091458429
+            ],
+            "peak_xy_arcsec": [
+              0.51,
+              0.51
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          150,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0018121838158718254,
+          0.0017612169267508752
+        ],
+        "scores": [
+          8.417525291442871,
+          9.062978744506836
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          176,
+          179
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.3644515296468435,
+              0.6312484780373813
+            ],
+            "peak_xy_arcsec": [
+              0.32999999999999996,
+              0.63
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              0.17628482297895823,
+              0.6579039169359318
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          }
+        ]
+      },
+      {
+        "psf_mode": "gaussian_FWHM_multiplier_1.2",
+        "center_xy": [
+          152,
+          152
+        ],
+        "valid_fraction": 1.0,
+        "noise_mad": [
+          0.0017594185511404436,
+          0.0017387842848888854
+        ],
+        "scores": [
+          6.469356536865234,
+          7.120731353759766
+        ],
+        "alert": [
+          false,
+          false
+        ],
+        "winning_template": [
+          178,
+          356
+        ],
+        "template_position": [
+          {
+            "centroid_xy_arcsec": [
+              0.1886543899082866,
+              0.7040670683796451
+            ],
+            "peak_xy_arcsec": [
+              0.21,
+              0.69
+            ]
+          },
+          {
+            "centroid_xy_arcsec": [
+              1.028221808760596,
+              -0.5936441432064575
+            ],
+            "peak_xy_arcsec": [
+              1.05,
+              -0.57
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "archive": "https://zenodo.org/records/15846915"
+}

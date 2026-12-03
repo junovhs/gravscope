@@ -1,0 +1,1 @@
+SELECT TOP 150 object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag,flux_vis_3fwhm_aper,flux_h_3fwhm_aper,fluxerr_vis_3fwhm_aper,fluxerr_h_3fwhm_aper FROM euclid_dr1_mer_catalogue_deep_mode WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',214.893906,52.874592,0.00833333))=1

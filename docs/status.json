@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "observed_at": "2026-12-03T16:48:00Z",
+  "valid_until": "2026-12-03T17:18:00Z",
+  "state": "working",
+  "active_agents": 2,
+  "coverage": {
+    "visual_fields": 13,
+    "published_fields": 36,
+    "archive_fields": 44
+  },
+  "confirmed_lenses": 0,
+  "workstreams": [
+    {
+      "title": "JWST candidate search",
+      "state": "reviewed",
+      "detail": "3296 has a verified z\u22489.25 spectrum, but no supported counterimage."
+    },
+    {
+      "title": "Euclid \u00d7 JWST",
+      "state": "reviewed",
+      "detail": "Deep-mode candidate selection and 24 archive cutouts verified. No confirmed lens."
+    },
+    {
+      "title": "Detector calibration",
+      "state": "reviewed",
+      "detail": "Red synthetic arcs recovered in real backgrounds. The detector missed the published PEARLS lens at the transferred threshold."
+    },
+    {
+      "title": "Public dashboard",
+      "state": "working",
+      "detail": "Publishing timestamped status to GitHub Pages."
+    }
+  ],
+  "results": [
+    {
+      "title": "Three parallel research tracks returned results",
+      "detail": "JWST candidates, Euclid overlap and detector controls.",
+      "at": "2026-12-03T16:48:00Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
+    },
+    {
+      "title": "Latest research checkpoint",
+      "detail": "13 visual field pilots. First red-arc recovery result on untouched real data, with a negative known-lens control.",
+      "at": "2026-12-03T16:48:00Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/real-foreground-results.md"
+    },
+    {
+      "title": "Next scheduled research run",
+      "detail": "Hourly runs publish both validation and negative results.",
+      "at": "2026-12-03T17:30:00Z"
+    }
+  ]
+}

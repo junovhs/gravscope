@@ -1,0 +1,1 @@
+SELECT TOP 60 object_id,tileid,ra,dec,vis_det,mu_max,mumax_minus_mag,mag_stargal_sep,segmentation_area,det_quality_flag FROM euclid_dr1_mer_catalogue_deep_mode WHERE ra BETWEEN 150.095 AND 150.116 AND dec BETWEEN 1.869 AND 1.890

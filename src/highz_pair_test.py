@@ -17,7 +17,9 @@ from scipy.optimize import minimize_scalar,root
 
 BANDS=('F090W','F115W','F150W','F277W','F356W','F444W')
 TESTS={'beacon_0217-0504':[(6193,6307,[6264,6467,6465,7202]),(3421,3515,[3524,4411,3734])],
-       'beacon_0217-0509':[(336,435,[305]),(12959,13052,[12796,12863,15618])]}
+       'beacon_0217-0509':[(336,435,[305]),(12959,13052,[12796,12863,15618])],
+       'beacon_0303+0060':[(2610,2693,[2665,2597,2592,2688])],
+       'beacon_0217-0508':[(9685,9763,[9550,9172,9529,9488]),(3135,3329,[3124,3234,3259])]}
 
 
 def flux(c,m,ra,dec,psf,file,r,width):
@@ -144,9 +146,10 @@ def test_geometry(ra,dec,n=12000):
         models.append(dict(center_offset_xy=[tx[i],ty[i]],theta_E=b[i],e1=e1[i],e2=e2[i],
                            gamma1=g1[i],gamma2=g2[i],source=source.tolist(),
                            source_plane_misalignment=mis[i],model_B_over_A_point=ratio,roots=solutions))
+    inside=(b>=.10)&(b<=3.2)
     return dict(distances_arcsec=np.hypot(x,y).tolist(),pair_axis_from_radial_degrees=angle,
                 n=n,n_close_astrometry=len(take),n_opposite_parity=len(signs),
-                min_misalignment=float(np.min(mis[(b>=.10)&(b<=3.2)],initial=np.inf)),
+                min_misalignment=float(np.min(mis[inside])) if np.any(inside) else None,
                 best_conditional_models=models)
 
 
