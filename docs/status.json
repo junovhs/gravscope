@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:37:45.301Z",
+  "observed_at": "2026-12-03T19:38:11.945Z",
   "valid_until": "2026-12-03T20:14:00Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 23,
     "published_fields": 36,
@@ -13,13 +13,13 @@
   "workstreams": [
     {
       "title": "Earlier Webb fields",
-      "state": "working",
-      "detail": "Independently searching under-ranked red, faint and one-sided features."
+      "state": "finished",
+      "detail": "First complementary pass done in 0303+0060. No candidate advanced."
     },
     {
       "title": "Exclusive Webb sky",
-      "state": "working",
-      "detail": "Checking that image stamps avoid two-band overlap."
+      "state": "finished",
+      "detail": "140 distinct centers reviewed without double-counting overlapping Webb stamps."
     },
     {
       "title": "Withheld counterimage test",
@@ -65,7 +65,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 28,
+  "completed_agents": 29,
   "agents": [
     {
       "id": "jwst",
@@ -89,13 +89,6 @@
       "changed_at": "2026-12-03T18:44:06.508Z"
     },
     {
-      "id": "second",
-      "title": "BEACON second pass",
-      "assignment": "Rechecking earlier Webb sky with long-wave images that can reveal red features the original ranking missed.",
-      "state": "working",
-      "changed_at": "2026-12-03T19:29:48.966Z"
-    },
-    {
       "id": "euclid1130",
       "title": "Euclid and Webb overlap",
       "assignment": "Checking where both telescopes imaged the same sky, with priority on small or faint structures that visible-light searches can miss.",
@@ -115,15 +108,16 @@
       "assignment": "No forecast in the three strict tests matched the withheld image’s position and broad brightness. The two-image candidate is parked.",
       "state": "finished",
       "changed_at": "2026-12-03T19:37:45.301Z"
+    },
+    {
+      "id": "second",
+      "title": "BEACON second pass",
+      "assignment": "Reviewed 104 newly selected Webb centers and three distant-source neighborhoods using a complementary red-feature search. No lens advanced.",
+      "state": "finished",
+      "changed_at": "2026-12-03T19:38:11.945Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:41:34.502Z",
-      "agent": "BEACON 2346+1256 high-redshift sightline",
-      "event": "Started",
-      "detail": "Checking published source 15536 for a credible foreground deflector and repeated morphology in native Webb images."
-    },
     {
       "at": "2026-12-03T17:41:51.186Z",
       "agent": "Next unpiloted BEACON field",
@@ -261,13 +255,19 @@
       "agent": "0015−3034 counterimage test",
       "event": "Finished",
       "detail": "No forecast in the three strict tests matched the withheld image’s position and broad brightness. The two-image candidate is parked."
+    },
+    {
+      "at": "2026-12-03T19:38:11.945Z",
+      "agent": "BEACON second pass",
+      "event": "Finished",
+      "detail": "Reviewed 104 newly selected Webb centers and three distant-source neighborhoods using a complementary red-feature search. No lens advanced."
     }
   ],
   "next_checkpoint_at": "2026-12-03T20:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "The 2325−1203 Webb review is published. I’m checking the independent overlap, second-pass search and withheld-image evidence before publishing the rest.",
-    "changed_at": "2026-12-03T19:36:05.897Z",
+    "assignment": "Integrating the first deeper BEACON pass, two new preliminary fields, and the independent tests of candidates and Euclid overlap.",
+    "changed_at": "2026-12-03T19:38:11.945Z",
     "valid_until": "2026-12-03T20:14:00Z"
   }
 }
