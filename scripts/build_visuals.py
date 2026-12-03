@@ -20,8 +20,13 @@ MAX_RANGE = 24 * 1024 * 1024
 MAX_FIELDS = 3
 BANDS = ('F356W', 'F277W', 'F150W')
 MIN_COMMON = .55
-PREVIEW_VERSION = 'field-v2'
+PREVIEW_VERSION = 'field-v3'
 GRID = (.18, .50, .82)
+SW_BANDS = {'F090W', 'F115W', 'F150W', 'F200W'}
+LUPTON_WB = (1.50, 0.96, 1.65)
+LUPTON_NOISE_FLOOR = 4.0
+LUPTON_HI_PCT = 99.85
+SKY_DAMP_SIGMA = 3.0
 
 class LowCoverage(ValueError):
     """Every tested location is known to be unsuitable, not a transient error."""
@@ -145,16 +150,72 @@ def aligned_center(w0,w,ref,size):
         raise ValueError('native grids not aligned; no fabricated RGB')
     return x,y
 
-def stretch(a):
-    ok = np.isfinite(a)&(a!=0)
-    if ok.mean()<MIN_COMMON:
+def mad_stats(v):
+    sky = float(np.median(v))
+    sigma = float(max(1e-12, 1.4826 * np.median(np.abs(v - sky))))
+    return sky, sigma
+
+
+def clean_plane(a, destripe=False):
+    ok = np.isfinite(a) & (a != 0)
+    if ok.mean() < MIN_COMMON:
         raise ValueError('insufficient valid pixels')
-    v = a[ok].astype(float)
-    sky = np.median(v)
-    sigma = max(1e-12,1.4826*np.median(np.abs(v-sky)))
-    high = max(8*sigma,np.percentile(v,99.8)-sky)
-    val = np.arcsinh(np.maximum(0,np.where(ok,a-sky,0))/(2*sigma))/np.arcsinh(high/(2*sigma))
-    return np.clip(val,0,1), dict(sky=float(sky),sigma=float(sigma),high=float(high))
+    sky, sigma = mad_stats(a[ok].astype(float))
+    out = np.where(ok, a.astype(float) - sky, 0.0)
+    if destripe:
+        bg_mask = ok & (np.abs(out) < 2.2 * sigma)
+        for row in range(out.shape[0]):
+            m = bg_mask[row]
+            if m.sum() >= 25:
+                out[row] -= np.median(out[row, m])
+        out[~ok] = 0.0
+        _, sigma = mad_stats(out[ok])
+    high = float(max(8 * sigma, np.percentile(out[ok], LUPTON_HI_PCT)))
+    return out, ok, dict(sky=sky, sigma=sigma, high=high, destriped=bool(destripe))
+
+
+def lupton_rgb(planes, stats):
+    """White-balanced Lupton (2004) color-preserving asinh RGB with noise-anchored floor and sky chroma damping."""
+    r_raw, g_raw, b_raw = planes
+    s_r, s_g, s_b = (s['sigma'] for s in stats)
+    r = r_raw * LUPTON_WB[0]
+    g = g_raw * LUPTON_WB[1]
+    b = b_raw * LUPTON_WB[2]
+
+    snr = np.maximum(0.0, (r_raw / s_r + g_raw / s_g + b_raw / s_b) / np.sqrt(3.0))
+    chroma_w = np.clip((snr - 1.0) / SKY_DAMP_SIGMA, 0.0, 1.0) ** 1.5
+
+    # Anchor asinh linear-to-log transition directly to combined sky noise so sparse fields stay deep black.
+    sigma_i = float(np.sqrt((s_r * LUPTON_WB[0])**2 + (s_g * LUPTON_WB[1])**2 + (s_b * LUPTON_WB[2])**2) / 3.0)
+    intensity = (r + g + b) / 3.0
+    pos = intensity[intensity > 0]
+    hi = float(max(20.0 * sigma_i, np.percentile(pos, LUPTON_HI_PCT) if pos.size > 100 else 20.0 * sigma_i))
+    soft = max(LUPTON_NOISE_FLOOR * sigma_i, 1e-12)
+
+    rc = np.maximum(r, 0.0)
+    gc = np.maximum(g, 0.0)
+    bc = np.maximum(b, 0.0)
+    ic = (rc + gc + bc) / 3.0 + 1e-12
+    f = np.arcsinh(ic / soft) / np.arcsinh(hi / soft)
+
+    # Smooth luminance pedestal damping below ~1.2 sigma to suppress residual sky speckle
+    lum_w = np.clip((snr - 0.3) / 1.5, 0.0, 1.0)
+    f = f * (0.25 + 0.75 * lum_w)
+
+    rgb = np.stack([
+        f * (chroma_w * (rc / ic) + (1.0 - chroma_w)),
+        f * (chroma_w * (gc / ic) + (1.0 - chroma_w)),
+        f * (chroma_w * (bc / ic) + (1.0 - chroma_w)),
+    ], axis=-1)
+    mx = np.max(rgb, axis=-1, keepdims=True)
+    over = mx > 1.0
+    rgb = np.where(over, 1.0 - (1.0 - rgb / np.maximum(mx, 1.0)) * np.exp(-(mx - 1.0)), rgb)
+    rgb = np.clip(rgb, 0.0, 1.0)
+    meta = dict(method='lupton-asinh-v2', white_balance=list(LUPTON_WB),
+                noise_floor_sigma=LUPTON_NOISE_FLOOR, hi_percentile=LUPTON_HI_PCT,
+                sky_damp_sigma=SKY_DAMP_SIGMA, sigma_i=sigma_i, soft_flux=soft, hi_flux=hi)
+    return np.uint8(np.rint(rgb * 255.0)), meta
+
 
 def preview_urls(receipt):
     rows = read_json(receipt,[])
@@ -228,13 +289,15 @@ def field_preview(receipt, field, out, old):
     rank,bands,masks,common,selection=best
     ox,oy=bands[0][2]
     sky=w0.pixel_to_world(ox+(size-1)/2,oy+(size-1)/2)
-    arrays=[]; provenance=[]
+    cleaned=[]; stats=[]; provenance=[]
     for b,(a,rng,origin,fetched),mask in zip(BANDS,bands,masks):
-        v,params=stretch(np.where(common,a,0));arrays.append(v)
-        provenance.append(dict(band=b,url=urls[b],byte_range=rng,fetched_byte_range=fetched,pixel_origin=origin,pixel_sha256=digest(a.astype('>f4').tobytes()),valid_fraction=float(mask.mean()),stretch=params))
-    rgb=np.uint8(np.stack(arrays,axis=-1)*255)
+        raw_sha=digest(a.astype('>f4').tobytes())
+        c,_,params=clean_plane(np.where(common,a,0),destripe=(b in SW_BANDS))
+        cleaned.append(c); stats.append(params)
+        provenance.append(dict(band=b,url=urls[b],byte_range=rng,fetched_byte_range=fetched,pixel_origin=origin,pixel_sha256=raw_sha,valid_fraction=float(mask.mean()),stretch=params))
+    rgb,comp_meta=lupton_rgb(cleaned,stats)
     im=Image.fromarray(np.flipud(rgb),'RGB').resize((840,840),Image.Resampling.LANCZOS)
-    return dict(source=str(receipt),report=str(receipt.with_name('README.md')),field=field,title=f'Webb field {field}',caption=f'JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; independent asinh stretches. {selection.capitalize()} sky cutout with {rank[0]:.0%} common band coverage, not a candidate identification or lens measurement.',type='field',asset=webp(im,out,key),key=key,provenance=provenance,center_icrs=[float(sky.ra.deg),float(sky.dec.deg)],native_pixels=size,selection=selection,common_valid_fraction=rank[0],coverage_locations_checked=checked)
+    return dict(source=receipt.as_posix(),report=receipt.with_name('README.md').as_posix(),field=field,title=f'Webb field {field}',caption=f'JWST/NIRCam BEACON field context. Display RGB: F356W / F277W / F150W; white-balanced Lupton asinh composite with F150W destriping and sky chroma damping. {selection.capitalize()} sky cutout with {rank[0]:.0%} common band coverage, not a candidate identification or lens measurement.',type='field',asset=webp(im,out,key),key=key,provenance=provenance,composite=comp_meta,center_icrs=[float(sky.ra.deg),float(sky.dec.deg)],native_pixels=size,selection=selection,common_valid_fraction=rank[0],coverage_locations_checked=checked)
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--output',type=Path,required=True);args=ap.parse_args()
@@ -255,7 +318,8 @@ def main():
     # For ordinary Markdown, only direct local image links count as report associations.
     seen={i['source'] for i in items}
     for p in paths:
-        if not str(p).startswith(('fields/','docs/','results/')) or p.suffix.lower()!='.md':continue
+        p_str = p.as_posix()
+        if not p_str.startswith(('fields/','docs/','results/')) or p.suffix.lower()!='.md':continue
         try:txt=p.read_text()
         except (OSError,UnicodeError):continue
         for m in re.finditer(r'\[([^\]\n]+)\]\(([^()\s]+\.(?:png|jpe?g|webp|svg))\)',txt,re.I):
@@ -263,32 +327,38 @@ def main():
             candidate=(p.parent/unquote(m[2])).resolve()
             try:im=candidate.relative_to(Path.cwd())
             except ValueError:continue
-            if im not in pathset or str(im) in seen or len(items)>=80:continue
-            field=next(iter(report_fields(str(p))),None)
-            add(im,dict(source=str(im),report=str(p),field=field,title=m[1][:120],caption='Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.',type='analysis'))
-            seen.add(str(im))
+            im_str = im.as_posix()
+            if im not in pathset or im_str in seen or len(items)>=80:continue
+            field=next(iter(report_fields(p_str)),None)
+            add(im,dict(source=im_str,report=p_str,field=field,title=m[1][:120],caption='Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.',type='analysis'))
+            seen.add(im_str)
     for side in paths:
-        if side.name!='visuals.json' or not str(side).startswith(('fields/','results/','docs/')):continue
+        if side.name!='visuals.json' or not side.as_posix().startswith(('fields/','results/','docs/')):continue
         for entry in read_json(side,[]):
             if not isinstance(entry,dict) or not all(isinstance(entry.get(k),str) for k in ('source','report','title','caption','type')):continue
             p=Path(entry['source']);report=Path(entry['report'])
             if p not in pathset or report not in pathset or p.suffix.lower() not in IMAGE or entry['type'] not in ('analysis','observation'):continue
             if len(items)>=80:break
             # Explicit annotation supersedes automatic Markdown association.
-            items=[i for i in items if i['source']!=str(p)]
-            add(p,{k:entry[k] for k in ('source','report','title','caption','type')})
+            src_str = p.as_posix()
+            items=[i for i in items if i['source']!=src_str]
+            meta={k:entry[k] for k in ('source','report','title','caption','type')}
+            meta['source']=src_str; meta['report']=report.as_posix()
+            fld=entry.get('field') if isinstance(entry.get('field'),str) else next(iter(report_fields(meta['report'])),None)
+            if fld:meta['field']=fld
+            add(p,meta)
     status=read_json(Path('docs/status.json'),{})
     priority=[]
     for entry in [*status.get('results',[]),*status.get('agents',[]),*status.get('workstreams',[])]:
         priority.extend(report_fields(' '.join(str(entry.get(k,'')) for k in ('href','title','detail','assignment'))))
     receipts={}
-    for p in sorted(paths,key=lambda p:(len(p.parts),str(p))):
+    for p in sorted(paths,key=lambda p:(len(p.parts),p.as_posix())):
         if (len(p.parts)>=3 and p.parts[0]=='fields' and FIELD.fullmatch(p.parts[1])
                 and p.name=='native-inputs.json' and p.with_name('README.md') in pathset
                 and len(preview_urls(p))==len(BANDS)):
             receipts.setdefault(p.parts[1],p)
-    field_skips={str(p):old_skips[str(p)] for p in receipts.values()
-                 if str(p) in old_skips and old_skips[str(p)].get('key')==preview_key(p)}
+    field_skips={p.as_posix():old_skips[p.as_posix()] for p in receipts.values()
+                 if p.as_posix() in old_skips and old_skips[p.as_posix()].get('key')==preview_key(p)}
     order=list(dict.fromkeys([*priority,*sorted(receipts)]))
     generated=0
     for field in order:
@@ -297,7 +367,7 @@ def main():
         existing=cached_preview(p,out,old)
         if existing:
             items.append(existing);continue
-        if str(p) in field_skips:continue
+        if p.as_posix() in field_skips:continue
         if generated>=MAX_FIELDS:continue
         generated+=1
         try:
@@ -314,7 +384,7 @@ def main():
     (out/'manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')
     keep={i['asset'] for i in items}
     for p in (out/'images').glob('*.webp'):
-        if str(p.relative_to(out)) not in keep:p.unlink()
+        if p.relative_to(out).as_posix() not in keep:p.unlink()
     print(f'Published {len(items)} visual entries; {len(failures)} skipped')
     for failure in failures:print('SKIP:',failure)
     if not items:raise SystemExit('No usable visual assets; retaining previous published feed')
