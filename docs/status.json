@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:41:13.630Z",
+  "observed_at": "2026-12-03T18:41:56.308Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
   "active_agents": 1,
@@ -211,8 +211,8 @@
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Verifying published findings and comparing candidate results from the three active Webb searches.",
-    "changed_at": "2026-12-03T18:38:58.841Z",
+    "assignment": "Checking public spectra and published lens catalogs for the leading 0015−3034 geometry, and verifying what the images actually support.",
+    "changed_at": "2026-12-03T18:41:56.308Z",
     "valid_until": "2026-12-03T19:03:57.780Z"
   }
 }
