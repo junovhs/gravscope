@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:29:13.286Z",
+  "observed_at": "2026-12-03T19:29:48.966Z",
   "valid_until": "2026-12-03T20:14:00Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 22,
     "published_fields": 36,
@@ -76,15 +76,16 @@
       "assignment": "Reviewed 108 morphology stamps, 44 pairs and ten published early-galaxy neighborhoods. No advance; one bounded two-image reserve.",
       "state": "finished",
       "changed_at": "2026-12-03T18:44:06.508Z"
+    },
+    {
+      "id": "second",
+      "title": "BEACON second pass",
+      "assignment": "Rechecking earlier Webb sky with long-wave images that can reveal red features the original ranking missed.",
+      "state": "working",
+      "changed_at": "2026-12-03T19:29:48.966Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:35:25.500Z",
-      "agent": "Fresh BEACON field",
-      "event": "Finished",
-      "detail": "Completed 0502−4338: 108 morphology stamps, 57 pair stamps and 12 six-band neighborhoods reviewed; no candidate advanced."
-    },
     {
       "at": "2026-12-03T17:36:10.329Z",
       "agent": "Next unpiloted BEACON field",
@@ -222,6 +223,12 @@
       "agent": "0015−3034 fresh field search",
       "event": "Finished",
       "detail": "Reviewed 108 morphology stamps, 44 pairs and ten published early-galaxy neighborhoods. No advance; one bounded two-image reserve."
+    },
+    {
+      "at": "2026-12-03T19:29:48.966Z",
+      "agent": "BEACON second pass",
+      "event": "Started",
+      "detail": "Rechecking earlier Webb sky with long-wave images that can reveal red features the original ranking missed."
     }
   ],
   "next_checkpoint_at": "2026-12-03T20:30:00Z",
