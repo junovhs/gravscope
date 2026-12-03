@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T20:25:52.453Z",
+  "observed_at": "2026-12-03T20:26:17.871Z",
   "valid_until": "2026-12-03T21:12:00Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 24,
     "published_fields": 36,
@@ -121,15 +121,16 @@
       "assignment": "Reviewed nine infrared-only neighborhoods and nine optical comparisons. A published candidate gained coverage, but no grade changed and no new lens advanced.",
       "state": "finished",
       "changed_at": "2026-12-03T19:42:22.872Z"
+    },
+    {
+      "id": "nexus1230",
+      "title": "NEXUS and Euclid overlap",
+      "assignment": "Inspecting covered Webb and Euclid data around infrared-selected objects, optical comparisons and separate published controls.",
+      "state": "running",
+      "changed_at": "2026-12-03T20:26:17.871Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:43:01.722Z",
-      "agent": "BEACON 2059−4247 fresh field",
-      "event": "Started",
-      "detail": "Opening a new BEACON field and screening its native Webb images for repeated arcs or compact counterimages."
-    },
     {
       "at": "2026-12-03T17:44:21.923Z",
       "agent": "BEACON 2252−1744 distant galaxies",
@@ -267,6 +268,12 @@
       "agent": "Euclid and Webb overlap",
       "event": "Finished",
       "detail": "Reviewed nine infrared-only neighborhoods and nine optical comparisons. A published candidate gained coverage, but no grade changed and no new lens advanced."
+    },
+    {
+      "at": "2026-12-03T20:26:17.871Z",
+      "agent": "NEXUS and Euclid overlap",
+      "event": "Started",
+      "detail": "Inspecting covered Webb and Euclid data around infrared-selected objects, optical comparisons and separate published controls."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
