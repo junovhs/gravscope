@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:05:27.687Z",
-  "valid_until": "2026-12-03T17:35:27.687Z",
+  "observed_at": "2026-12-03T17:05:48.922Z",
+  "valid_until": "2026-12-03T17:35:48.922Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -70,10 +70,10 @@
     },
     {
       "id": "egs",
-      "title": "EGS early-galaxy pairs",
-      "state": "finished",
-      "assignment": "Verified public spectra for two early-galaxy anchors. Neither neighborhood supplied a defensible strong-lens candidate.",
-      "changed_at": "2026-12-03T17:05:27.687Z"
+      "title": "BEACON source-first survey",
+      "assignment": "Inspect known early-galaxy neighborhoods in previously unpiloted field 0338−0454.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:05:48.922Z"
     }
   ],
   "agent_events": [
@@ -124,6 +124,12 @@
       "agent": "EGS early-galaxy pairs",
       "event": "Finished",
       "detail": "Verified public spectra for two early-galaxy anchors. Neither neighborhood supplied a defensible strong-lens candidate."
+    },
+    {
+      "at": "2026-12-03T17:05:48.922Z",
+      "agent": "BEACON source-first survey",
+      "event": "Started",
+      "detail": "Inspect known early-galaxy neighborhoods in previously unpiloted field 0338−0454."
     }
   ]
 }
