@@ -8,13 +8,13 @@ from scipy.spatial import cKDTree
 from scipy.ndimage import shift
 from astropy.stats import mad_std
 from astropy import units as u
-FILT=['F150W','F277W','F356W','F444W']
+FILT=['F090W','F115W','F150W','F277W','F356W','F444W']
 C=SkyCoord(174.38442993,57.78721237,unit='deg')
-def function(d,out):
+def function(d,out,bands=FILT,center=C):
  cat=fits.getdata(list(d.glob('*master.fits'))[0]); records={}
- for f in FILT:
+ for f in bands:
   pn=list(d.glob(f'*{f}*fits'))[0]; a,h=fits.getdata(pn,header=True);w=WCS(h).celestial
-  xx,yy=w.world_to_pixel_values(cat['ra'],cat['dec']); xc,yc=w.world_to_pixel(C)
+  xx,yy=w.world_to_pixel_values(cat['ra'],cat['dec']); xc,yc=w.world_to_pixel(center)
   fs=np.array(cat['f_JWST_NIRCAM_MULTIPLE_'+f],float);er=np.array(cat['e_JWST_NIRCAM_MULTIPLE_'+f],float); mag=np.array(cat['MAG_AUTO'],float)
   cats=(np.isfinite(xx+yy)&(cat['flag_detect']>0));ii=np.where(cats)[0];tree=cKDTree(np.c_[xx[ii],yy[ii]])
   size=24; Y,X=np.mgrid[-size:size+1,-size:size+1];R=np.hypot(X,Y); stars=[]
@@ -36,7 +36,7 @@ def function(d,out):
    df=np.hypot(x-xc,y-yc)
    stars.append((j,df,rat,st/core))
   if len(stars)<3:raise RuntimeError((f,'too few stars',len(stars)))
-  rr=np.array([r[2] for r in stars]); center=np.median(rr); lim=max(.08,2.4*mad_std(rr)); stars=[r for r in stars if abs(r[2]-center)<lim];stars.sort(key=lambda v:v[1]);stars=stars[:20]
+  rr=np.array([r[2] for r in stars]); median_ratio=np.median(rr); lim=max(.08,2.4*mad_std(rr)); stars=[r for r in stars if abs(r[2]-median_ratio)<lim];stars.sort(key=lambda v:v[1]);stars=stars[:20]
   print(f,'kept',len(stars),[(int(cat['id'][j]),round(d0*.0315,1),round(r,2)) for j,d0,r,_ in stars],flush=True)
   st=np.stack([r[3] for r in stars]);ps=np.median(st,axis=0)
   apod=np.clip((24-R)/5,0,1);ps=np.maximum(ps,0)*apod;ps/=ps.sum()
@@ -48,4 +48,4 @@ def function(d,out):
   records[f]={'stars':[{'id':int(cat['id'][j]),'ra':float(cat['ra'][j]),'dec':float(cat['dec'][j]),'dist_arcsec':d0*.0315,'core_ratio':r} for j,d0,r,_ in stars]}
  (out/'psf-stars.json').write_text(json.dumps(records,indent=2))
 if __name__=='__main__':
- ap=argparse.ArgumentParser();ap.add_argument('fullfield',type=Path);ap.add_argument('output',type=Path);a=ap.parse_args();function(a.fullfield,a.output)
+ ap=argparse.ArgumentParser();ap.add_argument('fullfield',type=Path);ap.add_argument('output',type=Path);ap.add_argument('--bands',default=','.join(FILT));ap.add_argument('--ra',type=float,default=C.ra.deg);ap.add_argument('--dec',type=float,default=C.dec.deg);a=ap.parse_args();function(a.fullfield,a.output,a.bands.split(','),SkyCoord(a.ra,a.dec,unit='deg'))

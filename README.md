@@ -1,13 +1,9 @@
 # Gravscope
+An open, reproducible search for strong lenses in public astronomical data. **Candidates are not discoveries.** The pilot uses JWST/NIRCam pure-parallel [BEACON DR2](https://archive.stsci.edu/hlsp/beacon) mosaics (program 3990).
 
-An open, reproducible search for strong gravitational lenses in public astronomical data. **Candidates are not discoveries.** This work starts with independent JWST/NIRCam pure-parallel pointings from [BEACON DR2](https://archive.stsci.edu/hlsp/beacon), program 3990.
+- [Research ledger](RESEARCH_LEDGER.md): states, screened fields, controls, and next test.
+- [BEACON 1138+5748 object 5872](docs/beacon-1138-5872.md): PSF-convolved lens vs. non-lens modeling, withheld-counterimage test, forced photometry, and caveats.
+- [Catalog crossmatches](docs/catalog-checks.md): coverage-aware prior detection / archival spectroscopy checks.
+- Code is under `src/`, model configuration, scalar fits and telemetry under `results/`, and provenance under `inputs/`. The evidence archive delivered with the checkpoint contains the actual fitted FITS cutouts and PSFs, prediction/residual arrays, and figures. Full-field mosaic URLs and hashes permit reconstruction without storing multi-gigabyte public data twice.
 
-## Research ledger
-
-| Candidate | Coordinates (ICRS) | Status |
-|---|---|---|
-| BEACON 1138+5748, object 5872 | 174.38442993°, +57.78721237° | Under test; five-band curved feature, counterimage unverified |
-
-The initial morphology screen ranked 5,931 potential foreground centers across six fields. The highest-ranked cutouts were inspected, not every source in these fields; no field is considered exhausted. Most high-ranked contaminants were spiral structure, galaxy blends, or diffraction.
-
-The first test is held-out prediction of the putative counterimage, alongside PSF-convolved lens and non-lens alternatives. Any fit will be labeled by data version, tested masks, assumptions, and limitations. No source magnification or mass is claimed before validation.
+Use Python and `requirements.txt`. With science/PSF FITS inputs restored, begin with `python src/model.py --mode holdout`. For exact comparison commands and source provenance see [reproduction guide](docs/reproduce.md).

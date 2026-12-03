@@ -31,28 +31,36 @@ def app():
  ap.add_argument('--mode',choices=['holdout','all','holdoutB'],default='holdout')
  ap.add_argument('--models',default='projection,curved,interaction,sis,sie')
  ap.add_argument('--starts',type=int,default=6);ap.add_argument('--maxiter',type=int,default=145)
+ ap.add_argument('--geometry',type=Path,default=None)
+ ap.add_argument('--mask-core',type=float,default=0.0)
  ap.add_argument('--fg',choices=['one','two'],default='two')
  return ap.parse_args()
 def main(o):
  o.output.mkdir(exist_ok=True,parents=True)
+ cfg={} if o.geometry is None else json.loads(o.geometry.read_text())
+ center=SkyCoord(*cfg['center'],unit='deg') if cfg else L
+ pp0=np.array(cfg.get('points_arcsec',points))
  n=172
  sh=(n,n)
  slices=tuple(slice((241-n)//2,(241-n)//2+n) for _ in sh)
  fs=o.bands.split(',')
  h=fits.getheader(o.inputs/(fs[0]+'.fits'));w=WCS(h).celestial
- yy,xx=np.indices((241,241),dtype=float); sky=w.pixel_to_world(xx[slices],yy[slices]); x,y=[a.arcsec for a in L.spherical_offsets_to(sky)]
+ yy,xx=np.indices((241,241),dtype=float); sky=w.pixel_to_world(xx[slices],yy[slices]); x,y=[a.arcsec for a in center.spherical_offsets_to(sky)]
+ if cfg.get('rotate90'):
+  x,y=y,-x
+  pp0=np.c_[pp0[:,1],-pp0[:,0]]
  k=2
  def bin(im):return im.reshape(n//k,k,n//k,k).mean(axis=(1,3))
  xb,yb=bin(x),bin(y);rad=np.hypot(xb,yb)
- NB=np.hypot(xb+1.845,yb-2.403)>1.06
- apers=[np.hypot(xb-p[0],yb-p[1]) for p in points]
+ NB=np.ones_like(xb,dtype=bool) if cfg else np.hypot(xb+1.845,yb-2.403)>1.06
+ apers=[np.hypot(xb-p[0],yb-p[1]) for p in pp0]
  sector=np.abs(np.arctan2(yb,xb)-.27)<.85
- use=(rad<2.43)&NB
+ use=(rad<2.43)&(rad>=o.mask_core)&NB
  if o.mode=='holdout':train=use&(apers[2]>.32)
  elif o.mode=='holdoutB':train=use&(apers[1]>.37)
  else:train=use
  skyreg=(rad>1.70)&~sector&NB
- fgfit=(rad<1.22)&(apers[2]>.35)&NB
+ fgfit=(rad<cfg.get('foreground_radius',1.22))&(apers[0]>.34)&(apers[1]>.41)&(apers[2]>.35)&NB
  skyLin=np.stack([np.ones_like(xb),xb,yb],axis=-1);fgout={};psfs=[];noise=[];data=[];fore=[];stderr=[]
  def conv(im,p):return bin(fftconvolve(im,p,mode='same'))
  for f in fs:
@@ -81,6 +89,8 @@ def main(o):
    p2=conv(sers(x,y,z[0],z[1],z[7],z[8],z[9],1.),p)
    return np.stack([p1,p2,np.ones_like(p1)],axis=-1)
   zb[5]=(1.,1.);z0[5]=1.
+  if cfg:
+   zb[2]=(.10,1.);zb[7]=(.10,1.);z0[2]=.45;z0[7]=.35;z0[8]=2.3
   if o.fg=='one':
    for b0 in (7,8,9):zb[b0]=(z0[b0],z0[b0])
   opts=[minimize(fgloss,z0*np.array(zs),bounds=zb,method='L-BFGS-B',options={'maxiter':180,'ftol':3e-9}) for zs in (np.ones(10),[1,1,.86,-1,2,1,1.35,1,-1,1.4])]
@@ -93,14 +103,17 @@ def main(o):
  def shapes(kind,p):
   if kind.endswith('_freeC'):
    return shapes(kind[:-6],p[:-5])+[g(x,y,*p[-5:])]
-  if kind in ('sis','sie'):
-   b,e1,e2,g1,g2,mx,my,sx,sy,re,q,pa=p
-   if kind=='sie':
+  if kind in ('sis','sie','sie2'):
+   b,e1,e2,g1,g2,mx,my,sx,sy,re,q,pa=p[:12]
+   if kind.startswith('sie'):
     a,bb=LM.ray_shooting(x,y,[dict(theta_E=b,e1=e1,e2=e2,center_x=mx,center_y=my),dict(gamma1=g1,gamma2=g2,ra_0=0,dec_0=0)])
    else:
     dx=x-mx;dy=y-my;rr=np.hypot(dx,dy).clip(1e-7)
     a=x-b*dx/rr-g1*x-g2*y;bb=y-b*dy/rr-g2*x+g1*y
-   return [sers(a,bb,sx,sy,q,pa,re,1.)]
+   core=[sers(a,bb,sx,sy,q,pa,re,1.)]
+   if kind=='sie2':
+    dx,dy,re2,q2,pa2=p[12:17];core.append(sers(a,bb,sx+dx,sy+dy,q2,pa2,re2,1.))
+   return core
   if kind=='projection':
    a,b=p[:5],p[5:10]
    return [g(x,y,*a),g(x,y,*b)]
@@ -118,13 +131,22 @@ def main(o):
   raise ValueError(kind)
  def setup(kind):
   if kind.endswith('_freeC'):
-   c,d=setup(kind[:-6]);return c+[-.673,-.316,.7,.5,.10],d+[(-.88,-.48),(-.51,-.13),(.25,1.),(-np.pi,np.pi),(.045,.25)]
+   c,d=setup(kind[:-6]);a,b=pp0[2]
+   if not cfg: return c+[-.673,-.316,.7,.5,.10],d+[(-.88,-.48),(-.51,-.13),(.25,1.),(-np.pi,np.pi),(.045,.25)]
+   return c+[a,b,.7,.5,.10],d+[(a-.22,a+.22),(b-.22,b+.22),(.22,1.),(-np.pi,np.pi),(.045,.25)]
+  if kind=='sie2':
+   c,d=setup('sie'); return c+[-.055,-.13,.075,.75,.9],d+[(-.25,.25),(-.25,.25),(.035,.18),(.23,1.),(-np.pi,np.pi)]
   p0=[1.16,.4,.75,2.0,.13,1.72,.94,.48,2.2,.24]
   b0=[(1.15,1.97),(-.35,.40),(.20,1.),(-np.pi,np.pi),(.04,.55),(1.20,2.10),(.53,1.32),(.18,1.),(-np.pi,np.pi),(.05,.60)]
+  if cfg:
+   for j,(a,b) in enumerate(pp0[:2]):
+    p0[5*j:5*j+2]=[a,b];b0[5*j:5*j+2]=[(a-.42,a+.42),(b-.42,b+.42)]
   if kind=='projection':return p0,b0
   if kind=='interaction':
    return p0+[.97,.33,.30,.65,.3], b0+[(.45,1.5),(-.15,.75),(-np.pi,np.pi),(.24,1.1),(.1,.48)]
   if kind=='curved':
+   if cfg:
+    dx,dy=pp0[1]-pp0[0]; cx,cy=pp0[:2].mean(axis=0); return [cx,cy,float(np.arctan2(dy,dx)),.3,.27,.18,.11,.12,float(np.hypot(dx,dy))],[(cx-.45,cx+.45),(cy-.45,cy+.45),(-np.pi,np.pi),(-2,2),(.06,.68),(.06,.68),(.045,.29),(.045,.29),(.4,1.85)]
    return [1.73,.45,1.38,-.5,.24,.15,.13,.12,.79],[(1.28,2.19),(.18,.77),(-np.pi,np.pi),(-2,2),(.06,.55),(.06,.55),(.045,.28),(.045,.28),(.35,1.18)]
   return [1.34,.08,.01,.025,.025,0,0,.39,.22,.12,.79,1.3],[(.48,2.20),(-.25,.25),(-.25,.25),(-.16,.16),(-.16,.16),(-.13,.13),(-.13,.13),(-.8,1.05),(-.65,.96),(.035,.55),(.21,1.),(-np.pi,np.pi)]
  def solve_one(kind,p,ret=False):
@@ -176,6 +198,6 @@ def main(o):
   fits_img[kind]=np.array([pred,sig,res],np.float32)
   print('BEST',kind,round(loss,1),'C',rst['C'],'params',np.round(best.x,3),flush=True)
  pfx=f'{o.mode}_{o.fg}{o.psf}'
- (o.output/(pfx+'.json')).write_text(json.dumps({'bands':fs,'foreground':fgout,'models':combos,'normalization_bin':k},indent=2))
+ (o.output/(pfx+'.json')).write_text(json.dumps({'bands':fs,'foreground':fgout,'models':combos,'normalization_bin':k,'geometry':cfg,'points_model_arcsec':pp0.tolist(),'core_exclusion_arcsec':o.mask_core},indent=2))
  np.savez_compressed(o.output/(pfx+'.npz'),X=xb,Y=yb,data=D,foreground=FG,train=train,norm_MJy_sr=noise,bands=np.array(fs),**fits_img)
 if __name__=='__main__':main(app())
