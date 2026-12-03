@@ -1,0 +1,51 @@
+name: Render JWST galaxy 26948
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/render_26948.py'
+      - '.github/workflows/render-26948.yml'
+permissions:
+  contents: write
+concurrency:
+  group: render-26948
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'numpy>=1.26,<3' 'astropy>=6,<8' 'Pillow>=10,<13'
+      - name: Render seven original NIRCam bands
+        run: python scripts/render_26948.py --output "$RUNNER_TEMP/26948"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JWST-26948-color-composites
+          path: ${{ runner.temp }}/26948/
+      - name: Publish image products on separate branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          publish="$RUNNER_TEMP/26948"
+          git -C "$publish" init -q
+          git -C "$publish" remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          auth="$(git config --local --get http.https://github.com/.extraheader)"
+          git -C "$publish" config http.https://github.com/.extraheader "$auth"
+          if git -C "$publish" ls-remote --exit-code origin refs/heads/image-26948 >/dev/null; then
+            git -C "$publish" fetch --depth=1 origin refs/heads/image-26948
+            git -C "$publish" reset --mixed FETCH_HEAD
+          else
+            result=$?
+            if [ "$result" != 2 ]; then exit "$result"; fi
+          fi
+          git -C "$publish" config user.name "gravscope-visuals[bot]"
+          git -C "$publish" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$publish" add .
+          if git -C "$publish" diff --cached --quiet; then exit 0; fi
+          git -C "$publish" commit -m "Render verified JWST BEACON 26948 color imagery"
+          git -C "$publish" push origin HEAD:refs/heads/image-26948
