@@ -1,7 +1,9 @@
 # Gravscope — research directives (owner-authorized)
 
-## Primary mission
-Discover a previously undocumented, scientifically defensible strong gravitational lens, preferably one that substantially magnifies an extremely distant early-universe galaxy. High-redshift/high-magnification systems are a priority, not a reason to reject other credible discoveries. Prioritize actual astronomical discovery over software development for its own sake; build infrastructure when it measurably improves discovery or verification.
+## Primary mission — natural telescope discovery
+The owner confirms the original intent: **build software that finds and ranks natural telescopes according to their scientific usefulness.** Discover previously undocumented, scientifically defensible gravitational lenses that make otherwise inaccessible observations possible, preferably highly magnified early-universe galaxies or stars. Rank conditional scientific utility separately from lens evidence, novelty and practical follow-up feasibility. Record redshift, finite-source magnification, directional source-plane resolution, accessible science, detectability and uncertainties; never promote a candidate based on exciting hypothetical utility alone.
+
+Read the [natural telescope discovery strategy](docs/natural-telescope-strategy.md) and [Issue #3](https://github.com/junovhs/gravscope/issues/3). Expand toward Euclid plus JWST: verify latest public archive access and existing lens-search selections, run a bounded catalog/cutout pilot targeting documented blind spots (faint arcs, small separations, blended or optically faint sources), and continue JWST survey and control calibration. Prefer efficient deterministic, physics-based detection; learned methods are optional comparators, not requirements. Use archive-side queries and local cutouts, not bulk archive downloads. Prioritize real discovery over infrastructure for its own sake; preserve all negative results and scientific advancement gates.
 
 ## Immediate independent review: BEACON 1138+5748 / 5872
 Retain the existing parked classification and all negative results. Do not treat the following hypotheses as positive evidence.
