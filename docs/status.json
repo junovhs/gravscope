@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:29:28.122Z",
+  "observed_at": "2026-12-03T17:30:06.577Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -15,11 +15,6 @@
       "title": "Southern BEACON candidate pairs",
       "state": "queued",
       "detail": "Inspect cataloged close pairs in 0332−2745 using native bands and declutter ordinary blends."
-    },
-    {
-      "title": "Fresh BEACON field",
-      "state": "queued",
-      "detail": "Expand coverage in an unpiloted pointing with substantial long-band depth, before model development."
     },
     {
       "title": "Euclid × JWST overlap",
@@ -77,10 +72,10 @@
     },
     {
       "id": "jwst",
-      "title": "JWST candidate search",
-      "assignment": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:23:15.294Z"
+      "title": "Fresh BEACON field",
+      "assignment": "Inspecting native multiband images in an unscreened deep BEACON field, starting with 0502−4338.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:30:06.577Z"
     }
   ],
   "agent_events": [
@@ -203,6 +198,12 @@
       "agent": "JWST candidate search",
       "event": "Finished",
       "detail": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology."
+    },
+    {
+      "at": "2026-12-03T17:30:06.577Z",
+      "agent": "Fresh BEACON field",
+      "event": "Started",
+      "detail": "Inspecting native multiband images in an unscreened deep BEACON field, starting with 0502−4338."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
