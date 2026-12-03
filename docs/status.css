@@ -127,3 +127,6 @@ footer .icon { margin-top: .1rem; }
  .timeline .entry time { text-align: left; margin-top: .25rem; }
  .timeline .entry p { margin-top: .35rem; }
 }
+
+/* A queued check is not live activity. */
+.badge.queued { color: var(--sub); border-color: var(--line); background: #182635; }

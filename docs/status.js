@@ -41,6 +41,7 @@ function render(){
  const coordinating=Boolean(!stale&&(cHasExpiry?c.state==='working'&&Date.now()<=Date.parse(c.valid_until):s.coordinator_active===true));
  $('freshness').textContent=stale?'STATUS EXPIRED':(coordinating||s.active_agents>0)?'WORKING':'WORK QUEUED';
  $('freshness').classList.toggle('warning',stale);
+ $('freshness').classList.toggle('queued',!stale&&!coordinating&&s.active_agents===0);
  $('snapshot').textContent='Recorded '+date(s.observed_at)+(stale?' · No current activity verified':'');
  $('next-run').textContent=Number.isFinite(Date.parse(s.next_checkpoint_at))?'Next scheduled run: '+date(s.next_checkpoint_at):'';
  $('agents').textContent=stale?'–':String(s.active_agents);
@@ -48,8 +49,10 @@ function render(){
    (coordinating?'Dot is working separately.':'Only research helpers are counted here.');
  $('coverage').textContent=s.coverage.visual_fields+' / '+s.coverage.published_fields;
  const progress=$('coverage-progress'), total=s.coverage.published_fields;
- progress.hidden=!(Number.isFinite(total)&&total>0&&s.coverage.visual_fields>=0&&s.coverage.visual_fields<=total);
- if(!progress.hidden){progress.max=total;progress.value=s.coverage.visual_fields;}
+ if(progress){
+  progress.hidden=!(Number.isFinite(total)&&total>0&&s.coverage.visual_fields>=0&&s.coverage.visual_fields<=total);
+  if(!progress.hidden){progress.max=total;progress.value=s.coverage.visual_fields;}
+ }
  $('coverage-note').textContent=s.coverage.visual_fields+' of '+s.coverage.archive_fields+' including supplementary archive entries.';
  $('confirmed').textContent=String(s.confirmed_lenses);
  const jobs=s.agents??[];
@@ -69,12 +72,12 @@ function render(){
  const events=[...(s.agent_events??[])].reverse();
  // Keep the full log available; only the first six entries are expanded initially.
  const eventLine=e=>line(e.agent,e.detail,e.at,null,String(e.event).toLowerCase(),e.event);
- const recent=events.slice(0,6), older=events.slice(6);
+ const recent=$('older-events')?events.slice(0,6):events, older=events.slice(recent.length);
  $('events').replaceChildren(...(recent.length?recent.map(eventLine):
    [line('No events recorded','Agent starts and stops will appear here as they are logged.')]));
- $('older-events').replaceChildren(...older.map(eventLine));
- $('older-activity').hidden=older.length===0;
- $('older-label').textContent='Earlier activity ('+older.length+')';
+ $('older-events')?.replaceChildren(...older.map(eventLine));
+ if($('older-activity'))$('older-activity').hidden=older.length===0;
+ if($('older-label'))$('older-label').textContent='Earlier activity ('+older.length+')';
 
  $('results').replaceChildren(...s.results.map(w=>line(w.title,w.detail,w.at,w.href,'checkpoint')));
 }
