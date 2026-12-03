@@ -1,0 +1,162 @@
+{
+  "LensCat": {
+    "source": "https://lenscat.readthedocs.io/",
+    "sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+    "rows": 32838,
+    "radius_arcsec": 10,
+    "matches": [
+      {
+        "host": "14925",
+        "ra": 356.587974084,
+        "dec": 12.977234219,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1869.6644105858104,
+        "within10": 0
+      },
+      {
+        "host": "4",
+        "ra": 356.610375879,
+        "dec": 12.902709459,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1619.0933337078745,
+        "within10": 0
+      },
+      {
+        "host": "8294",
+        "ra": 356.607280549,
+        "dec": 12.931082135,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1716.980179373056,
+        "within10": 0
+      },
+      {
+        "host": "9506",
+        "ra": 356.609977342,
+        "dec": 12.937851911,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1742.7187884437074,
+        "within10": 0
+      },
+      {
+        "host": "6426",
+        "ra": 356.620113639,
+        "dec": 12.930321163,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1723.4986397682278,
+        "within10": 0
+      },
+      {
+        "host": "14334",
+        "ra": 356.599939683,
+        "dec": 12.978889698,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1881.868493698239,
+        "within10": 0
+      },
+      {
+        "host": "10397",
+        "ra": 356.579885731,
+        "dec": 12.940485681,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1734.730370648191,
+        "within10": 0
+      },
+      {
+        "host": "6621",
+        "ra": 356.619101121,
+        "dec": 12.931103897,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1725.483170227041,
+        "within10": 0
+      },
+      {
+        "host": "14717",
+        "ra": 356.578134675,
+        "dec": 12.976593426,
+        "nearest": "DESI-356.5137+12.4630",
+        "nearest_sep_arcsec": 1862.868984196024,
+        "within10": 0
+      }
+    ]
+  },
+  "Euclid ECLIPSE DR1": {
+    "source": "https://zenodo.org/records/19654904",
+    "sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+    "rows": 26662,
+    "radius_arcsec": 10,
+    "matches": [
+      {
+        "host": "14925",
+        "ra": 356.587974084,
+        "dec": 12.977234219,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 48010.97021146381,
+        "within10": 0
+      },
+      {
+        "host": "4",
+        "ra": 356.610375879,
+        "dec": 12.902709459,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 47771.30401777165,
+        "within10": 0
+      },
+      {
+        "host": "8294",
+        "ra": 356.607280549,
+        "dec": 12.931082135,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 47848.485309715805,
+        "within10": 0
+      },
+      {
+        "host": "9506",
+        "ra": 356.609977342,
+        "dec": 12.937851911,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 47858.05718268716,
+        "within10": 0
+      },
+      {
+        "host": "6426",
+        "ra": 356.620113639,
+        "dec": 12.930321163,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 47813.535705182854,
+        "within10": 0
+      },
+      {
+        "host": "14334",
+        "ra": 356.599939683,
+        "dec": 12.978889698,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 47984.212934252,
+        "within10": 0
+      },
+      {
+        "host": "10397",
+        "ra": 356.579885731,
+        "dec": 12.940485681,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 47942.11384719473,
+        "within10": 0
+      },
+      {
+        "host": "6621",
+        "ra": 356.619101121,
+        "dec": 12.931103897,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 47818.05743098435,
+        "within10": 0
+      },
+      {
+        "host": "14717",
+        "ra": 356.578134675,
+        "dec": 12.976593426,
+        "nearest": "EUCL-DR1-L001491",
+        "nearest_sep_arcsec": 48034.75098006837,
+        "within10": 0
+      }
+    ]
+  }
+}

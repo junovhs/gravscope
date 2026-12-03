@@ -1,0 +1,512 @@
+[
+  {
+    "field": "1420+5253",
+    "listing": "https://beacon-jwst.s3.us-west-1.amazonaws.com/?prefix=beacon_1420p5253%2F",
+    "science": {
+      "F070W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F070W_drz_sci.fits",
+        163920960
+      ],
+      "F090W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+        163920960
+      ],
+      "F115W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+        163920960
+      ],
+      "F140M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F140M_drz_sci.fits",
+        163920960
+      ],
+      "F150W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+        163920960
+      ],
+      "F182M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F182M_drz_sci.fits",
+        163920960
+      ],
+      "F200W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+        163920960
+      ],
+      "F277W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        163920960
+      ],
+      "F335M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F335M_drz_sci.fits",
+        163920960
+      ],
+      "F356W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+        163920960
+      ],
+      "F360M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F360M_drz_sci.fits",
+        163920960
+      ],
+      "F410M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F410M_drz_sci.fits",
+        163920960
+      ],
+      "F430M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F430M_drz_sci.fits",
+        163920960
+      ],
+      "F444W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        163920960
+      ],
+      "F460M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F460M_drz_sci.fits",
+        163920960
+      ],
+      "F480M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F480M_drz_sci.fits",
+        163920960
+      ]
+    },
+    "rms": {
+      "F070W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F070W_drz_rms.fits",
+        163920960
+      ],
+      "F090W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F090W_drz_rms.fits",
+        163920960
+      ],
+      "F115W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F115W_drz_rms.fits",
+        163920960
+      ],
+      "F140M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F140M_drz_rms.fits",
+        163920960
+      ],
+      "F150W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+        163920960
+      ],
+      "F182M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F182M_drz_rms.fits",
+        163920960
+      ],
+      "F200W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F200W_drz_rms.fits",
+        163920960
+      ],
+      "F277W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        163920960
+      ],
+      "F335M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F335M_drz_rms.fits",
+        163920960
+      ],
+      "F356W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+        163920960
+      ],
+      "F360M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F360M_drz_rms.fits",
+        163920960
+      ],
+      "F410M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F410M_drz_rms.fits",
+        163920960
+      ],
+      "F430M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F430M_drz_rms.fits",
+        163920960
+      ],
+      "F444W": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        163920960
+      ],
+      "F460M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F460M_drz_rms.fits",
+        163920960
+      ],
+      "F480M": [
+        "beacon_1420p5253/beacon_1420p5253_DRZ_IMAGES/beacon_1420p5253_JWST_NIRCAM_MULTIPLE_F480M_drz_rms.fits",
+        163920960
+      ]
+    },
+    "legacy_inputs_present": true,
+    "note": "Listings only; actual pixel footprint and registration checks pending."
+  },
+  {
+    "field": "0332-2749",
+    "listing": "https://beacon-jwst.s3.us-west-1.amazonaws.com/?prefix=beacon_0332-2749%2F",
+    "science": {
+      "F090W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+        170524800
+      ],
+      "F115W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+        170524800
+      ],
+      "F150W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+        170524800
+      ],
+      "F200W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+        170524800
+      ],
+      "F277W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        170524800
+      ],
+      "F356W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+        170524800
+      ],
+      "F410M": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F410M_drz_sci.fits",
+        170524800
+      ],
+      "F444W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        170524800
+      ]
+    },
+    "rms": {
+      "F090W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F090W_drz_rms.fits",
+        170521920
+      ],
+      "F115W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F115W_drz_rms.fits",
+        170524800
+      ],
+      "F150W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+        170524800
+      ],
+      "F200W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F200W_drz_rms.fits",
+        170524800
+      ],
+      "F277W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        170524800
+      ],
+      "F356W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+        170524800
+      ],
+      "F410M": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F410M_drz_rms.fits",
+        170524800
+      ],
+      "F444W": [
+        "beacon_0332-2749/beacon_0332-2749_DRZ_IMAGES/beacon_0332-2749_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        170524800
+      ]
+    },
+    "legacy_inputs_present": true,
+    "note": "Listings only; actual pixel footprint and registration checks pending."
+  },
+  {
+    "field": "0014-3025",
+    "listing": "https://beacon-jwst.s3.us-west-1.amazonaws.com/?prefix=beacon_0014-3025%2F",
+    "science": {
+      "F090W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+        170974080
+      ],
+      "F115W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+        170974080
+      ],
+      "F200W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+        170974080
+      ],
+      "F277W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        170974080
+      ],
+      "F356W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+        170974080
+      ],
+      "F444W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        170974080
+      ]
+    },
+    "rms": {
+      "F090W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F090W_drz_rms.fits",
+        170971200
+      ],
+      "F115W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F115W_drz_rms.fits",
+        170974080
+      ],
+      "F200W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F200W_drz_rms.fits",
+        170974080
+      ],
+      "F277W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        170974080
+      ],
+      "F356W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+        170974080
+      ],
+      "F444W": [
+        "beacon_0014-3025/beacon_0014-3025_DRZ_IMAGES/beacon_0014-3025_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        170974080
+      ]
+    },
+    "legacy_inputs_present": false,
+    "note": "Listings only; actual pixel footprint and registration checks pending."
+  },
+  {
+    "field": "0332-2745",
+    "listing": "https://beacon-jwst.s3.us-west-1.amazonaws.com/?prefix=beacon_0332-2745%2F",
+    "science": {
+      "F090W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+        313796160
+      ],
+      "F115W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+        313796160
+      ],
+      "F150W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+        313796160
+      ],
+      "F200W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+        313796160
+      ],
+      "F277W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        313796160
+      ],
+      "F356W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+        313796160
+      ],
+      "F444W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        313796160
+      ]
+    },
+    "rms": {
+      "F090W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F090W_drz_rms.fits",
+        313796160
+      ],
+      "F115W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F115W_drz_rms.fits",
+        313796160
+      ],
+      "F150W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+        313796160
+      ],
+      "F200W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F200W_drz_rms.fits",
+        313796160
+      ],
+      "F277W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        313796160
+      ],
+      "F356W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+        313796160
+      ],
+      "F444W": [
+        "beacon_0332-2745/beacon_0332-2745_DRZ_IMAGES/beacon_0332-2745_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        313796160
+      ]
+    },
+    "legacy_inputs_present": true,
+    "note": "Listings only; actual pixel footprint and registration checks pending."
+  },
+  {
+    "field": "1526+3559",
+    "listing": "https://beacon-jwst.s3.us-west-1.amazonaws.com/?prefix=beacon_1526p3559%2F",
+    "science": {
+      "F090W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+        164856960
+      ],
+      "F115W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+        164856960
+      ],
+      "F150W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+        164856960
+      ],
+      "F277W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        164856960
+      ],
+      "F356W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+        164856960
+      ],
+      "F444W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        164856960
+      ]
+    },
+    "rms": {
+      "F090W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F090W_drz_rms.fits",
+        164856960
+      ],
+      "F115W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F115W_drz_rms.fits",
+        164856960
+      ],
+      "F150W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+        164856960
+      ],
+      "F277W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        164856960
+      ],
+      "F356W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+        164856960
+      ],
+      "F444W": [
+        "beacon_1526p3559/beacon_1526p3559_DRZ_IMAGES/beacon_1526p3559_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        164856960
+      ]
+    },
+    "legacy_inputs_present": true,
+    "note": "Listings only; actual pixel footprint and registration checks pending."
+  },
+  {
+    "field": "1526+3560",
+    "listing": "https://beacon-jwst.s3.us-west-1.amazonaws.com/?prefix=beacon_1526p3560%2F",
+    "science": {
+      "F090W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+        164954880
+      ],
+      "F115W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+        164954880
+      ],
+      "F150W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+        164954880
+      ],
+      "F277W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        164954880
+      ],
+      "F356W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+        164954880
+      ],
+      "F444W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        164954880
+      ]
+    },
+    "rms": {
+      "F090W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F090W_drz_rms.fits",
+        164954880
+      ],
+      "F115W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F115W_drz_rms.fits",
+        164954880
+      ],
+      "F150W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+        164954880
+      ],
+      "F277W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        164954880
+      ],
+      "F356W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+        164954880
+      ],
+      "F444W": [
+        "beacon_1526p3560/beacon_1526p3560_DRZ_IMAGES/beacon_1526p3560_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        164954880
+      ]
+    },
+    "legacy_inputs_present": true,
+    "note": "Listings only; actual pixel footprint and registration checks pending."
+  },
+  {
+    "field": "2325-1216",
+    "listing": "https://beacon-jwst.s3.us-west-1.amazonaws.com/?prefix=beacon_2325-1216%2F",
+    "science": {
+      "F115W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+        254952000
+      ],
+      "F150W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+        254952000
+      ],
+      "F200W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F200W_drz_sci.fits",
+        254952000
+      ],
+      "F277W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        254952000
+      ],
+      "F356W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+        254952000
+      ],
+      "F444W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        254952000
+      ]
+    },
+    "rms": {
+      "F115W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F115W_drz_rms.fits",
+        254949120
+      ],
+      "F150W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+        254952000
+      ],
+      "F200W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F200W_drz_rms.fits",
+        254952000
+      ],
+      "F277W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        254952000
+      ],
+      "F356W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+        254952000
+      ],
+      "F444W": [
+        "beacon_2325-1216/beacon_2325-1216_DRZ_IMAGES/beacon_2325-1216_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        254952000
+      ]
+    },
+    "legacy_inputs_present": true,
+    "note": "Listings only; actual pixel footprint and registration checks pending."
+  }
+]

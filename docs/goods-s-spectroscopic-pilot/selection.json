@@ -1,0 +1,788 @@
+{
+  "source": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits",
+  "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+  "full_rows": 5190,
+  "goods_s_rows": 3387,
+  "source_rows": 710,
+  "foreground_rows": 586,
+  "pairs_within_4": 108,
+  "pairs_pre_dedup_0p2_to_2": 29,
+  "duplicates": [
+    {
+      "discarded": {
+        "src": {
+          "id": "goods-s-ultradeep_211579",
+          "ra": 53.1238328,
+          "dec": -27.7696878,
+          "z": 3.7300739434384997,
+          "flag": "A",
+          "pid": 3215,
+          "nircam_dr5_id": 211579
+        },
+        "deflector": {
+          "id": "goods-s-deephst_10012194",
+          "ra": 53.124124334932894,
+          "dec": -27.7695900695732,
+          "z": 1.951025,
+          "flag": "B",
+          "pid": 1210,
+          "nircam_dr5_id": 135102
+        },
+        "sep": 0.9930631460787226
+      },
+      "kept": {
+        "src": {
+          "id": "goods-s-mediumhst_13596",
+          "ra": 53.1238364,
+          "dec": -27.7696901,
+          "z": 3.7303924573678353,
+          "flag": "A",
+          "pid": 1180,
+          "nircam_dr5_id": 211579
+        },
+        "deflector": {
+          "id": "goods-s-deephst_10012194",
+          "ra": 53.124124334932894,
+          "dec": -27.7695900695732,
+          "z": 1.951025,
+          "flag": "B",
+          "pid": 1210,
+          "nircam_dr5_id": 135102
+        },
+        "sep": 0.9853438019800975,
+        "min_sep_to_previous_target_centers_arcsec": 120.57313874464808
+      }
+    },
+    {
+      "discarded": {
+        "src": {
+          "id": "goods-s-mediumhst_13620",
+          "ra": 53.12259,
+          "dec": -27.760569,
+          "z": 5.91674884259501,
+          "flag": "A",
+          "pid": 1180,
+          "nircam_dr5_id": 214119
+        },
+        "deflector": {
+          "id": "goods-s-deephst_10012616",
+          "ra": 53.123188319639844,
+          "dec": -27.760433807606457,
+          "z": 1.0974068026469306,
+          "flag": "A",
+          "pid": 1210,
+          "nircam_dr5_id": 142753
+        },
+        "sep": 1.9671915348843776
+      },
+      "kept": {
+        "src": {
+          "id": "goods-s-deephst_10013620",
+          "ra": 53.12259,
+          "dec": -27.760569,
+          "z": 5.917031319789648,
+          "flag": "A",
+          "pid": 1210,
+          "nircam_dr5_id": 214119
+        },
+        "deflector": {
+          "id": "goods-s-deephst_10012616",
+          "ra": 53.123188319639844,
+          "dec": -27.760433807606457,
+          "z": 1.0974068026469306,
+          "flag": "A",
+          "pid": 1210,
+          "nircam_dr5_id": 142753
+        },
+        "sep": 1.9671915348843776,
+        "min_sep_to_previous_target_centers_arcsec": 121.82046244895706
+      }
+    }
+  ],
+  "prior_tested_centers_deg": [
+    [
+      53.037659,
+      -27.711735
+    ],
+    [
+      53.037807,
+      -27.711599
+    ],
+    [
+      53.053482,
+      -27.765987
+    ],
+    [
+      53.053013,
+      -27.765186
+    ],
+    [
+      53.053425,
+      -27.765003
+    ],
+    [
+      53.050213,
+      -27.764677
+    ],
+    [
+      53.012547,
+      -27.731163
+    ],
+    [
+      53.071823,
+      -27.782648
+    ],
+    [
+      53.022465,
+      -27.739815
+    ],
+    [
+      53.086193,
+      -27.773207
+    ],
+    [
+      53.046597,
+      -27.738073
+    ],
+    [
+      53.043163,
+      -27.734766
+    ],
+    [
+      53.035835,
+      -27.718058
+    ],
+    [
+      53.084354,
+      -27.761089
+    ],
+    [
+      53.005013,
+      -27.824554
+    ],
+    [
+      53.001728,
+      -27.812489
+    ],
+    [
+      53.085506,
+      -27.808601
+    ],
+    [
+      53.075996,
+      -27.806505
+    ],
+    [
+      53.08633,
+      -27.823927
+    ],
+    [
+      53.087475,
+      -27.814884
+    ],
+    [
+      53.058949,
+      -27.808054
+    ],
+    [
+      53.001209,
+      -27.802843
+    ]
+  ],
+  "selected": [
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_10057321",
+        "ra": 53.2148385,
+        "dec": -27.7945802,
+        "z": 5.403479468958839,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 454572
+      },
+      "deflector": {
+        "id": "goods-s-mediumhst_37266",
+        "ra": 53.2149589,
+        "dec": -27.7945072,
+        "z": 1.238455537233762,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 310196
+      },
+      "sep": 0.4648483186466395,
+      "min_sep_to_previous_target_centers_arcsec": 412.10429996947386
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumhst_15362",
+        "ra": 53.1163386,
+        "dec": -27.7619405,
+        "z": 6.792771623362499,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 141654
+      },
+      "deflector": {
+        "id": "goods-s-deephst_10040620",
+        "ra": 53.11654759353335,
+        "dec": -27.76206251011966,
+        "z": 1.7683641061098796,
+        "flag": "A",
+        "pid": 1210,
+        "nircam_dr5_id": 141573
+      },
+      "sep": 0.7976084688225477,
+      "min_sep_to_previous_target_centers_arcsec": 101.93683626745114
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_48489",
+        "ra": 53.1949654,
+        "dec": -27.7871399,
+        "z": 3.644669965901471,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 205757
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_205756",
+        "ra": 53.1952418,
+        "dec": -27.7872326,
+        "z": 1.5493698684159567,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 205756
+      },
+      "sep": 0.941430948218632,
+      "min_sep_to_previous_target_centers_arcsec": 350.0600650911419
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumhst_13596",
+        "ra": 53.1238364,
+        "dec": -27.7696901,
+        "z": 3.7303924573678353,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 211579
+      },
+      "deflector": {
+        "id": "goods-s-deephst_10012194",
+        "ra": 53.124124334932894,
+        "dec": -27.7695900695732,
+        "z": 1.951025,
+        "flag": "B",
+        "pid": 1210,
+        "nircam_dr5_id": 135102
+      },
+      "sep": 0.9853438019800975,
+      "min_sep_to_previous_target_centers_arcsec": 120.57313874464808
+    },
+    {
+      "src": {
+        "id": "goods-s-deephst_10013704",
+        "ra": 53.12653501824446,
+        "dec": -27.818092314239077,
+        "z": 5.917657275848125,
+        "flag": "A",
+        "pid": 1210,
+        "nircam_dr5_id": 197348
+      },
+      "deflector": {
+        "id": "goods-s-deephst_3520",
+        "ra": 53.12677489698658,
+        "dec": -27.818277175251694,
+        "z": 2.454944,
+        "flag": "B",
+        "pid": 1210,
+        "nircam_dr5_id": 99224
+      },
+      "sep": 1.013027715341199,
+      "min_sep_to_previous_target_centers_arcsec": 124.90258458630868
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_194326",
+        "ra": 53.1672126,
+        "dec": -27.8270085,
+        "z": 5.959629919653047,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 194326
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_31929",
+        "ra": 53.1669655,
+        "dec": -27.8272209,
+        "z": 2.369237506422234,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 433044
+      },
+      "sep": 1.0970677874442603,
+      "min_sep_to_previous_target_centers_arcsec": 256.9550836491613
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_10013316",
+        "ra": 53.1244399,
+        "dec": -27.8004242,
+        "z": 3.705599130894618,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 202187
+      },
+      "deflector": {
+        "id": "goods-s-ultradeep_202185",
+        "ra": 53.1246641,
+        "dec": -27.8007059,
+        "z": 1.807142,
+        "flag": "B",
+        "pid": 3215,
+        "nircam_dr5_id": 202185
+      },
+      "sep": 1.2402327338375878,
+      "min_sep_to_previous_target_centers_arcsec": 127.42617012947385
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_20062600",
+        "ra": 53.1202108,
+        "dec": -27.8563344,
+        "z": 7.647273467709875,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 62600
+      },
+      "deflector": {
+        "id": "goods-s-deepjwst_183078",
+        "ra": 53.1203702,
+        "dec": -27.8560074,
+        "z": 1.727579352670554,
+        "flag": "A",
+        "pid": 1287,
+        "nircam_dr5_id": 183078
+      },
+      "sep": 1.2818732853884691,
+      "min_sep_to_previous_target_centers_arcsec": 158.36628559847222
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_161831",
+        "ra": 53.1058994,
+        "dec": -27.8948636,
+        "z": 5.31693980010629,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 161831
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_161668",
+        "ra": 53.1055712,
+        "dec": -27.8950979,
+        "z": 1.8972625927357796,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 161668
+      },
+      "sep": 1.3423433445652233,
+      "min_sep_to_previous_target_centers_arcsec": 262.8575527901387
+    },
+    {
+      "src": {
+        "id": "goods-s-ultradeep_131642",
+        "ra": 53.1633939,
+        "dec": -27.7727846,
+        "z": 4.81770015579174,
+        "flag": "A",
+        "pid": 3215,
+        "nircam_dr5_id": 131642
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_131798",
+        "ra": 53.16302009014548,
+        "dec": -27.772579553736875,
+        "z": 2.4491697005105983,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 131798
+      },
+      "sep": 1.4009427765540772,
+      "min_sep_to_previous_target_centers_arcsec": 244.7266358682385
+    },
+    {
+      "src": {
+        "id": "goods-s-ultradeep_280664",
+        "ra": 53.1665759,
+        "dec": -27.8243345,
+        "z": 3.5637698512514944,
+        "flag": "A",
+        "pid": 3215,
+        "nircam_dr5_id": 280664
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_195128",
+        "ra": 53.1669744,
+        "dec": -27.8241365,
+        "z": 1.7162377148903456,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 195128
+      },
+      "sep": 1.4552583127853371,
+      "min_sep_to_previous_target_centers_arcsec": 254.13823701098747
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_33619",
+        "ra": 53.101047,
+        "dec": -27.8758145,
+        "z": 7.4714295161938455,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 33619
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_170581",
+        "ra": 53.1015084,
+        "dec": -27.8757144,
+        "z": 1.898213948314363,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 170581
+      },
+      "sep": 1.5118731435083617,
+      "min_sep_to_previous_target_centers_arcsec": 192.57931273231287
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_10011541",
+        "ra": 53.149377,
+        "dec": -27.7881835,
+        "z": 7.433363766633337,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 415562
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_47870",
+        "ra": 53.1493073,
+        "dec": -27.788599,
+        "z": 1.9067901529837135,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 205311
+      },
+      "sep": 1.5121818633191388,
+      "min_sep_to_previous_target_centers_arcsec": 208.34172809432906
+    },
+    {
+      "src": {
+        "id": "goods-s-deephst_4009",
+        "ra": 53.157052671265525,
+        "dec": -27.816289655123285,
+        "z": 4.853314,
+        "flag": "B",
+        "pid": 1210,
+        "nircam_dr5_id": 197791
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_197649",
+        "ra": 53.157366372084546,
+        "dec": -27.816615222153054,
+        "z": 2.067930516166385,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 197649
+      },
+      "sep": 1.5399139026198354,
+      "min_sep_to_previous_target_centers_arcsec": 221.5954990829633
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_212628",
+        "ra": 53.1531415,
+        "dec": -27.7662852,
+        "z": 4.927266,
+        "flag": "B",
+        "pid": 1286,
+        "nircam_dr5_id": 212628
+      },
+      "deflector": {
+        "id": "goods-s-deephst_22078",
+        "ra": 53.153561623188914,
+        "dec": -27.766505865488984,
+        "z": 1.6097796669228237,
+        "flag": "A",
+        "pid": 1210,
+        "nircam_dr5_id": 138181
+      },
+      "sep": 1.5563067398471009,
+      "min_sep_to_previous_target_centers_arcsec": 214.70714767969088
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_50575",
+        "ra": 53.14851,
+        "dec": -27.7819748,
+        "z": 3.6067605425477143,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 125133
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_10007444",
+        "ra": 53.149017,
+        "dec": -27.781951,
+        "z": 1.904508513919873,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 124908
+      },
+      "sep": 1.6170765463761028,
+      "min_sep_to_previous_target_centers_arcsec": 200.9828833873166
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumhst_13329",
+        "ra": 53.1390379,
+        "dec": -27.7844332,
+        "z": 3.935574715465796,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 206858
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_206812",
+        "ra": 53.1385667,
+        "dec": -27.7846467,
+        "z": 1.0991848053827789,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 206812
+      },
+      "sep": 1.686115052358091,
+      "min_sep_to_previous_target_centers_arcsec": 171.82429429353493
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumhst_13851",
+        "ra": 53.1302265,
+        "dec": -27.7799692,
+        "z": 5.778409635248558,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 208092
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_51256",
+        "ra": 53.1297455,
+        "dec": -27.7801723,
+        "z": 2.0263274643748153,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 126348
+      },
+      "sep": 1.6975523546545237,
+      "min_sep_to_previous_target_centers_arcsec": 140.97034200793712
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumhst_13605",
+        "ra": 53.1320458,
+        "dec": -27.7659987,
+        "z": 3.600740202771404,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 138627
+      },
+      "deflector": {
+        "id": "goods-s-mediumhst_12355",
+        "ra": 53.1321598,
+        "dec": -27.7664666,
+        "z": 2.226915994437784,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 212594
+      },
+      "sep": 1.7231402266057971,
+      "min_sep_to_previous_target_centers_arcsec": 148.34598966585847
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_10013560",
+        "ra": 53.1389809,
+        "dec": -27.7843043,
+        "z": 3.9381440146265967,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 206860
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_206812",
+        "ra": 53.1385667,
+        "dec": -27.7846467,
+        "z": 1.0991848053827789,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 206812
+      },
+      "sep": 1.8054646456431003,
+      "min_sep_to_previous_target_centers_arcsec": 171.82429429353493
+    },
+    {
+      "src": {
+        "id": "goods-s-deepjwst_9597",
+        "ra": 53.0628965,
+        "dec": -27.8956809,
+        "z": 4.80785154704176,
+        "flag": "A",
+        "pid": 1287,
+        "nircam_dr5_id": 294315
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_10021620",
+        "ra": 53.0634393,
+        "dec": -27.8958472,
+        "z": 2.319198198961839,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 398100
+      },
+      "sep": 1.8278411242725796,
+      "min_sep_to_previous_target_centers_arcsec": 268.8656117740347
+    },
+    {
+      "src": {
+        "id": "goods-s-ultradeep_137573",
+        "ra": 53.1564673,
+        "dec": -27.7672597,
+        "z": 6.867430902378535,
+        "flag": "A",
+        "pid": 3215,
+        "nircam_dr5_id": 137573
+      },
+      "deflector": {
+        "id": "goods-s-deephst_21598",
+        "ra": 53.15607588378456,
+        "dec": -27.76765677257972,
+        "z": 1.7156096210206777,
+        "flag": "A",
+        "pid": 1210,
+        "nircam_dr5_id": 137160
+      },
+      "sep": 1.896827947871653,
+      "min_sep_to_previous_target_centers_arcsec": 223.49691134718034
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_209111",
+        "ra": 53.1810137,
+        "dec": -27.7757212,
+        "z": 6.273691006494353,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 209111
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_209108",
+        "ra": 53.181064673563284,
+        "dec": -27.776248441821593,
+        "z": 0.6668633687870545,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 209108
+      },
+      "sep": 1.9050020606767568,
+      "min_sep_to_previous_target_centers_arcsec": 302.1622225674881
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_10008268",
+        "ra": 53.1809099,
+        "dec": -27.7767626,
+        "z": 4.917250516735743,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 334136
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_209108",
+        "ra": 53.181064673563284,
+        "dec": -27.776248441821593,
+        "z": 0.6668633687870545,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 209108
+      },
+      "sep": 1.915494387741816,
+      "min_sep_to_previous_target_centers_arcsec": 301.965976922091
+    },
+    {
+      "src": {
+        "id": "goods-s-deepjwst_20062446",
+        "ra": 53.1200125,
+        "dec": -27.856452,
+        "z": 7.649021747654061,
+        "flag": "A",
+        "pid": 1287,
+        "nircam_dr5_id": 62446
+      },
+      "deflector": {
+        "id": "goods-s-deepjwst_183078",
+        "ra": 53.1203702,
+        "dec": -27.8560074,
+        "z": 1.727579352670554,
+        "flag": "A",
+        "pid": 1287,
+        "nircam_dr5_id": 183078
+      },
+      "sep": 1.9641742870734167,
+      "min_sep_to_previous_target_centers_arcsec": 158.36628559847222
+    },
+    {
+      "src": {
+        "id": "goods-s-deephst_10013620",
+        "ra": 53.12259,
+        "dec": -27.760569,
+        "z": 5.917031319789648,
+        "flag": "A",
+        "pid": 1210,
+        "nircam_dr5_id": 214119
+      },
+      "deflector": {
+        "id": "goods-s-deephst_10012616",
+        "ra": 53.123188319639844,
+        "dec": -27.760433807606457,
+        "z": 1.0974068026469306,
+        "flag": "A",
+        "pid": 1210,
+        "nircam_dr5_id": 142753
+      },
+      "sep": 1.9671915348843776,
+      "min_sep_to_previous_target_centers_arcsec": 121.82046244895706
+    },
+    {
+      "src": {
+        "id": "goods-s-mediumjwst_164055",
+        "ra": 53.0816815,
+        "dec": -27.8885747,
+        "z": 7.39411795673692,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 164055
+      },
+      "deflector": {
+        "id": "goods-s-mediumjwst_163927",
+        "ra": 53.0822957,
+        "dec": -27.888684,
+        "z": 1.2646299428896954,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 163927
+      },
+      "sep": 1.9935350624422878,
+      "min_sep_to_previous_target_centers_arcsec": 233.2015404593004
+    }
+  ]
+}

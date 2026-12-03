@@ -1,0 +1,455 @@
+{
+  "cone_url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Filtered%22%2C+%22params%22%3A+%7B%22columns%22%3A+%22obs_id%2Cobsid%2Cs_ra%2Cs_dec%2Cfilters%2Cobs_collection%22%2C+%22filters%22%3A+%5B%7B%22paramName%22%3A+%22obs_collection%22%2C+%22values%22%3A+%5B%22HLSP%22%5D%7D%2C+%7B%22paramName%22%3A+%22obs_id%22%2C+%22values%22%3A+%5B%22hlsp_beacon_beacon-1420%2B5252%22%2C+%22hlsp_beacon_beacon-1420%2B5253%22%5D%7D%5D%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+100%2C+%22page%22%3A+1%7D",
+  "reply": {
+    "status": "COMPLETE",
+    "msg": "",
+    "data": [
+      {
+        "obsid": 453698373,
+        "obs_collection": "HLSP",
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M",
+        "obs_id": "hlsp_beacon_beacon-1420+5252",
+        "s_ra": 215.02089320398272,
+        "s_dec": 52.87713874325347
+      },
+      {
+        "obsid": 453698374,
+        "obs_collection": "HLSP",
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M",
+        "obs_id": "hlsp_beacon_beacon-1420+5253",
+        "s_ra": 214.8947644730872,
+        "s_dec": 52.868090264021184
+      }
+    ],
+    "fields": [
+      {
+        "name": "obsid",
+        "type": "string"
+      },
+      {
+        "name": "obs_collection",
+        "type": "string"
+      },
+      {
+        "name": "filters",
+        "type": "string"
+      },
+      {
+        "name": "obs_id",
+        "type": "string"
+      },
+      {
+        "name": "s_ra",
+        "type": "float"
+      },
+      {
+        "name": "s_dec",
+        "type": "float"
+      }
+    ],
+    "paging": {
+      "page": 1,
+      "pageSize": 100,
+      "pagesFiltered": 1,
+      "rows": 2,
+      "rowsFiltered": 2,
+      "rowsTotal": 2
+    }
+  },
+  "453698373": {
+    "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Products%22%2C+%22params%22%3A+%7B%22obsid%22%3A+%22453698373%22%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+200%2C+%22page%22%3A+1%7D",
+    "status": "COMPLETE",
+    "products": [
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_det_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_det_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f090w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f090w_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f115w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f115w_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f140m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f140m_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f150w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f150w_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f182m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f182m_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f200w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f200w_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f277w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f277w_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f356w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f356w_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f410m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f410m_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f430m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f430m_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f444w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f444w_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f480m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f480m_v1_drz-rms.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_det_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_det_v1_drz-sci.fits",
+        "size": 164139840,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f090w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f090w_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f115w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f115w_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f140m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f140m_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f150w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f150w_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f182m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f182m_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f200w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f200w_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f277w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f277w_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f356w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f356w_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f410m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f410m_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f430m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f430m_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f444w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f444w_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_f480m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/beacon-1420+5252_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5252_f480m_v1_drz-sci.fits",
+        "size": 164136960,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_multi_v1_sedfit-cat.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/eazy/hlsp_beacon_jwst_nircam_beacon-1420+5252_multi_v1_sedfit-cat.fits",
+        "size": 1736640,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5252_multi_v1_phot-cat.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5252/photometry/hlsp_beacon_jwst_nircam_beacon-1420+5252_multi_v1_phot-cat.fits",
+        "size": 20577600,
+        "filters": "F090W;F115W;F140M;F150W;F182M;F200W;F277W;F356W;F410M;F430M;F444W;F480M"
+      }
+    ]
+  },
+  "453698374": {
+    "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Products%22%2C+%22params%22%3A+%7B%22obsid%22%3A+%22453698374%22%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+200%2C+%22page%22%3A+1%7D",
+    "status": "COMPLETE",
+    "products": [
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_det_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_det_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f070w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f070w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f090w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f090w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f115w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f115w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f140m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f140m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f150w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f150w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f182m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f182m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f200w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f200w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f277w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f277w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f335m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f335m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f356w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f356w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f360m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f360m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f410m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f410m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f430m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f430m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f444w_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f444w_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f460m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f460m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f480m_v1_drz-rms.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f480m_v1_drz-rms.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_det_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_det_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f070w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f070w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f090w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f090w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f115w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f115w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f140m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f140m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f150w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f150w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f182m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f182m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f200w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f200w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f277w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f277w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f335m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f335m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f356w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f356w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f360m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f360m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f410m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f410m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f430m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f430m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f444w_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f444w_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f460m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f460m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_f480m_v1_drz-sci.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/beacon-1420+5253_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-1420+5253_f480m_v1_drz-sci.fits",
+        "size": 163923840,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_multi_v1_sedfit-cat.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/eazy/hlsp_beacon_jwst_nircam_beacon-1420+5253_multi_v1_sedfit-cat.fits",
+        "size": 1762560,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      },
+      {
+        "productFilename": "hlsp_beacon_jwst_nircam_beacon-1420+5253_multi_v1_phot-cat.fits",
+        "dataURI": "mast:HLSP/beacon/beacon-1420p5253/photometry/hlsp_beacon_jwst_nircam_beacon-1420+5253_multi_v1_phot-cat.fits",
+        "size": 26533440,
+        "filters": "F070W;F090W;F115W;F140M;F150W;F182M;F200W;F277W;F335M;F356W;F360M;F410M;F430M;F444W;F460M;F480M"
+      }
+    ]
+  }
+}

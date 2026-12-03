@@ -1,70 +1,65 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T22:39:42.065Z",
-  "valid_until": "2026-12-03T23:15:43.334Z",
-  "state": "working",
+  "observed_at": "2026-12-03T22:40:34.048Z",
+  "valid_until": "2026-12-03T23:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
-    "visual_fields": 27,
+    "visual_fields": 29,
     "published_fields": 36,
     "archive_fields": 44
   },
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "BEACON 2346+1256 wider sky",
-      "state": "working",
-      "detail": "Applying the frozen ranking and reviewing actual native Webb fields beyond the earlier target."
+      "title": "Fresh BEACON visual search",
+      "state": "queued",
+      "detail": "Broaden 0332−2749 or 1526+3560, with masks to avoid re-counting adjacent fields."
     },
     {
-      "title": "Complementary 1420+5252 review",
-      "state": "working",
-      "detail": "Rebuilding original review exclusions and checking adjacency before selecting a disjoint complementary sample."
+      "title": "Complementary earlier-field review",
+      "state": "queued",
+      "detail": "Select earlier sky with frozen exclusions and usable red-band depth."
     },
     {
-      "title": "Southern JADES spectrum-first checks",
-      "state": "working",
-      "detail": "Selecting close foreground and secure high-redshift spectroscopic anchors in new sky."
-    },
-    {
-      "title": "BEACON 1114+3235 wider visual review",
-      "state": "working",
-      "detail": "108 morphology and nine pair stamps inspected; quantifying the selected native six-band cases."
+      "title": "Independent spectroscopic and Euclid checks",
+      "state": "queued",
+      "detail": "Use a disjoint area, with exact public spectra and multiband footprint verification."
     }
   ],
   "results": [
     {
-      "title": "2304−6250 wider Webb search",
-      "detail": "205 distinct centers, 96 focused native views. The leading models predicted additional images absent from the data.",
-      "at": "2026-12-03T21:41:07.281Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2304-6250/visual/README.md"
+      "title": "2346+1256 wider Webb search",
+      "detail": "122 distinct center IDs. The strongest arc-like feature remained connected rather than repeated.",
+      "at": "2026-12-03T22:40:34.048Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2346+1256/visual/README.md"
     },
     {
-      "title": "0338−0454 wider Webb search",
-      "detail": "149 distinct centers, 72 focused native views. Continuous disk light or brightness inconsistency explains the strongest cases better.",
-      "at": "2026-12-03T21:41:07.281Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0338-0454/visual/README.md"
+      "title": "1114+3235 wider Webb search",
+      "detail": "115 distinct centers. Apparent repeats fail color, brightness or resolved morphology.",
+      "at": "2026-12-03T22:40:34.048Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1114+3235/visual/README.md"
     },
     {
-      "title": "0860+3857 complementary review",
-      "detail": "104 new center IDs and one additional distant-source neighborhood. No case passed the native checks.",
-      "at": "2026-12-03T21:41:07.281Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0860+3857/second-pass/README.md"
+      "title": "1420+5252 deeper review",
+      "detail": "104 additional centers and nine other high-redshift targets; the strongest apparent repeat failed held-out extra-image checks.",
+      "at": "2026-12-03T22:40:34.048Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1420+5252/second-pass/README.md"
     },
     {
-      "title": "JADES GOODS-N spectrum-first check",
-      "detail": "Ten distinct-redshift neighborhoods tested. The strongest apparent repeat disappeared in a foreground-only test.",
-      "at": "2026-12-03T21:41:07.281Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/goods-n-spectroscopic-pilot/README.md"
+      "title": "GOODS-S independent spectra",
+      "detail": "27 secure-redshift pairs and 162 filter views. Similar spectra did not make the best pair a real lens.",
+      "at": "2026-12-03T22:40:34.048Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/goods-s-spectroscopic-pilot/README.md"
     },
     {
-      "title": "27 preliminary fields, three deeper reviews",
-      "detail": "No confirmed new lens. Nine published BEACON fields remain without preliminary visual review.",
-      "at": "2026-12-03T21:41:07.281Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1330.md"
+      "title": "29 preliminary fields, four deeper reviews",
+      "detail": "Seven published BEACON fields remain without a preliminary review. No confirmed new lens.",
+      "at": "2026-12-03T22:40:34.048Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1430.md"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 39,
   "agents": [
     {
@@ -326,11 +321,6 @@
       "detail": "104 additional centers and nine separate source-first neighborhoods. The strongest cases failed held-out or brightness predictions."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T22:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Reviewing 1114+3235 beyond its earlier single target; measuring actual pixel coverage and checking apparent doubles.",
-    "changed_at": "2026-12-03T22:34:03.266Z",
-    "valid_until": "2026-12-03T23:15:43.334Z"
-  }
+  "next_checkpoint_at": "2026-12-03T23:30:00Z",
+  "coordinator": null
 }

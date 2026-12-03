@@ -9,7 +9,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 ## Regions
 | BEACON field | Centers ranked | Status |
 |---|---:|---|
-| 1420+5252 | 816 | Pilot only |
+| 1420+5252 | 816 | [Bounded L2 complementary pass](fields/1420+5252/second-pass/README.md); no advance |
 | 1138+5748 | 833 | Pilot; 5872 modeled and parked |
 | 0843+0324 | 1,004 | Pilot only |
 | 1010+2701 | 1,368 | Pilot; 17818 parked |
@@ -36,6 +36,8 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 2252−1744 | 884 | Preliminary visual pilot beyond four earlier targeted directions; no advance |
 | 0338−0454 | 987 | [Wider preliminary visual pilot](fields/0338-0454/visual/README.md); no advance |
 | 2304−6250 | 2,853 | [Wider preliminary visual pilot](fields/2304-6250/visual/README.md); no advance |
+| 2346+1256 | 862 | [Wider preliminary visual pilot](fields/2346+1256/visual/README.md); no advance |
+| 1114+3235 | 860 | [Wider preliminary visual pilot](fields/1114+3235/visual/README.md); no advance |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -188,3 +190,11 @@ Next: a fresh BEACON native sample (2304−6250 or 0338−0454), independent ear
 - [0860+3857](fields/0860+3857/second-pass/README.md) complementary pass: 104 additional centers, one separate zphot-selected neighborhood. Strongest candidate pairs failed native brightness/color or position checks.
 - [GOODS-N](docs/goods-n-spectroscopic-pilot/README.md): 10 spectroscopically distinct redshift pairs inspected using 50 science+weight cutouts. Strongest apparent inner repeat disappears in the foreground-only residual test; independently published z=9.30259 source has no matching counterpart in tested sectors.
 - [Coverage and next steps](docs/beacon-coverage-1330.md): 27/36 published preliminary L1 (27/44 archive), three bounded L2, 30,661 raw ranks, no confirmed new lens. No detector, primary priority, or website design change.
+
+### 2:30 p.m. PST checkpoint: two new visual fields and independent spectra
+
+- [2346+1256](fields/2346+1256/visual/README.md): 122 distinct centers and 72 six-band focused views. The strongest feature consists of connected unequal branches, rather than a robust conjugate pair. Separate point-image ratios fail in sampled fits.
+- [1114+3235](fields/1114+3235/visual/README.md): 115 distinct centers and 72 six-band focused views, sampled stamp union 0.6320 arcmin² beyond 4559. For 7074, the twelve leading two-root models predict B/A ≥.583, well above measured local long-wave ratios, amid a continuous narrow disk.
+- [1420+5252](fields/1420+5252/second-pass/README.md): 104 additional centers, five separate EAZY-targeted and four previously published sources independently checked. No measured overlap with the adjacent +5253 in tested two-band samples; no lens advanced.
+- [JADES GOODS-S](docs/goods-s-spectroscopic-pilot/README.md): 27 distinct projected pairs in 162 native science+weight views. Similar spectroscopy alone did not overcome mismatched broadband morphology/ratios and missing or unsupported counterimages.
+- [Coverage and next fields](docs/beacon-coverage-1430.md): 29/36 published L1 (29/44 archive), four bounded L2, 32,383 raw ranks, no confirmed lens. Real archive listings check all seven remaining published rows. Website layout, Sidequest, lens scoring and workflows untouched in this primary research commit.

@@ -1,0 +1,834 @@
+{
+  "sampling_step_native_pixels": 16,
+  "check_actual_positive_finite_rms": "both F277W and F356W, each field WCS independently",
+  "primary_shape_yx": [
+    4220,
+    9722
+  ],
+  "pixel_arcsec2": 0.0009922499999999957,
+  "primary_valid_gridpoints": 130675,
+  "neighbor_valid_projected_gridpoints": 0,
+  "common_gridpoints": 0,
+  "overlap_fraction_primary": 0.0,
+  "primary_valid_arcmin2": 9.220427999999961,
+  "overlap_arcmin2": 0.0,
+  "reviewed": {
+    "photoz_source": {
+      "count": 5,
+      "center_in_both": 0,
+      "any_overlap": 0,
+      "primary_mask_lt_98": 0
+    },
+    "published_source": {
+      "count": 4,
+      "center_in_both": 0,
+      "any_overlap": 0,
+      "primary_mask_lt_98": 0
+    },
+    "route": {
+      "count": 84,
+      "center_in_both": 0,
+      "any_overlap": 0,
+      "primary_mask_lt_98": 0
+    },
+    "stratum": {
+      "count": 20,
+      "center_in_both": 0,
+      "any_overlap": 0,
+      "primary_mask_lt_98": 0
+    }
+  },
+  "centers": [
+    {
+      "id": 2723,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 3178,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11449,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1072,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6869,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10512,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2829,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10674,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 5213,
+      "kind": "route",
+      "primary": 0.9973777751879261,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1817,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7365,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10781,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11452,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 4771,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6999,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2747,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 9242,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1016,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10420,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 4994,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1600,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 3586,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8050,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6468,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6815,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 4305,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1826,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6673,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6995,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8723,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6650,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1695,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7921,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8405,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 6909,
+      "kind": "route",
+      "primary": 0.999883456675019,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 9457,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 9630,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2376,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 928,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 4784,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11717,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 12297,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 3188,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1678,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10210,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 9639,
+      "kind": "route",
+      "primary": 0.9999417283375095,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11640,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8763,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 3786,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 3451,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 12460,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 5356,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 9045,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1236,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2659,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2840,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 5515,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2841,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 9179,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7060,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7173,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11348,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 5750,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10488,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8790,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8382,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10725,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8813,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 5029,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2008,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 12193,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2566,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10586,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10417,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 3785,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8012,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1159,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 4080,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 4287,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7914,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 4379,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 1378,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2361,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 8265,
+      "kind": "route",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "9774",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "7723",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "7997",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "7319",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "7175",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "2884",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "4508",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "9670",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "10473",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "11895",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "4094",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "6748",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "6388",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "10076",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "6279",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "6168",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "4923",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "6250",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "6378",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": "6268",
+      "kind": "stratum",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11119,
+      "kind": "photoz_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7982,
+      "kind": "photoz_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7267,
+      "kind": "photoz_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7767,
+      "kind": "photoz_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11861,
+      "kind": "photoz_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 7298,
+      "kind": "published_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 2768,
+      "kind": "published_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 11933,
+      "kind": "published_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    },
+    {
+      "id": 10296,
+      "kind": "published_source",
+      "primary": 1.0,
+      "overlap": 0.0,
+      "center_in_both": false
+    }
+  ]
+}

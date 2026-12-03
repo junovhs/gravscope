@@ -1,0 +1,20 @@
+{
+  "morphology": 108,
+  "pairs": 9,
+  "distinct_catalog_centers": 115,
+  "shared_catalog_centers": 2,
+  "prior_target_positions_pixels": {
+    "4559": [
+      1889,
+      2774
+    ]
+  },
+  "valid_field_pixels": 31767925,
+  "valid_reviewed_union_pixels": 2293002,
+  "valid_pixels_overlapping_prior_target_stamp": 0,
+  "pixel_area_arcmin2": 2.7562500000000276e-07,
+  "valid_field_arcmin2": 8.756034328125088,
+  "reviewed_union_arcmin2": 0.6320086762500063,
+  "reviewed_above_prior_stamp_arcmin2": 0.6320086762500063,
+  "caveat": "Native three-band finite nonzero science mask, not RMS or astrometric uncertainty. Previous targeted stamps approximated as 307 x 307. Overlap union is extent visually sampled, not sensitivity or completeness."
+}

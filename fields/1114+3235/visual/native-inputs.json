@@ -1,0 +1,50 @@
+[
+  {
+    "file": "1114+3235/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/beacon_1114p3235_DRZ_IMAGES/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F090W_drz_sci.fits",
+    "bytes": 164934720,
+    "sha256": "4732fc270228fa495a6caba918eebb7c0e7b6678155e3315605b7e9e6b33b4bb"
+  },
+  {
+    "file": "1114+3235/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/beacon_1114p3235_DRZ_IMAGES/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F115W_drz_sci.fits",
+    "bytes": 164934720,
+    "sha256": "a8c920a194aa38592307b0c270ac8b0a4c2120d94d9a019d52a41e3f28ab4c3c"
+  },
+  {
+    "file": "1114+3235/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/beacon_1114p3235_DRZ_IMAGES/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+    "bytes": 164934720,
+    "sha256": "c95b219159dd9460db3bef49e54cd634d50b529910eb2921f2fdf4c12717aa5c"
+  },
+  {
+    "file": "1114+3235/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/beacon_1114p3235_DRZ_IMAGES/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+    "bytes": 164934720,
+    "sha256": "f5a0ebdfa89f9616fed0913e32011176aa1c14f8efc06131cf72f3bb2ace95fe"
+  },
+  {
+    "file": "1114+3235/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/beacon_1114p3235_DRZ_IMAGES/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F356W_drz_sci.fits",
+    "bytes": 164934720,
+    "sha256": "84e8936079d0a27344caaa7758116919d602cb1b0581f83591ab19853504140e"
+  },
+  {
+    "file": "1114+3235/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/beacon_1114p3235_DRZ_IMAGES/beacon_1114p3235_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+    "bytes": 164934720,
+    "sha256": "b9eda4aa95ec2a7abbafa303a7bbddc8597b45bb945986904be6b6fa7a0f2e32"
+  },
+  {
+    "file": "1114+3235/beacon_1114p3235_master_eazy.zout",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/eazy/beacon_1114p3235_master_eazy.zout",
+    "bytes": 2624206,
+    "sha256": "ffbfe0e21f142c293dea9e52aa4b9acd5049ead0566e437d2e5442a7e871fabf"
+  },
+  {
+    "file": "1114+3235/beacon_1114p3235_master.fits",
+    "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1114p3235/photometry/beacon_1114p3235_master.fits",
+    "bytes": 15762240,
+    "sha256": "72b3f0b69bdf645ceac3ebff78d272e7cca9bc8cd8f89658a5e4e726a0db1faf"
+  }
+]

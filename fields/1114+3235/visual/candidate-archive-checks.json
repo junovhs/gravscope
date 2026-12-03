@@ -1,0 +1,327 @@
+{
+  "dawn": [
+    {
+      "id": 12005,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.54166002%2C32.61664767&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 12077,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.54067008%2C32.61695430&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 11709,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.54114390%2C32.61686455&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 14603,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.56857501%2C32.62003639&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 16336,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.56939816%2C32.62009535&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 16521,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.56891319%2C32.62016290&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 6977,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.55313396%2C32.59137259&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 7375,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.55355590%2C32.59180012&size=12&output=csv",
+      "rows": []
+    },
+    {
+      "id": 7074,
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=168.55327641%2C32.59151245&size=12&output=csv",
+      "rows": []
+    }
+  ],
+  "mast": [
+    {
+      "id": 12005,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.541660024, 32.616647673, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [
+        {
+          "dataproduct_type": "spectrum",
+          "obs_collection": "SDSS",
+          "proposal_id": "N/A",
+          "instrument_name": "BOSS",
+          "obs_id": "sdss_eboss_6440-56370-0073",
+          "s_ra": 168.54473,
+          "s_dec": 32.619377
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": 12077,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.540670083, 32.616954298, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [
+        {
+          "dataproduct_type": "spectrum",
+          "obs_collection": "SDSS",
+          "proposal_id": "N/A",
+          "instrument_name": "BOSS",
+          "obs_id": "sdss_eboss_6440-56370-0073",
+          "s_ra": 168.54473,
+          "s_dec": 32.619377
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": 11709,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.541143899, 32.616864553, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [
+        {
+          "dataproduct_type": "spectrum",
+          "obs_collection": "SDSS",
+          "proposal_id": "N/A",
+          "instrument_name": "BOSS",
+          "obs_id": "sdss_eboss_6440-56370-0073",
+          "s_ra": 168.54473,
+          "s_dec": 32.619377
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": 14603,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.568575005, 32.620036391, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 16336,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.569398164, 32.620095353, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 16521,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.568913188, 32.620162898, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [],
+      "error": ""
+    },
+    {
+      "id": 6977,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.553133957, 32.59137259, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [
+        {
+          "dataproduct_type": "spectrum",
+          "obs_collection": "SDSS",
+          "proposal_id": "N/A",
+          "instrument_name": "BOSS",
+          "obs_id": "sdss_eboss_6438-56367-0525",
+          "s_ra": 168.55171,
+          "s_dec": 32.592634
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": 7375,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.553555902, 32.591800124, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [
+        {
+          "dataproduct_type": "spectrum",
+          "obs_collection": "SDSS",
+          "proposal_id": "N/A",
+          "instrument_name": "BOSS",
+          "obs_id": "sdss_eboss_6438-56367-0525",
+          "s_ra": 168.55171,
+          "s_dec": 32.592634
+        }
+      ],
+      "error": ""
+    },
+    {
+      "id": 7074,
+      "query": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ],
+          "position": "168.553276412, 32.591512447, 0.004166666666666667"
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "status": "COMPLETE",
+      "rows": [
+        {
+          "dataproduct_type": "spectrum",
+          "obs_collection": "SDSS",
+          "proposal_id": "N/A",
+          "instrument_name": "BOSS",
+          "obs_id": "sdss_eboss_6438-56367-0525",
+          "s_ra": 168.55171,
+          "s_dec": 32.592634
+        }
+      ],
+      "error": ""
+    }
+  ]
+}

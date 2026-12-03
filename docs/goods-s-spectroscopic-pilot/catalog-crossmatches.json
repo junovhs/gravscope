@@ -1,0 +1,1556 @@
+{
+  "catalogs": {
+    "ECLIPSE": {
+      "source": "https://zenodo.org/records/19654904",
+      "source_sha256": "5486e82867a0209767d542478b5375413f68bc8adf033f157da940b4c6f75438",
+      "valid_rows": 26662,
+      "matches": [
+        {
+          "id": "goods-s-mediumjwst_10057321",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8817.432672764644,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_37266",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8817.264652517788,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_15362",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9143.029181396265,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10040620",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9142.231604678998,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_48489",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8884.801078092942,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_205756",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8883.885825117914,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13596",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9107.645900160349,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10012194",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9107.084953642023,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10013704",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9004.510817817709,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_3520",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9003.507891293038,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_194326",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8878.488462951345,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_31929",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8878.727527789639,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10013316",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9044.858388762786,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_202185",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9043.705009516994,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_20062600",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8947.371070040488,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_183078",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8947.568335930999,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_161831",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8913.204112556743,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_161668",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8913.659137633576,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_131642",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8997.00217468541,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_131798",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8998.401854471522,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_280664",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8885.46224165265,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_195128",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8884.792723886663,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_33619",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8962.132467790923,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_170581",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8961.070491001565,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10011541",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9003.005563550763,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_47870",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9002.358376759023,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_4009",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8926.705605409757,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_197649",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8925.227091629045,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_212628",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9037.164974680893,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_22078",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9035.611651162993,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_50575",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9017.745883991622,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10007444",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9016.453309081844,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13329",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9037.883892211923,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_206812",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9038.704948387896,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13851",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9070.147226967863,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_51256",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9071.015337950203,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13605",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9093.370090141096,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_12355",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9092.126808008223,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10013560",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9038.292625986736,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_9597",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9028.922331173128,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10021620",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9027.132438272238,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_137573",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9026.433458554067,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_21598",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9026.659478167016,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_209111",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8944.680779463428,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_209108",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8943.47541626707,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10008268",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8942.837939227746,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_20062446",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8947.68002396843,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10013620",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9129.272723682905,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10012616",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 9127.965286017956,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_164055",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8990.843778239667,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_163927",
+          "nearest_id": "EUCL-DR1-L004636",
+          "nearest_arcsec": 8988.967605414296,
+          "nearest_coords": [
+            55.5294400033,
+            -29.1584168392
+          ],
+          "within_5_count": 0
+        }
+      ]
+    },
+    "LensCat": {
+      "source": "https://github.com/lenscat/lenscat",
+      "source_sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+      "valid_rows": 32838,
+      "matches": [
+        {
+          "id": "goods-s-mediumjwst_10057321",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 146.92242434095505,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_37266",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 147.3583964000322,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_15362",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 329.83286729150547,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10040620",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 329.0546948397976,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_48489",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 148.34031745651697,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_205756",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 148.14060454006167,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13596",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 293.17813856350296,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10012194",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 292.79589944274176,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10013704",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 199.5173119092882,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_3520",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 198.64828585257584,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_194326",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 66.92787110268152,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_31929",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 67.68124083697778,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10013316",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 225.8754494794523,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_202185",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 224.79002997249964,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_20062600",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 238.35577828668227,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_183078",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 238.46724613393994,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_161831",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 102.4866497796131,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_161668",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 101.9531948405572,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_131642",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 213.607458135942,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_131798",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 214.73529098708002,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_280664",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 70.06946458703935,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_195128",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 68.95966458363523,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_33619",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 172.7411145675242,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_170581",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 172.73800101084794,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10011541",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 189.06021460579123,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_47870",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 188.07720795799258,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_4009",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 107.65998609276487,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_197649",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 106.28639324998613,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_212628",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 248.37300292905135,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_22078",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 247.06323213907413,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_50575",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 208.15331697038607,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10007444",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 207.24517249457753,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13329",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 221.39210647505388,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_206812",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 221.91561095044,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13851",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 252.7422108231699,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_51256",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 253.366706930459,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13605",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 285.77348919364806,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_12355",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 284.2333441070549,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10013560",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 221.84869188208927,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_9597",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 189.69420810278746,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10021620",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 187.90205410988028,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_137573",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 240.60616605838956,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_21598",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 239.83884685718385,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_209111",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 189.27209274550847,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_209108",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 187.36833835752353,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10008268",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 185.59228767017336,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_20062446",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 237.88493679097857,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10013620",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 320.0666936921872,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10012616",
+          "nearest_id": "WFC3J033245.17-274940.46 | 3",
+          "nearest_arcsec": 319.1961702615469,
+          "nearest_coords": [
+            53.18821,
+            -27.82791
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_164055",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 159.8879510553996,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_163927",
+          "nearest_id": "WFC3J033227.44-275520.42 | 2",
+          "nearest_arcsec": 158.32416842920847,
+          "nearest_coords": [
+            53.11433,
+            -27.92234
+          ],
+          "within_5_count": 0
+        }
+      ]
+    },
+    "EuclidQ1": {
+      "source": "https://zenodo.org/records/15025832",
+      "source_sha256": "ee5e60cd507413eabf3da8ffa37a3c527212da00feb29083cf516a86d6f26877",
+      "valid_rows": 2584,
+      "matches": [
+        {
+          "id": "goods-s-mediumjwst_10057321",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 288.9289303343332,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_37266",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 289.3376733148342,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_15362",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 416.48829857985794,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10040620",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 415.80268631751323,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_48489",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 292.0800159466261,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_205756",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 291.9632815811824,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13596",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 381.07536567089414,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10012194",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 381.02418826062205,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10013704",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 228.2154700610065,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_3520",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 227.2124739045157,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_194326",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 141.8248848144843,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_31929",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 141.18100988821112,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10013316",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 283.04647273188107,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_202185",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 281.80678357717926,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_20062600",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 173.04415347486622,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_183078",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 172.7890955782034,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_161831",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 238.77946759060612,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_161668",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 240.08673657920158,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_131642",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 337.1555060212451,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_131798",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 338.00538464589295,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_280664",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 151.64192366719658,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_195128",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 152.1697927641184,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_33619",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 233.15578274458156,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_170581",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 231.6499405417698,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10011541",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 290.49784023289834,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_47870",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 289.11430188421724,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_4009",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 186.47864055681913,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_197649",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 185.0747902212728,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_212628",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 364.8107208546587,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_22078",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 363.7935085887651,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_50575",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 312.80219675466645,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10007444",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 312.47904133286227,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13329",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 313.4805812498838,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_206812",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 313.28950319096606,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13851",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 338.97740061311777,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_51256",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 338.93541048771726,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_13605",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 383.4504944412055,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumhst_12355",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 381.7439554197857,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10013560",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 313.97880658630396,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_9597",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 367.70118797089475,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10021620",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 366.2236055675033,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-ultradeep_137573",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 359.61309813052276,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_21598",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 358.3904133139983,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_209111",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 325.9415728688874,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_209108",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 324.0607661256523,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_10008268",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 322.1783668825765,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deepjwst_20062446",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 173.57785248814216,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10013620",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 412.7246667169704,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-deephst_10012616",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 412.4291445295127,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_164055",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 303.1644035677069,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        },
+        {
+          "id": "goods-s-mediumjwst_163927",
+          "nearest_id": "102044185_NEG531734672278660141",
+          "nearest_arcsec": 301.3879506484601,
+          "nearest_coords": [
+            53.17346723833221,
+            -27.86601419492517
+          ],
+          "within_5_count": 0
+        }
+      ]
+    }
+  },
+  "unique_endpoint_ids": 51
+}

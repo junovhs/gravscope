@@ -1,0 +1,419 @@
+[
+  {
+    "cases": [
+      8,
+      25
+    ],
+    "components": [
+      {
+        "id": "goods-s-mediumjwst_20062600",
+        "ra": 53.1202108,
+        "dec": -27.8563344,
+        "z": 7.647273467709875,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 62600
+      },
+      {
+        "id": "goods-s-deepjwst_20062446",
+        "ra": 53.1200125,
+        "dec": -27.856452,
+        "z": 7.649021747654061,
+        "flag": "A",
+        "pid": 1287,
+        "nircam_dr5_id": 62446
+      },
+      {
+        "id": "goods-s-deepjwst_183078",
+        "ra": 53.1203702,
+        "dec": -27.8560074,
+        "z": 1.727579352670554,
+        "flag": "A",
+        "pid": 1287,
+        "nircam_dr5_id": 183078
+      }
+    ],
+    "pair_separation_arcsec": 0.7599950137888083,
+    "center_opening_deg_deg": 12.109876533286585,
+    "delta_z_over_one_plus_z": 0.00020215658005573093,
+    "same_z_heuristic": true,
+    "geometry": {
+      "distances_arcsec": [
+        1.2818732854213017,
+        1.9641742870279353
+      ],
+      "pair_axis_from_radial_degrees": 25.5003547072755,
+      "n": 12000,
+      "n_close_astrometry": 0,
+      "n_opposite_parity": 0,
+      "min_misalignment": 0.5596487854628128,
+      "best_conditional_models": []
+    }
+  },
+  {
+    "cases": [
+      17,
+      20
+    ],
+    "components": [
+      {
+        "id": "goods-s-mediumhst_13329",
+        "ra": 53.1390379,
+        "dec": -27.7844332,
+        "z": 3.935574715465796,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 206858
+      },
+      {
+        "id": "goods-s-mediumjwst_10013560",
+        "ra": 53.1389809,
+        "dec": -27.7843043,
+        "z": 3.9381440146265967,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 206860
+      },
+      {
+        "id": "goods-s-mediumjwst_206812",
+        "ra": 53.1385667,
+        "dec": -27.7846467,
+        "z": 1.0991848053827789,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 206812
+      }
+    ],
+    "pair_separation_arcsec": 0.49828773056781994,
+    "center_opening_deg_deg": 15.93810189183596,
+    "delta_z_over_one_plus_z": 0.0005204319124405117,
+    "same_z_heuristic": true,
+    "geometry": {
+      "distances_arcsec": [
+        1.6861150523591841,
+        1.8054646456678074
+      ],
+      "pair_axis_from_radial_degrees": 76.00411365994816,
+      "n": 12000,
+      "n_close_astrometry": 5,
+      "n_opposite_parity": 5,
+      "min_misalignment": 0.029143989771824384,
+      "best_conditional_models": [
+        {
+          "center_offset_xy": [
+            -0.0536166276061106,
+            0.05072780075179708
+          ],
+          "theta_E": 1.844298884058687,
+          "e1": 0.12985763766412067,
+          "e2": -0.06137323451965836,
+          "gamma1": -0.09735117233498466,
+          "gamma2": 0.09954587021528512,
+          "source": [
+            0.008982918397223982,
+            -0.3655269817741288
+          ],
+          "source_plane_misalignment": 0.029143989771824384,
+          "model_B_over_A_point": 0.9974532369706332,
+          "roots": [
+            {
+              "xy_arcsec": [
+                -1.0395959684440599,
+                0.9166946572514179
+              ],
+              "determinant_jacobian": -0.6808784786291876,
+              "min_offset_to_catalog_anchors": 2.3798678035551295,
+              "abs_point_amplification_ratio_to_A": 0.1494025794879924
+            },
+            {
+              "xy_arcsec": [
+                -0.5724940318797108,
+                -2.553399266085975
+              ],
+              "determinant_jacobian": 0.4564833880972763,
+              "min_offset_to_catalog_anchors": 3.915863837622045,
+              "abs_point_amplification_ratio_to_A": 0.22284491325976358
+            },
+            {
+              "xy_arcsec": [
+                1.3056602322838258,
+                1.2247619298553754
+              ],
+              "determinant_jacobian": 0.09514550931000403,
+              "min_offset_to_catalog_anchors": 0.01566970507561104,
+              "abs_point_amplification_ratio_to_A": 1.0691518891723952
+            },
+            {
+              "xy_arcsec": [
+                1.5250017373854226,
+                0.7366482958986355
+              ],
+              "determinant_jacobian": -0.11017433128868646,
+              "min_offset_to_catalog_anchors": 0.040112413791275205,
+              "abs_point_amplification_ratio_to_A": 0.923309448173673
+            }
+          ]
+        },
+        {
+          "center_offset_xy": [
+            -0.027368759817710205,
+            0.07640943329477076
+          ],
+          "theta_E": 1.890671904396845,
+          "e1": 0.05704349303857425,
+          "e2": -0.09503545634979241,
+          "gamma1": -0.0929674740190362,
+          "gamma2": 0.0946382602226368,
+          "source": [
+            -0.10306230920804194,
+            -0.341967605951093
+          ],
+          "source_plane_misalignment": 0.03054285923772662,
+          "model_B_over_A_point": 0.9822516695874335,
+          "roots": [
+            {
+              "xy_arcsec": [
+                -0.8562961959035895,
+                1.2755346268986778
+              ],
+              "determinant_jacobian": -0.47251105076793964,
+              "min_offset_to_catalog_anchors": 2.175925921471294,
+              "abs_point_amplification_ratio_to_A": 0.17956154979630787
+            },
+            {
+              "xy_arcsec": [
+                -0.9539075471584855,
+                -2.481472604034338
+              ],
+              "determinant_jacobian": 0.4399949994118218,
+              "min_offset_to_catalog_anchors": 4.072871666025037,
+              "abs_point_amplification_ratio_to_A": 0.19283132009498363
+            },
+            {
+              "xy_arcsec": [
+                1.528165994945635,
+                0.7273918247159421
+              ],
+              "determinant_jacobian": -0.09374896131285711,
+              "min_offset_to_catalog_anchors": 0.04949405980707573,
+              "abs_point_amplification_ratio_to_A": 0.9050214037959393
+            },
+            {
+              "xy_arcsec": [
+                1.303871215757699,
+                1.226181841269909
+              ],
+              "determinant_jacobian": 0.07922690981514677,
+              "min_offset_to_catalog_anchors": 0.016639128537486426,
+              "abs_point_amplification_ratio_to_A": 1.0709090733152933
+            }
+          ]
+        },
+        {
+          "center_offset_xy": [
+            -0.028340059255504403,
+            0.08
+          ],
+          "theta_E": 2.120791502147078,
+          "e1": 0.07029430587939169,
+          "e2": -0.22839857682358677,
+          "gamma1": -0.09558306275180868,
+          "gamma2": 0.07888761536927434,
+          "source": [
+            -0.2806776096701382,
+            -0.5513551529009909
+          ],
+          "source_plane_misalignment": 0.03289413078868064,
+          "model_B_over_A_point": 1.0243488327093566,
+          "roots": [
+            {
+              "xy_arcsec": [
+                -1.4246512728546454,
+                -2.9258700222561917
+              ],
+              "determinant_jacobian": 0.5387111774478867,
+              "min_offset_to_catalog_anchors": 4.71243506565613,
+              "abs_point_amplification_ratio_to_A": 0.17545918077168898
+            },
+            {
+              "xy_arcsec": [
+                1.30283745764921,
+                1.226014129458556
+              ],
+              "determinant_jacobian": 0.0848284949219942,
+              "min_offset_to_catalog_anchors": 0.017658695161136263,
+              "abs_point_amplification_ratio_to_A": 1.1142697032934237
+            },
+            {
+              "xy_arcsec": [
+                1.5286269961311878,
+                0.7307407902768881
+              ],
+              "determinant_jacobian": -0.10446180322428546,
+              "min_offset_to_catalog_anchors": 0.04701467756369307,
+              "abs_point_amplification_ratio_to_A": 0.904845780467856
+            },
+            {
+              "xy_arcsec": [
+                -0.6937646669931391,
+                1.4649414224346646
+              ],
+              "determinant_jacobian": -0.527690661778998,
+              "min_offset_to_catalog_anchors": 2.026331484994012,
+              "abs_point_amplification_ratio_to_A": 0.1791235447466471
+            }
+          ]
+        },
+        {
+          "center_offset_xy": [
+            -0.05697364483991485,
+            0.08
+          ],
+          "theta_E": 1.6771358792110556,
+          "e1": 0.021102277032158986,
+          "e2": 0.03427107816326604,
+          "gamma1": -0.09465120221721722,
+          "gamma2": 0.06754796642558362,
+          "source": [
+            0.0884978074107291,
+            -0.0577817436663175
+          ],
+          "source_plane_misalignment": 0.03312328215856633,
+          "model_B_over_A_point": 0.7986649314884406,
+          "roots": [
+            {
+              "xy_arcsec": [
+                -1.2937191487341706,
+                0.5772113616117582
+              ],
+              "determinant_jacobian": -0.4025156440017377,
+              "min_offset_to_catalog_anchors": 2.6938756521175033,
+              "abs_point_amplification_ratio_to_A": 0.12926219344190015
+            },
+            {
+              "xy_arcsec": [
+                0.15986335148517994,
+                -1.9060581177351852
+              ],
+              "determinant_jacobian": 0.23435356104161567,
+              "min_offset_to_catalog_anchors": 2.9919475928273678,
+              "abs_point_amplification_ratio_to_A": 0.2220152098696052
+            },
+            {
+              "xy_arcsec": [
+                1.5388848996658735,
+                0.6934820962034509
+              ],
+              "determinant_jacobian": -0.058498073485714404,
+              "min_offset_to_catalog_anchors": 0.08424217762296707,
+              "abs_point_amplification_ratio_to_A": 0.8894319408834841
+            },
+            {
+              "xy_arcsec": [
+                1.3012465802135242,
+                1.2286249188173224
+              ],
+              "determinant_jacobian": 0.057807883992451244,
+              "min_offset_to_catalog_anchors": 0.01840310036199792,
+              "abs_point_amplification_ratio_to_A": 0.9000511944899748
+            }
+          ]
+        },
+        {
+          "center_offset_xy": [
+            -0.016116429676446945,
+            0.07638903912930448
+          ],
+          "theta_E": 1.8749976819185024,
+          "e1": 0.026867682245094258,
+          "e2": -0.1116074647302525,
+          "gamma1": -0.10530515728026489,
+          "gamma2": 0.06907609969023147,
+          "source": [
+            -0.07141012491402499,
+            -0.30175873818207904
+          ],
+          "source_plane_misalignment": 0.03492600204994481,
+          "model_B_over_A_point": 0.9271213962130445,
+          "roots": [
+            {
+              "xy_arcsec": [
+                -0.8944899806671374,
+                1.2740097347393207
+              ],
+              "determinant_jacobian": -0.45134918677354574,
+              "min_offset_to_catalog_anchors": 2.2140833926905894,
+              "abs_point_amplification_ratio_to_A": 0.1698877173149996
+            },
+            {
+              "xy_arcsec": [
+                -0.8336331343313308,
+                -2.4134990578472233
+              ],
+              "determinant_jacobian": 0.4142471729887003,
+              "min_offset_to_catalog_anchors": 3.9465260770820203,
+              "abs_point_amplification_ratio_to_A": 0.18510369666428772
+            },
+            {
+              "xy_arcsec": [
+                1.5337524731082095,
+                0.7163636017134414
+              ],
+              "determinant_jacobian": -0.08664935853713432,
+              "min_offset_to_catalog_anchors": 0.06178740018877025,
+              "abs_point_amplification_ratio_to_A": 0.8849307640295778
+            },
+            {
+              "xy_arcsec": [
+                1.3023993229824329,
+                1.2251262739111761
+              ],
+              "determinant_jacobian": 0.0744839446434114,
+              "min_offset_to_catalog_anchors": 0.01840965616857663,
+              "abs_point_amplification_ratio_to_A": 1.0294659261138075
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "cases": [
+      23,
+      24
+    ],
+    "components": [
+      {
+        "id": "goods-s-mediumjwst_209111",
+        "ra": 53.1810137,
+        "dec": -27.7757212,
+        "z": 6.273691006494353,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 209111
+      },
+      {
+        "id": "goods-s-mediumjwst_10008268",
+        "ra": 53.1809099,
+        "dec": -27.7767626,
+        "z": 4.917250516735743,
+        "flag": "A",
+        "pid": 1286,
+        "nircam_dr5_id": 334136
+      },
+      {
+        "id": "goods-s-mediumjwst_209108",
+        "ra": 53.181064673563284,
+        "dec": -27.776248441821593,
+        "z": 0.6668633687870545,
+        "flag": "A",
+        "pid": 1180,
+        "nircam_dr5_id": 209108
+      }
+    ],
+    "pair_separation_arcsec": 3.7635903244669895,
+    "center_opening_deg_deg": 160.19707113873426,
+    "delta_z_over_one_plus_z": 0.20566242180208757,
+    "same_z_heuristic": false
+  }
+]
