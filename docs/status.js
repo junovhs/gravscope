@@ -9,12 +9,28 @@ function valid(s){
    Number.isInteger(s.active_agents)&&s.active_agents>=0&&Array.isArray(s.workstreams)&&Array.isArray(s.results)&&
    s.coverage&&Number.isInteger(s.coverage.visual_fields)&&Number.isInteger(s.confirmed_lenses);
 }
-function line(title,desc,timestamp,href){
+// Presentation-only SVG helpers; no network dependency.
+function icon(name){
+ const ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg'), use=document.createElementNS(ns,'use');
+ svg.setAttribute('class','icon');svg.setAttribute('aria-hidden','true');
+ use.setAttribute('href','#icon-'+name);svg.append(use);return svg;
+}
+function line(title,desc,timestamp,href,kind='',state=''){
  const li=document.createElement('li'), label=document.createElement('strong'), p=document.createElement('p');
- label.textContent=title; li.append(label);
- if(timestamp&&Number.isFinite(Date.parse(timestamp))){const t=document.createElement('time');t.dateTime=timestamp;t.textContent=date(timestamp);li.append(t);}
- p.textContent=desc;li.append(p);
- if(href){try{const url=new URL(href);if(url.protocol==='https:'&&url.hostname==='github.com'&&url.pathname.startsWith('/junovhs/gravscope/')){const a=document.createElement('a');a.href=url;a.textContent='View evidence ↗';li.append(a);}}catch{}}
+ li.className='entry';
+ const styles={running:'radar',coordinator:'activity',started:'play',finished:'check',checkpoint:'file',live:'activity'};
+ const type=Object.hasOwn(styles,kind)?kind:'';
+ if(type)li.classList.add(type);
+ const marker=document.createElement('span');marker.className='entry-icon';
+ marker.append(icon(type?styles[type]:'circle'));li.append(marker);
+ const content=document.createElement('div');content.className='entry-content';li.append(content);
+ const heading=document.createElement('div');heading.className='entry-title';
+ label.textContent=title;heading.append(label);
+ if(state){const chip=document.createElement('span');chip.className='entry-state';chip.textContent=state;heading.append(chip);}
+ content.append(heading);
+ if(timestamp&&Number.isFinite(Date.parse(timestamp))){const t=document.createElement('time');t.dateTime=timestamp;t.textContent=date(timestamp);content.append(t);}
+ p.textContent=desc;content.append(p);
+ if(href){try{const url=new URL(href);if(url.protocol==='https:'&&url.hostname==='github.com'&&url.pathname.startsWith('/junovhs/gravscope/')){const a=document.createElement('a');a.href=url;a.textContent='View evidence';a.append(icon('external'));content.append(a);}}catch{}}
  return li;
 }
 function render(){
@@ -31,6 +47,9 @@ function render(){
  $('agents-note').textContent=stale?'Last recorded: '+s.active_agents+'. Current activity unknown.':(Number.isInteger(s.completed_agents)?s.completed_agents+' research assignments completed. ':'')+
    (coordinating?'Dot is working separately.':'Only research helpers are counted here.');
  $('coverage').textContent=s.coverage.visual_fields+' / '+s.coverage.published_fields;
+ const progress=$('coverage-progress'), total=s.coverage.published_fields;
+ progress.hidden=!(Number.isFinite(total)&&total>0&&s.coverage.visual_fields>=0&&s.coverage.visual_fields<=total);
+ if(!progress.hidden){progress.max=total;progress.value=s.coverage.visual_fields;}
  $('coverage-note').textContent=s.coverage.visual_fields+' of '+s.coverage.archive_fields+' including supplementary archive entries.';
  $('confirmed').textContent=String(s.confirmed_lenses);
  const jobs=s.agents??[];
@@ -41,17 +60,23 @@ function render(){
    (helperCount?helperCount+' research helper'+(helperCount===1?' is':'s are')+' running.':
      coordinating?'No research helpers are running.':'No current work is verified. Next assignments are listed below.');
  const taskEntries=[...working,...jobs.filter(j=>j.state!=='running')]
-   .map(j=>line(j.title+(stale?'':' · '+j.state),j.assignment,j.changed_at));
- const dot=coordinating?[line('Dot · Working',cHasExpiry?c.assignment:'Coordinating the research and verifying results.',cHasExpiry?c.changed_at:s.observed_at)]:[];
+   .map(j=>line(j.title,j.assignment,j.changed_at,null,stale?'':j.state,stale?'':j.state));
+ const dot=coordinating?[line('Dot',cHasExpiry?c.assignment:'Coordinating the research and verifying results.',cHasExpiry?c.changed_at:s.observed_at,null,'coordinator','Working')]:[];
  const workstreams=s.workstreams.filter(w=>!jobs.some(j=>j.title===w.title))
-   .map(w=>line(w.title+(stale?'':' · '+w.state),w.detail));
+   .map(w=>line(w.title,w.detail,null,null,stale?'':w.state,stale?'':w.state));
  const runningEntries=taskEntries.slice(0,helperCount), pastEntries=taskEntries.slice(helperCount);
  $('work').replaceChildren(...dot,...runningEntries,...workstreams,...pastEntries);
  const events=[...(s.agent_events??[])].reverse();
- $('events').replaceChildren(...(events.length?events.map(e=>line(e.event+' · '+e.agent,e.detail,e.at)):
+ // Keep the full log available; only the first six entries are expanded initially.
+ const eventLine=e=>line(e.agent,e.detail,e.at,null,String(e.event).toLowerCase(),e.event);
+ const recent=events.slice(0,6), older=events.slice(6);
+ $('events').replaceChildren(...(recent.length?recent.map(eventLine):
    [line('No events recorded','Agent starts and stops will appear here as they are logged.')]));
+ $('older-events').replaceChildren(...older.map(eventLine));
+ $('older-activity').hidden=older.length===0;
+ $('older-label').textContent='Earlier activity ('+older.length+')';
 
- $('results').replaceChildren(...s.results.map(w=>line(w.title,w.detail,w.at,w.href)));
+ $('results').replaceChildren(...s.results.map(w=>line(w.title,w.detail,w.at,w.href,'checkpoint')));
 }
 async function refresh(){
  for(const url of [REMOTE,new URL('status.json',location.href).href]){

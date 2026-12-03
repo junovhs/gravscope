@@ -10,30 +10,110 @@
 <script src="status.js" defer></script>
 </head>
 <body>
+<!-- Inline stroke icons adapted from Lucide (ISC; portions Feather, MIT).
+     https://github.com/lucide-icons/lucide/blob/main/LICENSE
+     Custom telescope/radar and lens illustration are decorative. -->
+<!-- Third-party icon license notices:
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs><symbol id="icon-telescope" viewBox="0 0 24 24"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.712l-.588-2.747a.934.934 0 0 1 .712-1.108l6.18-1.318m3.108-1.79 6.442-1.374a.934.934 0 0 1 1.108.712l.588 2.747a.934.934 0 0 1-.712 1.108l-6.442 1.374"/><path d="m9.5 13 3 7m.5-8-3.5 8M12 12l4 8"/><rect x="9" y="5" width="4" height="9" rx="1" transform="rotate(-12 11 9.5)"/></symbol><symbol id="icon-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="icon-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol><symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="icon-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></symbol><symbol id="icon-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4m8-10-4 12"/></symbol><symbol id="icon-external" viewBox="0 0 24 24"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol><symbol id="icon-radar" viewBox="0 0 24 24"><path d="M19.07 4.93A10 10 0 1 0 21.94 13M12 2v4m0 6 8-8"/><circle cx="12" cy="12" r="2"/><path d="M12 6a6 6 0 1 0 6 6"/></symbol><symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="icon-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8V4Z"/></symbol><symbol id="icon-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></symbol><symbol id="icon-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 2.65 6.35M3 12V4m0 8h8m1-4v5l3 2"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></symbol><symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></symbol><symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol></defs></svg>
 <main>
-<header>
- <p class="kicker">GRAVSCOPE / OBSERVATION LOG</p>
- <h1>Looking for nature’s telescopes.</h1>
- <p class="lede">An open search for gravitational lenses that make otherwise inaccessible observations possible.</p>
- <p class="links"><a href="https://github.com/junovhs/gravscope">Repository ↗</a> <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger ↗</a></p>
+<header class="hero">
+ <div class="topbar">
+  <a class="brand" href="./"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg><span>GRAVSCOPE</span><span class="brand-divider"></span><span class="brand-sub">Observation log</span></a>
+  <nav class="links" aria-label="Project resources">
+   <a href="https://github.com/junovhs/gravscope"><svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>Repository<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
+   <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>Research ledger<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
+  </nav>
+ </div>
+ <div class="hero-body">
+  <div><p class="kicker"><span class="eyebrow-dot"></span> OPEN RESEARCH / GRAVITATIONAL LENSING</p>
+   <h1>Looking for nature’s <em>telescopes.</em></h1>
+   <p class="lede">An open search for gravitational lenses that make otherwise inaccessible observations possible.</p>
+  </div>
+  <svg class="lens-art" viewBox="0 0 330 200" fill="none" aria-hidden="true">
+   <defs><radialGradient id="lens-glow"><stop stop-color="#5cd9c3" stop-opacity=".19"/><stop offset="1" stop-color="#5cd9c3" stop-opacity="0"/></radialGradient></defs>
+   <circle cx="165" cy="100" r="94" fill="url(#lens-glow)"/>
+   <g stroke="#708c9e" stroke-opacity=".36"><circle cx="165" cy="100" r="76" stroke-dasharray="2 7"/><circle cx="165" cy="100" r="57"/><path d="M165 7v186M57 100h216" stroke-dasharray="3 8"/><ellipse cx="165" cy="100" rx="140" ry="39" transform="rotate(-23 165 100)"/></g>
+   <g stroke="#83ead4" stroke-linecap="round"><path d="M118 131a57 57 0 0 1 4-67" stroke-width="4"/><path d="M211 65a57 57 0 0 1 8 46" stroke-width="2.5"/><path d="M197 148a57 57 0 0 1-28 9" stroke-width="3"/><circle cx="165" cy="100" r="15" stroke-opacity=".7"/><circle cx="165" cy="100" r="4" fill="#83ead4"/></g>
+   <g fill="#a4c2d0"><circle cx="51" cy="45" r="2"/><circle cx="267" cy="36" r="1.5"/><circle cx="293" cy="143" r="2"/><circle cx="77" cy="158" r="1.5"/><circle cx="231" cy="177" r="1"/></g>
+  </svg>
+ </div>
 </header>
-<section aria-labelledby="status-heading">
- <div class="section-head"><h2 id="status-heading">Research status</h2><span id="freshness" class="badge" role="status">Loading</span></div>
- <p id="snapshot" class="meta"></p>
- <p id="next-run" class="meta"></p>
+<section class="overview" aria-labelledby="status-heading">
+ <div class="section-head overview-head">
+  <div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-activity"></use></svg><h2 id="status-heading">Research status</h2><span id="freshness" class="badge" role="status">Loading</span></div>
+  <div class="timestamps"><div><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><p id="snapshot" class="meta"></p></div><div><svg class="icon" aria-hidden="true"><use href="#icon-calendar"></use></svg><p id="next-run" class="meta"></p></div></div>
+ </div>
  <p id="fetch-status" class="meta" aria-live="polite"></p>
  <div class="metrics">
-  <article><span id="agents">–</span><h3>Active research agents</h3><p id="agents-note">No verified count yet.</p></article>
-  <article><span id="coverage">–</span><h3>BEACON visual pilots</h3><p id="coverage-note">Field count, not unique sky area.</p></article>
-  <article><span id="confirmed">–</span><h3>New confirmed lenses</h3><p>Candidate rankings are not discoveries.</p></article>
+  <article class="metric agents-metric"><div class="metric-top"><h3>Active research agents</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg></span></div><span class="metric-value" id="agents">–</span><p id="agents-note">No verified count yet.</p></article>
+  <article class="metric coverage-metric"><div class="metric-top"><h3>BEACON visual pilots</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg></span></div><span class="metric-value" id="coverage">–</span><progress id="coverage-progress" aria-label="Published BEACON fields visually piloted" hidden></progress><p id="coverage-note">Field count, not unique sky area.</p></article>
+  <article class="metric confirmed-metric"><div class="metric-top"><h3>New confirmed lenses</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg></span></div><span class="metric-value" id="confirmed">–</span><p>Candidate rankings are not discoveries.</p></article>
  </div>
 </section>
-<section aria-labelledby="work-heading"><h2 id="work-heading">What is currently being worked on</h2>
- <p class="meta" id="work-summary"></p><ul id="work"></ul>
+<div class="research-grid">
+ <section class="panel work-panel" aria-labelledby="work-heading">
+  <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-radar"></use></svg><h2 id="work-heading">Current work</h2></div><p class="meta" id="work-summary"></p></div>
+  <ul id="work" class="entry-list"></ul>
+ </section>
+ <section class="panel results-panel" aria-labelledby="result-heading">
+  <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-file"></use></svg><h2 id="result-heading">Latest checkpoint</h2></div><p class="meta">Research findings and supporting evidence.</p></div>
+  <ul id="results" class="entry-list"></ul>
+ </section>
+</div>
+<section class="panel activity-panel" aria-labelledby="agents-heading">
+ <div class="panel-head activity-head"><div><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-history"></use></svg><h2 id="agents-heading">Agent activity</h2></div><p class="meta">Most recent events first.</p></div><div class="legend"><span><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg> Started</span><span><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg> Finished</span></div></div>
+ <ul id="events" class="entry-list timeline"></ul>
+ <details id="older-activity" hidden>
+  <summary><svg class="icon" aria-hidden="true"><use href="#icon-history"></use></svg><span id="older-label">Earlier activity</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+  <ul id="older-events" class="entry-list timeline"></ul>
+ </details>
 </section>
-<section aria-labelledby="agents-heading"><h2 id="agents-heading">Agent activity</h2><ul id="events"></ul></section>
-<section aria-labelledby="result-heading"><h2 id="result-heading">Latest checkpoint</h2><ul id="results"></ul></section>
-<footer><p>Agent starts and stops are posted to <code>main</code> as they are observed. Research checkpoints are posted hourly. Times are shown in Pacific time (PST or PDT).</p></footer>
+<footer><svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg><p>Agent starts and stops are posted to <code>main</code> as they are observed. Research checkpoints are posted hourly. Times are shown in Pacific time (PST or PDT).</p></footer>
 <noscript><p>JavaScript is off. Read the <a href="status.json">timestamped status JSON</a> or the <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">research ledger</a>.</p></noscript>
 </main>
 </body>
