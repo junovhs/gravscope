@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T23:32:04.959Z",
+  "observed_at": "2026-12-03T23:38:02.484Z",
   "valid_until": "2026-12-04T00:16:28.991Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 29,
     "published_fields": 36,
@@ -18,8 +18,8 @@
     },
     {
       "title": "0332−2749 wider Webb search",
-      "state": "working",
-      "detail": "Screening the broader field beyond earlier targeted checks."
+      "state": "complete",
+      "detail": "117 centers and 70 seven-band views; no repeated source passed. Evidence preserved."
     },
     {
       "title": "PRIMER-UDS spectrum-first pilot",
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 39,
+  "completed_agents": 40,
   "agents": [
     {
       "id": "jwst",
@@ -184,9 +184,9 @@
     {
       "id": "beacon0332-1530",
       "title": "0332−2749 wider Webb search",
-      "assignment": "Screening the broader field beyond earlier targeted checks.",
-      "state": "running",
-      "changed_at": "2026-12-03T23:32:04.959Z"
+      "assignment": "117 centers and 70 seven-band views; no repeated source passed. Evidence preserved.",
+      "state": "finished",
+      "changed_at": "2026-12-03T23:38:02.484Z"
     },
     {
       "id": "primer-1530",
@@ -197,12 +197,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T19:37:45.301Z",
-      "agent": "0015−3034 counterimage test",
-      "event": "Finished",
-      "detail": "No forecast in the three strict tests matched the withheld image’s position and broad brightness. The two-image candidate is parked."
-    },
     {
       "at": "2026-12-03T19:38:11.945Z",
       "agent": "BEACON second pass",
@@ -340,12 +334,18 @@
       "agent": "PRIMER-UDS spectrum-first pilot",
       "event": "Started",
       "detail": "Checking redshift-selected neighborhoods with native images and weights."
+    },
+    {
+      "at": "2026-12-03T23:38:02.484Z",
+      "agent": "0332−2749 wider Webb search",
+      "event": "Finished",
+      "detail": "117 centers and 70 seven-band views; no repeated source passed. Evidence preserved."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Checking a complementary BEACON field and verifying the three parallel search lanes.",
+    "assignment": "Testing the archived 0055−3749 pair against independent point-source and lens models.",
     "changed_at": "2026-12-03T23:31:28.991Z",
     "valid_until": "2026-12-04T00:16:28.991Z"
   }
