@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:30:49.505Z",
+  "observed_at": "2026-12-03T17:31:56.999Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
   "active_agents": 3,
@@ -211,8 +211,8 @@
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Checking the last BEACON results and current archive coverage before opening the next fields.",
-    "changed_at": "2026-12-03T17:29:28.122Z",
+    "assignment": "Checking released AnomalyMatch classifications against JWST archive coverage to find overlooked or unresolved targets.",
+    "changed_at": "2026-12-03T17:31:56.999Z",
     "valid_until": "2026-12-03T18:04:28.122Z"
   }
 }
