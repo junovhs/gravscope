@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:36:46.395Z",
+  "observed_at": "2026-12-03T18:38:58.841Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
   "active_agents": 3,
   "coverage": {
-    "visual_fields": 18,
+    "visual_fields": 20,
     "published_fields": 36,
     "archive_fields": 44
   },
@@ -13,28 +13,28 @@
   "workstreams": [],
   "results": [
     {
-      "title": "9:30 a.m. PST run: 18 visual pilots completed to date",
-      "detail": "Three new BEACON fields added; 324 top morphology stamps and 161 selected pairs reviewed this run. No new lens confirmed.",
-      "at": "2026-12-03T17:53:07.374Z",
+      "title": "20 published BEACON fields have a visual pilot",
+      "detail": "Two fresh fields and eight targeted distant galaxies in this checkpoint. No lens advanced.",
+      "at": "2026-12-03T18:38:58.841Z",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md"
     },
     {
-      "title": "2059−4247 visual pilot",
-      "detail": "Best high-redshift-looking arrangement follows one continuous galaxy and is chromatic. The ordinary-source reserve is unvalidated.",
-      "at": "2026-12-03T17:53:07.374Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2059-4247/README.md"
+      "title": "Shared Webb area measured from real pixels",
+      "detail": "Adjacent northern pointings overlap by about 34%, not the 49% suggested by their catalog outlines.",
+      "at": "2026-12-03T18:38:58.841Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-native-overlap/README.md"
     },
     {
-      "title": "1230+2702 visual pilot",
-      "detail": "Plausible geometry and some brightness agreement, but no resolved repeat or securely established foreground mass.",
-      "at": "2026-12-03T17:53:07.374Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1230%2B2702/README.md"
+      "title": "A convincing-looking split failed the withheld-image test",
+      "detail": "No trial correctly predicted the second knot in the 1227+2157 proposal at the prespecified tolerance.",
+      "at": "2026-12-03T18:38:58.841Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1227%2B2157/README.md"
     },
     {
-      "title": "Published Euclid and AnomalyMatch selections checked",
-      "detail": "Native image and coverage review rejected or parked all examined leads. Published L009851 is not new and counterimage coverage was clipped.",
-      "at": "2026-12-03T17:53:07.374Z",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/euclid-ranked-overlap/README.md"
+      "title": "Detector defects exposed in 2316−5910",
+      "detail": "Independent empirical point-spread functions helped reject several apparent high-redshift sources.",
+      "at": "2026-12-03T18:38:58.841Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md"
     }
   ],
   "coordinator_active": true,
@@ -211,8 +211,8 @@
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Measuring actual sky overlap in two adjacent Webb fields so shared pixels are not counted as independent search area.",
-    "changed_at": "2026-12-03T18:31:35.465Z",
+    "assignment": "Verifying published findings and comparing candidate results from the three active Webb searches.",
+    "changed_at": "2026-12-03T18:38:58.841Z",
     "valid_until": "2026-12-03T19:03:57.780Z"
   }
 }
