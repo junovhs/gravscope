@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T22:39:18.480Z",
+  "observed_at": "2026-12-03T22:39:42.065Z",
   "valid_until": "2026-12-03T23:15:43.334Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 27,
     "published_fields": 36,
@@ -65,7 +65,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 38,
+  "completed_agents": 39,
   "agents": [
     {
       "id": "jwst",
@@ -168,9 +168,9 @@
     {
       "id": "beacon-1420-wave",
       "title": "Complementary 1420+5252 review",
-      "assignment": "Rebuilding original review exclusions and checking adjacency before selecting a disjoint complementary sample.",
-      "state": "running",
-      "changed_at": "2026-12-03T22:31:53.650Z"
+      "assignment": "104 additional centers and nine separate source-first neighborhoods. The strongest cases failed held-out or brightness predictions.",
+      "state": "finished",
+      "changed_at": "2026-12-03T22:39:42.065Z"
     },
     {
       "id": "spectrum-south-wave",
@@ -181,12 +181,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T19:30:09.560Z",
-      "agent": "0015−3034 counterimage test",
-      "event": "Started",
-      "detail": "Fitting only the brighter object and foreground light, then testing what the model predicts where the second image was withheld."
-    },
     {
       "at": "2026-12-03T19:30:23.608Z",
       "agent": "1329+4709 exclusive Webb sky",
@@ -324,6 +318,12 @@
       "agent": "Southern JADES spectrum-first checks",
       "event": "Finished",
       "detail": "Examined 27 secure-redshift pairs in 162 native FITS views. Even the best spectral pair failed repeated-image checks."
+    },
+    {
+      "at": "2026-12-03T22:39:42.065Z",
+      "agent": "Complementary 1420+5252 review",
+      "event": "Finished",
+      "detail": "104 additional centers and nine separate source-first neighborhoods. The strongest cases failed held-out or brightness predictions."
     }
   ],
   "next_checkpoint_at": "2026-12-03T22:30:00Z",
