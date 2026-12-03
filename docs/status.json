@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:08:02.707Z",
-  "valid_until": "2026-12-03T17:38:02.707Z",
+  "observed_at": "2026-12-03T17:08:30.811Z",
+  "valid_until": "2026-12-03T17:38:30.811Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 14,
     "published_fields": 36,
@@ -18,8 +18,8 @@
     },
     {
       "title": "Euclid × JWST",
-      "state": "working",
-      "detail": "Testing a withheld-image prediction for the COSMOS reserve 14138/14363."
+      "state": "review",
+      "detail": "The withheld COSMOS image does not establish a lens. An independent compact source fits at least as well; the pair is parked in reserve."
     },
     {
       "title": "Detector calibration",
@@ -59,7 +59,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 7,
+  "completed_agents": 8,
   "agents": [
     {
       "id": "jwst",
@@ -71,9 +71,9 @@
     {
       "id": "euclid",
       "title": "Euclid × JWST",
-      "state": "running",
-      "assignment": "Testing a withheld-image prediction for the COSMOS reserve 14138/14363.",
-      "changed_at": "2026-12-03T17:04:49.556Z"
+      "state": "finished",
+      "assignment": "The withheld COSMOS image does not establish a lens. An independent compact source fits at least as well; the pair is parked in reserve.",
+      "changed_at": "2026-12-03T17:08:30.811Z"
     },
     {
       "id": "egs",
@@ -143,6 +143,12 @@
       "agent": "JWST candidate search",
       "event": "Finished",
       "detail": "Screened 0442−4613: 108 morphology and 10 pair stamps; none advanced. Documented diffraction contamination and one ordinary reserve."
+    },
+    {
+      "at": "2026-12-03T17:08:30.811Z",
+      "agent": "Euclid × JWST",
+      "event": "Finished",
+      "detail": "The withheld COSMOS image does not establish a lens. An independent compact source fits at least as well; the pair is parked in reserve."
     }
   ]
 }
