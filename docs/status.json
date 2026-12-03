@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T21:38:38.562Z",
+  "observed_at": "2026-12-03T21:39:15.641Z",
   "valid_until": "2026-12-03T22:16:34.769Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 25,
     "published_fields": 36,
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 34,
+  "completed_agents": 35,
   "agents": [
     {
       "id": "jwst",
@@ -142,9 +142,9 @@
     {
       "id": "beacon-early-revisit-wave",
       "title": "Complementary BEACON 0860+3857 review",
-      "assignment": "Checking original visual sample and native FITS to identify genuinely new centers.",
-      "state": "running",
-      "changed_at": "2026-12-03T21:32:35.220Z"
+      "assignment": "Reviewed 104 additional centers and one separate high-redshift neighborhood. The strongest apparent pairs did not pass brightness, color or position tests.",
+      "state": "finished",
+      "changed_at": "2026-12-03T21:39:15.641Z"
     },
     {
       "id": "spectrum-first-wave",
@@ -155,12 +155,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T18:36:12.429Z",
-      "agent": "1227+2157 first visual pilot",
-      "event": "Finished",
-      "detail": "Reviewed 108 image stamps, 48 pair stamps and 64 native cuts. The strongest two-lobe pairing failed its withheld-image test."
-    },
     {
       "at": "2026-12-03T18:36:20.311Z",
       "agent": "0332−2745 remaining published sources",
@@ -298,6 +292,12 @@
       "agent": "Independent spectrum-first Webb search",
       "event": "Finished",
       "detail": "Reviewed 10 secure foreground/background pairs in 50 native-filter views. The strongest repeat did not survive foreground subtraction."
+    },
+    {
+      "at": "2026-12-03T21:39:15.641Z",
+      "agent": "Complementary BEACON 0860+3857 review",
+      "event": "Finished",
+      "detail": "Reviewed 104 additional centers and one separate high-redshift neighborhood. The strongest apparent pairs did not pass brightness, color or position tests."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
