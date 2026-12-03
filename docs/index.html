@@ -6,273 +6,285 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Gravscope searches public JWST and Euclid imagery for natural gravitational telescopes—and showcases the remarkable galaxies we uncover along the way.">
 <title>Gravscope · Finding nature’s telescopes</title>
-<link rel="stylesheet" href="status.css?v=20261203-6">
+<link rel="stylesheet" href="status.css?v=20261203-7">
 <script src="visuals.js?v=1" defer></script>
 <script src="status.js?v=20261203-5" defer></script>
 </head>
 <body>
-<!-- Inline stroke icons adapted from Lucide (ISC; portions Feather, MIT).
-     https://github.com/lucide-icons/lucide/blob/main/LICENSE -->
-<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs><symbol id="icon-telescope" viewBox="0 0 24 24"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.712l-.588-2.747a.934.934 0 0 1 .712-1.108l6.18-1.318m3.108-1.79 6.442-1.374a.934.934 0 0 1 1.108.712l.588 2.747a.934.934 0 0 1-.712 1.108l-6.442 1.374"/><path d="m9.5 13 3 7m.5-8-3.5 8M12 12l4 8"/><rect x="9" y="5" width="4" height="9" rx="1" transform="rotate(-12 11 9.5)"/></symbol><symbol id="icon-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="icon-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol><symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="icon-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></symbol><symbol id="icon-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4m8-10-4 12"/></symbol><symbol id="icon-external" viewBox="0 0 24 24"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol><symbol id="icon-radar" viewBox="0 0 24 24"><path d="M19.07 4.93A10 10 0 1 0 21.94 13M12 2v4m0 6 8-8"/><circle cx="12" cy="12" r="2"/><path d="M12 6a6 6 0 1 0 6 6"/></symbol><symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="icon-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8V4Z"/></symbol><symbol id="icon-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></symbol><symbol id="icon-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 2.65 6.35M3 12V4m0 8h8m1-4v5l3 2"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></symbol><symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol></defs></svg>
+<!-- Inline stroke icons adapted from Lucide (ISC; portions Feather, MIT). -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs><symbol id="icon-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="icon-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol><symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="icon-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></symbol><symbol id="icon-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4m8-10-4 12"/></symbol><symbol id="icon-external" viewBox="0 0 24 24"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol><symbol id="icon-radar" viewBox="0 0 24 24"><path d="M19.07 4.93A10 10 0 1 0 21.94 13M12 2v4m0 6 8-8"/><circle cx="12" cy="12" r="2"/><path d="M12 6a6 6 0 1 0 6 6"/></symbol><symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="icon-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8V4Z"/></symbol><symbol id="icon-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></symbol><symbol id="icon-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 2.65 6.35M3 12V4m0 8h8m1-4v5l3 2"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></symbol><symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol></defs></svg>
 
-<main>
-<header class="hero">
+<header class="site-header">
  <div class="topbar">
-  <a class="brand" href="./"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg><span>GRAVSCOPE</span><span class="brand-divider"></span><span class="brand-sub">Open JWST &amp; Euclid search</span></a>
+  <a class="brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">JWST &amp; Euclid Open Search</span></a>
   <nav class="links" aria-label="Primary navigation">
-   <a href="#case-study"><svg class="icon" aria-hidden="true"><use href="#icon-telescope"></use></svg>Case study</a>
-   <a href="#gallery"><svg class="icon" aria-hidden="true"><use href="#icon-layers"></use></svg>Gallery</a>
-   <a href="#workspace" data-jump-tab="live"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg>Live search</a>
-   <a href="#workspace" data-jump-tab="how"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>How it works</a>
-   <a href="https://github.com/junovhs/gravscope"><svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>GitHub<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
+   <a href="#case-study">Case Study</a>
+   <a href="#gallery">Gallery</a>
+   <a href="#workspace" data-jump-tab="live">Live Search</a>
+   <a href="#workspace" data-jump-tab="how">How It Works</a>
+   <a href="https://github.com/junovhs/gravscope">GitHub<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
   </nav>
  </div>
+</header>
 
- <div class="hero-body">
-  <div class="hero-copy">
-   <p class="kicker"><span class="eyebrow-dot"></span> OPEN ASTRONOMY · JWST + EUCLID</p>
-   <h1>Hunting for nature’s <em>telescopes.</em></h1>
-   <p class="lede">We scan public James Webb and Euclid data for gravitational lenses that can magnify the early universe—and stop to study the remarkable galaxies we uncover along the way.</p>
-   <div class="hero-actions">
-    <a class="intro-button primary" href="#case-study">Explore Case Study #01 ↓</a>
-    <a class="intro-button secondary" href="#workspace" data-jump-tab="live"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg>Live research</a>
+<main>
+<!-- =========================================================================
+     FULL-BLEED CINEMATIC HERO
+     ========================================================================= -->
+<section class="hero-band">
+ <div class="hero-inner">
+  <div>
+   <p class="kicker">OPEN ASTRONOMY · JWST + EUCLID</p>
+   <h1>Hunting for nature’s telescopes.</h1>
+   <p class="lede">Gravscope scans public James Webb and Euclid mosaics for gravitational lenses that can magnify the early universe—and pauses to explore the extraordinary galaxies we uncover along the way.</p>
+   <div class="btn-row">
+    <a class="btn primary" href="#case-study">Explore Case Study #01</a>
+    <a class="btn" href="#workspace" data-jump-tab="live">Live Mission Status</a>
    </div>
   </div>
   <figure class="hero-observation" id="hero-observation">
    <a id="hero-image-link" href="deep-dives/26948.html"><img id="hero-image" src="deep-dives/assets/26948-8band-rgb.jpg" alt="Eight-band JWST/NIRCam portrait of barred spiral galaxy WISEA J132854.01+470717.8 (BEACON 26948)" fetchpriority="high"></a>
-   <figcaption><span class="visual-kicker">REAL WEBB DATA</span><strong id="hero-image-title">WISEA J132854.01+470717.8 (BEACON 26948)</strong><span id="hero-image-caption">8-band JWST/NIRCam Lupton composite · massive barred spiral seen 6.4 Gyr ago (not a confirmed lens).</span></figcaption>
+   <figcaption>
+    <span class="visual-kicker">FEATURED WEBB OBSERVATION</span>
+    <strong id="hero-image-title">WISEA J132854.01+470717.8 (BEACON 26948)</strong>
+    <span id="hero-image-caption">8-band JWST/NIRCam Lupton composite · massive barred spiral seen 6.4 Gyr ago (not a confirmed lens).</span>
+   </figcaption>
   </figure>
  </div>
-</header>
+</section>
 
 <!-- =========================================================================
-     FEATURED CASE STUDY #01 — LEAD WITH WHAT'S COOL
+     CASE STUDY #01 — FLAT NASA/STScI EDITORIAL FEATURE
      ========================================================================= -->
-<section class="case-study panel" id="case-study" aria-labelledby="cs-heading">
- <div class="cs-head">
-  <div>
-   <div class="cs-pills">
-    <span class="visual-kicker">CASE STUDY #01 · DEEP DIVE</span>
-    <span class="badge warning">Not a lens · Barred spiral</span>
-    <span class="cs-chip">Canes Venatici · z<sub>phot</sub> = 0.687</span>
+<section class="band alt" id="case-study" aria-labelledby="cs-heading">
+ <div class="wrap">
+  <div class="band-head">
+   <div>
+    <p class="kicker gold">CASE STUDY #01 · DEEP DIVE</p>
+    <h2 id="cs-heading">WISEA J132854.01+470717.8</h2>
+    <div class="cs-meta-line">
+     <span>BEACON 1329+4709 / Object 26948</span>
+     <span>Canes Venatici · z<sub>phot</sub> = 0.687</span>
+     <span class="cs-status">Not a confirmed lens · Grand-design barred spiral</span>
+    </div>
+    <p>When the light in this James Webb photograph began its journey toward us, <strong>Earth did not exist yet</strong>. Traveling for 6.4 billion years across an expanding universe, it reveals a massive barred spiral galaxy—two to three times heavier than the Milky Way—with a glowing blue stellar nursery over 2,000 light-years wide tucked into its northern arm.</p>
    </div>
-   <h2 id="cs-heading">WISEA J132854.01+470717.8 <span class="cs-id">BEACON 1329+4709 / 26948</span></h2>
-   <p class="cs-subtitle">A 145-billion-solar-mass barred spiral seen 6.4 billion years ago—1.88 billion years before Earth existed—hosting an intensely blue, 2,200-light-year Hα-bright star-forming super-complex in its northern arm.</p>
+   <a class="text-link" href="deep-dives/26948.html">Read full technical exposé &amp; tables →</a>
   </div>
-  <a class="intro-button secondary" href="deep-dives/26948.html">Full technical exposé &amp; tables ↗</a>
- </div>
 
- <!-- Interactive 4-View JWST Explorer -->
- <div class="cs-viewer">
+  <!-- Interactive 4-View JWST Stage -->
   <div class="cs-tabs" role="tablist" aria-label="26948 imagery views">
-   <button class="cs-tab active" role="tab" aria-selected="true" data-src="deep-dives/assets/26948-8band-rgb.jpg" data-cap="8-band JWST/NIRCam Lupton RGB (F090W–F444W), 8.2″ × 8.2″ (~196,000 ly across). Source-masked 1/f destriping &amp; low-SNR sky chroma damping." data-fit="square">8-Band Portrait</button>
-   <button class="cs-tab" role="tab" aria-selected="false" data-src="deep-dives/assets/26948-showcase.jpg" data-cap="Left: 8-band RGB with N-knot marked. Center: Elliptical-profile subtraction exposing the 51,000-ly bar &amp; unwinding arms. Right: Blue-excess map (F150W − 0.35×F444W)." data-fit="wide">3-Panel Anatomy</button>
-   <button class="cs-tab" role="tab" aria-selected="false" data-src="deep-dives/assets/26948-nknot-zoom.jpg" data-cap="Ultra-resolution 2.24″ (~53,300 ly) zoom on N-knot across the sharpest SW bands (F090W 786 ly PSF, F115W redshifted Hα, F150W) + 8-iteration RL deconvolution. No AI upscaling." data-fit="wide">N-Knot Ultra-Zoom</button>
-   <button class="cs-tab" role="tab" aria-selected="false" data-src="deep-dives/assets/26948-sw-knot-atlas.jpg" data-cap="Left: Conservative RL-deconvolved SW RGB labeling top star-forming knots K1 (N-knot), K2 (bar end), K3 (SW outer arm). Right: Continuum-subtracted young-stellar / Hα map." data-fit="wide">Spiral-Arm Knot Atlas</button>
+   <button class="cs-tab active" role="tab" aria-selected="true" data-src="deep-dives/assets/26948-8band-rgb.jpg" data-cap="Eight-band JWST/NIRCam Lupton RGB (F090W–F444W), 8.2″ × 8.2″ (~196,000 light-years across). Source-masked 1/f destriping and low-SNR sky chroma damping." data-fit="square">8-Band Portrait</button>
+   <button class="cs-tab" role="tab" aria-selected="false" data-src="deep-dives/assets/26948-showcase.jpg" data-cap="Left: 8-band RGB with N-knot marked. Center: Elliptical-profile subtraction exposing the 51,000-ly bar and unwinding spiral arms. Right: Blue-excess map (F150W − 0.35×F444W)." data-fit="wide">3-Panel Anatomy</button>
+   <button class="cs-tab" role="tab" aria-selected="false" data-src="deep-dives/assets/26948-nknot-zoom.jpg" data-cap="Ultra-resolution 2.24″ (~53,300 ly) zoom on N-knot across the sharpest short-wavelength bands (F090W 786 ly PSF, F115W redshifted Hα, F150W) plus conservative 8-iteration RL deconvolution. No AI upscaling." data-fit="wide">N-Knot Ultra-Zoom</button>
+   <button class="cs-tab" role="tab" aria-selected="false" data-src="deep-dives/assets/26948-sw-knot-atlas.jpg" data-cap="Left: RL-deconvolved short-wavelength RGB labeling top star-forming knots K1 (N-knot), K2 (bar end), and K3 (SW outer arm). Right: Continuum-subtracted young-stellar / Hα map." data-fit="wide">Spiral-Arm Knot Atlas</button>
   </div>
+
   <figure class="cs-stage">
-   <img id="cs-img" class="fit-square" src="deep-dives/assets/26948-8band-rgb.jpg" alt="Eight-band JWST/NIRCam view of WISEA J132854.01+470717.8 (BEACON 26948)" data-lightbox>
-   <figcaption id="cs-cap">8-band JWST/NIRCam Lupton RGB (F090W–F444W), 8.2″ × 8.2″ (~196,000 ly across). Source-masked 1/f destriping &amp; low-SNR sky chroma damping.</figcaption>
-  </figure>
- </div>
-
- <!-- 4 Glanceable Key Stats -->
- <dl class="cs-stats">
-  <div><dt>Light-travel time</dt><dd class="mint">6.415 Gyr</dd><span>1.88 Gyr before Earth</span></div>
-  <div><dt>Comoving distance</dt><dd class="blue">8.286 Gly</dd><span>23,812 ly / arcsec</span></div>
-  <div><dt>Stellar mass (FAST++)</dt><dd class="gold">~145B M☉</dd><span>~2–3× Milky Way</span></div>
-  <div><dt>N-knot intrinsic size</dt><dd>~2,250 ly</dd><span>+31% F115W Hα bump</span></div>
- </dl>
-
- <!-- 2 Compact Visual Science Cards -->
- <div class="cs-graphics">
-  <article class="cs-card">
-   <div class="cs-card-head"><h3>8-Band Spectrum &amp; Independent Audit</h3><span class="cs-mini">χ² = 0.583</span></div>
-   <p>Both MAST photometry and our independent 2.77″ raw-pixel check peak cleanly in <code>F277W</code>—exactly where the 1.6 µm stellar bump lands at <code>z = 0.687</code>—confirming the SED despite SExtractor extraction flags 18/19.</p>
-   <svg class="cs-svg" viewBox="0 0 460 175" role="img" aria-label="Eight-band JWST SED peaking at F277W">
-    <rect width="460" height="175" rx="10" fill="#09121c"/>
-    <line x1="258" y1="16" x2="258" y2="140" stroke="#f3ca89" stroke-dasharray="4 4"/>
-    <text x="264" y="27" fill="#f3ca89" font-size="9.5" font-family="ui-monospace,monospace">1.6 µm bump (2.70 µm)</text>
-    <g stroke="#203243"><line x1="46" y1="140" x2="438" y2="140"/><line x1="46" y1="98" x2="438" y2="98" stroke-dasharray="3 4"/><line x1="46" y1="56" x2="438" y2="56" stroke-dasharray="3 4"/></g>
-    <g fill="#8da4b5" font-size="9.5" font-family="ui-monospace,monospace" text-anchor="end"><text x="40" y="143">0</text><text x="40" y="101">100</text><text x="40" y="59">200 µJy</text></g>
-    <polyline fill="none" stroke="#83e6cf" stroke-width="2.4" points="68,129 93,120 128,108 177,91 252,74 328,79 380,92 413,96"/>
-    <polyline fill="none" stroke="#9bc5fa" stroke-width="1.8" stroke-dasharray="5 3" points="68,131 93,119 128,109 177,91 252,68 328,78 380,97 413,98"/>
-    <g fill="#83e6cf"><circle cx="68" cy="129" r="3.5"/><circle cx="93" cy="120" r="3.5"/><circle cx="128" cy="108" r="3.5"/><circle cx="177" cy="91" r="3.5"/><circle cx="252" cy="74" r="4.2"/><circle cx="328" cy="79" r="3.5"/><circle cx="380" cy="92" r="3.5"/><circle cx="413" cy="96" r="3.5"/></g>
-    <g fill="#8da4b5" font-size="9.5" font-family="ui-monospace,monospace" text-anchor="middle"><text x="68" y="158">0.9</text><text x="128" y="158">1.5</text><text x="177" y="158">2.0</text><text x="252" y="158">2.8</text><text x="328" y="158">3.6</text><text x="413" y="158">4.4 µm</text></g>
-   </svg>
-  </article>
-
-  <article class="cs-card">
-   <div class="cs-card-head"><h3>What We Found Inside N-Knot</h3><span class="cs-mini">F115W = 24.94 AB</span></div>
-   <p>Isolating <code>N-knot</code> from the northern spiral arm (43,500 ly from the core) shows <strong>both</strong> a <strong>+31.3% flux jump in <code>F115W</code></strong> (where Hα lands at <code>1.107 µm</code>) and a matching <code>F277W</code> stellar peak—strongly indicating an in-situ giant star-forming nursery (~3–4× the Tarantula Nebula) rather than a foreground star or background lens.</p>
-   <div class="cs-knot-bars">
-    <div class="cs-kb"><span>K1 · N-knot (43.5 kly)</span><div class="cs-kb-track"><div class="cs-kb-fill mint" style="width:100%"></div></div><strong>0.358 µJy</strong></div>
-    <div class="cs-kb"><span>K2 · Bar end (25.1 kly)</span><div class="cs-kb-track"><div class="cs-kb-fill gold" style="width:43%"></div></div><strong>0.153 µJy</strong></div>
-    <div class="cs-kb"><span>K3 · SW arm (54.8 kly)</span><div class="cs-kb-track"><div class="cs-kb-fill blue" style="width:42%"></div></div><strong>0.149 µJy</strong></div>
+   <div class="cs-stage-frame">
+    <img id="cs-img" class="fit-square" src="deep-dives/assets/26948-8band-rgb.jpg" alt="Eight-band JWST/NIRCam portrait of WISEA J132854.01+470717.8 (BEACON 26948)" data-lightbox>
    </div>
-   <p class="cs-footnote">Continuum-subtracted <code>F115W</code> fluxes (`>6.5σ`). K3 on the opposite arm also shows a strong Hα bump (<code>F115W−F150W = −0.24 mag</code>). <a href="deep-dives/26948.html#nknot">See full knot tables →</a></p>
-  </article>
+   <figcaption id="cs-cap">Eight-band JWST/NIRCam Lupton RGB (F090W–F444W), 8.2″ × 8.2″ (~196,000 light-years across). Source-masked 1/f destriping and low-SNR sky chroma damping. Click image to zoom.</figcaption>
+  </figure>
+
+  <!-- Clean Hairline Stat Strip -->
+  <dl class="stat-strip">
+   <div><dt>Light-travel time</dt><dd>6.415 Gyr</dd><span>1.88 Gyr before Earth</span></div>
+   <div><dt>Comoving distance</dt><dd>8.286 Gly</dd><span>23,812 ly / arcsec</span></div>
+   <div><dt>Est. stellar mass</dt><dd>~145B M☉</dd><span>FAST++ (~2–3× Milky Way)</span></div>
+   <div><dt>N-knot diameter</dt><dd>~2,250 ly</dd><span>+31% F115W Hα excess</span></div>
+  </dl>
+
+  <!-- Open 2-Column Editorial Analysis & Graphics -->
+  <div class="editorial-cols">
+   <div class="editorial-block">
+    <h3>How we know how far away it is</h3>
+    <p>Mature stars naturally shine brightest in a specific infrared wavelength (around 1.6 microns). As the universe expands, it stretches that light to longer wavelengths—like a cosmic redshift ruler. In Webb’s eight filters, this galaxy’s light peaks sharply at <strong>2.77 microns</strong> (<code>F277W</code>), placing it at <strong>z<sub>phot</sub> = 0.687</strong> (6.4 billion years ago). Our independent raw-pixel check reproduces the official MAST catalog curve even after auditing its extraction flags (18/19).</p>
+    <svg class="chart-svg" viewBox="0 0 460 175" role="img" aria-label="Eight-band JWST SED of BEACON 26948 peaking in F277W">
+     <rect width="460" height="175" fill="#05070b" stroke="rgba(255,255,255,0.12)"/>
+     <line x1="258" y1="16" x2="258" y2="140" stroke="#f0c36d" stroke-dasharray="4 4"/>
+     <text x="264" y="27" fill="#f0c36d" font-size="9.5" font-family="ui-monospace,monospace">1.6 µm starlight peak (2.70 µm)</text>
+     <g stroke="rgba(255,255,255,0.12)"><line x1="46" y1="140" x2="438" y2="140"/><line x1="46" y1="98" x2="438" y2="98" stroke-dasharray="3 4"/><line x1="46" y1="56" x2="438" y2="56" stroke-dasharray="3 4"/></g>
+     <g fill="#8a95a5" font-size="9.5" font-family="ui-monospace,monospace" text-anchor="end"><text x="40" y="143">0</text><text x="40" y="101">100</text><text x="40" y="59">200 µJy</text></g>
+     <polyline fill="none" stroke="#ffffff" stroke-width="2.2" points="68,129 93,120 128,108 177,91 252,74 328,79 380,92 413,96"/>
+     <polyline fill="none" stroke="#4ea1ff" stroke-width="1.8" stroke-dasharray="5 3" points="68,131 93,119 128,109 177,91 252,68 328,78 380,97 413,98"/>
+     <g fill="#ffffff"><circle cx="68" cy="129" r="3.2"/><circle cx="93" cy="120" r="3.2"/><circle cx="128" cy="108" r="3.2"/><circle cx="177" cy="91" r="3.2"/><circle cx="252" cy="74" r="4" fill="#fc3d21"/><circle cx="328" cy="79" r="3.2"/><circle cx="380" cy="92" r="3.2"/><circle cx="413" cy="96" r="3.2"/></g>
+     <g fill="#8a95a5" font-size="9.5" font-family="ui-monospace,monospace" text-anchor="middle"><text x="68" y="158">0.9</text><text x="128" y="158">1.5</text><text x="177" y="158">2.0</text><text x="252" y="158">2.8</text><text x="328" y="158">3.6</text><text x="413" y="158">4.4 µm</text></g>
+    </svg>
+    <p class="meta" style="margin-top:.5rem">Solid white: official MAST BEACON DR2 catalog (χ² = 0.583) · Dashed blue: independent 2.77″ raw-pixel check.</p>
+   </div>
+
+   <div class="editorial-block">
+    <h3>What is that bright blue knot in the northern arm?</h3>
+    <p>At first glance, the luminous knot 43,500 light-years from the center could be a foreground star or a distant background galaxy. When we isolated its light from the surrounding arm, two clues lined up at once: it jumps <strong>+31.3% brighter</strong> in the exact filter (<code>F115W</code>) where glowing hydrogen gas from newborn stars (Hα) lands at this galaxy’s distance—and its longer-wave light peaks in <code>F277W</code> just like the rest of the galaxy. Measuring its width across Webb’s sharpest filters puts its true diameter at <strong>~2,100–2,650 light-years</strong>—a colossal stellar nursery three to four times bigger than the Tarantula Nebula.</p>
+    <div class="knot-bars" aria-label="Top spiral-arm star-forming knots in F115W">
+     <div class="kb-row"><span>K1 · N-knot (43.5 kly)</span><div class="kb-track"><div class="kb-fill red" style="width:100%"></div></div><strong>0.358 µJy</strong></div>
+     <div class="kb-row"><span>K2 · Bar end (25.1 kly)</span><div class="kb-track"><div class="kb-fill gold" style="width:43%"></div></div><strong>0.153 µJy</strong></div>
+     <div class="kb-row"><span>K3 · SW arm (54.8 kly)</span><div class="kb-track"><div class="kb-fill" style="width:42%"></div></div><strong>0.149 µJy</strong></div>
+    </div>
+    <p class="meta">Brightest star-forming knots (&gt;6.5σ) in our continuum-subtracted <code>F115W</code> map. K3 on the opposite arm shows an even stronger hydrogen/blue excess. <a href="deep-dives/26948.html#nknot">Read the full N-knot analysis →</a></p>
+   </div>
+  </div>
  </div>
 </section>
 
 <!-- =========================================================================
-     VISUAL GALLERY — CURATED HIGHLIGHTS + AUTOMATED LIVE FEED
+     GALLERY — CURATED HIGHLIGHTS + AUTOMATED LIVE FEED
      ========================================================================= -->
-<section class="visual-gallery panel" id="gallery" aria-labelledby="visual-heading">
- <div class="panel-head visual-gallery-head">
-  <div>
-   <p class="kicker">ALONG THE WAY · REAL TELESCOPE IMAGERY</p>
-   <h2 id="visual-heading">Inside the search</h2>
-   <p class="meta">Notable non-lens galaxies, technical reserves, and automated JWST/Euclid archive figures. Click any image to inspect full size.</p>
-  </div>
-  <a href="deep-dives/26948.html" class="intro-skip">Case Study #01 →</a>
- </div>
-
- <!-- Curated Spotlight Strip -->
- <div class="spotlight-grid">
-  <figure class="visual-card spotlight-card">
-   <a href="deep-dives/26948.html"><img src="deep-dives/assets/26948-8band-rgb.jpg" alt="BEACON 1329+4709 / 26948 barred spiral galaxy" loading="lazy"></a>
-   <figcaption>
-    <span class="visual-kicker">CASE STUDY #01 · BARRED SPIRAL</span>
-    <strong>WISEA J132854.01+470717.8 (26948)</strong>
-    <p>8-band Webb portrait · 51,000-ly bar and Hα-bright northern star-forming super-knot.</p>
-    <a href="deep-dives/26948.html">Open case study →</a>
-   </figcaption>
-  </figure>
-  <figure class="visual-card spotlight-card">
-   <a href="https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md"><img src="deep-dives/assets/3655-6band-rgb.jpg" alt="BEACON 2316-5910 / 3655 deep S-shaped tidal merger galaxy" loading="lazy" data-lightbox></a>
-   <figcaption>
-    <span class="visual-kicker">UP NEXT · DEEP DIVE #02</span>
-    <strong>BEACON 2316−5910 / 3655 “Question-Mark”</strong>
-    <p>6-band 28.2 AB Webb composite · dusty red core with a sweeping blue star-forming tidal plume (not a lens).</p>
-    <a href="https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md">Field report ↗</a>
-   </figcaption>
-  </figure>
-  <figure class="visual-card spotlight-card">
-   <a href="https://github.com/junovhs/gravscope/blob/main/docs/euclid-jwst-first-pilot.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/results/euclid-overlap/native-science-tiles.jpg" alt="Euclid DR1 VIS and near-infrared science cutouts" loading="lazy" data-lightbox></a>
-   <figcaption>
-    <span class="visual-kicker">EUCLID DR1 × WEBB PILOT</span>
-    <strong>Three patches of sky through Euclid’s eyes</strong>
-    <p>Verified VIS and Y/J/H archive cutouts targeting optically faint, NIR-only lens blind spots.</p>
-    <a href="https://github.com/junovhs/gravscope/blob/main/docs/euclid-jwst-first-pilot.md">Read the pilot ↗</a>
-   </figcaption>
-  </figure>
- </div>
-
- <!-- Automated Visual Feed (populated by visuals.js) -->
- <details class="gallery-drawer">
-  <summary><svg class="icon" aria-hidden="true"><use href="#icon-layers"></use></svg><span>More automated field previews &amp; checkpoint figures</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
-  <div id="visual-gallery" class="visual-gallery-grid" style="margin-top:.85rem">
-   <figure class="visual-card"><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/fields/0240-0253/17606-multiband.jpg" alt="Six views of a distant-looking red source" loading="lazy"></a><figcaption><span class="visual-kicker">OBSERVED DATA · ARCHIVE</span><strong>Six views of a distant-looking red source</strong><p>JWST/BEACON 0240−0253 · six-band display montage; watchlist object, not a confirmed lens.</p><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md">Read the evidence ↗</a></figcaption></figure>
-  </div>
-  <p id="visual-status" class="meta">Showing published archive figures. Automatically processed previews will appear when available.</p>
- </details>
-</section>
-
-<!-- =========================================================================
-     COMPACT TABBED WORKSPACE: LIVE SEARCH | HOW IT WORKS
-     ========================================================================= -->
-<section class="workspace" id="workspace" aria-label="Research dashboard and field guide">
- <div class="ws-bar" role="tablist" aria-label="Switch between live research and project overview">
-  <button class="ws-tab active" role="tab" aria-selected="true" data-tab="live"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg> Live research dashboard</button>
-  <button class="ws-tab" role="tab" aria-selected="false" data-tab="how"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg> How gravitational lensing works</button>
- </div>
-
- <!-- TAB 1: LIVE RESEARCH DASHBOARD -->
- <div class="ws-panel active" id="tab-live" role="tabpanel">
-  <div class="overview" id="research-status">
-   <div class="section-head overview-head">
-    <div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-activity"></use></svg><h2 id="status-heading">Live search status</h2><span id="freshness" class="badge" role="status">Loading</span></div>
-    <div class="timestamps"><div><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><p id="snapshot" class="meta"></p></div><div><svg class="icon" aria-hidden="true"><use href="#icon-calendar"></use></svg><p id="next-run" class="meta"></p></div></div>
+<section class="band" id="gallery" aria-labelledby="visual-heading">
+ <div class="wrap">
+  <div class="band-head">
+   <div>
+    <p class="kicker blue">OBSERVATIONS · ALONG THE WAY</p>
+    <h2 id="visual-heading">Inside the search</h2>
+    <p>Real JWST and Euclid imagery surfaced during our survey—from remarkable non-lens galaxies to multi-band archive tests. Click any image to inspect full size.</p>
    </div>
-   <p id="fetch-status" class="meta" aria-live="polite"></p>
-   <div class="metrics">
-    <article class="metric agents-metric"><div class="metric-top"><h3>Active research agents</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg></span></div><span class="metric-value" id="agents">–</span><p id="agents-note">No verified count yet.</p></article>
-    <article class="metric coverage-metric"><div class="metric-top"><h3>BEACON visual pilots</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg></span></div><span class="metric-value" id="coverage">–</span><progress id="coverage-progress" aria-label="Published BEACON fields visually piloted" hidden></progress><p id="coverage-note">Field count, not unique sky area.</p></article>
-    <article class="metric confirmed-metric"><div class="metric-top"><h3>New confirmed lenses</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg></span></div><span class="metric-value" id="confirmed">–</span><p>Candidate rankings are not discoveries.</p></article>
-   </div>
+   <a class="text-link" href="deep-dives/26948.html">Deep Dive #01 →</a>
   </div>
 
-  <div class="research-grid">
-   <section class="panel work-panel" aria-labelledby="work-heading">
-    <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-radar"></use></svg><h2 id="work-heading">Current work</h2></div><p class="meta" id="work-summary"></p></div>
-    <ul id="work" class="entry-list"></ul>
-   </section>
-   <section class="panel results-panel" aria-labelledby="result-heading">
-    <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-file"></use></svg><h2 id="result-heading">Latest checkpoint</h2></div><p class="meta">Research findings and supporting evidence.</p></div>
-    <ul id="results" class="entry-list"></ul>
-   </section>
+  <div class="gallery-grid">
+   <figure class="visual-card">
+    <a href="deep-dives/26948.html"><img src="deep-dives/assets/26948-8band-rgb.jpg" alt="BEACON 1329+4709 / 26948 barred spiral galaxy" loading="lazy"></a>
+    <figcaption>
+     <span class="visual-kicker">CASE STUDY #01 · BARRED SPIRAL</span>
+     <strong>WISEA J132854.01+470717.8 (26948)</strong>
+     <p>Eight-band Webb portrait showing a 51,000-ly bar and resolved Hα-bright northern star-forming knot.</p>
+     <a href="deep-dives/26948.html">Open case study →</a>
+    </figcaption>
+   </figure>
+   <figure class="visual-card">
+    <a href="https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md"><img src="deep-dives/assets/3655-6band-rgb.jpg" alt="BEACON 2316-5910 / 3655 deep S-shaped tidal merger galaxy" loading="lazy" data-lightbox></a>
+    <figcaption>
+     <span class="visual-kicker">UP NEXT · DEEP DIVE #02</span>
+     <strong>BEACON 2316−5910 / 3655 “Question-Mark”</strong>
+     <p>Six-band 28.2 AB Webb composite of a dusty red nucleus trailing a sweeping blue star-forming tidal plume.</p>
+     <a href="https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md">Field report ↗</a>
+    </figcaption>
+   </figure>
+   <figure class="visual-card">
+    <a href="https://github.com/junovhs/gravscope/blob/main/docs/euclid-jwst-first-pilot.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/results/euclid-overlap/native-science-tiles.jpg" alt="Euclid DR1 VIS and near-infrared science cutouts" loading="lazy" data-lightbox></a>
+    <figcaption>
+     <span class="visual-kicker">EUCLID DR1 × WEBB PILOT</span>
+     <strong>Three patches of sky through Euclid’s eyes</strong>
+     <p>Verified VIS and Y/J/H cutouts targeting optically faint, infrared-only gravitational-lens blind spots.</p>
+     <a href="https://github.com/junovhs/gravscope/blob/main/docs/euclid-jwst-first-pilot.md">Read the pilot ↗</a>
+    </figcaption>
+   </figure>
   </div>
 
-  <details class="panel activity-panel activity-drawer">
-   <summary class="activity-summary"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-history"></use></svg><span>Agent activity log</span><span class="meta" style="margin-left:.5rem">(expand timeline)</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
-   <div style="margin-top:.85rem">
-    <div class="legend" style="margin-bottom:.5rem"><span><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg> Started</span><span><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg> Finished</span></div>
-    <ul id="events" class="entry-list timeline"></ul>
-    <details id="older-activity" hidden>
-     <summary><svg class="icon" aria-hidden="true"><use href="#icon-history"></use></svg><span id="older-label">Earlier activity</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
-     <ul id="older-events" class="entry-list timeline"></ul>
-    </details>
+  <details>
+   <summary><span>Automated field previews &amp; recent checkpoint figures</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+   <div id="visual-gallery" class="visual-gallery-grid">
+    <figure class="visual-card"><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/fields/0240-0253/17606-multiband.jpg" alt="Six views of a distant-looking red source" loading="lazy"></a><figcaption><span class="visual-kicker">OBSERVED DATA · ARCHIVE</span><strong>Six views of a distant-looking red source</strong><p>JWST/BEACON 0240−0253 · six-band display montage; watchlist object, not a confirmed lens.</p><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md">Read the evidence ↗</a></figcaption></figure>
    </div>
+   <p id="visual-status" class="meta">Showing published archive figures. Automatically processed previews will appear when available.</p>
   </details>
  </div>
+</section>
 
- <!-- TAB 2: HOW IT WORKS (VISUAL & CONCISE) -->
- <div class="ws-panel" id="tab-how" role="tabpanel" hidden>
-  <div class="panel how-panel">
+<!-- =========================================================================
+     TABBED WORKSPACE: LIVE MISSION STATUS | HOW GRAVITATIONAL LENSING WORKS
+     ========================================================================= -->
+<section class="band alt" id="workspace" aria-label="Mission status and explainer">
+ <div class="wrap">
+  <div class="ws-bar" role="tablist" aria-label="Switch between live search status and lensing explainer">
+   <button class="ws-tab active" role="tab" aria-selected="true" data-tab="live">Live Mission Status</button>
+   <button class="ws-tab" role="tab" aria-selected="false" data-tab="how">How Gravitational Lensing Works</button>
+  </div>
+
+  <!-- TAB 1: LIVE MISSION STATUS -->
+  <div class="ws-panel active" id="tab-live" role="tabpanel">
+   <div id="research-status">
+    <div class="section-head">
+     <div class="heading-group"><h2 id="status-heading" style="font-size:1.35rem">Survey telemetry</h2><span id="freshness" class="badge" role="status">Loading</span></div>
+     <div class="timestamps"><div><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><p id="snapshot" class="meta"></p></div><div><svg class="icon" aria-hidden="true"><use href="#icon-calendar"></use></svg><p id="next-run" class="meta"></p></div></div>
+    </div>
+    <p id="fetch-status" class="meta" aria-live="polite"></p>
+
+    <div class="metrics">
+     <article class="metric agents-metric"><div class="metric-top"><h3>Active research agents</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg></span></div><span class="metric-value" id="agents">–</span><p id="agents-note">No verified count yet.</p></article>
+     <article class="metric coverage-metric"><div class="metric-top"><h3>BEACON visual pilots</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg></span></div><span class="metric-value" id="coverage">–</span><progress id="coverage-progress" aria-label="Published BEACON fields visually piloted" hidden></progress><p id="coverage-note">Field count, not unique sky area.</p></article>
+     <article class="metric confirmed-metric"><div class="metric-top"><h3>New confirmed lenses</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg></span></div><span class="metric-value" id="confirmed">–</span><p>Candidate rankings are not discoveries.</p></article>
+    </div>
+   </div>
+
+   <div class="research-grid">
+    <section aria-labelledby="work-heading">
+     <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-radar"></use></svg><h3 id="work-heading">Current work</h3></div><p class="meta" id="work-summary"></p></div>
+     <ul id="work" class="entry-list"></ul>
+    </section>
+    <section aria-labelledby="result-heading">
+     <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-file"></use></svg><h3 id="result-heading">Latest checkpoint</h3></div><p class="meta">Verified findings and supporting evidence.</p></div>
+     <ul id="results" class="entry-list"></ul>
+    </section>
+   </div>
+
+   <details>
+    <summary><span>Agent activity log</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+    <div style="padding-top:.5rem">
+     <div class="legend"><span><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg> Started</span><span><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg> Finished</span></div>
+     <ul id="events" class="entry-list"></ul>
+     <details id="older-activity" hidden>
+      <summary><span id="older-label">Earlier activity</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+      <ul id="older-events" class="entry-list"></ul>
+     </details>
+    </div>
+   </details>
+  </div>
+
+  <!-- TAB 2: HOW GRAVITATIONAL LENSING WORKS -->
+  <div class="ws-panel" id="tab-how" role="tabpanel" hidden>
    <div class="science-layout">
     <div>
-     <p class="kicker">THE BIG IDEA</p>
-     <h2 style="font-size:1.5rem;margin-bottom:.7rem">Gravity bends light. Sometimes it builds a telescope.</h2>
-     <p class="meta" style="font-size:.95rem;color:var(--sub);line-height:1.65;margin-bottom:.9rem">When a massive galaxy sits directly in front of a far more distant galaxy, its gravity curves spacetime and acts like a magnifying glass—stretching faint early-universe galaxies into arcs, multiple images, or Einstein rings.</p>
-     <p class="meta" style="font-size:.95rem;color:var(--sub);line-height:1.65">Gravscope searches public <strong>JWST</strong> and <strong>Euclid</strong> archives for previously undocumented lenses that enable genuinely new science, while strictly separating lens evidence from scientific utility—and sharing the extraordinary non-lens galaxies we meet along the way.</p>
+     <p class="kicker blue">THE PHYSICS</p>
+     <h2>Gravity bends light. Sometimes it builds a telescope.</h2>
+     <p class="lede" style="margin-top:.85rem">When a massive galaxy lies directly in front of a far more distant galaxy, its gravity curves spacetime—stretching faint early-universe light into arcs, multiple images, or Einstein rings.</p>
+     <p style="margin-top:.85rem;color:var(--sub);font-size:.95rem;line-height:1.68">Gravscope screens public <strong>JWST</strong> and <strong>Euclid</strong> archives for previously undocumented lenses that unlock genuinely new observations. Every candidate must survive withheld-image modeling, redshift ordering, and realistic non-lens competitors before advancing.</p>
     </div>
     <figure class="lensing-figure">
      <svg viewBox="0 0 440 254" role="img" aria-labelledby="lens-diagram-title" xmlns="http://www.w3.org/2000/svg">
       <title id="lens-diagram-title">How a foreground galaxy bends light</title>
       <defs>
-       <radialGradient id="intro-source-glow"><stop stop-color="#9bc5fa" stop-opacity=".45"/><stop offset="1" stop-color="#9bc5fa" stop-opacity="0"/></radialGradient>
-       <radialGradient id="intro-lens-glow"><stop stop-color="#f3ca89" stop-opacity=".36"/><stop offset="1" stop-color="#f3ca89" stop-opacity="0"/></radialGradient>
+       <radialGradient id="intro-source-glow"><stop stop-color="#4ea1ff" stop-opacity=".45"/><stop offset="1" stop-color="#4ea1ff" stop-opacity="0"/></radialGradient>
+       <radialGradient id="intro-lens-glow"><stop stop-color="#f0c36d" stop-opacity=".35"/><stop offset="1" stop-color="#f0c36d" stop-opacity="0"/></radialGradient>
       </defs>
-      <path d="M38 124H402" stroke="#43596b" stroke-dasharray="3 7"/>
+      <path d="M38 124H402" stroke="rgba(255,255,255,.22)" stroke-dasharray="3 7"/>
       <circle cx="48" cy="124" r="28" fill="url(#intro-source-glow)"/>
-      <ellipse cx="48" cy="124" rx="12" ry="5" transform="rotate(-28 48 124)" fill="#9bc5fa"/>
+      <ellipse cx="48" cy="124" rx="12" ry="5" transform="rotate(-28 48 124)" fill="#4ea1ff"/>
       <circle cx="220" cy="124" r="54" fill="url(#intro-lens-glow)"/>
-      <g fill="none" stroke="#f3ca89" stroke-opacity=".85"><ellipse cx="220" cy="124" rx="30" ry="13" transform="rotate(-30 220 124)"/><ellipse cx="220" cy="124" rx="19" ry="8" transform="rotate(25 220 124)"/><circle cx="220" cy="124" r="5" fill="#f3ca89"/></g>
-      <g fill="none" stroke="#83e6cf" stroke-width="2.5" stroke-linecap="round"><path d="M48 124Q132 40 220 65Q300 83 392 124"/><path d="M48 124Q132 208 220 183Q300 165 392 124"/></g>
-      <g fill="none" stroke="#83e6cf" stroke-opacity=".55" stroke-dasharray="5 5"><path d="M392 124 48 3"/><path d="M392 124 48 245"/></g>
-      <g fill="#83e6cf"><path d="m315 88 11 7-13-1Z"/><path d="m315 160 11-7-13 1Z"/></g>
-      <g stroke="#d9e7f3" stroke-width="2" fill="#152332" stroke-linecap="round" stroke-linejoin="round"><path d="m388 113 15-9 9 15-15 9Z"/><path d="m400 127-4 15m4-15 10 12"/></g>
-      <g font-family="system-ui,sans-serif" font-size="11" fill="#d9e7f3" text-anchor="middle"><text x="48" y="153">Distant</text><text x="48" y="167">galaxy</text><text x="220" y="143" fill="#f3ca89">Foreground</text><text x="220" y="157" fill="#f3ca89">galaxy</text><text x="397" y="161">Our telescope</text><text x="220" y="42" fill="#83e6cf">Bent light paths</text></g>
+      <g fill="none" stroke="#f0c36d" stroke-opacity=".85"><ellipse cx="220" cy="124" rx="30" ry="13" transform="rotate(-30 220 124)"/><ellipse cx="220" cy="124" rx="19" ry="8" transform="rotate(25 220 124)"/><circle cx="220" cy="124" r="5" fill="#f0c36d"/></g>
+      <g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"><path d="M48 124Q132 40 220 65Q300 83 392 124"/><path d="M48 124Q132 208 220 183Q300 165 392 124"/></g>
+      <g fill="none" stroke="#4ea1ff" stroke-opacity=".5" stroke-dasharray="5 5"><path d="M392 124 48 3"/><path d="M392 124 48 245"/></g>
+      <g fill="#ffffff"><path d="m315 88 11 7-13-1Z"/><path d="m315 160 11-7-13 1Z"/></g>
+      <g stroke="#ffffff" stroke-width="1.8" fill="#000" stroke-linecap="round" stroke-linejoin="round"><path d="m388 113 15-9 9 15-15 9Z"/><path d="m400 127-4 15m4-15 10 12"/></g>
+      <g font-family="system-ui,sans-serif" font-size="11" fill="#c6ced8" text-anchor="middle"><text x="48" y="153">Distant</text><text x="48" y="167">galaxy</text><text x="220" y="143" fill="#f0c36d">Foreground</text><text x="220" y="157" fill="#f0c36d">galaxy</text><text x="397" y="161">Our telescope</text><text x="220" y="42" fill="#ffffff">Bent light paths</text></g>
      </svg>
+     <figcaption>Simplified light-bending geometry (not to scale).</figcaption>
     </figure>
    </div>
 
-   <ol class="engine-flow" style="margin-top:1.35rem" aria-label="Research pipeline">
-    <li><span class="flow-index">01</span><strong>Preselect</strong><p>Public catalogs, ECLIPSE rankings, footprint joins, and high-z dropouts.</p></li>
-    <li><span class="flow-index">02</span><strong>Screen</strong><p>Native multiband cutouts, PSF-aware residuals, and artifact checks.</p></li>
-    <li><span class="flow-index">03</span><strong>Validate</strong><p>Lens vs. non-lens models, withheld-image tests, and novelty checks.</p></li>
-    <li><span class="flow-index">04</span><strong>Rank utility</strong><p>Finite-source magnification, directional resolution, and follow-up SNR.</p></li>
+   <ol class="steps-strip" aria-label="Research pipeline">
+    <li><span>01</span><strong>Preselect</strong><p>Public catalogs, ECLIPSE rankings, footprint joins, and high-z dropouts.</p></li>
+    <li><span>02</span><strong>Screen</strong><p>Native multiband cutouts, PSF-aware residuals, and artifact rejection.</p></li>
+    <li><span>03</span><strong>Validate</strong><p>PSF-convolved lens vs. non-lens models, withheld-image tests, and novelty checks.</p></li>
+    <li><span>04</span><strong>Rank utility</strong><p>Finite-source magnification, directional resolution, and follow-up SNR.</p></li>
    </ol>
 
-   <details class="technical-details" style="margin-top:1.1rem">
-    <summary><svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg><span>Technical physics, evidence gates &amp; open links</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
-    <div class="tech-body">
-     <p>A candidate advances only when a common-source PSF-convolved lens model predicts genuinely withheld pixels/counterimages better than plausible non-lens competitors (projections, curved ribbons, mergers), with redshift ordering, parity, and mass plausibility documented. <a href="https://github.com/junovhs/gravscope/blob/main/docs/natural-telescope-strategy.md">Discovery strategy ↗</a> · <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger ↗</a> · <a href="https://github.com/junovhs/gravscope/blob/main/docs/reproduce.md">Reproduction guide ↗</a></p>
-    </div>
+   <details>
+    <summary><span>Technical documentation &amp; open repository links</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+    <p class="meta" style="padding:.25rem 0 .75rem"><a href="https://github.com/junovhs/gravscope/blob/main/docs/natural-telescope-strategy.md">Discovery strategy ↗</a> · <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger ↗</a> · <a href="https://github.com/junovhs/gravscope/blob/main/docs/reproduce.md">Reproduction guide ↗</a> · <a href="https://archive.stsci.edu/hlsp/beacon">MAST BEACON DR2 ↗</a></p>
    </details>
   </div>
  </div>
 </section>
-
-<footer>
- <svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg>
- <p>Public JWST/BEACON &amp; ESA Euclid DR1 data. Research checkpoints update hourly on <code>main</code> (Pacific time). Display stretches are for viewing; candidates are never presented as confirmed lenses.</p>
-</footer>
-<noscript><p>JavaScript is off. Read the <a href="status.json">timestamped status JSON</a> or <a href="deep-dives/26948.html">Case Study #01</a>.</p></noscript>
 </main>
 
-<!-- Lightweight Click-to-Zoom Lightbox -->
+<footer class="site-footer">
+ <svg class="icon" aria-hidden="true" style="margin-top:.15rem"><use href="#icon-info"></use></svg>
+ <p>Built on public JWST/BEACON DR2 and ESA Euclid DR1 observations. Research checkpoints post hourly on <code>main</code> (Pacific time). Display composites are for viewing; candidates are never presented as confirmed lenses.</p>
+</footer>
+<noscript><div class="wrap"><p class="meta">JavaScript is off. View the <a href="status.json">timestamped status JSON</a> or <a href="deep-dives/26948.html">Case Study #01</a>.</p></div></noscript>
+
 <dialog id="lightbox" class="lightbox" aria-label="Full-size image viewer">
  <button class="lb-close" id="lb-close" aria-label="Close">✕</button>
  <img id="lb-img" src="" alt="">
@@ -281,7 +293,6 @@
 
 <script>
 (() => {
- // 1. Case Study #01 interactive 4-view switcher
  const csImg = document.getElementById('cs-img');
  const csCap = document.getElementById('cs-cap');
  document.querySelectorAll('.cs-tab').forEach(btn => {
@@ -290,11 +301,10 @@
    btn.classList.add('active'); btn.setAttribute('aria-selected', 'true');
    csImg.src = btn.dataset.src;
    csImg.className = btn.dataset.fit === 'square' ? 'fit-square' : 'fit-wide';
-   csCap.textContent = btn.dataset.cap;
+   csCap.textContent = btn.dataset.cap + ' Click image to zoom.';
   });
  });
 
- // 2. Workspace tab switcher (Live Search | How It Works)
  function openTab(name) {
   document.querySelectorAll('.ws-tab').forEach(t => {
    const on = t.dataset.tab === name;
@@ -310,7 +320,6 @@
  document.querySelectorAll('.ws-tab').forEach(t => t.addEventListener('click', () => openTab(t.dataset.tab)));
  document.querySelectorAll('[data-jump-tab]').forEach(a => a.addEventListener('click', () => openTab(a.dataset.jumpTab)));
 
- // 3. Click-to-zoom lightbox
  const lb = document.getElementById('lightbox');
  const lbImg = document.getElementById('lb-img');
  const lbCap = document.getElementById('lb-cap');
