@@ -1,0 +1,53 @@
+{
+  "available": 2233,
+  "train_B_ratio_band_union": 324,
+  "positions_C_pass": 325,
+  "A_B_ratio_plus_C_position_pass": 63,
+  "all_spatial_and_B_C_flux_union": 18,
+  "C_flux_range_for_A_B_and_Cpos": [
+    0.06217791296625447,
+    0.13253939632089037,
+    0.4148606427908588,
+    3.515303336949779,
+    2002.9799031009543
+  ],
+  "C_parity_opposite_A": 11,
+  "both_fluxes_and_C_has_opposite_A_parity": 3,
+  "min_three_matched_max_distance": 0.3396876130184708,
+  "exact_root_geometry_0.12": {
+    "positions": 0,
+    "positions_and_fold_signs": 0,
+    "both_and_observed_band_union_fluxes": 0,
+    "top_ids": []
+  },
+  "exact_root_geometry_0.2": {
+    "positions": 0,
+    "positions_and_fold_signs": 0,
+    "both_and_observed_band_union_fluxes": 0,
+    "top_ids": []
+  },
+  "AB_only_exact_matches": {
+    "0.1": {
+      "n": 38,
+      "n_exact_double": 31,
+      "n_also_C_test": 6,
+      "n_additional_bright": 7,
+      "n_source_plane_training_flux_subset": 37
+    },
+    "0.15": {
+      "n": 52,
+      "n_exact_double": 42,
+      "n_also_C_test": 9,
+      "n_additional_bright": 10,
+      "n_source_plane_training_flux_subset": 49
+    },
+    "0.2": {
+      "n": 62,
+      "n_exact_double": 48,
+      "n_also_C_test": 14,
+      "n_additional_bright": 14,
+      "n_source_plane_training_flux_subset": 56
+    }
+  },
+  "exact_full_result_sha256": "987b80abb1334f5b6c9c65565cc1669d263c7e393142ba7fb3c4abb1265b8785"
+}

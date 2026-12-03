@@ -1,0 +1,544 @@
+{
+  "coordinates": {
+    "10240": [
+      3.654209852218628,
+      -30.54029655456543
+    ],
+    "10484": [
+      3.654428243637085,
+      -30.540489196777344
+    ],
+    "10642": [
+      3.654155969619751,
+      -30.540019989013672
+    ],
+    "10494": [
+      3.6545250415802,
+      -30.540372848510742
+    ]
+  },
+  "prior_art_radius_arcsec": 5,
+  "published_matches": {
+    "LensCat": {
+      "rows": 32838,
+      "sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+      "source": "https://github.com/lenscat/lenscat",
+      "directions": {
+        "10240": {
+          "within_5": 0,
+          "nearest_id": "J0014-3024 | AC118",
+          "nearest_arcsec": 546.5742465296958
+        },
+        "10484": {
+          "within_5": 0,
+          "nearest_id": "J0014-3024 | AC118",
+          "nearest_arcsec": 547.4759917655654
+        },
+        "10642": {
+          "within_5": 0,
+          "nearest_id": "J0014-3024 | AC118",
+          "nearest_arcsec": 545.5916518057415
+        },
+        "10494": {
+          "within_5": 0,
+          "nearest_id": "J0014-3024 | AC118",
+          "nearest_arcsec": 547.206514891353
+        }
+      }
+    },
+    "ECLIPSE": {
+      "rows": 26662,
+      "sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+      "source": "https://zenodo.org/records/19654904",
+      "directions": {
+        "10240": {
+          "within_5": 0,
+          "nearest_id": "EUCL-DR1-L012118",
+          "nearest_arcsec": 12419.959254032141
+        },
+        "10484": {
+          "within_5": 0,
+          "nearest_id": "EUCL-DR1-L012118",
+          "nearest_arcsec": 12420.541018619757
+        },
+        "10642": {
+          "within_5": 0,
+          "nearest_id": "EUCL-DR1-L012118",
+          "nearest_arcsec": 12419.92242097719
+        },
+        "10494": {
+          "within_5": 0,
+          "nearest_id": "EUCL-DR1-L012118",
+          "nearest_arcsec": 12420.892790114376
+        }
+      }
+    },
+    "Euclid Q1": {
+      "rows": 2584,
+      "sha256": "ee5e60cd507413eabf3da8ffa37a3c527212da00feb29083cf516a86d6f26877",
+      "source": "https://zenodo.org/records/15025832",
+      "directions": {
+        "10240": {
+          "within_5": 0,
+          "nearest_id": "102044181_NEG507160367278169879",
+          "nearest_arcsec": 147183.5004447849
+        },
+        "10484": {
+          "within_5": 0,
+          "nearest_id": "102044181_NEG507160367278169879",
+          "nearest_arcsec": 147182.72913080838
+        },
+        "10642": {
+          "within_5": 0,
+          "nearest_id": "102044181_NEG507160367278169879",
+          "nearest_arcsec": 147183.81138122492
+        },
+        "10494": {
+          "within_5": 0,
+          "nearest_id": "102044181_NEG507160367278169879",
+          "nearest_arcsec": 147182.49350819166
+        }
+      }
+    },
+    "COWLS": {
+      "rows": 440,
+      "sha256": "bede855693aeac7a6b4ef4cec23240f78f96d2d2055b57a4533aa92e9cb928d3",
+      "source": "https://github.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey",
+      "directions": {
+        "10240": {
+          "within_5": 0,
+          "nearest_id": "COSJ095847+015837",
+          "nearest_arcsec": 493239.9054504322
+        },
+        "10484": {
+          "within_5": 0,
+          "nearest_id": "COSJ095847+015837",
+          "nearest_arcsec": 493238.95285406435
+        },
+        "10642": {
+          "within_5": 0,
+          "nearest_id": "COSJ095847+015837",
+          "nearest_arcsec": 493240.6139153402
+        },
+        "10494": {
+          "within_5": 0,
+          "nearest_id": "COSJ095847+015837",
+          "nearest_arcsec": 493238.9476318157
+        }
+      }
+    },
+    "AnomalyMatch JWST": {
+      "rows": 69,
+      "sha256": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+      "source": "https://zenodo.org/records/19147582",
+      "directions": {
+        "10240": {
+          "within_5": 0,
+          "nearest_id": "J000003.641-00030.433",
+          "nearest_arcsec": 387.8617105443098
+        },
+        "10484": {
+          "within_5": 0,
+          "nearest_id": "J000003.641-00030.433",
+          "nearest_arcsec": 388.6211146501511
+        },
+        "10642": {
+          "within_5": 0,
+          "nearest_id": "J000003.641-00030.433",
+          "nearest_arcsec": 386.8542348571047
+        },
+        "10494": {
+          "within_5": 0,
+          "nearest_id": "J000003.641-00030.433",
+          "nearest_arcsec": 388.2357244724422
+        }
+      }
+    },
+    "AnomalyMatch HST": {
+      "rows": 140,
+      "sha256": "431f56f21ffd95d9032009cac241727e6a96b2ede76a8f739cf19cb4337ac4b5",
+      "source": "https://zenodo.org/records/15401617",
+      "directions": {
+        "10240": {
+          "within_5": 0,
+          "nearest_id": "4000723541895",
+          "nearest_arcsec": 586.1709945321142
+        },
+        "10484": {
+          "within_5": 0,
+          "nearest_id": "4000723541895",
+          "nearest_arcsec": 587.0053422111246
+        },
+        "10642": {
+          "within_5": 0,
+          "nearest_id": "4000723541895",
+          "nearest_arcsec": 585.1641198630324
+        },
+        "10494": {
+          "within_5": 0,
+          "nearest_id": "4000723541895",
+          "nearest_arcsec": 586.6699364367273
+        }
+      }
+    }
+  },
+  "jades": {
+    "rows": 5190,
+    "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+    "directions": {
+      "10240": {
+        "within_0p5": 0,
+        "within_15": 0,
+        "nearest_arcsec": 154224.67973802504,
+        "nearest_id": "goods-s-mediumjwst_160166"
+      },
+      "10484": {
+        "within_0p5": 0,
+        "within_15": 0,
+        "nearest_arcsec": 154223.89874188113,
+        "nearest_id": "goods-s-mediumjwst_160166"
+      },
+      "10642": {
+        "within_0p5": 0,
+        "within_15": 0,
+        "nearest_arcsec": 154225.0066493035,
+        "nearest_id": "goods-s-mediumjwst_160166"
+      },
+      "10494": {
+        "within_0p5": 0,
+        "within_15": 0,
+        "nearest_arcsec": 154223.6707946231,
+        "nearest_id": "goods-s-mediumjwst_160166"
+      }
+    },
+    "source": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits"
+  },
+  "index_queries": [
+    {
+      "target": "10240",
+      "archive": "dawn",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=3.654209852218628%2C-30.54029655456543&size=12&output=csv",
+      "payload": null,
+      "http_status": 200,
+      "bytes": 391,
+      "filename": "10240-dawn.csv",
+      "sha256": "90c1f4be881aed26fad2875c1f1dfba4912d24c4cb57a83ab3bc97cba5a2d19e",
+      "first_lines": [
+        "Nothing found for ",
+        "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+        "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+      ]
+    },
+    {
+      "target": "10484",
+      "archive": "dawn",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=3.654428243637085%2C-30.540489196777344&size=12&output=csv",
+      "payload": null,
+      "http_status": 200,
+      "bytes": 391,
+      "filename": "10484-dawn.csv",
+      "sha256": "a91d1d9d4bca2e896f9eb4e854b11d53b6c24d75aa5bbeac490c1b9320822a9e",
+      "first_lines": [
+        "Nothing found for ",
+        "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+        "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+      ]
+    },
+    {
+      "target": "10642",
+      "archive": "dawn",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=3.654155969619751%2C-30.540019989013672&size=12&output=csv",
+      "payload": null,
+      "http_status": 200,
+      "bytes": 391,
+      "filename": "10642-dawn.csv",
+      "sha256": "bb13467bcac64fdf7211c4ae50e5ce74f43e029d2595afbbe745bc61545aa725",
+      "first_lines": [
+        "Nothing found for ",
+        "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+        "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+      ]
+    },
+    {
+      "target": "10494",
+      "archive": "dawn",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=3.6545250415802%2C-30.540372848510742&size=12&output=csv",
+      "payload": null,
+      "http_status": 200,
+      "bytes": 391,
+      "filename": "10494-dawn.csv",
+      "sha256": "ad868de288d38ea63d1dbc9280a035bb63ae37a3c2b3bb65961b2092fbe4c163",
+      "first_lines": [
+        "Nothing found for ",
+        "    SELECT root, file, ra, dec, srcid, msamet, slitid,",
+        "           (grating || '_' || filter) as grating, exptime, wmin, wmax,"
+      ]
+    },
+    {
+      "target": "10240",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "position": "3.654209852218628, -30.54029655456543, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 411,
+      "filename": "10240-mast.json",
+      "sha256": "1345b32d48852557e292679600599a1508025e8abac25242114a5c4c265e3eb2",
+      "archive_status": "COMPLETE",
+      "row_count": 0,
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      }
+    },
+    {
+      "target": "10484",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "position": "3.654428243637085, -30.540489196777344, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 411,
+      "filename": "10484-mast.json",
+      "sha256": "1345b32d48852557e292679600599a1508025e8abac25242114a5c4c265e3eb2",
+      "archive_status": "COMPLETE",
+      "row_count": 0,
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      }
+    },
+    {
+      "target": "10642",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "position": "3.654155969619751, -30.540019989013672, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 411,
+      "filename": "10642-mast.json",
+      "sha256": "1345b32d48852557e292679600599a1508025e8abac25242114a5c4c265e3eb2",
+      "archive_status": "COMPLETE",
+      "row_count": 0,
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      }
+    },
+    {
+      "target": "10494",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "columns": "obs_id,obs_collection,dataproduct_type,s_ra,s_dec,proposal_id,instrument_name",
+          "position": "3.6545250415802, -30.540372848510742, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 411,
+      "filename": "10494-mast.json",
+      "sha256": "1345b32d48852557e292679600599a1508025e8abac25242114a5c4c265e3eb2",
+      "archive_status": "COMPLETE",
+      "row_count": 0,
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      }
+    }
+  ],
+  "initial_mast_attempts": [
+    {
+      "target": "10240",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "position": "3.654209852218628, -30.54029655456543, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 110,
+      "sha256": "f4b43744dc5ba9b4af312b8a670902e00e0c63b012ccc66b50fcbc6631d4edf1",
+      "archive_status": "ERROR",
+      "row_count": 0,
+      "paging": null,
+      "note": "Initial generic MAST error; retry with explicit column list completed."
+    },
+    {
+      "target": "10484",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "position": "3.654428243637085, -30.540489196777344, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 110,
+      "sha256": "f4b43744dc5ba9b4af312b8a670902e00e0c63b012ccc66b50fcbc6631d4edf1",
+      "archive_status": "ERROR",
+      "row_count": 0,
+      "paging": null,
+      "note": "Initial generic MAST error; retry with explicit column list completed."
+    },
+    {
+      "target": "10642",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "position": "3.654155969619751, -30.540019989013672, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 110,
+      "sha256": "f4b43744dc5ba9b4af312b8a670902e00e0c63b012ccc66b50fcbc6631d4edf1",
+      "archive_status": "ERROR",
+      "row_count": 0,
+      "paging": null,
+      "note": "Initial generic MAST error; retry with explicit column list completed."
+    },
+    {
+      "target": "10494",
+      "archive": "mast",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "payload": {
+        "service": "Mast.Caom.Filtered.Position",
+        "params": {
+          "position": "3.6545250415802, -30.540372848510742, 0.004166666666666667",
+          "filters": [
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "spectrum"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 500,
+        "page": 1
+      },
+      "http_status": 200,
+      "bytes": 110,
+      "sha256": "f4b43744dc5ba9b4af312b8a670902e00e0c63b012ccc66b50fcbc6631d4edf1",
+      "archive_status": "ERROR",
+      "row_count": 0,
+      "paging": null,
+      "note": "Initial generic MAST error; retry with explicit column list completed."
+    }
+  ]
+}

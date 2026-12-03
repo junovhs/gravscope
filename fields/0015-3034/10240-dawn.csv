@@ -1,0 +1,7 @@
+Nothing found for 
+    SELECT root, file, ra, dec, srcid, msamet, slitid,
+           (grating || '_' || filter) as grating, exptime, wmin, wmax,
+           sn50, flux50, ctime, version
+    FROM nirspec_extractions nre
+    WHERE root like '%%v4' AND
+     polygon('((3.65034,-30.54363),(3.65808,-30.54363),(3.65808,-30.53696),(3.65034,-30.53696))') @> point(nre.ra, nre.dec) ORDER BY srcid ASC

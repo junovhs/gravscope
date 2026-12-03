@@ -1,0 +1,74 @@
+[
+  {
+    "source": "14955",
+    "adopted_archive_z": 0.6655895,
+    "sha256": "9ee2dd3e0bb07963fca4440714a0c5d8d2c5b938cef5dc6db6957e59c95d98c5",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/jades-gds-w09-v4/jades-gds-w09-v4_prism-clear_1212_3047.spec.fits",
+    "source_slit_centers": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "OII_3727": {
+      "wavelength_um": 0.620848486125,
+      "peak": {
+        "mean_uJy": 0.259261155086809,
+        "diag_stderr_uJy": 0.023601746229363677,
+        "n": 5
+      },
+      "sideband": {
+        "mean_uJy": 0.17512469961159874,
+        "diag_stderr_uJy": 0.01605043072227512,
+        "n": 11
+      },
+      "sideband_sub_flux_uJy": 0.08413645547521029,
+      "diag_snr": 2.9477886907993134
+    },
+    "Hbeta": {
+      "wavelength_um": 0.8099262061649999,
+      "peak": {
+        "mean_uJy": 0.36399014697626375,
+        "diag_stderr_uJy": 0.017736170999993004,
+        "n": 2
+      },
+      "sideband": {
+        "mean_uJy": 0.384401256392318,
+        "diag_stderr_uJy": 0.011615388932273487,
+        "n": 5
+      },
+      "sideband_sub_flux_uJy": -0.02041110941605423,
+      "diag_snr": -0.9627356771786565
+    },
+    "OIII_5008": {
+      "wavelength_um": 0.834167195748,
+      "peak": {
+        "mean_uJy": 0.6133297886016172,
+        "diag_stderr_uJy": 0.01855073310255629,
+        "n": 3
+      },
+      "sideband": {
+        "mean_uJy": 0.32468108733720025,
+        "diag_stderr_uJy": 0.009937418269464334,
+        "n": 6
+      },
+      "sideband_sub_flux_uJy": 0.288648701264417,
+      "diag_snr": 13.715940817296755
+    },
+    "Halpha": {
+      "wavelength_um": 1.0933945487594998,
+      "peak": {
+        "mean_uJy": 0.583738091817422,
+        "diag_stderr_uJy": 0.028556303417975618,
+        "n": 1
+      },
+      "sideband": {
+        "mean_uJy": 0.383027232961703,
+        "diag_stderr_uJy": 0.012208066862408306,
+        "n": 3
+      },
+      "sideband_sub_flux_uJy": 0.200710858855719,
+      "diag_snr": 6.462787809235443
+    }
+  }
+]

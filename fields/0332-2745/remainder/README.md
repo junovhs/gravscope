@@ -1,0 +1,40 @@
+# BEACON 0332−2745 | Remaining nine published anchors
+
+**Decision: no strong-lens promotion.** The best color-consistent possible repeats are weak or not geometrically reproduced at plausible foreground centers. A confirmed foreground next to 15094 and a separate arcuate feature near 16560 are contextual observations, not validations or rejections of every possible lens in the area.
+
+## Scope and provenance
+
+[Kreilgaard et al., BEACON DR2](https://arxiv.org/html/2604.17963v2) with the [MAST BEACON archive](https://archive.stsci.edu/hlsp/beacon) high-z table verifies the nine anchors, all listed with photometric rather than spectroscopic redshifts. Five prior 0332−2745 anchors (8569/8698/8900/17578/17579) and all adjacent 0332−2749 anchors are excluded from this new review. BEACON names are field-qualified: ID 16743 in the edge of the 16560 native panel is a different field object from 0332−2749/16743.
+
+| ID | RA, Dec (° ICRS) | Published zphot | F444W AB | Native filter views |
+|---|---|---:|---:|---:|
+| 8259 | 53.050213, −27.764677 | 8.25 | 26.288 | 6 |
+| 9828 | 53.012547, −27.731163 | 8.22 | 26.050 | 6 |
+| 7700 | 53.071823, −27.782648 | 7.16 | 27.376 | 4 |
+| 9353 | 53.022465, −27.739815 | 7.50 | 28.517 | 4 |
+| 13954 | 53.086193, −27.773207 | 7.43 | 28.375 | 5 |
+| 15094 | 53.046597, −27.738073 | 7.29 | 27.487 | 5 |
+| 15255 | 53.043163, −27.734766 | 7.71 | 27.810 | 5 |
+| 18704 | 53.035835, −27.718058 | 7.70 | 27.973 | 5 |
+| 16560 | 53.084354, −27.761089 | 8.03 | 28.097 | 5 |
+
+Native 5.7″ WCS cutouts from team FITS, ~0.0315″ native pixels, preserved geometry without resampling. The two manifests cover 51 obtained science strips (396,555,600 body bytes); 45 genuinely covered the anchor. Six F200W strips at 8259/13954/15094/15255/18704/16560 lack central data and were excluded from scientific panels and color fits. Nonzero F356W at 13954 was inspected visually, but its standard 0.18″ aperture/annulus failed the local coverage check near the edge, so no such S/N is claimed. Region filters: 8259 F090W/F115W/F150W/F277W/F356W/F444W; 9828 F090W/F115W/F150W/F200W/F356W/F444W; 7700/9353 F115W/F200W/F356W/F444W; other five F115W/F150W/F277W/F356W/F444W. Three existing public photometry/photo-z FITS/catalog files are reused read-only from the earlier 0332−2745 cutout acquisition; their URLs, hashes and cap are in that run’s `fetch-manifest.json`.
+
+Nine nonoverlapping local regions, 390 catalog entries within 6″ and 100 eligible neighbor color checks inside 3.33″ (at least two observed red channels >2.5 quoted catalog errors, 5% fractional flux-error floor, descriptive diagonal loss). Nine concrete pair tests across 25 center configurations × 12,000 SIE+shear draws, opposite-parity and source-plane mismatch <0.035″. Foreground cuts emphasize a nearby light centroid or a brighter host, not arbitrary dark lenses. Extra-root comparisons use local native blank-aperture MAD; correlated neighboring locations, foreground subtraction, group mass models and a full resolved-source recast are not captured here.
+
+## Findings
+
+- **8259:** Compact core. 8170 (0.428″) has catalog colors at B/A=.128 and diagonal loss 9.51; 7952 (2.510″) has a better broad ratio B/A=.070/loss 2.92, but faint. Neither can be mapped at tested foregrounds 8262 or bright near-edge 7829 (2.98″, m20.89, nominal photo-z 1.059). Min mismatches 0.331″ for 8170 and 0.393″ for 7952; no opposite-parity pass. Foreground 8262 is strongly blue (F090W 10.8 quoted errors), not a repeat. No independent mass constraint or weak-magnification exclusion on 7829.
+- **9828:** Strong compact peak (F444W ~50 local MAD at r=.18″). 9889 at 1.012″ is F090W-positive and not achromatic relative to 9828 (F356W flux ratio ~.71 vs F444W ~.10). Nearest faint 9823 (0.647″) / better faint 9565 (1.375″, B/A=.028, color loss 4.53) have no close opposite parity in the tested foregrounds (min 0.238″ and 0.305″). 9831 clearly foreground-like in F090W; bright larger association farther north in stamp does not reproduce the anchors.
+- **7700 and 9353:** Isolated compact multi-band emitters without repeating arcs. 7700 nearest serious comparator is not color persuasive, and 9353's broad color match 9448 failed both tested centers (minimum 0.312″); visible nearby blue/foreground-like peaks not duplicates. No quantitative lens properties inferred.
+- **13954:** 13887 within 0.937″ is bright in blue bands (F090W >16 quoted errors). Faint 13941 and 13912 have broad colors, but neither maps around 13887/14063 (minimum 0.509″ and 0.679″). Mosaic edges limit the opposite-side sky search and there is no general demagnified-image exclusion.
+- **15094:** Compact target among several visible foregrounds. Catalog 14955 within 1.773″ is associated with DAWN GO-1212/3047 at 0.163″ to foreground centroid, grade 3 z=0.6655895. In its original public prism file [1212_3047](https://s3.amazonaws.com/msaexp-nirspec/extractions/jades-gds-w09-v4/jades-gds-w09-v4_prism-clear_1212_3047.spec.fits), [O III] 5008 and Hα are strong at approximate diagonal sideband S/N 13.7 and 6.5. That is a measured nearby foreground, **not** the redshift of 15094. DAWN also associates 13613 with z=1.60997 at 0.067″ from its centroid (catalog-only for this run). No surviving color/shape duplicate in the anchor cutout.
+- **15255:** Plausible catalog subcomponent 15273 at only 0.156″ (B/A=.212, loss 1.35) is comparable to native long-wave PSF size. The images do not establish it as an independent repeated image, and no visible mass center can be robustly inferred at such a tiny scale. Nearby 15258 is a distinct blue/foreground-color neighbor. No deconvolution claim.
+- **18704:** Both 19793 at 0.267″ and 18302 at 1.522″ have fairly weak but compatible colors. The closer 19793 fails the tested geometry at both light centers. 18302 B/A=.194, loss .64, but F277/F356/F444 native apertures = ~1.0/3.15/2.29 local MAD (r=.18″). Its pair can map conditionally at faint nominal foregrounds 18067 and 17995 (m29.4/29.1), yet 0/6 covered bright predicted positions reached 5 local MAD in any of F277W/F356W/F444W; some model roots were uncovered/fainter. A faint common SED alone does not validate the lens hypothesis.
+- **16560:** Compact peak without convincingly repeating SED; substantial off-target bright halo and edge structure. An *independent* curved chain of five catalog knots (16310, 16120, 16128, 16347, 16412) appears at lower field edge in several native filters. Their nominal catalog photo-z spans about 0.10–1.98, color ratios are not repeats of 16560, and a descriptive circle fit gives ~3.72″ radius, center 1.16″ from the nearest catalog object, m25.28. Do not count as a candidate lens of 16560. Physical origin of the chain outside this focused source-first scope is not established by these cutouts. Worth a wider-field morphology check only if another independent signal appears.
+
+## Archive checks and retained files
+
+[DAWN v4.4](https://zenodo.org/records/15472354) full 80,367 coordinate rows and [JADES DR4](https://jades.herts.ac.uk/DR4/) full 5,190 Obs_info targets: 0 direct matches within 0.5″ of each of the nine anchors. This is not proof of absent spectra in all archives. MAST 75″ spectrum-type exposure metadata returned 95–1,409 indexed rows for eight positions (some first page capped); 9828 timed out in this interface and is not recorded as MAST non-detection. LensCat and ECLIPSE: both zero within 10″ of each anchor (32,838 and 26,662 rows), no comprehensive novelty claim. JADES label for high-z neighbor 16560 was not a direct match (nearest about 12.53″, different source).
+
+Machine-readable support: `anchors.json`; `fetch-manifest.json` and `fetch-supplement.json` (URLs, bounds and SHA256); nine `a*-inspection.jpg` and native FITS directories; `geometry.json`, `comparators.json`, `aperture-check.json`, `positional-shortlist.json`, `native-root-check.json`; `spectra.json`, `jades-crossmatch.json`, `mast-spectra.json`, `known-lens-crossmatch.json`, `spectrum-sanity.json` and original public foreground spectrum. Corresponding Python files in directory. No repo changes.

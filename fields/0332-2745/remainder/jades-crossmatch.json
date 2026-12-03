@@ -1,0 +1,709 @@
+{
+  "rows": 5190,
+  "source": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits",
+  "source_sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+  "matches": {
+    "8259": {
+      "within_0p5": 0,
+      "within_20": 0,
+      "nearest": [
+        {
+          "distance_arcsec": 94.31943330387668,
+          "Unique_ID": "goods-s-mediumhst_59169",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 59169,
+          "RA_TARG": 53.0796266,
+          "Dec_TARG": -27.7676832,
+          "z_phot": 5.03,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 1240.0
+        },
+        {
+          "distance_arcsec": 95.6901780170991,
+          "Unique_ID": "goods-s-mediumhst_39942",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 39942,
+          "RA_TARG": 53.0800165,
+          "Dec_TARG": -27.7680024,
+          "z_phot": 1.83,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 2480.0
+        },
+        {
+          "distance_arcsec": 97.46593085596643,
+          "Unique_ID": "goods-s-mediumhst_17064",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 17064,
+          "RA_TARG": 53.0807224,
+          "Dec_TARG": -27.7667217,
+          "z_phot": 2.95,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 1240.0
+        },
+        {
+          "distance_arcsec": 101.59063512399513,
+          "Unique_ID": "goods-s-mediumhst_59405",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 59405,
+          "RA_TARG": 53.0819692,
+          "Dec_TARG": -27.7672756,
+          "z_phot": 2.41,
+          "z_Spec": 2.3015753627617634,
+          "tExp_PRISM": 2480.0
+        },
+        {
+          "distance_arcsec": 104.36701740342848,
+          "Unique_ID": "goods-s-mediumhst_40111",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 40111,
+          "RA_TARG": 53.082895,
+          "Dec_TARG": -27.7667167,
+          "z_phot": 2.9,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 0.0
+        },
+        {
+          "distance_arcsec": 104.63960755599534,
+          "Unique_ID": "goods-s-mediumhst_16378",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 16378,
+          "RA_TARG": 53.0816383,
+          "Dec_TARG": -27.7731435,
+          "z_phot": 5.226,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        }
+      ]
+    },
+    "9828": {
+      "within_0p5": 0,
+      "within_20": 0,
+      "nearest": [
+        {
+          "distance_arcsec": 205.4799991774478,
+          "Unique_ID": "goods-s-mediumhst_45784",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45784,
+          "RA_TARG": 53.0769153,
+          "Dec_TARG": -27.7277541,
+          "z_phot": 1.003,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 208.9646460911315,
+          "Unique_ID": "goods-s-mediumhst_43391",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43391,
+          "RA_TARG": 53.0769896,
+          "Dec_TARG": -27.7419324,
+          "z_phot": 1.552,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 210.711405669957,
+          "Unique_ID": "goods-s-mediumhst_45330",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45330,
+          "RA_TARG": 53.078669,
+          "Dec_TARG": -27.7305226,
+          "z_phot": 1.489,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 210.74666566176157,
+          "Unique_ID": "goods-s-mediumhst_44537",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 44537,
+          "RA_TARG": 53.0785451,
+          "Dec_TARG": -27.7349737,
+          "z_phot": 2.266,
+          "z_Spec": 3.1149956229570175,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 212.17344070499794,
+          "Unique_ID": "goods-s-mediumhst_43261",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43261,
+          "RA_TARG": 53.0778564,
+          "Dec_TARG": -27.7426593,
+          "z_phot": 4.809,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 213.0053619209901,
+          "Unique_ID": "goods-s-mediumhst_58711",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 58711,
+          "RA_TARG": 53.079383,
+          "Dec_TARG": -27.730153,
+          "z_phot": 4.27,
+          "z_Spec": 4.311004247043039,
+          "tExp_PRISM": 6200.0
+        }
+      ]
+    },
+    "7700": {
+      "within_0p5": 0,
+      "within_20": 0,
+      "nearest": [
+        {
+          "distance_arcsec": 27.56156962570524,
+          "Unique_ID": "goods-s-mediumhst_38904",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 38904,
+          "RA_TARG": 53.0796009,
+          "Dec_TARG": -27.7792923,
+          "z_phot": 1.03709,
+          "z_Spec": 1.0371358104707147,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 31.581261986797934,
+          "Unique_ID": "goods-s-mediumhst_38099",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 38099,
+          "RA_TARG": 53.0809547,
+          "Dec_TARG": -27.786067,
+          "z_phot": 2.68,
+          "z_Spec": 2.4995337569814278,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 32.514942987253896,
+          "Unique_ID": "goods-s-mediumhst_38482",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 38482,
+          "RA_TARG": 53.0820305,
+          "Dec_TARG": -27.7825057,
+          "z_phot": 0.739,
+          "z_Spec": 0.7357717637355048,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 36.43568599156612,
+          "Unique_ID": "goods-s-mediumhst_56853",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 56853,
+          "RA_TARG": 53.0817615,
+          "Dec_TARG": -27.7876605,
+          "z_phot": 6.17,
+          "z_Spec": 5.224841944362426,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 38.350479774511854,
+          "Unique_ID": "goods-s-mediumhst_15265",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 15265,
+          "RA_TARG": 53.0831133,
+          "Dec_TARG": -27.786351,
+          "z_phot": 6.269,
+          "z_Spec": 6.260276526412886,
+          "tExp_PRISM": 7440.0
+        },
+        {
+          "distance_arcsec": 39.71663740272213,
+          "Unique_ID": "goods-s-mediumhst_38213",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 38213,
+          "RA_TARG": 53.0839612,
+          "Dec_TARG": -27.7851762,
+          "z_phot": 3.65718,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        }
+      ]
+    },
+    "9353": {
+      "within_0p5": 0,
+      "within_20": 0,
+      "nearest": [
+        {
+          "distance_arcsec": 173.8946519034407,
+          "Unique_ID": "goods-s-mediumhst_43391",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43391,
+          "RA_TARG": 53.0769896,
+          "Dec_TARG": -27.7419324,
+          "z_phot": 1.552,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 176.78551808100391,
+          "Unique_ID": "goods-s-mediumhst_43261",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43261,
+          "RA_TARG": 53.0778564,
+          "Dec_TARG": -27.7426593,
+          "z_phot": 4.809,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 178.85243418877505,
+          "Unique_ID": "goods-s-mediumhst_45784",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45784,
+          "RA_TARG": 53.0769153,
+          "Dec_TARG": -27.7277541,
+          "z_phot": 1.003,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 179.53732973763164,
+          "Unique_ID": "goods-s-mediumhst_44537",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 44537,
+          "RA_TARG": 53.0785451,
+          "Dec_TARG": -27.7349737,
+          "z_phot": 2.266,
+          "z_Spec": 3.1149956229570175,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 180.21851492384107,
+          "Unique_ID": "goods-s-mediumhst_42827",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 42827,
+          "RA_TARG": 53.0787193,
+          "Dec_TARG": -27.7450348,
+          "z_phot": 1.565,
+          "z_Spec": 2.0775863488106503,
+          "tExp_PRISM": 7440.0
+        },
+        {
+          "distance_arcsec": 182.18541884809767,
+          "Unique_ID": "goods-s-mediumhst_45330",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45330,
+          "RA_TARG": 53.078669,
+          "Dec_TARG": -27.7305226,
+          "z_phot": 1.489,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        }
+      ]
+    },
+    "13954": {
+      "within_0p5": 0,
+      "within_20": 11,
+      "nearest": [
+        {
+          "distance_arcsec": 8.255563500443538,
+          "Unique_ID": "goods-s-mediumhst_39228",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 39228,
+          "RA_TARG": 53.0843169,
+          "Dec_TARG": -27.7747892,
+          "z_phot": 5.07,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 9.347929443076973,
+          "Unique_ID": "goods-s-mediumhst_39177",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 39177,
+          "RA_TARG": 53.0863685,
+          "Dec_TARG": -27.775799,
+          "z_phot": 0.088,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 12.074151903125593,
+          "Unique_ID": "goods-s-mediumhst_39439",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 39439,
+          "RA_TARG": 53.0899558,
+          "Dec_TARG": -27.7728015,
+          "z_phot": 2.79,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 12.381790784752912,
+          "Unique_ID": "goods-s-mediumhst_39723",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 39723,
+          "RA_TARG": 53.0881061,
+          "Dec_TARG": -27.770213,
+          "z_phot": 1.185,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 12.641817709246993,
+          "Unique_ID": "goods-s-mediumhst_39631",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 39631,
+          "RA_TARG": 53.0829741,
+          "Dec_TARG": -27.7711528,
+          "z_phot": 2.926,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 12.805491687612903,
+          "Unique_ID": "goods-s-mediumhst_39823",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 39823,
+          "RA_TARG": 53.0858745,
+          "Dec_TARG": -27.7696611,
+          "z_phot": 0.704,
+          "z_Spec": 0.6635,
+          "tExp_PRISM": 3720.0
+        }
+      ]
+    },
+    "15094": {
+      "within_0p5": 0,
+      "within_20": 0,
+      "nearest": [
+        {
+          "distance_arcsec": 97.82998736955358,
+          "Unique_ID": "goods-s-mediumhst_43391",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43391,
+          "RA_TARG": 53.0769896,
+          "Dec_TARG": -27.7419324,
+          "z_phot": 1.552,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 100.95907983212507,
+          "Unique_ID": "goods-s-mediumhst_43261",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43261,
+          "RA_TARG": 53.0778564,
+          "Dec_TARG": -27.7426593,
+          "z_phot": 4.809,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 102.40744619741095,
+          "Unique_ID": "goods-s-mediumhst_44537",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 44537,
+          "RA_TARG": 53.0785451,
+          "Dec_TARG": -27.7349737,
+          "z_phot": 2.266,
+          "z_Spec": 3.1149956229570175,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 103.50393313677506,
+          "Unique_ID": "goods-s-mediumhst_45784",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45784,
+          "RA_TARG": 53.0769153,
+          "Dec_TARG": -27.7277541,
+          "z_phot": 1.003,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 105.37206704132483,
+          "Unique_ID": "goods-s-mediumhst_42827",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 42827,
+          "RA_TARG": 53.0787193,
+          "Dec_TARG": -27.7450348,
+          "z_phot": 1.565,
+          "z_Spec": 2.0775863488106503,
+          "tExp_PRISM": 7440.0
+        },
+        {
+          "distance_arcsec": 105.74774723606932,
+          "Unique_ID": "goods-s-mediumhst_45330",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45330,
+          "RA_TARG": 53.078669,
+          "Dec_TARG": -27.7305226,
+          "z_phot": 1.489,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        }
+      ]
+    },
+    "15255": {
+      "within_0p5": 0,
+      "within_20": 0,
+      "nearest": [
+        {
+          "distance_arcsec": 110.47441247279033,
+          "Unique_ID": "goods-s-mediumhst_45784",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45784,
+          "RA_TARG": 53.0769153,
+          "Dec_TARG": -27.7277541,
+          "z_phot": 1.003,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 110.82624746341216,
+          "Unique_ID": "goods-s-mediumhst_43391",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43391,
+          "RA_TARG": 53.0769896,
+          "Dec_TARG": -27.7419324,
+          "z_phot": 1.552,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 112.74393256573215,
+          "Unique_ID": "goods-s-mediumhst_44537",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 44537,
+          "RA_TARG": 53.0785451,
+          "Dec_TARG": -27.7349737,
+          "z_phot": 2.266,
+          "z_Spec": 3.1149956229570175,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 114.13691435348014,
+          "Unique_ID": "goods-s-mediumhst_43261",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 43261,
+          "RA_TARG": 53.0778564,
+          "Dec_TARG": -27.7426593,
+          "z_phot": 4.809,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 114.16521746642333,
+          "Unique_ID": "goods-s-mediumhst_45330",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45330,
+          "RA_TARG": 53.078669,
+          "Dec_TARG": -27.7305226,
+          "z_phot": 1.489,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 116.60253637847327,
+          "Unique_ID": "goods-s-mediumhst_58711",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 58711,
+          "RA_TARG": 53.079383,
+          "Dec_TARG": -27.730153,
+          "z_phot": 4.27,
+          "z_Spec": 4.311004247043039,
+          "tExp_PRISM": 6200.0
+        }
+      ]
+    },
+    "18704": {
+      "within_0p5": 0,
+      "within_20": 0,
+      "nearest": [
+        {
+          "distance_arcsec": 135.48624601708,
+          "Unique_ID": "goods-s-mediumhst_45784",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45784,
+          "RA_TARG": 53.0769153,
+          "Dec_TARG": -27.7277541,
+          "z_phot": 1.003,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 143.68590178776734,
+          "Unique_ID": "goods-s-mediumhst_45330",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45330,
+          "RA_TARG": 53.078669,
+          "Dec_TARG": -27.7305226,
+          "z_phot": 1.489,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 145.44551055024047,
+          "Unique_ID": "goods-s-mediumhst_58711",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 58711,
+          "RA_TARG": 53.079383,
+          "Dec_TARG": -27.730153,
+          "z_phot": 4.27,
+          "z_Spec": 4.311004247043039,
+          "tExp_PRISM": 6200.0
+        },
+        {
+          "distance_arcsec": 148.58103435119818,
+          "Unique_ID": "goods-s-mediumhst_45737",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 45737,
+          "RA_TARG": 53.0808166,
+          "Dec_TARG": -27.7289189,
+          "z_phot": 2.32,
+          "z_Spec": 2.0613621565364557,
+          "tExp_PRISM": 2480.0
+        },
+        {
+          "distance_arcsec": 149.1042868572467,
+          "Unique_ID": "goods-s-mediumhst_44537",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 44537,
+          "RA_TARG": 53.0785451,
+          "Dec_TARG": -27.7349737,
+          "z_phot": 2.266,
+          "z_Spec": 3.1149956229570175,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 153.72580558044447,
+          "Unique_ID": "goods-s-mediumhst_44632",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 44632,
+          "RA_TARG": 53.0804228,
+          "Dec_TARG": -27.7343578,
+          "z_phot": 1.55,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        }
+      ]
+    },
+    "16560": {
+      "within_0p5": 0,
+      "within_20": 1,
+      "nearest": [
+        {
+          "distance_arcsec": 12.532205553521935,
+          "Unique_ID": "goods-s-mediumhst_16418",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 16418,
+          "RA_TARG": 53.0834038,
+          "Dec_TARG": -27.7644671,
+          "z_phot": 6.7,
+          "z_Spec": 6.261073785422292,
+          "tExp_PRISM": 2480.0
+        },
+        {
+          "distance_arcsec": 20.148402793078404,
+          "Unique_ID": "goods-s-mediumhst_107593",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 107593,
+          "RA_TARG": 53.0886524,
+          "Dec_TARG": -27.7651947,
+          "z_phot": 1.2238,
+          "z_Spec": 1.222,
+          "tExp_PRISM": 3720.0
+        },
+        {
+          "distance_arcsec": 20.785993213403863,
+          "Unique_ID": "goods-s-mediumhst_40111",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 40111,
+          "RA_TARG": 53.082895,
+          "Dec_TARG": -27.7667167,
+          "z_phot": 2.9,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 0.0
+        },
+        {
+          "distance_arcsec": 23.34564883908093,
+          "Unique_ID": "goods-s-mediumhst_17064",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 17064,
+          "RA_TARG": 53.0807224,
+          "Dec_TARG": -27.7667217,
+          "z_phot": 2.95,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 1240.0
+        },
+        {
+          "distance_arcsec": 23.53176221359325,
+          "Unique_ID": "goods-s-mediumhst_59405",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 59405,
+          "RA_TARG": 53.0819692,
+          "Dec_TARG": -27.7672756,
+          "z_phot": 2.41,
+          "z_Spec": 2.3015753627617634,
+          "tExp_PRISM": 2480.0
+        },
+        {
+          "distance_arcsec": 26.230095958614925,
+          "Unique_ID": "goods-s-mediumhst_40199",
+          "PID": 1180,
+          "TIER": "goods-s-mediumhst",
+          "NIRSpec_ID": 40199,
+          "RA_TARG": 53.0902646,
+          "Dec_TARG": -27.7661618,
+          "z_phot": 1.05,
+          "z_Spec": -1.0,
+          "tExp_PRISM": 3720.0
+        }
+      ]
+    }
+  }
+}
