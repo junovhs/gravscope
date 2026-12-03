@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:08:30.811Z",
-  "valid_until": "2026-12-03T17:38:30.811Z",
+  "observed_at": "2026-12-03T17:09:27.995Z",
+  "valid_until": "2026-12-03T17:39:27.995Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 14,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "JWST candidate search",
-      "state": "review",
-      "detail": "Screened 0442−4613: 108 morphology and 10 pair stamps; none advanced. Documented diffraction contamination and one ordinary reserve."
+      "state": "working",
+      "detail": "Inspect published early-galaxy pair 1556/1602 and native neighbors in BEACON 2325−1203."
     },
     {
       "title": "Euclid × JWST",
@@ -62,13 +62,6 @@
   "completed_agents": 8,
   "agents": [
     {
-      "id": "jwst",
-      "title": "JWST candidate search",
-      "state": "finished",
-      "assignment": "Screened 0442−4613: 108 morphology and 10 pair stamps; none advanced. Documented diffraction contamination and one ordinary reserve.",
-      "changed_at": "2026-12-03T17:08:02.707Z"
-    },
-    {
       "id": "euclid",
       "title": "Euclid × JWST",
       "state": "finished",
@@ -81,6 +74,13 @@
       "assignment": "Inspect known early-galaxy neighborhoods in previously unpiloted field 0338−0454.",
       "state": "running",
       "changed_at": "2026-12-03T17:05:48.922Z"
+    },
+    {
+      "id": "jwst",
+      "title": "JWST candidate search",
+      "assignment": "Inspect published early-galaxy pair 1556/1602 and native neighbors in BEACON 2325−1203.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:09:27.995Z"
     }
   ],
   "agent_events": [
@@ -149,6 +149,12 @@
       "agent": "Euclid × JWST",
       "event": "Finished",
       "detail": "The withheld COSMOS image does not establish a lens. An independent compact source fits at least as well; the pair is parked in reserve."
+    },
+    {
+      "at": "2026-12-03T17:09:27.995Z",
+      "agent": "JWST candidate search",
+      "event": "Started",
+      "detail": "Inspect published early-galaxy pair 1556/1602 and native neighbors in BEACON 2325−1203."
     }
   ]
 }
