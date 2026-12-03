@@ -1,0 +1,260 @@
+{
+  "LensCat": [
+    {
+      "name": "3655",
+      "nearest": "J2320-5912",
+      "nearest_arcsec": 1800.9034555662,
+      "nearest_coordinates": [
+        "350.05525",
+        "-59.20078"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "J2320-5912",
+        "RA [deg]": "350.05525",
+        "DEC [deg]": "-59.20078",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M"
+      }
+    },
+    {
+      "name": "31996",
+      "nearest": "J2320-5912",
+      "nearest_arcsec": 1754.050339232902,
+      "nearest_coordinates": [
+        "350.05525",
+        "-59.20078"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "J2320-5912",
+        "RA [deg]": "350.05525",
+        "DEC [deg]": "-59.20078",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M"
+      }
+    },
+    {
+      "name": "22716",
+      "nearest": "J2320-5912",
+      "nearest_arcsec": 1888.8677634502285,
+      "nearest_coordinates": [
+        "350.05525",
+        "-59.20078"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "J2320-5912",
+        "RA [deg]": "350.05525",
+        "DEC [deg]": "-59.20078",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M"
+      }
+    },
+    {
+      "name": "35111",
+      "nearest": "J2320-5912",
+      "nearest_arcsec": 1828.916668476859,
+      "nearest_coordinates": [
+        "350.05525",
+        "-59.20078"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 32838,
+      "row": {
+        "name": "J2320-5912",
+        "RA [deg]": "350.05525",
+        "DEC [deg]": "-59.20078",
+        "zlens": "not measured",
+        "type": "galaxy",
+        "grading": "probable",
+        "ref": "Moustakas et al. (2012) - adsabs:2012hst..prop12833M"
+      }
+    }
+  ],
+  "LensCat_sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+  "ECLIPSE": [
+    {
+      "name": "3655",
+      "nearest": "EUCL-DR1-L018791",
+      "nearest_arcsec": 5107.24179696944,
+      "nearest_coordinates": [
+        "351.7821352638",
+        "-58.8960271943"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L018791",
+        "euclj_name": "J232707.712-585345.69",
+        "RA_obj": "351.7821352638",
+        "DEC_obj": "-58.8960271943",
+        "Expert_Grade": "C",
+        "Expert_Score": "1.073399462231016",
+        "grade_list": "['C', 'C', 'B', 'X', 'B', 'C', 'C']",
+        "Search_campaign": "200deg",
+        "tile": "102012307",
+        "tile_origin": "200deg",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.99994695186615",
+        "NN2_score": "0.5799346",
+        "NN3_score": "0.6865190863609314",
+        "NN4_score": "0.0811063051223754",
+        "NN5_score": "0.3283551437",
+        "Ensemble_score": "0.9802700426847722",
+        "SWC_score": "0.9997948758198186",
+        "SWR_score": "0.5914515666362671",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "-3517821352588960271",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102012307RA3517821352638DECNEG0588960271943"
+      }
+    },
+    {
+      "name": "31996",
+      "nearest": "EUCL-DR1-L018791",
+      "nearest_arcsec": 5036.017894748194,
+      "nearest_coordinates": [
+        "351.7821352638",
+        "-58.8960271943"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L018791",
+        "euclj_name": "J232707.712-585345.69",
+        "RA_obj": "351.7821352638",
+        "DEC_obj": "-58.8960271943",
+        "Expert_Grade": "C",
+        "Expert_Score": "1.073399462231016",
+        "grade_list": "['C', 'C', 'B', 'X', 'B', 'C', 'C']",
+        "Search_campaign": "200deg",
+        "tile": "102012307",
+        "tile_origin": "200deg",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.99994695186615",
+        "NN2_score": "0.5799346",
+        "NN3_score": "0.6865190863609314",
+        "NN4_score": "0.0811063051223754",
+        "NN5_score": "0.3283551437",
+        "Ensemble_score": "0.9802700426847722",
+        "SWC_score": "0.9997948758198186",
+        "SWR_score": "0.5914515666362671",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "-3517821352588960271",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102012307RA3517821352638DECNEG0588960271943"
+      }
+    },
+    {
+      "name": "22716",
+      "nearest": "EUCL-DR1-L018791",
+      "nearest_arcsec": 5156.477697422214,
+      "nearest_coordinates": [
+        "351.7821352638",
+        "-58.8960271943"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L018791",
+        "euclj_name": "J232707.712-585345.69",
+        "RA_obj": "351.7821352638",
+        "DEC_obj": "-58.8960271943",
+        "Expert_Grade": "C",
+        "Expert_Score": "1.073399462231016",
+        "grade_list": "['C', 'C', 'B', 'X', 'B', 'C', 'C']",
+        "Search_campaign": "200deg",
+        "tile": "102012307",
+        "tile_origin": "200deg",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.99994695186615",
+        "NN2_score": "0.5799346",
+        "NN3_score": "0.6865190863609314",
+        "NN4_score": "0.0811063051223754",
+        "NN5_score": "0.3283551437",
+        "Ensemble_score": "0.9802700426847722",
+        "SWC_score": "0.9997948758198186",
+        "SWR_score": "0.5914515666362671",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "-3517821352588960271",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102012307RA3517821352638DECNEG0588960271943"
+      }
+    },
+    {
+      "name": "35111",
+      "nearest": "EUCL-DR1-L018791",
+      "nearest_arcsec": 5094.917431378679,
+      "nearest_coordinates": [
+        "351.7821352638",
+        "-58.8960271943"
+      ],
+      "within10": 0,
+      "searched_valid_rows": 26662,
+      "row": {
+        "Unique_Identifier": "EUCL-DR1-L018791",
+        "euclj_name": "J232707.712-585345.69",
+        "RA_obj": "351.7821352638",
+        "DEC_obj": "-58.8960271943",
+        "Expert_Grade": "C",
+        "Expert_Score": "1.073399462231016",
+        "grade_list": "['C', 'C', 'B', 'X', 'B', 'C', 'C']",
+        "Search_campaign": "200deg",
+        "tile": "102012307",
+        "tile_origin": "200deg",
+        "earliest_publication": "",
+        "earliest_publication_bibcode": "",
+        "NN1_score": "0.99994695186615",
+        "NN2_score": "0.5799346",
+        "NN3_score": "0.6865190863609314",
+        "NN4_score": "0.0811063051223754",
+        "NN5_score": "0.3283551437",
+        "Ensemble_score": "0.9802700426847722",
+        "SWC_score": "0.9997948758198186",
+        "SWR_score": "0.5914515666362671",
+        "Flagged_by_ML": "True",
+        "Seen_by_SWC": "True",
+        "Seen_by_SWR": "True",
+        "cutout_offset_arcsec": "0.0",
+        "MER_object_id": "-3517821352588960271",
+        "desi_deflector_specz": "",
+        "disc_deflector": "False",
+        "deflector_axis_ratio": "",
+        "large_system_warning": "False",
+        "id_str_for_cutout": "Tile102012307RA3517821352638DECNEG0588960271943"
+      }
+    }
+  ],
+  "ECLIPSE_sha256": "5486e82867a0209767d542478b5375413f68bc8adf033f157da940b4c6f75438"
+}

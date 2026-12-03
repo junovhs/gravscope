@@ -27,6 +27,8 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0502−4338 | 1,071 | Visual pilot; no advance, independent artifact controls |
 | 1230+2702 | 946 | Visual pilot; 24091 technical reserve only |
 | 2059−4247 | 2,081 | Visual pilot; chromatic/continuous structures, no advance |
+| 2316−5910 | 2,017 | Visual pilot; PSF-star artifact gate retested, no advance |
+| 1227+2157 | 1,032 | Visual pilot; strongest two-lobe case fails held-out knot test |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -120,3 +122,11 @@ Next: fresh 2316−5910 and 1227+2157 visual fields if native depth/masks permit
 [Measured two-band coverage and probable cross-catalog reappearances](docs/beacon-native-overlap/README.md) for adjacent 1329+4707/+4709 using four native F150W/F356W RMS mosaics and both master catalogs. The polygons suggested ~49% shared coverage; valid pixels put it at ~34% (3.353 arcmin² shared, 16.363 arcmin² union). About 6.505 arcmin² in either pointing is exclusive common-band sky relative to the other. Finer sampling and a relative depth rule agree on the large discrepancy. This pair must not count as independent tiles or disjoint validation sets without masking.
 
 The shared region contains 9,939 and 11,572 catalog entries, with 3,576 reciprocal positional matches within 0.15″. A global translation improved a separate test partition by only 76 matches; maintain image-level duplicate verification rather than blanket catalog merges. Archived area products, compressed masks, reciprocal list, source hashes and reproducible scripts. This is not a visual pilot, a new candidate, or a completeness measurement.
+
+### 2026-12-03 · 10:30 a.m. PST run: two visual pilots and eight targeted sightlines
+
+**20/36 published fields visually pilot-screened (20/44 archive rows), 21,573 ranked centers to date**, not unique sky or completeness. None of the configurations advanced in this batch.
+
+- [2316−5910](fields/2316-5910/README.md): 2,017 scored, 108 morphology stamps and all 66 pair stamps examined; 72 native cuts across 12 neighborhoods and 25 position cases. The strongest visual arc is part of a continuous bridge; ordinary-Z configuration 22716 is a technical reserve, not a supported lens. A direct PSF audit found narrow defective peaks had entered 12/20 F277W and 11/20 F356W automatic selections by a concentration diagnostic. Rechecking with independently selected empirical PSFs did not establish matched morphology or promote a candidate. The sky-first ranking was unchanged; validate any new PSF-star cut independently before adoption.
+- [1227+2157](fields/1227+2157/README.md): 1,032 scored, 108 morphology stamps and 48 of 56 selected pair stamps reviewed, 64 native cuts across eight focuses. Among 60,000 attempted simple host-centered models per run, the 9760 assignment had no 0.035″ genuinely held-out second-knot predictions; treating the four knots as one point source also fails the bounded 0.08″ test. Single-sided 7343 has incomplete short-wave coverage and a chromatic proposed opposite image; no advancement.
+- [0332−2749 targeted](fields/0332-2749/README.md): all eight published targets, 40 native cuts, 64 color comparisons; independently recovered the published z=7.6045 spectrum of 5025. 17529 lies near a bright foreground but tested candidate counterimage geometry fails and coverage is incomplete; possible magnification question only. No new strong lens and no extra visual pilot. Explicitly distinguish incomplete DAWN catalog retrieval from complete JADES comparison.

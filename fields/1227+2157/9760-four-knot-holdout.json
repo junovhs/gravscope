@@ -1,0 +1,304 @@
+{
+  "draws": 60000,
+  "sampler_seed": 11839,
+  "field": "1227+2157",
+  "host": 9760,
+  "xy_arcsec": {
+    "11414": [
+      0.9679531721872056,
+      1.2977609256825078
+    ],
+    "11584": [
+      0.20377949213236685,
+      1.6067505288759567
+    ],
+    "9759": [
+      -0.5603969810959871,
+      -1.4762875347919435
+    ],
+    "9840": [
+      -0.2547260543528246,
+      -1.7852782568810832
+    ]
+  },
+  "preserve_pair_same_arc_parity": true,
+  "quad": {
+    "n_under_0035": 0,
+    "n_under_008": 0,
+    "min_max_offset": 0.09124320208261978
+  },
+  "comparisons": [
+    {
+      "train": [
+        11414,
+        9759
+      ],
+      "holdout": [
+        11584,
+        9840
+      ],
+      "train_pass": 790,
+      "holdout_minimum_sep_arcsec": 0.06644333518122474,
+      "heldout_under_0035": 0,
+      "heldout_under_008": 5,
+      "heldout_under_0035_same_arc_parity": 0,
+      "heldout_under_008_same_arc_parity": 1,
+      "jointly_best": [
+        {
+          "train_mismatch": 0.026126311161684436,
+          "holdout_mismatch": 0.06644333518122474,
+          "theta_E": 1.6557358568498632,
+          "same_arc_parity": true,
+          "projected_ratios": [
+            2.0644921869680464,
+            0.7172326061670375
+          ]
+        },
+        {
+          "train_mismatch": 0.010185656692261407,
+          "holdout_mismatch": 0.07183857908278918,
+          "theta_E": 1.6282629732005525,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            2.479836611192229,
+            0.08606312122447449
+          ]
+        },
+        {
+          "train_mismatch": 0.02495522334026007,
+          "holdout_mismatch": 0.07392461507518838,
+          "theta_E": 1.606059124502376,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.6831614243412485,
+            0.561495202256898
+          ]
+        },
+        {
+          "train_mismatch": 0.019267376620486276,
+          "holdout_mismatch": 0.07563676937594425,
+          "theta_E": 1.5905609874677016,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            15.609200577731581,
+            0.17368481117757054
+          ]
+        },
+        {
+          "train_mismatch": 0.010110899569032657,
+          "holdout_mismatch": 0.07911725083145721,
+          "theta_E": 1.6135645230869728,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            4.431067839057865,
+            0.2501938201493911
+          ]
+        }
+      ]
+    },
+    {
+      "train": [
+        11584,
+        9840
+      ],
+      "holdout": [
+        11414,
+        9759
+      ],
+      "train_pass": 1733,
+      "holdout_minimum_sep_arcsec": 0.06638717384409536,
+      "heldout_under_0035": 0,
+      "heldout_under_008": 6,
+      "heldout_under_0035_same_arc_parity": 0,
+      "heldout_under_008_same_arc_parity": 0,
+      "jointly_best": [
+        {
+          "train_mismatch": 0.034792236795862984,
+          "holdout_mismatch": 0.06638717384409536,
+          "theta_E": 1.6609621084412272,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.5203570802134492,
+            0.9579877323089113
+          ]
+        },
+        {
+          "train_mismatch": 0.02104633723438116,
+          "holdout_mismatch": 0.07293536635199371,
+          "theta_E": 1.629270670287299,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.7446838083132374,
+            0.40737408907572725
+          ]
+        },
+        {
+          "train_mismatch": 0.0018541957929400705,
+          "holdout_mismatch": 0.07623468345130528,
+          "theta_E": 1.6450328194562602,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.19847892443173099,
+            2.246796117071792
+          ]
+        },
+        {
+          "train_mismatch": 0.024105718372107926,
+          "holdout_mismatch": 0.07667685170725544,
+          "theta_E": 1.6428584692819688,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            1.1138259916061213,
+            0.44852841395715276
+          ]
+        },
+        {
+          "train_mismatch": 0.023556795950776956,
+          "holdout_mismatch": 0.07911955948985115,
+          "theta_E": 1.6529587502367264,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.7434516621150749,
+            0.6259549073630966
+          ]
+        }
+      ]
+    },
+    {
+      "train": [
+        11414,
+        9840
+      ],
+      "holdout": [
+        11584,
+        9759
+      ],
+      "train_pass": 1911,
+      "holdout_minimum_sep_arcsec": 0.10720110707847907,
+      "heldout_under_0035": 0,
+      "heldout_under_008": 0,
+      "heldout_under_0035_same_arc_parity": 0,
+      "heldout_under_008_same_arc_parity": 0,
+      "jointly_best": [
+        {
+          "train_mismatch": 0.011437213304316431,
+          "holdout_mismatch": 0.10720110707847907,
+          "theta_E": 1.6265586100706009,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.2985713172492855,
+            1.9701239321419957
+          ]
+        },
+        {
+          "train_mismatch": 0.025426461989618777,
+          "holdout_mismatch": 0.11605405862804942,
+          "theta_E": 1.6579002334694268,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.24875438751589785,
+            2.481382848723125
+          ]
+        },
+        {
+          "train_mismatch": 0.01263899189792218,
+          "holdout_mismatch": 0.1317874526783181,
+          "theta_E": 1.6648024402960524,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.3424651727107197,
+            3.175263838549593
+          ]
+        },
+        {
+          "train_mismatch": 0.007342773012520917,
+          "holdout_mismatch": 0.14311622832005771,
+          "theta_E": 1.6276827850651245,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.16212794077512319,
+            1.8309914001641485
+          ]
+        },
+        {
+          "train_mismatch": 0.012546053110968078,
+          "holdout_mismatch": 0.1434814035343233,
+          "theta_E": 1.5694749022438412,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.0022896457599498234,
+            1.085029649663175
+          ]
+        }
+      ]
+    },
+    {
+      "train": [
+        11584,
+        9759
+      ],
+      "holdout": [
+        11414,
+        9840
+      ],
+      "train_pass": 759,
+      "holdout_minimum_sep_arcsec": 0.10334182484327753,
+      "heldout_under_0035": 0,
+      "heldout_under_008": 0,
+      "heldout_under_0035_same_arc_parity": 0,
+      "heldout_under_008_same_arc_parity": 0,
+      "jointly_best": [
+        {
+          "train_mismatch": 0.018328264293871147,
+          "holdout_mismatch": 0.10334182484327753,
+          "theta_E": 1.5723068504218043,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            34.77718520442077,
+            0.003911380279819565
+          ]
+        },
+        {
+          "train_mismatch": 0.0019467696463943377,
+          "holdout_mismatch": 0.143766469968003,
+          "theta_E": 1.538033429493616,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            1.4789877916888445,
+            0.16668432639291525
+          ]
+        },
+        {
+          "train_mismatch": 0.03177231666076567,
+          "holdout_mismatch": 0.1449735996829151,
+          "theta_E": 1.6143057790505735,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            1.8623330740331165,
+            0.033285291943350406
+          ]
+        },
+        {
+          "train_mismatch": 0.004868993721831223,
+          "holdout_mismatch": 0.15210690001122512,
+          "theta_E": 1.6299457203410217,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.04561086959878081,
+            1.07439679620068
+          ]
+        },
+        {
+          "train_mismatch": 0.03111285793048589,
+          "holdout_mismatch": 0.1537022440628764,
+          "theta_E": 1.5994607864232366,
+          "same_arc_parity": false,
+          "projected_ratios": [
+            0.31577150599012666,
+            1.059265148252811
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "source": "5025",
+    "adopted_archive_z": 7.6045365,
+    "sha256": "bbc005b6b92734b7ecaca197b0813677c9573a4b5fdfd764c6c2743e7bce2d31",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/gds-barrufet-s67-v4/gds-barrufet-s67-v4_prism-clear_2198_9074.spec.fits",
+    "source_slit_centers": [
+      [
+        53.08630666074519,
+        -27.823961277687147
+      ]
+    ],
+    "OII_3727": {
+      "wavelength_um": 3.207340980375,
+      "peak": {
+        "mean_uJy": 0.10627178800309613,
+        "diag_stderr_uJy": 0.016020794829648365,
+        "n": 4
+      },
+      "sideband": {
+        "mean_uJy": 0.04920734780036641,
+        "diag_stderr_uJy": 0.010303148641218111,
+        "n": 8
+      },
+      "sideband_sub_flux_uJy": 0.057064440202729716,
+      "diag_snr": 2.995846169714945
+    },
+    "Hbeta": {
+      "wavelength_um": 4.1841279638549995,
+      "peak": {
+        "mean_uJy": 0.13076479904844707,
+        "diag_stderr_uJy": 0.026306070305419264,
+        "n": 5
+      },
+      "sideband": {
+        "mean_uJy": 0.1338885994305694,
+        "diag_stderr_uJy": 0.017717775128466423,
+        "n": 12
+      },
+      "sideband_sub_flux_uJy": -0.0031238003821223437,
+      "diag_snr": -0.09849169987551867
+    },
+    "OIII_5008": {
+      "wavelength_um": 4.309358388076,
+      "peak": {
+        "mean_uJy": 0.6818306433893397,
+        "diag_stderr_uJy": 0.03206217022599521,
+        "n": 6
+      },
+      "sideband": {
+        "mean_uJy": 0.13802028358934015,
+        "diag_stderr_uJy": 0.019384822768758567,
+        "n": 12
+      },
+      "sideband_sub_flux_uJy": 0.5438103597999996,
+      "diag_snr": 14.51449586116736
+    }
+  }
+]

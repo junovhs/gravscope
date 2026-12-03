@@ -1,0 +1,173 @@
+[
+  {
+    "id": 7343,
+    "service": "DAWN-retry",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79022216796875%2C21.953420639038086&size=5&output=csv",
+    "request": null,
+    "receipt": "archive-7343-DAWN-retry.csv",
+    "spec_rows": 0
+  },
+  {
+    "id": 7343,
+    "service": "SDSS-DR19",
+    "url": "https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch?cmd=select+s.specObjID%2Cs.ra%2Cs.dec%2Cs.z%2Cs.zWarning+from+SpecObjAll+s+join+dbo.fGetNearbySpecObjEq%28186.79022216796875%2C21.953420639038086%2C0.25%29+n+on+s.specObjID%3Dn.specObjID&format=csv",
+    "request": null,
+    "receipt": "archive-7343-SDSS-DR19.csv",
+    "spec_rows": 0,
+    "head": "#Table1\nspecObjID,ra,dec,z,zWarning\n"
+  },
+  {
+    "id": 7343,
+    "service": "MAST",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "request": {
+      "service": "Mast.Caom.Cone",
+      "params": {
+        "ra": 186.79022216796875,
+        "dec": 21.953420639038086,
+        "radius": 0.0022222222222222222
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "receipt": "archive-7343-MAST.json",
+    "status": "COMPLETE",
+    "any_rows": 57,
+    "spec_rows": 0
+  },
+  {
+    "id": 7808,
+    "service": "DAWN-retry",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79017639160156%2C21.953792572021484&size=5&output=csv",
+    "request": null,
+    "receipt": "archive-7808-DAWN-retry.csv",
+    "spec_rows": 0
+  },
+  {
+    "id": 7986,
+    "service": "DAWN-retry",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.7900848388672%2C21.953052520751953&size=5&output=csv",
+    "request": null,
+    "receipt": "archive-7986-DAWN-retry.csv",
+    "spec_rows": 0
+  },
+  {
+    "id": 9760,
+    "service": "DAWN-retry",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79254150390625%2C21.96293067932129&size=5&output=csv",
+    "request": null,
+    "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+    "id": 9760,
+    "service": "SDSS-DR19",
+    "url": "https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch?cmd=select+s.specObjID%2Cs.ra%2Cs.dec%2Cs.z%2Cs.zWarning+from+SpecObjAll+s+join+dbo.fGetNearbySpecObjEq%28186.79254150390625%2C21.96293067932129%2C0.25%29+n+on+s.specObjID%3Dn.specObjID&format=csv",
+    "request": null,
+    "receipt": "archive-9760-SDSS-DR19.csv",
+    "spec_rows": 0,
+    "head": "#Table1\nspecObjID,ra,dec,z,zWarning\n"
+  },
+  {
+    "id": 9760,
+    "service": "MAST",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "request": {
+      "service": "Mast.Caom.Cone",
+      "params": {
+        "ra": 186.79254150390625,
+        "dec": 21.96293067932129,
+        "radius": 0.0022222222222222222
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "receipt": "archive-9760-MAST.json",
+    "status": "COMPLETE",
+    "any_rows": 45,
+    "spec_rows": 0
+  },
+  {
+    "id": 9840,
+    "service": "DAWN-retry",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79246520996094%2C21.962434768676758&size=5&output=csv",
+    "request": null,
+    "receipt": "archive-9840-DAWN-retry.csv",
+    "spec_rows": 0
+  },
+  {
+    "id": 11584,
+    "service": "DAWN-retry",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.7926025390625%2C21.963376998901367&size=5&output=csv",
+    "request": null,
+    "receipt": "archive-11584-DAWN-retry.csv",
+    "spec_rows": 0
+  },
+  {
+    "id": 1079,
+    "service": "SDSS-DR19",
+    "url": "https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch?cmd=select+s.specObjID%2Cs.ra%2Cs.dec%2Cs.z%2Cs.zWarning+from+SpecObjAll+s+join+dbo.fGetNearbySpecObjEq%28186.75994873046875%2C21.906343460083008%2C0.25%29+n+on+s.specObjID%3Dn.specObjID&format=csv",
+    "request": null,
+    "receipt": "archive-1079-SDSS-DR19.csv",
+    "spec_rows": 0,
+    "head": "#Table1\nspecObjID,ra,dec,z,zWarning\n"
+  },
+  {
+    "id": 1079,
+    "service": "MAST",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "request": {
+      "service": "Mast.Caom.Cone",
+      "params": {
+        "ra": 186.75994873046875,
+        "dec": 21.906343460083008,
+        "radius": 0.0022222222222222222
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "receipt": "archive-1079-MAST.json",
+    "status": "COMPLETE",
+    "any_rows": 45,
+    "spec_rows": 0
+  },
+  {
+    "id": 11487,
+    "service": "DAWN-retry",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.77488708496094%2C21.980684280395508&size=5&output=csv",
+    "request": null,
+    "receipt": "archive-11487-DAWN-retry.csv",
+    "spec_rows": 0
+  },
+  {
+    "id": 11487,
+    "service": "SDSS-DR19",
+    "url": "https://skyserver.sdss.org/dr19/SkyServerWS/SearchTools/SqlSearch?cmd=select+s.specObjID%2Cs.ra%2Cs.dec%2Cs.z%2Cs.zWarning+from+SpecObjAll+s+join+dbo.fGetNearbySpecObjEq%28186.77488708496094%2C21.980684280395508%2C0.25%29+n+on+s.specObjID%3Dn.specObjID&format=csv",
+    "request": null,
+    "receipt": "archive-11487-SDSS-DR19.csv",
+    "spec_rows": 0,
+    "head": "#Table1\nspecObjID,ra,dec,z,zWarning\n"
+  },
+  {
+    "id": 11487,
+    "service": "MAST",
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "request": {
+      "service": "Mast.Caom.Cone",
+      "params": {
+        "ra": 186.77488708496094,
+        "dec": 21.980684280395508,
+        "radius": 0.0022222222222222222
+      },
+      "format": "json",
+      "pagesize": 500,
+      "page": 1
+    },
+    "receipt": "archive-11487-MAST.json",
+    "status": "COMPLETE",
+    "any_rows": 50,
+    "spec_rows": 0
+  }
+]

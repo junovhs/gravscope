@@ -1,0 +1,71 @@
+[
+  {
+    "id": 7343,
+    "result": "request error",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79022217%2C21.95342064&size=5&output=csv",
+    "error": "curl: (28) Connection timed out after 7002 milliseconds\ncurl: (28) Connection timed out after 7002 milliseconds\n"
+  },
+  {
+    "id": 7808,
+    "result": "request error",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79017639%2C21.95379257&size=5&output=csv",
+    "error": "curl: (28) Connection timed out after 7002 milliseconds\ncurl: (28) Connection timed out after 7002 milliseconds\n"
+  },
+  {
+    "id": 7986,
+    "result": "request error",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79008484%2C21.95305252&size=5&output=csv",
+    "error": "curl: (28) Connection timed out after 7003 milliseconds\ncurl: (28) Connection timed out after 7002 milliseconds\n"
+  },
+  {
+    "id": 9760,
+    "result": "request error",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79254150%2C21.96293068&size=5&output=csv",
+    "error": "curl: (28) Connection timed out after 7002 milliseconds\ncurl: (28) Connection timed out after 7002 milliseconds\n"
+  },
+  {
+    "id": 11414,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79283142%2C21.96329117&size=5&output=csv"
+  },
+  {
+    "id": 9759,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.79237366%2C21.96252060&size=5&output=csv"
+  },
+  {
+    "id": 1079,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.75994873%2C21.90634346&size=5&output=csv"
+  },
+  {
+    "id": 1158,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.75956726%2C21.90582657&size=5&output=csv"
+  },
+  {
+    "id": 1375,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.76002502%2C21.90661430&size=5&output=csv"
+  },
+  {
+    "id": 2795,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.76109314%2C21.91958427&size=5&output=csv"
+  },
+  {
+    "id": 2868,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.76089478%2C21.91976357&size=5&output=csv"
+  },
+  {
+    "id": 1130,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.74763489%2C21.91538620&size=5&output=csv"
+  },
+  {
+    "id": 11487,
+    "result": "no v4 rows",
+    "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=186.77488708%2C21.98068428&size=5&output=csv"
+  }
+]
