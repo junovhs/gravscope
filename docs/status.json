@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:07:14.639Z",
-  "valid_until": "2026-12-03T17:37:14.639Z",
+  "observed_at": "2026-12-03T17:08:02.707Z",
+  "valid_until": "2026-12-03T17:38:02.707Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 14,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "JWST candidate search",
-      "state": "working",
-      "detail": "Screening a fresh, undersearched BEACON pointing: 0442−4613."
+      "state": "review",
+      "detail": "Screened 0442−4613: 108 morphology and 10 pair stamps; none advanced. Documented diffraction contamination and one ordinary reserve."
     },
     {
       "title": "Euclid × JWST",
@@ -59,14 +59,14 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 6,
+  "completed_agents": 7,
   "agents": [
     {
       "id": "jwst",
       "title": "JWST candidate search",
-      "state": "running",
-      "assignment": "Screening a fresh, undersearched BEACON pointing: 0442−4613.",
-      "changed_at": "2026-12-03T17:01:33.976Z"
+      "state": "finished",
+      "assignment": "Screened 0442−4613: 108 morphology and 10 pair stamps; none advanced. Documented diffraction contamination and one ordinary reserve.",
+      "changed_at": "2026-12-03T17:08:02.707Z"
     },
     {
       "id": "euclid",
@@ -137,6 +137,12 @@
       "agent": "BEACON source-first survey",
       "event": "Started",
       "detail": "Inspect known early-galaxy neighborhoods in previously unpiloted field 0338−0454."
+    },
+    {
+      "at": "2026-12-03T17:08:02.707Z",
+      "agent": "JWST candidate search",
+      "event": "Finished",
+      "detail": "Screened 0442−4613: 108 morphology and 10 pair stamps; none advanced. Documented diffraction contamination and one ordinary reserve."
     }
   ]
 }
