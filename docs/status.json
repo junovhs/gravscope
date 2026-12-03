@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:14:47.584Z",
-  "valid_until": "2026-12-03T17:44:47.584Z",
+  "observed_at": "2026-12-03T17:15:21.558Z",
+  "valid_until": "2026-12-03T17:45:21.558Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -62,13 +62,6 @@
   "completed_agents": 10,
   "agents": [
     {
-      "id": "egs",
-      "title": "BEACON source-first survey",
-      "assignment": "Checked both high-redshift neighborhoods in 0338−0454. No additional image passed the brightness or mass plausibility checks.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:12:18.897Z"
-    },
-    {
       "id": "jwst",
       "title": "JWST candidate search",
       "assignment": "Inspected all nine published sources and 20 geometry hypotheses in 2325−1203. No candidate advanced.",
@@ -81,6 +74,13 @@
       "assignment": "Check published source 25548 and possible foreground deflectors in undersearched 2304−6250.",
       "state": "running",
       "changed_at": "2026-12-03T17:13:06.951Z"
+    },
+    {
+      "id": "egs",
+      "title": "BEACON source-first survey",
+      "assignment": "Inspect the 4559 high-redshift source and its possible public-data deflectors in 1114+3235.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:15:21.558Z"
     }
   ],
   "agent_events": [
@@ -173,6 +173,12 @@
       "agent": "JWST candidate search",
       "event": "Finished",
       "detail": "Inspected all nine published sources and 20 geometry hypotheses in 2325−1203. No candidate advanced."
+    },
+    {
+      "at": "2026-12-03T17:15:21.558Z",
+      "agent": "BEACON source-first survey",
+      "event": "Started",
+      "detail": "Inspect the 4559 high-redshift source and its possible public-data deflectors in 1114+3235."
     }
   ]
 }
