@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:36:21.480Z",
+  "observed_at": "2026-12-03T19:37:45.301Z",
   "valid_until": "2026-12-03T20:14:00Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 23,
     "published_fields": 36,
@@ -23,8 +23,8 @@
     },
     {
       "title": "Withheld counterimage test",
-      "state": "working",
-      "detail": "Checking predictions without using the second image for training."
+      "state": "finished",
+      "detail": "Independent prediction did not support the double."
     },
     {
       "title": "Euclid and Webb overlap",
@@ -65,7 +65,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 27,
+  "completed_agents": 28,
   "agents": [
     {
       "id": "jwst",
@@ -96,13 +96,6 @@
       "changed_at": "2026-12-03T19:29:48.966Z"
     },
     {
-      "id": "holdout",
-      "title": "0015−3034 counterimage test",
-      "assignment": "Fitting only the brighter object and foreground light, then testing what the model predicts where the second image was withheld.",
-      "state": "working",
-      "changed_at": "2026-12-03T19:30:09.560Z"
-    },
-    {
       "id": "euclid1130",
       "title": "Euclid and Webb overlap",
       "assignment": "Checking where both telescopes imaged the same sky, with priority on small or faint structures that visible-light searches can miss.",
@@ -115,15 +108,16 @@
       "assignment": "Reviewed 140 distinct centers in nonoverlapping stamps, then checked 12 neighborhoods in eight bands. No candidate advanced.",
       "state": "finished",
       "changed_at": "2026-12-03T19:36:21.480Z"
+    },
+    {
+      "id": "holdout",
+      "title": "0015−3034 counterimage test",
+      "assignment": "No forecast in the three strict tests matched the withheld image’s position and broad brightness. The two-image candidate is parked.",
+      "state": "finished",
+      "changed_at": "2026-12-03T19:37:45.301Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:40:27.711Z",
-      "agent": "BEACON 2252−1744 distant galaxies",
-      "event": "Started",
-      "detail": "Screening four published distant sources, including bright source 8478, for a plausible foreground and repeated images."
-    },
     {
       "at": "2026-12-03T17:41:34.502Z",
       "agent": "BEACON 2346+1256 high-redshift sightline",
@@ -261,6 +255,12 @@
       "agent": "1329+4709 exclusive Webb sky",
       "event": "Finished",
       "detail": "Reviewed 140 distinct centers in nonoverlapping stamps, then checked 12 neighborhoods in eight bands. No candidate advanced."
+    },
+    {
+      "at": "2026-12-03T19:37:45.301Z",
+      "agent": "0015−3034 counterimage test",
+      "event": "Finished",
+      "detail": "No forecast in the three strict tests matched the withheld image’s position and broad brightness. The two-image candidate is parked."
     }
   ],
   "next_checkpoint_at": "2026-12-03T20:30:00Z",
