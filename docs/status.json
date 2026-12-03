@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T21:32:35.220Z",
+  "observed_at": "2026-12-03T21:33:40.583Z",
   "valid_until": "2026-12-03T22:16:34.769Z",
   "state": "working",
   "active_agents": 3,
@@ -12,19 +12,19 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "New deep Webb field",
-      "state": "queued",
-      "detail": "Review broader native sky in 2304−6250 or 0338−0454 after coverage checks."
+      "title": "Two new deep Webb fields",
+      "state": "working",
+      "detail": "2304−6250 and 0338−0454: wider native-image searches beyond the previously targeted sources."
     },
     {
-      "title": "Complementary revisit of an early field",
-      "state": "queued",
-      "detail": "Use native images to check missed red, faint and one-sided features in a previously screened field."
+      "title": "Early-field revisit",
+      "state": "working",
+      "detail": "0860+3857: reproduce and exclude the old visual sample before reviewing complementary candidates."
     },
     {
-      "title": "Spectrum-first checks in public archives",
-      "state": "queued",
-      "detail": "Look for distant confirmed galaxies near plausible foregrounds, separate from earlier candidates."
+      "title": "Spectrum-first Webb search",
+      "state": "working",
+      "detail": "Filter for independently measured high redshifts near plausible foregrounds in disjoint sky."
     }
   ],
   "results": [
@@ -282,35 +282,29 @@
       "detail": "Reviewed 127 distinct centers and 72 focused native cutouts. The strongest apparent double failed brightness and extra-image tests."
     },
     {
-      "id": "beacon-2304-wave",
-      "title": "Fresh BEACON 2304−6250 field",
-      "agent_id": "beacon-2304-wave",
-      "state": "running",
-      "detail": "Checking the archive and existing rank inputs before broad native-image review.",
-      "at": "2026-12-03T21:32:35.220Z"
+      "at": "2026-12-03T21:32:35.220Z",
+      "agent": "Fresh BEACON 2304−6250 field",
+      "event": "Started",
+      "detail": "Checking the archive and existing rank inputs before broad native-image review."
     },
     {
-      "id": "beacon-early-revisit-wave",
-      "title": "Complementary BEACON 0860+3857 review",
-      "agent_id": "beacon-early-revisit-wave",
-      "state": "running",
-      "detail": "Checking original visual sample and native FITS to identify genuinely new centers.",
-      "at": "2026-12-03T21:32:35.220Z"
+      "at": "2026-12-03T21:32:35.220Z",
+      "agent": "Complementary BEACON 0860+3857 review",
+      "event": "Started",
+      "detail": "Checking original visual sample and native FITS to identify genuinely new centers."
     },
     {
-      "id": "spectrum-first-wave",
-      "title": "Independent spectrum-first Webb search",
-      "agent_id": "spectrum-first-wave",
-      "state": "running",
-      "detail": "Selecting secure high-redshift anchors and close foregrounds in disjoint public data.",
-      "at": "2026-12-03T21:32:35.220Z"
+      "at": "2026-12-03T21:32:35.220Z",
+      "agent": "Independent spectrum-first Webb search",
+      "event": "Started",
+      "detail": "Selecting secure high-redshift anchors and close foregrounds in disjoint public data."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Checking which public Webb data cover the next unreviewed fields and preparing independent spectrum-first checks.",
-    "changed_at": "2026-12-03T21:31:34.769Z",
+    "assignment": "Running the frozen rankers on new 0338−0454 native Webb sky and coordinating three independent tests.",
+    "changed_at": "2026-12-03T21:33:40.583Z",
     "valid_until": "2026-12-03T22:16:34.769Z"
   }
 }
