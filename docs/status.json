@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:29:36.849Z",
+  "observed_at": "2026-12-03T18:29:51.225Z",
   "valid_until": "2026-12-03T19:03:57.780Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 18,
     "published_fields": 36,
@@ -11,11 +11,6 @@
   },
   "confirmed_lenses": 0,
   "workstreams": [
-    {
-      "title": "1227+2157 first visual pilot",
-      "state": "queued",
-      "detail": "Screen an independent northern BEACON field; compare candidate color and repeated morphology before modeling."
-    },
     {
       "title": "0332−2749 distant galaxy neighborhoods",
       "state": "queued",
@@ -59,27 +54,21 @@
       "changed_at": "2026-12-03T17:44:21.923Z"
     },
     {
-      "id": "euclid",
-      "title": "BEACON 2346+1256 high-redshift sightline",
-      "assignment": "Native bands and empirical PSFs found no supported counterimage for published source 15536. No lens advanced.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:44:43.000Z"
-    },
-    {
       "id": "jwst",
       "title": "2316−5910 first visual pilot",
       "assignment": "Screening native Webb images in an unpiloted southern BEACON field.",
       "state": "running",
       "changed_at": "2026-12-03T18:29:36.849Z"
+    },
+    {
+      "id": "euclid",
+      "title": "1227+2157 first visual pilot",
+      "assignment": "Screening an independent northern BEACON field in native Webb bands.",
+      "state": "running",
+      "changed_at": "2026-12-03T18:29:51.225Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:12:18.897Z",
-      "agent": "BEACON source-first survey",
-      "event": "Finished",
-      "detail": "Checked both high-redshift neighborhoods in 0338−0454. No additional image passed the brightness or mass plausibility checks."
-    },
     {
       "at": "2026-12-03T17:13:06.951Z",
       "agent": "Southern BEACON early-galaxy search",
@@ -217,6 +206,12 @@
       "agent": "2316−5910 first visual pilot",
       "event": "Started",
       "detail": "Screening native Webb images in an unpiloted southern BEACON field."
+    },
+    {
+      "at": "2026-12-03T18:29:51.225Z",
+      "agent": "1227+2157 first visual pilot",
+      "event": "Started",
+      "detail": "Screening an independent northern BEACON field in native Webb bands."
     }
   ],
   "next_checkpoint_at": "2026-12-03T19:30:00Z",
