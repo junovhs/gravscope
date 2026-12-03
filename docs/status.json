@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T21:31:34.769Z",
+  "observed_at": "2026-12-03T21:32:35.220Z",
   "valid_until": "2026-12-03T22:16:34.769Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 25,
     "published_fields": 36,
@@ -131,27 +131,30 @@
       "assignment": "Reviewed 127 distinct centers and 72 focused native cutouts. The strongest apparent double failed brightness and extra-image tests.",
       "state": "finished",
       "changed_at": "2026-12-03T20:34:27.333Z"
+    },
+    {
+      "id": "beacon-2304-wave",
+      "title": "Fresh BEACON 2304−6250 field",
+      "assignment": "Checking the archive and existing rank inputs before broad native-image review.",
+      "state": "running",
+      "changed_at": "2026-12-03T21:32:35.220Z"
+    },
+    {
+      "id": "beacon-early-revisit-wave",
+      "title": "Complementary BEACON 0860+3857 review",
+      "assignment": "Checking original visual sample and native FITS to identify genuinely new centers.",
+      "state": "running",
+      "changed_at": "2026-12-03T21:32:35.220Z"
+    },
+    {
+      "id": "spectrum-first-wave",
+      "title": "Independent spectrum-first Webb search",
+      "assignment": "Selecting secure high-redshift anchors and close foregrounds in disjoint public data.",
+      "state": "running",
+      "changed_at": "2026-12-03T21:32:35.220Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T18:30:04.483Z",
-      "agent": "0332−2749 distant galaxy neighborhoods",
-      "event": "Started",
-      "detail": "Testing published high-redshift candidates for plausible deflectors and repeated structures."
-    },
-    {
-      "at": "2026-12-03T18:35:14.903Z",
-      "agent": "2316−5910 first visual pilot",
-      "event": "Finished",
-      "detail": "Reviewed 108 morphology stamps, 66 pairs and 72 native cutouts. No advance; verified long-wave single-pixel artifacts."
-    },
-    {
-      "at": "2026-12-03T18:35:26.452Z",
-      "agent": "1329+4707 visual pilot",
-      "event": "Started",
-      "detail": "Screening one northern Webb pointing while avoiding double-counting the newly measured neighboring overlap."
-    },
     {
       "at": "2026-12-03T18:35:58.707Z",
       "agent": "0332−2749 distant galaxy neighborhoods",
@@ -277,6 +280,30 @@
       "agent": "2252−1744 wider Webb search",
       "event": "Finished",
       "detail": "Reviewed 127 distinct centers and 72 focused native cutouts. The strongest apparent double failed brightness and extra-image tests."
+    },
+    {
+      "id": "beacon-2304-wave",
+      "title": "Fresh BEACON 2304−6250 field",
+      "agent_id": "beacon-2304-wave",
+      "state": "running",
+      "detail": "Checking the archive and existing rank inputs before broad native-image review.",
+      "at": "2026-12-03T21:32:35.220Z"
+    },
+    {
+      "id": "beacon-early-revisit-wave",
+      "title": "Complementary BEACON 0860+3857 review",
+      "agent_id": "beacon-early-revisit-wave",
+      "state": "running",
+      "detail": "Checking original visual sample and native FITS to identify genuinely new centers.",
+      "at": "2026-12-03T21:32:35.220Z"
+    },
+    {
+      "id": "spectrum-first-wave",
+      "title": "Independent spectrum-first Webb search",
+      "agent_id": "spectrum-first-wave",
+      "state": "running",
+      "detail": "Selecting secure high-redshift anchors and close foregrounds in disjoint public data.",
+      "at": "2026-12-03T21:32:35.220Z"
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
