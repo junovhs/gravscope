@@ -210,3 +210,32 @@ footer .icon { margin-top: .1rem; }
  .intro-summary { padding-bottom: 0; }
  .onboarding { margin-bottom: 1.5rem; }
 }
+
+/* Evidence-led imagery: preserve scientific figures in full, without cropping annotations. */
+.hero-body { grid-template-columns: minmax(0,1fr) minmax(0,.9fr); gap: clamp(1.2rem,4vw,3rem); }
+.hero-observation { min-width:0; margin:0; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:#080e16; }
+.hero-observation > a { display:block; background:#03070c; }
+.hero-observation img { display:block; width:100%; height:clamp(180px,27vw,340px); object-fit:contain; }
+.hero-observation figcaption { display:grid; gap:.35rem; padding:.85rem 1rem; }
+.hero-observation figcaption strong { font-size:1rem; }
+.hero-observation figcaption > span:last-child { font-size:.78rem; color:var(--sub); }
+.visual-kicker { color:var(--mint); font:650 .68rem/1.45 ui-monospace,monospace; letter-spacing:.05em; }
+.visual-gallery { margin:0 0 1.3rem; scroll-margin-top:1.5rem; }
+.visual-gallery-head { display:flex; justify-content:space-between; align-items:flex-start; gap:.8rem; flex-wrap:wrap; }
+.visual-gallery-head h2 { font-size:clamp(1.35rem,2.4vw,1.85rem); }
+.visual-gallery-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem; }
+.visual-card { margin:0; min-width:0; background:#0b1520; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.visual-card > a { display:block; background:#05090f; }
+.visual-card img { display:block; width:100%; aspect-ratio: 16/10; object-fit:contain; }
+.visual-card figcaption { display:grid; gap:.35rem; padding:.8rem; }
+.visual-card strong { font-size:.94rem; line-height:1.4; }
+.visual-card p { margin:0; color:var(--sub); font-size:.79rem; }
+.visual-card figcaption a { font-size:.79rem; margin-top:.15rem; }
+#visual-status { margin-top:.8rem; }
+.entry-visual { margin:.7rem 0 0; min-width:0; border:1px solid var(--line); border-radius:9px; overflow:hidden; background:#080f18; }
+.entry-visual a { display:block; margin:0; }
+.entry-visual img { display:block; width:100%; max-height:200px; object-fit:contain; }
+.entry-visual figcaption { padding:.45rem .65rem; color:var(--sub); font-size:.73rem; }
+.entry-visual figcaption strong { color:var(--mint); font-size:.7rem; display:block; }
+@media(max-width:850px) { .hero-body { grid-template-columns:1fr; } .hero-observation img { height:clamp(180px,48vw,340px); } .visual-gallery-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:580px) { .visual-gallery-grid { grid-template-columns:1fr; } .hero-observation img { height:220px; } }

@@ -31,6 +31,7 @@ function line(title,desc,timestamp,href,kind='',state=''){
  if(timestamp&&Number.isFinite(Date.parse(timestamp))){const t=document.createElement('time');t.dateTime=timestamp;t.textContent=date(timestamp);content.append(t);}
  p.textContent=desc;content.append(p);
  if(href){try{const url=new URL(href);if(url.protocol==='https:'&&url.hostname==='github.com'&&url.pathname.startsWith('/junovhs/gravscope/')){const a=document.createElement('a');a.href=url;a.textContent='View evidence';a.append(icon('external'));content.append(a);}}catch{}}
+ window.GravscopeVisuals?.attach(content,{title,desc,href,kind,state});
  return li;
 }
 function render(){
@@ -80,6 +81,7 @@ function render(){
  if($('older-label'))$('older-label').textContent='Earlier activity ('+older.length+')';
 
  $('results').replaceChildren(...s.results.map(w=>line(w.title,w.detail,w.at,w.href,'checkpoint')));
+ window.GravscopeVisuals?.render(s);
 }
 async function refresh(){
  for(const url of [REMOTE,new URL('status.json',location.href).href]){

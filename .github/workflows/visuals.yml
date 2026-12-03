@@ -1,0 +1,69 @@
+name: Publish research imagery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/status.json'
+      - 'fields/**'
+      - 'results/**'
+      - 'docs/**'
+      - 'scripts/build_visuals.py'
+      - '.github/workflows/visuals.yml'
+permissions:
+  contents: write
+concurrency:
+  group: gravscope-visual-publishing
+  cancel-in-progress: false
+jobs:
+  imagery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install presentation dependencies
+        run: pip install 'numpy>=1.26,<3' 'astropy>=6,<8' 'Pillow>=10,<13' 'CairoSVG>=2.7,<3'
+      - name: Restore previous derived assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          publish="$RUNNER_TEMP/gravscope-visuals"
+          mkdir -p "$publish"
+          git -C "$publish" init -q
+          git -C "$publish" remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          # Reuse checkout's scoped GitHub authentication.
+          auth="$(git config --local --get http.https://github.com/.extraheader)"
+          git -C "$publish" config http.https://github.com/.extraheader "$auth"
+          set +e
+          git -C "$publish" ls-remote --exit-code origin refs/heads/site-visuals >/dev/null
+          result=$?
+          set -e
+          if [ "$result" = 0 ]; then
+            git -C "$publish" fetch --depth=1 origin refs/heads/site-visuals
+            git -C "$publish" checkout --detach FETCH_HEAD
+          elif [ "$result" != 2 ]; then
+            exit "$result"
+          fi
+      - name: Generate WebP evidence and native-data previews
+        run: python scripts/build_visuals.py --output "$RUNNER_TEMP/gravscope-visuals"
+      - name: Publish independent visual feed
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/gravscope-visuals"
+          git config user.name "gravscope-visuals[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json images/
+          if git diff --cached --quiet; then
+            echo "No visual changes."
+            exit 0
+          fi
+          git commit -m "Refresh derived research imagery"
+          git push origin HEAD:refs/heads/site-visuals

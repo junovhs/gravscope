@@ -6,8 +6,9 @@
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Discover how gravity can turn galaxies into natural telescopes, and follow Gravscope’s open search for new windows into the early universe.">
 <title>Gravscope · Finding nature’s telescopes</title>
-<link rel="stylesheet" href="status.css?v=20261203-3">
-<script src="status.js?v=20261203-2" defer></script>
+<link rel="stylesheet" href="status.css?v=20261203-4">
+<script src="visuals.js?v=1" defer></script>
+<script src="status.js?v=20261203-4" defer></script>
 </head>
 <body>
 <!-- Inline stroke icons adapted from Lucide (ISC; portions Feather, MIT).
@@ -65,6 +66,7 @@ SOFTWARE.
  <div class="topbar">
   <a class="brand" href="./"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg><span>GRAVSCOPE</span><span class="brand-divider"></span><span class="brand-sub">Observation log</span></a>
   <nav class="links" aria-label="Project resources">
+   <a href="#from-the-sky">Images</a>
    <a href="#about"><svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg>About the project</a>
    <a href="#research-status"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg>Live research</a>
    <a href="https://github.com/junovhs/gravscope"><svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>Repository<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
@@ -77,15 +79,21 @@ SOFTWARE.
    <p class="lede">Some galaxies are so far away that even our best telescopes struggle to see them. What if the universe itself could help us look closer? We’re searching for places where gravity does exactly that.</p>
    <div class="hero-actions"><a class="intro-button primary" href="#about">Discover how it works <svg class="icon" aria-hidden="true"><use href="#icon-chevron"></use></svg></a><a class="intro-button secondary" href="#research-status"><svg class="icon" aria-hidden="true"><use href="#icon-activity"></use></svg>See live research</a></div>
   </div>
-  <svg class="lens-art" viewBox="0 0 330 200" fill="none" aria-hidden="true">
-   <defs><radialGradient id="lens-glow"><stop stop-color="#5cd9c3" stop-opacity=".19"/><stop offset="1" stop-color="#5cd9c3" stop-opacity="0"/></radialGradient></defs>
-   <circle cx="165" cy="100" r="94" fill="url(#lens-glow)"/>
-   <g stroke="#708c9e" stroke-opacity=".36"><circle cx="165" cy="100" r="76" stroke-dasharray="2 7"/><circle cx="165" cy="100" r="57"/><path d="M165 7v186M57 100h216" stroke-dasharray="3 8"/><ellipse cx="165" cy="100" rx="140" ry="39" transform="rotate(-23 165 100)"/></g>
-   <g stroke="#83ead4" stroke-linecap="round"><path d="M118 131a57 57 0 0 1 4-67" stroke-width="4"/><path d="M211 65a57 57 0 0 1 8 46" stroke-width="2.5"/><path d="M197 148a57 57 0 0 1-28 9" stroke-width="3"/><circle cx="165" cy="100" r="15" stroke-opacity=".7"/><circle cx="165" cy="100" r="4" fill="#83ead4"/></g>
-   <g fill="#a4c2d0"><circle cx="51" cy="45" r="2"/><circle cx="267" cy="36" r="1.5"/><circle cx="293" cy="143" r="2"/><circle cx="77" cy="158" r="1.5"/><circle cx="231" cy="177" r="1"/></g>
-  </svg>
+  <figure class="hero-observation" id="hero-observation">
+   <a id="hero-image-link" href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md"><img id="hero-image" src="https://raw.githubusercontent.com/junovhs/gravscope/main/fields/0240-0253/17606-multiband.jpg" alt="Six-band JWST telescope image montage of BEACON field 0240-0253" fetchpriority="high"></a>
+   <figcaption><span class="visual-kicker">REAL TELESCOPE DATA</span><strong id="hero-image-title">Six views of a distant-looking red source</strong><span id="hero-image-caption">JWST/BEACON 0240−0253 · six-band display montage; the red source is a watchlist object, not a confirmed lens.</span></figcaption>
+  </figure>
  </div>
 </header>
+<section class="visual-gallery panel" id="from-the-sky" aria-labelledby="visual-heading">
+ <div class="panel-head visual-gallery-head"><div><p class="kicker">THE UNIVERSE, THROUGH THE DATA</p><h2 id="visual-heading">Inside the search</h2><p class="meta">Actual telescope images and research figures, with links to the evidence. Current-report matches are shown first; other images are archive highlights.</p></div><a href="#research-status" class="intro-skip">Live research ↓</a></div>
+ <div id="visual-gallery" class="visual-gallery-grid">
+ <figure class="visual-card"><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/fields/0240-0253/17606-multiband.jpg" alt="Six views of a distant-looking red source" loading="lazy"></a><figcaption><span class="visual-kicker">OBSERVED DATA · ARCHIVE</span><strong>Six views of a distant-looking red source</strong><p>JWST/BEACON 0240−0253 · six-band display montage; the red source is a watchlist object, not a confirmed lens.</p><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md">Read the evidence ↗</a></figcaption></figure>
+<figure class="visual-card"><a href="https://github.com/junovhs/gravscope/blob/main/docs/euclid-jwst-first-pilot.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/results/euclid-overlap/native-science-tiles.jpg" alt="Three patches of sky through Euclid’s eyes" loading="lazy"></a><figcaption><span class="visual-kicker">OBSERVED DATA · ARCHIVE</span><strong>Three patches of sky through Euclid’s eyes</strong><p>Euclid DR1 VIS and near-infrared science cutouts. Archive access test, not resolved lensing.</p><a href="https://github.com/junovhs/gravscope/blob/main/docs/euclid-jwst-first-pilot.md">Read the evidence ↗</a></figcaption></figure>
+<figure class="visual-card"><a href="https://github.com/junovhs/gravscope/blob/main/docs/beacon-native-overlap/README.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/docs/beacon-native-overlap/coverage.svg" alt="Where Webb’s views really overlap" loading="lazy"></a><figcaption><span class="visual-kicker">RESEARCH FIGURE · ARCHIVE</span><strong>Where Webb’s views really overlap</strong><p>Native two-band coverage map: exclusive and shared searchable sky. Not an image of a lens.</p><a href="https://github.com/junovhs/gravscope/blob/main/docs/beacon-native-overlap/README.md">Read the evidence ↗</a></figcaption></figure>
+ </div>
+ <p id="visual-status" class="meta">Showing published archive figures. Automatically processed previews will appear when available.</p>
+</section>
 
 <section class="onboarding" id="about" aria-labelledby="about-heading">
  <div class="intro-section-head">
