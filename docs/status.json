@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:30:06.577Z",
+  "observed_at": "2026-12-03T17:30:37.553Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -15,11 +15,6 @@
       "title": "Southern BEACON candidate pairs",
       "state": "queued",
       "detail": "Inspect cataloged close pairs in 0332−2745 using native bands and declutter ordinary blends."
-    },
-    {
-      "title": "Euclid × JWST overlap",
-      "state": "queued",
-      "detail": "Use published candidate rankings and native archive images to find overlooked configurations."
     },
     {
       "title": "Public dashboard",
@@ -57,13 +52,6 @@
   "completed_agents": 13,
   "agents": [
     {
-      "id": "euclid",
-      "title": "Southern BEACON early-galaxy search",
-      "assignment": "Screened all three published early-galaxy sources in 2304−6250 using 14 native cutouts. None passed the lens evidence gate.",
-      "state": "finished",
-      "changed_at": "2026-12-03T17:16:50.704Z"
-    },
-    {
       "id": "egs",
       "title": "BEACON source-first survey",
       "assignment": "Checked 4559 in six native JWST bands. Its proposed counterimages failed geometry, brightness, or foreground-mass tests.",
@@ -76,6 +64,13 @@
       "assignment": "Inspecting native multiband images in an unscreened deep BEACON field, starting with 0502−4338.",
       "state": "running",
       "changed_at": "2026-12-03T17:30:06.577Z"
+    },
+    {
+      "id": "euclid",
+      "title": "Euclid × JWST overlap",
+      "assignment": "Crossmatching published lens rankings against public JWST coverage to select targets for native-image checks.",
+      "state": "running",
+      "changed_at": "2026-12-03T17:30:37.553Z"
     }
   ],
   "agent_events": [
@@ -204,6 +199,12 @@
       "agent": "Fresh BEACON field",
       "event": "Started",
       "detail": "Inspecting native multiband images in an unscreened deep BEACON field, starting with 0502−4338."
+    },
+    {
+      "at": "2026-12-03T17:30:37.553Z",
+      "agent": "Euclid × JWST overlap",
+      "event": "Started",
+      "detail": "Crossmatching published lens rankings against public JWST coverage to select targets for native-image checks."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
