@@ -1,0 +1,252 @@
+{
+  "fields": [
+    "1329+4707",
+    "1329+4709"
+  ],
+  "filters": [
+    "F150W",
+    "F356W"
+  ],
+  "inputs": [
+    {
+      "field": "1329+4707",
+      "band": "F150W",
+      "filename": "beacon_1329p4707_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+      "bytes": 171440640,
+      "sha256": "940b5b740a827feb9cf001926467588aed3a291146c3b0dd3166184005bdee81",
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4707/beacon_1329p4707_DRZ_IMAGES/beacon_1329p4707_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+      "naxis": [
+        10010,
+        4281
+      ],
+      "finite_positive_sample_fraction": 0.8610596180439655,
+      "rms_p01_median_p99": [
+        0.04153246656060219,
+        0.05388909578323364,
+        0.13070225000381486
+      ]
+    },
+    {
+      "field": "1329+4707",
+      "band": "F356W",
+      "filename": "beacon_1329p4707_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+      "bytes": 171440640,
+      "sha256": "bed8d38abe3e31ce58fa102d74f9542c95d3f6adcf0af24cb179e4cf8e039b6b",
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4707/beacon_1329p4707_DRZ_IMAGES/beacon_1329p4707_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+      "naxis": [
+        10010,
+        4281
+      ],
+      "finite_positive_sample_fraction": 0.8473949144056078,
+      "rms_p01_median_p99": [
+        0.008595361448824406,
+        0.00967132393270731,
+        0.022576127685606483
+      ]
+    },
+    {
+      "field": "1329+4709",
+      "band": "F150W",
+      "filename": "beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+      "bytes": 171230400,
+      "sha256": "12c2443d3fc0abde11847668acbe4ef5f5bb7cacd8a1c67815b2ba594fe1a98c",
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+      "naxis": [
+        10007,
+        4277
+      ],
+      "finite_positive_sample_fraction": 0.8619825634819247,
+      "rms_p01_median_p99": [
+        0.04120480410754681,
+        0.05388423800468445,
+        0.12762498646974568
+      ]
+    },
+    {
+      "field": "1329+4709",
+      "band": "F356W",
+      "filename": "beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+      "bytes": 171230400,
+      "sha256": "1d2f651c420b28a20052c65de8736d3e4febf985a4f40a11d95cb9036edce37f",
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F356W_drz_rms.fits",
+      "naxis": [
+        10007,
+        4277
+      ],
+      "finite_positive_sample_fraction": 0.849744129929701,
+      "rms_p01_median_p99": [
+        0.008514672331511975,
+        0.009700841270387173,
+        0.022772074863314673
+      ]
+    }
+  ],
+  "coverage_rule": "positive finite native RMS in both long and short bands",
+  "grid_area_rule": "gnomonic area element over regular 0.252 or 0.126 arcsec lattice",
+  "grid": {
+    "0.252": {
+      "F150W": {
+        "field_area_arcmin2": [
+          10.181979386393635,
+          10.175292330039477
+        ],
+        "overlap_arcmin2": 3.5014338583807714,
+        "exclusive_arcmin2": [
+          6.680545528012863,
+          6.673858471658708
+        ],
+        "union_arcmin2": 16.855837858052343,
+        "overlap_fraction_by_field": [
+          0.34388538077967445,
+          0.34411137732562685
+        ]
+      },
+      "F356W": {
+        "field_area_arcmin2": [
+          10.031704316608987,
+          10.031103067523407
+        ],
+        "overlap_arcmin2": 3.484375994754486,
+        "exclusive_arcmin2": [
+          6.547328321854504,
+          6.5467270727689195
+        ],
+        "union_arcmin2": 16.57843138937791,
+        "overlap_fraction_by_field": [
+          0.3473363931775362,
+          0.34735721199351094
+        ]
+      },
+      "two_band": {
+        "field_area_arcmin2": [
+          9.858303192469165,
+          9.857649052519436
+        ],
+        "overlap_arcmin2": 3.352781600335185,
+        "exclusive_arcmin2": [
+          6.505521592133983,
+          6.504867452184249
+        ],
+        "union_arcmin2": 16.363170644653415,
+        "overlap_fraction_by_field": [
+          0.3400972291962374,
+          0.3401197975777272
+        ]
+      },
+      "relative_rms_le_2x_median": {
+        "field_area_arcmin2": [
+          9.602840857477355,
+          9.604197706336906
+        ],
+        "overlap_arcmin2": 3.2252796930807013,
+        "exclusive_arcmin2": [
+          6.377561164396656,
+          6.378918013256207
+        ],
+        "union_arcmin2": 15.981758870733564,
+        "overlap_fraction_by_field": [
+          0.33586724396971573,
+          0.3358197937712843
+        ]
+      },
+      "catalog_polygons": {
+        "field_area_arcmin2": [
+          11.80724037470973,
+          11.793020777762875
+        ],
+        "overlap_arcmin2": 5.7804508012438465,
+        "exclusive_arcmin2": [
+          6.026789573465883,
+          6.01256997651903
+        ],
+        "union_arcmin2": 17.81981035122876,
+        "overlap_fraction_by_field": [
+          0.4895683172187433,
+          0.49015862094838036
+        ]
+      }
+    },
+    "0.126": {
+      "F150W": {
+        "field_area_arcmin2": [
+          10.182164606390817,
+          10.175204129987664
+        ],
+        "overlap_arcmin2": 3.5013985783941224,
+        "exclusive_arcmin2": [
+          6.680766027996696,
+          6.673805551593542
+        ],
+        "union_arcmin2": 16.855970157984363,
+        "overlap_fraction_by_field": [
+          0.34387566040687223,
+          0.34411089287880137
+        ]
+      },
+      "F356W": {
+        "field_area_arcmin2": [
+          10.03174400658026,
+          10.030957537743971
+        ],
+        "overlap_arcmin2": 3.4844465547466257,
+        "exclusive_arcmin2": [
+          6.547297451833634,
+          6.546510982997347
+        ],
+        "union_arcmin2": 16.57825498957761,
+        "overlap_fraction_by_field": [
+          0.3473420526342204,
+          0.34736928569735537
+        ]
+      },
+      "two_band": {
+        "field_area_arcmin2": [
+          9.858391392481245,
+          9.857366812809206
+        ],
+        "overlap_arcmin2": 3.352843340336047,
+        "exclusive_arcmin2": [
+          6.505548052145199,
+          6.504523472473159
+        ],
+        "union_arcmin2": 16.362914864954405,
+        "overlap_fraction_by_field": [
+          0.3401004491354623,
+          0.34013579934746646
+        ]
+      },
+      "relative_rms_le_2x_median": {
+        "field_area_arcmin2": [
+          9.60340533755623,
+          9.604916535865225
+        ],
+        "overlap_arcmin2": 3.2259191430362715,
+        "exclusive_arcmin2": [
+          6.377486194519958,
+          6.378997392828955
+        ],
+        "union_arcmin2": 15.982402730385186,
+        "overlap_fraction_by_field": [
+          0.33591408772684045,
+          0.33586123637727955
+        ]
+      },
+      "catalog_polygons": {
+        "field_area_arcmin2": [
+          11.807310934754796,
+          11.792844377848263
+        ],
+        "overlap_arcmin2": 5.780419931248452,
+        "exclusive_arcmin2": [
+          6.026891003506347,
+          6.012424446599809
+        ],
+        "union_arcmin2": 17.819735381354608,
+        "overlap_fraction_by_field": [
+          0.4895627770954856,
+          0.490163335158261
+        ]
+      }
+    }
+  }
+}

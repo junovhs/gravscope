@@ -1,0 +1,59 @@
+{
+  "fields": [
+    "1329+4707",
+    "1329+4709"
+  ],
+  "catalogs": [
+    {
+      "filename": "beacon_1329p4707_master.fits",
+      "bytes": 36264960,
+      "sha256": "8d14ff5bffd4ebec68b9d7b88dbae12aaaee16685ff2fd573e608e0031d07842",
+      "finite_coordinate_rows": 30879,
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4707/photometry/beacon_1329p4707_master.fits"
+    },
+    {
+      "filename": "beacon_1329p4709_master.fits",
+      "bytes": 46627200,
+      "sha256": "50c6c2794afb74d9eabbbd9afb81e06723766faaeacbf18c2bb768409a776adb",
+      "finite_coordinate_rows": 39555,
+      "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/photometry/beacon_1329p4709_master.fits"
+    }
+  ],
+  "two_band_shared_centers": [
+    9939,
+    11572
+  ],
+  "matches": {
+    "0.1": {
+      "left_with_any_nearby": 2211,
+      "mutual_nearest": 2207,
+      "median_separation_arcsec": 0.0759859772465573
+    },
+    "0.15": {
+      "left_with_any_nearby": 3624,
+      "mutual_nearest": 3576,
+      "median_separation_arcsec": 0.0796329670150393
+    },
+    "0.2": {
+      "left_with_any_nearby": 4211,
+      "mutual_nearest": 4088,
+      "median_separation_arcsec": 0.08535434883829351
+    },
+    "0.3": {
+      "left_with_any_nearby": 5122,
+      "mutual_nearest": 4721,
+      "median_separation_arcsec": 0.11208469518965192
+    }
+  },
+  "translation_holdout": {
+    "offset_arcsec_east_north": [
+      -0.07474240231301096,
+      -0.013732877325778846
+    ],
+    "train_matches_n": 2480,
+    "test_centers_n": 4692,
+    "test_reciprocal_within_0p15_before": 1729,
+    "test_reciprocal_within_0p15_after": 1805
+  },
+  "policy": "Positional match candidates, not automatic identity or lens evidence."
+}
