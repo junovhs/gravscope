@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:29:48.966Z",
+  "observed_at": "2026-12-03T19:30:09.560Z",
   "valid_until": "2026-12-03T20:14:00Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 22,
     "published_fields": 36,
@@ -83,15 +83,16 @@
       "assignment": "Rechecking earlier Webb sky with long-wave images that can reveal red features the original ranking missed.",
       "state": "working",
       "changed_at": "2026-12-03T19:29:48.966Z"
+    },
+    {
+      "id": "holdout",
+      "title": "0015−3034 counterimage test",
+      "assignment": "Fitting only the brighter object and foreground light, then testing what the model predicts where the second image was withheld.",
+      "state": "working",
+      "changed_at": "2026-12-03T19:30:09.560Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:36:10.329Z",
-      "agent": "Next unpiloted BEACON field",
-      "event": "Started",
-      "detail": "Opening 0447−2637 for a fresh visual search; checking native band coverage before choosing the review sample."
-    },
     {
       "at": "2026-12-03T17:36:27.618Z",
       "agent": "Next unpiloted BEACON field",
@@ -229,6 +230,12 @@
       "agent": "BEACON second pass",
       "event": "Started",
       "detail": "Rechecking earlier Webb sky with long-wave images that can reveal red features the original ranking missed."
+    },
+    {
+      "at": "2026-12-03T19:30:09.560Z",
+      "agent": "0015−3034 counterimage test",
+      "event": "Started",
+      "detail": "Fitting only the brighter object and foreground light, then testing what the model predicts where the second image was withheld."
     }
   ],
   "next_checkpoint_at": "2026-12-03T20:30:00Z",
