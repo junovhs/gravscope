@@ -20,3 +20,7 @@ Retain the existing parked classification and all negative results. Do not treat
 
 ## Coordination and checkpoint protocol
 At the beginning of each research batch and before each checkpoint, fetch the latest main branch and read this file, AGENTS.md, the research ledger and open GitHub issues. Treat issues and this file as the shared research handoff. Acknowledge new directives in the next checkpoint (or issue comment), summarize the actual experiments and numerical results, link evidence, identify limitations and state the next experiment. If a task is infeasible, record why and propose a bounded alternative. Preserve concurrent changes; do not overwrite other reviewers' notes. Keep negative results visible and never substitute a candidate for a discovery.
+
+## Owner-approved BEACON second pass
+
+Read [the second-pass discovery directive](https://github.com/junovhs/gravscope/issues/4) and the detailed handoff in AGENTS.md. Previously screened BEACON fields are preliminary, not exhausted. Prioritize complementary searches that recover red, faint, blended, compact and one-sided configurations missed by original ranking; reuse best available free tools and cached data, and record actual new candidate reviews, coverage levels, selection gaps and sensitivity. Keep fresh-field and Euclid searches moving. Do not conflate repeated coverage with new area or synthetic recovery with discovery. Acknowledge and report the first bounded second pass at the next checkpoint.
