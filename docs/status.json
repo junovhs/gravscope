@@ -1,33 +1,44 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T19:30:38.368Z",
+  "observed_at": "2026-12-03T19:36:05.897Z",
   "valid_until": "2026-12-03T20:14:00Z",
   "state": "working",
   "active_agents": 4,
   "coverage": {
-    "visual_fields": 22,
+    "visual_fields": 23,
     "published_fields": 36,
     "archive_fields": 44
   },
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Independent check of 0015−3034/10240",
-      "state": "queued",
-      "detail": "Test the possible double without training on its second image; compare a separate foreground/background projection."
+      "title": "Earlier Webb fields",
+      "state": "working",
+      "detail": "Independently searching under-ranked red, faint and one-sided features."
     },
     {
-      "title": "1329+4709 exclusive sky",
-      "state": "queued",
-      "detail": "Use native coverage masks before ranking to avoid repeating +4707 sky."
+      "title": "Exclusive Webb sky",
+      "state": "working",
+      "detail": "Checking that image stamps avoid two-band overlap."
     },
     {
-      "title": "2325−1203 visual pilot",
-      "state": "queued",
-      "detail": "Run a wider image search beyond the already inspected published distant-source neighborhoods."
+      "title": "Withheld counterimage test",
+      "state": "working",
+      "detail": "Checking predictions without using the second image for training."
+    },
+    {
+      "title": "Euclid and Webb overlap",
+      "state": "working",
+      "detail": "Reviewing faint visible-light dropouts and matched comparisons."
     }
   ],
   "results": [
+    {
+      "title": "2325−1203: wider Webb image review",
+      "detail": "Reviewed 108 image stamps, 60 pair views and 96 focused native cutouts. No candidate advanced.",
+      "at": "2026-12-03T19:36:05.897Z",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2325-1203/visual/README.md"
+    },
     {
       "title": "10:30 a.m. PST run: 22 visual pilots to date",
       "detail": "Four new fields and 17 targeted published source directions checked this run. No new lens advanced.",
@@ -255,8 +266,8 @@
   "next_checkpoint_at": "2026-12-03T20:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Reviewing the second-pass field directive, selecting new Webb areas and setting up an independent check of candidate 10240.",
-    "changed_at": "2026-12-03T19:29:13.286Z",
+    "assignment": "The 2325−1203 Webb review is published. I’m checking the independent overlap, second-pass search and withheld-image evidence before publishing the rest.",
+    "changed_at": "2026-12-03T19:36:05.897Z",
     "valid_until": "2026-12-03T20:14:00Z"
   }
 }
