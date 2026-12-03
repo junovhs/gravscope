@@ -1,0 +1,47 @@
+{
+  "id": "beacon-1329p4709-26948",
+  "title": "WISEA J132854.01+470717.8",
+  "subject": "Barred spiral galaxy with resolved arms and knots",
+  "origin": "BEACON DR2 incidental field subject; Gravscope Deep Dive #01",
+  "ra_deg": 202.2249755859375,
+  "dec_deg": 47.12165832519531,
+  "coordinate_source": "BEACON DR2 photometry row 26948, MAST obsID 453698372",
+  "evidence": [
+    "https://archive.stsci.edu/hlsp/beacon",
+    "https://doi.org/10.17909/f2rf-hc66",
+    "https://junovhs.github.io/gravscope/deep-dives/26948.html"
+  ],
+  "catalog_identifications": [
+    "Likely NED source WISEA J132854.01+470717.8 (0.254 arcsec from BEACON centroid)",
+    "NED aliases SDSS J132854.04+470718.0 and GALEXMSC J132854.03+470718.3"
+  ],
+  "lens_context": "Not a confirmed lens; here as an observational portrait target, not an advancement.",
+  "photography": {
+    "angular_size_arcsec": 4.5,
+    "psf_fwhm_arcsec": 0.145,
+    "feature_snr": 18.46,
+    "usable_bands": 3,
+    "structure_grade": 3,
+    "evidence": [
+      "Approximate apparent extent by visual inspection of the 0.0315 arcsec/pixel composite.",
+      "F444W conservative tabulated simulated NIRCam PSF proxy, not an empirical mosaic PSF: https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-performance/nircam-point-spread-functions",
+      "F277W north knot: median per-pixel (science - outer sky)/RMS inside radius 3 pixels around PNG (110,55), 0-based; correlated-pixel descriptive ratio, not formal significance.",
+      "Three channels in this recipe; score does not assert every BEACON filter is suitable.",
+      "Visible bar, separate arms and knot(s) in native observations."
+    ]
+  },
+  "checks": [
+    {
+      "checked_at": "2026-12-03",
+      "source": "Public web search (not exhaustive bibliographic search)",
+      "query": "Exact WISEA, SDSS, and GALEXMSC identifiers with galaxy/imagery/publication keywords",
+      "outcome": "No independent dedicated treatment surfaced in these searches; this does not establish novelty. Gravscope Deep Dive #01 is known dedicated coverage."
+    },
+    {
+      "checked_at": "2026-12-03",
+      "source": "NASA/IPAC NED and CDS SIMBAD, prior coordinate audit",
+      "query": "ICRS coordinate cones out to 30 arcsec plus alias check",
+      "outcome": "Likely NED galaxy plus aliases preserved above; no SIMBAD identification in the checked cones. Neither is evidence of absence of published imagery."
+    }
+  ]
+}

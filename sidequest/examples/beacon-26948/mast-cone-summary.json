@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-03T20:59:22.874790+00:00",
+  "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+  "request": {
+    "service": "Mast.Caom.Cone",
+    "params": {
+      "ra": 202.2249755859375,
+      "dec": 47.12165832519531,
+      "radius": 0.004166666666666667
+    },
+    "format": "json",
+    "pagesize": 100,
+    "page": 1
+  },
+  "scope": "First page only; entries are not pixel-verified or product-ranked.",
+  "paging": {
+    "page": 1,
+    "pageSize": 100,
+    "pagesFiltered": 3,
+    "rows": 100,
+    "rowsFiltered": 228,
+    "rowsTotal": 228
+  },
+  "collections": [
+    "JWST",
+    "PS1",
+    "SDSS",
+    "SWIFT",
+    "TESS"
+  ],
+  "selection": "This is only a coordinate preflight; no comparison of all usable exposures. The pilot uses BEACON team release products with positive RMS and common native coverage."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "beacon-1138p5748-5872",
+  "title": "Curved structure near BEACON 5872",
+  "subject": "Curved extended feature retained for visual review; physical interpretation unsettled",
+  "origin": "Parked gravitational-lens candidate",
+  "ra_deg": 174.38442993,
+  "dec_deg": 57.78721237,
+  "coordinate_source": "Gravscope BEACON 1138+5748 candidate-5872 research reference",
+  "evidence": [
+    "https://github.com/junovhs/gravscope/issues/1",
+    "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
+    "https://doi.org/10.17909/f2rf-hc66"
+  ],
+  "catalog_identifications": ["BEACON DR2 1138+5748, ID 5872"],
+  "lens_context": "Parked after held-out tests; not a confirmed lens. No primary re-opening implied."
+}

@@ -1,0 +1,174 @@
+{
+  "candidate": {
+    "id": "beacon-1329p4709-26948",
+    "title": "WISEA J132854.01+470717.8",
+    "subject": "Barred spiral galaxy with resolved arms and knots",
+    "origin": "BEACON DR2 incidental field subject; Gravscope Deep Dive #01",
+    "ra_deg": 202.2249755859375,
+    "dec_deg": 47.12165832519531,
+    "coordinate_source": "BEACON DR2 photometry row 26948, MAST obsID 453698372",
+    "evidence": [
+      "https://archive.stsci.edu/hlsp/beacon",
+      "https://doi.org/10.17909/f2rf-hc66",
+      "https://junovhs.github.io/gravscope/deep-dives/26948.html"
+    ],
+    "catalog_identifications": [
+      "Likely NED source WISEA J132854.01+470717.8 (0.254 arcsec from BEACON centroid)",
+      "NED aliases SDSS J132854.04+470718.0 and GALEXMSC J132854.03+470718.3"
+    ],
+    "lens_context": "Not a confirmed lens; here as an observational portrait target, not an advancement.",
+    "photography": {
+      "angular_size_arcsec": 4.5,
+      "psf_fwhm_arcsec": 0.145,
+      "feature_snr": 18.46,
+      "usable_bands": 3,
+      "structure_grade": 3,
+      "evidence": [
+        "Approximate apparent extent by visual inspection of the 0.0315 arcsec/pixel composite.",
+        "F444W conservative tabulated simulated NIRCam PSF proxy, not an empirical mosaic PSF: https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-performance/nircam-point-spread-functions",
+        "F277W north knot: median per-pixel (science - outer sky)/RMS inside radius 3 pixels around PNG (110,55), 0-based; correlated-pixel descriptive ratio, not formal significance.",
+        "Three channels in this recipe; score does not assert every BEACON filter is suitable.",
+        "Visible bar, separate arms and knot(s) in native observations."
+      ]
+    },
+    "checks": [
+      {
+        "checked_at": "2026-12-03",
+        "source": "Public web search (not exhaustive bibliographic search)",
+        "query": "Exact WISEA, SDSS, and GALEXMSC identifiers with galaxy/imagery/publication keywords",
+        "outcome": "No independent dedicated treatment surfaced in these searches; this does not establish novelty. Gravscope Deep Dive #01 is known dedicated coverage."
+      },
+      {
+        "checked_at": "2026-12-03",
+        "source": "NASA/IPAC NED and CDS SIMBAD, prior coordinate audit",
+        "query": "ICRS coordinate cones out to 30 arcsec plus alias check",
+        "outcome": "Likely NED galaxy plus aliases preserved above; no SIMBAD identification in the checked cones. Neither is evidence of absence of published imagery."
+      }
+    ]
+  },
+  "method": "native-lupton-v1",
+  "renderer_sha256": "aad963499809e68e33e15518e7d5370fea2fc6ff6ed82ab6794574e585c798ce",
+  "dependencies": {
+    "astropy": "8.0.3",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0"
+  },
+  "output_pixels_yx": [
+    231,
+    231
+  ],
+  "native_grid_scale_arcsec_xy": [
+    0.031500000000000083,
+    0.031500000000000083
+  ],
+  "joint_coverage": 1.0,
+  "joint_mask_sha256": "ffe4f270d2256484f247171f1eecbd3d7b90bb9f54b010f2ff7de8207cedcfb5",
+  "sky_region": "joint-valid pixels outside 0.39 \u00d7 crop width from geometric center",
+  "channels": {
+    "red": {
+      "filter": "F444W",
+      "bunit": "MJy/sr",
+      "sky": 0.004349258728325367,
+      "display_gain": 1.24,
+      "median_valid_rms": 0.021671529859304428,
+      "maximum_wcs_mismatch_pixels": 2.289768514874253e-09,
+      "science_origin_full_frame_xy_0based": [
+        9715,
+        2891
+      ],
+      "rms_origin_full_frame_xy_0based": [
+        9715,
+        2891
+      ]
+    },
+    "green": {
+      "filter": "F277W",
+      "bunit": "MJy/sr",
+      "sky": 0.009846067056059837,
+      "display_gain": 0.64,
+      "median_valid_rms": 0.016340216621756554,
+      "maximum_wcs_mismatch_pixels": 2.289768514874253e-09,
+      "science_origin_full_frame_xy_0based": [
+        9715,
+        2891
+      ],
+      "rms_origin_full_frame_xy_0based": [
+        9715,
+        2891
+      ]
+    },
+    "blue": {
+      "filter": "F150W",
+      "bunit": "MJy/sr",
+      "sky": -0.015058141201734543,
+      "display_gain": 1.44,
+      "median_valid_rms": 0.0655987560749054,
+      "maximum_wcs_mismatch_pixels": 2.289768514874253e-09,
+      "science_origin_full_frame_xy_0based": [
+        9715,
+        2891
+      ],
+      "rms_origin_full_frame_xy_0based": [
+        9715,
+        2891
+      ]
+    }
+  },
+  "recipe": {
+    "size_pixels": 231,
+    "q": 9.0,
+    "stretch": 1.05,
+    "min_joint_coverage": 0.95,
+    "channels": {
+      "red": {
+        "filter": "F444W",
+        "display_gain": 1.24,
+        "science": {
+          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+          "sha256": "c388101b55a1f93d9af634efacbaa44b89f1931c3adddee55aae6d353bc8a0a3",
+          "bytes": 171230400
+        },
+        "rms": {
+          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+          "sha256": "5c2d46a827fca38d338821798f5063bdb227361293ff361e726a0f2d44fbee15",
+          "bytes": 171230400
+        }
+      },
+      "green": {
+        "filter": "F277W",
+        "display_gain": 0.64,
+        "science": {
+          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+          "sha256": "9e55c1433ca95c6c722c807003b5049fbeafd6125cfc59e58ddc1e4162fbebb4",
+          "bytes": 171230400
+        },
+        "rms": {
+          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+          "sha256": "823885dc810675d8148a2bc39063a02941c6f8ed70f39f2ca7298d71cfea6d5d",
+          "bytes": 171230400
+        }
+      },
+      "blue": {
+        "filter": "F150W",
+        "display_gain": 1.44,
+        "science": {
+          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+          "sha256": "8033569694cd4befe83da6cc3c74f20dd9586f5cfec3724ce83018d66f8c7c80",
+          "bytes": 171230400
+        },
+        "rms": {
+          "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+          "sha256": "12c2443d3fc0abde11847668acbe4ef5f5bb7cacd8a1c67815b2ba594fe1a98c",
+          "bytes": 171230400
+        }
+      }
+    }
+  },
+  "orientation": "PNG flipped vertically from FITS array, no rotation or interpolation; WCS in FITS.",
+  "limitations": "Display colors, not natural visible colors or photometry; PSFs not homogenized. No inpainting, deconvolution, generative reconstruction or upscaling.",
+  "outputs_sha256": {
+    "portrait.png": "488bac43e19ba5ecc57c59d4222f8f12bca846cb8b8d7919abc1076f37b95bfe",
+    "native-pixels.fits": "b85476d296f3e9f9669412d2550bcd6fee467b0afa36a17e5041689a50455302",
+    "recipe.json": "20c7e552af34c95e95e2c3966b1428469293536128efa48b1f8f29680dad054f"
+  }
+}

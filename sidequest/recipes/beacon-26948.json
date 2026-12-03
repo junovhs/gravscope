@@ -1,0 +1,50 @@
+{
+  "size_pixels": 231,
+  "q": 9.0,
+  "stretch": 1.05,
+  "min_joint_coverage": 0.95,
+  "channels": {
+    "red": {
+      "filter": "F444W",
+      "display_gain": 1.24,
+      "science": {
+        "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F444W_drz_sci.fits",
+        "sha256": "c388101b55a1f93d9af634efacbaa44b89f1931c3adddee55aae6d353bc8a0a3",
+        "bytes": 171230400
+      },
+      "rms": {
+        "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F444W_drz_rms.fits",
+        "sha256": "5c2d46a827fca38d338821798f5063bdb227361293ff361e726a0f2d44fbee15",
+        "bytes": 171230400
+      }
+    },
+    "green": {
+      "filter": "F277W",
+      "display_gain": 0.64,
+      "science": {
+        "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F277W_drz_sci.fits",
+        "sha256": "9e55c1433ca95c6c722c807003b5049fbeafd6125cfc59e58ddc1e4162fbebb4",
+        "bytes": 171230400
+      },
+      "rms": {
+        "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F277W_drz_rms.fits",
+        "sha256": "823885dc810675d8148a2bc39063a02941c6f8ed70f39f2ca7298d71cfea6d5d",
+        "bytes": 171230400
+      }
+    },
+    "blue": {
+      "filter": "F150W",
+      "display_gain": 1.44,
+      "science": {
+        "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_sci.fits",
+        "sha256": "8033569694cd4befe83da6cc3c74f20dd9586f5cfec3724ce83018d66f8c7c80",
+        "bytes": 171230400
+      },
+      "rms": {
+        "url": "https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/beacon_1329p4709_DRZ_IMAGES/beacon_1329p4709_JWST_NIRCAM_MULTIPLE_F150W_drz_rms.fits",
+        "sha256": "12c2443d3fc0abde11847668acbe4ef5f5bb7cacd8a1c67815b2ba594fe1a98c",
+        "bytes": 171230400
+      }
+    }
+  }
+}
