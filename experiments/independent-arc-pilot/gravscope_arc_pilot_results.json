@@ -1,0 +1,71 @@
+{
+  "dev_n": 400,
+  "test_n": 400,
+  "peak_levels": [
+    2,
+    5
+  ],
+  "threshold_quantile": 0.975,
+  "methods": {
+    "legacy_pixel_approx": {
+      "threshold": 0.3216932123164944,
+      "null_alerts": 14,
+      "hits": [
+        16,
+        15
+      ],
+      "incremental_hits": [
+        3,
+        3
+      ]
+    },
+    "reverse_color_arc": {
+      "threshold": 43.662273120880116,
+      "null_alerts": 12,
+      "hits": [
+        12,
+        9
+      ],
+      "incremental_hits": [
+        0,
+        0
+      ],
+      "localized_incremental_hits": [
+        0,
+        0
+      ]
+    },
+    "local_color_arc": {
+      "threshold": 52.97609577178942,
+      "null_alerts": 12,
+      "hits": [
+        11,
+        11
+      ],
+      "incremental_hits": [
+        0,
+        0
+      ],
+      "localized_incremental_hits": [
+        0,
+        0
+      ]
+    },
+    "long_band_arc": {
+      "threshold": 89.6278972625732,
+      "null_alerts": 7,
+      "hits": [
+        8,
+        8
+      ],
+      "incremental_hits": [
+        1,
+        1
+      ],
+      "localized_incremental_hits": [
+        0,
+        0
+      ]
+    }
+  }
+}
