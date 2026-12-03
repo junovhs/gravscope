@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T20:26:39.297Z",
+  "observed_at": "2026-12-03T20:26:58.616Z",
   "valid_until": "2026-12-03T21:12:00Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 24,
     "published_fields": 36,
@@ -135,15 +135,16 @@
       "assignment": "Searching for red, faint or one-sided features outside the original visual ranking.",
       "state": "running",
       "changed_at": "2026-12-03T20:26:39.297Z"
+    },
+    {
+      "id": "sky1230",
+      "title": "2252−1744 wider Webb search",
+      "assignment": "Reviewing the first broad visual sample beyond this field’s previously checked distant galaxies.",
+      "state": "running",
+      "changed_at": "2026-12-03T20:26:58.616Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T17:44:43.000Z",
-      "agent": "BEACON 2346+1256 high-redshift sightline",
-      "event": "Finished",
-      "detail": "Native bands and empirical PSFs found no supported counterimage for published source 15536. No lens advanced."
-    },
     {
       "at": "2026-12-03T17:51:35.819Z",
       "agent": "BEACON 2059−4247 fresh field",
@@ -281,6 +282,12 @@
       "agent": "Earlier BEACON sky, second pass",
       "event": "Started",
       "detail": "Searching for red, faint or one-sided features outside the original visual ranking."
+    },
+    {
+      "at": "2026-12-03T20:26:58.616Z",
+      "agent": "2252−1744 wider Webb search",
+      "event": "Started",
+      "detail": "Reviewing the first broad visual sample beyond this field’s previously checked distant galaxies."
     }
   ],
   "next_checkpoint_at": "2026-12-03T21:30:00Z",
