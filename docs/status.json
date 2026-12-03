@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T16:57:14.567Z",
-  "valid_until": "2026-12-03T17:27:14.567Z",
+  "observed_at": "2026-12-03T17:01:05.226Z",
+  "valid_until": "2026-12-03T17:31:05.226Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 13,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "JWST candidate search",
-      "state": "working",
-      "detail": "Reviewing 0227−5319 for actual lens candidates after the finished holdout experiment."
+      "state": "review",
+      "detail": "Screened 108 morphology and 22 pair stamps in 0227−5319. None passed the lens evidence gate."
     },
     {
       "title": "Euclid × JWST",
@@ -52,14 +52,14 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 3,
+  "completed_agents": 4,
   "agents": [
     {
       "id": "jwst",
       "title": "JWST candidate search",
-      "state": "running",
-      "assignment": "Visually screen BEACON 0227−5319 after the frozen detector experiment.",
-      "changed_at": "2026-12-03T16:54:16.909Z"
+      "state": "finished",
+      "assignment": "Screened 108 morphology and 22 pair stamps in 0227−5319. None passed the lens evidence gate.",
+      "changed_at": "2026-12-03T17:01:05.226Z"
     },
     {
       "id": "euclid",
@@ -94,6 +94,12 @@
       "agent": "EGS early-galaxy pairs",
       "event": "Started",
       "detail": "Check candidate source geometry and public spectra near the 1420+5252 pair."
+    },
+    {
+      "at": "2026-12-03T17:01:05.226Z",
+      "agent": "JWST candidate search",
+      "event": "Finished",
+      "detail": "Screened 108 morphology and 22 pair stamps in 0227−5319. None passed the lens evidence gate."
     }
   ]
 }
