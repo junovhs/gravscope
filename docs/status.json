@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:15:21.558Z",
-  "valid_until": "2026-12-03T17:45:21.558Z",
+  "observed_at": "2026-12-03T17:16:50.704Z",
+  "valid_until": "2026-12-03T17:46:50.704Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -59,7 +59,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 10,
+  "completed_agents": 11,
   "agents": [
     {
       "id": "jwst",
@@ -71,9 +71,9 @@
     {
       "id": "euclid",
       "title": "Southern BEACON early-galaxy search",
-      "assignment": "Check published source 25548 and possible foreground deflectors in undersearched 2304−6250.",
-      "state": "running",
-      "changed_at": "2026-12-03T17:13:06.951Z"
+      "assignment": "Screened all three published early-galaxy sources in 2304−6250 using 14 native cutouts. None passed the lens evidence gate.",
+      "state": "finished",
+      "changed_at": "2026-12-03T17:16:50.704Z"
     },
     {
       "id": "egs",
@@ -179,6 +179,12 @@
       "agent": "BEACON source-first survey",
       "event": "Started",
       "detail": "Inspect the 4559 high-redshift source and its possible public-data deflectors in 1114+3235."
+    },
+    {
+      "at": "2026-12-03T17:16:50.704Z",
+      "agent": "Southern BEACON early-galaxy search",
+      "event": "Finished",
+      "detail": "Screened all three published early-galaxy sources in 2304−6250 using 14 native cutouts. None passed the lens evidence gate."
     }
   ]
 }
