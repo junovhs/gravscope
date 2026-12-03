@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:21:01.790Z",
-  "valid_until": "2026-12-03T17:51:01.790Z",
+  "observed_at": "2026-12-03T17:23:15.294Z",
+  "valid_until": "2026-12-03T17:53:15.294Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -13,8 +13,8 @@
   "workstreams": [
     {
       "title": "JWST candidate search",
-      "state": "working",
-      "detail": "Review published early-galaxy candidates and potential deflectors in 1526+3560."
+      "state": "review",
+      "detail": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology."
     },
     {
       "title": "Euclid × JWST",
@@ -59,7 +59,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 12,
+  "completed_agents": 13,
   "agents": [
     {
       "id": "euclid",
@@ -78,9 +78,9 @@
     {
       "id": "jwst",
       "title": "JWST candidate search",
-      "assignment": "Review published early-galaxy candidates and potential deflectors in 1526+3560.",
-      "state": "running",
-      "changed_at": "2026-12-03T17:19:30.983Z"
+      "assignment": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology.",
+      "state": "finished",
+      "changed_at": "2026-12-03T17:23:15.294Z"
     }
   ],
   "agent_events": [
@@ -197,6 +197,12 @@
       "agent": "JWST candidate search",
       "event": "Started",
       "detail": "Review published early-galaxy candidates and potential deflectors in 1526+3560."
+    },
+    {
+      "at": "2026-12-03T17:23:15.294Z",
+      "agent": "JWST candidate search",
+      "event": "Finished",
+      "detail": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology."
     }
   ]
 }
