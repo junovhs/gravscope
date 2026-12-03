@@ -1,0 +1,38 @@
+{
+  "target": "UGC 7408",
+  "subject_icrs": [
+    185.3133333333,
+    45.81194444444
+  ],
+  "seed": 758499334,
+  "widths": [
+    3360,
+    3200,
+    3040,
+    2880,
+    2720,
+    2560,
+    2400
+  ],
+  "heights": [
+    2700,
+    2560,
+    2440,
+    2280,
+    2180,
+    2048,
+    1920
+  ],
+  "mosaic": {
+    "red": "hlsp_legus_hst_acs_ugc7408_f814w_v1_drc.fits",
+    "green": "hlsp_legus_hst_acs_ugc7408_f606w_v1_drc.fits",
+    "blue": "hlsp_legus_hst_uvis_ugc7408_f438w_v1_drc.fits"
+  },
+  "artistic_gains": [
+    1,
+    0.94,
+    0.65
+  ],
+  "archive_url": "https://archive.stsci.edu/hlsps/legus/ugc7408/ugc7408_drc.tar.gz",
+  "archive_sha256": "771b7b212437d49dcb6e23f43d97855ef66396739e514f3c584eb86709ee0755"
+}

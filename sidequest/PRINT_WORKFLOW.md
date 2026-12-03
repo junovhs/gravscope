@@ -1,0 +1,42 @@
+# Sidequest photographic standard
+
+**Benchmark official NASA, ESA, Hubble Heritage and JWST press imagery, particularly the [Hubble Heritage Sombrero mosaic](https://esahubble.org/images/opo0328a/), published at 11,472 × 6,429 pixels.** Target clean, resolved structure at 100%, convincing color, controlled core-to-outskirts contrast, coherent composition and enough genuinely observed pixels for a large print. Technical gates are a minimum, not a guarantee of that editorial standard. A scientifically interesting postage stamp is not a print candidate. The old [231 × 231 Webb pilot](examples/beacon-26948/README.md) remains a renderer demonstration only.
+
+Sidequest's restriction still applies: no imports, scheduling, or changes to the primary gravitational-lens search. Use external dedicated working storage or Sidequest's ignored workspace. Nothing here shares a lens runner or publishes automatically.
+
+## Scout with print intent
+
+1. Start with extended, nearby subjects filling significant real detector area: galaxies, nebulae, OB associations, nurseries, dust lanes, outflows and tidal structures. Look for off-target structures inside multi-visit footprints and obscure program targets. Favor independently dithered exposures in at least three useful passbands, broader spectral coverage where it adds structure, and deep overlapping fields. A name, published catalog entry, or scientific paper is not a disqualifier; a previous dedicated polished image diminishes editorial novelty. Query exact and alternate names, coordinates, agency image archives, and papers. Record any survey quicklook separately from a press portrait. Incomplete searches stay incomplete.
+2. Pull MAST products and calibrated exposures from official releases, catalogue exact pointing, filter, exposure time, detector sampling, sensible early footprint, data-quality and weight semantics. Check actual common footprints before committing to a crop. Check the major AND minor axes of the subject in detector-native equivalent pixels. A large RGB raster can be an empty border or oversampled drizzle; neither earns real resolution.
+3. Screen visually across all useful native exposures, record the intended crop, a source-free sky box and a representative faint feature box. Deliberately inspect the outskirts, saturation/spikes, detector boundaries, and overlap seams. If no common frame can support the target, drop or defer it. Do not substitute another filter silently, mix narrow-band and continuum as a line-only map, or fill a gap with interpolation.
+
+## Reconstruct authentic pixels
+
+Use calibrated exposures and archive quality definitions. Preserve original bytes and hashes, archive IDs, observation and reference calibration versions, independent dither coverage, photometric zero points, native plate scales, masks, weight maps and original WCS. If clean published mosaics exist, use them for a first true-size screening; do not use a single coadd to manufacture independent validation.
+
+- **HST ACS:** check calibrated CTE-corrected `_flc` exposures, reliable astrometric registrations, chip gap/dither coverage and WCS. Use [STScI DrizzlePac](https://www.stsci.edu/scientific-community/software/drizzlepac) for alignment, sky, rotation/distortion, cosmic-ray rejection and weighted reconstruction. Pin the tool version and reference grid; validate seam sky levels and named exposures. Never use an origin-grid tweak to assert real finer resolution.
+- **JWST imaging:** use calibrated `_cal` inputs with the applicable reference-file context, correct filter/group associations and registration. [STScI Image3](https://jwst-pipeline.readthedocs.io/en/latest/api/jwst.pipeline.Image3Pipeline.html) supplies TweakReg, SkyMatch, outlier detection and Resample. Large contiguous nebulae can defeat default sky estimators: choose verified off-target sky or explicitly preserve sky structure and inspect offsets. Retain DQ, masks, weights and run logs.
+- Reconstruct the full stack and two separate sets of exposures on one pinned grid. Balance coverage by dithers and detector placements; publish neither an outer rim seen in only one exposure nor feature enhancement that follows a seam. For multi-tile projects, lock output WCS across filters and preserve coverage/weights; validate astrometric residuals and photometric zeropoints in tile overlap. If alignment, PSF, units, calibration, common coverage or independent splits are not valid, stop.
+- Compose with one documented filter map, finite gains, a common highlight-preserving stretch, and physically appropriate background subtraction. Near-IR and assigned narrow-band colors are display mappings, not human vision; record exact passbands. Keep the linear science separately. Optional conservative noise suppression/detail enhancement is display-only, off by default, and requires corroboration in both split images. Do not use generative AI, synthetic scene reconstruction, hallucination-based upscaling, cloning, inpainting, or spike insertion.
+
+## Gate and prove
+
+Install the optional offline print-proof layer with `pip install -r sidequest/requirements-print.txt`. The separate `sidequest/reconstruct.py` tool plans or invokes the official engines, which have their own installations and calibration files. The print proof stage intentionally **does not** call the engines or download data.
+
+```bash
+python sidequest/printcraft.py proof-plan.json ./quality-audit
+python sidequest/printcraft.py proof-plan.json ./print-output --export
+```
+
+Default target is 18×12 inches at 240 ppi (4320×2880 detector-native equivalent samples), at least 2500×1250 on the subject long and short axes, ≥98% common valid science/weight coverage in both frame and subject, contrast ≥5× empirical sky scatter in each color at the predeclared faint-feature region, and A/B high-frequency correlation ≥0.60 in each color. These are Sidequest house thresholds, not NASA policy or formal detection significance. The conservative sampling ratio uses the least favorable detector input scale and the finest proof scale; enlarging the output raster cannot turn a small observation into a pass. A fit closer to the ceiling still needs real PSF and print inspection. Check aspect, scale and ppi for actual crop dimensions before sending to a printer.
+
+The JSON plan requires `target`, `archive_receipt`, `subject_box`, `feature_box`, `sky_box` (native FITS array coordinates, [x0,y0,x1,y1] inclusive/exclusive), `channels` with `red`, `green`, `blue`, and optionally `print_inches` and `ppi`. Each color needs `filter`, `native_scale_arcsec`, `native_scale_source`, `weight_definition`, `gain`, `split_a_exposures`, `split_b_exposures` (disjoint calibrated input SHA-256 lists, at least two each), and `full`, `split_a`, `split_b` with `path`, `sha256`, `archive_id`, `science_hdu`, `weight_hdu`. The plan's paths refer to matching pre-registered observational mosaics. Ensure weight/error products actually represent usable pixels and are on the science grid; apparent positive signal alone cannot qualify. For export, specify `asinh_softness` and `white_level` in gain-scaled input units. Optional `detail_amount` is bounded to [0, 0.30].
+
+`--export` also requires a real review receipt (`review.evidence`) and explicit approvals `native_at_100_percent`, `tile_seams`, `negative_controls`, `color_and_highlights`, and `comparison_with_benchmark`. Look at the composite and original split images, compare morphology before/after enhancement, and record any disagreement, edge artifacts or saturated structures. Inspect tiles and both dark/bright fields at native size; compare with a known observation processed through the same chain. Only publish when that review is documented and independent. The output is a 16-bit ICC-tagged TIFF at the actual grid dimensions plus a valid-pixel FITS mask and provenance; export a smaller web/wallpaper derivative only from a passed master. An exported file is a **proof**, not a guarantee of accepted publication or an approved print. Nothing contacts a printer or journal.
+
+## Status labels
+
+- **Lead:** archive/novelty preflight only.
+- **Data-ready:** native frames, full overlap and reproducible calibration verified; not yet a proof.
+- **Proof:** numeric and documented image review gates passed; original and processed products retained.
+- **Print candidate:** separate large-print or soft-proof editorial inspection completed. None yet. If a run fails, log why and pick a better target instead of upscaling.

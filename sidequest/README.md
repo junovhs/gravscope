@@ -2,7 +2,7 @@
 
 An independent, opt-in lane for unusual **observed** subjects: nebulae and dust, outflows and shocks, interactions and tidal structure, striking galaxies, unusual structures or shapes, and visually compelling lenses. An object need not be new to astronomy. The goal is to find photographic potential in overlooked subjects, not to turn an interesting picture into a scientific discovery claim.
 
-**Start with the [JWST pilot portrait](examples/beacon-26948/README.md).** The [Sidequest registry](registry/) includes the pilot barred spiral and a visually interesting parked lens candidate. The latter remains parked in the lens project.
+**Start with the [new Hubble portrait](examples/ugc-7408/README.md) and the [Sombrero-standard print workflow](PRINT_WORKFLOW.md).** The [earlier JWST stamp](examples/beacon-26948/README.md) demonstrates the renderer only and does not qualify for print. The [Sidequest registry](registry/) includes the pilot barred spiral and a visually interesting parked lens candidate. The latter remains parked in the lens project.
 
 ## Isolation and operation
 

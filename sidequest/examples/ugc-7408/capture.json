@@ -1,0 +1,91 @@
+{
+  "status": "archival color preview, not a qualified print",
+  "target": "UGC 7408",
+  "subject_icrs": [
+    185.3133333333,
+    45.81194444444
+  ],
+  "drawn_frame_center_icrs": [
+    185.30575199141708,
+    45.80930316941167
+  ],
+  "random_seed": 758499334,
+  "frame_selection": "Seeded frame-center draw within qualified archival sky, not uniform all-sky.",
+  "eligible_grid_centers_at_same_size": 1,
+  "output_size_xy": [
+    2560,
+    2048
+  ],
+  "crop_xywh_zero_based_fits": [
+    1905,
+    2412,
+    2560,
+    2048
+  ],
+  "science_nonzero_joint_fraction": 0.9990114212036133,
+  "release_grid_scale_arcsec_xy": [
+    0.03961980094575097,
+    0.03961997425117014
+  ],
+  "coverage_limit": "Finite/nonzero science proxy because release has no separate WHT plane; not positive-weight QA.",
+  "registration_limit_pixels": 0.25,
+  "max_registration_difference_pixels": 0.20028995856385742,
+  "inputs": [
+    {
+      "channel": "red",
+      "filename": "hlsp_legus_hst_acs_ugc7408_f814w_v1_drc.fits",
+      "sha256": "6c2ee2d08f1c1f3cb3a82c143cd4633a2f8301cf87819a8da23371d0d1323fad",
+      "bytes": 256129920,
+      "band": "F814W",
+      "exptime": 900.0,
+      "photflam": 7.0073061e-20,
+      "photplam": 8059.3491
+    },
+    {
+      "channel": "green",
+      "filename": "hlsp_legus_hst_acs_ugc7408_f606w_v1_drc.fits",
+      "sha256": "0975f1ec766e6a96fa604657ee1c195d1e9203878e7f6bc325eb8539c3a1d26f",
+      "bytes": 256129920,
+      "band": "F606W",
+      "exptime": 900.0,
+      "photflam": 7.8443328e-20,
+      "photplam": 5921.8457
+    },
+    {
+      "channel": "blue",
+      "filename": "hlsp_legus_hst_uvis_ugc7408_f438w_v1_drc.fits",
+      "sha256": "8a59ca51cc735bfabd5ca55e603a66fa7edff185bdf6110b631e39f7cc336903",
+      "bytes": 256138560,
+      "band": "F438W",
+      "exptime": 962.0,
+      "photflam": 6.91138715e-19,
+      "photplam": 4325.92945
+    }
+  ],
+  "stats": [
+    {
+      "global_sky": 0.011913481168448925,
+      "robust_sigma": 0.015328022353504266,
+      "p9983": 0.23915833628177782,
+      "gain": 1.6545535986191384
+    },
+    {
+      "global_sky": 0.015270917676389217,
+      "robust_sigma": 0.021116896854602326,
+      "p9983": 0.28200388431549167,
+      "gain": 0.94
+    },
+    {
+      "global_sky": 0.0038764786440879107,
+      "robust_sigma": 0.00845635976221957,
+      "p9983": 0.05052318742871332,
+      "gain": 3.056097866645412
+    }
+  ],
+  "normalization": 0.25072898864075627,
+  "archive_url": "https://archive.stsci.edu/hlsps/legus/ugc7408/ugc7408_drc.tar.gz",
+  "archive_sha256": "771b7b212437d49dcb6e23f43d97855ef66396739e514f3c584eb86709ee0755",
+  "rendering": "RGB assigned in wavelength order; PHOTFLAM \u00d7 pivot wavelength squared, explicit color gains, global sky removal, weak low-signal averaging, restrained photometric display chroma, and common asinh stretch. No generated detail, resampling, deconvolution or enlargement in primary JPEG.",
+  "no_print_claim": "Release coadds only. No independent split check, no verified native detector-equivalent sampling.",
+  "output_sha256": "c15a4cfe490d7eeec237e01b2e3b8fe980378f46b80944484223c1a50342c567"
+}
