@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:36:27.618Z",
+  "observed_at": "2026-12-03T17:37:32.339Z",
   "valid_until": "2026-12-03T18:04:28.122Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 15,
     "published_fields": 36,
@@ -44,7 +44,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 14,
+  "completed_agents": 15,
   "agents": [
     {
       "id": "euclid",
@@ -54,27 +54,21 @@
       "changed_at": "2026-12-03T17:30:37.553Z"
     },
     {
-      "id": "egs",
-      "title": "Southern BEACON candidate pairs",
-      "assignment": "Checking published distant galaxy pairs in BEACON 0332−2745 against native JWST images and indexed spectra.",
-      "state": "running",
-      "changed_at": "2026-12-03T17:30:49.505Z"
-    },
-    {
       "id": "jwst",
       "title": "Next unpiloted BEACON field",
       "assignment": "Screening unpiloted 1230+2702. The initial field, 0447−2637, already had a pilot, so it was not counted again.",
       "state": "running",
       "changed_at": "2026-12-03T17:36:27.618Z"
+    },
+    {
+      "id": "egs",
+      "title": "Southern BEACON candidate pairs",
+      "assignment": "Parked both 0332−2745 groupings. Five published anchors checked; a real foreground spectrum did not rescue the northern pair geometry.",
+      "state": "finished",
+      "changed_at": "2026-12-03T17:37:32.339Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T16:55:48.481Z",
-      "agent": "EGS early-galaxy pairs",
-      "event": "Started",
-      "detail": "Check candidate source geometry and public spectra near the 1420+5252 pair."
-    },
     {
       "at": "2026-12-03T17:01:05.226Z",
       "agent": "JWST candidate search",
@@ -212,6 +206,12 @@
       "agent": "Next unpiloted BEACON field",
       "event": "Reassigned",
       "detail": "Screening unpiloted 1230+2702. The initial field, 0447−2637, already had a pilot, so it was not counted again."
+    },
+    {
+      "at": "2026-12-03T17:37:32.339Z",
+      "agent": "Southern BEACON candidate pairs",
+      "event": "Finished",
+      "detail": "Parked both 0332−2745 groupings. Five published anchors checked; a real foreground spectrum did not rescue the northern pair geometry."
     }
   ],
   "next_checkpoint_at": "2026-12-03T18:30:00Z",
