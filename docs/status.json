@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T18:45:06.049Z",
-  "valid_until": "2026-12-03T19:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-03T19:29:13.286Z",
+  "valid_until": "2026-12-03T20:14:00Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 22,
@@ -53,7 +53,7 @@
       "href": "https://github.com/junovhs/gravscope/blob/main/fields/2316-5910/README.md"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 26,
   "agents": [
     {
@@ -224,5 +224,11 @@
       "detail": "Reviewed 108 morphology stamps, 44 pairs and ten published early-galaxy neighborhoods. No advance; one bounded two-image reserve."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T19:30:00Z"
+  "next_checkpoint_at": "2026-12-03T20:30:00Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Reviewing the second-pass field directive, selecting new Webb areas and setting up an independent check of candidate 10240.",
+    "changed_at": "2026-12-03T19:29:13.286Z",
+    "valid_until": "2026-12-03T20:14:00Z"
+  }
 }
