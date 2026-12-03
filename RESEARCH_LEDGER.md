@@ -25,6 +25,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0442−4613 | 1,294 | Visual pilot and explicit stellar-artifact negatives |
 | 0227−5319 | 925 | Frozen holdout followed by independent visual review |
 | 0502−4338 | 1,071 | Visual pilot; no advance, independent artifact controls |
+| 1230+2702 | 946 | Visual pilot; 24091 technical reserve only |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -94,3 +95,7 @@ Both published early-galaxy sources were checked in six native bands. There was 
 - [AnomalyMatch release triage](docs/anomalymatch-review/README.md): reviewed three split expert-vote positions and three already-published HST candidates in 24 native MAST bands/cutouts and four additional IRSA cutouts. Six already-published JWST table rows intersect three BEACON polygons; do not call those new candidates. The 614,015-row cutout inventory does not release per-object classifier scores. None of the six inspected directions was advanced.
 - [Euclid-ranked overlap](docs/euclid-ranked-overlap/README.md): 26,662 published ECLIPSE positions, no actual polygon match in the two complete MAST BEACON/PANORAMIC program slices, nine matches in four additional public slices. Separate Q1 catalog finds one published grade C in BEACON. Twelve native JWST and five Euclid images reviewed. Known candidate L009851 has a short feature in six Webb bands but clipped coverage where a counterimage could be; no grade upgrade. Two apparently well-covered polygon hits have mostly invalid F480M pixels, not reliable non-detections.
 - **Next throughput step:** require valid pixels in multiple filters before review, join complementary published selections, then make bounded native panels and only model survivors. Continue unscreened BEACON and spectroscopic source-first neighbors. Count actual reviewed targets and outcomes, not merely catalog size or commits. No genuine new lens has been established.
+
+### 2026-12-03 · 1230+2702 follow-up to the 9:30 a.m. PST checkpoint
+
+Added [1230+2702](fields/1230+2702/README.md), bringing coverage to **17/36 published visual pilots (17/44 archival rows), 16,443 ranked centers**. Its 10 archival filters give useful color leverage but not unusually deep limits. Inspected 108 top morphology stamps, all 17 selected pairs and 12 native six-band neighborhoods. None advanced. Possible ordinary-redshift configuration 24091/23544/23750 has position and some brightness support, but uncertain redshift ordering, different resolved forms and demanding conditional mass; record as a technical reserve, not a confirmed or new lens. Published novelty catalog and spectrum nonmatches are scoped in the report.
