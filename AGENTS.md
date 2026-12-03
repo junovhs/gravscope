@@ -45,3 +45,7 @@ This is an independent review recommendation communicated at the owner's request
 At next checkpoint acknowledge this directive, identify which earlier fields had only the biased pass, report a first bounded complementary re-search with actual new candidate review and outcome, and list remaining second-pass coverage. The owner has approved revisiting earlier data.
 
 Track this work in [4 — second-pass issue](https://github.com/junovhs/gravscope/issues/4).
+
+## Public visual evidence handoff
+
+The owner wants the public Gravscope dashboard to show real research imagery linked to the work being reported. See [visual publishing guide](docs/visual-publishing.md). When a research batch already produces a useful observed cutout, montage, coverage plot, or model/residual comparison, commit a small presentation copy alongside its evidence report and link it directly in the report's Markdown. Optional `visuals.json` metadata provides a plain-language title, caption, source/report paths, and observation versus analysis classification. Use the exact report URL in checkpoint results. The automated imagery workflow independently prepares and publishes display copies, and may derive field-context previews from existing native-input receipts. Do not change the status feed, spend a research batch generating decorative imagery, remove scientific annotations, or imply that an unvalidated candidate is a confirmed lens. Preserve scientific provenance and distinguish display stretches from measurement.
