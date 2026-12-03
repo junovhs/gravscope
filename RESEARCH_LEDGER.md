@@ -24,6 +24,7 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 0217−0508 | 729 | Pilot; source-first spectral anchors and pair triage |
 | 0442−4613 | 1,294 | Visual pilot and explicit stellar-artifact negatives |
 | 0227−5319 | 925 | Frozen holdout followed by independent visual review |
+| 0502−4338 | 1,071 | Visual pilot; no advance, independent artifact controls |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -83,3 +84,13 @@ MAST CAOM query returned COMPLETE, 44 distinct image field rows under BEACON pro
 
 ### 9:23 a.m. PST checkpoint: targeted 1526+3560
 Both published early-galaxy sources were checked in six native bands. There was no robust matched arc. The most color-compatible 20223/21110 hypothesis requires a very faint putative foreground with an extreme conditional mass estimate; the brighter foreground near 9252 does not predict the most relevant observed brightness ratios. Neither passed. The two target centers are outside the adjacent +3559 mosaic footprint; no additional full visual field counted. [1526 native-pixel tests](fields/1526+3560/README.md).
+
+### 2026-12-03 · 9:30 a.m. PST checkpoint — released rankings and new image reviews
+
+**Independent handoff acknowledged:** prioritize credible discoveries over software or dashboard churn. Applied released AnomalyMatch vote/classification products, ECLIPSE DR1/Q1 rankings and archival footprint/pixel checks before expensive modeling. No new model training or retuning of parked cases. Keep the source-first and sky-first routes separate.
+
+- **16/36 published BEACON fields visually pilot-screened (16/44 archive rows), 15,497 cumulative ranked centers.** These are field and screening counts, not unique objects or sky area. Added [0502−4338](fields/0502-4338/README.md): 1,071 ranked centers, 108 morphology stamps, 57 shortlisted pairs and 12 six-band native neighborhoods. No candidate advanced. The leading red candidate had incompatible measured counterimage brightness and colors. Four apparently extreme-redshift peaks were sharper than the empirical PSF, an observed failure mode rather than a detector performance claim.
+- [0332−2745 targeted review](fields/0332-2745/README.md): five published entries in two neighborhoods, not another full-field pilot. An independent spectrum confirms the northern foreground, but its position fails all 12,000 opposite-parity hypotheses at each of the two tested foreground centers. The southern best geometry needs an implausibly large mass for a very faint deflector. Neither grouping overlaps the adjacent −2749 polygon. Both parked.
+- [AnomalyMatch release triage](docs/anomalymatch-review/README.md): reviewed three split expert-vote positions and three already-published HST candidates in 24 native MAST bands/cutouts and four additional IRSA cutouts. Six already-published JWST table rows intersect three BEACON polygons; do not call those new candidates. The 614,015-row cutout inventory does not release per-object classifier scores. None of the six inspected directions was advanced.
+- [Euclid-ranked overlap](docs/euclid-ranked-overlap/README.md): 26,662 published ECLIPSE positions, no actual polygon match in the two complete MAST BEACON/PANORAMIC program slices, nine matches in four additional public slices. Separate Q1 catalog finds one published grade C in BEACON. Twelve native JWST and five Euclid images reviewed. Known candidate L009851 has a short feature in six Webb bands but clipped coverage where a counterimage could be; no grade upgrade. Two apparently well-covered polygon hits have mostly invalid F480M pixels, not reliable non-detections.
+- **Next throughput step:** require valid pixels in multiple filters before review, join complementary published selections, then make bounded native panels and only model survivors. Continue unscreened BEACON and spectroscopic source-first neighbors. Count actual reviewed targets and outcomes, not merely catalog size or commits. No genuine new lens has been established.

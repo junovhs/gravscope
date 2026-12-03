@@ -1,0 +1,650 @@
+[
+  {
+    "target": "cosmos-split",
+    "band": "f115w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01727/L3/t/o084/jw01727-o084_t030_nircam_clear-f115w_i2d.fits",
+    "fits": "mast/cosmos-split/f115w.fits",
+    "sha256": "ca8712990e04e77c3d656346863cde115f1df8cb76100fc21a0615869474101a",
+    "range": [
+      115094420,
+      125137759
+    ],
+    "image_bounds": [
+      7137,
+      7356,
+      2509,
+      2728
+    ],
+    "center": [
+      109.13974492887246,
+      109.0151578778432
+    ],
+    "scale": [
+      0.031224562226918173,
+      0.031224562226918173
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "cosmos-split",
+    "band": "f150w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01727/L3/t/o084/jw01727-o084_t030_nircam_clear-f150w_i2d.fits",
+    "fits": "mast/cosmos-split/f150w.fits",
+    "sha256": "bd544a631f23cd71a276b2b4e45478d6dc7e9b211bcd9f23b02e0df496db2083",
+    "range": [
+      115084384,
+      125126847
+    ],
+    "image_bounds": [
+      7136,
+      7355,
+      2509,
+      2728
+    ],
+    "center": [
+      109.23844438074502,
+      109.30214166718133
+    ],
+    "scale": [
+      0.031224539732408456,
+      0.031224539732408456
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "cosmos-split",
+    "band": "f277w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01727/L3/t/o084/jw01727-o084_t030_nircam_clear-f277w_i2d.fits",
+    "fits": "mast/cosmos-split/f277w.fits",
+    "sha256": "a2ad4d7ea586ce247318630b21f50db75531aac2ee009d3829459dfca8caaac4",
+    "range": [
+      27216112,
+      29681255
+    ],
+    "image_bounds": [
+      3524,
+      3633,
+      1202,
+      1311
+    ],
+    "center": [
+      54.02479631051892,
+      54.05755673108911
+    ],
+    "scale": [
+      0.06290176615898292,
+      0.06290176615898292
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "cosmos-split",
+    "band": "f444w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01727/L3/t/o084/jw01727-o084_t030_nircam_clear-f444w_i2d.fits",
+    "fits": "mast/cosmos-split/f444w.fits",
+    "sha256": "7268a4b80be2bb9ed180278cca02f8f5701da38b790e96866755a72ee7013f6a",
+    "range": [
+      27211304,
+      29676011
+    ],
+    "image_bounds": [
+      3524,
+      3633,
+      1202,
+      1311
+    ],
+    "center": [
+      53.89633343287733,
+      54.324894760082316
+    ],
+    "scale": [
+      0.06290619181454449,
+      0.06290619181454449
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-north",
+    "band": "f115w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o001/jw02561-o001_t003_nircam_clear-f115w_i2d.fits",
+    "fits": "mast/abell-split-north/f115w.fits",
+    "sha256": "ec2927a921139be902ef6aa6333d520268aa243a26ee5febf6aa0e1ab9f55cd8",
+    "range": [
+      221483836,
+      232010727
+    ],
+    "image_bounds": [
+      7714,
+      7933,
+      4607,
+      4826
+    ],
+    "center": [
+      108.801560735571,
+      108.88986327215207
+    ],
+    "scale": [
+      0.031224692548351,
+      0.031224692548351
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-north",
+    "band": "f150w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o001/jw02561-o001_t003_nircam_clear-f150w_i2d.fits",
+    "fits": "mast/abell-split-north/f150w.fits",
+    "sha256": "7121ac032792985940a0531a2fb5bd1e4a4ffba69e9e477625a7e97e0c5160e0",
+    "range": [
+      221435768,
+      231962659
+    ],
+    "image_bounds": [
+      7714,
+      7933,
+      4606,
+      4825
+    ],
+    "center": [
+      108.8144504462216,
+      109.25502636855254
+    ],
+    "scale": [
+      0.03122466813743969,
+      0.03122466813743969
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-north",
+    "band": "f277w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o001/jw02561-o001_t003_nircam_clear-f277w_i2d.fits",
+    "fits": "mast/abell-split-north/f277w.fits",
+    "sha256": "5c33ee24a9e34f78a789945a13bdd59cfbffc9130694d60d1713d886a7f4cf69",
+    "range": [
+      53008920,
+      55585679
+    ],
+    "image_bounds": [
+      3801,
+      3910,
+      2241,
+      2350
+    ],
+    "center": [
+      53.92206842519636,
+      53.88206801627621
+    ],
+    "scale": [
+      0.06290202795848604,
+      0.06290202795848604
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-north",
+    "band": "f444w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o001/jw02561-o001_t003_nircam_clear-f444w_i2d.fits",
+    "fits": "mast/abell-split-north/f444w.fits",
+    "sha256": "4eb69e4ba1c706771b848cc8b2f07677c2b84d9d472a0f86df56ec0a22c34f4d",
+    "range": [
+      53008920,
+      55585679
+    ],
+    "image_bounds": [
+      3801,
+      3910,
+      2241,
+      2350
+    ],
+    "center": [
+      53.79364572077202,
+      54.015481396889754
+    ],
+    "scale": [
+      0.06290643891242016,
+      0.06290643891242016
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-east",
+    "band": "f115w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o003/jw02561-o003_t006_nircam_clear-f115w_i2d.fits",
+    "fits": "mast/abell-split-east/f115w.fits",
+    "sha256": "92c800ca2b14df154cbcff33c2e1a75db22981f0a8d9f31803a6fb3309524466",
+    "range": [
+      141947632,
+      151096575
+    ],
+    "image_bounds": [
+      1224,
+      1442,
+      3397,
+      3616
+    ],
+    "center": [
+      108.53382254135022,
+      109.3122188743223
+    ],
+    "scale": [
+      0.03122435545098066,
+      0.03122435545098066
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-east",
+    "band": "f150w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o003/jw02561-o003_t006_nircam_clear-f150w_i2d.fits",
+    "fits": "mast/abell-split-east/f150w.fits",
+    "sha256": "2c3917d82390299b38d9fe5581329b2d2fe8736675c40a978ea6b401c8c7a03f",
+    "range": [
+      141947632,
+      151096575
+    ],
+    "image_bounds": [
+      1224,
+      1443,
+      3397,
+      3616
+    ],
+    "center": [
+      109.20385500987413,
+      108.82921883243034
+    ],
+    "scale": [
+      0.031224331886002526,
+      0.031224331886002526
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-east",
+    "band": "f277w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o003/jw02561-o003_t006_nircam_clear-f277w_i2d.fits",
+    "fits": "mast/abell-split-east/f277w.fits",
+    "sha256": "8a8d0be1125a6691bc6e23de75dec34ad3b080e4fc47999af9fc2f1c131e83fa",
+    "range": [
+      34365792,
+      36609447
+    ],
+    "image_bounds": [
+      591,
+      700,
+      1668,
+      1777
+    ],
+    "center": [
+      54.21238068417097,
+      53.752639101419845
+    ],
+    "scale": [
+      0.06290134872003396,
+      0.06290134872003396
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "abell-split-east",
+    "band": "f444w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02561/L3/t/o003/jw02561-o003_t006_nircam_clear-f444w_i2d.fits",
+    "fits": "mast/abell-split-east/f444w.fits",
+    "sha256": "5f3b189e48144eb64885a7bac733fd98b0910ef0774be9fe9ff2d2c98e13466a",
+    "range": [
+      34359120,
+      36602339
+    ],
+    "image_bounds": [
+      591,
+      700,
+      1668,
+      1777
+    ],
+    "center": [
+      53.951828502554235,
+      53.71936955862134
+    ],
+    "scale": [
+      0.06290576473541183,
+      0.06290576473541183
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-outside-deep",
+    "band": "f115w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01199/L3/t/o005/jw01199-o005_t001_nircam_clear-f115w_i2d.fits",
+    "fits": "mast/hst-outside-deep/f115w.fits",
+    "sha256": "42cce1d073802fb3ee06dd2cbce7478e1767db4ee712d84125c5e84dc817b024",
+    "range": [
+      11299464,
+      21330539
+    ],
+    "image_bounds": [
+      8500,
+      8719,
+      246,
+      465
+    ],
+    "center": [
+      108.89026244030356,
+      109.34172590321259
+    ],
+    "scale": [
+      0.031223932665002067,
+      0.031223932665002067
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-outside-deep",
+    "band": "f150w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01199/L3/t/o005/jw01199-o005_t001_nircam_clear-f150w_i2d.fits",
+    "fits": "mast/hst-outside-deep/f150w.fits",
+    "sha256": "60ddd3db0bedce7edbb0cc7f7629614be7afecb3392c390e69d08f070e3e3fd9",
+    "range": [
+      11300448,
+      21332399
+    ],
+    "image_bounds": [
+      8500,
+      8719,
+      246,
+      465
+    ],
+    "center": [
+      109.15372453822965,
+      109.12000893797085
+    ],
+    "scale": [
+      0.031223911212904534,
+      0.031223911212904534
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-outside-deep",
+    "band": "f277w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01199/L3/t/o005/jw01199-o005_t001_nircam_clear-f277w_i2d.fits",
+    "fits": "mast/hst-outside-deep/f277w.fits",
+    "sha256": "83e722c4d37aac1cd696e1312b27ead4a098195ab5fe2a67062f63d5a97228cb",
+    "range": [
+      1657440,
+      4118659
+    ],
+    "image_bounds": [
+      4188,
+      4298,
+      72,
+      181
+    ],
+    "center": [
+      54.546897422274014,
+      54.4363156159302
+    ],
+    "scale": [
+      0.06290049838324968,
+      0.06290049838324968
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-outside-deep",
+    "band": "f444w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01199/L3/t/o005/jw01199-o005_t001_nircam_clear-f444w_i2d.fits",
+    "fits": "mast/hst-outside-deep/f444w.fits",
+    "sha256": "b7c62ca67f3b5926a603dd4bbc4834f07c5e59c6a8c9b9b39c3483721c5baa99",
+    "range": [
+      1679728,
+      4140511
+    ],
+    "image_bounds": [
+      4188,
+      4297,
+      73,
+      182
+    ],
+    "center": [
+      54.43711360264297,
+      53.65473315443455
+    ],
+    "scale": [
+      0.06290492507589923,
+      0.06290492507589923
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-egs",
+    "band": "f115w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01345/L3/t/o071/jw01345-o071_t047_nircam_clear-f115w_i2d.fits",
+    "fits": "mast/hst-egs/f115w.fits",
+    "sha256": "04a2eec5ae1b372d1b5a83edb026dc65ab768c9defab22371c20e3ac8d5a82ba",
+    "range": [
+      82858756,
+      91525023
+    ],
+    "image_bounds": [
+      9379,
+      9598,
+      2093,
+      2312
+    ],
+    "center": [
+      108.90132288218956,
+      109.02414060382262
+    ],
+    "scale": [
+      0.031228385961030083,
+      0.031228385961030083
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-egs",
+    "band": "f150w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01345/L3/t/o071/jw01345-o071_t047_nircam_clear-f150w_i2d.fits",
+    "fits": "mast/hst-egs/f150w.fits",
+    "sha256": "f865f5d9504bdd539f31303e1d8bf94c5c2b6153c3a93a3c0b684dcfac9526d6",
+    "range": [
+      82858756,
+      91525023
+    ],
+    "image_bounds": [
+      9379,
+      9598,
+      2093,
+      2312
+    ],
+    "center": [
+      109.00369891822993,
+      109.1477712765327
+    ],
+    "scale": [
+      0.031228364259017385,
+      0.031228364259017385
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-egs",
+    "band": "f277w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01345/L3/t/o072/jw01345-o072_t054_nircam_clear-f277w_i2d.fits",
+    "fits": "mast/hst-egs/f277w.fits",
+    "sha256": "002076c77ae3d181057515762d1cfc2107cbc405ef0ea4bb5e33b909e020c670",
+    "range": [
+      19282128,
+      21408063
+    ],
+    "image_bounds": [
+      4639,
+      4748,
+      987,
+      1096
+    ],
+    "center": [
+      53.57550548135441,
+      54.125680708742266
+    ],
+    "scale": [
+      0.06290946695267603,
+      0.06290946695267603
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-egs",
+    "band": "f444w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01345/L3/t/o071/jw01345-o071_t047_nircam_clear-f444w_i2d.fits",
+    "fits": "mast/hst-egs/f444w.fits",
+    "sha256": "8b6ef186067e73db9834bad1464b237a2e9d8b39ee210dd87ab2c826d1093909",
+    "range": [
+      19301632,
+      21427567
+    ],
+    "image_bounds": [
+      4636,
+      4745,
+      988,
+      1097
+    ],
+    "center": [
+      54.16553145711532,
+      53.984757770448596
+    ],
+    "scale": [
+      0.0629138973585078,
+      0.0629138973585078
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-cosmos",
+    "band": "f115w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01840/L3/t/o016/jw01840-o016_t010_nircam_clear-f115w_i2d.fits",
+    "fits": "mast/hst-cosmos/f115w.fits",
+    "sha256": "f5fc3f1cca6b5d2b515012a6df403fd425f594341cbc6fb4a201d7ea51724528",
+    "range": [
+      10780032,
+      14810663
+    ],
+    "image_bounds": [
+      3227,
+      3449,
+      592,
+      814
+    ],
+    "center": [
+      110.63460828161078,
+      110.81502898540703
+    ],
+    "scale": [
+      0.030747886737449978,
+      0.030747886737449978
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-cosmos",
+    "band": "f150w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01840/L3/t/o016/jw01840-o016_t010_nircam_clear-f150w_i2d.fits",
+    "fits": "mast/hst-cosmos/f150w.fits",
+    "sha256": "ec5c7f8ee317819ec38efd21aabdc13602a84fce58b4f4e3c6aa4c3ce21e3a22",
+    "range": [
+      10780032,
+      14810663
+    ],
+    "image_bounds": [
+      3227,
+      3449,
+      592,
+      814
+    ],
+    "center": [
+      110.54344267959186,
+      110.76451240269625
+    ],
+    "scale": [
+      0.030748893318619484,
+      0.030748893318619484
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-cosmos",
+    "band": "f277w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01840/L3/t/o016/jw01840-o016_t010_nircam_clear-f277w_i2d.fits",
+    "fits": "mast/hst-cosmos/f277w.fits",
+    "sha256": "2c5912d4aecc3c1fc55b9b387ee01b2106b9881c02542557a62a6c5f60b85215",
+    "range": [
+      2388296,
+      3336159
+    ],
+    "image_bounds": [
+      1540,
+      1649,
+      271,
+      380
+    ],
+    "center": [
+      53.69406577657901,
+      53.9242163091717
+    ],
+    "scale": [
+      0.0630063412863336,
+      0.0630063412863336
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  },
+  {
+    "target": "hst-cosmos",
+    "band": "f444w",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01840/L3/t/o016/jw01840-o016_t010_nircam_clear-f444w_i2d.fits",
+    "fits": "mast/hst-cosmos/f444w.fits",
+    "sha256": "2f057450ce901bde106a6cf5911a5de9c2e3f14b36243f223360a323ff820fd2",
+    "range": [
+      2388296,
+      3336159
+    ],
+    "image_bounds": [
+      1540,
+      1649,
+      271,
+      380
+    ],
+    "center": [
+      53.60420219810749,
+      54.3669475048066
+    ],
+    "scale": [
+      0.06301139951832947,
+      0.06301139951832947
+    ],
+    "source_calibration": "3.0.0",
+    "source_context": "jwst_1584.pmap"
+  }
+]

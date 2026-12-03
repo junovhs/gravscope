@@ -1,0 +1,180 @@
+{
+  "aws": [
+    {
+      "id": "EUCL-DR1-L014237",
+      "band": "F150W",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw09637/L3/t/jw09637-o203_t003_nircam_clear-f150w_i2d.fits",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "id": "EUCL-DR1-L014237",
+      "band": "F356W",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw09637/L3/t/jw09637-o203_t003_nircam_clear-f356w_i2d.fits",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "id": "EUCL-DR1-L004097",
+      "band": "F212N",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw01134/jw01134001013/jw01134001013_03103_00001_nrca2_cal.fits",
+      "file": "stamps/EUCL-DR1-L004097-F212N.fits",
+      "range": [
+        5539424,
+        8194939
+      ],
+      "bytes": 2770716,
+      "science_fraction": 0.9993319219007293,
+      "sample_pixel_scale_arcsec": [
+        0.030735853511032075,
+        0.0308353263295349
+      ],
+      "observed_center_xy": [
+        162.81817791793856,
+        161.83965257732325
+      ],
+      "shape": [
+        325,
+        327
+      ],
+      "sha256": "ac5f978add897bdde8d8b6d867e2b4c2f6a741eeffd46659477431857de6fa1e"
+    },
+    {
+      "id": "EUCL-DR1-L004097",
+      "band": "F480M",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw01134/jw01134001013/jw01134001013_03103_00001_nrcalong_cal.fits",
+      "file": "stamps/EUCL-DR1-L004097-F480M.fits",
+      "range": [
+        11362700,
+        12657679
+      ],
+      "bytes": 1410180,
+      "science_fraction": 0.03836087347161998,
+      "sample_pixel_scale_arcsec": [
+        0.06275461840692527,
+        0.06305966969854407
+      ],
+      "observed_center_xy": [
+        79.60316303850419,
+        78.81467790732609
+      ],
+      "shape": [
+        159,
+        161
+      ],
+      "sha256": "801b2a7257d79149091fe9fa5da0e403ef95aab712d3e300e2a3871aa696e02e"
+    },
+    {
+      "id": "EUCL-DR1-L009438",
+      "band": "F212N",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw01134/jw01134001019/jw01134001019_02103_00001_nrca4_cal.fits",
+      "file": "stamps/EUCL-DR1-L009438-F212N.fits",
+      "range": [
+        43488,
+        1535731
+      ],
+      "bytes": 1607444,
+      "science_fraction": 0.9772173182009247,
+      "sample_pixel_scale_arcsec": [
+        0.03087458738800573,
+        0.03096150007180894
+      ],
+      "observed_center_xy": [
+        162.1172878719575,
+        21.376022155023314
+      ],
+      "shape": [
+        183,
+        325
+      ],
+      "sha256": "90dc8125bece124b1e3f9a646e5bbc0a6d6ff44edd2025c12c6c539708311d24"
+    },
+    {
+      "id": "EUCL-DR1-L009438",
+      "band": "F480M",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw01134/jw01134001026/jw01134001026_02105_00001_nrcblong_cal.fits",
+      "file": "stamps/EUCL-DR1-L009438-F480M.fits",
+      "range": [
+        7980020,
+        9274999
+      ],
+      "bytes": 1410180,
+      "science_fraction": 0.07601859447634673,
+      "sample_pixel_scale_arcsec": [
+        0.06285335970224702,
+        0.06315049771995442
+      ],
+      "observed_center_xy": [
+        79.82356752672217,
+        78.8785880668554
+      ],
+      "shape": [
+        159,
+        161
+      ],
+      "sha256": "c4a48e07ba8f4781b2a90bb1ee3158e98132d155714905776e71ee7eaa9e7b50"
+    },
+    {
+      "id": "102044185_NEG531734672278660141",
+      "band": "F140M",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03990/jw03990135001/jw03990135001_02201_00002_nrca4_cal.fits",
+      "file": "stamps/102044185_NEG531734672278660141-F140M.fits",
+      "range": [
+        6343360,
+        8998867
+      ],
+      "bytes": 2770708,
+      "science_fraction": 0.9991668639053255,
+      "sample_pixel_scale_arcsec": [
+        0.03086855480005731,
+        0.03095631333358647
+      ],
+      "observed_center_xy": [
+        162.301135343363,
+        162.17203037206446
+      ],
+      "shape": [
+        325,
+        325
+      ],
+      "sha256": "5d85ced8b6aca4b832b11c8b03517a80d9c8ba0915f2fe03b8e22a42cccde030"
+    },
+    {
+      "id": "102044185_NEG531734672278660141",
+      "band": "F430M",
+      "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03990/jw03990135001/jw03990135001_02201_00002_nrcalong_cal.fits",
+      "file": "stamps/102044185_NEG531734672278660141-F430M.fits",
+      "range": [
+        11786584,
+        13081563
+      ],
+      "bytes": 1410180,
+      "science_fraction": 0.9871479354662291,
+      "sample_pixel_scale_arcsec": [
+        0.06275714517389358,
+        0.06306302124013811
+      ],
+      "observed_center_xy": [
+        80.25331959290202,
+        79.0882718403534
+      ],
+      "shape": [
+        159,
+        161
+      ],
+      "sha256": "fe11733a2cdeb55fefa30a6a6aeddb385e90e33b6dd74c0fe78b8fb5c8c668e9"
+    }
+  ],
+  "dja": [
+    {
+      "id": "EUCL-DR1-L014237",
+      "band": "F150W",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=62.09018608120502&dec=-53.89976389314722&filters=f150w-clear&size=10&output=fits_weight",
+      "error": "OSError('No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True')"
+    },
+    {
+      "id": "EUCL-DR1-L014237",
+      "band": "F356W",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=62.09018608120502&dec=-53.89976389314722&filters=f356w-clear&size=10&output=fits_weight",
+      "error": "OSError('No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True')"
+    }
+  ]
+}

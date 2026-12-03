@@ -1,0 +1,725 @@
+{
+  "input_sha256": {
+    "BEACON-MAST-fields.tsv": "9ca35d3d0d86485b9e8eb4a9dbb1848a06088632c8ffa6aef3de107343f92bed",
+    "COWLS-catalogue.csv": "bede855693aeac7a6b4ef4cec23240f78f96d2d2055b57a4533aa92e9cb928d3",
+    "lenses_confirmed.csv": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+    "galaxy-lens-class-voting-classifications.csv": "502e338a3b301d7a50f960e59a4d0f9853c4c035caacb3d36caefd648ed1dc69",
+    "hst.csv": "431f56f21ffd95d9032009cac241727e6a96b2ede76a8f739cf19cb4337ac4b5",
+    "all_cutouts_df.parquet": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "jwst_stage3_footprints.parquet": "0a9238c2e0be3586d38fedc748854bf754873cb81e39fde4c243fe45064a5594"
+  },
+  "cutout_inventory_n": 614015,
+  "cutout_inventory_columns": [
+    "file_path",
+    "RA",
+    "DEC",
+    "CATALOGUE",
+    "zphot",
+    "flag",
+    "__index_level_0__"
+  ],
+  "tabulated_final_rows_n": 69,
+  "vote_rows_n": 208,
+  "vote_subject_filenames_n": 82,
+  "vote_subjects_exact_filename_not_in_final_n": 24,
+  "final_dima_beacon_hits": [
+    {
+      "id": "J000214.889+00052.884",
+      "fields": [
+        "1420+5253"
+      ]
+    },
+    {
+      "id": "J000003.583-00030.434",
+      "fields": [
+        "0014-3025"
+      ]
+    },
+    {
+      "id": "J000003.585-00030.422",
+      "fields": [
+        "0014-3025"
+      ]
+    },
+    {
+      "id": "J000003.588-00030.395",
+      "fields": [
+        "0014-3025"
+      ]
+    },
+    {
+      "id": "J000003.575-00030.398",
+      "fields": [
+        "0014-3025"
+      ]
+    },
+    {
+      "id": "J000053.054-00027.830",
+      "fields": [
+        "0332-2749"
+      ]
+    }
+  ],
+  "dima_stage3_footprints_n": 3663,
+  "beacon_field_polygons_n": 44,
+  "hst_lens_rows_n": 140,
+  "hst_candidates_inside": [
+    {
+      "source_id": "6000411921018",
+      "ra_deg": 177.3888052,
+      "dec_deg": 22.4240928,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000150.056+00002.573",
+        "separation_arcsec": 119250.40776885046
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01199-o005_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw01199-o005_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw01199-o005_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw01199-o005_t001_nircam_clear-f115w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001174797474",
+      "ra_deg": 44.2763721,
+      "dec_deg": -23.4294693,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000053.054-00027.830",
+        "separation_arcsec": 32583.676483431653
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o075_t077_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001183884493",
+      "ra_deg": 149.8363892,
+      "dec_deg": 2.3350957,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000149.855+00002.297",
+        "separation_arcsec": 152.54487131302545
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01727-o040_t004_nircam_clear-f115w_i2d.fits.gz",
+        "jw01727-o042_t012_nircam_clear-f444w_i2d.fits.gz",
+        "jw01727-o042_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw01727-o040_t004_nircam_clear-f150w_i2d.fits.gz",
+        "jw01727-o042_t012_nircam_clear-f115w_i2d.fits.gz",
+        "jw01727-o042_t012_nircam_clear-f150w_i2d.fits.gz",
+        "jw05893-o009_t009_nircam_clear-f115w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4000723541895",
+      "ra_deg": 3.6095129,
+      "dec_deg": -30.3820951,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000003.610-00030.382",
+        "separation_arcsec": 0.10067416182268055
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw02756-o002_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw02756-o002_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw02756-o002_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw02756-o002_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f444w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "6000432779912",
+      "ra_deg": 214.7868839,
+      "dec_deg": 52.733468,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000214.843+00052.859",
+        "separation_arcsec": 469.10786123725956
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01345-o071_t047_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o071_t047_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o071_t047_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o072_t054_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o072_t054_nircam_clear-f115w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001399990530",
+      "ra_deg": 3.5935994,
+      "dec_deg": -30.3821788,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000003.595-00030.389",
+        "separation_arcsec": 24.09642779982511
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw02756-o002_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw02756-o002_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw02756-o002_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw02756-o002_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw02756-o003_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f444w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001098496907",
+      "ra_deg": 341.3587061,
+      "dec_deg": 28.1571857,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000034.276-00005.222",
+        "separation_arcsec": 219211.03125814477
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o041_t043_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001294367488",
+      "ra_deg": 34.4050546,
+      "dec_deg": -5.2251278,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000034.405-00005.225",
+        "separation_arcsec": 1.3626213315622244
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01837-c1002_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-o001_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-o002_t002_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-o002_t002_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-o002_t002_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-o002_t002_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-c1002_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-c1002_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-c1002_t000_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-c1002_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-c1001_t000_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-c1001_t000_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-c1001_t000_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-c1001_t000_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-c1002_t000_nircam_clear-f150w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001267679569",
+      "ra_deg": 39.9574927,
+      "dec_deg": -1.5917216,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000034.393-00005.183",
+        "separation_arcsec": 23807.887344702387
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05324-o003_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw05324-c1017_t012_nircam_clear-f150w_i2d.fits.gz",
+        "jw05324-c1017_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw05324-o003_t012_nircam_clear-f150w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "6000444355075",
+      "ra_deg": 150.2900736,
+      "dec_deg": 2.3681697,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000150.184+00002.252",
+        "separation_arcsec": 566.0454822074717
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01727-o026_t098_nircam_clear-f277w_i2d.fits.gz",
+        "jw01727-o026_t098_nircam_clear-f444w_i2d.fits.gz",
+        "jw01727-o026_t098_nircam_clear-f115w_i2d.fits.gz",
+        "jw01727-o026_t098_nircam_clear-f150w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001262552490",
+      "ra_deg": 71.7652958,
+      "dec_deg": -46.089459,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000053.100-00027.871",
+        "separation_arcsec": 84306.91690792286
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o180_t183_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001287740198",
+      "ra_deg": 189.3905969,
+      "dec_deg": 62.1943571,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000189.236+00062.206",
+        "separation_arcsec": 262.67276562585687
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw06434-c1033_t000_nircam_clear-f444w_i2d.fits.gz",
+        "jw06434-c1040_t000_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001307271275",
+      "ra_deg": 150.1187988,
+      "dec_deg": 2.3245387,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000150.119+00002.325",
+        "separation_arcsec": 0.9732485205254642
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01727-o055_t067_nircam_clear-f115w_i2d.fits.gz",
+        "jw01727-o055_t067_nircam_clear-f444w_i2d.fits.gz",
+        "jw01727-o055_t067_nircam_clear-f150w_i2d.fits.gz",
+        "jw01727-o055_t067_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-o004_t004_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-o004_t004_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-o004_t004_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-o004_t004_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-o003_t003_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-o003_t003_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-o003_t003_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-o003_t003_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-o028_t032_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-o028_t032_nircam_clear-f277w_i2d.fits.gz",
+        "jw01837-o028_t032_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-o028_t032_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-o038_t042_nircam_clear-f115w_i2d.fits.gz",
+        "jw01837-o038_t042_nircam_clear-f150w_i2d.fits.gz",
+        "jw01837-o038_t042_nircam_clear-f444w_i2d.fits.gz",
+        "jw01837-o038_t042_nircam_clear-f277w_i2d.fits.gz",
+        "jw05893-o014_t014_nircam_clear-f115w_i2d.fits.gz",
+        "jw09372-o002_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw09372-o002_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw09372-o002_t001_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4000707068502",
+      "ra_deg": 322.7755862,
+      "dec_deg": -40.314970200000005,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000003.495-00030.361",
+        "separation_arcsec": 123636.78180241921
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o065_t067_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001308215049",
+      "ra_deg": 189.3534157,
+      "dec_deg": 62.1606949,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000189.219+00062.155",
+        "separation_arcsec": 226.90588980873272
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01181-c1001_t008_nircam_clear-f277w_i2d.fits.gz",
+        "jw01181-o006_t008_nircam_clear-f444w_i2d.fits.gz",
+        "jw01181-o006_t008_nircam_clear-f115w_i2d.fits.gz",
+        "jw01181-o006_t008_nircam_clear-f150w_i2d.fits.gz",
+        "jw01181-c1009_t008_nircam_clear-f277w_i2d.fits.gz",
+        "jw01181-c1009_t008_nircam_clear-f444w_i2d.fits.gz",
+        "jw01181-c1001_t008_nircam_clear-f444w_i2d.fits.gz",
+        "jw01181-c1001_t008_nircam_clear-f150w_i2d.fits.gz",
+        "jw01181-c1009_t008_nircam_clear-f150w_i2d.fits.gz",
+        "jw01181-c1009_t008_nircam_clear-f115w_i2d.fits.gz",
+        "jw01181-o006_t008_nircam_clear-f277w_i2d.fits.gz",
+        "jw01181-c1001_t008_nircam_clear-f115w_i2d.fits.gz",
+        "jw06434-c1033_t000_nircam_clear-f444w_i2d.fits.gz",
+        "jw06434-c1032_t000_nircam_clear-f444w_i2d.fits.gz",
+        "jw06434-c1036_t000_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4527812611",
+      "ra_deg": 210.2705195,
+      "dec_deg": 2.8732885,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000214.843+00052.859",
+        "separation_arcsec": 180465.95315948146
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o015_t017_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001258925467",
+      "ra_deg": 39.9724581,
+      "dec_deg": -1.5845426,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000034.393-00005.183",
+        "separation_arcsec": 23867.127899248528
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01208-o002_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw01208-o002_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw01208-o002_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw01208-o002_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw01208-c1008_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw01208-c1009_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw01208-c1009_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw01208-c1009_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw01208-c1009_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw01208-c1008_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw01208-c1008_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw01208-c1008_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw05324-o002_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw05324-o002_t012_nircam_clear-f150w_i2d.fits.gz",
+        "jw05324-o003_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw05324-c1017_t012_nircam_clear-f150w_i2d.fits.gz",
+        "jw05324-c1017_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw05324-o003_t012_nircam_clear-f150w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001202525073",
+      "ra_deg": 150.4402235,
+      "dec_deg": 1.9040009,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000150.333+00001.868",
+        "separation_arcsec": 407.7156293980851
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01840-o016_t010_nircam_clear-f277w_i2d.fits.gz",
+        "jw01840-o016_t010_nircam_clear-f444w_i2d.fits.gz",
+        "jw01840-o016_t010_nircam_clear-f150w_i2d.fits.gz",
+        "jw01840-o016_t010_nircam_clear-f115w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001261217800",
+      "ra_deg": 25.734422,
+      "dec_deg": 44.613159,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000034.355-00005.166",
+        "separation_arcsec": 181360.29076077585
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o042_t044_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "6000305318503",
+      "ra_deg": 104.5992952,
+      "dec_deg": -55.9562749,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000053.100-00027.871",
+        "separation_arcsec": 165375.63140384658
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw04598-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw04598-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw04598-o001_t001_nircam_clear-f115w_i2d.fits.gz",
+        "jw04598-o001_t001_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4000895242545",
+      "ra_deg": 44.398048200000005,
+      "dec_deg": -22.1578863,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000053.054-00027.830",
+        "separation_arcsec": 34832.18433321036
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o034_t036_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4000916815256",
+      "ra_deg": 53.0275855,
+      "dec_deg": -27.8949751,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000053.043-00027.905",
+        "separation_arcsec": 58.98259875601938
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01210-o001_t002_nircam_clear-f277w_i2d.fits.gz",
+        "jw01210-o001_t002_nircam_clear-f115w_i2d.fits.gz",
+        "jw01210-o001_t002_nircam_clear-f150w_i2d.fits.gz",
+        "jw01210-o001_t002_nircam_clear-f444w_i2d.fits.gz",
+        "jw06434-c1012_t000_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4000798362282",
+      "ra_deg": 170.0167945,
+      "dec_deg": 6.6929433000000005,
+      "previously_referenced": "False",
+      "nearest_dima": {
+        "id": "J000150.305+00002.056",
+        "separation_arcsec": 72678.42862492485
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01243-o004_t004_nircam_clear-f115w_i2d.fits.gz",
+        "jw02774-o001_t002_nircam_clear-f150w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001035734666",
+      "ra_deg": 323.8028224,
+      "dec_deg": -1.0286072,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000003.495-00030.361",
+        "separation_arcsec": 171746.08453364225
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw04125-o017_t039_nircam_clear-f444w_i2d.fits.gz",
+        "jw04125-o017_t039_nircam_clear-f150w_i2d.fits.gz",
+        "jw04125-o017_t039_nircam_clear-f115w_i2d.fits.gz",
+        "jw04125-o017_t039_nircam_clear-f277w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4000992057173",
+      "ra_deg": 149.9180081,
+      "dec_deg": 2.6252086,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000149.919+00002.548",
+        "separation_arcsec": 277.13072580157467
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01727-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw01727-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw01727-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw01727-o001_t001_nircam_clear-f115w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001042094921",
+      "ra_deg": 15.762511,
+      "dec_deg": -49.2495749,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000003.641-00030.433",
+        "separation_arcsec": 75352.89702248828
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01176-o241_t012_nircam_clear-f115w_i2d.fits.gz",
+        "jw01176-o241_t012_nircam_clear-f444w_i2d.fits.gz",
+        "jw01176-o241_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw01176-o241_t012_nircam_clear-f150w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001220409051",
+      "ra_deg": 150.0480816,
+      "dec_deg": 2.5916643,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000150.056+00002.573",
+        "separation_arcsec": 71.51159801245963
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01727-o009_t033_nircam_clear-f115w_i2d.fits.gz",
+        "jw01727-o009_t033_nircam_clear-f444w_i2d.fits.gz",
+        "jw01727-o009_t033_nircam_clear-f150w_i2d.fits.gz",
+        "jw01727-o009_t033_nircam_clear-f277w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "6000444315243",
+      "ra_deg": 322.3576793,
+      "dec_deg": -7.6911486,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000003.495-00030.361",
+        "separation_arcsec": 160672.49286987953
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw05594-o089_t091_nircam_clear-f150w2_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4000858447696",
+      "ra_deg": 189.3761199,
+      "dec_deg": 62.19127460000001,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000189.236+00062.206",
+        "separation_arcsec": 240.8258094439197
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw06434-c1033_t000_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "source_id": "4001220409131",
+      "ra_deg": 150.0186942,
+      "dec_deg": 2.5956038,
+      "previously_referenced": "True",
+      "nearest_dima": {
+        "id": "J000150.056+00002.573",
+        "separation_arcsec": 155.57478519874599
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01727-o007_t025_nircam_clear-f150w_i2d.fits.gz",
+        "jw01727-o007_t025_nircam_clear-f277w_i2d.fits.gz",
+        "jw01727-o007_t025_nircam_clear-f444w_i2d.fits.gz",
+        "jw01727-o007_t025_nircam_clear-f115w_i2d.fits.gz"
+      ]
+    }
+  ],
+  "non_retained_subjects_with_a_or_b_vote": [
+    {
+      "filename": "MANUAL_jw02561-o001_t003_nircam_clear-3.563828--30.36764.png",
+      "ra_deg": 3.563828,
+      "dec_deg": -30.36764,
+      "votes": [
+        "Class A.",
+        "Not a lens."
+      ],
+      "nearest_dima": {
+        "id": "J000003.554-00030.376",
+        "separation_arcsec": 43.172135015019116
+      },
+      "nearest_cowls": {
+        "id": "COSJ095847+015837",
+        "separation_arcsec": 493826.26377379196
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01176-o221_t010_nircam_clear-f277w_i2d.fits.gz",
+        "jw01176-o221_t010_nircam_clear-f150w_i2d.fits.gz",
+        "jw01176-o221_t010_nircam_clear-f444w_i2d.fits.gz",
+        "jw01176-o221_t010_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f444w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f444w_i2d.fits.gz",
+        "jw06434-c1022_t000_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    },
+    {
+      "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.87127282300844-2.1592924458252973.png",
+      "ra_deg": 149.87127282300844,
+      "dec_deg": 2.1592924458252973,
+      "votes": [
+        "Class B.",
+        "Not a lens."
+      ],
+      "nearest_dima": {
+        "id": "J000149.851+00002.135",
+        "separation_arcsec": 112.2960843671635
+      },
+      "nearest_cowls": {
+        "id": "COSJ095929+020914",
+        "separation_arcsec": 21.33698963924298
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw01727-o084_t030_nircam_clear-f150w_i2d.fits.gz",
+        "jw01727-o084_t030_nircam_clear-f115w_i2d.fits.gz",
+        "jw01727-o084_t030_nircam_clear-f277w_i2d.fits.gz",
+        "jw01727-o084_t030_nircam_clear-f444w_i2d.fits.gz",
+        "jw05893-o005_t005_nircam_clear-f115w_i2d.fits.gz"
+      ]
+    },
+    {
+      "filename": "MANUAL_jw02561-o003_t006_nircam_clear-3.6227941--30.3771867.png",
+      "ra_deg": 3.6227941,
+      "dec_deg": -30.3771867,
+      "votes": [
+        "Class B.",
+        "Not a lens."
+      ],
+      "nearest_dima": {
+        "id": "J000003.624-00030.370",
+        "separation_arcsec": 27.96333526327648
+      },
+      "nearest_cowls": {
+        "id": "COSJ095847+015837",
+        "separation_arcsec": 493656.4720428801
+      },
+      "beacon_polygons": [],
+      "indexed_i2d_products": [
+        "jw02561-o001_t003_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o001_t003_nircam_clear-f444w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f115w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f150w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f277w_i2d.fits.gz",
+        "jw02561-o003_t006_nircam_clear-f444w_i2d.fits.gz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "label": "cosmos-split",
+  "query": "https://irsa.ipac.caltech.edu/cgi-bin/Cutouts/nph-cutouts?mission=COSMOS&locstr=149.871272823+2.159292446+eq&min_size=1&max_size=900&units=arcsec&sizeX=15&ntable_cutouts=1&cutouttbl1=cosmosweb&mode=PI",
+  "ra_deg": 149.87127282300844,
+  "dec_deg": 2.1592924458252973,
+  "products": [
+    {
+      "band": "f115w",
+      "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_PapikU_871632/Cutouts/149.871272823_2.159292446_eq.v0001/results/cosmosweb/0001_149.87127000_2.15929000_mosaic_nircam_f115w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "filename": "0001_149.87127000_2.15929000_mosaic_nircam_f115w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "sha256": "18ae44e8f429346963044029ba72923451a206e2ca2563ca31e1d2714770ae27",
+      "x": 250.11883600240617,
+      "y": 250.87970588699864,
+      "shape": [
+        502,
+        502
+      ],
+      "finite_fraction": 1.0,
+      "local_noise": 0.03288831189274788
+    },
+    {
+      "band": "f150w",
+      "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_PapikU_871632/Cutouts/149.871272823_2.159292446_eq.v0001/results/cosmosweb/0001_149.87127000_2.15929000_mosaic_nircam_f150w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "filename": "0001_149.87127000_2.15929000_mosaic_nircam_f150w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "sha256": "990ce7f0d3c08ee790122b96517c7959c546000b189f8403f70bedf26f9261d3",
+      "x": 250.11883600240617,
+      "y": 250.87970588699864,
+      "shape": [
+        502,
+        502
+      ],
+      "finite_fraction": 1.0,
+      "local_noise": 0.026140164583921432
+    },
+    {
+      "band": "f277w",
+      "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_PapikU_871632/Cutouts/149.871272823_2.159292446_eq.v0001/results/cosmosweb/0001_149.87127000_2.15929000_mosaic_nircam_f277w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "filename": "0001_149.87127000_2.15929000_mosaic_nircam_f277w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "sha256": "b2bd76890d978e393f441390570e9aaae07c8a7fcde5f8a1c3d13e1554c6d8fc",
+      "x": 250.11883600240617,
+      "y": 250.87970588699864,
+      "shape": [
+        502,
+        502
+      ],
+      "finite_fraction": 1.0,
+      "local_noise": 0.00945115927606821
+    },
+    {
+      "band": "f444w",
+      "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_PapikU_871632/Cutouts/149.871272823_2.159292446_eq.v0001/results/cosmosweb/0001_149.87127000_2.15929000_mosaic_nircam_f444w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "filename": "0001_149.87127000_2.15929000_mosaic_nircam_f444w_COSMOS-Web_30mas_A1_v0_8_sci.fits",
+      "sha256": "3bad89dd52606ad9c554857a6ad7cc3d15022d9c0b0ab5b866ce71d53e0cb179",
+      "x": 250.11883600240617,
+      "y": 250.87970588699864,
+      "shape": [
+        502,
+        502
+      ],
+      "finite_fraction": 1.0,
+      "local_noise": 0.010302327573299408
+    }
+  ]
+}
