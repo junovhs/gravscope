@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T17:24:16.256Z",
-  "valid_until": "2026-12-03T17:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-03T17:28:13.578Z",
+  "valid_until": "2026-12-03T17:35:13.578Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 15,
@@ -58,7 +58,7 @@
       "href": "https://github.com/junovhs/gravscope/blob/main/fields/0959+0200/14138/heldout/heldout-result.md"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 13,
   "agents": [
     {
@@ -205,5 +205,11 @@
       "detail": "Screened both published sources in 1526+3560. The best positional match lacks a credible deflector or repeated morphology."
     }
   ],
-  "next_checkpoint_at": "2026-12-03T17:30:00Z"
+  "next_checkpoint_at": "2026-12-03T17:30:00Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Fixing the dashboard so coordinator work is visible even when no research helpers are running.",
+    "changed_at": "2026-12-03T17:28:13.578Z",
+    "valid_until": "2026-12-03T17:35:13.578Z"
+  }
 }
