@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T22:35:34.085Z",
+  "observed_at": "2026-12-03T22:39:18.480Z",
   "valid_until": "2026-12-03T23:15:43.334Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 27,
     "published_fields": 36,
@@ -65,7 +65,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 37,
+  "completed_agents": 38,
   "agents": [
     {
       "id": "jwst",
@@ -175,18 +175,12 @@
     {
       "id": "spectrum-south-wave",
       "title": "Southern JADES spectrum-first checks",
-      "assignment": "Selecting close foreground and secure high-redshift spectroscopic anchors in new sky.",
-      "state": "running",
-      "changed_at": "2026-12-03T22:31:53.650Z"
+      "assignment": "Examined 27 secure-redshift pairs in 162 native FITS views. Even the best spectral pair failed repeated-image checks.",
+      "state": "finished",
+      "changed_at": "2026-12-03T22:39:18.480Z"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T19:29:48.966Z",
-      "agent": "BEACON second pass",
-      "event": "Started",
-      "detail": "Rechecking earlier Webb sky with long-wave images that can reveal red features the original ranking missed."
-    },
     {
       "at": "2026-12-03T19:30:09.560Z",
       "agent": "0015−3034 counterimage test",
@@ -324,6 +318,12 @@
       "agent": "BEACON 2346+1256 wider sky",
       "event": "Finished",
       "detail": "122 distinct centers and 72 focused native views reviewed; strongest configurations failed repeated structure or brightness tests."
+    },
+    {
+      "at": "2026-12-03T22:39:18.480Z",
+      "agent": "Southern JADES spectrum-first checks",
+      "event": "Finished",
+      "detail": "Examined 27 secure-redshift pairs in 162 native FITS views. Even the best spectral pair failed repeated-image checks."
     }
   ],
   "next_checkpoint_at": "2026-12-03T22:30:00Z",
