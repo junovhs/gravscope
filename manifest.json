@@ -50,6 +50,15 @@
       "source_sha256": "0b8b951758fee6966628dd3bc62faeb1290be3becfb24e41eb6e86c60b3fd414"
     },
     {
+      "source": "fields/2325-1203/visual/1061-native.jpg",
+      "report": "fields/2325-1203/visual/README.md",
+      "title": "One possible Webb double under eight filters",
+      "caption": "Observed NIRCam F090W to F444W, each stretched separately. Positions can fit a lens, but the structures and measured brightness do not establish repeated images.",
+      "type": "observation",
+      "asset": "images/421079b4f115a3b65d66.webp",
+      "source_sha256": "3806ecf4dc0701055ed0e8944fd55924d5ee8758beca07a11597dbf60d08016b"
+    },
+    {
       "source": "fields/2316-5910/native-inputs.json",
       "report": "fields/2316-5910/README.md",
       "field": "2316-5910",
