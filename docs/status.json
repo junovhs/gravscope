@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:41:51.179Z",
+  "observed_at": "2026-12-04T00:45:54.731Z",
   "valid_until": "2026-12-04T01:13:38.253Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 31,
     "published_fields": 36,
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 43,
+  "completed_agents": 44,
   "agents": [
     {
       "id": "jwst",
@@ -198,9 +198,9 @@
     {
       "id": "beacon1526n-1630",
       "title": "BEACON 1526+3560",
-      "assignment": "Review the northern field and two published distant-source neighborhoods.",
-      "changed_at": "2026-12-04T00:32:49.706Z",
-      "state": "running"
+      "assignment": "117 distinct visual centers and 60 six-band views; the strongest lens forecast lost on withheld pixels.",
+      "changed_at": "2026-12-04T00:45:54.731Z",
+      "state": "finished"
     },
     {
       "id": "beacon2325-1630",
@@ -218,12 +218,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T20:33:31.243Z",
-      "agent": "Earlier BEACON sky, second pass",
-      "event": "Finished",
-      "detail": "Reviewed 104 additional centers and one separate high-redshift neighborhood. No candidate passed native image checks."
-    },
     {
       "at": "2026-12-03T20:34:27.333Z",
       "agent": "2252−1744 wider Webb search",
@@ -361,6 +355,12 @@
       "agent": "Measured red-arc controls",
       "event": "Finished",
       "detail": "Unchanged score missed the arc location in 7 exact-band and 10 shared-band trials; this is not a recall estimate."
+    },
+    {
+      "at": "2026-12-04T00:45:54.731Z",
+      "agent": "BEACON 1526+3560",
+      "event": "Finished",
+      "detail": "117 distinct visual centers and 60 six-band views; the strongest lens forecast lost on withheld pixels."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
