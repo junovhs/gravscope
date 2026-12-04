@@ -35,6 +35,7 @@ function line(title,desc,timestamp,href,kind='',state=''){
  return li;
 }
 function render(){
+ if(!$('fetch-status')){window.GravscopeVisuals?.render(record);return;}
  $('fetch-status').textContent=fetchNote;
  if(!record){$('freshness').textContent='Unavailable';$('freshness').classList.add('warning');return;}
  const s=record, stale=Date.now()>Date.parse(s.valid_until);
