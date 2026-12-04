@@ -1,0 +1,513 @@
+{
+  "catalog_sha256": "20a6879945539096d7e0069311970065f5d0c5ae7b534cf6314ed82736e9cb3a",
+  "prism_table_sha256": "8bbd83258b1bb1534a2d64ca8341538bdf4769189af6774d1d1195bc12833fde",
+  "prism_rows": 1534,
+  "prism_match_radius_arcsec": 0.25,
+  "prism_matches": {
+    "1200095": [],
+    "1214440": [],
+    "1213415": [],
+    "1213414": [],
+    "1210572": [],
+    "1214424": []
+  },
+  "positions_east_north_arcsec": {
+    "1200095": [
+      0.0,
+      5.7249984266343286e-12
+    ],
+    "1214440": [
+      0.797393972075211,
+      0.06936365893029384
+    ],
+    "1213415": [
+      -0.7994459992892339,
+      0.42708735776159595
+    ],
+    "1213414": [
+      -0.898761504481372,
+      -0.791870610961301
+    ],
+    "1210572": [
+      -1.0494381304862532,
+      0.6634322731134332
+    ],
+    "1214424": [
+      0.5218623365071943,
+      -1.3062089983196696
+    ]
+  },
+  "pairs": [
+    {
+      "knots": [
+        1214440,
+        1213415
+      ],
+      "separation_arcsec": 1.6364180819255052,
+      "axis_fraction_of_foreground": 0.46622885932989294,
+      "foreground_perp_arcsec": 0.24199768300686594,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 12.085363649356513,
+      "diag_loss": 40.919096218614314,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 29.09104936934083,
+          "predicted_b_nJy": 57.67472022169048,
+          "fixed_scale_pull_diagonal": -2.8341413308074523
+        },
+        "F335M": {
+          "observed_b_nJy": 29.32344994988318,
+          "predicted_b_nJy": 31.98342117727816,
+          "fixed_scale_pull_diagonal": -0.16564639133657513
+        },
+        "F444W": {
+          "observed_b_nJy": 25.041896752626286,
+          "predicted_b_nJy": 78.94040546814684,
+          "fixed_scale_pull_diagonal": -4.021746007426231
+        }
+      }
+    },
+    {
+      "knots": [
+        1214440,
+        1213414
+      ],
+      "separation_arcsec": 1.9022796503901833,
+      "axis_fraction_of_foreground": 0.39026585590799723,
+      "foreground_perp_arcsec": 0.2991628834755205,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 6.2756044505381965,
+      "diag_loss": 13.681643405119317,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 26.83240915148381,
+          "predicted_b_nJy": 26.970100733560475,
+          "fixed_scale_pull_diagonal": -0.028928319769612996
+        },
+        "F335M": {
+          "observed_b_nJy": 25.879657807158562,
+          "predicted_b_nJy": 16.038662890998392,
+          "fixed_scale_pull_diagonal": 1.210165918636881
+        },
+        "F444W": {
+          "observed_b_nJy": 23.62544794481274,
+          "predicted_b_nJy": 40.376258085165794,
+          "fixed_scale_pull_diagonal": -2.425377183455844
+        }
+      }
+    },
+    {
+      "knots": [
+        1214440,
+        1210572
+      ],
+      "separation_arcsec": 1.9400274053242326,
+      "axis_fraction_of_foreground": 0.38032882655473776,
+      "foreground_perp_arcsec": 0.3102068364398807,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 9.485039000461546,
+      "diag_loss": 42.9620708456461,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 29.52909720294618,
+          "predicted_b_nJy": 44.80852263534842,
+          "fixed_scale_pull_diagonal": -1.9467272328825325
+        },
+        "F335M": {
+          "observed_b_nJy": 19.42213817179842,
+          "predicted_b_nJy": 25.21980774337391,
+          "fixed_scale_pull_diagonal": -0.4569171793503126
+        },
+        "F444W": {
+          "observed_b_nJy": 13.119059533655387,
+          "predicted_b_nJy": 60.724118020295215,
+          "fixed_scale_pull_diagonal": -4.608734273743542
+        }
+      }
+    },
+    {
+      "knots": [
+        1214440,
+        1214424
+      ],
+      "separation_arcsec": 1.402896224805139,
+      "axis_fraction_of_foreground": 0.1601133911474661,
+      "foreground_perp_arcsec": 0.7682403328145353,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 0.35893181248256734,
+      "diag_loss": 28.611470201924877,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 0.2076480323473006,
+          "predicted_b_nJy": 2.0526481751821377,
+          "fixed_scale_pull_diagonal": -2.219378538420122
+        },
+        "F335M": {
+          "observed_b_nJy": 2.589929717073785,
+          "predicted_b_nJy": 0.8674502413697255,
+          "fixed_scale_pull_diagonal": 1.241876827354868
+        },
+        "F444W": {
+          "observed_b_nJy": 0.9302996836105748,
+          "predicted_b_nJy": 2.6609712665469014,
+          "fixed_scale_pull_diagonal": -1.56162352564355
+        }
+      }
+    },
+    {
+      "knots": [
+        1213415,
+        1213414
+      ],
+      "separation_arcsec": 1.2229971786903764,
+      "axis_fraction_of_foreground": 0.29497735913715284,
+      "foreground_perp_arcsec": 0.8314879918066987,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 0.5555332507411158,
+      "diag_loss": 1144.5650573321202,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 26.83240915148381,
+          "predicted_b_nJy": 14.151499488412421,
+          "fixed_scale_pull_diagonal": 15.558344369086111
+        },
+        "F335M": {
+          "observed_b_nJy": 25.879657807158562,
+          "predicted_b_nJy": 15.786234603238396,
+          "fixed_scale_pull_diagonal": 6.758816388217325
+        },
+        "F444W": {
+          "observed_b_nJy": 23.62544794481274,
+          "predicted_b_nJy": 13.238777159370105,
+          "fixed_scale_pull_diagonal": 9.204354214847806
+        }
+      }
+    },
+    {
+      "knots": [
+        1213415,
+        1210572
+      ],
+      "separation_arcsec": 0.34402759289495205,
+      "axis_fraction_of_foreground": -2.5414657049558906,
+      "foreground_perp_arcsec": 0.23886606758704412,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 0.7636615626419676,
+      "diag_loss": 1215.0155265354538,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 29.52909720294618,
+          "predicted_b_nJy": 20.82033363344214,
+          "fixed_scale_pull_diagonal": 9.594757306332953
+        },
+        "F335M": {
+          "observed_b_nJy": 19.42213817179842,
+          "predicted_b_nJy": 22.52697144241065,
+          "fixed_scale_pull_diagonal": -1.8592523679690962
+        },
+        "F444W": {
+          "observed_b_nJy": 13.119059533655387,
+          "predicted_b_nJy": 19.436693069405994,
+          "fixed_scale_pull_diagonal": -4.9128611398664574
+        }
+      }
+    },
+    {
+      "knots": [
+        1213415,
+        1214424
+      ],
+      "separation_arcsec": 2.1794889254707672,
+      "axis_fraction_of_foreground": 0.37821443787703246,
+      "foreground_perp_arcsec": 0.3768602546813555,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 0.03503413099705085,
+      "diag_loss": 25.32714960524107,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 0.2076480323473006,
+          "predicted_b_nJy": 1.1207285614662406,
+          "fixed_scale_pull_diagonal": -1.2160754098362987
+        },
+        "F335M": {
+          "observed_b_nJy": 2.589929717073785,
+          "predicted_b_nJy": 0.9676990064453322,
+          "fixed_scale_pull_diagonal": 1.2307762734172176
+        },
+        "F444W": {
+          "observed_b_nJy": 0.9302996836105748,
+          "predicted_b_nJy": 0.8748076620180727,
+          "fixed_scale_pull_diagonal": 0.05476886212381694
+        }
+      }
+    },
+    {
+      "knots": [
+        1213414,
+        1210572
+      ],
+      "separation_arcsec": 1.4630823387699183,
+      "axis_fraction_of_foreground": 0.47509320526134413,
+      "foreground_perp_arcsec": 0.9755340240516792,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 1.3322797393314705,
+      "diag_loss": 608.272502796564,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 29.52909720294618,
+          "predicted_b_nJy": 38.29571033471857,
+          "fixed_scale_pull_diagonal": -6.872365176795199
+        },
+        "F335M": {
+          "observed_b_nJy": 19.42213817179842,
+          "predicted_b_nJy": 35.574402560505895,
+          "fixed_scale_pull_diagonal": -7.2143793407821395
+        },
+        "F444W": {
+          "observed_b_nJy": 13.119059533655387,
+          "predicted_b_nJy": 33.18929316902845,
+          "fixed_scale_pull_diagonal": -11.645377853336816
+        }
+      }
+    },
+    {
+      "knots": [
+        1213414,
+        1214424
+      ],
+      "separation_arcsec": 1.5108660014361017,
+      "axis_fraction_of_foreground": 0.3809113964639752,
+      "foreground_perp_arcsec": 1.0505351303397263,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 0.05984156764641073,
+      "diag_loss": 25.403800290497962,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 0.2076480323473006,
+          "predicted_b_nJy": 2.1396710620043704,
+          "fixed_scale_pull_diagonal": -2.5672934324279124
+        },
+        "F335M": {
+          "observed_b_nJy": 2.589929717073785,
+          "predicted_b_nJy": 1.4533131486425874,
+          "fixed_scale_pull_diagonal": 0.8614691790703031
+        },
+        "F444W": {
+          "observed_b_nJy": 0.9302996836105748,
+          "predicted_b_nJy": 1.4784361099813619,
+          "fixed_scale_pull_diagonal": -0.5403129290794306
+        }
+      }
+    },
+    {
+      "knots": [
+        1210572,
+        1214424
+      ],
+      "separation_arcsec": 2.519617410581701,
+      "axis_fraction_of_foreground": 0.46557758449520165,
+      "foreground_perp_arcsec": 0.40663523309402755,
+      "bands": [
+        "F438WU",
+        "F606WU",
+        "F090W",
+        "F115W",
+        "F140M",
+        "F150W",
+        "F162M",
+        "F182M",
+        "F210M",
+        "F250M",
+        "F277W",
+        "F300M",
+        "F335M",
+        "F360M",
+        "F410M",
+        "F444W"
+      ],
+      "scale_b_over_a": 0.053782256748015574,
+      "diag_loss": 18.74103652280592,
+      "nominal_dof": 15,
+      "withheld": {
+        "F277W": {
+          "observed_b_nJy": 0.2076480323473006,
+          "predicted_b_nJy": 1.9180533763374437,
+          "fixed_scale_pull_diagonal": -2.275038639171798
+        },
+        "F335M": {
+          "observed_b_nJy": 2.589929717073785,
+          "predicted_b_nJy": 1.0012734038963498,
+          "fixed_scale_pull_diagonal": 1.204346089423745
+        },
+        "F444W": {
+          "observed_b_nJy": 0.9302996836105748,
+          "predicted_b_nJy": 0.7007575955707727,
+          "fixed_scale_pull_diagonal": 0.2263666023056467
+        }
+      }
+    }
+  ],
+  "caution": "Fixed-aperture diagonal descriptive losses, not calibrated significance; correlated backgrounds, color gradients and differential magnification not fitted. Axis metrics are a simple two-image geometry check, not a lens fit."
+}

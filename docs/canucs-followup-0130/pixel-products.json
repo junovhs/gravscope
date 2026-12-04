@@ -1,0 +1,434 @@
+{
+  "f115w": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_sci.fits.gz",
+    "gzip_sha256": "4a023ab9ebc1d60d03666ed38faa3539e0d17d7c3e1f8622879830f75af25626",
+    "gzip_bytes": 79777726,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "f150w": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_sci.fits.gz",
+    "gzip_sha256": "e84edb56e9e1b9c10173dd12d2f3870746b7032f03078ea5c5587e44a7963bf2",
+    "gzip_bytes": 79883538,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "f277w": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_sci.fits.gz",
+    "gzip_sha256": "3b2a44e5ce42c7066fbf7cce46e3ad0eaefd8f3f7399d8654f1e049c286c3c53",
+    "gzip_bytes": 79938242,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "f444w": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_sci.fits.gz",
+    "gzip_sha256": "14501c89a4d23ab1e19de1ded8d22a4b71ce4fe0b34b8ccd681fbd9c7214703d",
+    "gzip_bytes": 79957553,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "matched_f277w": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_bgsub-psfconv-sci.fits.gz",
+    "gzip_sha256": "8f3de9fe8b13af1df858fe2fa1a35f375031605bd5d6edb5ba518062da0a39e5",
+    "gzip_bytes": 77982268,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "matched_f335m": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f335m_v1_bgsub-psfconv-sci.fits.gz",
+    "gzip_sha256": "46874a9d013dda995e388a4fb77b82fb26b92a886d3d8ff0769c86fa6cd6c670",
+    "gzip_bytes": 77664036,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "matched_f360m": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f360m_v1_bgsub-psfconv-sci.fits.gz",
+    "gzip_sha256": "f3aad0cb3d69d1e7bd0810b59679222f4c28ff7f556e42b3f4afd7b7ec5a0bfb",
+    "gzip_bytes": 77616375,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "segmentation": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_multi_v1_segmentation.fits.gz",
+    "gzip_sha256": "e53cfc46fbb2c0c700db6d9e06aee382ff0515c107c4e5e98c4d7a93399d23c4",
+    "gzip_bytes": 1041469,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "f115w_rms": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_rms.fits.gz",
+    "gzip_sha256": "499e76fdffa673856554a8ecfa5976ae27015451ed4d00caae7dc9f86775fd96",
+    "gzip_bytes": 64222428,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "f150w_rms": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_rms.fits.gz",
+    "gzip_sha256": "7251cb139310d550a4b0f0b5148ae50ddd87039d112effaa261f185a0358c9a0",
+    "gzip_bytes": 63945193,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "f277w_rms": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_rms.fits.gz",
+    "gzip_sha256": "094012b2d136ca423d0956c90f856c963abe6832f34eb7696324af9fb6621b1e",
+    "gzip_bytes": 68074830,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  },
+  "f444w_rms": {
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_rms.fits.gz",
+    "gzip_sha256": "fc51c72238411c70f3d0fbf076bd71d7a326f584131556525b9f8d6c31214ec8",
+    "gzip_bytes": 68526514,
+    "pixel_origin_xy": [
+      4197,
+      2135
+    ],
+    "aperture_center_xy": [
+      [
+        51.225028229224336,
+        51.003224718041565
+      ],
+      [
+        31.290369832820033,
+        52.73970457309497
+      ],
+      [
+        71.21248063964049,
+        61.67803032201482
+      ],
+      [
+        73.69170413113716,
+        31.203744271777396
+      ],
+      [
+        77.46300040979622,
+        67.58591286807041
+      ],
+      [
+        38.17452965819302,
+        18.349519193310698
+      ]
+    ],
+    "full_percent_finite": 100.0
+  }
+}

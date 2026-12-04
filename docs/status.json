@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T09:33:17.276Z",
-  "valid_until": "2026-12-04T10:18:17.276Z",
-  "state": "working",
+  "observed_at": "2026-12-04T09:37:52.625Z",
+  "valid_until": "2026-12-04T10:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -17,13 +17,13 @@
   "workstreams": [
     {
       "title": "CANUCS candidate verification",
-      "state": "working",
-      "detail": "Checking whether the knots around a measured foreground galaxy support a common background source."
+      "state": "queued",
+      "detail": "The second alert stays unconfirmed. Revisit only with a shared redshift or repeated resolved structure."
     },
     {
       "title": "Webb training corpus",
       "state": "queued",
-      "detail": "Continue matching native preprocessing and independent controls before interpreting field non-detections."
+      "detail": "Next: verify independent galaxy-scale Webb lenses to measure how many the model can recover."
     },
     {
       "title": "Published Webb model",
@@ -32,6 +32,12 @@
     }
   ],
   "results": [
+    {
+      "title": "The second CANUCS alert remains unconfirmed",
+      "detail": "Two centered fits predict light that is not there. Small center shifts can fit two images, but the knots have no shared measured redshift or repeated structure.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0130/README.md",
+      "at": "2026-12-04T09:37:52.625Z"
+    },
     {
       "title": "A proposed CANUCS image pair did not hold up",
       "detail": "The suspected counterimage has different relative line emission. Neither cataloged foreground lies between the two.",
@@ -57,7 +63,7 @@
       "at": "2026-12-04T07:31:25.316Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -361,11 +367,6 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T09:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Checking the next previously ranked CANUCS alert against published photometry and spectroscopy",
-    "changed_at": "2026-12-04T09:33:17.276Z",
-    "valid_until": "2026-12-04T10:18:17.276Z"
-  }
+  "next_checkpoint_at": "2026-12-04T10:30:00.000Z",
+  "coordinator": null
 }
