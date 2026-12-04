@@ -1,0 +1,18 @@
+[
+  {
+    "target": "UDS49028",
+    "role": "reproduction_only",
+    "frames": [],
+    "geometry_pass": false,
+    "reason": "WCS request beyond native stamp in UDS49028-f115w.fits: 6051",
+    "author_reference_sha256": "60450b39b5497707c5628eeace3f51cdc4fad1933a0b5113fd9555c7ae3d771d"
+  },
+  {
+    "target": "UDS49028-comparator",
+    "role": "unlabeled_matched_comparison_only",
+    "frames": [],
+    "geometry_pass": false,
+    "reason": "WCS request beyond native stamp in UDS49028-comparator-f115w.fits: 6108",
+    "author_reference_sha256": "75056b8a031587de60276489271832220aa73b3242b028326c0de3c14f636405"
+  }
+]

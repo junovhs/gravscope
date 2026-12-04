@@ -1,0 +1,1116 @@
+{
+  "archive_bytes": 40792004415,
+  "central_index_sha256": "aa27c3760459aaf92c2ec898a777a6a8b1a2bf540dd16fdc897d2b0f9bb8ac8e",
+  "selected": 36,
+  "results": [
+    {
+      "original_label_row": 2,
+      "filename": "astrodeep_jw02561-o001_t003_nircam_clear-3.59604--30.352626.png",
+      "ra_icrs_deg": 3.59604,
+      "dec_icrs_deg": -30.352626,
+      "grade_as_published": "Class A.",
+      "source_id": "ABELL2744_25433",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 36907.0,
+      "square_width_detection_pixels": 379.3564568779188,
+      "panel_idx": 0,
+      "member": "training_images/astrodeep_jw02561-o001_t003_nircam_clear-3.59604--30.352626.png",
+      "bytes": 73946,
+      "compressed_bytes": 73961,
+      "header_offset": 38709692545,
+      "crc32": "5c884ecf",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw02561-o001_t003_nircam_clear-3.581382--30.39391.png",
+      "ra_icrs_deg": 3.581382,
+      "dec_icrs_deg": -30.39391,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 2,
+      "target_seg_area_px": 36907.0,
+      "seg_area_px": 22466.0,
+      "square_width_detection_pixels": 295.97565155230546,
+      "observational_parent": "astrodeep_jw02561-o001_t003_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 1,
+      "member": "training_images/astrodeep_jw02561-o001_t003_nircam_clear-3.581382--30.39391.png",
+      "bytes": 78353,
+      "compressed_bytes": 78331,
+      "header_offset": 38713661369,
+      "crc32": "dcb4a97e",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "8ce0091577afcccfe9b7a49241a0ce8c633f68257f19b6bccb590226b6930f5b",
+      "saved_as": "cutout-01.png",
+      "received_bytes": 78469,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 38713661369-38713661398/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 38713661399-38713739836/40792004415",
+          "bytes": 78438
+        }
+      ]
+    },
+    {
+      "original_label_row": 12,
+      "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+      "ra_icrs_deg": 214.888879,
+      "dec_icrs_deg": 52.883553,
+      "grade_as_published": "Class A.",
+      "source_id": "CEERS_56193",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 40566.0,
+      "square_width_detection_pixels": 397.7170424132121,
+      "panel_idx": 2,
+      "member": "training_images/astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+      "bytes": 60834,
+      "compressed_bytes": 60758,
+      "header_offset": 13940864645,
+      "crc32": "4910d5df",
+      "status": "verified",
+      "source": "verified_prior_exact_archive_member",
+      "sha256": "7ccb523726b2bfb714bb70e0c4dc379d41e7fbdc64cdc93dc50efdb53c8ff4fd",
+      "saved_as": "cutout-02.png",
+      "received_bytes": 0,
+      "ranges": []
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.91495-52.919162.png",
+      "ra_icrs_deg": 214.91495,
+      "dec_icrs_deg": 52.919162,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 12,
+      "target_seg_area_px": 40566.0,
+      "seg_area_px": 22113.0,
+      "square_width_detection_pixels": 293.6411667094406,
+      "observational_parent": "astrodeep_jw01345-o002_t022_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 3,
+      "member": "training_images/astrodeep_jw01345-o002_t022_nircam_clear-214.91495-52.919162.png",
+      "bytes": 87150,
+      "compressed_bytes": 87165,
+      "header_offset": 13941612655,
+      "crc32": "242d18d3",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "db070d72ac9c72c4e2c0767888f981ece4c304e918203690523c0a46b2450dab",
+      "saved_as": "cutout-03.png",
+      "received_bytes": 87304,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 13941612655-13941612684/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 13941612685-13941699957/40792004415",
+          "bytes": 87273
+        }
+      ]
+    },
+    {
+      "original_label_row": 13,
+      "filename": "astrodeep_jw01810-o002_t002_nircam_clear-150.092521-2.202988.png",
+      "ra_icrs_deg": 150.092521,
+      "dec_icrs_deg": 2.202988,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-COSMOS_8436",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 9159.0,
+      "square_width_detection_pixels": 188.9805625787409,
+      "panel_idx": 4,
+      "member": "training_images/astrodeep_jw01810-o002_t002_nircam_clear-150.092521-2.202988.png",
+      "bytes": 73691,
+      "compressed_bytes": 73706,
+      "header_offset": 20770166929,
+      "crc32": "3927cb62",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01810-o002_t002_nircam_clear-150.078142-2.189601.png",
+      "ra_icrs_deg": 150.078142,
+      "dec_icrs_deg": 2.189601,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 13,
+      "target_seg_area_px": 9159.0,
+      "seg_area_px": 5556.0,
+      "square_width_detection_pixels": 147.1886176426526,
+      "observational_parent": "astrodeep_jw01810-o002_t002_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 5,
+      "member": "training_images/astrodeep_jw01810-o002_t002_nircam_clear-150.078142-2.189601.png",
+      "bytes": 68911,
+      "compressed_bytes": 68511,
+      "header_offset": 20772180148,
+      "crc32": "c6d0bb35",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "0d2aef67812d4fdb2e56e2b96f9bb930790378128e64412c71ba31468beb2865",
+      "saved_as": "cutout-05.png",
+      "received_bytes": 68650,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 20772180148-20772180177/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 20772180178-20772248796/40792004415",
+          "bytes": 68619
+        }
+      ]
+    },
+    {
+      "original_label_row": 14,
+      "filename": "astrodeep_jw01837-c1002_t001_nircam_clear-34.340047--5.316749.png",
+      "ra_icrs_deg": 34.340047,
+      "dec_icrs_deg": -5.316749,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-UDS_753",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 20937.0,
+      "square_width_detection_pixels": 285.72637709199654,
+      "panel_idx": 6,
+      "member": "training_images/astrodeep_jw01837-c1002_t001_nircam_clear-34.340047--5.316749.png",
+      "bytes": 84573,
+      "compressed_bytes": 84588,
+      "header_offset": 24814659551,
+      "crc32": "88f7ea7a",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "54b1a8b8ebcc8c69769049abf31e55fa4ac2ae7da5d7db9e4e6d481a360c4a42",
+      "saved_as": "cutout-06.png",
+      "received_bytes": 84728,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 24814659551-24814659580/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 24814659581-24814744277/40792004415",
+          "bytes": 84697
+        }
+      ]
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01837-c1002_t001_nircam_clear-34.496614--5.271441.png",
+      "ra_icrs_deg": 34.496614,
+      "dec_icrs_deg": -5.271441,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 14,
+      "target_seg_area_px": 20937.0,
+      "seg_area_px": 24411.0,
+      "square_width_detection_pixels": 308.5218261930561,
+      "observational_parent": "astrodeep_jw01837-c1002_t001_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 7,
+      "member": "training_images/astrodeep_jw01837-c1002_t001_nircam_clear-34.496614--5.271441.png",
+      "bytes": 97412,
+      "compressed_bytes": 97427,
+      "header_offset": 24813236845,
+      "crc32": "d6614525",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "70795c0c0efb090677bcc373768e1f48b2584874a525398ead28a4ae36ca267f",
+      "saved_as": "cutout-07.png",
+      "received_bytes": 97567,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 24813236845-24813236874/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 24813236875-24813334410/40792004415",
+          "bytes": 97536
+        }
+      ]
+    },
+    {
+      "original_label_row": 16,
+      "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.275995--5.221575.png",
+      "ra_icrs_deg": 34.275995,
+      "dec_icrs_deg": -5.221575,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-UDS_50243",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 51732.0,
+      "square_width_detection_pixels": 449.13070051237116,
+      "panel_idx": 8,
+      "member": "training_images/astrodeep_jw01837-o009_t011_nircam_clear-34.275995--5.221575.png",
+      "bytes": 78623,
+      "compressed_bytes": 78638,
+      "header_offset": 34426655641,
+      "crc32": "1ad87a08",
+      "status": "verified",
+      "source": "verified_prior_exact_archive_member",
+      "sha256": "49315d89358886c11cd708cfed2dc3d23364a3ea5c5531aa8ceab7a31b88b855",
+      "saved_as": "cutout-08.png",
+      "received_bytes": 0,
+      "ranges": []
+    },
+    {
+      "original_label_row": 24,
+      "filename": "astrodeep_jw02561-o003_t006_nircam_clear-3.578037--30.359454.png",
+      "ra_icrs_deg": 3.578037,
+      "dec_icrs_deg": -30.359454,
+      "grade_as_published": "Class A.",
+      "source_id": "ABELL2744_21147",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 99880.0,
+      "square_width_detection_pixels": 624.068662121768,
+      "panel_idx": 9,
+      "member": "training_images/astrodeep_jw02561-o003_t006_nircam_clear-3.578037--30.359454.png",
+      "bytes": 59302,
+      "compressed_bytes": 59312,
+      "header_offset": 39222172616,
+      "crc32": "5e80026a",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "5fd2d366969b0775eed2893810a80abdae8cea9baf9fa9e8322e2d0bc0d1b004",
+      "saved_as": "cutout-09.png",
+      "received_bytes": 59451,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 39222172616-39222172645/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 39222172646-39222232065/40792004415",
+          "bytes": 59420
+        }
+      ]
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw02561-o003_t006_nircam_clear-3.587431--30.371271.png",
+      "ra_icrs_deg": 3.587431,
+      "dec_icrs_deg": -30.371271,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 24,
+      "target_seg_area_px": 99880.0,
+      "seg_area_px": 72764.0,
+      "square_width_detection_pixels": 532.661601618605,
+      "observational_parent": "astrodeep_jw02561-o003_t006_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 10,
+      "member": "training_images/astrodeep_jw02561-o003_t006_nircam_clear-3.587431--30.371271.png",
+      "bytes": 77187,
+      "compressed_bytes": 76805,
+      "header_offset": 39222312759,
+      "crc32": "59e089ef",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "1158c50d7f7c2eef0081ead6d59d4c54bceea95a94720d5a2ce5079b7c4caab6",
+      "saved_as": "cutout-10.png",
+      "received_bytes": 76944,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 39222312759-39222312788/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 39222312789-39222389701/40792004415",
+          "bytes": 76913
+        }
+      ]
+    },
+    {
+      "original_label_row": 25,
+      "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.183582-2.252408.png",
+      "ra_icrs_deg": 150.183582,
+      "dec_icrs_deg": 2.252408,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-COSMOS_26353",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 5251.0,
+      "square_width_detection_pixels": 143.09159252486077,
+      "panel_idx": 11,
+      "member": "training_images/astrodeep_jw01727-o060_t084_nircam_clear-150.183582-2.252408.png",
+      "bytes": 80422,
+      "compressed_bytes": 80437,
+      "header_offset": 19488484016,
+      "crc32": "e71d33cc",
+      "status": "verified",
+      "source": "verified_prior_exact_archive_member",
+      "sha256": "15d79ec10b0efac579e575ade22ea5de9846e942d63fd24f6a06e9b04d038789",
+      "saved_as": "cutout-11.png",
+      "received_bytes": 0,
+      "ranges": []
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.169496-2.260588.png",
+      "ra_icrs_deg": 150.169496,
+      "dec_icrs_deg": 2.260588,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 25,
+      "target_seg_area_px": 5251.0,
+      "seg_area_px": 5742.0,
+      "square_width_detection_pixels": 149.6320762377664,
+      "observational_parent": "astrodeep_jw01727-o060_t084_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 12,
+      "member": "training_images/astrodeep_jw01727-o060_t084_nircam_clear-150.169496-2.260588.png",
+      "bytes": 99374,
+      "compressed_bytes": 99394,
+      "header_offset": 19486502331,
+      "crc32": "67a026c9",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "601a17305ccb9535326b21eea67a868c0a1dc5f9da65adf9fa67d7a053f8e526",
+      "saved_as": "cutout-12.png",
+      "received_bytes": 99533,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 19486502331-19486502360/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 19486502361-19486601862/40792004415",
+          "bytes": 99502
+        }
+      ]
+    },
+    {
+      "original_label_row": 26,
+      "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.404784--5.224862.png",
+      "ra_icrs_deg": 34.404784,
+      "dec_icrs_deg": -5.224862,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-UDS_49028",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 36578.0,
+      "square_width_detection_pixels": 377.66182353552233,
+      "panel_idx": 13,
+      "member": "training_images/astrodeep_jw01837-c1002_t000_nircam_clear-34.404784--5.224862.png",
+      "bytes": 77194,
+      "compressed_bytes": 77209,
+      "header_offset": 23045667021,
+      "crc32": "28b67554",
+      "status": "verified",
+      "source": "verified_prior_exact_archive_member",
+      "sha256": "60450b39b5497707c5628eeace3f51cdc4fad1933a0b5113fd9555c7ae3d771d",
+      "saved_as": "cutout-13.png",
+      "received_bytes": 0,
+      "ranges": []
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.390341--5.201132.png",
+      "ra_icrs_deg": 34.390341,
+      "dec_icrs_deg": -5.201132,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 26,
+      "target_seg_area_px": 36578.0,
+      "seg_area_px": 27851.0,
+      "square_width_detection_pixels": 329.54407268419084,
+      "observational_parent": "astrodeep_jw01837-c1002_t000_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 14,
+      "member": "training_images/astrodeep_jw01837-c1002_t000_nircam_clear-34.390341--5.201132.png",
+      "bytes": 76946,
+      "compressed_bytes": 76961,
+      "header_offset": 23046746818,
+      "crc32": "d0e35663",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "34eebb80b989925f3d8813d7a5556c415bfe02ab9a5ea3bbf6bc70fcbbcc06a9",
+      "saved_as": "cutout-14.png",
+      "received_bytes": 77101,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 23046746818-23046746847/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 23046746848-23046823917/40792004415",
+          "bytes": 77070
+        }
+      ]
+    },
+    {
+      "original_label_row": 27,
+      "filename": "astrodeep_jw01176-o221_t010_nircam_clear-3.554197--30.376287.png",
+      "ra_icrs_deg": 3.554197,
+      "dec_icrs_deg": -30.376287,
+      "grade_as_published": "Class A.",
+      "source_id": "ABELL2744_15500",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 471932.0,
+      "square_width_detection_pixels": 1356.540677524816,
+      "panel_idx": 15,
+      "member": "training_images/astrodeep_jw01176-o221_t010_nircam_clear-3.554197--30.376287.png",
+      "bytes": 65797,
+      "compressed_bytes": 65812,
+      "header_offset": 29137022,
+      "crc32": "fd39567f",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "802b6c3f42156dff43eb61f38147df78c731062508cfda580cd880f00575f741",
+      "saved_as": "cutout-15.png",
+      "received_bytes": 65951,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 29137022-29137051/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 29137052-29202971/40792004415",
+          "bytes": 65920
+        }
+      ]
+    },
+    {
+      "original_label_row": 38,
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+      "ra_icrs_deg": 150.100094,
+      "dec_icrs_deg": 2.297128,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-COSMOS_46427",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 12373.0,
+      "square_width_detection_pixels": 219.6497000145061,
+      "panel_idx": 16,
+      "member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+      "bytes": 80974,
+      "compressed_bytes": 80989,
+      "header_offset": 33321147134,
+      "crc32": "10e2f20f",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "3970a2204f5c376296b0d91f2959c59d72f376ea62fc849da1afdc6f429b78bf",
+      "saved_as": "cutout-16.png",
+      "received_bytes": 81128,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 33321147134-33321147163/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 33321147164-33321228260/40792004415",
+          "bytes": 81097
+        }
+      ]
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.090822-2.301673.png",
+      "ra_icrs_deg": 150.090822,
+      "dec_icrs_deg": 2.301673,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 38,
+      "target_seg_area_px": 12373.0,
+      "seg_area_px": 6973.0,
+      "square_width_detection_pixels": 164.89327380279877,
+      "observational_parent": "astrodeep_jw01837-o003_t003_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 17,
+      "member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.090822-2.301673.png",
+      "bytes": 92004,
+      "compressed_bytes": 92019,
+      "header_offset": 33325890539,
+      "crc32": "8d2276bb",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": 39,
+      "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.100356--27.870796.png",
+      "ra_icrs_deg": 53.100356,
+      "dec_icrs_deg": -27.870796,
+      "grade_as_published": "Class A.",
+      "source_id": "JADES-GS_14262",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 9089.0,
+      "square_width_detection_pixels": 188.25701130416047,
+      "panel_idx": 18,
+      "member": "training_images/astrodeep_jw01180-o028_t028_nircam_clear-53.100356--27.870796.png",
+      "bytes": 86390,
+      "compressed_bytes": 86405,
+      "header_offset": 2758688342,
+      "crc32": "cfabc0d7",
+      "status": "verified",
+      "source": "verified_prior_exact_archive_member",
+      "sha256": "d605dde1ff8ee19d27b0a24910957edf5a861667f80f596be44fe1eb443dcc97",
+      "saved_as": "cutout-18.png",
+      "received_bytes": 0,
+      "ranges": []
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.10315--27.855496.png",
+      "ra_icrs_deg": 53.10315,
+      "dec_icrs_deg": -27.855496,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 39,
+      "target_seg_area_px": 9089.0,
+      "seg_area_px": 5095.0,
+      "square_width_detection_pixels": 140.9500395842568,
+      "observational_parent": "astrodeep_jw01180-o028_t028_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only",
+      "panel_idx": 19,
+      "member": "training_images/astrodeep_jw01180-o028_t028_nircam_clear-53.10315--27.855496.png",
+      "bytes": 64561,
+      "compressed_bytes": 64498,
+      "header_offset": 2766119350,
+      "crc32": "eb61ba87",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": 42,
+      "filename": "astrodeep_jw02756-o003_t001_nircam_clear-3.609545--30.382099.png",
+      "ra_icrs_deg": 3.609545,
+      "dec_icrs_deg": -30.382099,
+      "grade_as_published": "Class A.",
+      "source_id": "ABELL2744_13454",
+      "role": "published_exposed_reproduction_only",
+      "seg_area_px": 106777.0,
+      "square_width_detection_pixels": 645.2558719483466,
+      "panel_idx": 20,
+      "member": "training_images/astrodeep_jw02756-o003_t001_nircam_clear-3.609545--30.382099.png",
+      "bytes": 69103,
+      "compressed_bytes": 68996,
+      "header_offset": 39933726965,
+      "crc32": "ecc74116",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": 45,
+      "filename": "cosmos_jw01727-o122_t032_nircam_clear-149.79403966411817-2.0082403709022287.png",
+      "ra_icrs_deg": 149.79404,
+      "dec_icrs_deg": 2.00824,
+      "grade_as_published": "Class A.",
+      "source_id": "",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 21,
+      "member": "training_images/cosmos_jw01727-o122_t032_nircam_clear-149.79403966411817-2.0082403709022287.png",
+      "bytes": 86417,
+      "compressed_bytes": 86432,
+      "header_offset": 22612092942,
+      "crc32": "fa1b0587",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": 53,
+      "filename": "cosmos_jw01727-o080_t014_nircam_clear-149.80160353560535-2.1308188136347024.png",
+      "ra_icrs_deg": 149.801604,
+      "dec_icrs_deg": 2.130819,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ095912+020750",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 22,
+      "member": "training_images/cosmos_jw01727-o080_t014_nircam_clear-149.80160353560535-2.1308188136347024.png",
+      "bytes": 76916,
+      "compressed_bytes": 76931,
+      "header_offset": 3725563302,
+      "crc32": "e72a113c",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": 54,
+      "filename": "cosmos_jw01727-o081_t021_nircam_clear-149.8747171774751-2.2311562994152285.png",
+      "ra_icrs_deg": 149.874717,
+      "dec_icrs_deg": 2.231156,
+      "grade_as_published": "Class A.",
+      "source_id": "",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 23,
+      "member": "training_images/cosmos_jw01727-o081_t021_nircam_clear-149.8747171774751-2.2311562994152285.png",
+      "bytes": 62231,
+      "compressed_bytes": 62152,
+      "header_offset": 4210439256,
+      "crc32": "69c84742",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "e1c9188df683d371f33981f6fda53eb85c8d637bcbe19249cc33797b5ee93a42",
+      "saved_as": "cutout-23.png",
+      "received_bytes": 62305,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 4210439256-4210439285/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 4210439286-4210501559/40792004415",
+          "bytes": 62274
+        }
+      ]
+    },
+    {
+      "original_label_row": 57,
+      "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.85113930341106-2.13545532073203.png",
+      "ra_icrs_deg": 149.851139,
+      "dec_icrs_deg": 2.135455,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ095924+020807",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 24,
+      "member": "training_images/cosmos_jw01727-o084_t030_nircam_clear-149.85113930341106-2.13545532073203.png",
+      "bytes": 80177,
+      "compressed_bytes": 80192,
+      "header_offset": 5009884381,
+      "crc32": "9195184e",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "6404e53f729a67c002aec2021f5d4803f143b7db0dc911891e0c55ea61e3c16b",
+      "saved_as": "cutout-24.png",
+      "received_bytes": 80344,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 5009884381-5009884410/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 5009884411-5009964723/40792004415",
+          "bytes": 80313
+        }
+      ]
+    },
+    {
+      "original_label_row": 59,
+      "filename": "COWLS-jwst-17-5.png",
+      "ra_icrs_deg": 149.96143,
+      "dec_icrs_deg": 2.349412,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ095950+022057",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 25,
+      "member": "training_images/COWLS-jwst-17-5.png",
+      "bytes": 86993,
+      "compressed_bytes": 87008,
+      "header_offset": 40558805349,
+      "crc32": "d715383c",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "4fe6c4c7700fb8785d462455b2c7625a64b9e16ddbd49d900824efc00525042f",
+      "saved_as": "cutout-25.png",
+      "received_bytes": 87102,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40558805349-40558805378/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40558805379-40558892449/40792004415",
+          "bytes": 87071
+        }
+      ]
+    },
+    {
+      "original_label_row": 60,
+      "filename": "COWLS-jwst-17-17.png",
+      "ra_icrs_deg": 150.106708,
+      "dec_icrs_deg": 1.879287,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100025+015245",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 26,
+      "member": "training_images/COWLS-jwst-17-17.png",
+      "bytes": 86925,
+      "compressed_bytes": 86940,
+      "header_offset": 40518507276,
+      "crc32": "5da8c4c5",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "0389cda1ac48dd7f933a5eb10b65f33aea7a619037ffb44e8d65962ce2275cfc",
+      "saved_as": "cutout-26.png",
+      "received_bytes": 87035,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40518507276-40518507305/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40518507306-40518594309/40792004415",
+          "bytes": 87004
+        }
+      ]
+    },
+    {
+      "original_label_row": 61,
+      "filename": "COWLS-jwst-17-9.png",
+      "ra_icrs_deg": 150.055775,
+      "dec_icrs_deg": 2.573347,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100013+023424",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 27,
+      "member": "training_images/COWLS-jwst-17-9.png",
+      "bytes": 85538,
+      "compressed_bytes": 85553,
+      "header_offset": 40587143924,
+      "crc32": "386fb740",
+      "status": "verified",
+      "source": "verified_prior_exact_archive_member",
+      "sha256": "79e81703608c2982458498cc534734c634ad01bfd8ef577fd5d8aaff6aa329d0",
+      "saved_as": "cutout-27.png",
+      "received_bytes": 0,
+      "ranges": []
+    },
+    {
+      "original_label_row": 62,
+      "filename": "COWLS-jwst-17-16.png",
+      "ra_icrs_deg": 150.100467,
+      "dec_icrs_deg": 1.893029,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100024+015334",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 28,
+      "member": "training_images/COWLS-jwst-17-16.png",
+      "bytes": 68628,
+      "compressed_bytes": 68643,
+      "header_offset": 40474292747,
+      "crc32": "b49feba3",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": 63,
+      "filename": "COWLS-jwst-17-4.png",
+      "ra_icrs_deg": 149.840689,
+      "dec_icrs_deg": 2.110653,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ095921+020638",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 29,
+      "member": "training_images/COWLS-jwst-17-4.png",
+      "bytes": 88110,
+      "compressed_bytes": 88125,
+      "header_offset": 40551740518,
+      "crc32": "2bf602ed",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "579a9212ab1861a1250ee48fe9e52b03b9d66eadfbdb6ada0ece720d1655891b",
+      "saved_as": "cutout-29.png",
+      "received_bytes": 88219,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40551740518-40551740547/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40551740548-40551828735/40792004415",
+          "bytes": 88188
+        }
+      ]
+    },
+    {
+      "original_label_row": 64,
+      "filename": "COWLS-jwst-17-11.png",
+      "ra_icrs_deg": 150.076935,
+      "dec_icrs_deg": 2.360757,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100018+022138",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 30,
+      "member": "training_images/COWLS-jwst-17-11.png",
+      "bytes": 78681,
+      "compressed_bytes": 78696,
+      "header_offset": 40472176181,
+      "crc32": "c2dc1386",
+      "status": "verified",
+      "source": "verified_prior_exact_archive_member",
+      "sha256": "9033533c8638de25eea47c44be10fb77126eca2751b63fc4f6a60232419777b3",
+      "saved_as": "cutout-30.png",
+      "received_bytes": 0,
+      "ranges": []
+    },
+    {
+      "original_label_row": 65,
+      "filename": "COWLS-jwst-17-23.png",
+      "ra_icrs_deg": 150.198584,
+      "dec_icrs_deg": 1.839785,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100047+015023",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 31,
+      "member": "training_images/COWLS-jwst-17-23.png",
+      "bytes": 84918,
+      "compressed_bytes": 84933,
+      "header_offset": 40570829311,
+      "crc32": "3808fa8a",
+      "status": "failed",
+      "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "original_label_row": 66,
+      "filename": "COWLS-jwst-17-6.png",
+      "ra_icrs_deg": 149.974678,
+      "dec_icrs_deg": 2.555446,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ095953+023319",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 32,
+      "member": "training_images/COWLS-jwst-17-6.png",
+      "bytes": 85625,
+      "compressed_bytes": 85640,
+      "header_offset": 40555352722,
+      "crc32": "805aa40b",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "c2d6d2aa41105073b0b4b17a8c87f915edb9ca482874b4fae88ecc982292953f",
+      "saved_as": "cutout-32.png",
+      "received_bytes": 85734,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40555352722-40555352751/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40555352752-40555438454/40792004415",
+          "bytes": 85703
+        }
+      ]
+    },
+    {
+      "original_label_row": 67,
+      "filename": "COWLS-jwst-17-2.png",
+      "ra_icrs_deg": 149.821462,
+      "dec_icrs_deg": 1.906873,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ095917+015424",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 33,
+      "member": "training_images/COWLS-jwst-17-2.png",
+      "bytes": 68939,
+      "compressed_bytes": 68954,
+      "header_offset": 40531654178,
+      "crc32": "8befffab",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "386fd5cc7893123e905b7330bcea5ef1af6b703f6db896dfe0b7f96e3ec6bb8e",
+      "saved_as": "cutout-33.png",
+      "received_bytes": 69048,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40531654178-40531654207/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40531654208-40531723224/40792004415",
+          "bytes": 69017
+        }
+      ]
+    },
+    {
+      "original_label_row": 68,
+      "filename": "COWLS-jwst-17-19.png",
+      "ra_icrs_deg": 150.119067,
+      "dec_icrs_deg": 2.324503,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100028+021928",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 34,
+      "member": "training_images/COWLS-jwst-17-19.png",
+      "bytes": 82972,
+      "compressed_bytes": 82987,
+      "header_offset": 40514540644,
+      "crc32": "de46100b",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "43dad8795cd951d64af735c983115886f6d6dd1ef0d9c9973e91f1ee0051ea78",
+      "saved_as": "cutout-34.png",
+      "received_bytes": 83082,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40514540644-40514540673/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40514540674-40514623724/40792004415",
+          "bytes": 83051
+        }
+      ]
+    },
+    {
+      "original_label_row": 69,
+      "filename": "COWLS-jwst-17-24.png",
+      "ra_icrs_deg": 150.330526,
+      "dec_icrs_deg": 1.813616,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100119+014849",
+      "role": "published_exposed_reproduction_only",
+      "panel_idx": 35,
+      "member": "training_images/COWLS-jwst-17-24.png",
+      "bytes": 88436,
+      "compressed_bytes": 88451,
+      "header_offset": 40562287837,
+      "crc32": "dd54f75e",
+      "status": "verified",
+      "source": "fresh_ranged_member",
+      "sha256": "18c7000ae543439e8d7180669a07c76b79d0d20bb887d968f55b6df2e4d8676e",
+      "saved_as": "cutout-35.png",
+      "received_bytes": 88546,
+      "ranges": [
+        {
+          "http": 206,
+          "content_range": "bytes 0-0/40792004415",
+          "bytes": 1
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40562287837-40562287866/40792004415",
+          "bytes": 30
+        },
+        {
+          "http": 206,
+          "content_range": "bytes 40562287867-40562376381/40792004415",
+          "bytes": 88515
+        }
+      ]
+    }
+  ]
+}

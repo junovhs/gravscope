@@ -1,0 +1,320 @@
+{
+  "prism_rows_all_fields": 1534,
+  "public_table_sha256": "8bbd83258b1bb1534a2d64ca8341538bdf4769189af6774d1d1195bc12833fde",
+  "ncf_prism_eligible": 42,
+  "ncf_prism_ids_with_matching_rows": 42,
+  "eligible_ncf_rows": {
+    "1200198": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200170.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200202": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200173.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200252": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200220.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200387": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200333.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200431": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200366.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200527": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200434.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200554": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200458.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200581": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200482.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200601": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200496.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200604": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200498.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200646": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200534.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200676": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200555.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1200999": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_200374.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1202418": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_201936.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1202547": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202026.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1202822": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202252.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1202834": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202264.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1202876": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202295.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1203221": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202544.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1203415": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202674.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1203466": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202698.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1203645": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202795.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1203855": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202914.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1203946": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202967.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1204201": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_203111.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1204275": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_203152.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1204372": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_203207.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1204730": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_203427.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1204741": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_203438.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1204916": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_203539.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1205071": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_203638.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1206035": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204042.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1206387": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204208.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1206554": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204294.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1206691": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204397.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1207145": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204708.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1207257": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204769.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1207412": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204872.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1207435": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204889.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1207557": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204983.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1210918": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_207580.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ],
+    "1211867": [
+      {
+        "fits_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_400023.spec.fits",
+        "root": "macs0417-v4",
+        "estimated_exposure_seconds": 2844.8
+      }
+    ]
+  },
+  "highest_z_verified_table_match": {
+    "source": "1202834",
+    "ra_icrs_deg": "64.36789810048546",
+    "dec_icrs_deg": "-11.839159483818067",
+    "z_spec": "7.889800071716309",
+    "redshift_reference": "SA25",
+    "z_q": "3",
+    "z_q_ref": "1",
+    "id_specz": "kg0_202264",
+    "secure_paper_rule": "True",
+    "not_catalog_excluded": "True",
+    "unflagged_0p3_arcsec_aperture_four_bands": "True",
+    "unflagged_3_arcsec_aperture_four_bands": "True",
+    "nearest_Dima_center_arcsec": "68499.850958"
+  },
+  "example_spectrum_bytes": 673920,
+  "example_spectrum_sha256": "cc93a11e21d44c5f888fd837c13fce163051aecfa126232ba51ce3da590b1ae0",
+  "example_spectrum_url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_202264.spec.fits"
+}

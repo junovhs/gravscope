@@ -1,0 +1,176 @@
+[
+  {
+    "filter": "f277w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f277w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "ae777538ef3274d88da988199c733b00a0e774fd8dac45e330ccd22b6e334757",
+    "parent_bytes_received": 37441601,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f277w.fits",
+        "sha256": "d0c868631848e62f74adcbfd47be6632bc1d30d1ee3e0c4e98c326fa97079e0c",
+        "published_detection_area_pixels": 36578.0,
+        "detection_scale_arcsec": 0.03,
+        "requested_width_arcsec": 11.32985470606567,
+        "retrieval_guard_arcsec_each_edge": 0.18,
+        "original_center_xy_native": [
+          7402.131387312337,
+          10605.211621431878
+        ],
+        "shape": [
+          188,
+          188
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290028601917516,
+          0.06290028601917516
+        ],
+        "valid_pixels": 35344,
+        "pixels": 35344,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            516636288,
+            525875359
+          ],
+          [
+            5332661568,
+            5341900639
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f277w.fits",
+        "sha256": "d802b0fd56ebe4f1718f18d3e01d30b6151614c9bbc14f680ae339184ecfaf86",
+        "published_detection_area_pixels": 38199.0,
+        "detection_scale_arcsec": 0.03,
+        "requested_width_arcsec": 11.578181668519422,
+        "retrieval_guard_arcsec_each_edge": 0.18,
+        "original_center_xy_native": [
+          6454.441165234425,
+          10345.792839147802
+        ],
+        "shape": [
+          192,
+          192
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290028601917516,
+          0.06290028601917516
+        ],
+        "valid_pixels": 36864,
+        "pixels": 36864,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            503760560,
+            513196207
+          ],
+          [
+            5319785840,
+            5329221487
+          ]
+        ]
+      }
+    ],
+    "science_role": "segmentation_scaled_native_coverage_input_candidate"
+  },
+  {
+    "filter": "f444w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f444w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "375ec5b3919818044d821af92440c35ac88f17403b67ca1ba64d36f5a88a707a",
+    "parent_bytes_received": 37441601,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f444w.fits",
+        "sha256": "2c7180773fdc4dfa83d15c584538674646b463d402c5a7d03286628a33bc7717",
+        "published_detection_area_pixels": 36578.0,
+        "detection_scale_arcsec": 0.03,
+        "requested_width_arcsec": 11.32985470606567,
+        "retrieval_guard_arcsec_each_edge": 0.18,
+        "original_center_xy_native": [
+          7402.244575800168,
+          10604.579983955357
+        ],
+        "shape": [
+          188,
+          188
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290471284773948,
+          0.06290471284773948
+        ],
+        "valid_pixels": 35344,
+        "pixels": 35344,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            516587144,
+            525826215
+          ],
+          [
+            5332024904,
+            5341263975
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f444w.fits",
+        "sha256": "6bef57ed35c533a408b9634e7f3cdcd7081a6b0f090a09abd0e1ae4eb1e80d1e",
+        "published_detection_area_pixels": 38199.0,
+        "detection_scale_arcsec": 0.03,
+        "requested_width_arcsec": 11.578181668519422,
+        "retrieval_guard_arcsec_each_edge": 0.18,
+        "original_center_xy_native": [
+          6454.621294630977,
+          10345.178549586566
+        ],
+        "shape": [
+          192,
+          192
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290471284773948,
+          0.06290471284773948
+        ],
+        "valid_pixels": 36864,
+        "pixels": 36864,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            503760560,
+            513196207
+          ],
+          [
+            5319198320,
+            5328633967
+          ]
+        ]
+      }
+    ],
+    "science_role": "segmentation_scaled_native_coverage_input_candidate"
+  }
+]

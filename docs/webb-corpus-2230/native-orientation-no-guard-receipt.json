@@ -1,0 +1,52 @@
+[
+  {
+    "target": "UDS49028",
+    "role": "reproduction_only",
+    "frames": [
+      {
+        "band": "f115w",
+        "native_sha256": "c89e2f71bd26dd582163ffe92dbf2d7b080fbfc7b07132c3a62f9e201f5eb319",
+        "native_shape": [
+          365,
+          365
+        ]
+      },
+      {
+        "band": "f150w",
+        "native_sha256": "1ae9c27cbfea894a2430fce932380dfdcc3a0ca6b0d8e5c5799b354594b1b061",
+        "native_shape": [
+          365,
+          365
+        ]
+      }
+    ],
+    "geometry_pass": false,
+    "reason": "WCS request beyond native stamp in UDS49028-f277w.fits: 72",
+    "author_reference_sha256": "60450b39b5497707c5628eeace3f51cdc4fad1933a0b5113fd9555c7ae3d771d"
+  },
+  {
+    "target": "UDS49028-comparator",
+    "role": "unlabeled_matched_comparison_only",
+    "frames": [
+      {
+        "band": "f115w",
+        "native_sha256": "248b9ea94867d063772a6f90a9e97e0c16e0e5a4c22a27484b981904ff589ec2",
+        "native_shape": [
+          373,
+          372
+        ]
+      },
+      {
+        "band": "f150w",
+        "native_sha256": "7d1fb8097c4cfdbdec770e8d2d304bb296935626d8f352076a00b167be23ae07",
+        "native_shape": [
+          373,
+          373
+        ]
+      }
+    ],
+    "geometry_pass": false,
+    "reason": "WCS request beyond native stamp in UDS49028-comparator-f277w.fits: 28",
+    "author_reference_sha256": "75056b8a031587de60276489271832220aa73b3242b028326c0de3c14f636405"
+  }
+]

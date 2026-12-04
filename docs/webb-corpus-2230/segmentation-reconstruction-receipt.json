@@ -1,0 +1,158 @@
+[
+  {
+    "target": "UDS49028",
+    "role": "reproduction_only",
+    "frames": [
+      {
+        "band": "f115w",
+        "native_sha256": "c89e2f71bd26dd582163ffe92dbf2d7b080fbfc7b07132c3a62f9e201f5eb319",
+        "native_shape": [
+          365,
+          365
+        ]
+      },
+      {
+        "band": "f150w",
+        "native_sha256": "1ae9c27cbfea894a2430fce932380dfdcc3a0ca6b0d8e5c5799b354594b1b061",
+        "native_shape": [
+          365,
+          365
+        ]
+      },
+      {
+        "band": "f277w",
+        "native_sha256": "d0c868631848e62f74adcbfd47be6632bc1d30d1ee3e0c4e98c326fa97079e0c",
+        "native_shape": [
+          188,
+          188
+        ]
+      },
+      {
+        "band": "f444w",
+        "native_sha256": "2c7180773fdc4dfa83d15c584538674646b463d402c5a7d03286628a33bc7717",
+        "native_shape": [
+          188,
+          188
+        ]
+      }
+    ],
+    "geometry_pass": true,
+    "width_arcsec": 11.32985470606567,
+    "crop_shape": [
+      224,
+      224
+    ],
+    "output_sha256": "8b836888ece7bb610c889e9af2f94f23e533666921ef63b58e44d8701c00892e",
+    "orientation": "original F115W pixel basis",
+    "normalization_stats": [
+      {
+        "band": "f115w",
+        "percentile_lo": 0.25838862359523773,
+        "percentile_hi": 2.1210096120834376,
+        "alpha": 0.27,
+        "mtf_m": 0.07928672102766142
+      },
+      {
+        "band": "f150w",
+        "percentile_lo": 0.2875201404094696,
+        "percentile_hi": 2.974474537372613,
+        "alpha": 0.25,
+        "mtf_m": 0.07287626982876488
+      },
+      {
+        "band": "f277w",
+        "percentile_lo": 0.13732299208641052,
+        "percentile_hi": 4.272582030296366,
+        "alpha": 0.23,
+        "mtf_m": 0.06093306932309842
+      },
+      {
+        "band": "f444w",
+        "percentile_lo": 0.34139128029346466,
+        "percentile_hi": 2.6697768211365043,
+        "alpha": 0.25,
+        "mtf_m": 0.060368222272869566
+      }
+    ],
+    "sky_wcs": "WCSAXES =                    2 / Number of coordinate axes                      \nCRPIX1  =                112.5 / Pixel coordinate of reference point            \nCRPIX2  =                112.5 / Pixel coordinate of reference point            \nPC1_1   = -4.9353990966235E-06 / Coordinate transformation matrix element       \nPC1_2   =  1.3154545241708E-05 / Coordinate transformation matrix element       \nPC2_1   =  1.3154545241708E-05 / Coordinate transformation matrix element       \nPC2_2   =  4.9353990966235E-06 / Coordinate transformation matrix element       \nCDELT1  =                  1.0 / [deg] Coordinate increment at reference point  \nCDELT2  =                  1.0 / [deg] Coordinate increment at reference point  \nCUNIT1  = 'deg'                / Units of coordinate increment and value        \nCUNIT2  = 'deg'                / Units of coordinate increment and value        \nCTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           \nCTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               \nCRVAL1  =            34.404784 / [deg] Coordinate value at reference point      \nCRVAL2  =            -5.224862 / [deg] Coordinate value at reference point      \nLONPOLE =                180.0 / [deg] Native longitude of celestial pole       \nLATPOLE =            -5.224862 / [deg] Native latitude of celestial pole        \nMJDREF  =                  0.0 / [d] MJD of fiducial time                       \nRADESYS = 'ICRS'               / Equatorial coordinate system                   ",
+    "author_reference_sha256": "60450b39b5497707c5628eeace3f51cdc4fad1933a0b5113fd9555c7ae3d771d"
+  },
+  {
+    "target": "UDS49028-comparator",
+    "role": "unlabeled_matched_comparison_only",
+    "frames": [
+      {
+        "band": "f115w",
+        "native_sha256": "248b9ea94867d063772a6f90a9e97e0c16e0e5a4c22a27484b981904ff589ec2",
+        "native_shape": [
+          373,
+          372
+        ]
+      },
+      {
+        "band": "f150w",
+        "native_sha256": "7d1fb8097c4cfdbdec770e8d2d304bb296935626d8f352076a00b167be23ae07",
+        "native_shape": [
+          373,
+          373
+        ]
+      },
+      {
+        "band": "f277w",
+        "native_sha256": "d802b0fd56ebe4f1718f18d3e01d30b6151614c9bbc14f680ae339184ecfaf86",
+        "native_shape": [
+          192,
+          192
+        ]
+      },
+      {
+        "band": "f444w",
+        "native_sha256": "6bef57ed35c533a408b9634e7f3cdcd7081a6b0f090a09abd0e1ae4eb1e80d1e",
+        "native_shape": [
+          192,
+          192
+        ]
+      }
+    ],
+    "geometry_pass": true,
+    "width_arcsec": 11.578181668519422,
+    "crop_shape": [
+      224,
+      224
+    ],
+    "output_sha256": "cb4437530227154266c4718928505ed9261096abab3c79c0835bb002403ebc85",
+    "orientation": "original F115W pixel basis",
+    "normalization_stats": [
+      {
+        "band": "f115w",
+        "percentile_lo": 0.24607642740011215,
+        "percentile_hi": 1.4077874004841322,
+        "alpha": 0.27,
+        "mtf_m": 0.088783742239967
+      },
+      {
+        "band": "f150w",
+        "percentile_lo": 0.28156641125679016,
+        "percentile_hi": 1.9889696121215883,
+        "alpha": 0.25,
+        "mtf_m": 0.07213270207527808
+      },
+      {
+        "band": "f277w",
+        "percentile_lo": 0.13256994634866714,
+        "percentile_hi": 3.0572276592255188,
+        "alpha": 0.23,
+        "mtf_m": 0.047757125452365774
+      },
+      {
+        "band": "f444w",
+        "percentile_lo": 0.3408154845237732,
+        "percentile_hi": 1.949329870939262,
+        "alpha": 0.25,
+        "mtf_m": 0.05045358311196086
+      }
+    ],
+    "sky_wcs": "WCSAXES =                    2 / Number of coordinate axes                      \nCRPIX1  =                112.5 / Pixel coordinate of reference point            \nCRPIX2  =                112.5 / Pixel coordinate of reference point            \nPC1_1   = -5.0435728285872E-06 / Coordinate transformation matrix element       \nPC1_2   =  1.3442865643609E-05 / Coordinate transformation matrix element       \nPC2_1   =  1.3442865643609E-05 / Coordinate transformation matrix element       \nPC2_2   =  5.0435728285872E-06 / Coordinate transformation matrix element       \nCDELT1  =                  1.0 / [deg] Coordinate increment at reference point  \nCDELT2  =                  1.0 / [deg] Coordinate increment at reference point  \nCUNIT1  = 'deg'                / Units of coordinate increment and value        \nCUNIT2  = 'deg'                / Units of coordinate increment and value        \nCTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           \nCTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               \nCRVAL1  =            34.406218 / [deg] Coordinate value at reference point      \nCRVAL2  =             -5.24197 / [deg] Coordinate value at reference point      \nLONPOLE =                180.0 / [deg] Native longitude of celestial pole       \nLATPOLE =             -5.24197 / [deg] Native latitude of celestial pole        \nMJDREF  =                  0.0 / [d] MJD of fiducial time                       \nRADESYS = 'ICRS'               / Equatorial coordinate system                   ",
+    "author_reference_sha256": "75056b8a031587de60276489271832220aa73b3242b028326c0de3c14f636405"
+  }
+]

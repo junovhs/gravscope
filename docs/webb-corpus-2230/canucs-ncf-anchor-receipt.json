@@ -1,0 +1,22 @@
+{
+  "cat_url": "https://www.canfar.net/storage/vault/file/canucs/CANUCS_DR1/catalogs/hlsp_canucs_jwst-hst_multi_macs0417-ncf_multi_v1_photometry-cat.fits",
+  "cat_bytes": 33480000,
+  "cat_sha256": "20a6879945539096d7e0069311970065f5d0c5ae7b534cf6314ed82736e9cb3a",
+  "rows": 11027,
+  "positive_zspec": 88,
+  "secure": 83,
+  "secure_own_prism": 56,
+  "secure_ancillary": 27,
+  "redshift_refs": {
+    "Viz25": 27,
+    "SA25": 61
+  },
+  "secure_mask_and_0p3_arcsec_aperture_four_bands": 73,
+  "secure_mask_and_3_arcsec_aperture_four_bands": 65,
+  "secure_mask_and_3_arcsec_aperture_own_prism": 42,
+  "secure_mask_and_3_arcsec_aperture_ancillary": 23,
+  "nearest_Dima_center_arcsec": 68439.87864058648,
+  "Dima_centers_checked": 614015,
+  "tested_aperture_flags_not_independent_native_pixel_coverage": true,
+  "lens_models_or_detections_run": false
+}

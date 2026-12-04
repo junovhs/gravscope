@@ -1,0 +1,114 @@
+[
+  {
+    "target": "UDS49028",
+    "displayed_original_orientation": {
+      "flip_left_right_before_rotation": false,
+      "rotate_counterclockwise": 0,
+      "grayscale_spearman": 0.6600092655038609
+    },
+    "all_fixed_orientations": [
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 0,
+        "grayscale_spearman": 0.6600092655038609
+      },
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 90,
+        "grayscale_spearman": 0.5835215508255707
+      },
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 180,
+        "grayscale_spearman": 0.5961318396400831
+      },
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 270,
+        "grayscale_spearman": 0.5830908070984888
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 0,
+        "grayscale_spearman": 0.6232915240906016
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 90,
+        "grayscale_spearman": 0.5341823675734654
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 180,
+        "grayscale_spearman": 0.6498108652606507
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 270,
+        "grayscale_spearman": 0.5742780399570905
+      }
+    ],
+    "max_spearman_orientation": {
+      "flip_left_right_before_rotation": false,
+      "rotate_counterclockwise": 0,
+      "grayscale_spearman": 0.6600092655038609
+    },
+    "not_a_proof_of_normalization_or_astrometric_identity": true
+  },
+  {
+    "target": "UDS49028-comparator",
+    "displayed_original_orientation": {
+      "flip_left_right_before_rotation": false,
+      "rotate_counterclockwise": 0,
+      "grayscale_spearman": 0.3192641994276099
+    },
+    "all_fixed_orientations": [
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 0,
+        "grayscale_spearman": 0.3192641994276099
+      },
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 90,
+        "grayscale_spearman": 0.3683967831190888
+      },
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 180,
+        "grayscale_spearman": 0.3976544227657813
+      },
+      {
+        "flip_left_right_before_rotation": false,
+        "rotate_counterclockwise": 270,
+        "grayscale_spearman": 0.40771244808526425
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 0,
+        "grayscale_spearman": 0.3659849750045872
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 90,
+        "grayscale_spearman": 0.34028496850843454
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 180,
+        "grayscale_spearman": 0.4091248646335697
+      },
+      {
+        "flip_left_right_before_rotation": true,
+        "rotate_counterclockwise": 270,
+        "grayscale_spearman": 0.32771488608676963
+      }
+    ],
+    "max_spearman_orientation": {
+      "flip_left_right_before_rotation": true,
+      "rotate_counterclockwise": 180,
+      "grayscale_spearman": 0.4091248646335697
+    },
+    "not_a_proof_of_normalization_or_astrometric_identity": true
+  }
+]
