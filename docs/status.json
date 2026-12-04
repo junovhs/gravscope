@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T17:35:36.002Z",
+  "observed_at": "2026-12-04T17:37:36.521Z",
   "valid_until": "2026-12-04T18:19:18.621Z",
   "state": "working",
   "active_agents": 1,
@@ -18,17 +18,17 @@
     {
       "title": "Build the matched Webb corpus",
       "state": "working",
-      "detail": "Retry missing A7 science and weight cutouts, then bring in model-backed B7/B4 examples on the same representation."
+      "detail": "32 matched science and weight pairs verified in A7, B7 and B4. Seven of eight targets have full four-band coverage."
     },
     {
       "title": "Review comparison galaxies",
-      "state": "queued",
-      "detail": "108 images reviewed across two draws; 48 provisional examples need evidence before binary use."
+      "state": "working",
+      "detail": "Comparing real-image brightness across same-tile positives and ordinary galaxies to catch training shortcuts."
     },
     {
       "title": "Evaluate independently",
-      "state": "queued",
-      "detail": "SGAS1723 is frozen as an extended stress test. A compact test set and final fit gate are still needed."
+      "state": "working",
+      "detail": "Checking public Webb archive access for two published, compact lenses as independent controls."
     }
   ],
   "results": [
@@ -499,8 +499,8 @@
   "next_checkpoint_at": "2026-12-04T18:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Validating same-survey Webb science cutouts and trying matching weight maps.",
-    "changed_at": "2026-12-04T17:34:18.621Z",
+    "assignment": "Packing 32 verified Webb science and weight pairs; checking selection bias before any training.",
+    "changed_at": "2026-12-04T17:37:36.521Z",
     "valid_until": "2026-12-04T18:19:18.621Z"
   }
 }
