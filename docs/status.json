@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T17:37:36.521Z",
+  "observed_at": "2026-12-04T17:39:05.886Z",
   "valid_until": "2026-12-04T18:19:18.621Z",
   "state": "working",
   "active_agents": 1,
@@ -499,8 +499,8 @@
   "next_checkpoint_at": "2026-12-04T18:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Packing 32 verified Webb science and weight pairs; checking selection bias before any training.",
-    "changed_at": "2026-12-04T17:37:36.521Z",
+    "assignment": "Publishing the native corpus evidence; waiting on the blind compact control's gap audit.",
+    "changed_at": "2026-12-04T17:39:05.886Z",
     "valid_until": "2026-12-04T18:19:18.621Z"
   }
 }

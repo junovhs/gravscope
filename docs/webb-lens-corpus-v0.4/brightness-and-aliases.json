@@ -1,0 +1,277 @@
+[
+  {
+    "key": "red",
+    "id": "COSJ095920+015851",
+    "tile": "A7",
+    "cowls_model_row": {
+      "score": "M25",
+      "ra": "149.8338874862676",
+      "dec": "1.9809270072173888",
+      "einstein_radius": "0.4478749697748627",
+      "lens_spec_z": "0.973900020122528",
+      "F115W_source_magnitude_ab": "23.739639518575014"
+    },
+    "nearest_prior_staged_positive_id": "positive:63",
+    "nearest_prior_staged_positive_arcsec": 467.65420135546134,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 0.45894008445146195,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.019099036915385476,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 0.7108462304183503,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.017679154822771558,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 1.4666575930839894,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.021404978270957723,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 1.3489564819972963,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.018838382443948667,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "seam",
+    "id": "COSJ095917+015424",
+    "tile": "A7",
+    "cowls_model_row": {
+      "score": "M25",
+      "ra": "149.82146219474356",
+      "dec": "1.90687303333816",
+      "einstein_radius": "0.5780012978894679",
+      "lens_spec_z": "-99.0",
+      "F115W_source_magnitude_ab": "24.009553561374425"
+    },
+    "nearest_prior_staged_positive_id": "positive:63",
+    "nearest_prior_staged_positive_arcsec": 736.8619649850581,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 0.2076725572103475,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.03421130774287501,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 0.31974387695599543,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.02708153074021978,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 0.6961005311906256,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.010200243613150773,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 0.9185184255120685,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.010937132812659513,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "ordinary",
+    "id": "comparison-32",
+    "tile": "A7",
+    "cowls_model_row": null,
+    "nearest_prior_staged_positive_id": "positive:63",
+    "nearest_prior_staged_positive_arcsec": 711.3943972187195,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 0.11467099183364197,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.01742520947144392,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 0.1396874209727606,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.014021590599458556,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 0.19933637671651153,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.004270767389251262,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 0.2206059537367134,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.004885624223612193,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "id": "COSJ100012+022015",
+    "tile": "B7",
+    "cowls_model_row": {
+      "score": "M25",
+      "ra": "150.05258822687836",
+      "dec": "2.3377064685593014",
+      "einstein_radius": "0.7477080114393634",
+      "lens_spec_z": "0.3771160542964935",
+      "F115W_source_magnitude_ab": "23.051392212030144"
+    },
+    "nearest_prior_staged_positive_id": "positive:64",
+    "nearest_prior_staged_positive_arcsec": 120.64546736640663,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 5.593588949261792,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.029863804222663642,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 7.960413505253976,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.03231372106465543,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 9.085921447851511,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.029079154228363283,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 4.593541781507227,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.016109087191837825,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "extended",
+    "id": "COSJ095955+021900",
+    "tile": "B7",
+    "cowls_model_row": {
+      "score": "M25",
+      "ra": "149.98316205400624",
+      "dec": "2.316880569919107",
+      "einstein_radius": "2.1115221193796043",
+      "lens_spec_z": "",
+      "F115W_source_magnitude_ab": ""
+    },
+    "nearest_prior_staged_positive_id": "positive:59",
+    "nearest_prior_staged_positive_arcsec": 140.80526375645584,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 0.15236482276124585,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.0437651033894143,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 0.24899843364858207,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.05006091776367585,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 0.5275229288367211,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.06937713372570424,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 0.41688389341869836,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.05611285383004998,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "b4",
+    "id": "COSJ100121+022740",
+    "tile": "B4",
+    "cowls_model_row": {
+      "score": "M25",
+      "ra": "150.3413630196744",
+      "dec": "2.46129705298787",
+      "einstein_radius": "0.8601918500982466",
+      "lens_spec_z": "0.3714999854564667",
+      "F115W_source_magnitude_ab": "25.321823278297437"
+    },
+    "nearest_prior_staged_positive_id": "positive:68",
+    "nearest_prior_staged_positive_arcsec": 939.0547923772752,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 5.10873160735229,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.02284580236944805,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 7.180396614737311,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.022258070322918884,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 8.219369644578752,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.017129526178902857,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 4.070151765223006,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.010848098383823968,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "ordinary37",
+    "id": "comparison-37",
+    "tile": "A7",
+    "cowls_model_row": null,
+    "nearest_prior_staged_positive_id": "positive:63",
+    "nearest_prior_staged_positive_arcsec": 633.5565950262906,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 0.3257751939033342,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.018523651518623167,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 0.3974492314670056,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.01450692762113859,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 0.21508778404149942,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.005662655375720853,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 0.13733627647507088,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.006184342129446924,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "ordinary25",
+    "id": "v0.3 comparison-25",
+    "tile": "A7",
+    "cowls_model_row": null,
+    "nearest_prior_staged_positive_id": "positive:62",
+    "nearest_prior_staged_positive_arcsec": 521.0751072934165,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 0.01180627158358028,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.022796977963444157,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 0.02632774394250677,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.01812947682022674,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 0.03078576320986698,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.005602504899281294,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 0.03166719691478526,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.0062792698909261875,
+        "annulus_valid_n": 1972
+      }
+    }
+  }
+]

@@ -1,0 +1,930 @@
+[
+  {
+    "key": "b4",
+    "id": "COSJ100121+022740",
+    "band": "f115w",
+    "tile": "B4",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f115w_COSMOS-Web_30mas_B4_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_0dm7ky_3866087/Cutouts/150.34136302000_+2.46129705300_eq.v0001/results/cosmosweb/0001_150.34136000_2.46130000_mosaic_nircam_f115w_COSMOS-Web_30mas_B4_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "093518f5f94ed17433a38b49b284ea0a307e9922c30fbc53ff65e3ff5f68aba8",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.2741809263825417e-09,
+    "parent_offset_xy": [
+      14109,
+      15380
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 1191540276-1191541347/1913097600",
+      "sha256": "9952a237af6d015600d30c1514259f1ff273e00cba387c7596e88188c3130cff",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "f84335cf2625f944f4fc92ec4acd40db613acaad85156ee56782c492ca365528",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c750980be9\"",
+      "Wed, 04 Jun 2025 23:25:38 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 1182088160-1200828339/1913091840",
+      "sha256": "15c7ed564f4d9e9be2422602042be4338c172a6c733f21f7e1aa79484600b93d",
+      "bytes": 18740180
+    },
+    "wht_sha256": "fb3a893edef190c767377726e3515c6d932ced3f05f37883cb0dbd83a4a6fdfe",
+    "wht_starts_xy_in_service_sci": [
+      11,
+      11
+    ],
+    "wht_shape_yx": [
+      245,
+      245
+    ],
+    "wht_positive_native": 60025,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "b4",
+    "id": "COSJ100121+022740",
+    "band": "f150w",
+    "tile": "B4",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f150w_COSMOS-Web_30mas_B4_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_0dm7ky_3866087/Cutouts/150.34136302000_+2.46129705300_eq.v0001/results/cosmosweb/0001_150.34136000_2.46130000_mosaic_nircam_f150w_COSMOS-Web_30mas_B4_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "65cddd8f27b22137338f9de6bfc9acc66026d437107b749fd9f5ea537b043934",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.2741809263825417e-09,
+    "parent_offset_xy": [
+      14109,
+      15380
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 1191540276-1191541347/1913097600",
+      "sha256": "3a4ee593d0d04060be6062b19083a84e3ee55a6a888f64928c5a8ccd2691b44f",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "893651bdfc9f2bc5c17090f43f2933818091226a1541daa6bee1fa2570ddeea2",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c73f081393\"",
+      "Wed, 04 Jun 2025 23:20:44 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 1182088160-1200828339/1913091840",
+      "sha256": "30b276411521a5cfd0f9d5a0aad573f7c6826771a9b6822006ed3e943d858421",
+      "bytes": 18740180
+    },
+    "wht_sha256": "c2ef54f540fcfe2fdd5d97712806b5bf74146e3b6563d6e2015420a266776b19",
+    "wht_starts_xy_in_service_sci": [
+      11,
+      11
+    ],
+    "wht_shape_yx": [
+      245,
+      245
+    ],
+    "wht_positive_native": 60025,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "b4",
+    "id": "COSJ100121+022740",
+    "band": "f277w",
+    "tile": "B4",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f277w_COSMOS-Web_60mas_B4_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_0dm7ky_3866087/Cutouts/150.34136302000_+2.46129705300_eq.v0001/results/cosmosweb/0001_150.34136000_2.46130000_mosaic_nircam_f277w_COSMOS-Web_60mas_B4_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "d8643c1bfe9a4093a30ded483ae8738afabecc946626dcbe145fa14c3adb1580",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.622538547962904e-09,
+    "parent_offset_xy": [
+      7054,
+      7690
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 297905656-297906195/478281600",
+      "sha256": "652338b85b600be494be2c9827ba78a69ae2a431d1fc1070b939aa57c45868d6",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "4fd8d6cdf3e49428e09625eb4e7f7e510b6d4d3b6c9dae2fcb8174cb0f919c4e",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c79234ba85\"",
+      "Wed, 04 Jun 2025 23:43:59 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 295519120-300242811/478275840",
+      "sha256": "69ddd32b52c9c8118ec70a10b8626413ba89e10a87eb7d83a609f353b04b0d99",
+      "bytes": 4723692
+    },
+    "wht_sha256": "d8e2c8f76a18d4b6bcf2cb649f48ba74dc1d3e49fdfce09d05d4a8d9c14cb8a4",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      5
+    ],
+    "wht_shape_yx": [
+      124,
+      123
+    ],
+    "wht_positive_native": 15252,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "b4",
+    "id": "COSJ100121+022740",
+    "band": "f444w",
+    "tile": "B4",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f444w_COSMOS-Web_60mas_B4_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_0dm7ky_3866087/Cutouts/150.34136302000_+2.46129705300_eq.v0001/results/cosmosweb/0001_150.34136000_2.46130000_mosaic_nircam_f444w_COSMOS-Web_60mas_B4_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "db9cc3510c967986d7023d4ca6535bd293fc4a31d39403d2f5b06cefdd332780",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.622538547962904e-09,
+    "parent_offset_xy": [
+      7054,
+      7690
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 297905656-297906195/478281600",
+      "sha256": "c3ee05ba782e6d2f5b04edf951944556330a7ac031ccbe68673e103e55da6919",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "97321df577560e4534b4cff34541cf5113c6fd47e20f2535bfefdc900cb2f1b3",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c7981e3cbe\"",
+      "Wed, 04 Jun 2025 23:45:38 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 295519120-300242811/478275840",
+      "sha256": "eaea5fd2cb587abaca248f1f8a6e70a74b61d2beb1ef9b58366989e552d8972e",
+      "bytes": 4723692
+    },
+    "wht_sha256": "3809082f44b3752b17c162d150fc9d0490a560fd85c7427bdfef3769926e0c34",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      5
+    ],
+    "wht_shape_yx": [
+      124,
+      123
+    ],
+    "wht_positive_native": 15252,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "extended",
+    "id": "COSJ095955+021900",
+    "band": "f115w",
+    "tile": "B7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f115w_COSMOS-Web_30mas_B7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_Rp6vtc_3866095/Cutouts/149.98316205400_+2.31688057000_eq.v0001/results/cosmosweb/0001_149.98316000_2.31688000_mosaic_nircam_f115w_COSMOS-Web_30mas_B7_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "1a1cc0232e5db1133ee76e9a9835feba38064ebd19ec914ab1ac82fe3cff28eb",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.979948814958334e-09,
+    "parent_offset_xy": [
+      13937,
+      7485
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 585203588-585204659/1913097600",
+      "sha256": "13327eadb9395c3358bb40772183dd1829fc5f7437aeccb0148baf46dcfc1455",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "d24ca0c61fc61db637ab2f320de7d872b6137cb94ad1d510a98ab65c60a913e0",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c7a40a62ce\"",
+      "Wed, 04 Jun 2025 23:48:58 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 575828272-594568455/1913091840",
+      "sha256": "e80e623139f869f53510a0a380b9bb2f40034f93bdb8cd6f2eeef109717d4881",
+      "bytes": 18740184
+    },
+    "wht_sha256": "01c0fc413a81d2c2ff458cd4b3bfd87b643c346645564fcb7ca982c20ab992f6",
+    "wht_starts_xy_in_service_sci": [
+      11,
+      12
+    ],
+    "wht_shape_yx": [
+      245,
+      246
+    ],
+    "wht_positive_native": 60270,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "extended",
+    "id": "COSJ095955+021900",
+    "band": "f150w",
+    "tile": "B7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f150w_COSMOS-Web_30mas_B7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_Rp6vtc_3866095/Cutouts/149.98316205400_+2.31688057000_eq.v0001/results/cosmosweb/0001_149.98316000_2.31688000_mosaic_nircam_f150w_COSMOS-Web_30mas_B7_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "e859f3795a631a0255447086d1ffaf2126569cf43fd09d7a245132a99f2c17dc",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.979948814958334e-09,
+    "parent_offset_xy": [
+      13937,
+      7485
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 585203588-585204659/1913097600",
+      "sha256": "ff769b5876bd13d35a29c19a145718680681ddfdf49328b13aa9611e078ef24f",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "44633077bd3d8a9e4a16bd6c888eeb09b3a9f3de434223e95d5e81ebca4ff0bd",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c78d06fada\"",
+      "Wed, 04 Jun 2025 23:42:32 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 575828272-594568455/1913091840",
+      "sha256": "83752b8051569cb9daf24ba5e78fba8dd794eafd959a44472aa4775e39590cc8",
+      "bytes": 18740184
+    },
+    "wht_sha256": "11196a1d4f8200eccffb8e7c9d8ddac19943bd8e2aa157f116012da9fc4fc664",
+    "wht_starts_xy_in_service_sci": [
+      11,
+      12
+    ],
+    "wht_shape_yx": [
+      245,
+      246
+    ],
+    "wht_positive_native": 60270,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "extended",
+    "id": "COSJ095955+021900",
+    "band": "f277w",
+    "tile": "B7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f277w_COSMOS-Web_60mas_B7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_Rp6vtc_3866095/Cutouts/149.98316205400_+2.31688057000_eq.v0001/results/cosmosweb/0001_149.98316000_2.31688000_mosaic_nircam_f277w_COSMOS-Web_60mas_B7_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "1e23492ffc3dacb0c7e735be06f0e7adea0069029f63e98f8efda69deb88d8ae",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.977241481654346e-09,
+    "parent_offset_xy": [
+      6968,
+      3742
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 146302112-146302651/478281600",
+      "sha256": "27bd50f7a69b6d337750df839a878892e5d43d74d613440c4476301d32595240",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "1732b50a75b9349d84e46f23a7eeef55ece1e60011b02a1410bc7bf672df5aae",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c76fea88b3\"",
+      "Wed, 04 Jun 2025 23:34:24 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 143953976-148677671/478275840",
+      "sha256": "236f56b822209b0db0ae14bd1f4363c761eba1c7a0b50a4910248141e1402fa4",
+      "bytes": 4723696
+    },
+    "wht_sha256": "fab6aee2a6d90f68b05ef2dad1d84edda52242f2597636d108eb1e4d28c63359",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      6
+    ],
+    "wht_shape_yx": [
+      124,
+      124
+    ],
+    "wht_positive_native": 15376,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "extended",
+    "id": "COSJ095955+021900",
+    "band": "f444w",
+    "tile": "B7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f444w_COSMOS-Web_60mas_B7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_Rp6vtc_3866095/Cutouts/149.98316205400_+2.31688057000_eq.v0001/results/cosmosweb/0001_149.98316000_2.31688000_mosaic_nircam_f444w_COSMOS-Web_60mas_B7_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "214ce3551ff3758d82a93ee32241f3b3f9bfd4c47c248be842279a4d1d67f7a3",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.977241481654346e-09,
+    "parent_offset_xy": [
+      6968,
+      3742
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 146302112-146302651/478281600",
+      "sha256": "916beb4504752d5e59152faa9179d3d78ec1b87d100efa2791ac39a57a82810f",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "425e01dbdba32968a41e24952a4ce607fa6bd35ade5e98a6b11281462e3bc271",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c77644ab07\"",
+      "Wed, 04 Jun 2025 23:36:10 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 143953976-148677671/478275840",
+      "sha256": "1f02782b1306998bd50ad0aefb2f7c98884cdef180946aed8c0b5a98d9b821a3",
+      "bytes": 4723696
+    },
+    "wht_sha256": "72fc093f1a4f9c572014e6e1fb54dbd8d1d5859bdd66f60cf60082a1abeed011",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      6
+    ],
+    "wht_shape_yx": [
+      124,
+      124
+    ],
+    "wht_positive_native": 15376,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary25",
+    "id": "v0.3 comparison-25",
+    "band": "f115w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f115w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_kOpR3f_3866096/Cutouts/149.95604925823_+1.90384407346_eq.v0001/results/cosmosweb/0001_149.95605000_1.90384000_mosaic_nircam_f115w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "5fa545152d73c2478b0b85f55d7035d55223f4e6dbd50a86d177f72b0c467011",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.5797711461782455e-09,
+    "parent_offset_xy": [
+      44,
+      5958
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 467874416-467875487/1913097600",
+      "sha256": "64edcfcb06d9201b8ca39582310b23727f1f0fd9cbc2bb5768b9d353a50be9cb",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "62e770d5ad2407b65e79d19b225cd7b39d21a58df257378457df1213923abea5",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c766ba3390\"",
+      "Wed, 04 Jun 2025 23:31:50 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 458499104-477239287/1913091840",
+      "sha256": "a9d5796d3228544641cc3bdd8039965e30198560270356f2737da1a75f9e528d",
+      "bytes": 18740184
+    },
+    "wht_sha256": "79773a1b7b543838a429007f7e4224b35ab9733a6e3cc0f4c1c63d0441e24a8b",
+    "wht_starts_xy_in_service_sci": [
+      12,
+      12
+    ],
+    "wht_shape_yx": [
+      245,
+      246
+    ],
+    "wht_positive_native": 60270,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary25",
+    "id": "v0.3 comparison-25",
+    "band": "f150w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f150w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_kOpR3f_3866096/Cutouts/149.95604925823_+1.90384407346_eq.v0001/results/cosmosweb/0001_149.95605000_1.90384000_mosaic_nircam_f150w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "d388fe0d0e7dc3dd30945538957d10e61291c7682b2961839e23dd6939dfe43c",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.5797711461782455e-09,
+    "parent_offset_xy": [
+      44,
+      5958
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 467874416-467875487/1913097600",
+      "sha256": "7902174bd59b8edc574a6937126799d5967fc65970e6985f11bc6d8c1e645597",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "62e770d5ad2407b65e79d19b225cd7b39d21a58df257378457df1213923abea5",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c72c90eb79\"",
+      "Wed, 04 Jun 2025 23:15:34 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 458499104-477239287/1913091840",
+      "sha256": "7602206ac707729c292257b3b3ccb6239314a838f50c1f605ca983e15d43c05e",
+      "bytes": 18740184
+    },
+    "wht_sha256": "ad62aa6ca0208705c2dc11e2fd3ebd4bacf6c24a522814982b368183f64651bc",
+    "wht_starts_xy_in_service_sci": [
+      12,
+      12
+    ],
+    "wht_shape_yx": [
+      245,
+      246
+    ],
+    "wht_positive_native": 60270,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary25",
+    "id": "v0.3 comparison-25",
+    "band": "f277w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f277w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_kOpR3f_3866096/Cutouts/149.95604925823_+1.90384407346_eq.v0001/results/cosmosweb/0001_149.95605000_1.90384000_mosaic_nircam_f277w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "ded52066dd2baf3203ce0ab61308f77a50bb517698ec914474b843aac2c6e90d",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.786247594282031e-09,
+    "parent_offset_xy": [
+      22,
+      2979
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 116975128-116975667/478281600",
+      "sha256": "aa0ed62bb35418bbce7814115fa90efa10bd3e79045f481f16b23bdd7a9ca356",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "b99cfd487dbf9e2b981c04cc74d76921d452aae82a8b8f658376e1d06c5d4578",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c75c366000\"",
+      "Wed, 04 Jun 2025 23:28:53 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 114626992-119312287/478275840",
+      "sha256": "e29a1243a6a0f257fde8e69f20d13e71413373e522025a45a8e65a691ba6ea4e",
+      "bytes": 4685296
+    },
+    "wht_sha256": "996a985ddc9b7f370f3162f3b32ef182059ac7428f99c5dfd2cf7e0a71f8282f",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      6
+    ],
+    "wht_shape_yx": [
+      123,
+      124
+    ],
+    "wht_positive_native": 15252,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary25",
+    "id": "v0.3 comparison-25",
+    "band": "f444w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f444w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_kOpR3f_3866096/Cutouts/149.95604925823_+1.90384407346_eq.v0001/results/cosmosweb/0001_149.95605000_1.90384000_mosaic_nircam_f444w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "281bcc672a8010e87098a85e6a58701e0b51d8725fe116a2d5e8109225420cd6",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.786247594282031e-09,
+    "parent_offset_xy": [
+      22,
+      2979
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 116975128-116975667/478281600",
+      "sha256": "8e46b084eeddc95543b3d2d4694e17b62f2a7e8871fbbf0afc6237d93e4ec702",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "b99cfd487dbf9e2b981c04cc74d76921d452aae82a8b8f658376e1d06c5d4578",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c76b97ac5f\"",
+      "Wed, 04 Jun 2025 23:33:11 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 114626992-119312287/478275840",
+      "sha256": "69cc61cf194b940704bc42f1dd826a8b0b57c2a11585c947ffce08abdfe09240",
+      "bytes": 4685296
+    },
+    "wht_sha256": "d29dc483d688f3efe73b1b917280543a2a19ec2d4ee8e290206c3324e3f962ca",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      6
+    ],
+    "wht_shape_yx": [
+      123,
+      124
+    ],
+    "wht_positive_native": 15252,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary37",
+    "id": "comparison-37",
+    "band": "f115w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f115w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_BpcQMh_3866097/Cutouts/149.89632356090_+1.94367867000_eq.v0001/results/cosmosweb/0001_149.89632000_1.94368000_mosaic_nircam_f115w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "409c3df7ca8ed25697aa73d85ec9b76a2b56ad8e94b0fe06cc1f13e8ef10ce10",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.2741809263825417e-09,
+    "parent_offset_xy": [
+      8411,
+      8001
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 624810284-624811355/1913097600",
+      "sha256": "257ed55b3bfb6b3ad5044d9a5072994ab9e0ca16f63946d76aed27c69f9557c6",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "62e770d5ad2407b65e79d19b225cd7b39d21a58df257378457df1213923abea5",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c766ba3390\"",
+      "Wed, 04 Jun 2025 23:31:50 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 615434968-634175151/1913091840",
+      "sha256": "7e2f2fcbef9f8b61f4a8c7f72f0f9a47287915003790f7fa4c1153116d02cadb",
+      "bytes": 18740184
+    },
+    "wht_sha256": "295219e706471ebc3288d1cf5c392b92ec3163d01045b39f7ca343a89aff4d4f",
+    "wht_starts_xy_in_service_sci": [
+      11,
+      12
+    ],
+    "wht_shape_yx": [
+      245,
+      246
+    ],
+    "wht_positive_native": 60270,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary37",
+    "id": "comparison-37",
+    "band": "f150w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f150w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_BpcQMh_3866097/Cutouts/149.89632356090_+1.94367867000_eq.v0001/results/cosmosweb/0001_149.89632000_1.94368000_mosaic_nircam_f150w_COSMOS-Web_30mas_A7_v0_8_sci.fits",
+    "bytes": 296640,
+    "sha256": "91f91be9210d515bb94eb06f45c7f6c6fc9b7efafa7b201464544db9a9351b3e",
+    "shape_yx": [
+      268,
+      268
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 3.2741809263825417e-09,
+    "parent_offset_xy": [
+      8411,
+      8001
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 624810284-624811355/1913097600",
+      "sha256": "dc73f401579a99934f4077ad3f7eaedb1aee116a8a22b6b64cdca3b79d5cbe9c",
+      "bytes": 1072
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/1913091840",
+      "sha256": "62e770d5ad2407b65e79d19b225cd7b39d21a58df257378457df1213923abea5",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      1913091840,
+      "\"72077700-636c72c90eb79\"",
+      "Wed, 04 Jun 2025 23:15:34 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 615434968-634175151/1913091840",
+      "sha256": "0ecd0ffc10f233568680b177cf7415b305283c3c7baaaf58e1895dfb8ce84294",
+      "bytes": 18740184
+    },
+    "wht_sha256": "400af6430da192e339fb240731a510ea323117d26cdb79e5409f2a91f16d3792",
+    "wht_starts_xy_in_service_sci": [
+      11,
+      12
+    ],
+    "wht_shape_yx": [
+      245,
+      246
+    ],
+    "wht_positive_native": 60270,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary37",
+    "id": "comparison-37",
+    "band": "f277w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f277w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_BpcQMh_3866097/Cutouts/149.89632356090_+1.94367867000_eq.v0001/results/cosmosweb/0001_149.89632000_1.94368000_mosaic_nircam_f277w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "03c776d3a24bbed526cb5c84ebd18212d6088b54480fc391b11e4887b9cb795f",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.6298145055770874e-09,
+    "parent_offset_xy": [
+      4205,
+      4000
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 156198260-156198799/478281600",
+      "sha256": "4d38f9e451fe41824ede87f63e12f880b82cc97d3c5cdfcd3ea02fd6d1a789dd",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "b99cfd487dbf9e2b981c04cc74d76921d452aae82a8b8f658376e1d06c5d4578",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c75c366000\"",
+      "Wed, 04 Jun 2025 23:28:53 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 153850124-158573819/478275840",
+      "sha256": "f77a0feda137a84e738a8b1f88154b38365eb6db515785ba0bd2448ae24d0d36",
+      "bytes": 4723696
+    },
+    "wht_sha256": "5680a514aec297096626b6af8a3218d30ea43093dc6355e37bd0c050c6ab7f2e",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      6
+    ],
+    "wht_shape_yx": [
+      124,
+      124
+    ],
+    "wht_positive_native": 15376,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  },
+  {
+    "key": "ordinary37",
+    "id": "comparison-37",
+    "band": "f444w",
+    "tile": "A7",
+    "parent": "https://irsa.ipac.caltech.edu/data/COSMOS/images/COSMOS-Web_Jan24/NIRCam/v0.8/sci_mosaics/mosaic_nircam_f444w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "url": "https://irsa.ipac.caltech.edu:443/workspace/TMP_BpcQMh_3866097/Cutouts/149.89632356090_+1.94367867000_eq.v0001/results/cosmosweb/0001_149.89632000_1.94368000_mosaic_nircam_f444w_COSMOS-Web_60mas_A7_v0_8_sci.fits",
+    "bytes": 83520,
+    "sha256": "077c47667aa5984704052e6349d2e502890b0f37c264fdce96579923dd399c29",
+    "shape_yx": [
+      135,
+      135
+    ],
+    "bunit": "MJy/sr",
+    "provisional_nonzero_sci_grid": 9216,
+    "grid_total": 9216,
+    "parent_registration_max_px": 1.6298145055770874e-09,
+    "parent_offset_xy": [
+      4205,
+      4000
+    ],
+    "exact_parent_sci_center_row": {
+      "http": 206,
+      "content_range": "bytes 156198260-156198799/478281600",
+      "sha256": "71aab0ca8793c4b9ad050a3387fc700aea676ffdf1d0e86e061e5e5509a3b784",
+      "bytes": 540
+    },
+    "parent_wht_header_range": {
+      "http": 206,
+      "content_range": "bytes 0-23039/478275840",
+      "sha256": "b99cfd487dbf9e2b981c04cc74d76921d452aae82a8b8f658376e1d06c5d4578",
+      "bytes": 23040
+    },
+    "parent_wht_identity": [
+      478275840,
+      "\"1c81e900-636c76b97ac5f\"",
+      "Wed, 04 Jun 2025 23:33:11 GMT"
+    ],
+    "nonzero_sci_positive_wht_mask_mismatch_native": 0,
+    "wht": {
+      "http": 206,
+      "content_range": "bytes 153850124-158573819/478275840",
+      "sha256": "1317438d6f050e35975c27f7665dc9613bcf0274725da35babf191a9a81376f8",
+      "bytes": 4723696
+    },
+    "wht_sha256": "03c677a5d28920e9ebc1431067cd10194452558e688c5599a817f15012bcdede",
+    "wht_starts_xy_in_service_sci": [
+      6,
+      6
+    ],
+    "wht_shape_yx": [
+      124,
+      124
+    ],
+    "wht_positive_native": 15376,
+    "paired_grid_valid": 9216,
+    "weight_units": null
+  }
+]
