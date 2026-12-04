@@ -1,0 +1,8 @@
+{
+  "strict_parent_filter": "F444W",
+  "source_tile": "A7",
+  "algorithm": "strict exact HTTP 206 paired support probe; use SCI WCS for WHT only after same paired shape and measured mask agreement",
+  "probes": [],
+  "rows": [],
+  "error": "<urlopen error timed out>"
+}

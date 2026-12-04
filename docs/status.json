@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T16:26:29.308Z",
-  "valid_until": "2026-12-04T17:04:58.660Z",
-  "state": "working",
-  "active_agents": 1,
+  "observed_at": "2026-12-04T16:29:54.648Z",
+  "valid_until": "2026-12-04T17:50:00.000Z",
+  "state": "queued",
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,22 +16,28 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "A7 native training images",
-      "state": "working",
-      "detail": "Acquiring uniform four-band cuts for model-backed lenses and comparison galaxies."
+      "title": "Build the matched Webb corpus",
+      "state": "queued",
+      "detail": "Retry missing A7 science and weight cutouts, then bring in model-backed B7/B4 examples on the same representation."
     },
     {
-      "title": "Corpus packing and split checks",
-      "state": "working",
-      "detail": "Joining exact-image manifests and making the validation fail if training geometry is missing."
+      "title": "Review comparison galaxies",
+      "state": "queued",
+      "detail": "108 images reviewed across two draws; 48 provisional examples need evidence before binary use."
     },
     {
-      "title": "New Webb comparison review",
-      "state": "working",
-      "detail": "Retrieving and inspecting a disjoint tranche of real author RGB images."
+      "title": "Evaluate independently",
+      "state": "queued",
+      "detail": "SGAS1723 is frozen as an extended stress test. A compact test set and final fit gate are still needed."
     }
   ],
   "results": [
+    {
+      "title": "48 more Webb images reviewed; one stress test reserved",
+      "detail": "The exact-source pack now rejects unsafe training. One independent four-band stress control is frozen, and no model was fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.3/README.md",
+      "at": "2026-12-04T16:29:54.648Z"
+    },
     {
       "title": "Ten training positives admitted; 108 new images reviewed",
       "detail": "The first exact-image tranche includes 26 ordinary and two tentative lookalikes plus 46 unlabeled. No scoring or new fit.",
@@ -55,16 +61,10 @@
       "detail": "Changing only the blue display channel moved ID14 from 26th to ninth. The extended El Anzuelo control ranked first in a separate 12-object test.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-paired-0430/README.md",
       "at": "2026-12-04T12:37:14.970Z"
-    },
-    {
-      "title": "Two harder known lenses missed the review budget",
-      "detail": "Both MACS0416 galaxy-scale anchors landed outside the top two in their neighborhoods. The ring-shaped comparison remains unresolved.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-hard-controls-0330/README.md",
-      "at": "2026-12-04T11:36:29.346Z"
     }
   ],
-  "coordinator_active": true,
-  "completed_agents": 50,
+  "coordinator_active": false,
+  "completed_agents": 51,
   "agents": [
     {
       "id": "jwst",
@@ -244,9 +244,9 @@
     {
       "id": "a7-native-0830",
       "title": "A7 native training images",
-      "assignment": "Acquiring uniform four-band cuts for model-backed lenses and comparison galaxies.",
-      "state": "working",
-      "changed_at": "2026-12-04T16:21:58.659Z"
+      "assignment": "Verified eight official headers and actual paired pixels; archive timeouts left complete parent cutouts pending.",
+      "state": "finished",
+      "changed_at": "2026-12-04T16:29:54.648Z"
     },
     {
       "id": "pack-gate-0830",
@@ -473,13 +473,14 @@
       "agent": "New Webb comparison review",
       "event": "Finished",
       "detail": "Retrieved and reviewed 48 original PNGs: 19 provisional ordinary, one lookalike, 24 unlabeled and four withheld."
+    },
+    {
+      "at": "2026-12-04T16:29:54.648Z",
+      "agent": "A7 native training images",
+      "event": "Finished",
+      "detail": "Verified eight official headers and actual paired pixels; archive timeouts left complete parent cutouts pending."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T16:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Checking the exact comparison archive and the independent test inputs. The A7 native coverage check is still running.",
-    "changed_at": "2026-12-04T16:26:29.308Z",
-    "valid_until": "2026-12-04T17:04:58.660Z"
-  }
+  "next_checkpoint_at": "2026-12-04T17:30:00.000Z",
+  "coordinator": null
 }

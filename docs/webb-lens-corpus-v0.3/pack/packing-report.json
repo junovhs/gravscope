@@ -1,0 +1,845 @@
+{
+  "fit_ready": false,
+  "counts": {
+    "positive": 10,
+    "nominal_visual": 26,
+    "hard_visual": 2,
+    "unlabeled": 46
+  },
+  "schema_faults": [],
+  "split_report": {
+    "manifest_rows": 84,
+    "nonactive_rows": 0,
+    "active_geometry_rows": {},
+    "tested": false,
+    "pass": false,
+    "faults": [
+      [
+        "missing_or_invalid_footprint",
+        "positive:38",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:59",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:60",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:61",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:62",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:63",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:64",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:65",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:66",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "positive:68",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:5"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:5",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:9"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:9",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:11"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:11",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:15"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:15",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:16"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:16",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:18"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:18",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:19"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:19",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:20"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:20",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:21"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:21",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:22"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:22",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:25"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:25",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:26"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:26",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:28"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:28",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:29"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:29",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:30"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:30",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:32"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:32",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:37"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:37",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:38"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:38",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:40"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:40",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:41"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:41",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:45"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:45",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:46"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:46",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:47"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:47",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:48"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:48",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:52"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:52",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:53"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:53",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:55"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:55",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "comparison:59"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "comparison:59",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:325954"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:325954",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:369437"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:369437",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:415221"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:415221",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:426562"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:426562",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:434666"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:434666",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:464674"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:464674",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:493396"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:493396",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:554006"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:554006",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:569724"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:569724",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:269849"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:269849",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:339507"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:339507",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:372996"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:372996",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:418756"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:418756",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:129728"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:129728",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:454709"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:454709",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:465572"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:465572",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:498049"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:498049",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:557120"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:557120",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:581820"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:581820",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:271919"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:271919",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:343851"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:343851",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:389173"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:389173",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:419553"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:419553",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:430418"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:430418",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:157153"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:157153",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:471841"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:471841",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:508672"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:508672",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:558623"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:558623",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:588870"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:588870",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:612046"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:612046",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:347239"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:347239",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:414582"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:414582",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:421457"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:421457",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:458897"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:458897",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:479175"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:479175",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:539218"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:539218",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:566891"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:566891",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:359989"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:359989",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:414607"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:414607",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:422351"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:422351",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:131200"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:131200",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:460836"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:460836",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:488909"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:488909",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:550107"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:550107",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:567666"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:567666",
+        "missing enclosing cutout radius"
+      ],
+      [
+        "missing_physical_system",
+        "unlabeled:595794"
+      ],
+      [
+        "missing_or_invalid_footprint",
+        "unlabeled:595794",
+        "missing enclosing cutout radius"
+      ]
+    ],
+    "note": "No nominal proof that different programs or model runs are independent; before fit separately verify field parents, prior fitting/scoring, and held-out role."
+  },
+  "fit_blockers": [
+    "geometry_or_partition_audit_failed",
+    "active_geometry_count_mismatch",
+    "verified_parent_products_missing",
+    "verified_angular_extent_evidence_missing",
+    "candidate_roles_not_finalized",
+    "need_both_final_binary_train_classes",
+    "need_admitted_independent_positive_and_nominal_test"
+  ],
+  "stage_partition_counts": {
+    "train": 84
+  },
+  "schema": "gravscope.corpus-packing/v1",
+  "source_rows": {
+    "positive": 27,
+    "comparison": 60,
+    "unlabeled": 48
+  },
+  "byte_verified_images": 84,
+  "bytes_by_cohort": {
+    "positive": 829364,
+    "nominal_visual": 1863292,
+    "hard_visual": 144879,
+    "unlabeled": 3015640
+  },
+  "bytes_total": 5853175,
+  "admitted_source_positives": 10,
+  "positive_physical_systems": [
+    "COSJ095921+020638",
+    "COSJ095950+022057",
+    "COSJ095953+023319",
+    "COSJ100013+023424",
+    "COSJ100018+022138",
+    "COSJ100024+015334",
+    "COSJ100025+015245",
+    "COSJ100028+021928",
+    "COSJ100047+015023",
+    "DIMA38_COWLS100024"
+  ],
+  "lineage_by_cohort": {
+    "hard_visual/survey_catalogue_png": 2,
+    "nominal_visual/survey_catalogue_png": 26,
+    "positive/COWLS-jwst-17": 9,
+    "positive/survey_catalogue_png": 1,
+    "unlabeled/survey_catalogue_png": 46
+  },
+  "pixel_diagnostics_group_medians": {
+    "hard_visual/survey_catalogue_png": {
+      "n": 2,
+      "all_zero_fraction": 0.0,
+      "global_mean_adu": 62.246618569302726,
+      "neighbor_abs_delta_adu": 2.504033872517617
+    },
+    "nominal_visual/survey_catalogue_png": {
+      "n": 26,
+      "all_zero_fraction": 0.0,
+      "global_mean_adu": 63.614430537840136,
+      "neighbor_abs_delta_adu": 2.5570314168268204
+    },
+    "positive/COWLS-jwst-17": {
+      "n": 9,
+      "all_zero_fraction": 0.0,
+      "global_mean_adu": 56.32548097363946,
+      "neighbor_abs_delta_adu": 4.894799007046765
+    },
+    "positive/survey_catalogue_png": {
+      "n": 1,
+      "all_zero_fraction": 0.0,
+      "global_mean_adu": 41.55199697066327,
+      "neighbor_abs_delta_adu": 4.1990110506085845
+    },
+    "unlabeled/survey_catalogue_png": {
+      "n": 46,
+      "all_zero_fraction": 0.0,
+      "global_mean_adu": 66.58114769345238,
+      "neighbor_abs_delta_adu": 1.9085588831945335
+    }
+  },
+  "center_checks_not_footprints": {
+    "positive|comparison": {
+      "min_center_separation_arcsec": 47.22344524119154,
+      "image_ids": [
+        "positive:65",
+        "comparison:25"
+      ]
+    },
+    "positive|unlabeled": {
+      "min_center_separation_arcsec": 73.5604510832205,
+      "image_ids": [
+        "positive:60",
+        "unlabeled:554006"
+      ]
+    },
+    "comparison|unlabeled": {
+      "min_center_separation_arcsec": 33.3185907981178,
+      "image_ids": [
+        "comparison:5",
+        "unlabeled:550107"
+      ]
+    }
+  },
+  "risk": "Archive filename lineage strongly differs by cohort; pixel diagnostics are descriptive only and cannot attribute causation or certify a classifier will not exploit it.",
+  "packing_ready_for_staging": true,
+  "source_manifest_sha256": {
+    "positive": "1ad7344c6becc5bf477a704ece7823b40397f280b15f58dd5df27d7c678ef947",
+    "comparison": "760e60bb97648a4ae81bae260845342fc6e72ba8ccc7b7ac97703dfe61fcfa7c",
+    "unlabeled": "b78d2c297088254976285afa98faecf6275cc5f4bfe14a9c69e689a70cc3561e"
+  },
+  "manifest_sha256": "c47e0892d6166b8f2316d0e6b01e4eefc1bdf92ef693f6f1e068a564a765d9c6"
+}

@@ -1,0 +1,223 @@
+{
+  "fit_ready": false,
+  "counts": {
+    "positive": 10,
+    "nominal_visual": 26,
+    "hard_visual": 2,
+    "unlabeled": 46
+  },
+  "schema_faults": [],
+  "split_report": {
+    "manifest_rows": 84,
+    "nonactive_rows": 0,
+    "active_geometry_rows": {},
+    "tested": false,
+    "pass": false,
+    "note": "No nominal proof that different programs or model runs are independent; before fit separately verify field parents, prior fitting/scoring, and held-out role."
+  },
+  "fit_blockers": [
+    "geometry_or_partition_audit_failed",
+    "active_geometry_count_mismatch",
+    "verified_parent_products_missing",
+    "verified_angular_extent_evidence_missing",
+    "candidate_roles_not_finalized",
+    "need_both_final_binary_train_classes",
+    "need_admitted_independent_positive_and_nominal_test"
+  ],
+  "stage_partition_counts": {
+    "train": 84
+  },
+  "schema": "gravscope.corpus-packing/v1",
+  "source_rows": {
+    "positive": 27,
+    "comparison": 60,
+    "unlabeled": 48
+  },
+  "byte_verified_images": 84,
+  "bytes_by_cohort": {
+    "positive": 829364,
+    "nominal_visual": 1863292,
+    "hard_visual": 144879,
+    "unlabeled": 3015640
+  },
+  "bytes_total": 5853175,
+  "admitted_source_positives": 10,
+  "positive_physical_systems": [
+    "COSJ095921+020638",
+    "COSJ095950+022057",
+    "COSJ095953+023319",
+    "COSJ100013+023424",
+    "COSJ100018+022138",
+    "COSJ100024+015334",
+    "COSJ100025+015245",
+    "COSJ100028+021928",
+    "COSJ100047+015023",
+    "DIMA38_COWLS100024"
+  ],
+  "lineage_by_cohort": {
+    "hard_visual/survey_catalogue_png": 2,
+    "nominal_visual/survey_catalogue_png": 26,
+    "positive/COWLS-jwst-17": 9,
+    "positive/survey_catalogue_png": 1,
+    "unlabeled/survey_catalogue_png": 46
+  },
+  "pixel_diagnostics_group_medians": {
+    "hard_visual/survey_catalogue_png": {
+      "n": 2,
+      "all_zero_fraction": 0,
+      "global_mean_adu": 62.246618569302726,
+      "neighbor_abs_delta_adu": 2.504033872517617
+    },
+    "nominal_visual/survey_catalogue_png": {
+      "n": 26,
+      "all_zero_fraction": 0,
+      "global_mean_adu": 63.614430537840136,
+      "neighbor_abs_delta_adu": 2.5570314168268204
+    },
+    "positive/COWLS-jwst-17": {
+      "n": 9,
+      "all_zero_fraction": 0,
+      "global_mean_adu": 56.32548097363946,
+      "neighbor_abs_delta_adu": 4.894799007046765
+    },
+    "positive/survey_catalogue_png": {
+      "n": 1,
+      "all_zero_fraction": 0,
+      "global_mean_adu": 41.55199697066327,
+      "neighbor_abs_delta_adu": 4.1990110506085845
+    },
+    "unlabeled/survey_catalogue_png": {
+      "n": 46,
+      "all_zero_fraction": 0,
+      "global_mean_adu": 66.58114769345238,
+      "neighbor_abs_delta_adu": 1.9085588831945335
+    }
+  },
+  "center_checks_not_footprints": {
+    "positive|comparison": {
+      "min_center_separation_arcsec": 47.22344524119154,
+      "image_ids": [
+        "positive:65",
+        "comparison:25"
+      ]
+    },
+    "positive|unlabeled": {
+      "min_center_separation_arcsec": 73.5604510832205,
+      "image_ids": [
+        "positive:60",
+        "unlabeled:554006"
+      ]
+    },
+    "comparison|unlabeled": {
+      "min_center_separation_arcsec": 33.3185907981178,
+      "image_ids": [
+        "comparison:5",
+        "unlabeled:550107"
+      ]
+    }
+  },
+  "risk": "Archive filename lineage strongly differs by cohort; pixel diagnostics are descriptive only and cannot attribute causation or certify a classifier will not exploit it.",
+  "packing_ready_for_staging": true,
+  "fault_count_by_type": {
+    "missing_or_invalid_footprint": 84,
+    "missing_physical_system": 74
+  },
+  "manifest_sha256": "c47e0892d6166b8f2316d0e6b01e4eefc1bdf92ef693f6f1e068a564a765d9c6",
+  "edge_only_diagnostics": {
+    "border_width_px": 36,
+    "luminance_definition": "unweighted RGB arithmetic mean, not physical flux",
+    "groups": {
+      "hard_visual/survey_catalogue_png": {
+        "n": 2,
+        "median_adjacent_delta_adu": {
+          "median": 1.3333333333333321,
+          "q25": 1.3333333333333304,
+          "q75": 1.333333333333334
+        },
+        "outer_mad_adu": {
+          "median": 4.833333333333332,
+          "q25": 4.416666666666666,
+          "q75": 5.249999999999998
+        },
+        "edge_gray_rms_adu": {
+          "median": 7.18299211642972,
+          "q25": 6.494706832087802,
+          "q75": 7.871277400771638
+        }
+      },
+      "nominal_visual/survey_catalogue_png": {
+        "n": 26,
+        "median_adjacent_delta_adu": {
+          "median": 1.3333333333333357,
+          "q25": 1,
+          "q75": 1.6666666666666643
+        },
+        "outer_mad_adu": {
+          "median": 5.9999999999999964,
+          "q25": 4.666666666666666,
+          "q75": 6.916666666666666
+        },
+        "edge_gray_rms_adu": {
+          "median": 9.179433139844853,
+          "q25": 7.460692809868587,
+          "q75": 10.930088527159823
+        }
+      },
+      "positive/COWLS-jwst-17": {
+        "n": 9,
+        "median_adjacent_delta_adu": {
+          "median": 2.6666666666666643,
+          "q25": 2.3333333333333357,
+          "q75": 3
+        },
+        "outer_mad_adu": {
+          "median": 3.3333333333333357,
+          "q25": 3,
+          "q75": 3.6666666666666643
+        },
+        "edge_gray_rms_adu": {
+          "median": 8.948281151624867,
+          "q25": 6.229761227273391,
+          "q75": 14.705689352878537
+        }
+      },
+      "positive/survey_catalogue_png": {
+        "n": 1,
+        "median_adjacent_delta_adu": {
+          "median": 2.333333333333332,
+          "q25": 2.333333333333332,
+          "q75": 2.333333333333332
+        },
+        "outer_mad_adu": {
+          "median": 2.6666666666666643,
+          "q25": 2.6666666666666643,
+          "q75": 2.6666666666666643
+        },
+        "edge_gray_rms_adu": {
+          "median": 9.382810434708503,
+          "q25": 9.382810434708503,
+          "q75": 9.382810434708503
+        }
+      },
+      "unlabeled/survey_catalogue_png": {
+        "n": 46,
+        "median_adjacent_delta_adu": {
+          "median": 1,
+          "q25": 0.6666666666666714,
+          "q75": 1.3333333333333286
+        },
+        "outer_mad_adu": {
+          "median": 8.000000000000004,
+          "q25": 5.7500000000000036,
+          "q75": 9.249999999999998
+        },
+        "edge_gray_rms_adu": {
+          "median": 13.925386327703368,
+          "q25": 10.782086704955494,
+          "q75": 16.87364465119572
+        }
+      }
+    },
+    "interpretation": "Descriptive borders-only differences. Source populations, exposure depths, close neighbors, PSF, and RGB normalization may all differ. No estimate of model performance or proof of causal preprocessing signal."
+  }
+}
