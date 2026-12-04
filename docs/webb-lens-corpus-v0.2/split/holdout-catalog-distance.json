@@ -1,0 +1,41 @@
+{
+  "between_reserved_centers_degrees": 65.25783585143438,
+  "reserves": [
+    {
+      "group": "SGAS1226",
+      "coordinate_deg": [
+        186.7137333333,
+        21.8722138889
+      ],
+      "prior_registry_rows": 32,
+      "nearest_prior_registry": {
+        "sep_deg": 37.748082033455084,
+        "id": "CEERS_56193"
+      },
+      "release_label_rows": 69,
+      "nearest_release_label": {
+        "sep_deg": 37.711269132802975,
+        "id": "astrodeep_jw01345-o003_t023_nircam_clear-214.842869-52.859302.png"
+      },
+      "status": "limited metadata screen only, not parent footprint audit"
+    },
+    {
+      "group": "SGAS1723",
+      "coordinate_deg": [
+        260.9016916667,
+        34.198525
+      ],
+      "prior_registry_rows": 32,
+      "nearest_prior_registry": {
+        "sep_deg": 37.36194822800084,
+        "id": "CEERS_56193"
+      },
+      "release_label_rows": 69,
+      "nearest_release_label": {
+        "sep_deg": 37.32402154707057,
+        "id": "MANUAL_jw01345-o001_t021_nircam_clear-214.9889235-52.9905722.png"
+      },
+      "status": "limited metadata screen only, not parent footprint audit"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "metadata_rows": 614015,
+  "finite_coordinate_rows": 614015,
+  "footprint_entries": 3663,
+  "controls": [
+    {
+      "id": "SGAS1226",
+      "coords": [
+        186.7137333333,
+        21.8722138889
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 135893.09532043833,
+      "nearest_release_centers": [
+        {
+          "entry": 107324,
+          "sep_arcsec": 135522.56942160596,
+          "row": {
+            "RA": 214.735703,
+            "DEC": 52.830912,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.735703-52.830912.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 107569,
+          "sep_arcsec": 135522.65131123853,
+          "row": {
+            "RA": 214.735051,
+            "DEC": 52.831346,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.735051-52.831346.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 109233,
+          "sep_arcsec": 135522.6848733163,
+          "row": {
+            "RA": 214.740539,
+            "DEC": 52.827979,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.740539-52.827979.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01355-o003_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw01355-o003_t012_nircam_clear-f444w_i2d.fits.gz",
+        "jw01355-o003_t012_nircam_clear-f115w_i2d.fits.gz",
+        "jw01355-o003_t012_nircam_clear-f150w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01355-o003_t012_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01355-o003_t012_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01355-o003_t012_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01355-o003_t012_nircam_clear-f150w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "SGAS1723",
+      "coords": [
+        260.9016916667,
+        34.198525
+      ],
+      "nearest_local_training_id": "BEACON-1526+3559-2152.jpg",
+      "nearest_local_training_arcsec": 86117.22157200801,
+      "nearest_release_centers": [
+        {
+          "entry": 307539,
+          "sep_arcsec": 133962.87224094462,
+          "row": {
+            "RA": 215.170997,
+            "DEC": 52.96708,
+            "file_path": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 307409,
+          "sep_arcsec": 133962.87290367205,
+          "row": {
+            "RA": 215.170298,
+            "DEC": 52.965043,
+            "file_path": "astrodeep_jw06368-o044_t056_nircam_clear-215.170298-52.965043.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 307217,
+          "sep_arcsec": 133965.7147558061,
+          "row": {
+            "RA": 215.168899,
+            "DEC": 52.964866,
+            "file_path": "astrodeep_jw06368-o044_t056_nircam_clear-215.168899-52.964866.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01355-o009_t009_nircam_clear-f444w_i2d.fits.gz",
+        "jw01355-o009_t009_nircam_clear-f150w_i2d.fits.gz",
+        "jw01355-o009_t009_nircam_clear-f277w_i2d.fits.gz",
+        "jw01355-o009_t009_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01355-o009_t009_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01355-o009_t009_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01355-o009_t009_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01355-o009_t009_nircam_clear-f115w_i2d.fits.gz": 0
+      }
+    }
+  ],
+  "handoff_sha256": "081f286b4925a837bf1cb0cfc397768d4d92b1b1e0a56f7896d626fec6cc75ac",
+  "caution": "Point-in-polygon and center distances only; polygons may overlap blank pixels. This is not proof of train/cycle independence."
+}
+

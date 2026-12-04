@@ -1,0 +1,17 @@
+{
+  "fields_unique": 17,
+  "aliases_unique_with_canonical_ids": 32,
+  "train_fields": [
+    "COSMOS"
+  ],
+  "test_reserved_fields": [
+    "SGAS1226",
+    "SGAS1723"
+  ],
+  "same_physical_group_row38": true,
+  "disputed_ordinary_block": true,
+  "ambiguous_pair_exclusions": true,
+  "python_synthetic_tests_run": 12,
+  "python_synthetic_tests_passed": 12,
+  "active_holdout_admissions": 0
+}
