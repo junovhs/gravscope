@@ -1,0 +1,57 @@
+{
+  "source_external_doi": "10.5281/zenodo.19654904",
+  "source_author_doi": "10.5281/zenodo.19147582",
+  "eclipse_catalogue_sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+  "author_metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "exact_external_zip_md5_verified": true,
+  "grade_counts": {
+    "A": 6073,
+    "B": 8999,
+    "C": 9010,
+    "X": 2580
+  },
+  "author_center_rows": 614015,
+  "match_counts": {
+    "0.25": {
+      "distinct_eclipse_grade_x": 0,
+      "distinct_nearest_dima_rows": 0,
+      "all_dima_rows_within_radius": 0
+    },
+    "0.5": {
+      "distinct_eclipse_grade_x": 0,
+      "distinct_nearest_dima_rows": 0,
+      "all_dima_rows_within_radius": 0
+    },
+    "1": {
+      "distinct_eclipse_grade_x": 0,
+      "distinct_nearest_dima_rows": 0,
+      "all_dima_rows_within_radius": 0
+    },
+    "2": {
+      "distinct_eclipse_grade_x": 0,
+      "distinct_nearest_dima_rows": 0,
+      "all_dima_rows_within_radius": 0
+    },
+    "5": {
+      "distinct_eclipse_grade_x": 0,
+      "distinct_nearest_dima_rows": 0,
+      "all_dima_rows_within_radius": 0
+    }
+  },
+  "matches_within_5_arcsec": [],
+  "webb_binary_labels_added": 0,
+  "meaning": "coordinate overlap with released cutout centers; not validated current Webb footprints or equivalent Webb labels",
+  "author_parent_polygon_receipt": {
+    "rows": 3663,
+    "sha256": "0a9238c2e0be3586d38fedc748854bf754873cb81e39fde4c243fe45064a5594",
+    "grade_x_with_any_indexed_polygon": 0,
+    "counts_required_four_band": {
+      "f115w": 0,
+      "f150w": 0,
+      "f277w": 0,
+      "f444w": 0
+    },
+    "grade_x_with_all_four_geometric_bands": 0,
+    "criterion": "bounded parent polygons from released author index, not measured native SCI/WHT valid pixels"
+  }
+}
