@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T10:35:24.135Z",
-  "valid_until": "2026-12-04T11:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T11:31:43.797Z",
+  "valid_until": "2026-12-04T12:16:43.797Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -22,8 +22,8 @@
     },
     {
       "title": "Webb training corpus",
-      "state": "queued",
-      "detail": "Next: add harder known lenses and a ring-shaped lookalike to a larger fixed-budget test."
+      "state": "working",
+      "detail": "Building a documented test with a deliberately ambiguous ring, not labeling it a non-lens."
     },
     {
       "title": "Published Webb model",
@@ -63,7 +63,7 @@
       "at": "2026-12-04T07:31:25.316Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 45,
   "agents": [
     {
@@ -367,6 +367,11 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T11:30:00.000Z",
-  "coordinator": null
+  "next_checkpoint_at": "2026-12-04T12:30:00.000Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Checking a published ring-shaped lookalike and confirmed lenses on matched original Webb pixels",
+    "changed_at": "2026-12-04T11:31:43.797Z",
+    "valid_until": "2026-12-04T12:16:43.797Z"
+  }
 }
