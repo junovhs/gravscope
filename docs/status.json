@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T06:19:38.951Z",
-  "valid_until": "2026-12-04T07:01:38.951Z",
+  "observed_at": "2026-12-04T06:24:04.702Z",
+  "valid_until": "2026-12-04T07:04:04.702Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Webb training corpus",
       "state": "working",
-      "detail": "Acquire a broader set of author images, check exact footprint and pixel coverage, and keep independent test fields separate."
+      "detail": "Expanded and checked the original image sample; full-size coverage testing is underway."
     },
     {
       "title": "Published Webb model",
@@ -370,8 +370,8 @@
   "next_checkpoint_at": "2026-12-04T06:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Expanding the original Webb image cohort and verifying segmentation-sized source windows against native science and weight data.",
-    "changed_at": "2026-12-04T06:19:38.951Z",
-    "valid_until": "2026-12-04T07:01:38.951Z"
+    "assignment": "Auditing the expanded original-image sample, checking full-size native PRIMER cutouts, and verifying CANUCS spectroscopy for a future independent test.",
+    "changed_at": "2026-12-04T06:24:04.702Z",
+    "valid_until": "2026-12-04T07:04:04.702Z"
   }
 }
