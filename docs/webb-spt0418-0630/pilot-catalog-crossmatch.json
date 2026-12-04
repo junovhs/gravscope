@@ -1,0 +1,110 @@
+{
+  "LensCat": {
+    "rows": 32838,
+    "sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+    "matches": [
+      {
+        "id": 1214,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 45.58814647514838
+      },
+      {
+        "id": 1035,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 62.84098833380961
+      },
+      {
+        "id": 1839,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 13.122558509845765
+      },
+      {
+        "id": 2056,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 21.231996871445773
+      },
+      {
+        "id": 1416,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 48.34114067016903
+      },
+      {
+        "id": 1159,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 58.861675168853345
+      },
+      {
+        "id": 1262,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 40.755180771079985
+      },
+      {
+        "id": 991,
+        "within_10arcsec": 0,
+        "closest": "J0418-4751",
+        "closest_arcsec": 55.579817434833956
+      }
+    ]
+  },
+  "ECLIPSE": {
+    "rows": 26662,
+    "sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+    "matches": [
+      {
+        "id": 1214,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6206.645591097283
+      },
+      {
+        "id": 1035,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6158.536789151143
+      },
+      {
+        "id": 1839,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6211.340661569824
+      },
+      {
+        "id": 2056,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6230.129540064574
+      },
+      {
+        "id": 1416,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6164.260969434697
+      },
+      {
+        "id": 1159,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6226.241215285393
+      },
+      {
+        "id": 1262,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6190.232247857803
+      },
+      {
+        "id": 991,
+        "within_10arcsec": 0,
+        "closest": "EUCL-DR1-L007742",
+        "closest_arcsec": 6191.5877084200465
+      }
+    ]
+  }
+}

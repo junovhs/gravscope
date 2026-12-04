@@ -1,0 +1,22 @@
+[
+  {
+    "requested_url": "https://archive.stsci.edu/hlsps/templates/spt0418-47/alma/dust_cont_beammatched/hlsp_templates_alma_alma_spt0418-47_120um_v1_continuum-0.15arcsec-image.fits",
+    "http": 404,
+    "bytes": 0
+  },
+  {
+    "requested_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/templates/spt0418-47/alma/dust_cont_beammatched/hlsp_templates_alma_alma_spt0418-47_120um_v1_continuum-0.15arcsec-image.fits",
+    "http": 404,
+    "bytes": 0
+  },
+  {
+    "requested_url": "https://plarchv1.stsci.edu/hlsps/templates/spt0418-47/alma/dust_cont_beammatched/hlsp_templates_alma_alma_spt0418-47_120um_v1_continuum-0.15arcsec-image.fits",
+    "http": 503,
+    "bytes": 0
+  },
+  {
+    "requested_url": "https://archive.stsci.edu/hlsps/templates/spt0418-47/alma/dust_cont_beammatched/hlsp_templates_alma_alma_spt0418-47_120um_v1_continuum-0.15arcsec-image.pbcor.fits",
+    "http": 404,
+    "bytes": 0
+  }
+]

@@ -1,0 +1,471 @@
+{
+  "parent_manifest_sha256": "f84158b05ec4d5f637d487f2d425749938cb4258f261f1517875ada91951357d",
+  "planned_cohort_rows": 48,
+  "cohort_rows": 33,
+  "seed": 418,
+  "eligible_before_spatial_checks": 53,
+  "excluded_before_48": {
+    "1474": "isolation",
+    "1972": "isolation",
+    "1568": "isolation",
+    "1265": "isolation",
+    "1275": "isolation",
+    "2074": {
+      "f277w": 34746,
+      "f356w": 34712,
+      "f444w": 35185
+    },
+    "2204": "isolation",
+    "1946": "isolation",
+    "1279": "isolation",
+    "1144": "isolation",
+    "2288": "isolation",
+    "1414": "isolation",
+    "1912": "isolation",
+    "2432": "isolation",
+    "1577": "isolation",
+    "1011": "isolation",
+    "2324": {
+      "f277w": 42057,
+      "f356w": 41876,
+      "f444w": 42087
+    },
+    "1578": "isolation",
+    "1986": "isolation",
+    "1022": "isolation"
+  },
+  "side_arcsec": 3.78,
+  "disjoint_stamp_area_arcmin2": 0.130977,
+  "benchmark_sha256": "1aadb39f08aa2ae656fd32d65ac09c332e3d37f720ee0065bff550c46f7c58b4",
+  "inputs": [
+    {
+      "catalog_id": 1159,
+      "ra_deg": 64.64860904379843,
+      "dec_deg": -47.87680187840466,
+      "mag_auto": 25.299259738076735,
+      "filename": "pilot-1159.png",
+      "sha256": "627c22c1bcf67badb00016fdf140f6388ae5aad97fddcfaa9f1d84430c2d185d",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1284,
+      "ra_deg": 64.65397349541394,
+      "dec_deg": -47.87473186667684,
+      "mag_auto": 25.500680245277536,
+      "filename": "pilot-1284.png",
+      "sha256": "298cc243295a588d9381487a72ac020d053ce4371f6e539bf0527b9066983af7",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2303,
+      "ra_deg": 64.66667269706942,
+      "dec_deg": -47.858306542691516,
+      "mag_auto": 26.45394933249168,
+      "filename": "pilot-2303.png",
+      "sha256": "d74c1dd018dbe8235206a296b3f2487177fb81de8056f5992305f6b1a2a951c4",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1392,
+      "ra_deg": 64.66942392027728,
+      "dec_deg": -47.87299937151088,
+      "mag_auto": 26.372243935728623,
+      "filename": "pilot-1392.png",
+      "sha256": "01453f7d7929f4b933532d5d8bc99c9c8fe3dcec458ea3c9f1845e39dfbc448c",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1186,
+      "ra_deg": 64.6734332713491,
+      "dec_deg": -47.87630653747571,
+      "mag_auto": 25.787208934720443,
+      "filename": "pilot-1186.png",
+      "sha256": "36e1bf3e85f3d5596d04ff48f2244da9147381957fb2adefe8e3279a7f0d9fa6",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1035,
+      "ra_deg": 64.6777569152661,
+      "dec_deg": -47.87857531331546,
+      "mag_auto": 25.133993616976326,
+      "filename": "pilot-1035.png",
+      "sha256": "d046394a545ae9d0115eaadbacdd3015daa66d159a61abfb6cc8e35aa9da159b",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1728,
+      "ra_deg": 64.67307993370628,
+      "dec_deg": -47.86850428647857,
+      "mag_auto": 26.031905564504036,
+      "filename": "pilot-1728.png",
+      "sha256": "663cf94cd12b6f46c53826c3e3c1b4b7be3ddcaf6d5a12ef47df3cb620edd9d3",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1615,
+      "ra_deg": 64.67340263383437,
+      "dec_deg": -47.8702686947142,
+      "mag_auto": 26.25386047659523,
+      "filename": "pilot-1615.png",
+      "sha256": "b12c60afbeaa154d2c6128cd32e0a986ff849def99be39f1270f56843932931f",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2211,
+      "ra_deg": 64.65312754200275,
+      "dec_deg": -47.86031592079463,
+      "mag_auto": 26.332733962144616,
+      "filename": "pilot-2211.png",
+      "sha256": "c1ce335e49b18482925d523ab0edb424ba92c96dcb40e100ad603a102b39ba9b",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2399,
+      "ra_deg": 64.66599860221889,
+      "dec_deg": -47.8561923221081,
+      "mag_auto": 25.643659832670654,
+      "filename": "pilot-2399.png",
+      "sha256": "bf51c52f7fd9ee7c36d14dad068cd604ecb9be30e517e849559d7d1a7f1c048c",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1166,
+      "ra_deg": 64.65465121261963,
+      "dec_deg": -47.87666314326381,
+      "mag_auto": 25.752951411657097,
+      "filename": "pilot-1166.png",
+      "sha256": "46c2d9547f14ff826509cc71a2971a21f5dd81cdaf240fd51d6e8aaef03e085f",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2318,
+      "ra_deg": 64.66101838853038,
+      "dec_deg": -47.85792763425936,
+      "mag_auto": 25.607269447448832,
+      "filename": "pilot-2318.png",
+      "sha256": "a5297305328e8e829d834c7357d5ef9a0ee1f6beca3f64156b4f6af56a708856",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 991,
+      "ra_deg": 64.66255049112122,
+      "dec_deg": -47.87934216044298,
+      "mag_auto": 26.069726857499827,
+      "filename": "pilot-991.png",
+      "sha256": "6f248f7ba8bb0fc93fce71b9773b38737dacb7ed2862f5fbe2b68b561d8ef896",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2153,
+      "ra_deg": 64.649546161293,
+      "dec_deg": -47.86157055223992,
+      "mag_auto": 25.97121721743717,
+      "filename": "pilot-2153.png",
+      "sha256": "e2b4848d7716f32e597cbc047954cb08754ea7c98fc1ec207eb8b83f8c571a3b",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2056,
+      "ra_deg": 64.65484634457873,
+      "dec_deg": -47.86355082618061,
+      "mag_auto": 25.75616921237845,
+      "filename": "pilot-2056.png",
+      "sha256": "4e31710d1ceaedbec442664a6b600fe2beb205e9788b2bfe5d1dac8046fd2aa3",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2080,
+      "ra_deg": 64.67631995267921,
+      "dec_deg": -47.863088955776426,
+      "mag_auto": 25.730552991369372,
+      "filename": "pilot-2080.png",
+      "sha256": "85181867fcc0276436feff014121e3d8c0f9363ee40963f4fd2322390f59dc48",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1416,
+      "ra_deg": 64.6787208028149,
+      "dec_deg": -47.87273438223914,
+      "mag_auto": 26.433778682235793,
+      "filename": "pilot-1416.png",
+      "sha256": "54c440dfd60431e56d6c4cfd49101bd789aa15f0ed69f7de53ed6acaabf83219",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2106,
+      "ra_deg": 64.66364179677848,
+      "dec_deg": -47.86256965577448,
+      "mag_auto": 24.571130412714158,
+      "filename": "pilot-2106.png",
+      "sha256": "472a88e008798c8959d798c20f74dfbb13c66c5805576f7d26a658f0f8f5affa",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1501,
+      "ra_deg": 64.6819523955482,
+      "dec_deg": -47.87143457964617,
+      "mag_auto": 26.098688095671356,
+      "filename": "pilot-1501.png",
+      "sha256": "e58b52c793a9da61f940c0e235fa88c2074b274d4fafcf2b9efd000d092bcd61",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2411,
+      "ra_deg": 64.66968173233819,
+      "dec_deg": -47.85559670629945,
+      "mag_auto": 26.05274796940014,
+      "filename": "pilot-2411.png",
+      "sha256": "8f43aa4cb833f3b0d49f1832989fd602c7a3bed0785e1973ffda21c96570cb4a",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1214,
+      "ra_deg": 64.65784230523538,
+      "dec_deg": -47.875975681710386,
+      "mag_auto": 24.610091772515247,
+      "filename": "pilot-1214.png",
+      "sha256": "64b40aa1c148b829e5571738e0df02780ac130a935caf00ac2188cb1ba4c122f",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2306,
+      "ra_deg": 64.67183708035257,
+      "dec_deg": -47.85826171321018,
+      "mag_auto": 25.44495978291163,
+      "filename": "pilot-2306.png",
+      "sha256": "bcb019293faaf89eb1cbd750d5ac8536d1bb641b18d4780250fa941ee6023e69",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 938,
+      "ra_deg": 64.66900298587657,
+      "dec_deg": -47.88015162670632,
+      "mag_auto": 25.700485668457222,
+      "filename": "pilot-938.png",
+      "sha256": "c43bbe081795eed44173172da40b680c5bde9612abd717a028335fd9980ab5aa",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1947,
+      "ra_deg": 64.66134916263249,
+      "dec_deg": -47.86540827573601,
+      "mag_auto": 25.952668306434788,
+      "filename": "pilot-1947.png",
+      "sha256": "00e55ff1b6811378a10f4c1487e924204281ef6fda8bc6bd1eec6a8400c7ad21",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 798,
+      "ra_deg": 64.66068323253457,
+      "dec_deg": -47.88197121797033,
+      "mag_auto": 26.43517940298468,
+      "filename": "pilot-798.png",
+      "sha256": "0314a04bef86f8d8fee22d1d129de42c127bc118b4f9d7c2ed60209f17f6a302",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 954,
+      "ra_deg": 64.65123872638266,
+      "dec_deg": -47.87976715253321,
+      "mag_auto": 25.907142303110962,
+      "filename": "pilot-954.png",
+      "sha256": "20f6e8f271ca2f8429d6f44bfbb0c5973811ff3fc91299ea3401ae2f83068898",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1539,
+      "ra_deg": 64.65778826423907,
+      "dec_deg": -47.87092816741011,
+      "mag_auto": 26.376829438543737,
+      "filename": "pilot-1539.png",
+      "sha256": "3d3e7a11e66afcf639ce938975ead1c664af59e25eaf4759206b44f4ae32202b",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1262,
+      "ra_deg": 64.6656577008639,
+      "dec_deg": -47.875158055874024,
+      "mag_auto": 24.404816939894886,
+      "filename": "pilot-1262.png",
+      "sha256": "5196bbe762bddb6fecabef4ebae24fbed5093a227099acfc42fa72251b27a54b",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1454,
+      "ra_deg": 64.65207425264154,
+      "dec_deg": -47.87214412820363,
+      "mag_auto": 25.563399979724988,
+      "filename": "pilot-1454.png",
+      "sha256": "0fa32b77c9003f1d2a8e3672c7ae3d11f87bbb119462340d6411bb93c9c60bd7",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2226,
+      "ra_deg": 64.65718936199656,
+      "dec_deg": -47.8601500509599,
+      "mag_auto": 25.657086012507953,
+      "filename": "pilot-2226.png",
+      "sha256": "c90e246b135e99029298695dbb36949db6bcf1436f694e9ef89a9ad9c46265fa",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 2134,
+      "ra_deg": 64.66132930512505,
+      "dec_deg": -47.86206841178695,
+      "mag_auto": 25.47847737163017,
+      "filename": "pilot-2134.png",
+      "sha256": "1dfc8549ae84cc20638a217331d26dbd58480460bd71f22e43158a3c7a70c2ac",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1839,
+      "ra_deg": 64.66106783195366,
+      "dec_deg": -47.867138010940295,
+      "mag_auto": 25.03726710315792,
+      "filename": "pilot-1839.png",
+      "sha256": "2f5da578f9cc5c42415369020363144368a2bbac8755b46d6095dfb1d4ccdfd0",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    },
+    {
+      "catalog_id": 1929,
+      "ra_deg": 64.67736024916613,
+      "dec_deg": -47.86558827589711,
+      "mag_auto": 25.317942918662826,
+      "filename": "pilot-1929.png",
+      "sha256": "540b59d4eada352d21e6b953acab573ced85648676a1a5bef0fffdf47eb68cff",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T14:33:10.080Z",
-  "valid_until": "2026-12-04T15:10:50.427Z",
-  "state": "working",
+  "observed_at": "2026-12-04T14:36:38.125Z",
+  "valid_until": "2026-12-04T15:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,22 +16,28 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
+      "title": "Independent Webb lens search",
+      "state": "queued",
+      "detail": "Next: select a fresh field with a compact reference and full coverage in all four Webb bands."
+    },
+    {
       "title": "Webb training corpus",
       "state": "queued",
-      "detail": "Find compact lenses in independent fields with all four real Webb bands. Keep the disputed CEERS object out of binary labels."
+      "detail": "Keep the disputed CEERS source separate; find better-matched compact examples, not another fit on the original six."
     },
     {
       "title": "CANUCS candidate verification",
       "state": "queued",
-      "detail": "The second alert stays unconfirmed. Revisit only with a shared redshift or repeated resolved structure."
-    },
-    {
-      "title": "Published Webb model",
-      "state": "queued",
-      "detail": "Exact author weights still unavailable. No new fit on the old six positives."
+      "detail": "The alert remains parked pending a shared redshift or repeated resolved structure."
     }
   ],
   "results": [
+    {
+      "title": "Known dusty lens first; 33 neighboring cutouts scored",
+      "detail": "The published ring ranked first in both filter mixes. None of the eight new views inspected showed convincing repeated structure.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-spt0418-0630/README.md",
+      "at": "2026-12-04T14:36:38.125Z"
+    },
     {
       "title": "A known compact lens dropped from second to sixth",
       "detail": "Changing one Webb band pushed the lens outside the review budget. An independent archive check also flagged one disputed training label.",
@@ -55,15 +61,9 @@
       "detail": "Both recovered in 24 native Webb cutouts. One comparison object outranked the known lens in each field; this is not survey sensitivity.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-controls-0230/README.md",
       "at": "2026-12-04T10:35:24.135Z"
-    },
-    {
-      "title": "The second CANUCS alert remains unconfirmed",
-      "detail": "Two centered fits predict light that is not there. Small center shifts can fit two images, but the knots have no shared measured redshift or repeated structure.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0130/README.md",
-      "at": "2026-12-04T09:37:52.625Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -368,10 +368,5 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T15:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Reviewing the two filter tests and running the unchanged model on a fixed sample of fresh Webb cutouts nearby.",
-    "changed_at": "2026-12-04T14:33:10.080Z",
-    "valid_until": "2026-12-04T15:10:50.427Z"
-  }
+  "coordinator": null
 }

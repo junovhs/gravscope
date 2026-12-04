@@ -1,0 +1,137 @@
+{
+  "known": {
+    "rank_1_based": 1,
+    "score": 0.5191434621810913,
+    "filename": "benchmark-SPT0418.png"
+  },
+  "top_8_new": [
+    {
+      "catalog_id": 1214,
+      "ra_deg": 64.65784230523538,
+      "dec_deg": -47.875975681710386,
+      "mag_auto": 24.610091772515247,
+      "filename": "pilot-1214.png",
+      "sha256": "64b40aa1c148b829e5571738e0df02780ac130a935caf00ac2188cb1ba4c122f",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 1,
+      "rank_overall": 2,
+      "score": 0.49640727043151855
+    },
+    {
+      "catalog_id": 1035,
+      "ra_deg": 64.6777569152661,
+      "dec_deg": -47.87857531331546,
+      "mag_auto": 25.133993616976326,
+      "filename": "pilot-1035.png",
+      "sha256": "d046394a545ae9d0115eaadbacdd3015daa66d159a61abfb6cc8e35aa9da159b",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 2,
+      "rank_overall": 3,
+      "score": 0.4936580955982208
+    },
+    {
+      "catalog_id": 1839,
+      "ra_deg": 64.66106783195366,
+      "dec_deg": -47.867138010940295,
+      "mag_auto": 25.03726710315792,
+      "filename": "pilot-1839.png",
+      "sha256": "2f5da578f9cc5c42415369020363144368a2bbac8755b46d6095dfb1d4ccdfd0",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 3,
+      "rank_overall": 4,
+      "score": 0.4903053939342499
+    },
+    {
+      "catalog_id": 2056,
+      "ra_deg": 64.65484634457873,
+      "dec_deg": -47.86355082618061,
+      "mag_auto": 25.75616921237845,
+      "filename": "pilot-2056.png",
+      "sha256": "4e31710d1ceaedbec442664a6b600fe2beb205e9788b2bfe5d1dac8046fd2aa3",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 4,
+      "rank_overall": 5,
+      "score": 0.48443281650543213
+    },
+    {
+      "catalog_id": 1416,
+      "ra_deg": 64.6787208028149,
+      "dec_deg": -47.87273438223914,
+      "mag_auto": 26.433778682235793,
+      "filename": "pilot-1416.png",
+      "sha256": "54c440dfd60431e56d6c4cfd49101bd789aa15f0ed69f7de53ed6acaabf83219",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 5,
+      "rank_overall": 6,
+      "score": 0.4592271149158478
+    },
+    {
+      "catalog_id": 1159,
+      "ra_deg": 64.64860904379843,
+      "dec_deg": -47.87680187840466,
+      "mag_auto": 25.299259738076735,
+      "filename": "pilot-1159.png",
+      "sha256": "627c22c1bcf67badb00016fdf140f6388ae5aad97fddcfaa9f1d84430c2d185d",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 6,
+      "rank_overall": 7,
+      "score": 0.4590143859386444
+    },
+    {
+      "catalog_id": 1262,
+      "ra_deg": 64.6656577008639,
+      "dec_deg": -47.875158055874024,
+      "mag_auto": 24.404816939894886,
+      "filename": "pilot-1262.png",
+      "sha256": "5196bbe762bddb6fecabef4ebae24fbed5093a227099acfc42fa72251b27a54b",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 7,
+      "rank_overall": 8,
+      "score": 0.4520851671695709
+    },
+    {
+      "catalog_id": 991,
+      "ra_deg": 64.66255049112122,
+      "dec_deg": -47.87934216044298,
+      "mag_auto": 26.069726857499827,
+      "filename": "pilot-991.png",
+      "sha256": "6f248f7ba8bb0fc93fce71b9773b38737dacb7ed2862f5fbe2b68b561d8ef896",
+      "band_valid": [
+        50176,
+        50176,
+        50176
+      ],
+      "rank_new": 8,
+      "rank_overall": 9,
+      "score": 0.45008352398872375
+    }
+  ]
+}

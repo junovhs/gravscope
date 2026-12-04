@@ -1,0 +1,1 @@
+Before any pilot inference, the fixed shuffle, brightness limit, spacing and valid-coverage gate were exhausted at 33 distinct new positions. Retain every one of those 33, do not loosen selection, and retain the top-eight visual budget. The known control remains separately labeled. No model scores existed for this pilot when the amendment was made.
