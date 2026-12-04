@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:49:56.415Z",
-  "valid_until": "2026-12-04T01:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T01:17:35.257Z",
+  "valid_until": "2026-12-04T01:57:35.257Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 34,
@@ -12,22 +12,18 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Final preliminary Webb fields",
-      "state": "queued",
-      "detail": "Use a separately labeled band route in 0014−3025 and exclude previously reviewed sky in 0332−2745."
-    },
-    {
-      "title": "Review-budget calibration",
-      "state": "queued",
-      "detail": "Measure incremental localized recovery using actual sky backgrounds and previously untouched test data."
-    },
-    {
-      "title": "High-redshift spectroscopy search",
-      "state": "queued",
-      "detail": "Choose independent spectrum-backed foreground/background systems and test an observable science gain."
+      "title": "Published lens-detector validation",
+      "state": "working",
+      "detail": "Check ESA AnomalyMatch and a published Euclid model on genuine archival images. No custom fallback."
     }
   ],
   "results": [
+    {
+      "title": "Custom detection stopped",
+      "detail": "The 34 preliminary fields and five bounded passes were unvalidated discovery coverage; none is cleared.",
+      "href": "https://github.com/junovhs/gravscope/commit/b16a1aa114f512eea64860840be6af1ff827d250",
+      "at": "2026-12-04T01:17:35.257Z"
+    },
     {
       "title": "1526 adjacent Webb fields",
       "detail": "231 distinct visual centers across both pointings; measured 2.532 arcmin² of shared available sky. No new lens.",
@@ -51,15 +47,9 @@
       "detail": "The score located neither published arc in the tested bands and center offsets. This is not a completeness estimate.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/control-calibration-1630/README.md",
       "at": "2026-12-04T00:49:56.415Z"
-    },
-    {
-      "title": "34 preliminary fields, five deeper reviews",
-      "detail": "Two published fields remain without a preliminary wide pass. No confirmed new lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1630.md",
-      "at": "2026-12-04T00:49:56.415Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 45,
   "agents": [
     {
@@ -364,5 +354,10 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T01:30:00Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Custom detection stopped. Preparing an actual run of published lens software on public images.",
+    "changed_at": "2026-12-04T01:17:35.257Z",
+    "valid_until": "2026-12-04T01:57:35.257Z"
+  }
 }
