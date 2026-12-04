@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 11:30 a.m. PST — four-band matched review and full release staging
+- [Corpus v0.6](docs/webb-lens-corpus-v0.6/README.md): 419/461 qualified, 126/419 visually triaged and no definitive new labels; old model was not fit. A370 GGL-F gained a complete blind fourth band. Full author archive staging started; untrained checkpoint timing is engineering only.
+
 ## Decision rules
 - To advance a candidate, require a common-source model that predicts withheld pixels and does better than plausible non-lens competitors, with PSF and mask sensitivity documented. Predict unseen counterimages from the arc, not from their catalog positions. Check for absent predicted images, physically credible lens mass and redshift ordering, parity, and source consistency.
 - A catalog non-match means only not found in the tested catalogs and footprints. Merge observations at recorded coordinates, not display names. No scope involves public candidate submissions, observatory requests or disclosures on behalf of others.
