@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T05:11:47.011Z",
-  "valid_until": "2026-12-04T05:56:47.011Z",
+  "observed_at": "2026-12-04T05:15:47.870Z",
+  "valid_until": "2026-12-04T05:55:47.870Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Webb author archive intake",
       "state": "working",
-      "detail": "Verify label and footprint manifests, suspected training seeds, and selective access to original cutouts."
+      "detail": "69 labels and 614,015 cutout records verified. Testing selective downloads from the 40.8 GB ZIP."
     },
     {
       "title": "Published Webb model",
@@ -370,8 +370,8 @@
   "next_checkpoint_at": "2026-12-04T05:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Verifying the author-data handoff and testing whether original Webb cutouts can be retrieved without downloading the whole archive.",
-    "changed_at": "2026-12-04T05:11:47.011Z",
-    "valid_until": "2026-12-04T05:56:47.011Z"
+    "assignment": "Verified the author metadata and its 69 labels. Reading the published ZIP directory in bounded byte ranges to retrieve original cutouts.",
+    "changed_at": "2026-12-04T05:15:47.870Z",
+    "valid_until": "2026-12-04T05:55:47.870Z"
   }
 }
