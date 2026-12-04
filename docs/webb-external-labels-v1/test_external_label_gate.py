@@ -1,0 +1,34 @@
+import copy
+import unittest
+from external_label_gate import gate
+class GateTest(unittest.TestCase):
+    def setUp(self):
+        self.rows=[]; self.evidence={}
+        for i,(split,label) in enumerate((('train',0),('train',1),('test',0),('test',1))):
+            iid=f'example{i}'; sha=f'{i+1:064x}'; sid=f'system{i}'
+            self.rows.append(dict(image_id=iid,sha256=sha,split=split,binary_label=label,physical_system_id=sid,field_group=f'{split}_field',cohort='external'))
+            self.evidence[iid]=dict(kind='published',source_ref='test fixture only',source_row_id=iid,label_record_sha256=sha,physical_system_id=sid,label_domain='JWST',binary_label=label,image_sha256=sha)
+    def r(self):return gate(self.rows,self.evidence,'JWST')
+    def test_pass_structural_not_scientific(self):
+        got=self.r(); self.assertTrue(got['structural_gate_pass']);self.assertFalse(got['scientific_fit_authorized'])
+    def test_stage_flag_not_evidence(self):
+        self.rows[0].update(cohort='nominal_visual',admitted_for_author_RGB_train_pool=True)
+        self.assertEqual(self.r()['issues']['provisional_or_unlabeled_promoted'],1)
+    def test_other_domain_rejected(self):
+        self.evidence['example0']['label_domain']='Euclid'
+        self.assertEqual(self.r()['issues']['external_evidence_domain_or_identity_mismatch'],1)
+    def test_field_leakage_in_unlabeled_pool(self):
+        self.rows.append(dict(image_id='extra',sha256='e'*64,split='train',binary_label=None,field_group='test_field'))
+        self.assertEqual(self.r()['issues']['field_cross_split'],1)
+    def test_same_system_leakage(self):
+        self.rows[2].update(physical_system_id='system0')
+        self.assertEqual(self.r()['issues']['system_cross_split'],1)
+    def test_missing_evidence(self):
+        self.evidence.clear()
+        self.assertEqual(self.r()['issues']['external_evidence_missing'],4)
+        self.assertFalse(self.r()['structural_gate_pass'])
+    def test_null_is_not_binary(self):
+        self.rows[0]['binary_label']=None
+        self.assertEqual(self.r()['recorded_labels']['null'],1)
+        self.assertEqual(self.r()['issues']['empty_train_class_0'],1)
+if __name__=='__main__':unittest.main(verbosity=2)

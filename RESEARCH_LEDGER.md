@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 3:30 p.m. PST — external training-label verification
+- [Provenance gate](docs/webb-external-labels-v1/README.md): 84 rows checked, 10 prior positives, 74 nulls, zero binary negatives; structural gate fails with no pinned label registry. All 2,580 ECLIPSE X objects had zero cutout-center and released parent-footprint matches. The exact Euclid Q1 candidate CSV contained zero X. No model fit, scores, or scientific verdict; archive stage still active.
+
 ## 2026-12-04, 2:30 p.m. PST — native-band comparison adjudication
 - [Corpus v0.9](docs/webb-lens-corpus-v0.9/README.md): inspected 52 development cases (208 band views). 19 unique visually smooth provisional comparisons remain, but compact A7 has one and compact/extended B7 strata have none in the strict smooth subset. No fit-grade labels, model training, or new lens. The author data staging job still reports running.
 

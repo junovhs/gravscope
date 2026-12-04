@@ -1,0 +1,35 @@
+{
+  "checked_rows": 84,
+  "recorded_labels": {
+    "claimed_1": 10,
+    "null": 74
+  },
+  "accepted_unique_systems_by_split": {
+    "test": {
+      "0": 0,
+      "1": 0
+    },
+    "train": {
+      "0": 0,
+      "1": 0
+    },
+    "validation": {
+      "0": 0,
+      "1": 0
+    }
+  },
+  "issues": {
+    "external_evidence_missing": 10,
+    "empty_train_class_0": 1,
+    "empty_test_class_0": 1,
+    "empty_train_class_1": 1,
+    "empty_test_class_1": 1
+  },
+  "structural_gate_pass": false,
+  "scientific_fit_authorized": false,
+  "caveat": "Structural provenance check only. No label creation, coverage verification, scientific label approval or fit.",
+  "manifest_sha256": "c47e0892d6166b8f2316d0e6b01e4eefc1bdf92ef693f6f1e068a564a765d9c6",
+  "evidence_registry_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "evidence_registry_supplied": false,
+  "target_domain": "JWST"
+}

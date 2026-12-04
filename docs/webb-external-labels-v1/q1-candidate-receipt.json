@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.15003116",
+  "file": "q1_discovery_engine_lens_catalog.csv",
+  "bytes": 422423,
+  "sha256": "ee5e60cd507413eabf3da8ffa37a3c527212da00feb29083cf516a86d6f26877",
+  "md5_verified": true,
+  "rows": 2584,
+  "grades": {
+    "C": 2008,
+    "A": 309,
+    "B": 267
+  },
+  "published_q1_nonlenses": 6280,
+  "grade_x_rows_in_this_file": 0,
+  "scope": "Released candidate CSV only; no claim about unpublished data or other sources."
+}
