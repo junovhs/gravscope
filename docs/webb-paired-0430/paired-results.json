@@ -1,0 +1,55 @@
+{
+  "new_input_sha256": "b62cfa10244dfc75e49e22d81ee4ae3d27ea5b5ea5e416a50e953328405a8699",
+  "matched_n": 30,
+  "excluded": [],
+  "baseline_known_group_top_two": 0,
+  "replacement_known_group_top_two": 0,
+  "baseline_known_pooled_top_five": 0,
+  "replacement_known_pooled_top_five": 0,
+  "anchors": [
+    {
+      "file": "CRG-anchor.png",
+      "group": "CRG",
+      "role": "ambiguous_lookalike",
+      "original_pooled_rank": 18,
+      "baseline_pairedcohort_pooled_rank": 18,
+      "baseline_group_rank": 5,
+      "baseline_score": 0.49654412269592285,
+      "replacement_pooled_rank": 20,
+      "replacement_group_rank": 6,
+      "replacement_score": 0.5145070552825928,
+      "score_change": 0.017962932586669922,
+      "new_sha256": "050eb73313796c3ad408b8b70a26021ab984c6e8cefb8f42027d34add5a3d159"
+    },
+    {
+      "file": "ID14-anchor.png",
+      "group": "ID14",
+      "role": "published_positive",
+      "original_pooled_rank": 26,
+      "baseline_pairedcohort_pooled_rank": 26,
+      "baseline_group_rank": 9,
+      "baseline_score": 0.4593835473060608,
+      "replacement_pooled_rank": 9,
+      "replacement_group_rank": 4,
+      "replacement_score": 0.5510157346725464,
+      "score_change": 0.0916321873664856,
+      "new_sha256": "073e028d197c62908efa20d35cc4143ea2f2ed8acd4628ee652a9ad657828426"
+    },
+    {
+      "file": "ID16-anchor.png",
+      "group": "ID16",
+      "role": "published_positive",
+      "original_pooled_rank": 9,
+      "baseline_pairedcohort_pooled_rank": 9,
+      "baseline_group_rank": 3,
+      "baseline_score": 0.5350993871688843,
+      "replacement_pooled_rank": 10,
+      "replacement_group_rank": 3,
+      "replacement_score": 0.5499091148376465,
+      "score_change": 0.014809727668762207,
+      "new_sha256": "58867af0eff96c45f0b6c34489774b0b87d9b7eb8c5fe2a099f197f613499676"
+    }
+  ],
+  "other_median_score_change": 0.020437300205230713,
+  "caution": "Post-hoc paired image representation experiment. Brightness/stretch, band, and short-wave reduction are confounded. No generalization to raw search yield."
+}

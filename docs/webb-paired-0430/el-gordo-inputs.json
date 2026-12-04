@@ -1,0 +1,246 @@
+{
+  "catalog_uri": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F678%2FA3&-out.all&-out.max=unlimited",
+  "catalog_sha256": "3f84a31e82ef9f24ea18ded5fb3362347d8065e7fe77cc99fcd22e4e347cd0b5",
+  "catalog_rows": 402,
+  "matching_candidate_count": 81,
+  "products": {
+    "f150w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01176-o241_t012_nircam_clear-f150w_i2d.fits",
+      "bytes": 1290124800,
+      "sha256": "95413300662019c213c4c5f64182767005a146a8da66da70d4a3f866ad9bf164",
+      "shape": [
+        4573,
+        10073
+      ],
+      "units": "MJy/sr"
+    },
+    "f277w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01176-o241_t012_nircam_clear-f277w_i2d.fits",
+      "bytes": 306512640,
+      "sha256": "bfc284a12308d64d0593d11ea513b001f997f8bf68384986df13faae3fb3456a",
+      "shape": [
+        2204,
+        4963
+      ],
+      "units": "MJy/sr"
+    },
+    "f356w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01176-o241_t012_nircam_clear-f356w_i2d.fits",
+      "bytes": 306573120,
+      "sha256": "31937f95c50c422d513670f3a59ed33bbe77f89d44e51f2e6a4d0db385d087ed",
+      "shape": [
+        2204,
+        4964
+      ],
+      "units": "MJy/sr"
+    },
+    "f444w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01176-o241_t012_nircam_clear-f444w_i2d.fits",
+      "bytes": 306512640,
+      "sha256": "4acff2899506531b745aaacba99bcac1833efa29f203fa377ab5c4ebbdcf744f",
+      "shape": [
+        2204,
+        4963
+      ],
+      "units": "MJy/sr"
+    }
+  },
+  "inputs": [
+    {
+      "id": "known-EL-ANZUELO",
+      "ra": 15.7057851,
+      "dec": -49.2518014,
+      "z": 2.29,
+      "role": "published_positive",
+      "ap_f444_sum_surfacebrightness": 1745.4776611328125,
+      "separation_from_origin_arcsec": 0,
+      "log_brightness_distance": 0,
+      "renders": {
+        "long": {
+          "sha256": "9e5a96dc116d06983f69c0ab33cbaf7d1c97ade175ae08f11e05da54b92c47a1",
+          "name": "known-EL-ANZUELO.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010253.03-491510.23",
+      "ra": 15.7209434,
+      "dec": -49.2528427,
+      "z": 0.8703,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 1010.045654296875,
+      "separation_from_origin_arcsec": 35.81606344915069,
+      "log_brightness_distance": 0.5470327173993037,
+      "renders": {
+        "long": {
+          "sha256": "f64edea62f81f810d9d3bd76d1c211f770b5348b011eac318ff032ed6c89505c",
+          "name": "ACT0102-J010253.03-491510.23.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010252.46-491457.50",
+      "ra": 15.718563,
+      "dec": -49.2493061,
+      "z": 0.8731,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 607.8724365234375,
+      "separation_from_origin_arcsec": 31.341831288379616,
+      "log_brightness_distance": 1.0548184768834437,
+      "renders": {
+        "long": {
+          "sha256": "fe4745524eff0b0135e03c4dca5039223ca57fb54c5e84b5bf3360635e292d2b",
+          "name": "ACT0102-J010252.46-491457.50.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010250.50-491452.66",
+      "ra": 15.7104019,
+      "dec": -49.2479607,
+      "z": 0.8665,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 596.82861328125,
+      "separation_from_origin_arcsec": 17.574923551128457,
+      "log_brightness_distance": 1.0731535362407845,
+      "renders": {
+        "long": {
+          "sha256": "0e0e1b6c27fdb39fa0f016bc400195860a992d8e89767b3c713f2ab12cd495f2",
+          "name": "ACT0102-J010250.50-491452.66.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010251.01-491457.22",
+      "ra": 15.7125494,
+      "dec": -49.249228,
+      "z": 0.8576,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 477.85260009765625,
+      "separation_from_origin_arcsec": 18.39818125010427,
+      "log_brightness_distance": 1.2954812115474166,
+      "renders": {
+        "long": {
+          "sha256": "063ef32959a18e49b344c65c489078ea837d082681f943d2f1f91cc83846364d",
+          "name": "ACT0102-J010251.01-491457.22.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010252.89-491452.17",
+      "ra": 15.7203658,
+      "dec": -49.2478248,
+      "z": 0.8763,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 425.9092102050781,
+      "separation_from_origin_arcsec": 37.134228491643704,
+      "log_brightness_distance": 1.4105573265157356,
+      "renders": {
+        "long": {
+          "sha256": "c6de21e23560ccb734a45c6161af28f29a9aa9de0196b28035316815258f928f",
+          "name": "ACT0102-J010252.89-491452.17.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010251.19-491448.65",
+      "ra": 15.7132802,
+      "dec": -49.2468459,
+      "z": 0.8713,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 355.5452880859375,
+      "separation_from_origin_arcsec": 25.06959679747416,
+      "log_brightness_distance": 1.5911308947108087,
+      "renders": {
+        "long": {
+          "sha256": "b2b91c3354c3dc8cc2fa70b0f344f73ead4bcd14fdbf05d321f5fcab56874b26",
+          "name": "ACT0102-J010251.19-491448.65.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010255.28-491541.02",
+      "ra": 15.7303298,
+      "dec": -49.2613944,
+      "z": 0.8649,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 353.3878173828125,
+      "separation_from_origin_arcsec": 67.22028710725834,
+      "log_brightness_distance": 1.5972174417967315,
+      "renders": {
+        "long": {
+          "sha256": "b1a7241cb2f626be2bf32291b27cd46c6c0f66fd2b73a2c3f8a4f04447855b51",
+          "name": "ACT0102-J010255.28-491541.02.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010253.86-491500.87",
+      "ra": 15.7244166,
+      "dec": -49.2502426,
+      "z": 0.8587,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 270.8824462890625,
+      "separation_from_origin_arcsec": 44.14007874914033,
+      "log_brightness_distance": 1.8630985792472734,
+      "renders": {
+        "long": {
+          "sha256": "2443690f4ce0a9f5362171481d0723d1344c21c0640c907da1667ef1497a9355",
+          "name": "ACT0102-J010253.86-491500.87.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010252.17-491450.47",
+      "ra": 15.7173653,
+      "dec": -49.2473533,
+      "z": 0.8782,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 260.9067077636719,
+      "separation_from_origin_arcsec": 31.574768724906523,
+      "log_brightness_distance": 1.900620626580402,
+      "renders": {
+        "long": {
+          "sha256": "956ca69a48fed0279c465fa9658948c898cd164c779571694cc1182210ee7611",
+          "name": "ACT0102-J010252.17-491450.47.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010255.34-491521.74",
+      "ra": 15.7305862,
+      "dec": -49.2560395,
+      "z": 0.8722,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 260.3265380859375,
+      "separation_from_origin_arcsec": 60.24046442012155,
+      "log_brightness_distance": 1.9028467697589126,
+      "renders": {
+        "long": {
+          "sha256": "125a047d9de0b29e1a31ba3a38e139e0a3dde16ab1de6f9ac0ac3069dcf29a9e",
+          "name": "ACT0102-J010255.34-491521.74.png"
+        }
+      }
+    },
+    {
+      "id": "ACT0102-J010254.81-491527.76",
+      "ra": 15.7283631,
+      "dec": -49.257712,
+      "z": 0.8686,
+      "role": "unlabeled_spectroscopic_member",
+      "ap_f444_sum_surfacebrightness": 247.43487548828125,
+      "separation_from_origin_arcsec": 57.1598227892317,
+      "log_brightness_distance": 1.953636110443282,
+      "renders": {
+        "long": {
+          "sha256": "ab1046f343e1b9a28c7195fa982500c97b1ce3723afa1ddbdf0f2ab7f8022d6f",
+          "name": "ACT0102-J010254.81-491527.76.png"
+        }
+      }
+    }
+  ],
+  "paired_short_available": false,
+  "reference_sample": "El Anzuelo model origin; not necessarily photometric or single deflector centroid",
+  "width_arcsec": 3.78,
+  "grid": 224
+}

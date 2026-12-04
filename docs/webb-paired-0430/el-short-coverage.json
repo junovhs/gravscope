@@ -1,0 +1,152 @@
+{
+  "sha256": "95413300662019c213c4c5f64182767005a146a8da66da70d4a3f866ad9bf164",
+  "bytes": 1290124800,
+  "http_range": "bytes 415969244-1290124799/1290124800",
+  "deferred_shortwave_scores": true,
+  "rows": [
+    {
+      "id": "known-EL-ANZUELO",
+      "role": "published_positive",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010253.03-491510.23",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010252.46-491457.50",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010250.50-491452.66",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010251.01-491457.22",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010252.89-491452.17",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010251.19-491448.65",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010255.28-491541.02",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 49943,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 685
+      },
+      "all_valid": false,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010253.86-491500.87",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010252.17-491450.47",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010255.34-491521.74",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    },
+    {
+      "id": "ACT0102-J010254.81-491527.76",
+      "role": "unlabeled_spectroscopic_member",
+      "valid": 50176,
+      "total": 50176,
+      "neighbor_failures": {
+        "neighbor_outside": 0,
+        "neighbor_invalid_sci_or_rms_inbounds": 0
+      },
+      "all_valid": true,
+      "max_sci_rms_grid_difference_px": 0.0
+    }
+  ]
+}
