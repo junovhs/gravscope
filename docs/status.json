@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:33:19.393Z",
+  "observed_at": "2026-12-04T00:41:51.179Z",
   "valid_until": "2026-12-04T01:13:38.253Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 31,
     "published_fields": 36,
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 42,
+  "completed_agents": 43,
   "agents": [
     {
       "id": "jwst",
@@ -212,18 +212,12 @@
     {
       "id": "controls-1630",
       "title": "Measured red-arc controls",
-      "assignment": "Test archived known lenses against the search score without changing the selector.",
-      "changed_at": "2026-12-04T00:33:19.393Z",
-      "state": "running"
+      "assignment": "Unchanged score missed the arc location in 7 exact-band and 10 shared-band trials; this is not a recall estimate.",
+      "changed_at": "2026-12-04T00:41:51.179Z",
+      "state": "finished"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T20:33:31.243Z",
-      "agent": "NEXUS and Euclid overlap",
-      "event": "Finished",
-      "detail": "Reviewed six target and comparison neighborhoods and two published controls. The strongest apparent repeats failed."
-    },
     {
       "at": "2026-12-03T20:33:31.243Z",
       "agent": "Earlier BEACON sky, second pass",
@@ -361,6 +355,12 @@
       "agent": "Measured red-arc controls",
       "event": "Started",
       "detail": "Test archived known lenses against the search score without changing the selector."
+    },
+    {
+      "at": "2026-12-04T00:41:51.179Z",
+      "agent": "Measured red-arc controls",
+      "event": "Finished",
+      "detail": "Unchanged score missed the arc location in 7 exact-band and 10 shared-band trials; this is not a recall estimate."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
