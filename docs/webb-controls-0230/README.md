@@ -1,0 +1,29 @@
+# Two published lenses recovered in a small Webb transfer test
+December 4, 2026 · 2:30 a.m. PST checkpoint
+
+**Both known lenses ranked second in their own 12-object comparison sets.** This is encouraging for the three-long-band representation, not a survey sensitivity measurement. A comparison object ranked above the lens in each field. We found no new lens, did not clear a field, and did not train a new model.
+
+| Published system | Sky position (ICRS) | Field rank | Pooled rank | ESA score |
+|---|---|---:|---:|---:|
+| SPT2147−50 | 326.82921666667°, −50.59847222222° | 2/12 | 5/24 | 0.558104 |
+| SMACS J0723-SL | 110.8488458°, −73.4606771° | 2/12 | 2/24 | 0.568359 |
+
+SPT2147−50 is a dust-obscured lensed galaxy at z≈3.76 ([multi-band lens modeling](https://doi.org/10.1093/mnras/staf491), [observing coordinates, TEMPLATES](https://arxiv.org/abs/2312.10465)). SMACS J0723-SL is a compact, cluster-assisted galaxy-scale system with a 0.424″ Einstein radius, measured foreground z=0.3970 and a spectroscopically identified component at z=1.4792 ([Deng et al.](https://arxiv.org/abs/2503.02086)). These systems check different structures. Neither represents a typical blind-survey discovery on its own.
+
+![Exact detector representations, all 24 genuine Webb cutouts](control-review.jpg)
+
+## What ran
+
+- Downloaded and opened six exact public MAST NIRCam i2d products, F277W/F356W/F444W for each field (1,387,022,400 bytes total, SCI and WHT). The frozen manifest gives original URLs, SHA-256, units, dimensions, and pixel scales per file. Twenty-four 3.78″ cutouts, sampled on an identical 224² north-up grid after bilinear coverage checks, had all 50,176 positions supported by finite pixels and positive weights in all three bands. The display mapping is blue F277W / green F356W / red F444W, not the four-band mix used in the earlier CANUCS run.
+- Matched eleven comparison centers per field using published Grizli detection-catalog size and magnitude, without using lens scores. Matched catalogs, coordinates, exact input hashes and coverage are in [the manifest](frozen-inputs.json); [protocol](protocol.md) fixed top 2 per field and top 5 pooled in advance. The 22 comparison objects are **unlabeled**, not verified non-lenses.
+- Ran the [ESA AnomalyMatch code](https://github.com/esa/AnomalyMatch/tree/58d44f73ede20dc3b48c9709440488409d78e9aa) at revision `58d44f73ede20dc3b48c9709440488409d78e9aa` on CPU using `bash run.sh` with the unchanged local 24-step, six-positive checkpoint `ade09083609c2f87098de29f5a0c31dc10e3693b02e8888ef83fb4a659273ce0`. This is **not** the Dima et al. JWST task checkpoint. All 24 scored. The actual scores, field ranks, roles and input hashes are in [matched-scores.csv](matched-scores.csv). Image review: SMACS 3668 and SPT 1092 show continuous extended galaxy light; SMACS 4836 has a narrow disk-like profile. None of the three comparison objects in the pooled top five supplies visual evidence of repeat images. No secure negative labels assigned.
+- Checked the two systems and comparisons against all 226 local checkpoint training manifest positions. The listed positives are 54.38° and 66.56° from the closest local training item. The author release has **zero** cutout centers within 10″ of either system and **zero** rows carrying the relevant pointed-association names, but **two** released Stage 3 product polygons intersect the SPT center and **five** intersect the SMACS center. This is field-disjoint from the local training manifest, not proven blind against every unreleased author input or cycle. See [author-overlap.json](author-overlap.json).
+
+## Limits and next step
+
+2/2 on these deliberately selected positives is not a field completeness or false-alert rate. Neither score is a probability of lensing. No across-run model advantage is inferred, because the bands, cases and comparison sets differ. Keep known positives, likely lookalikes, and ambiguous systems separate. In particular, the [MACS0416 clumpy ring](https://arxiv.org/abs/2603.11575) at z=4.0148, catalog CANUCS 3100560, is the next candidate for a distinct ambiguity-control set. The paper favors a collision but does not fully rule out strong lensing. It was not scored here and must not be labeled a clean negative. The public footprint audit lists candidate MAST associations for that target. Extend the fixed-budget benchmark with genuinely difficult positives and similar lookalikes before interpreting any survey null result.
+
+To reproduce, arrange the six original products under `orig/` using the manifest filenames; record each HTTPS source in a matching `.url` file and its actual HTTP response as `200 <bytes> <resolved-url>` in `.http`. Download the two exact catalog files to the working directory. `prepare_controls.py` uses the prior [SCI/WHT grid checker](../canucs-external-2330/audit_native.py), staged as `../gravscope-canucs-2330/audit_native.py`. Then use `bash run.sh` and `summarize_controls.py` with the pinned ESA path, original training manifest and checkpoint as specified by those scripts. The published SHA-256 values are sufficient to verify the original archive bytes and rendered model inputs independently.
+
+### Exact rendered inputs
+The 24 detector PNGs and run metadata are archived in four numbered parts. Download [00](exact-inputs.zip.part-00), [01](exact-inputs.zip.part-01), [02](exact-inputs.zip.part-02) and [03](exact-inputs.zip.part-03); concatenate them in that order, for example `cat exact-inputs.zip.part-{00,01,02,03} > exact-inputs.zip`. The full 1,353,977-byte ZIP has SHA-256 `c086a014dafbfe31b5f0c70bddfcb64b63204949b97a46994775997dd39f5a2b`. The size/magnitude references are the closest catalog detections (0.405″ and 0.432″ away), used only as comparison-sampling proxies, not as independently established foreground identifications.

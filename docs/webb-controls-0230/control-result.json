@@ -1,0 +1,94 @@
+{
+  "locked_input_manifest_sha256": "373a81a2417317d06e8970df6438f4f5dd3e980d14d6b25ce4aefe04513a867b",
+  "upstream_git_revision": "58d44f73ede20dc3b48c9709440488409d78e9aa",
+  "checkpoint_sha256": "ade09083609c2f87098de29f5a0c31dc10e3693b02e8888ef83fb4a659273ce0",
+  "local_training_manifest_sha256": "24f8a69f8a8b87083b0585ef9e8c0500a7ee7e402b997f471d95971265cf6a18",
+  "local_training_rows_checked": 226,
+  "native_cutout_count": 24,
+  "positive_count": 2,
+  "comparison_count": 22,
+  "known_in_per_field_top_2": 2,
+  "known_in_pooled_top_5": 2,
+  "positives": [
+    {
+      "name": "SMACS0723SL-published.png",
+      "field": "SMACS0723SL",
+      "role": "published_positive",
+      "pooled_rank": 2,
+      "field_rank": 2,
+      "score": 0.5683594942092896,
+      "nearest_local_training_item": "DIMA-GS14262.jpg",
+      "nearest_local_training_arcsec": 195762.5828164074,
+      "input_sha256": "f69fac4258e15a78fc87afa53f5283cc45d2502bb0ecb4144aacbf03428d8485"
+    },
+    {
+      "name": "SPT2147-published.png",
+      "field": "SPT2147",
+      "role": "published_positive",
+      "pooled_rank": 5,
+      "field_rank": 2,
+      "score": 0.5581038594245911,
+      "nearest_local_training_item": "DIMA-GS14262.jpg",
+      "nearest_local_training_arcsec": 239631.03800510135,
+      "input_sha256": "38b29cf6b522c832fe2f833d30c55f6ed509f67562596ff3e4a1f096c212759d"
+    }
+  ],
+  "pooled_top_5": [
+    {
+      "name": "SMACS0723SL-3668.png",
+      "field": "SMACS0723SL",
+      "role": "unlabeled_catalog_comparison",
+      "pooled_rank": 1,
+      "field_rank": 1,
+      "score": 0.5779388546943665,
+      "nearest_local_training_item": "DIMA-GS14262.jpg",
+      "nearest_local_training_arcsec": 195735.33508907113,
+      "input_sha256": "45e4aa61593d4b007ca1ebd5341968eb313ba949795d105ec5620a3eaa3f1d9f"
+    },
+    {
+      "name": "SMACS0723SL-published.png",
+      "field": "SMACS0723SL",
+      "role": "published_positive",
+      "pooled_rank": 2,
+      "field_rank": 2,
+      "score": 0.5683594942092896,
+      "nearest_local_training_item": "DIMA-GS14262.jpg",
+      "nearest_local_training_arcsec": 195762.5828164074,
+      "input_sha256": "f69fac4258e15a78fc87afa53f5283cc45d2502bb0ecb4144aacbf03428d8485"
+    },
+    {
+      "name": "SMACS0723SL-4836.png",
+      "field": "SMACS0723SL",
+      "role": "unlabeled_catalog_comparison",
+      "pooled_rank": 3,
+      "field_rank": 3,
+      "score": 0.5677086710929871,
+      "nearest_local_training_item": "DIMA-GS14262.jpg",
+      "nearest_local_training_arcsec": 195708.48204584286,
+      "input_sha256": "928525f41e5882422f5866c47a7a510ef63f07d8325a6e0cd78463bd187bb71e"
+    },
+    {
+      "name": "SPT2147-1092.png",
+      "field": "SPT2147",
+      "role": "unlabeled_catalog_comparison",
+      "pooled_rank": 4,
+      "field_rank": 1,
+      "score": 0.5648022294044495,
+      "nearest_local_training_item": "DIMA-GS14262.jpg",
+      "nearest_local_training_arcsec": 239636.46917323774,
+      "input_sha256": "111b873c4e06d89bb313b0cb6864c8f16ed7b60a9e29d1cae54a45285af0e202"
+    },
+    {
+      "name": "SPT2147-published.png",
+      "field": "SPT2147",
+      "role": "published_positive",
+      "pooled_rank": 5,
+      "field_rank": 2,
+      "score": 0.5581038594245911,
+      "nearest_local_training_item": "DIMA-GS14262.jpg",
+      "nearest_local_training_arcsec": 239631.03800510135,
+      "input_sha256": "38b29cf6b522c832fe2f833d30c55f6ed509f67562596ff3e4a1f096c212759d"
+    }
+  ],
+  "caution": "Two handpicked known lenses plus locally similar unlabeled objects. No odd-score calibration, yield, false positive rate or blind-survey recall. Exposure metadata overlap with public author footprint list is tracked separately."
+}
