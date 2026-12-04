@@ -1,0 +1,26 @@
+{
+  "OTHER/publisher_A": {
+    "old_receipts": 9,
+    "previous_pixel_QA_rows": 9,
+    "existing_visual_flags": 5,
+    "prior_edge_QA_flag": 4
+  },
+  "OTHER/unlabeled": {
+    "old_receipts": 6,
+    "previous_pixel_QA_rows": 6,
+    "existing_visual_flags": 1,
+    "prior_edge_QA_flag": 1
+  },
+  "COSMOS_WEB_PRIMER_COSMOS/publisher_A": {
+    "old_receipts": 18,
+    "previous_pixel_QA_rows": 18,
+    "existing_visual_flags": 3,
+    "prior_edge_QA_flag": 1
+  },
+  "COSMOS_WEB_PRIMER_COSMOS/unlabeled": {
+    "old_receipts": 3,
+    "previous_pixel_QA_rows": 3,
+    "existing_visual_flags": 1,
+    "prior_edge_QA_flag": 0
+  }
+}

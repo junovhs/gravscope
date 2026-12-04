@@ -1,0 +1,27 @@
+{
+  "requested": 60,
+  "acquired": 60,
+  "reviewed": 60,
+  "decisions": {
+    "ambiguous_unlabeled": 25,
+    "withhold_coverage": 2,
+    "nominal_visual": 26,
+    "withhold_blend_artifact": 5,
+    "hard_visual": 2
+  },
+  "nominal_draw": {
+    "ambiguous_unlabeled": 18,
+    "withhold_coverage": 1,
+    "nominal_visual": 19,
+    "withhold_blend_artifact": 2
+  },
+  "extended_draw": {
+    "hard_visual": 2,
+    "ambiguous_unlabeled": 7,
+    "nominal_visual": 7,
+    "withhold_blend_artifact": 3,
+    "withhold_coverage": 1
+  },
+  "artifact_sha256": "5fa899a8b798876439a8dac59197620ce9101675819d01dc0738e5eab4ce8d4f",
+  "artifact_bytes": 4479378
+}

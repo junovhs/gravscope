@@ -1,0 +1,77 @@
+{
+  "scope": "Two actual complete original stage 3 F444W mosaics streamed transiently; no fit or scoring and no four-band holdout yet",
+  "products": [
+    {
+      "product": "jw01355-o003_t012_nircam_clear-f444w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o003_t012_nircam_clear-f444w_i2d.fits",
+      "download_curl_exit": 0,
+      "bytes_read": 330995520,
+      "sha256": "4249f20ef20f0dcb46c49657b8563c7d7105f4e7538a55be6c25b13a6a8cf3b7",
+      "native_science_shape_yx": [
+        2365,
+        4995
+      ],
+      "crval_reference_deg": [
+        186.7137333333,
+        21.8722138889
+      ],
+      "center_x_y_native_minus0": [
+        1597.7943524219754,
+        1747.2499418408822
+      ],
+      "center_x_y_integer": [
+        1598,
+        1747
+      ],
+      "native_roi_shape_yx": [
+        301,
+        301
+      ],
+      "roi_arcsec_approx": 18.93790040960465,
+      "valid_science_positive_weight": 90601,
+      "samples": 90601,
+      "science_bunit": "MJy/sr",
+      "filter_primary": "F444W",
+      "cal_ver": "3.0.0",
+      "holdout_ready": false,
+      "caveat": "actual original Stage3 file streamed in memory for single-band coverage only; no model inputs generated or scored; include other bands and definitive source/deflector center before admission"
+    },
+    {
+      "product": "jw01355-o009_t009_nircam_clear-f444w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f444w_i2d.fits",
+      "download_curl_exit": 0,
+      "bytes_read": 143939520,
+      "sha256": "921513c129fa4e2b086c38783016deb4b7f622478eb65b8baabdf5dadaaa0cd4",
+      "native_science_shape_yx": [
+        2328,
+        2205
+      ],
+      "crval_reference_deg": [
+        260.9016916667,
+        34.198525
+      ],
+      "center_x_y_native_minus0": [
+        583.2192609194419,
+        683.6033427332272
+      ],
+      "center_x_y_integer": [
+        583,
+        684
+      ],
+      "native_roi_shape_yx": [
+        265,
+        265
+      ],
+      "roi_arcsec_approx": 16.696229993184833,
+      "valid_science_positive_weight": 70225,
+      "samples": 70225,
+      "science_bunit": "MJy/sr",
+      "filter_primary": "F444W",
+      "cal_ver": "3.0.0",
+      "holdout_ready": false,
+      "caveat": "Actual original Stage 3 file streamed in memory for single-band coverage only. No model inputs generated or scored. Other bands and definitive source/deflector center remain before admission."
+    }
+  ],
+  "total_bytes_read": 474935040,
+  "active_holdout_admissions": 0
+}

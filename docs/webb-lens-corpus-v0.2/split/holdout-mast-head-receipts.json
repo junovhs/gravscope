@@ -1,0 +1,62 @@
+{
+  "scope": "Verified HTTP headers only, not native pixel admission",
+  "products": [
+    {
+      "input": "jw01355-o003_t012_nircam_clear-f115w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o003_t012_nircam_clear-f115w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 1389398400,
+      "error": null
+    },
+    {
+      "input": "jw01355-o003_t012_nircam_clear-f150w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o003_t012_nircam_clear-f150w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 1389395520,
+      "error": null
+    },
+    {
+      "input": "jw01355-o003_t012_nircam_clear-f277w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o003_t012_nircam_clear-f277w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 331136640,
+      "error": null
+    },
+    {
+      "input": "jw01355-o003_t012_nircam_clear-f444w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o003_t012_nircam_clear-f444w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 330995520,
+      "error": null
+    },
+    {
+      "input": "jw01355-o009_t009_nircam_clear-f115w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f115w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 625884480,
+      "error": null
+    },
+    {
+      "input": "jw01355-o009_t009_nircam_clear-f150w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f150w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 625884480,
+      "error": null
+    },
+    {
+      "input": "jw01355-o009_t009_nircam_clear-f277w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f277w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 144000000,
+      "error": null
+    },
+    {
+      "input": "jw01355-o009_t009_nircam_clear-f444w_i2d.fits",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f444w_i2d.fits",
+      "reported_http": 200,
+      "length_header_bytes": 143939520,
+      "error": null
+    }
+  ],
+  "metadata_sum_bytes": 4980634560
+}

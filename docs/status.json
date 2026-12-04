@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T15:29:48.036Z",
-  "valid_until": "2026-12-04T16:00:44.789Z",
-  "state": "working",
-  "active_agents": 1,
+  "observed_at": "2026-12-04T15:30:46.619Z",
+  "valid_until": "2026-12-04T16:50:00.000Z",
+  "state": "queued",
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,22 +16,28 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Published lens intake",
-      "state": "working",
-      "detail": "Retrieve remaining relevant original Webb PNGs and check real image support."
+      "title": "Make Webb corpus usable",
+      "state": "queued",
+      "detail": "Add more model-backed systems and reviewed ordinary examples; the first tranche has actual image receipts and labels."
     },
     {
-      "title": "Comparison image review",
-      "state": "working",
-      "detail": "Prepare ordinary, difficult and unlabeled examples without treating uncertain objects as negatives."
+      "title": "Build independent evaluations",
+      "state": "queued",
+      "detail": "Finish native coverage and reserve a separate compact field. Two SGAS controls each have one verified band."
     },
     {
-      "title": "Split and provenance audit",
-      "state": "working",
-      "detail": "Freeze fields for independent tests and group duplicate physical systems."
+      "title": "Published JWST weights",
+      "state": "queued",
+      "detail": "Exact task weights, run configuration and per-cycle manifests remain unavailable; inquiry not sent."
     }
   ],
   "results": [
+    {
+      "title": "Ten training positives admitted; 108 new images reviewed",
+      "detail": "The first exact-image tranche includes 26 ordinary and two tentative lookalikes plus 46 unlabeled. No scoring or new fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.2/README.md",
+      "at": "2026-12-04T15:30:46.619Z"
+    },
     {
       "title": "Known dusty lens first; 33 neighboring cutouts scored",
       "detail": "The published ring ranked first in both filter mixes. None of the eight new views inspected showed convincing repeated structure.",
@@ -55,16 +61,10 @@
       "detail": "Both MACS0416 galaxy-scale anchors landed outside the top two in their neighborhoods. The ring-shaped comparison remains unresolved.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-hard-controls-0330/README.md",
       "at": "2026-12-04T11:36:29.346Z"
-    },
-    {
-      "title": "Two published lenses reached the top two in their fields",
-      "detail": "Both recovered in 24 native Webb cutouts. One comparison object outranked the known lens in each field; this is not survey sensitivity.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-controls-0230/README.md",
-      "at": "2026-12-04T10:35:24.135Z"
     }
   ],
-  "coordinator_active": true,
-  "completed_agents": 47,
+  "coordinator_active": false,
+  "completed_agents": 48,
   "agents": [
     {
       "id": "jwst",
@@ -237,9 +237,9 @@
     {
       "id": "corpus-split-0730",
       "title": "Training and test split audit",
-      "assignment": "Grouping repeated systems and protecting independent test fields.",
-      "state": "working",
-      "changed_at": "2026-12-04T15:20:36Z"
+      "assignment": "Froze the split and quarantine rules. Verified one native band in each of two reserves; zero complete holdouts admitted.",
+      "state": "finished",
+      "changed_at": "2026-12-04T15:30:46.619Z"
     }
   ],
   "agent_events": [
@@ -416,13 +416,14 @@
       "agent": "Nominal and lookalike intake",
       "event": "Finished",
       "detail": "Acquired and reviewed 60 exact author images: 26 ordinary, two visual lookalikes, 25 unlabeled and seven withheld."
+    },
+    {
+      "at": "2026-12-04T15:30:46.619Z",
+      "agent": "Training and test split audit",
+      "event": "Finished",
+      "detail": "Froze the split and quarantine rules. Verified one native band in each of two reserves; zero complete holdouts admitted."
     }
   ],
   "next_checkpoint_at": "2026-12-04T16:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Assembling the verified dataset manifest: positive and comparison reviews are complete, and independent holdout coverage is being checked.",
-    "changed_at": "2026-12-04T15:29:48.036Z",
-    "valid_until": "2026-12-04T16:00:44.789Z"
-  }
+  "coordinator": null
 }
