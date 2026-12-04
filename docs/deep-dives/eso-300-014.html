@@ -16,7 +16,7 @@
 .eso-compare__tools{position:absolute;z-index:2;top:clamp(8px,1.4vw,16px);right:clamp(8px,1.4vw,16px);padding:8px;background:rgba(10,12,16,.93);border:1px solid #ffffff36;border-radius:8px;color:#f4f6fa;box-shadow:0 2px 12px #0009}
 .eso-compare__tools button{display:flex;gap:7px;align-items:center;justify-content:center;width:100%;min-height:36px;padding:6px 10px;border:1px solid #ffffff50;border-radius:5px;background:#20252d;color:#fff;font:600 .78rem/1.25 system-ui,sans-serif;cursor:pointer}
 .eso-compare__tools button:hover{background:#36404d}
-.eso-compare__tools button:focus-visible,.eso-compare__blend input:focus-visible,.eso-motion summary:focus-visible{outline:2px solid #a7d1ff;outline-offset:3px}
+.eso-compare__tools button:focus-visible,.eso-compare__blend input:focus-visible{outline:2px solid #a7d1ff;outline-offset:3px}
 .eso-compare__blend{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:7px;font:500 .67rem/1.2 system-ui,sans-serif;white-space:nowrap}
 .eso-compare__blend input{width:clamp(65px,10vw,112px);accent-color:#d8e6fa;margin:0;cursor:pointer}
 .eso-compare__label{position:absolute;bottom:10px;left:10px;z-index:2;padding:5px 8px;background:#080a0ddc;color:#fff;border:1px solid #ffffff26;border-radius:4px;font:600 .68rem/1.2 system-ui,sans-serif;letter-spacing:.045em;text-transform:uppercase;pointer-events:none}
@@ -24,9 +24,23 @@
 .eso-compare__caption span{display:block;margin-top:.3rem}
 .eso-compare__caption .eso-compare__credit{font-size:.78rem}
 .eso-compare__notice{font-size:.8rem;color:var(--muted);margin:.5rem 0 0}
-.eso-motion{margin:2rem 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.eso-motion summary{cursor:pointer;padding:.95rem 0;font-weight:600}
-.eso-motion .editorial-block{padding:0 0 .9rem}
+.eso-story{max-width:78ch;margin:0 auto}
+.eso-story__section{padding:1.8rem 0;border-bottom:1px solid var(--line)}
+.eso-story__section h2{font-size:clamp(1.3rem,2.5vw,1.85rem);line-height:1.25;margin:0 0 .85rem;letter-spacing:-.025em}
+.eso-story__section p{font-size:1rem;line-height:1.72;color:var(--sub);margin:0 0 .9rem}
+.eso-story__section p:last-child{margin-bottom:0}
+.eso-technical{margin:1.2rem 0;padding:.1rem .1rem .1rem 1rem;border-left:2px solid var(--accent)}
+.eso-technical summary{cursor:pointer;padding:.65rem 0;font-weight:650;font-size:.86rem;color:var(--text)}
+.eso-technical summary:focus-visible{outline:2px solid #a7d1ff;outline-offset:3px}
+.eso-technical .eso-technical__body{padding:.15rem 0 .7rem}
+.eso-technical p{font-size:.88rem;line-height:1.65;margin:0 0 .8rem}
+.eso-technical p:last-child{margin-bottom:0}
+.eso-technical dl{margin:0 0 .9rem}
+.eso-technical dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.35rem .8rem;border-bottom:1px solid var(--line);padding:.55rem 0}
+.eso-technical dt{color:var(--muted);font-size:.8rem}
+.eso-technical dd{margin:0;font-size:.86rem;overflow-wrap:anywhere}
+.eso-story__section:last-child{border-bottom:0;padding-bottom:0}
+@media(max-width:520px){.eso-story__section{padding:1.35rem 0}.eso-technical{padding-left:.75rem}.eso-technical dl div{grid-template-columns:1fr;gap:.2rem}}
 .eso-compare__stage [hidden],.eso-compare__notice[hidden]{display:none!important}
 @media(max-width:520px){.eso-compare__tools{padding:5px;top:7px;right:7px}.eso-compare__tools button{min-height:36px;font-size:.7rem;padding:4px 7px}.eso-compare__blend{gap:4px;font-size:.6rem;margin-top:5px}.eso-compare__blend input{width:65px}.eso-compare__label{bottom:6px;left:6px;font-size:.58rem}}
 @media(prefers-reduced-motion:reduce){.eso-compare__stage .eso-compare__new{transition:none}}
@@ -55,7 +69,7 @@
   <header class="portrait-heading">
    <h1 id="eso-title">ESO 300-014</h1>
    <div class="cs-meta-line"><span>PGC 11812 / LEDA 11812</span><span>MCG -07-07-007</span><span>Eridanus · Magellanic spiral</span></div>
-   <p class="lede">ESO 300-014, also cataloged as PGC 11812, is a late-type Magellanic spiral galaxy in the southern constellation Eridanus, about 32–33 million light-years from Earth.</p>
+   <p class="lede">The light in this photograph began its journey to Earth about 33 million years ago. Until recently, the best image of this galaxy we could find online showed little more than a soft blue glow. By combining observations from two telescopes, we can now see bright knots scattered across its disk and a remarkable number of galaxies in the sky behind it.</p>
   </header>
   <figure class="cs-stage portrait-stage" id="image-comparison">
    <div class="eso-compare__stage" id="eso-compare-stage">
@@ -68,9 +82,9 @@
     <span class="eso-compare__label" id="eso-compare-label" aria-live="polite">Euclid + DECam</span>
    </div>
    <p class="eso-compare__notice" id="eso-compare-notice" hidden>The image comparison is unavailable. The modern portrait is shown; see the <a href="https://cseligman.com/text/atlas/pgc11a.htm">original atlas reference</a> for the earlier view.</p>
-   <figcaption class="eso-compare__caption">The same galaxy, in two generations of astronomical imaging. Use the top-right switch to see the earlier view, or blend the two registered images.
+   <figcaption class="eso-compare__caption">Try the switch in the top-right corner to see how the galaxy looked in the earlier photograph. Drag the slider to blend the two images. We have aligned the same patch of sky so you can compare it directly.
     <span class="eso-compare__credit"><strong>Earlier DSS:</strong> <a href="https://cseligman.com/text/atlas/pgc11a.htm">Courtney Seligman’s Celestial Atlas, PGC 11812</a> · Digitized Sky Survey, STScI, UK Schmidt Telescope photographic surveys and original plate copyright holders. <a href="https://archive.stsci.edu/publishing/data-use">DSS data-use policy</a> · <a href="https://stdatu.stsci.edu/dss/acknowledging.html">DSS acknowledgments</a>.</span>
-    <span class="eso-compare__credit"><strong>New:</strong> Gravscope processing of ESA Euclid DR1 and DESI Legacy Imaging Surveys / DECam. The two display images are aligned and cropped to common coverage, not calibrated for astrometry. The full uncropped modern image is available below.</span>
+    <span class="eso-compare__credit"><strong>New:</strong> Gravscope processing of ESA Euclid DR1 and DESI Legacy Imaging Surveys / DECam. Both views show the same cropped region of sky. The complete modern image is available below in 8K.</span>
    </figcaption>
   </figure>
   <div class="btn-row">
@@ -84,46 +98,76 @@
    <div><dt>Blue magnitude</dt><dd>12.2</dd><span>Go Astronomy PGC listing</span></div>
    <div><dt>Redshift</dt><dd>0.00319</dd><span>Recession velocity ~955 km/s · SIMBAD</span></div>
   </dl>
-  <div class="editorial-cols">
-   <section class="editorial-block" id="catalog-identifiers">
-    <h2>One galaxy, many names</h2>
-    <p>ESO 300-014 (also written ESO 300-14 or ESO 300-G014) is the same object as <strong>PGC 11812</strong> in the Principal Galaxies Catalogue and <strong>LEDA 11812</strong> in HyperLEDA. These are cross-identifiers, not separate galaxies.</p>
-    <p>Other searchable catalog names include MCG -07-07-007, AM 0307-411 (AM 307-411 in the Arp–Madore catalog), HIPASS J0309-41, SINGG HIPASS J0309-41, ESO-LV 300-0140, AGC 22370, SGC 030747-4113.2, NBG 0307-41 and APMBGC 300-058+061.</p>
-    <p><strong>Coordinates (ICRS/J2000):</strong> RA 03h 09m 38.398s, Dec −41° 01′ 54.23″. HyperLEDA’s mean morphological type, as listed by Go Astronomy, is SABm (Magellanic spiral); the Celestial Atlas lists SA(s)d m from the Spitzer Survey of Stellar Structure in Galaxies. Catalog classifications and brightness measurements can differ.</p>
-    <p><a href="https://simbad.harvard.edu/simbad/sim-id?Ident=ESO+300-14">SIMBAD object record and full cross-identifiers</a> · <a href="https://go-astronomy.com/catalogs/pgc-11501-12000.php">Go Astronomy: PGC 11812 catalog listing</a> · <a href="https://go-astronomy.com/arp-madore-galaxy.php?Gal=360">Go Astronomy: AM 307-411</a></p>
+  <div class="eso-story">
+   <section class="eso-story__section" id="earlier-imagery">
+    <h2>From a faint blue glow to a galaxy full of detail</h2>
+    <p>Compare the two photographs above. In the older one, it is easy to recognize the galaxy's overall shape, but much of its structure blends together. In the new image, the blue light breaks up into bright knots, the disk comes into focus, and tiny galaxies appear all around it.</p>
+    <p>The earlier photograph is a Digitized Sky Survey image published in <a href="https://cseligman.com/text/atlas/pgc11a.htm">Courtney Seligman's Celestial Atlas</a>. It was the best publicly available image we had found before making our portrait. We owe Seligman and the original survey teams credit for making that view available in the first place. The comparison uses the supplied atlas image, including its original label, alongside the new portrait.</p>
+    <p>The galaxy itself was already known. What has changed is how much of it we can see.</p>
    </section>
-   <section class="editorial-block" id="earlier-imagery">
-    <h2>Before the Gravscope portrait</h2>
-    <p>The best publicly available image we had found before preparing our Euclid and DECam portrait was a 12-arcminute-wide Digitized Sky Survey (DSS) view of PGC 11812 published in <strong>Courtney Seligman’s Celestial Atlas</strong>. The atlas page was last updated July 30, 2021.</p>
-    <p>Full credit for the earlier image reference goes to Courtney Seligman and the Celestial Atlas; the underlying astronomical imagery is credited to the Digitized Sky Survey, produced at the Space Telescope Science Institute (STScI), and its original photographic survey contributors. We are grateful for this freely viewable historical reference. The <a href="#image-comparison">registered comparison</a> uses a locally hosted copy of the supplied atlas reference so the viewer does not depend on external image requests. The label and attribution are retained.</p>
-    <p><a href="https://cseligman.com/text/atlas/pgc11a.htm">View the original PGC 11812 entry in the Celestial Atlas</a> · <a href="assets/eso-300-014-dss-reference.webp">View the credited DSS reference used here</a> · <a href="https://cseligman.com/text/atlas.htm">Courtney Seligman’s Celestial Atlas</a> · <a href="https://irsa.ipac.caltech.edu/data/DSS/overview.html">Digitized Sky Survey provenance</a> · <a href="https://archive.stsci.edu/publishing/data-use">DSS data-use and copyright information</a></p>
+   <section class="eso-story__section" id="galaxy-science">
+    <h2>How big is that little galaxy?</h2>
+    <p>ESO 300-014 is a small spiral galaxy in the southern constellation Eridanus. It looks narrow because we see its disk at an angle. But small is a relative term in astronomy. Based on one published estimate, a beam of light would take about 43,000 years to travel from one end of its visible disk to the other.</p>
+    <p>Galaxies do not have hard edges. If you use a fainter boundary, this galaxy measures roughly 66,000 light-years across. And even that does not tell the whole story. Radio astronomers have found that its disk of neutral hydrogen gas extends about 20 percent farther from the center than the visible disk measured in the same study.</p>
+    <p>We can even tell that the gas is rotating. The Green Bank Telescope recorded two peaks in its hydrogen signal, consistent with one side of the disk moving toward us while the other moves away. The photograph captures its appearance, but radio waves reveal something the eye cannot see: its motion and the gas extending beyond the starlight.</p>
+    <details class="eso-technical" id="size-measurements">
+     <summary>Technical note · Distance, optical diameter and H I kinematics</summary>
+     <div class="eso-technical__body">
+      <p>The <a href="https://go-astronomy.com/catalogs/pgc-11501-12000.php">Go Astronomy PGC listing</a> reports a HyperLEDA mean redshift-independent distance modulus of 30.04 (approximately 10.2 Mpc, or 33 million light-years), an angular extent of 4.5′ × 1.6′ and a position angle of 169°. The small-angle approximation gives a major-axis physical extent of approximately 43,000 light-years. The <a href="https://www.eso.org/sci/publications/messenger/archive/no.193-sep24/messenger-no193.pdf#page=32">VST-SMASH study (Table 1)</a> adopts 9.8 Mpc and a 7.08′ Holmberg diameter, giving approximately 66,000 light-years. The measurements use different optical boundary definitions, not a single physical edge.</p>
+      <p>The <a href="https://academic.oup.com/view-large/45503190">published H I/optical disk measurements</a> give the approximately 20% radial extension relative to the optical disk in that study. The double-peaked integrated H I profile is reported in the <a href="https://arxiv.org/abs/2101.07822">Green Bank Telescope study</a>. A double-horn profile is consistent with a rotating inclined gas disk; it is not a spatially resolved rotation curve.</p>
+     </div>
+    </details>
+   </section>
+   <section class="eso-story__section" id="image-processing">
+    <h2>How two telescopes made one portrait</h2>
+    <p>The space telescope Euclid supplies the fine detail. The Dark Energy Camera, a powerful camera on a telescope here on Earth, records the sky through different color filters. We lined up the observations so Euclid's sharp view and the color information could work together in one image.</p>
+    <p>There is a difference between revealing detail that a telescope actually recorded and inventing detail that was never there. This portrait uses real observations, with image processing to handle small gaps and distracting color around two bright stars. It is a composite made for viewing, not an unprocessed photograph or a substitute for the original scientific data.</p>
+    <details class="eso-technical">
+     <summary>Technical note · Observational inputs and image processing</summary>
+     <div class="eso-technical__body">
+      <p>The portrait uses the original Euclid VIS pixel grid as its high-resolution luminance reference, with three aligned Dark Energy Camera filters from DESI Legacy Imaging Surveys DR10 providing chromatic information. Processing includes interpolation of small missing-data regions and suppression of false color around two bright stars near the frame edge. The full display export is 7,680 × 4,320 pixels; export dimensions are not a measurement of independent resolving power.</p>
+      <p>Sources: <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">ESA Euclid DR1 archive</a> · <a href="https://www.legacysurvey.org/dr10/description/">DESI Legacy Imaging Surveys DR10</a>.</p>
+     </div>
+    </details>
+   </section>
+   <section class="eso-story__section" id="stellar-motion">
+    <h2>Could some of the stars have actually moved?</h2>
+    <p>Look at the bright points of light around the galaxy. Many of them are stars in our own Milky Way, much closer to us than ESO 300-014. Like the Sun, they travel through space. Given enough time between photographs, some nearby stars can appear to shift against the more distant galaxies behind them.</p>
+    <p>We aligned the two images and found five possible positional differences worth investigating. But an old photograph and a modern digital image do not render stars in quite the same way. A fuzzy old point of light might be two separate stars, for instance. Until we establish the exact dates of the original exposures and check the individual stars against Gaia's precise position measurements, we cannot tell which differences, if any, represent real movement.</p>
+    <details class="eso-technical">
+     <summary>Technical note · Preliminary image registration and astrometric validation</summary>
+     <div class="eso-technical__body">
+      <p>The supplied 750 × 750 DSS display was registered to the 1,920 × 1,080 modern display with a robust similarity transform: scale 2.400715, rotation −0.04837° in image coordinates, translation (+50.277, −359.634) modern display pixels. Of 122 detected DSS peaks in the modern frame interior, 76 reciprocal nearest-neighbor matches lie within 2.5 modern display pixels (median 1.08 pixels); five reciprocal matches have offsets of 6–20 pixels. Blending, chromatic morphology, PSF differences and registration residuals may mimic positional shifts. These are unverified associations, not proper-motion detections.</p>
+      <p><strong>Epoch limitations:</strong> The individual DSS plate dates and exact Euclid/DECam exposure dates remain unverified. Euclid DR1 Wide Survey observations span February 14, 2024 to May 21, 2025; DR1-Foundation was publicly released November 12, 2026. This is a release-wide range, not a confirmed observation epoch for this field. DSS composites may combine photographic plates taken at different epochs.</p>
+      <p>Calibrated follow-up requires original FITS headers, WCS validation, crossmatching to stationary extragalactic references and propagation of Gaia DR3 astrometry from J2016.0 to the individual exposure epochs, including proper motion and parallax. Archive queries could not be completed in the analysis environment. No Gaia identities, baseline, distances or motion vectors have been established.</p>
+      <p>Sources: <a href="https://archive.eso.org/dss/dss">ESO DSS archive</a> · <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid DR1 archive</a> · <a href="https://euclid.caltech.edu/page/euclid-dr1">Euclid DR1 dates</a> · <a href="https://www.gaia.ac.uk/data-releases/gaia-data-release-3/">Gaia DR3</a>.</p>
+     </div>
+    </details>
+   </section>
+   <section class="eso-story__section" id="catalog-identifiers">
+    <h2>Finding the same galaxy for yourself</h2>
+    <p>ESO 300-014 has several names because different astronomical surveys have cataloged it independently. Searching for PGC 11812, LEDA 11812 or MCG -07-07-007 will lead you to the same galaxy. It lies about 2.3 degrees east of the bright star Acamar in Eridanus. December is a good time to look for it from suitable southern latitudes, although its faint, spread-out light makes it a challenging telescope target.</p>
+    <details class="eso-technical">
+     <summary>Technical note · Full catalog identity and observing data</summary>
+     <div class="eso-technical__body">
+      <dl>
+       <div><dt>Primary identifiers</dt><dd>ESO 300-014; ESO 300-14; ESO 300-G014; PGC 11812; LEDA 11812; MCG -07-07-007</dd></div>
+       <div><dt>Other identifiers</dt><dd>AM 0307-411 (AM 307-411); HIPASS J0309-41; SINGG HIPASS J0309-41; ESO-LV 300-0140; AGC 22370; SGC 030747-4113.2; NBG 0307-41; APMBGC 300-058+061</dd></div>
+       <div><dt>Coordinates (ICRS/J2000)</dt><dd>RA 03h 09m 38.398s; Dec −41° 01′ 54.23″</dd></div>
+       <div><dt>Morphology</dt><dd>HyperLEDA mean SABm (Magellanic spiral); Celestial Atlas lists SA(s)d m from the Spitzer Survey of Stellar Structure in Galaxies.</dd></div>
+       <div><dt>Blue magnitude / redshift</dt><dd>12.2 / 0.00319 (recession velocity approximately 955 km/s)</dd></div>
+       <div><dt>Observing context</dt><dd>Eridanus; approximately 2.3° east of Acamar; December evening visibility. Go Astronomy suggests a telescope with an aperture of 8 inches or larger.</dd></div>
+      </dl>
+      <p>Sources: <a href="https://simbad.harvard.edu/simbad/sim-id?Ident=ESO+300-14">SIMBAD object record</a> · <a href="https://go-astronomy.com/catalogs/pgc-11501-12000.php">Go Astronomy PGC catalog</a> · <a href="https://go-astronomy.com/arp-madore-galaxy.php?Gal=360">Arp–Madore entry</a> · <a href="https://cseligman.com/text/atlas/pgc11a.htm">Celestial Atlas PGC 11812</a> · <a href="https://cseligman.com/text/atlas.htm">Courtney Seligman's Celestial Atlas</a> · <a href="https://irsa.ipac.caltech.edu/data/DSS/overview.html">DSS provenance</a>. <a href="assets/eso-300-014-dss-reference.webp">View the historical reference image used in the comparison.</a></p>
+     </div>
+    </details>
+   </section>
+   <section class="eso-story__section">
+    <h2>What makes this view remarkable</h2>
+    <p>There is more going on in this little patch of sky than a single photograph can ever show. One telescope gives us a clearer picture of a galaxy tens of millions of light-years away, radio observations reveal the invisible gas around it, and the foreground stars remind us that even the apparently fixed night sky is in motion.</p>
+    <p>ESO 300-014 was not a new discovery. But seeing a familiar object in a new way is one of the great pleasures of astronomy. The better our instruments become, the more questions we can ask about places we thought we already knew.</p>
    </section>
   </div>
-  <div class="editorial-cols">
-   <section class="editorial-block">
-    <h2>What we know about the galaxy</h2>
-    <p>The galaxy’s disk is tilted as we see it from Earth, which makes it look long and narrow in the image. Go Astronomy’s PGC listing gives an apparent size of 4.5′ × 1.6′ and a redshift-independent distance of about 33 million light-years, corresponding to a major axis of roughly 43,200 light-years. The VST-SMASH study reports a larger Holmberg diameter of 7.08′ at 9.8 Mpc (about 32 million light-years), equivalent to roughly 66,000 light-years. These are different definitions of the optical boundary, not a single exact physical edge.</p>
-    <p>For observers, the galaxy lies about 2.3° east of Acamar in Eridanus and is best placed in the evening sky in December. Go Astronomy suggests an 8-inch or larger telescope for the PGC entry; its faint extended structure is easier to appreciate in deep imaging.</p>
-    <p>Radio observations show that the galaxy’s disk of neutral hydrogen extends about 20 percent farther from the center than the visible disk measured in the same study. A separate study with the Green Bank Telescope found two peaks in the hydrogen signal, as expected when one side of a tilted disk rotates toward us and the other side rotates away.</p>
-    <p><a href="https://www.eso.org/sci/publications/messenger/archive/no.193-sep24/messenger-no193.pdf#page=32">VST-SMASH distance and Holmberg diameter (Table 1)</a> · <a href="https://academic.oup.com/view-large/45503190">Measurements of the gas and visible disks</a> · <a href="https://arxiv.org/abs/2101.07822">Green Bank Telescope study</a></p>
-   </section>
-   <section class="editorial-block">
-    <h2>How we made the image</h2>
-    <p>We used the original Euclid pixel grid for fine detail and aligned three filters from the Dark Energy Camera to add color. We filled small gaps in the image using nearby pixels and reduced false color around two bright stars at the edge of the frame.</p>
-    <p>The observations come from ESA’s Euclid Data Release 1 and the DESI Legacy Imaging Surveys.</p>
-    <p><a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid Data Release 1</a> · <a href="https://www.legacysurvey.org/dr10/description/">DESI Legacy Imaging Surveys Data Release 10</a></p>
-   </section>
-  </div>
-  <details class="eso-motion" id="stellar-motion">
-   <summary>Research note: have the foreground stars moved?</summary>
-   <div class="editorial-block">
-   <p>Nearby Milky Way stars can shift against distant background galaxies over decades. This is measurable in principle using multi-epoch astrometry, but the display overlay is not an astrometric calibration.</p>
-   <p>We registered the supplied 750 × 750 DSS display to the supplied 1,920 × 1,080 modern display using a robust similarity transform: scale 2.400715, rotation −0.04837° in image coordinates, and translation (+50.277, −359.634) modern display pixels. Of 122 old detected peaks in the modern frame interior, 76 reciprocal nearest-neighbor matches lie within 2.5 modern display pixels (median 1.08 pixels); five reciprocal matches have offsets between 6 and 20 pixels. Those are unverified associations, not proper-motion detections: blended sources, different PSFs, color, and residual registration errors can mimic shifts.</p>
-   <p><strong>Observation epochs:</strong> the individual DSS photographic plate dates and exact Euclid/DECam exposure dates are still unverified. Euclid DR1 Wide Survey observations span February 14, 2024 to May 21, 2025; DR1-Foundation was publicly released November 12, 2026. This range is release-wide, not a confirmed observation interval for this particular field. DSS images may combine plates taken at different epochs.</p>
-   <p>For a defensible motion measurement, retrieve the original plate FITS headers and Euclid/DECam observation records, match stars and stationary extragalactic references in calibrated WCS, and propagate Gaia DR3 astrometry from J2016.0 to each exposure epoch with proper motion and parallax. Until that can be done, no individual Gaia identities, elapsed baseline, distances or motion vectors are claimed. The archive query attempts could not be completed in the analysis environment.</p>
-   <p><a href="https://archive.eso.org/dss/dss">ESO DSS archive</a> · <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid DR1 archive</a> · <a href="https://euclid.caltech.edu/page/euclid-dr1">DR1 observation and release dates</a> · <a href="https://www.gaia.ac.uk/data-releases/gaia-data-release-3/">Gaia DR3 astrometry</a></p>
-  </div>
-  </details>
  </div>
 </article>
 </main>
