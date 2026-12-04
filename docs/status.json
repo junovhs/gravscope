@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T18:30:53.170Z",
+  "observed_at": "2026-12-04T18:31:09.667Z",
   "valid_until": "2026-12-04T19:15:53.170Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -27,7 +27,7 @@
     },
     {
       "title": "Evaluate independently",
-      "state": "queued",
+      "state": "working",
       "detail": "One compact and one extended known lens stay unviewed. Freeze the fit and review budget before either test."
     }
   ],
@@ -268,6 +268,13 @@
       "assignment": "Preserved one published compact Webb lens unviewed; rejected another whose native pixels were blank.",
       "state": "finished",
       "changed_at": "2026-12-04T17:40:00.668Z"
+    },
+    {
+      "id": "independent-controls-1030",
+      "title": "Test independent compact-lens archive coverage",
+      "assignment": "Verify whether a published, field-disjoint compact lens has real four-band Webb pixels before reserving it for blind tests.",
+      "state": "working",
+      "changed_at": "2026-12-04T18:31:09.667Z"
     }
   ],
   "agent_events": [
@@ -502,6 +509,14 @@
       "state": "finished",
       "changed_at": "2026-12-04T17:40:00.668Z",
       "at": "2026-12-04T17:40:00.668Z"
+    },
+    {
+      "id": "independent-controls-1030",
+      "title": "Test independent compact-lens archive coverage",
+      "assignment": "Verify whether a published, field-disjoint compact lens has real four-band Webb pixels before reserving it for blind tests.",
+      "state": "working",
+      "changed_at": "2026-12-04T18:31:09.667Z",
+      "at": "2026-12-04T18:31:09.667Z"
     }
   ],
   "next_checkpoint_at": "2026-12-04T19:30:00.000Z",
