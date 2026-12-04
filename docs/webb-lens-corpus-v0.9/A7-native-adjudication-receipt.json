@@ -1,0 +1,187 @@
+{
+  "395": {
+    "catalog_id": "555592",
+    "bands": [
+      {
+        "band": "F115W",
+        "local_background": 0.06999824196100235,
+        "annular_pixel_mad": 0.03651215508580208,
+        "core": 2.933886766433716,
+        "display_white": 5.175683212280274,
+        "valid": 9216
+      },
+      {
+        "band": "F150W",
+        "local_background": 0.07993197441101074,
+        "annular_pixel_mad": 0.0385918915271759,
+        "core": 3.4359307289123535,
+        "display_white": 5.790403032302857,
+        "valid": 9216
+      },
+      {
+        "band": "F277W",
+        "local_background": 0.051970597356557846,
+        "annular_pixel_mad": 0.022203538566827774,
+        "core": 2.2655060291290283,
+        "display_white": 2.678677296638489,
+        "valid": 9216
+      },
+      {
+        "band": "F444W",
+        "local_background": 0.026946067810058594,
+        "annular_pixel_mad": 0.011912482790648937,
+        "core": 1.4662142992019653,
+        "display_white": 1.450993859767914,
+        "valid": 9216
+      }
+    ]
+  },
+  "227": {
+    "catalog_id": "550641",
+    "bands": [
+      {
+        "band": "F115W",
+        "local_background": 0.006642228923738003,
+        "annular_pixel_mad": 0.02702040784060955,
+        "core": 0.8830762505531311,
+        "display_white": 1.1246498107910157,
+        "valid": 9216
+      },
+      {
+        "band": "F150W",
+        "local_background": 0.011397432535886765,
+        "annular_pixel_mad": 0.025658156722784042,
+        "core": 1.3408290147781372,
+        "display_white": 1.989480686187744,
+        "valid": 9216
+      },
+      {
+        "band": "F277W",
+        "local_background": 0.011888222768902779,
+        "annular_pixel_mad": 0.01575125753879547,
+        "core": 1.9221247434616089,
+        "display_white": 2.0815263748168946,
+        "valid": 9216
+      },
+      {
+        "band": "F444W",
+        "local_background": 0.011961218900978565,
+        "annular_pixel_mad": 0.015973562374711037,
+        "core": 1.0677380561828613,
+        "display_white": 0.9828129887580872,
+        "valid": 9216
+      }
+    ]
+  },
+  "338": {
+    "catalog_id": "547606",
+    "bands": [
+      {
+        "band": "F115W",
+        "local_background": 0.01047925278544426,
+        "annular_pixel_mad": 0.024122020229697227,
+        "core": 0.44396406412124634,
+        "display_white": 0.8256539404392242,
+        "valid": 9216
+      },
+      {
+        "band": "F150W",
+        "local_background": 0.010556448251008987,
+        "annular_pixel_mad": 0.023097889497876167,
+        "core": 0.7057307958602905,
+        "display_white": 1.4600983500480653,
+        "valid": 9216
+      },
+      {
+        "band": "F277W",
+        "local_background": 0.012326573953032494,
+        "annular_pixel_mad": 0.014542898163199425,
+        "core": 1.7258042097091675,
+        "display_white": 2.333746075630188,
+        "valid": 9216
+      },
+      {
+        "band": "F444W",
+        "local_background": 0.011148102581501007,
+        "annular_pixel_mad": 0.014759335666894913,
+        "core": 1.3173638582229614,
+        "display_white": 1.6023730158805847,
+        "valid": 9216
+      }
+    ]
+  },
+  "151": {
+    "catalog_id": "592199",
+    "bands": [
+      {
+        "band": "F115W",
+        "local_background": 0.03316013514995575,
+        "annular_pixel_mad": 0.026361845433712006,
+        "core": 0.9474055171012878,
+        "display_white": 3.6430882930755617,
+        "valid": 9216
+      },
+      {
+        "band": "F150W",
+        "local_background": 0.0394827201962471,
+        "annular_pixel_mad": 0.024067141115665436,
+        "core": 1.4804030656814575,
+        "display_white": 5.642004776000976,
+        "valid": 9216
+      },
+      {
+        "band": "F277W",
+        "local_background": 0.05133279785513878,
+        "annular_pixel_mad": 0.026530778035521507,
+        "core": 2.7877941131591797,
+        "display_white": 6.213556909561158,
+        "valid": 9216
+      },
+      {
+        "band": "F444W",
+        "local_background": 0.028673741966485977,
+        "annular_pixel_mad": 0.015158156864345074,
+        "core": 1.552821159362793,
+        "display_white": 3.1049474716186523,
+        "valid": 9216
+      }
+    ]
+  },
+  "249": {
+    "catalog_id": "536391",
+    "bands": [
+      {
+        "band": "F115W",
+        "local_background": 0.0214553102850914,
+        "annular_pixel_mad": 0.03328187018632889,
+        "core": 0.7856083512306213,
+        "display_white": 1.4646791338920593,
+        "valid": 9216
+      },
+      {
+        "band": "F150W",
+        "local_background": 0.021221069619059563,
+        "annular_pixel_mad": 0.03297092020511627,
+        "core": 1.3153876066207886,
+        "display_white": 2.641985106468201,
+        "valid": 9216
+      },
+      {
+        "band": "F277W",
+        "local_background": 0.027008678764104843,
+        "annular_pixel_mad": 0.028956495225429535,
+        "core": 2.625251054763794,
+        "display_white": 3.503667712211609,
+        "valid": 9216
+      },
+      {
+        "band": "F444W",
+        "local_background": 0.017398450523614883,
+        "annular_pixel_mad": 0.019127551466226578,
+        "core": 1.5260998010635376,
+        "display_white": 1.7680053234100341,
+        "valid": 9216
+      }
+    ]
+  }
+}
