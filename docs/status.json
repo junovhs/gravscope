@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-03T23:49:23.925Z",
-  "valid_until": "2026-12-04T00:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T00:28:38.253Z",
+  "valid_until": "2026-12-04T01:13:38.253Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 31,
@@ -59,7 +59,7 @@
       "at": "2026-12-03T23:49:23.925Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 42,
   "agents": [
     {
@@ -343,5 +343,10 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Checking native Webb coverage in the two adjacent 1526 fields and preparing independent lens controls.",
+    "changed_at": "2026-12-04T00:28:38.253Z",
+    "valid_until": "2026-12-04T01:13:38.253Z"
+  }
 }
