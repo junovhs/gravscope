@@ -1,0 +1,2 @@
+system_id,field,ra_deg,dec_deg,alias,separation_arcsec,local_control_label,quarantine_reason,next_evidence
+CEERS_56193,CEERS,214.888879,52.883553,CEERS J141933.3+525300,0.1095451834,anomaly,Dima Grade A conflicts with Ferrami lens-model exclusion; this system was used in existing local training,"Component-resolved spectroscopy or independent native WCS morphology and physical lens versus merger test"

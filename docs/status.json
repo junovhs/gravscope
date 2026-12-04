@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T13:34:07.346Z",
-  "valid_until": "2026-12-04T14:07:06.013Z",
-  "state": "working",
+  "observed_at": "2026-12-04T13:37:08.167Z",
+  "valid_until": "2026-12-04T14:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,22 +16,28 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
+      "title": "Webb training corpus",
+      "state": "queued",
+      "detail": "Find compact lenses in independent fields with all four real Webb bands. Keep the disputed CEERS object out of binary labels."
+    },
+    {
       "title": "CANUCS candidate verification",
       "state": "queued",
       "detail": "The second alert stays unconfirmed. Revisit only with a shared redshift or repeated resolved structure."
     },
     {
-      "title": "Webb training corpus",
-      "state": "queued",
-      "detail": "Next: add fresh compact lenses with full coverage in both filter sets; keep more obvious extended lenses separate."
-    },
-    {
       "title": "Published Webb model",
       "state": "queued",
-      "detail": "Exact author weights and complete configuration still unavailable. No new fit on the old six positives."
+      "detail": "Exact author weights still unavailable. No new fit on the old six positives."
     }
   ],
   "results": [
+    {
+      "title": "A known compact lens dropped from second to sixth",
+      "detail": "Changing one Webb band pushed the lens outside the review budget. An independent archive check also flagged one disputed training label.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-controls-0530/README.md",
+      "at": "2026-12-04T13:37:08.167Z"
+    },
     {
       "title": "Short-wave data helped one known lens, but neither passed",
       "detail": "Changing only the blue display channel moved ID14 from 26th to ninth. The extended El Anzuelo control ranked first in a separate 12-object test.",
@@ -55,15 +61,9 @@
       "detail": "Two centered fits predict light that is not there. Small center shifts can fit two images, but the knots have no shared measured redshift or repeated structure.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0130/README.md",
       "at": "2026-12-04T09:37:52.625Z"
-    },
-    {
-      "title": "A proposed CANUCS image pair did not hold up",
-      "detail": "The suspected counterimage has different relative line emission. Neither cataloged foreground lies between the two.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0030/README.md",
-      "at": "2026-12-04T08:30:22.517Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -368,10 +368,5 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T14:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Comparing paired Webb scores for a known compact lens and checking coverage and sample overlap in the eight released CEERS systems.",
-    "changed_at": "2026-12-04T13:34:07.346Z",
-    "valid_until": "2026-12-04T14:07:06.013Z"
-  }
+  "coordinator": null
 }

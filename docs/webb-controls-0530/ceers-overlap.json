@@ -1,0 +1,573 @@
+{
+  "metadata_rows": 614015,
+  "finite_coordinate_rows": 614015,
+  "footprint_entries": 3663,
+  "controls": [
+    {
+      "id": "CEERS141856+524528",
+      "coords": [
+        214.73166666666665,
+        52.75772222222222
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 567.6067670655076,
+      "nearest_release_centers": [
+        {
+          "entry": 108487,
+          "sep_arcsec": 207.42183028532284,
+          "row": {
+            "RA": 214.780146,
+            "DEC": 52.80732,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.780146-52.80732.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 109055,
+          "sep_arcsec": 208.62889321206376,
+          "row": {
+            "RA": 214.777755,
+            "DEC": 52.80853,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.777755-52.80853.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 108131,
+          "sep_arcsec": 209.20539006036535,
+          "row": {
+            "RA": 214.778564,
+            "DEC": 52.808442,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.778564-52.808442.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01345-o061_t043_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o061_t043_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o062_t049_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o061_t043_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o062_t049_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-o061_t043_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01345-o061_t043_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-o062_t049_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01345-o061_t043_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o062_t049_nircam_clear-f115w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "CEERS141857+524542",
+      "coords": [
+        214.73645833333333,
+        52.76179166666667
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 549.6245690542206,
+      "nearest_release_centers": [
+        {
+          "entry": 108487,
+          "sep_arcsec": 189.50499585909157,
+          "row": {
+            "RA": 214.780146,
+            "DEC": 52.80732,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.780146-52.80732.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 109055,
+          "sep_arcsec": 190.77603658090655,
+          "row": {
+            "RA": 214.777755,
+            "DEC": 52.80853,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.777755-52.80853.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 108131,
+          "sep_arcsec": 191.33443858303494,
+          "row": {
+            "RA": 214.778564,
+            "DEC": 52.808442,
+            "file_path": "astrodeep_jw01345-c1001_t023_nircam_clear-214.778564-52.808442.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01345-o061_t043_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o061_t043_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o062_t049_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o061_t043_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o062_t049_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-o061_t043_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01345-o061_t043_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-o062_t049_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01345-o061_t043_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o062_t049_nircam_clear-f115w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "CEERS141933+525301",
+      "coords": [
+        214.88887499999998,
+        52.883583333333334
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 0.10954518341342812,
+      "nearest_release_centers": [
+        {
+          "entry": 114428,
+          "sep_arcsec": 0.10954518341342812,
+          "row": {
+            "RA": 214.888879,
+            "DEC": 52.883553,
+            "file_path": "astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 114692,
+          "sep_arcsec": 1.8098878253943438,
+          "row": {
+            "RA": 214.889685,
+            "DEC": 52.883701,
+            "file_path": "astrodeep_jw01345-o002_t022_nircam_clear-214.889685-52.883701.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 114629,
+          "sep_arcsec": 2.776568211201802,
+          "row": {
+            "RA": 214.890146,
+            "DEC": 52.883502,
+            "file_path": "astrodeep_jw01345-o002_t022_nircam_clear-214.890146-52.883502.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 1,
+      "within_10arcsec": 32,
+      "author_stage3_polygons_at_center": [
+        "jw01345-o002_t022_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o002_t022_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-c1000_t022_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o002_t022_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o052_t022_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1000_t022_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-a3001_t022_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1000_t022_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1000_t022_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o064_t044_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o063_t050_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o064_t044_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o064_t044_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o063_t050_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o012_t026_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o002_t022_nircam_clear-f444w_i2d.fits.gz",
+        "jw02279-o001_t001_nircam_clear-f444w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-o002_t022_nircam_clear-f277w_i2d.fits.gz": 2893,
+        "jw01345-o002_t022_nircam_clear-f115w_i2d.fits.gz": 2893,
+        "jw01345-c1000_t022_nircam_clear-f150w_i2d.fits.gz": 2849,
+        "jw01345-o002_t022_nircam_clear-f150w_i2d.fits.gz": 2893,
+        "jw01345-o052_t022_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-c1000_t022_nircam_clear-f277w_i2d.fits.gz": 2849,
+        "jw01345-a3001_t022_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-c1000_t022_nircam_clear-f444w_i2d.fits.gz": 2849,
+        "jw01345-c1000_t022_nircam_clear-f115w_i2d.fits.gz": 2849,
+        "jw01345-o064_t044_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-o063_t050_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o064_t044_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01345-o064_t044_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o063_t050_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01345-o012_t026_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o002_t022_nircam_clear-f444w_i2d.fits.gz": 2893,
+        "jw02279-o001_t001_nircam_clear-f444w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "CEERS141938+525126",
+      "coords": [
+        214.90637499999997,
+        52.85721388888889
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 102.15897982303441,
+      "nearest_release_centers": [
+        {
+          "entry": 120156,
+          "sep_arcsec": 0.10985446342761972,
+          "row": {
+            "RA": 214.90642,
+            "DEC": 52.8572,
+            "file_path": "astrodeep_jw01345-o004_t024_nircam_clear-214.90642-52.8572.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 122718,
+          "sep_arcsec": 2.7538513247160226,
+          "row": {
+            "RA": 214.906463,
+            "DEC": 52.857977,
+            "file_path": "astrodeep_jw01345-o004_t024_nircam_clear-214.906463-52.857977.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 121045,
+          "sep_arcsec": 3.110764629730604,
+          "row": {
+            "RA": 214.90762,
+            "DEC": 52.85764,
+            "file_path": "astrodeep_jw01345-o004_t024_nircam_clear-214.90762-52.85764.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 1,
+      "within_10arcsec": 58,
+      "author_stage3_polygons_at_center": [
+        "jw01345-o004_t024_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o004_t024_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o004_t024_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-c1002_t024_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1002_t024_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-c1002_t024_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-c1002_t024_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o064_t044_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o063_t050_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o064_t044_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o064_t044_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o063_t050_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o012_t026_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o013_t025_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o004_t024_nircam_clear-f444w_i2d.fits.gz",
+        "jw06434-c1051_t000_nircam_clear-f444w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-o004_t024_nircam_clear-f150w_i2d.fits.gz": 2753,
+        "jw01345-o004_t024_nircam_clear-f277w_i2d.fits.gz": 2753,
+        "jw01345-o004_t024_nircam_clear-f115w_i2d.fits.gz": 2753,
+        "jw01345-c1002_t024_nircam_clear-f150w_i2d.fits.gz": 2585,
+        "jw01345-c1002_t024_nircam_clear-f115w_i2d.fits.gz": 2585,
+        "jw01345-c1002_t024_nircam_clear-f277w_i2d.fits.gz": 2585,
+        "jw01345-c1002_t024_nircam_clear-f444w_i2d.fits.gz": 2585,
+        "jw01345-o064_t044_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-o063_t050_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o064_t044_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01345-o064_t044_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o063_t050_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01345-o012_t026_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o013_t025_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o004_t024_nircam_clear-f444w_i2d.fits.gz": 2753,
+        "jw06434-c1051_t000_nircam_clear-f444w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "CEERS141956+525740",
+      "coords": [
+        214.9843333333333,
+        52.961333333333336
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 348.320471043834,
+      "nearest_release_centers": [
+        {
+          "entry": 104271,
+          "sep_arcsec": 0.09098209683781432,
+          "row": {
+            "RA": 214.984322,
+            "DEC": 52.961309,
+            "file_path": "astrodeep_jw01345-c1001_t021_nircam_clear-214.984322-52.961309.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 104828,
+          "sep_arcsec": 2.1727788834663464,
+          "row": {
+            "RA": 214.985118,
+            "DEC": 52.960958,
+            "file_path": "astrodeep_jw01345-c1001_t021_nircam_clear-214.985118-52.960958.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 104800,
+          "sep_arcsec": 2.8420764357372827,
+          "row": {
+            "RA": 214.9835,
+            "DEC": 52.960724,
+            "file_path": "astrodeep_jw01345-c1001_t021_nircam_clear-214.9835-52.960724.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 1,
+      "within_10arcsec": 64,
+      "author_stage3_polygons_at_center": [
+        "jw01345-c1002_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1002_t021_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-c1002_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1002_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f444w_i2d.fits.gz",
+        "jw05398-c1206_t000_nircam_clear-f444w_i2d.fits.gz",
+        "jw05398-c1207_t000_nircam_clear-f150w_i2d.fits.gz",
+        "jw05398-c1208_t000_nircam_clear-f277w_i2d.fits.gz",
+        "jw05398-c1208_t000_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-c1002_t021_nircam_clear-f115w_i2d.fits.gz": 430,
+        "jw01345-o001_t021_nircam_clear-f115w_i2d.fits.gz": 2144,
+        "jw01345-c1001_t021_nircam_clear-f444w_i2d.fits.gz": 2531,
+        "jw01345-c1002_t021_nircam_clear-f444w_i2d.fits.gz": 430,
+        "jw01345-c1001_t021_nircam_clear-f150w_i2d.fits.gz": 2531,
+        "jw01345-c1000_t021_nircam_clear-f150w_i2d.fits.gz": 528,
+        "jw01345-c1000_t021_nircam_clear-f115w_i2d.fits.gz": 528,
+        "jw01345-o001_t021_nircam_clear-f277w_i2d.fits.gz": 2144,
+        "jw01345-c1002_t021_nircam_clear-f277w_i2d.fits.gz": 430,
+        "jw01345-c1001_t021_nircam_clear-f115w_i2d.fits.gz": 2531,
+        "jw01345-c1000_t021_nircam_clear-f277w_i2d.fits.gz": 528,
+        "jw01345-o001_t021_nircam_clear-f150w_i2d.fits.gz": 2144,
+        "jw01345-c1002_t021_nircam_clear-f150w_i2d.fits.gz": 430,
+        "jw01345-c1001_t021_nircam_clear-f277w_i2d.fits.gz": 2531,
+        "jw01345-o001_t021_nircam_clear-f444w_i2d.fits.gz": 2144,
+        "jw01345-c1000_t021_nircam_clear-f444w_i2d.fits.gz": 528,
+        "jw05398-c1206_t000_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw05398-c1207_t000_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw05398-c1208_t000_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw05398-c1208_t000_nircam_clear-f115w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "CEERS141957+525926",
+      "coords": [
+        214.98874999999998,
+        52.99061666666667
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 442.1648321110595,
+      "nearest_release_centers": [
+        {
+          "entry": 112288,
+          "sep_arcsec": 0.09986584737874063,
+          "row": {
+            "RA": 214.988709,
+            "DEC": 52.990604,
+            "file_path": "astrodeep_jw01345-o001_t021_nircam_clear-214.988709-52.990604.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 112467,
+          "sep_arcsec": 0.8411069206775459,
+          "row": {
+            "RA": 214.989138,
+            "DEC": 52.990623,
+            "file_path": "astrodeep_jw01345-o001_t021_nircam_clear-214.989138-52.990623.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 112490,
+          "sep_arcsec": 2.3756523633447046,
+          "row": {
+            "RA": 214.989443,
+            "DEC": 52.991128,
+            "file_path": "astrodeep_jw01345-o001_t021_nircam_clear-214.989443-52.991128.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 2,
+      "within_10arcsec": 47,
+      "author_stage3_polygons_at_center": [
+        "jw01345-c1002_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1002_t021_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-c1002_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1002_t021_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-c1001_t021_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o001_t021_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-c1000_t021_nircam_clear-f444w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-c1002_t021_nircam_clear-f115w_i2d.fits.gz": 430,
+        "jw01345-o001_t021_nircam_clear-f115w_i2d.fits.gz": 2144,
+        "jw01345-c1001_t021_nircam_clear-f444w_i2d.fits.gz": 2531,
+        "jw01345-c1002_t021_nircam_clear-f444w_i2d.fits.gz": 430,
+        "jw01345-c1001_t021_nircam_clear-f150w_i2d.fits.gz": 2531,
+        "jw01345-c1000_t021_nircam_clear-f150w_i2d.fits.gz": 528,
+        "jw01345-c1000_t021_nircam_clear-f115w_i2d.fits.gz": 528,
+        "jw01345-o001_t021_nircam_clear-f277w_i2d.fits.gz": 2144,
+        "jw01345-c1002_t021_nircam_clear-f277w_i2d.fits.gz": 430,
+        "jw01345-c1001_t021_nircam_clear-f115w_i2d.fits.gz": 2531,
+        "jw01345-c1000_t021_nircam_clear-f277w_i2d.fits.gz": 528,
+        "jw01345-o001_t021_nircam_clear-f150w_i2d.fits.gz": 2144,
+        "jw01345-c1002_t021_nircam_clear-f150w_i2d.fits.gz": 430,
+        "jw01345-c1001_t021_nircam_clear-f277w_i2d.fits.gz": 2531,
+        "jw01345-o001_t021_nircam_clear-f444w_i2d.fits.gz": 2144,
+        "jw01345-c1000_t021_nircam_clear-f444w_i2d.fits.gz": 528
+      }
+    },
+    {
+      "id": "CEERS142021+525543",
+      "coords": [
+        215.08949999999996,
+        52.928644444444444
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 464.86051714497165,
+      "nearest_release_centers": [
+        {
+          "entry": 307721,
+          "sep_arcsec": 3.559302546173563,
+          "row": {
+            "RA": 215.089154,
+            "DEC": 52.927678,
+            "file_path": "astrodeep_jw06368-o047_t055_nircam_clear-215.089154-52.927678.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 308396,
+          "sep_arcsec": 3.7414348269008055,
+          "row": {
+            "RA": 215.089961,
+            "DEC": 52.927643,
+            "file_path": "astrodeep_jw06368-o047_t055_nircam_clear-215.089961-52.927643.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 308075,
+          "sep_arcsec": 5.176454069847478,
+          "row": {
+            "RA": 215.091604,
+            "DEC": 52.927967,
+            "file_path": "astrodeep_jw06368-o047_t055_nircam_clear-215.091604-52.927967.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 26,
+      "author_stage3_polygons_at_center": [
+        "jw01345-o066_t055_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o066_t055_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o065_t056_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o065_t056_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o016_t027_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o066_t055_nircam_clear-f115w_i2d.fits.gz",
+        "jw06434-c1055_t000_nircam_clear-f444w_i2d.fits.gz",
+        "jw06368-o047_t055_nircam_clear-f150w_i2d.fits.gz",
+        "jw06368-o047_t055_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-o066_t055_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-o066_t055_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01345-o065_t056_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01345-o065_t056_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o016_t027_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o066_t055_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw06434-c1055_t000_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw06368-o047_t055_nircam_clear-f150w_i2d.fits.gz": 851,
+        "jw06368-o047_t055_nircam_clear-f115w_i2d.fits.gz": 851
+      }
+    },
+    {
+      "id": "CEERS142032+525823",
+      "coords": [
+        215.1325,
+        52.97302777777778
+      ],
+      "nearest_local_training_id": "DIMA-CEERS56193.jpg",
+      "nearest_local_training_arcsec": 619.084987102103,
+      "nearest_release_centers": [
+        {
+          "entry": 307603,
+          "sep_arcsec": 37.49365091963003,
+          "row": {
+            "RA": 215.145569,
+            "DEC": 52.966207,
+            "file_path": "astrodeep_jw06368-o044_t056_nircam_clear-215.145569-52.966207.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 307260,
+          "sep_arcsec": 38.00573527876165,
+          "row": {
+            "RA": 215.146796,
+            "DEC": 52.966918,
+            "file_path": "astrodeep_jw06368-o044_t056_nircam_clear-215.146796-52.966918.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 307484,
+          "sep_arcsec": 38.36946423466218,
+          "row": {
+            "RA": 215.1452,
+            "DEC": 52.965605,
+            "file_path": "astrodeep_jw06368-o044_t056_nircam_clear-215.1452-52.965605.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01345-o066_t055_nircam_clear-f444w_i2d.fits.gz",
+        "jw01345-o066_t055_nircam_clear-f150w_i2d.fits.gz",
+        "jw01345-o065_t056_nircam_clear-f277w_i2d.fits.gz",
+        "jw01345-o065_t056_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o016_t027_nircam_clear-f115w_i2d.fits.gz",
+        "jw01345-o066_t055_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01345-o066_t055_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01345-o066_t055_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01345-o065_t056_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01345-o065_t056_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o016_t027_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01345-o066_t055_nircam_clear-f115w_i2d.fits.gz": 0
+      }
+    }
+  ],
+  "handoff_sha256": "081f286b4925a837bf1cb0cfc397768d4d92b1b1e0a56f7896d626fec6cc75ac",
+  "caution": "Point-in-polygon and center distances only; polygons may overlap blank pixels. This is not proof of train/cycle independence."
+}

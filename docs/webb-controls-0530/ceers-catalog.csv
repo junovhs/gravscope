@@ -1,0 +1,9 @@
+archive_id,name,ra_sex,dec_sex,reference_class,deflector_z,source_z,theta_e_arcsec
+CEERS141856+524528,CEERS J141855.6+524527,14:18:55.60,+52:45:27.80,photo-z veto,1.55 phot,1.61 phot,
+CEERS141857+524542,CEERS J141856.7+524542,14:18:56.75,+52:45:42.45,photo-z veto,,,
+CEERS141933+525301,CEERS J141933.3+525300,14:19:33.33,+52:53:00.90,lens-model veto,1.13 phot,1.51 phot,
+CEERS141938+525126,CEERS J141937.5+525125,14:19:37.53,+52:51:25.97,lens-model veto,,,
+CEERS141956+525740,CEERS J141956.2+525740,14:19:56.24,+52:57:40.80,photo-z and lens-model veto,,,
+CEERS141957+525926,CEERS J141957.3+525926,14:19:57.30,+52:59:26.22,photo-z and lens-model veto,,,
+CEERS142021+525543,CEERS J142021.4+525543,14:20:21.48,+52:55:43.12,lens-model veto,0.73 phot,4.21 phot,
+CEERS142032+525823,CEERS J142031.8+525822,14:20:31.80,+52:58:22.90,high confidence (SL2S grade B),0.380 spec,0.99 spec,0.95

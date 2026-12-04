@@ -1,0 +1,1061 @@
+{
+  "records": [
+    {
+      "archive_id": "CEERS141856+524528",
+      "name": "CEERS J141855.6+524527",
+      "ra_sex": "14:18:55.60",
+      "dec_sex": "+52:45:27.80",
+      "reference_class": "photo-z veto",
+      "deflector_z": "1.55 phot",
+      "source_z": "1.61 phot",
+      "theta_e_arcsec": "",
+      "ra_deg": 214.73166666666665,
+      "dec_deg": 52.75772222222222,
+      "bytes": 9330974,
+      "md5": "e991fb4e495ee4fe2b57076567daf34b",
+      "sha256": "438ba10865db0cc164895a5a15cbfab472b8d430fb6674e4ff79fb6ded93f9ed",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS141856+524528.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS141856+524528/CL2_f115w_v2.fits",
+          "sha256": "d74ad9559023f0ce2dbe47aacb4e57ee57ed08a6fdd3f8ccd3f148a739cd7cdd",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f150w": {
+          "member": "CEERS141856+524528/CL2_f150w_v2.fits",
+          "sha256": "0ad1a17382d32c7acdae7d4046166c682de20dbb9946eeb76e0eab854f17c477",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f277w": {
+          "member": "CEERS141856+524528/CL2_f277w_v2.fits",
+          "sha256": "47880858fe93020dc45833001dc62a5dcfe89f0c1f479b42462e571c471ef65b",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f356w": {
+          "member": "CEERS141856+524528/CL2_f356w_v2.fits",
+          "sha256": "6744dc3f195fffcd8027db0ee4b4504eaf464c08669eff9b3708134885025202",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f444w": {
+          "member": "CEERS141856+524528/CL2_f444w_v2.fits",
+          "sha256": "016b1e582dcd471173130b4d80ed5affc624eda1b45a6104392c47bbc897ab77",
+          "bytes": 757440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    },
+    {
+      "archive_id": "CEERS141857+524542",
+      "name": "CEERS J141856.7+524542",
+      "ra_sex": "14:18:56.75",
+      "dec_sex": "+52:45:42.45",
+      "reference_class": "photo-z veto",
+      "deflector_z": "",
+      "source_z": "",
+      "theta_e_arcsec": "",
+      "ra_deg": 214.73645833333333,
+      "dec_deg": 52.76179166666667,
+      "bytes": 9338158,
+      "md5": "8937c28e0841f468fef1199935fb0926",
+      "sha256": "31d93d5b4461504992bc628c2338b513190bdab40ef028142c9d4b7ed5bd3e01",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS141857+524542.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS141857+524542/CL7_f115w_v2.fits",
+          "sha256": "cf2dab4ebbb04eec558e2abf26b43b05014bfa813a599b305add3c7c591fc7b3",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f150w": {
+          "member": "CEERS141857+524542/CL7_f150w_v2.fits",
+          "sha256": "f08816989350ecf11bea0b73f1e6b76ad25bd6e3de3deed6bf176e796aeaad06",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f277w": {
+          "member": "CEERS141857+524542/CL7_f277w_v2.fits",
+          "sha256": "a796f090b57186c40c685c11decc325042df05a800ef7f5faf5deeeeaeb453d7",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f356w": {
+          "member": "CEERS141857+524542/CL7_f356w_v2.fits",
+          "sha256": "b0df4162e130c812736bd41edbf9490132d3d864ed4a637b7d0e36e6a5af13e0",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f444w": {
+          "member": "CEERS141857+524542/CL7_f444w_v2.fits",
+          "sha256": "3048c99012dbcac576c3410448fc6afbae5719f1f481f600f457203f1257de15",
+          "bytes": 757440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    },
+    {
+      "archive_id": "CEERS141933+525301",
+      "name": "CEERS J141933.3+525300",
+      "ra_sex": "14:19:33.33",
+      "dec_sex": "+52:53:00.90",
+      "reference_class": "lens-model veto",
+      "deflector_z": "1.13 phot",
+      "source_z": "1.51 phot",
+      "theta_e_arcsec": "",
+      "ra_deg": 214.88887499999998,
+      "dec_deg": 52.883583333333334,
+      "bytes": 6909635,
+      "md5": "86b390d3474a0770bc4386c32566e3d5",
+      "sha256": "32f9d8135cb5bb32f15c2599d6f3f355f13a237d6196c281cf86b8d0d201f0ff",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS141933+525301.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS141933+525301/CL8_f115w_v2.fits",
+          "sha256": "6af286aa5fe422768184bfa8a1d6cf125067308b5f830007599823cae7fe514b",
+          "bytes": 881280,
+          "shape": [
+            233,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            53,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 69900
+        },
+        "f150w": {
+          "member": "CEERS141933+525301/CL8_f150w_v2.fits",
+          "sha256": "e455a3ffb74dc55d5001d42abacde6695157564c747015ae3751b22e4479f9b4",
+          "bytes": 881280,
+          "shape": [
+            233,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            53,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 69900
+        },
+        "f277w": {
+          "member": "CEERS141933+525301/CL8_f277w_v2.fits",
+          "sha256": "af33931621c0e27565691b564e9e96e3ad569dd9c5fe614877a3a5b5049c7c51",
+          "bytes": 881280,
+          "shape": [
+            233,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            53,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 61629
+        },
+        "f356w": {
+          "member": "CEERS141933+525301/CL8_f356w_v2.fits",
+          "sha256": "ab610a6cdfc1df77367a283fe00245c329212bb48dddf08cd7c868ed5a34b8bc",
+          "bytes": 881280,
+          "shape": [
+            233,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            53,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 62727
+        },
+        "f444w": {
+          "member": "CEERS141933+525301/CL8_f444w_v2.fits",
+          "sha256": "c1310337b63b95c1f2d32aa3905c69da633e9fdc84bac3e8904560c39ce7dd1d",
+          "bytes": 601920,
+          "shape": [
+            233,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            53,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 62885
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    },
+    {
+      "archive_id": "CEERS141938+525126",
+      "name": "CEERS J141937.5+525125",
+      "ra_sex": "14:19:37.53",
+      "dec_sex": "+52:51:25.97",
+      "reference_class": "lens-model veto",
+      "deflector_z": "",
+      "source_z": "",
+      "theta_e_arcsec": "",
+      "ra_deg": 214.90637499999997,
+      "dec_deg": 52.85721388888889,
+      "bytes": 8736783,
+      "md5": "5d1f4d5144d0f16319874a17c3c1108c",
+      "sha256": "9f38f6cbd454f4b592d46db8d8b076c611131fc5f983a4979ad748f9ee2fe808",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS141938+525126.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS141938+525126/CL1_f115w_v2.fits",
+          "sha256": "7de5f38a9e3dba66d40f845bc2f832c8ecfa6b1dad10a2359923f2edd46ae8a3",
+          "bytes": 1105920,
+          "shape": [
+            300,
+            296
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            85,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 84380
+        },
+        "f150w": {
+          "member": "CEERS141938+525126/CL1_f150w_v2.fits",
+          "sha256": "d22b32ff0717afb2a4e7c5fc3f40929921d8b8c0a1bff7a35c51ac570c1674bc",
+          "bytes": 1105920,
+          "shape": [
+            300,
+            296
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            85,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 83466
+        },
+        "f277w": {
+          "member": "CEERS141938+525126/CL1_f277w_v2.fits",
+          "sha256": "1d44d30ca13ce21adbc7974a772c1b7b386ac880b2e20576f309b73d04ef3f41",
+          "bytes": 1105920,
+          "shape": [
+            300,
+            296
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            85,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 81028
+        },
+        "f356w": {
+          "member": "CEERS141938+525126/CL1_f356w_v2.fits",
+          "sha256": "507180fe4c918a76ac90d008b355782da8ca49ea03c86b2bb1279c3f828eacb8",
+          "bytes": 1105920,
+          "shape": [
+            300,
+            296
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            85,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 79326
+        },
+        "f444w": {
+          "member": "CEERS141938+525126/CL1_f444w_v2.fits",
+          "sha256": "fdb5e5fa9f73417b87e1b068b24d5a83faff03824b207014d5b153634f2dbe14",
+          "bytes": 751680,
+          "shape": [
+            300,
+            296
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            85,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 79502
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    },
+    {
+      "archive_id": "CEERS141956+525740",
+      "name": "CEERS J141956.2+525740",
+      "ra_sex": "14:19:56.24",
+      "dec_sex": "+52:57:40.80",
+      "reference_class": "photo-z and lens-model veto",
+      "deflector_z": "",
+      "source_z": "",
+      "theta_e_arcsec": "",
+      "ra_deg": 214.9843333333333,
+      "dec_deg": 52.961333333333336,
+      "bytes": 9329222,
+      "md5": "5cae606f3491e748a9722eb587a0a2ef",
+      "sha256": "90d48a60bb035d3480b70bf55a8548d6f950b1d94dcc830aaa2ca1ff2f3f37a9",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS141956+525740.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS141956+525740/CL6_f115w_v2.fits",
+          "sha256": "d6664029448b13b171bf3c203bf5aa0e5a9a11abf7cb3404ca6ce214f428a705",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f150w": {
+          "member": "CEERS141956+525740/CL6_f150w_v2.fits",
+          "sha256": "c45308169c30d9880cc1683508e5d784fa980ee325f2d51493e88eae40b1863d",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f277w": {
+          "member": "CEERS141956+525740/CL6_f277w_v2.fits",
+          "sha256": "7bdedd117f94332d0549175c3e7c9886443cc9d20f9c57bbdb27ba12f9d1e6e7",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f356w": {
+          "member": "CEERS141956+525740/CL6_f356w_v2.fits",
+          "sha256": "be8780bc93432a27fa6bcc83b7fe46fafde34a8e722c122c26cce5f98ff68446",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f444w": {
+          "member": "CEERS141956+525740/CL6_f444w_v2.fits",
+          "sha256": "cebd25cc08f7625a5e65e39412b123ba480ae7b028c2a5354d95b3501351ac47",
+          "bytes": 757440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    },
+    {
+      "archive_id": "CEERS141957+525926",
+      "name": "CEERS J141957.3+525926",
+      "ra_sex": "14:19:57.30",
+      "dec_sex": "+52:59:26.22",
+      "reference_class": "photo-z and lens-model veto",
+      "deflector_z": "",
+      "source_z": "",
+      "theta_e_arcsec": "",
+      "ra_deg": 214.98874999999998,
+      "dec_deg": 52.99061666666667,
+      "bytes": 9344553,
+      "md5": "55a93048687e2315973b526477de4beb",
+      "sha256": "64873a52ae3511062381fde0f14303187a78f9450c38bb288e0f5e58d77e6be4",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS141957+525926.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS141957+525926/CL5_f115w_v2.fits",
+          "sha256": "ddcef80975ced5ec9cae67ce4a70c903efbc04903f842fbf49bbf3357c7b63af",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f150w": {
+          "member": "CEERS141957+525926/CL5_f150w_v2.fits",
+          "sha256": "7fda446645d98730697df8270e54ddd4bb92df27ddbbdc35efe6f6bf0d4b4e48",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f277w": {
+          "member": "CEERS141957+525926/CL5_f277w_v2.fits",
+          "sha256": "2709a94648252b0aaba0f4c261d359c82ec2b14dfb13f18196882b511b2df83d",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f356w": {
+          "member": "CEERS141957+525926/CL5_f356w_v2.fits",
+          "sha256": "f2b3e7920ad524aec83907544a62c9f003e2263e035a31a07582f919a16568cd",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f444w": {
+          "member": "CEERS141957+525926/CL5_f444w_v2.fits",
+          "sha256": "a673f6419f4dee39cee9787651f4f4eddf39897a607baac61a985a5159900729",
+          "bytes": 757440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    },
+    {
+      "archive_id": "CEERS142021+525543",
+      "name": "CEERS J142021.4+525543",
+      "ra_sex": "14:20:21.48",
+      "dec_sex": "+52:55:43.12",
+      "reference_class": "lens-model veto",
+      "deflector_z": "0.73 phot",
+      "source_z": "4.21 phot",
+      "theta_e_arcsec": "",
+      "ra_deg": 215.08949999999996,
+      "dec_deg": 52.928644444444444,
+      "bytes": 8795659,
+      "md5": "988776fc6e6a382a98ecfd479c7ef931",
+      "sha256": "aa8fa5037e5c7424e564afa26d5e85d93aba07449e5f768b3c987a230d2fc114",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS142021+525543.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS142021+525543/CL4_f115w_v2.fits",
+          "sha256": "4819a78d023e79ec2973e65c381e7e15fffa2585ca9d1fc48207ab463b15a37b",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 73142
+        },
+        "f150w": {
+          "member": "CEERS142021+525543/CL4_f150w_v2.fits",
+          "sha256": "4507d9a57f554db57e8c2347c1315f07d2b174889b456655d7a1783f66716294",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 72815
+        },
+        "f277w": {
+          "member": "CEERS142021+525543/CL4_f277w_v2.fits",
+          "sha256": "3c081e7c301b1d54837f79794ed88799ee7c06a1dafe4bb3b25f509e487e8383",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f356w": {
+          "member": "CEERS142021+525543/CL4_f356w_v2.fits",
+          "sha256": "74deec549701cb0bedf32fae42bf0800dde1d0fadf706baa1429db1bea6eab06",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f444w": {
+          "member": "CEERS142021+525543/CL4_f444w_v2.fits",
+          "sha256": "65ddd035d5fb3b83eeaca63580a6c1038412ceb1fa2bebba5cbd687eabd0bedc",
+          "bytes": 757440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    },
+    {
+      "archive_id": "CEERS142032+525823",
+      "name": "CEERS J142031.8+525822",
+      "ra_sex": "14:20:31.80",
+      "dec_sex": "+52:58:22.90",
+      "reference_class": "high confidence (SL2S grade B)",
+      "deflector_z": "0.380 spec",
+      "source_z": "0.99 spec",
+      "theta_e_arcsec": "0.95",
+      "ra_deg": 215.1325,
+      "dec_deg": 52.97302777777778,
+      "bytes": 8004741,
+      "md5": "98f7c8c7580355f3d499e57fcbcf2b9a",
+      "sha256": "ba2bae4b2b448c5d465bff5b22b978bc1cc26f6416a8e25d9a3152681580cce4",
+      "url": "https://zenodo.org/api/records/15846915/files/CEERS142032+525823.tar.gz/content",
+      "bands": {
+        "f115w": {
+          "member": "CEERS142032+525823/CL3_f115w_v2.fits",
+          "sha256": "e8bc022095a4a4fee389ea44a4af48f6cef7ed41f35b810f0da2f7ca9809da56",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 7610,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 48107
+        },
+        "f150w": {
+          "member": "CEERS142032+525823/CL3_f150w_v2.fits",
+          "sha256": "2348937f7589f5dfed7541ee1f92c6e950ae5ee5656b5e73d663d2d044057f3d",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 7676,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 48086
+        },
+        "f277w": {
+          "member": "CEERS142032+525823/CL3_f277w_v2.fits",
+          "sha256": "3327dfb0cf4baf46162a8a6b1284ea5283803bd9b450d03753778975cab5d18c",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f356w": {
+          "member": "CEERS142032+525823/CL3_f356w_v2.fits",
+          "sha256": "7183aad513e862caee7aa1b8afc7eb3da1f952de1bb3233c27759183a0088937",
+          "bytes": 1117440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        },
+        "f444w": {
+          "member": "CEERS142032+525823/CL3_f444w_v2.fits",
+          "sha256": "2191876e589ff750fe0052ccfe547c39b0eb549f1751cb6636e43755b8f23f61",
+          "bytes": 757440,
+          "shape": [
+            300,
+            300
+          ],
+          "units_in_header": null,
+          "celestial_wcs_in_sci": false,
+          "ctype_primary": null,
+          "ctype_err": null,
+          "nominal_central_native_window_xy": [
+            87,
+            87,
+            126,
+            126
+          ],
+          "central_valid_pixels": 15876,
+          "central_total_pixels": 15876,
+          "full_valid_pixels": 90000
+        }
+      },
+      "archive_member_count": 9,
+      "images": {}
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "record_doi": "10.5281/zenodo.15846915",
+  "paper": "https://arxiv.org/html/2505.17318v2",
+  "bands": [
+    "f115w",
+    "f150w",
+    "f277w",
+    "f356w",
+    "f444w"
+  ],
+  "shape": [
+    224,
+    224
+  ],
+  "width_arcsec": 3.78,
+  "matched_ready": false,
+  "why_not": "Science extensions lack WCS; only nominal central native support measured. No ESA scores on this cohort."
+}
