@@ -1,0 +1,274 @@
+{
+  "metadata_rows": 614015,
+  "finite_coordinate_rows": 614015,
+  "footprint_entries": 3663,
+  "controls": [
+    {
+      "id": "SPT2147",
+      "coords": [
+        326.82921666667,
+        -50.59847222222
+      ],
+      "nearest_release_centers": [
+        {
+          "entry": 90401,
+          "sep_arcsec": 122035.87387499018,
+          "row": {
+            "RA": 3.496954,
+            "DEC": -30.380557,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01324-o001_t001_nircam_clear-3.496954--30.380557.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 93959,
+          "sep_arcsec": 122036.4115201356,
+          "row": {
+            "RA": 3.496961,
+            "DEC": -30.380359,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01324-o001_t001_nircam_clear-3.496961--30.380359.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 91021,
+          "sep_arcsec": 122037.51950456436,
+          "row": {
+            "RA": 3.49786,
+            "DEC": -30.380658,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01324-o001_t001_nircam_clear-3.49786--30.380658.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 92498,
+          "sep_arcsec": 122038.22049782965,
+          "row": {
+            "RA": 3.497783,
+            "DEC": -30.380331,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01324-o001_t001_nircam_clear-3.497783--30.380331.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 91805,
+          "sep_arcsec": 122038.42939461354,
+          "row": {
+            "RA": 3.497633,
+            "DEC": -30.380132,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01324-o001_t001_nircam_clear-3.497633--30.380132.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01355-o024_t004_nircam_clear-f444w_i2d.fits.gz",
+        "jw01355-o024_t004_nircam_clear-f277w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01355-o024_t004_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01355-o024_t004_nircam_clear-f277w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "SMACS0723SL",
+      "coords": [
+        110.8488458,
+        -73.4606771
+      ],
+      "nearest_release_centers": [
+        {
+          "entry": 41710,
+          "sep_arcsec": 195566.53363096798,
+          "row": {
+            "RA": 53.113582,
+            "DEC": -27.924188,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01180-o136_t029_nircam_clear-53.113582--27.924188.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 41553,
+          "sep_arcsec": 195566.79590033964,
+          "row": {
+            "RA": 53.113964,
+            "DEC": -27.924007,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01180-o136_t029_nircam_clear-53.113964--27.924007.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 41616,
+          "sep_arcsec": 195566.82100262534,
+          "row": {
+            "RA": 53.113558,
+            "DEC": -27.924111,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01180-o136_t029_nircam_clear-53.113558--27.924111.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 41788,
+          "sep_arcsec": 195567.96741737626,
+          "row": {
+            "RA": 53.113644,
+            "DEC": -27.923754,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01180-o136_t029_nircam_clear-53.113644--27.923754.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 41813,
+          "sep_arcsec": 195568.1151656522,
+          "row": {
+            "RA": 53.113407,
+            "DEC": -27.923776,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw01180-o136_t029_nircam_clear-53.113407--27.923776.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw02736-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+        "jw02736-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+        "jw02736-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw04043-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+        "jw04043-o001_t001_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw02736-o001_t001_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw02736-o001_t001_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw02736-o001_t001_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw04043-o001_t001_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw04043-o001_t001_nircam_clear-f115w_i2d.fits.gz": 0
+      }
+    },
+    {
+      "id": "MACS0416_ring_lookalike",
+      "coords": [
+        64.04629166666668,
+        -24.09025
+      ],
+      "nearest_release_centers": [
+        {
+          "entry": 279413,
+          "sep_arcsec": 37364.374176364516,
+          "row": {
+            "RA": 53.286682,
+            "DEC": -27.869179,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02079-o004_t001_nircam_clear-53.286682--27.869179.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 280161,
+          "sep_arcsec": 37364.47028070946,
+          "row": {
+            "RA": 53.286571,
+            "DEC": -27.868975,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02079-o004_t001_nircam_clear-53.286571--27.868975.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 280169,
+          "sep_arcsec": 37364.49894138005,
+          "row": {
+            "RA": 53.286246,
+            "DEC": -27.868161,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02079-o004_t001_nircam_clear-53.286246--27.868161.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 280131,
+          "sep_arcsec": 37364.73105563246,
+          "row": {
+            "RA": 53.286415,
+            "DEC": -27.868796,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02079-o004_t001_nircam_clear-53.286415--27.868796.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 283107,
+          "sep_arcsec": 37364.77048038822,
+          "row": {
+            "RA": 53.287802,
+            "DEC": -27.872406,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02079-o004_t001_nircam_clear-53.287802--27.872406.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01176-o211_t009_nircam_clear-f277w_i2d.fits.gz",
+        "jw01176-o211_t009_nircam_clear-f444w_i2d.fits.gz",
+        "jw01176-o211_t009_nircam_clear-f115w_i2d.fits.gz",
+        "jw01176-o212_t009_nircam_clear-f115w_i2d.fits.gz",
+        "jw01176-o212_t009_nircam_clear-f444w_i2d.fits.gz",
+        "jw01176-o212_t009_nircam_clear-f277w_i2d.fits.gz",
+        "jw01176-o212_t009_nircam_clear-f150w_i2d.fits.gz",
+        "jw01176-o213_t009_nircam_clear-f150w_i2d.fits.gz",
+        "jw01176-o213_t009_nircam_clear-f277w_i2d.fits.gz",
+        "jw01176-o213_t009_nircam_clear-f444w_i2d.fits.gz",
+        "jw01176-o213_t009_nircam_clear-f115w_i2d.fits.gz",
+        "jw01176-c1000_t009_nircam_clear-f444w_i2d.fits.gz",
+        "jw01176-c1000_t009_nircam_clear-f277w_i2d.fits.gz",
+        "jw01176-c1000_t009_nircam_clear-f115w_i2d.fits.gz",
+        "jw01176-c1000_t009_nircam_clear-f150w_i2d.fits.gz",
+        "jw01176-o211_t009_nircam_clear-f150w_i2d.fits.gz",
+        "jw01208-o004_t002_nircam_clear-f150w_i2d.fits.gz",
+        "jw01208-o004_t002_nircam_clear-f277w_i2d.fits.gz",
+        "jw01208-c1010_t002_nircam_clear-f444w_i2d.fits.gz",
+        "jw01208-o004_t002_nircam_clear-f115w_i2d.fits.gz",
+        "jw01208-c1010_t002_nircam_clear-f150w_i2d.fits.gz",
+        "jw01208-o004_t002_nircam_clear-f444w_i2d.fits.gz",
+        "jw01208-c1010_t002_nircam_clear-f115w_i2d.fits.gz",
+        "jw01208-c1010_t002_nircam_clear-f277w_i2d.fits.gz",
+        "jw01208-c1009_t002_nircam_clear-f444w_i2d.fits.gz",
+        "jw01208-c1009_t002_nircam_clear-f150w_i2d.fits.gz",
+        "jw01208-c1009_t002_nircam_clear-f115w_i2d.fits.gz",
+        "jw01208-c1009_t002_nircam_clear-f277w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01176-o211_t009_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01176-o211_t009_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01176-o211_t009_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01176-o212_t009_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01176-o212_t009_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01176-o212_t009_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01176-o212_t009_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01176-o213_t009_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01176-o213_t009_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01176-o213_t009_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01176-o213_t009_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01176-c1000_t009_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01176-c1000_t009_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01176-c1000_t009_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01176-c1000_t009_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01176-o211_t009_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01208-o004_t002_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01208-o004_t002_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01208-c1010_t002_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01208-o004_t002_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01208-c1010_t002_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01208-o004_t002_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01208-c1010_t002_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01208-c1010_t002_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01208-c1009_t002_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01208-c1009_t002_nircam_clear-f150w_i2d.fits.gz": 0,
+        "jw01208-c1009_t002_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01208-c1009_t002_nircam_clear-f277w_i2d.fits.gz": 0
+      }
+    }
+  ],
+  "handoff_sha256": "081f286b4925a837bf1cb0cfc397768d4d92b1b1e0a56f7896d626fec6cc75ac",
+  "caution": "Point-in-polygon and center distances only; polygons may overlap blank pixels. This is not proof of train/cycle independence."
+}

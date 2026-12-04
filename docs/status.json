@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T10:29:51.983Z",
-  "valid_until": "2026-12-04T11:14:51.983Z",
-  "state": "working",
+  "observed_at": "2026-12-04T10:35:24.135Z",
+  "valid_until": "2026-12-04T11:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -22,8 +22,8 @@
     },
     {
       "title": "Webb training corpus",
-      "state": "working",
-      "detail": "Matching independent known lenses to genuine archive images and checking overlap with training sets."
+      "state": "queued",
+      "detail": "Next: add harder known lenses and a ring-shaped lookalike to a larger fixed-budget test."
     },
     {
       "title": "Published Webb model",
@@ -32,6 +32,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Two published lenses reached the top two in their fields",
+      "detail": "Both recovered in 24 native Webb cutouts. One comparison object outranked the known lens in each field; this is not survey sensitivity.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-controls-0230/README.md",
+      "at": "2026-12-04T10:35:24.135Z"
+    },
     {
       "title": "The second CANUCS alert remains unconfirmed",
       "detail": "Two centered fits predict light that is not there. Small center shifts can fit two images, but the knots have no shared measured redshift or repeated structure.",
@@ -55,15 +61,9 @@
       "detail": "An exploratory CANUCS run using unchanged ESA AnomalyMatch. Ten top alerts inspected; none advanced.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
       "at": "2026-12-04T07:31:25.316Z"
-    },
-    {
-      "title": "Native CANUCS coverage verified",
-      "detail": "65 catalog-qualified spectra passed 3″ circle checks; 60 passed the larger four-band square.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
-      "at": "2026-12-04T07:31:25.316Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -368,10 +368,5 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T11:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Verifying published galaxy-scale lenses and their original Webb imaging for independent calibration",
-    "changed_at": "2026-12-04T10:29:51.983Z",
-    "valid_until": "2026-12-04T11:14:51.983Z"
-  }
+  "coordinator": null
 }

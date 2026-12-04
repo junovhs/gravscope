@@ -1,0 +1,1227 @@
+{
+  "width_arcsec": 3.78,
+  "n": 224,
+  "bands": [
+    "f277w",
+    "f356w",
+    "f444w"
+  ],
+  "products": {
+    "jw01355-o024_t004_nircam_clear-f277w_i2d.fits": {
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o024_t004_nircam_clear-f277w_i2d.fits",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o024_t004_nircam_clear-f277w_i2d.fits",
+      "sha256": "23dcc5275251989d3fb569d1650ddea221e3f184c11b55b949e8c5d31fd6c2ed",
+      "bytes": 135967680,
+      "sci_shape": [
+        2198,
+        2206
+      ],
+      "cal_ver": "3.0.0",
+      "sci_units": "MJy/sr",
+      "wht_units": null,
+      "instrument": "NIRCAM",
+      "filter": "f277w",
+      "wcs_arcsec_per_pixel": [
+        0.06299788956288875,
+        0.06299788956288875
+      ],
+      "wht_uses_sci_grid": true
+    },
+    "jw01355-o024_t004_nircam_clear-f356w_i2d.fits": {
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o024_t004_nircam_clear-f356w_i2d.fits",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o024_t004_nircam_clear-f356w_i2d.fits",
+      "sha256": "2536387949db0eec3621ad9574eca5e7964cc78ad70a6dc1c25a4d2b83f718da",
+      "bytes": 135907200,
+      "sci_shape": [
+        2198,
+        2205
+      ],
+      "cal_ver": "3.0.0",
+      "sci_units": "MJy/sr",
+      "wht_units": null,
+      "instrument": "NIRCAM",
+      "filter": "f356w",
+      "wcs_arcsec_per_pixel": [
+        0.06299894464509889,
+        0.06299894464509889
+      ],
+      "wht_uses_sci_grid": true
+    },
+    "jw01355-o024_t004_nircam_clear-f444w_i2d.fits": {
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o024_t004_nircam_clear-f444w_i2d.fits",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o024_t004_nircam_clear-f444w_i2d.fits",
+      "sha256": "d8c57df9adaa7dc9dfe9591c336023ddbcd96197c4b001d293341f1c3ccb3c75",
+      "bytes": 135907200,
+      "sci_shape": [
+        2198,
+        2205
+      ],
+      "cal_ver": "3.0.0",
+      "sci_units": "MJy/sr",
+      "wht_units": null,
+      "instrument": "NIRCAM",
+      "filter": "f444w",
+      "wcs_arcsec_per_pixel": [
+        0.06300294652199592,
+        0.06300294652199592
+      ],
+      "wht_uses_sci_grid": true
+    },
+    "jw02736-o001_t001_nircam_clear-f277w_i2d.fits": {
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02736-o001_t001_nircam_clear-f277w_i2d.fits",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02736-o001_t001_nircam_clear-f277w_i2d.fits",
+      "sha256": "6293c3bbaf7a17489f47ae81b65b253e28665152a23e8f7886eb01cbb874ce8b",
+      "bytes": 326433600,
+      "sci_shape": [
+        2301,
+        5062
+      ],
+      "cal_ver": "3.0.0",
+      "sci_units": "MJy/sr",
+      "wht_units": null,
+      "instrument": "NIRCAM",
+      "filter": "f277w",
+      "wcs_arcsec_per_pixel": [
+        0.06290595987010487,
+        0.06290595987010487
+      ],
+      "wht_uses_sci_grid": true
+    },
+    "jw02736-o001_t001_nircam_clear-f356w_i2d.fits": {
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02736-o001_t001_nircam_clear-f356w_i2d.fits",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02736-o001_t001_nircam_clear-f356w_i2d.fits",
+      "sha256": "c43940d54f182ffb5db2740092de725d02982a3007de5eb34816b9fe00e552c3",
+      "bytes": 326433600,
+      "sci_shape": [
+        2301,
+        5062
+      ],
+      "cal_ver": "3.0.0",
+      "sci_units": "MJy/sr",
+      "wht_units": null,
+      "instrument": "NIRCAM",
+      "filter": "f356w",
+      "wcs_arcsec_per_pixel": [
+        0.0629056144648829,
+        0.0629056144648829
+      ],
+      "wht_uses_sci_grid": true
+    },
+    "jw02736-o001_t001_nircam_clear-f444w_i2d.fits": {
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02736-o001_t001_nircam_clear-f444w_i2d.fits",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02736-o001_t001_nircam_clear-f444w_i2d.fits",
+      "sha256": "d8a21ccbac83209e2b86ad0ea890bdea6cca9422ced5c67abe0f4dfb9dddbc40",
+      "bytes": 326373120,
+      "sci_shape": [
+        2301,
+        5061
+      ],
+      "cal_ver": "3.0.0",
+      "sci_units": "MJy/sr",
+      "wht_units": null,
+      "instrument": "NIRCAM",
+      "filter": "f444w",
+      "wcs_arcsec_per_pixel": [
+        0.06291038421062316,
+        0.06291038421062316
+      ],
+      "wht_uses_sci_grid": true
+    }
+  },
+  "catalogs": {
+    "SPT2147": {
+      "catalog_rows": 2568,
+      "archive_url": "https://s3.amazonaws.com/grizli-v2/JwstMosaics/v4/spt2147-grizli-v4.0-ir.cat.fits",
+      "catalog_sha256": "d9e54693231083ff7972d075191c33a11b954d48c096c7154d6ada6b2726047f",
+      "reference": {
+        "RA": 326.82906152473413,
+        "DEC": -50.59852637669985,
+        "MAG_AUTO": 21.011703277352872,
+        "FLUX_RADIUS": 21.13686085287323,
+        "catalog_number": 653
+      },
+      "distance_to_reference_arcsec": 0.4045849227880912,
+      "eligible_basic": 947,
+      "exclusions_when_building": {
+        "pixel_coverage": 0,
+        "near_another_comparator": 0
+      }
+    },
+    "SMACS0723SL": {
+      "catalog_rows": 7293,
+      "archive_url": "https://s3.amazonaws.com/grizli-v2/JwstMosaics/v4/smacs0723-grizli-v4.0-ir.cat.fits",
+      "catalog_sha256": "ee823c31d47676b3060753d4ed189466af76914781b9d2e834cf9d12882e490a",
+      "reference": {
+        "RA": 110.8487521878803,
+        "DEC": -73.46079407754978,
+        "MAG_AUTO": 24.20710892591836,
+        "FLUX_RADIUS": 11.338274911742994,
+        "catalog_number": 5001
+      },
+      "distance_to_reference_arcsec": 0.4319085614703026,
+      "eligible_basic": 1014,
+      "exclusions_when_building": {
+        "pixel_coverage": 0,
+        "near_another_comparator": 0
+      }
+    }
+  },
+  "inputs": [
+    {
+      "RA": 110.8505367546833,
+      "DEC": -73.46852975351437,
+      "MAG_AUTO": 24.699214878333198,
+      "FLUX_RADIUS": 8.003186883046324,
+      "catalog_number": 3605,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-3605.png",
+      "sha256": "2eaa8374120367f71b169beae5afee89c89b9a49d102b9dde0431dd90797a734",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.1887946320277023
+    },
+    {
+      "RA": 110.80877655157532,
+      "DEC": -73.46810214211173,
+      "MAG_AUTO": 24.031968291658224,
+      "FLUX_RADIUS": 13.07303986857419,
+      "catalog_number": 3668,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-3668.png",
+      "sha256": "45e4aa61593d4b007ca1ebd5341968eb313ba949795d105ec5620a3eaa3f1d9f",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 0.4598764777014793
+    },
+    {
+      "RA": 110.86197962614706,
+      "DEC": -73.46759492447639,
+      "MAG_AUTO": 24.277967659359657,
+      "FLUX_RADIUS": 6.824197500341585,
+      "catalog_number": 3737,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-3737.png",
+      "sha256": "2c089e4644253c8571f3bd61b4d440c53421605006211ad36e6f7b8e14e525e5",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.0862775549462698
+    },
+    {
+      "RA": 110.88274604017379,
+      "DEC": -73.46130590480529,
+      "MAG_AUTO": 24.210162052454375,
+      "FLUX_RADIUS": 11.236572586715369,
+      "catalog_number": 4635,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-4635.png",
+      "sha256": "7670d167f39430da11305ce8d0b76ce6207992d547f06457703540281d41e870",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 0.021073715706456362
+    },
+    {
+      "RA": 110.79239120633926,
+      "DEC": -73.46004060478924,
+      "MAG_AUTO": 23.063771154986597,
+      "FLUX_RADIUS": 8.819121284919621,
+      "catalog_number": 4836,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-4836.png",
+      "sha256": "928525f41e5882422f5866c47a7a510ef63f07d8325a6e0cd78463bd187bb71e",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.645861621026194
+    },
+    {
+      "RA": 110.85909111679501,
+      "DEC": -73.45700751960001,
+      "MAG_AUTO": 25.09566493156588,
+      "FLUX_RADIUS": 9.132996509848974,
+      "catalog_number": 5179,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-5179.png",
+      "sha256": "313d477cf25e1c7ccb8a94cbece2f2b5363f4b65bf1a514cb924245bfebae6f3",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.321136639608382
+    },
+    {
+      "RA": 110.83069806344572,
+      "DEC": -73.45637094576227,
+      "MAG_AUTO": 25.009457798372647,
+      "FLUX_RADIUS": 7.484740851566633,
+      "catalog_number": 5297,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-5297.png",
+      "sha256": "dd6699377825a4e885b0f39ebd9c51a488b9f03568ca5103de131cc54f0208ca",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.632984407733471
+    },
+    {
+      "RA": 110.85226478691798,
+      "DEC": -73.45560553935789,
+      "MAG_AUTO": 22.821527105141094,
+      "FLUX_RADIUS": 9.888151782073958,
+      "catalog_number": 5357,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-5357.png",
+      "sha256": "d70b3c5b07f3fa900601c8dc22ad3ae8cd298b8e342d08d25844b3e3564f34c1",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.6592756444097962
+    },
+    {
+      "RA": 110.88473859869876,
+      "DEC": -73.45506967614409,
+      "MAG_AUTO": 24.841930049878062,
+      "FLUX_RADIUS": 6.547597883918383,
+      "catalog_number": 5404,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-5404.png",
+      "sha256": "4bd8f4721c78e17aa8d547badeae61ac917191021aa06be0823d1783e7f08d17",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.7329929548375667
+    },
+    {
+      "RA": 110.89351665200132,
+      "DEC": -73.450311282021,
+      "MAG_AUTO": 24.30244104878993,
+      "FLUX_RADIUS": 8.210184380386615,
+      "catalog_number": 5925,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-5925.png",
+      "sha256": "1c8e26f363663792ba6be0cd7a75466281e6d825c87e8b782bfc9c6ac3ccf8e9",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 0.7409496854821758
+    },
+    {
+      "RA": 110.81185357151224,
+      "DEC": -73.44990439845844,
+      "MAG_AUTO": 24.804871219480656,
+      "FLUX_RADIUS": 8.036606312221423,
+      "catalog_number": 5959,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-5959.png",
+      "sha256": "7632ff81c07b0e7d99cd9e3440bc6a1c499dea737b79d3ddfd20b89e9f165ae7",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.2861168314247065
+    },
+    {
+      "RA": 110.8488458,
+      "DEC": -73.4606771,
+      "MAG_AUTO": 24.20710892591836,
+      "FLUX_RADIUS": 11.338274911742994,
+      "catalog_number": 5001,
+      "source": "SMACS0723SL",
+      "filename": "SMACS0723SL-published.png",
+      "sha256": "f69fac4258e15a78fc87afa53f5283cc45d2502bb0ecb4144aacbf03428d8485",
+      "role": "published_positive",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": null
+    },
+    {
+      "RA": 326.82932612174096,
+      "DEC": -50.592743555679704,
+      "MAG_AUTO": 21.644809025870952,
+      "FLUX_RADIUS": 11.290782405018113,
+      "catalog_number": 1092,
+      "source": "SPT2147",
+      "filename": "SPT2147-1092.png",
+      "sha256": "111b873c4e06d89bb313b0cb6864c8f16ed7b60a9e29d1cae54a45285af0e202",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.8871693479255325
+    },
+    {
+      "RA": 326.8319958527597,
+      "DEC": -50.607534337743694,
+      "MAG_AUTO": 23.05496727137868,
+      "FLUX_RADIUS": 11.257374829061282,
+      "catalog_number": 121,
+      "source": "SPT2147",
+      "filename": "SPT2147-121.png",
+      "sha256": "e968714352b48998b4caae0004041b44a73ae1c98bbf39e07cb66f5ffe43768f",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 3.3032540378970143
+    },
+    {
+      "RA": 326.8145620697368,
+      "DEC": -50.58587837414184,
+      "MAG_AUTO": 23.572020730675852,
+      "FLUX_RADIUS": 8.736824030275338,
+      "catalog_number": 1577,
+      "source": "SPT2147",
+      "filename": "SPT2147-1577.png",
+      "sha256": "2587f6683870468345ee03ebed44c5553e0d44f8537dbbdeff472fd827eeb6e7",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 4.327260924943488
+    },
+    {
+      "RA": 326.8156678368662,
+      "DEC": -50.58423127150725,
+      "MAG_AUTO": 23.47262741860842,
+      "FLUX_RADIUS": 10.311986420867443,
+      "catalog_number": 1683,
+      "source": "SPT2147",
+      "filename": "SPT2147-1683.png",
+      "sha256": "cb12d34200bab7f3c8d8de56294ded228f4da553dd041920d4a6b5314b3dbc3f",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 3.8963471959885574
+    },
+    {
+      "RA": 326.82615872484735,
+      "DEC": -50.60619527688902,
+      "MAG_AUTO": 23.133607575094956,
+      "FLUX_RADIUS": 6.339456295690899,
+      "catalog_number": 173,
+      "source": "SPT2147",
+      "filename": "SPT2147-173.png",
+      "sha256": "50bdd5e95e8481ee8b696b180ace8fb223e58da3fe126c0d1e5048fcc7e1ba5c",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 4.530355236102173
+    },
+    {
+      "RA": 326.8206668913331,
+      "DEC": -50.60386152580514,
+      "MAG_AUTO": 21.505192489193682,
+      "FLUX_RADIUS": 11.299424189551457,
+      "catalog_number": 291,
+      "source": "SPT2147",
+      "filename": "SPT2147-291.png",
+      "sha256": "c26ec7f1e788a2a72bdfb500cee4056a749430e1592b89a795753ae5f0e19a64",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 1.746022628703235
+    },
+    {
+      "RA": 326.81447314388294,
+      "DEC": -50.60262142764734,
+      "MAG_AUTO": 22.482646348695283,
+      "FLUX_RADIUS": 8.56422842154739,
+      "catalog_number": 341,
+      "source": "SPT2147",
+      "filename": "SPT2147-341.png",
+      "sha256": "042c077bf880c0bf508b8f241f57367306021de2c9659d4a918194f3fabbbccc",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 3.2777919383545178
+    },
+    {
+      "RA": 326.8214881077375,
+      "DEC": -50.60095764750745,
+      "MAG_AUTO": 23.668809473390695,
+      "FLUX_RADIUS": 13.343619937407132,
+      "catalog_number": 448,
+      "source": "SPT2147",
+      "filename": "SPT2147-448.png",
+      "sha256": "5529956653617c83ef96c49abe8c5408098b17fc6206acd7aedd505e43f09e5a",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 3.577066421782771
+    },
+    {
+      "RA": 326.8160811752894,
+      "DEC": -50.59890124214003,
+      "MAG_AUTO": 22.791061732818374,
+      "FLUX_RADIUS": 8.577432154406004,
+      "catalog_number": 592,
+      "source": "SPT2147",
+      "filename": "SPT2147-592.png",
+      "sha256": "0217fef638f05b38cc259b22ea30991874a2a5d90a126c6927f971542e2d306e",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 3.5831262358089164
+    },
+    {
+      "RA": 326.8345688334782,
+      "DEC": -50.59888780777865,
+      "MAG_AUTO": 21.945271748854317,
+      "FLUX_RADIUS": 11.702791357399255,
+      "catalog_number": 604,
+      "source": "SPT2147",
+      "filename": "SPT2147-604.png",
+      "sha256": "32638941e9d6f6b998cc4f2db51523f50ac00335bee3d1396c4bd6c1c87c6d22",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 2.1159506420418586
+    },
+    {
+      "RA": 326.82618046806186,
+      "DEC": -50.59389047040321,
+      "MAG_AUTO": 23.63453373678678,
+      "FLUX_RADIUS": 6.1986358639972075,
+      "catalog_number": 978,
+      "source": "SPT2147",
+      "filename": "SPT2147-978.png",
+      "sha256": "ca51b339f5eb4c7da34192c036551ea2df893cfa6e500d09cf8f0d58838af1d5",
+      "role": "unlabeled_catalog_comparison",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": 5.076208919969057
+    },
+    {
+      "RA": 326.82921666667,
+      "DEC": -50.59847222222,
+      "MAG_AUTO": 21.011703277352872,
+      "FLUX_RADIUS": 21.13686085287323,
+      "catalog_number": 653,
+      "source": "SPT2147",
+      "filename": "SPT2147-published.png",
+      "sha256": "38b29cf6b522c832fe2f833d30c55f6ed509f67562596ff3e4a1f096c212759d",
+      "role": "published_positive",
+      "coverage": [
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      ],
+      "match_distance": null
+    }
+  ]
+}
