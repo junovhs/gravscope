@@ -1,0 +1,33 @@
+{
+  "source": 1206387,
+  "map_samples": {
+    "source": "1206387",
+    "z_spec": "5.645299911499023",
+    "gamma_dlsds1": "0.10395736247301102",
+    "kappa_dlsds1": "0.040143005549907684",
+    "prior_qualified_anchor": "True"
+  },
+  "scaled_model": [
+    {
+      "cluster_z": 0.441,
+      "source_z": 5.645299911499023,
+      "distance_ratio": 0.7889811138443759,
+      "gamma": 0.08202039563627975,
+      "kappa": 0.03167207323182713,
+      "lambda_rad": 1.0503483224044527,
+      "lambda_tan": 0.8863075311318932,
+      "mu_smooth_best": 1.074192743516007
+    },
+    {
+      "cluster_z": 0.443,
+      "source_z": 5.645299911499023,
+      "distance_ratio": 0.7881394793135423,
+      "gamma": 0.0819329015302881,
+      "kappa": 0.031638287492184884,
+      "lambda_rad": 1.050294614038103,
+      "lambda_tan": 0.886428810977527,
+      "mu_smooth_best": 1.0741006970108693
+    }
+  ],
+  "limitations": "Published cluster-only lens map extrapolation; it does not rule out a separate local deflector."
+}

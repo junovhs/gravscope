@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T08:27:07.490Z",
-  "valid_until": "2026-12-04T09:10:07.490Z",
-  "state": "working",
+  "observed_at": "2026-12-04T08:30:22.517Z",
+  "valid_until": "2026-12-04T09:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -17,21 +17,33 @@
   "workstreams": [
     {
       "title": "CANUCS candidate verification",
-      "state": "working",
-      "detail": "Check the existing spectrum, colors, and local cluster shear before treating a curved feature as a lens."
+      "state": "queued",
+      "detail": "The first technical lead did not pass simple lens checks. The next previously ranked alert is under follow-up."
     },
     {
       "title": "Webb training corpus",
       "state": "queued",
-      "detail": "The same-source representation check showed changed scores. Continue matching preprocessing and independent control data."
+      "detail": "Continue matching native preprocessing and independent controls before interpreting field non-detections."
     },
     {
       "title": "Published Webb model",
       "state": "queued",
-      "detail": "Task-specific weights and exact training configuration remain unavailable; no additional fitting on old six positives."
+      "detail": "Exact author weights and complete configuration still unavailable. No new fit on the old six positives."
     }
   ],
   "results": [
+    {
+      "title": "A proposed CANUCS image pair did not hold up",
+      "detail": "The suspected counterimage has different relative line emission. Neither cataloged foreground lies between the two.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0030/README.md",
+      "at": "2026-12-04T08:30:22.517Z"
+    },
+    {
+      "title": "Prism spectrum accounts for the bright feature",
+      "detail": "Released NIRSpec light supports z=5.6453 for one source; no second spectrum confirms a match.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0030/README.md",
+      "at": "2026-12-04T08:30:22.517Z"
+    },
     {
       "title": "60 independent-sky Webb cutouts scored",
       "detail": "An exploratory CANUCS run using unchanged ESA AnomalyMatch. Ten top alerts inspected; none advanced.",
@@ -43,27 +55,9 @@
       "detail": "65 catalog-qualified spectra passed 3″ circle checks; 60 passed the larger four-band square.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
       "at": "2026-12-04T07:31:25.316Z"
-    },
-    {
-      "title": "Image representation changed anomaly scores",
-      "detail": "Same-source positive/comparison score gap narrowed from 0.10686 to 0.06029.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
-      "at": "2026-12-04T07:31:25.316Z"
-    },
-    {
-      "title": "All 36 original Webb images audited",
-      "detail": "27 published reproduction examples and nine unlabeled comparisons. The last archive retry succeeded; six images had substantial black edges.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-corpus-2230/README.md",
-      "at": "2026-12-04T06:29:28.634Z"
-    },
-    {
-      "title": "Full-size Webb reference cutouts passed",
-      "detail": "Both source-dependent windows passed strict four-band SCI and WHT checks without shrinking the target crops.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-corpus-2230/README.md",
-      "at": "2026-12-04T06:28:17.435Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -367,11 +361,6 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T08:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Checking the strongest unresolved CANUCS structure against native images, published spectra, and the cluster lens model.",
-    "changed_at": "2026-12-04T08:27:07.490Z",
-    "valid_until": "2026-12-04T09:10:07.490Z"
-  }
+  "next_checkpoint_at": "2026-12-04T09:30:00.000Z",
+  "coordinator": null
 }

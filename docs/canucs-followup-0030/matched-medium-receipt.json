@@ -1,0 +1,100 @@
+{
+  "products": {
+    "f277w": {
+      "source_product": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_bgsub-psfconv-sci.fits.gz",
+      "archive_sha256": "8f3de9fe8b13af1df858fe2fa1a35f375031605bd5d6edb5ba518062da0a39e5",
+      "bytes": 77982268,
+      "BUNIT": "nJy",
+      "pixel_shape": [
+        10240,
+        8192
+      ]
+    },
+    "f335m": {
+      "source_product": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f335m_v1_bgsub-psfconv-sci.fits.gz",
+      "archive_sha256": "46874a9d013dda995e388a4fb77b82fb26b92a886d3d8ff0769c86fa6cd6c670",
+      "bytes": 77664036,
+      "BUNIT": "nJy",
+      "pixel_shape": [
+        10240,
+        8192
+      ]
+    },
+    "f360m": {
+      "source_product": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f360m_v1_bgsub-psfconv-sci.fits.gz",
+      "archive_sha256": "f3aad0cb3d69d1e7bd0810b59679222f4c28ff7f556e42b3f4afd7b7ec5a0bfb",
+      "bytes": 77616375,
+      "BUNIT": "nJy",
+      "pixel_shape": [
+        10240,
+        8192
+      ]
+    },
+    "segmentation": {
+      "source_product": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_multi_v1_segmentation.fits.gz",
+      "sha256": "e53cfc46fbb2c0c700db6d9e06aee382ff0515c107c4e5e98c4d7a93399d23c4"
+    }
+  },
+  "anchor_position_native": {
+    "f277w": [
+      3497.145187514116,
+      5796.302983772141
+    ],
+    "f335m": [
+      3497.145187514116,
+      5796.302983772141
+    ],
+    "f360m": [
+      3497.145187514116,
+      5796.302983772141
+    ]
+  },
+  "local_cutout_shape": [
+    101,
+    101
+  ],
+  "linear_continuum_f360m_weight": 0.6987951807228916,
+  "aperture_pixel_diagnostic": [
+    {
+      "f277w": 5.28029727935791,
+      "f335m": 29.062328338623047,
+      "f360m": 4.200673580169678,
+      "source": 1206387,
+      "aperture_pixels": 43,
+      "f335_linear_continuum_residual_sum": 24.53646469116211,
+      "seg_value_at_center": 6387,
+      "seg_pixel_count": 26
+    },
+    {
+      "f277w": 28.7874698638916,
+      "f335m": 62.18325424194336,
+      "f360m": 28.76544761657715,
+      "source": 1211711,
+      "aperture_pixels": 45,
+      "f335_linear_continuum_residual_sum": 33.41117477416992,
+      "seg_value_at_center": 11711,
+      "seg_pixel_count": 203
+    },
+    {
+      "f277w": 3.5094573497772217,
+      "f335m": 4.285057544708252,
+      "f360m": 1.1536723375320435,
+      "source": 1206364,
+      "aperture_pixels": 44,
+      "f335_linear_continuum_residual_sum": 2.421811580657959,
+      "seg_value_at_center": 6364,
+      "seg_pixel_count": 6
+    },
+    {
+      "f277w": 18.32223129272461,
+      "f335m": 22.786035537719727,
+      "f360m": 18.37924575805664,
+      "source": 1206378,
+      "aperture_pixels": 47,
+      "f335_linear_continuum_residual_sum": 4.423961639404297,
+      "seg_value_at_center": 6378,
+      "seg_pixel_count": 60
+    }
+  ],
+  "caution": "PSF-matched background-subtracted science, no independent line flux, no assumed errors for these correlated pixels."
+}

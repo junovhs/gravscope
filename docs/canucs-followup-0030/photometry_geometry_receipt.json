@@ -1,0 +1,81 @@
+{
+  "catalog_sha256": "20a6879945539096d7e0069311970065f5d0c5ae7b534cf6314ed82736e9cb3a",
+  "pair_separation_arcsec": 0.8532873143808906,
+  "continuum_pair_test": {
+    "bands": [
+      "F115W",
+      "F140M",
+      "F150W",
+      "F162M",
+      "F182M",
+      "F210M",
+      "F250M",
+      "F277W",
+      "F360M",
+      "F410M"
+    ],
+    "n": 10,
+    "fit_flux_scale": 4.73675553679152,
+    "descriptive_chi2": 13.630939325127692,
+    "nominal_dof": 9,
+    "held_F335M_flux_second_njy": 60.141389009535516,
+    "held_F335M_flux_second_predicted_njy": 139.12643744228635,
+    "held_F335M_diagonal_pull_fixed_scale": -12.21767714212033,
+    "band_ratios": {
+      "F115W": {
+        "ratio_second_over_first": 2.799581272316062,
+        "formal_diagonal_ratio_sigma": 0.4763998858695027
+      },
+      "F150W": {
+        "ratio_second_over_first": 4.844785921149488,
+        "formal_diagonal_ratio_sigma": 1.130998884562546
+      },
+      "F277W": {
+        "ratio_second_over_first": 5.076459634009607,
+        "formal_diagonal_ratio_sigma": 0.7116807080873877
+      },
+      "F335M": {
+        "ratio_second_over_first": 2.0475983042362054,
+        "formal_diagonal_ratio_sigma": 0.1041476508075582
+      },
+      "F360M": {
+        "ratio_second_over_first": 6.213684824046187,
+        "formal_diagonal_ratio_sigma": 1.883468206618393
+      },
+      "F444W": {
+        "ratio_second_over_first": 4.052474141933422,
+        "formal_diagonal_ratio_sigma": 0.49789721152402844
+      }
+    },
+    "caution": "Unknown covariances, background, aperture and source-color gradients; descriptive only. The held-out pull fixes the continuum scale and is not a calibrated significance."
+  },
+  "simple_geometric_diagnostic": {
+    "1206364": {
+      "tangent_east_north_arcsec": [
+        -0.5459127601749953,
+        -0.7986777945852256
+      ],
+      "to_midpoint_arcsec": 1.3201742112128532,
+      "fraction_along_pair_axis": -0.8583008213098215,
+      "perpendicular_to_pair_axis_arcsec": 0.6320843252152388,
+      "to_pair_A_arcsec": 0.9674228451330895,
+      "to_pair_B_arcsec": 1.7070039704286668
+    },
+    "1206378": {
+      "tangent_east_north_arcsec": [
+        1.2213915236200834,
+        -0.26692307476336796
+      ],
+      "to_midpoint_arcsec": 0.8922210724773592,
+      "fraction_along_pair_axis": 1.303409613102931,
+      "perpendicular_to_pair_axis_arcsec": 0.5710467623395491,
+      "to_pair_A_arcsec": 1.2502180537058802,
+      "to_pair_B_arcsec": 0.6269938779404907
+    }
+  },
+  "reference_midpoint_tangent_arcsec": [
+    0.4123928957836341,
+    0.10934765533849775
+  ],
+  "single_lens_scope": "A plausible simple double needs a deflector between the two images, near the pair axis; this does not exclude more complex mass or an undetected deflector."
+}

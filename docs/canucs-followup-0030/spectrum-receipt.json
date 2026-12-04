@@ -1,0 +1,49 @@
+{
+  "source_product": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0417-v4/macs0417-v4_prism-clear_1208_204208.spec.fits",
+  "archive_bytes": 673920,
+  "sha256": "323f68bcb54b4507ee612d0c2a991cd66ffb3b3f2e3406cf1832876aad048325",
+  "catalog_z_used_for_positions": 5.645299911499023,
+  "wavelength_samples": 473,
+  "slit_targets": [
+    [
+      204208,
+      64.37095956588391,
+      -11.807751911037599
+    ]
+  ],
+  "expected_line_window_checks": [
+    {
+      "line": "Hbeta",
+      "observer_micron_at_catalog_z": 3.231396697364807,
+      "peak_bin_micron": 3.237794359942687,
+      "peak_bin_flux_ujy": 0.14242969166147051,
+      "peak_bin_err_ujy": 0.03320511511342926,
+      "peak_bin_flux_over_err": 4.2893900886935095
+    },
+    {
+      "line": "[O III]4959",
+      "observer_micron_at_catalog_z": 3.296268115100861,
+      "peak_bin_micron": 3.2969727257010892,
+      "peak_bin_flux_ujy": 0.21200537841335976,
+      "peak_bin_err_ujy": 0.03504465748748178,
+      "peak_bin_flux_over_err": 6.049577699228184
+    },
+    {
+      "line": "[O III]5007",
+      "observer_micron_at_catalog_z": 3.3281256828765873,
+      "peak_bin_micron": 3.3319814985307428,
+      "peak_bin_flux_ujy": 0.6106855986137525,
+      "peak_bin_err_ujy": 0.03834714638316782,
+      "peak_bin_flux_over_err": 15.925190169608243
+    },
+    {
+      "line": "Halpha",
+      "observer_micron_at_catalog_z": 4.3623802252025605,
+      "peak_bin_micron": 4.364199525001348,
+      "peak_bin_flux_ujy": 0.573366815806671,
+      "peak_bin_err_ujy": 0.07855737879152154,
+      "peak_bin_flux_over_err": 7.298700957529311
+    }
+  ],
+  "caution": "Peak observed bins near catalog-z expected wavelengths, not independent redshift fitting or integrated line significance. One target in the released slit extraction."
+}
