@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T13:32:06.013Z",
+  "observed_at": "2026-12-04T13:34:07.346Z",
   "valid_until": "2026-12-04T14:07:06.013Z",
   "state": "working",
   "active_agents": 0,
@@ -370,8 +370,8 @@
   "next_checkpoint_at": "2026-12-04T14:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Checking original Webb two-filter-set coverage and published compact lens controls for a fixed-budget comparison.",
-    "changed_at": "2026-12-04T13:32:06.013Z",
+    "assignment": "Comparing paired Webb scores for a known compact lens and checking coverage and sample overlap in the eight released CEERS systems.",
+    "changed_at": "2026-12-04T13:34:07.346Z",
     "valid_until": "2026-12-04T14:07:06.013Z"
   }
 }
