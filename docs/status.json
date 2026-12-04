@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T02:32:46.743Z",
-  "valid_until": "2026-12-04T03:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T03:15:48.942Z",
+  "valid_until": "2026-12-04T03:59:48.942Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,14 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Established-pipeline validation",
-      "state": "queued",
-      "detail": "Build a fresh compact and faint lens holdout; attempt a longer official fit without simultaneous inference."
-    },
-    {
-      "title": "BEACON discovery",
-      "state": "queued",
-      "detail": "Custom detection remains stopped. No field has been cleared by an established pipeline."
+      "title": "Isolated AnomalyMatch training",
+      "state": "working",
+      "detail": "Keep training images fixed and collect worker resource measurements before scoring again."
     }
   ],
   "results": [
@@ -52,7 +47,7 @@
       "at": "2026-12-04T01:32:39.495Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 45,
   "agents": [
     {
@@ -357,5 +352,10 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T03:30:00Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Preparing an isolated ESA AnomalyMatch fit to test why the longer training runs stopped.",
+    "changed_at": "2026-12-04T03:15:48.942Z",
+    "valid_until": "2026-12-04T03:59:48.942Z"
+  }
 }
