@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T04:17:50.049Z",
-  "valid_until": "2026-12-04T05:02:50.049Z",
-  "state": "working",
+  "observed_at": "2026-12-04T04:28:07.578Z",
+  "valid_until": "2026-12-04T05:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,14 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Published Webb model and training corpus",
-      "state": "working",
-      "detail": "Checking the original release for weights and assembling survey-grouped real Webb lens and comparison images. No further fits on the old six positives."
+      "title": "Webb training corpus",
+      "state": "queued",
+      "detail": "Match the first nine audited Webb systems to parent coverage and segmentation; add survey-matched comparison images before fitting."
+    },
+    {
+      "title": "Published Webb model",
+      "state": "queued",
+      "detail": "No task-specific checkpoint verified. Public-source acquisition continues; no repeat fit on the old six positives."
     },
     {
       "title": "BEACON discovery",
@@ -27,6 +32,18 @@
     }
   ],
   "results": [
+    {
+      "title": "72 original Webb FITS verified",
+      "detail": "Decoded 36 science/RMS pairs for nine systems and checked every file against its exact source hash.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.1/README.md",
+      "at": "2026-12-04T04:28:07.578Z"
+    },
+    {
+      "title": "32 systems in the source inventory",
+      "detail": "Tracked catalog aliases, prior-model overlap and evidence tiers; no active split or new fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.1/README.md",
+      "at": "2026-12-04T04:28:07.578Z"
+    },
     {
       "title": "Isolated 250-step fit completed",
       "detail": "The official ESA process saved verified weights after about 13½ minutes.",
@@ -44,15 +61,9 @@
       "detail": "The known red ring moved from fifth to 18th in its separate comparison.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1930/README.md",
       "at": "2026-12-04T03:38:18.381Z"
-    },
-    {
-      "title": "One of three PEARLS controls reached the top five",
-      "detail": "Frozen AnomalyMatch scored 46 images. Published lenses ranked 4th, 9th and 20th out of 44 same-survey stamps.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1830/README.md",
-      "at": "2026-12-04T02:32:46.743Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -356,11 +367,6 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T04:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Checking for Dima’s published Webb lens weights and assembling a versioned corpus from observed JWST images.",
-    "changed_at": "2026-12-04T04:17:50.049Z",
-    "valid_until": "2026-12-04T05:02:50.049Z"
-  }
+  "next_checkpoint_at": "2026-12-04T05:30:00.000Z",
+  "coordinator": null
 }

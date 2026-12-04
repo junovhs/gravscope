@@ -1,5 +1,5 @@
 # Gravscope research ledger
-Updated 2026-12-03 UTC · public astronomical data only · evidence is not discovery.
+Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
 ## Decision rules
 - To advance a candidate, require a common-source model that predicts withheld pixels and does better than plausible non-lens competitors, with PSF and mask sensitivity documented. Predict unseen counterimages from the arc, not from their catalog positions. Check for absent predicted images, physically credible lens mass and redshift ordering, parity, and source consistency.
@@ -238,3 +238,10 @@ We did not follow the earlier direction to execute established discovery softwar
 ## 7:30 p.m. PST hourly checkpoint · 2026-12-03 · isolated external-pipeline training
 
 [Training, telemetry and paired scores](docs/external-anomalymatch-1930/README.md). The on-hour status reported 126/250 in progress. With no other model run in parallel and all three CPU thread limits set to one, pinned ESA AnomalyMatch completed 250 steps and saved verified weights. The prior SIGKILL cause remains unknown. On the same 46 already-opened real stamps, the longer fit placed the three known PEARLS lenses **15th, 23rd and 30th of 44**, versus 4th, 9th and 20th for the 24-step reference. In-budget recovery **0/3 versus 1/3**. The red SPT ring fell from fifth to 18th in its separate comparison. Inspection of the five highest alerts did not advance a new lens. Keep the short fit as reference, widen the labeled corpus and add genuinely fresh compact/red/faint controls. No field clearance and no custom fallback.
+
+## 8:30 p.m. PST hourly checkpoint · 2026-12-03 · Published Webb model and real-image corpus
+
+- Read and applied [owner issue #5](https://github.com/junovhs/gravscope/issues/5) and [updated AGENTS.md](https://github.com/junovhs/gravscope/commit/51c21ef553c2b6589dc9e2717d75bf74d1598b5b). Six-positive corpus frozen; no new model fit or custom detector.
+- [Dataset card, image QA and immutable source manifest](docs/webb-lens-corpus-v0.1/README.md): 32 source groups; 72 original NIRCam science/RMS FITS across nine systems, all checked against Git object hashes (63,452,160 bytes); eight supplied RGBs inspected. Six proposed sources overlap the previous 5:30 p.m. training inputs. One source-grade conflict plus one nearby ambiguous COWLS/Dima association quarantined. The training, development and final-test lists contain no admitted cutouts yet.
+- Seven ESA releases have no uploaded checkpoint assets. The pinned source contains the generic ImageNet backbone only. Zenodo file inventory and the Dima-specific weights/config remain unverified; nothing requested externally. Next: tie source arrays and matched comparisons to the parent SCI/WHT and segmentation maps; reserve genuinely independent real fields before fitting.
+- Pipeline coverage unchanged: one externally sampled BEACON field, zero validated or cleared, no newly confirmed lens. The 34 historical fields and five bounded custom passes are not exclusions.

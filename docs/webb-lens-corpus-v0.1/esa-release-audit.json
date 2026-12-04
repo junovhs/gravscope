@@ -1,0 +1,60 @@
+{
+  "repository": "esa/AnomalyMatch",
+  "tree": {
+    "git_revision": "58d44f73ede20dc3b48c9709440488409d78e9aa",
+    "truncated": false,
+    "entry_count": 442,
+    "checkpoint_or_lens_named_paths": [
+      [
+        "anomaly_match/pretrained_cache/models--timm--tf_efficientnet_lite0.in1k/snapshots/e074755b39c3cd8ca77d917a7cfb62e70da6bf88/model.safetensors",
+        "4ecd1898d9335a9dd7bc0e89da27f00149a0a014",
+        76
+      ]
+    ]
+  },
+  "published_releases": [
+    {
+      "tag": "v2.0.0",
+      "uploaded_assets": []
+    },
+    {
+      "tag": "v1.3.2",
+      "uploaded_assets": []
+    },
+    {
+      "tag": "v1.3.1",
+      "uploaded_assets": []
+    },
+    {
+      "tag": "v1.3.0",
+      "uploaded_assets": []
+    },
+    {
+      "tag": "v1.2.0",
+      "uploaded_assets": []
+    },
+    {
+      "tag": "v1.1.0",
+      "uploaded_assets": []
+    },
+    {
+      "tag": "v1.0.0",
+      "uploaded_assets": []
+    }
+  ],
+  "release_doi": "10.5281/zenodo.19147582",
+  "paper": "https://arxiv.org/html/2605.03442v1",
+  "paper_reported_release_contents": [
+    "candidate coordinates",
+    "cutout images"
+  ],
+  "license_note": "ESA-PL Permissive v2.4 is the code license; no applicable weights or training-set license was obtained from the author.",
+  "unverified": [
+    "task-specific final weights",
+    "exact training preprocessing",
+    "eleven initial positive IDs",
+    "initial nominal labels",
+    "active-learning input and decision manifests",
+    "training configuration used by authors"
+  ]
+}
