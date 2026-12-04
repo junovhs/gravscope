@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T15:20:44.789Z",
+  "observed_at": "2026-12-04T15:25:56.712Z",
   "valid_until": "2026-12-04T16:00:44.789Z",
   "state": "working",
   "active_agents": 3,
@@ -225,21 +225,21 @@
       "title": "Published lens intake",
       "assignment": "Retrieving original Webb lens images and checking labels and coverage.",
       "state": "working",
-      "changed_at": "2026-12-04T15:20:26Z"
+      "changed_at": "2026-12-04T15:20:36Z"
     },
     {
       "id": "corpus-comparison-0730",
       "title": "Nominal and lookalike intake",
       "assignment": "Sampling real Webb comparison images and reviewing which are fit for labels.",
       "state": "working",
-      "changed_at": "2026-12-04T15:20:30Z"
+      "changed_at": "2026-12-04T15:20:36Z"
     },
     {
       "id": "corpus-split-0730",
       "title": "Training and test split audit",
       "assignment": "Grouping repeated systems and protecting independent test fields.",
       "state": "working",
-      "changed_at": "2026-12-04T15:20:34Z"
+      "changed_at": "2026-12-04T15:20:36Z"
     }
   ],
   "agent_events": [
@@ -388,19 +388,19 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     },
     {
-      "at": "2026-12-04T15:20:26Z",
+      "at": "2026-12-04T15:20:36Z",
       "agent": "Published lens intake",
       "event": "Started",
       "detail": "Retrieving original Webb lens images and checking labels and coverage."
     },
     {
-      "at": "2026-12-04T15:20:30Z",
+      "at": "2026-12-04T15:20:36Z",
       "agent": "Nominal and lookalike intake",
       "event": "Started",
       "detail": "Sampling real Webb comparison images and reviewing which are fit for labels."
     },
     {
-      "at": "2026-12-04T15:20:34Z",
+      "at": "2026-12-04T15:20:36Z",
       "agent": "Training and test split audit",
       "event": "Started",
       "detail": "Grouping repeated systems and protecting independent test fields."
@@ -409,8 +409,8 @@
   "next_checkpoint_at": "2026-12-04T15:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Assembling the training corpus requested in GitHub issue 5; checking actual image intake and keeping independent test data separate.",
-    "changed_at": "2026-12-04T15:20:44.789Z",
+    "assignment": "Reconciled 36 prior Webb image receipts. Checking the split rules and retrying the computer needed to review pixels and retrieve comparisons.",
+    "changed_at": "2026-12-04T15:25:56.712Z",
     "valid_until": "2026-12-04T16:00:44.789Z"
   }
 }
