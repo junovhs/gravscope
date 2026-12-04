@@ -50,6 +50,26 @@
       "source_sha256": "0b8b951758fee6966628dd3bc62faeb1290be3becfb24e41eb6e86c60b3fd414"
     },
     {
+      "source": "docs/external-anomalymatch-1730/external-review.jpg",
+      "report": "docs/external-anomalymatch-1730/README.md",
+      "field": null,
+      "title": "Top-10 RGB crops and PEARLS control",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/ff8b1442180cdf842ede.webp",
+      "source_sha256": "a8047cc1f39e5b83beb54df220806a876eb194c421349ce68f20a2e73500e43e"
+    },
+    {
+      "source": "docs/external-anomalymatch-1730/native-top-ten.jpg",
+      "report": "docs/external-anomalymatch-1730/README.md",
+      "field": null,
+      "title": "40 native filter views",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/0ae273dccd6f7df86d81.webp",
+      "source_sha256": "1b61b936602dd5082cb9c9e3999aba90bc876505242d02801d8fb37b108818f5"
+    },
+    {
       "source": "docs/goods-n-spectroscopic-pilot/observed-01-05.jpg",
       "report": "docs/goods-n-spectroscopic-pilot/README.md",
       "field": null,
