@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Lightfield — Astrophotography Studio</title>
+  <link rel="stylesheet" href="studio.css">
+  <script src="studio.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="aperture" aria-hidden="true">✧</span><span>Lightfield<small>ASTROPHOTOGRAPHY STUDIO</small></span></div>
+    <div class="top-actions">
+      <select id="observations" aria-label="Observation">
+        <option value="sombrero">Sombrero Galaxy</option>
+        <option value="eso300-014">ESO 300-014</option>
+        <option value="local" hidden>Imported FITS</option>
+      </select>
+      <button id="open-fits">Open FITS</button>
+      <button id="export" class="primary" data-needs-image disabled>Export PNG</button>
+      <button id="export-native" class="primary" hidden>Export Native 8K PNG</button>
+    </div>
+  </header>
+  <main>
+    <section class="workspace" aria-label="Image preview">
+      <div class="title-row">
+        <div class="title-copy"><h1 id="target">Sombrero Galaxy</h1><p id="subtitle">Hubble ACS · M104</p></div>
+        <div class="tabs" aria-label="Preview mode">
+          <button id="compare" aria-pressed="false" data-needs-image disabled>Compare</button>
+          <button id="fit" aria-pressed="true" data-needs-image disabled>Fit</button>
+          <button id="actual" aria-pressed="false" data-needs-image disabled>100%</button>
+        </div>
+      </div>
+      <div class="stage" id="stage" aria-busy="true">
+        <div class="image-wrap" id="image-wrap"><canvas id="image" aria-label="Rendered astronomical image"></canvas><div id="guides" aria-hidden="true" hidden></div></div>
+        <p id="loading" role="status">Loading observation layers…</p>
+        <span id="mode" class="mode" hidden>Starting grade</span>
+      </div>
+      <div class="photo-info">
+        <span id="status" role="status"></span>
+        <span id="export-status" role="status" hidden></span>
+        <div><a id="source" href="https://hla.stsci.edu/" target="_blank" rel="noreferrer">Observation source</a><a id="reference" href="https://esahubble.org/images/opo0328a/" target="_blank" rel="noreferrer">Hubble reference</a></div>
+      </div>
+    </section>
+    <aside aria-label="Image controls">
+      <div class="section-title"><h2>Grade</h2><button id="reset" class="quiet" data-needs-image disabled>Reset</button></div>
+      <canvas id="histogram" width="256" height="46" aria-label="Preview brightness histogram"></canvas>
+      <div class="presets" aria-label="Starting grades">
+        <button data-preset="balanced" aria-pressed="true" data-needs-image disabled>Balanced</button>
+        <button data-preset="deep" aria-pressed="false" data-needs-image disabled>Deep</button>
+        <button data-preset="soft" aria-pressed="false" data-needs-image disabled>Soft</button>
+      </div>
+      <div class="instrument-tabs" aria-label="Control groups">
+        <button type="button" data-panel="tone" aria-pressed="true">Tone</button>
+        <button type="button" data-panel="palette" aria-pressed="false">Color</button>
+        <button type="button" data-panel="frame" aria-pressed="false">Frame</button>
+      </div>
+      <div class="instrument-panel sliders" id="tone"></div>
+      <div class="instrument-panel sliders" id="palette" hidden></div>
+      <div class="instrument-panel" id="frame" hidden>
+        <div class="frame-actions">
+          <button id="rotate" data-needs-image disabled>Rotate 90°</button>
+          <button id="flip" aria-pressed="false" data-needs-image disabled>Mirror</button>
+          <button id="grid" aria-pressed="false" data-needs-image disabled>Thirds grid</button>
+          <button id="reset-frame" data-needs-image disabled>Reset frame</button>
+        </div>
+        <p id="orientation" class="layer-hint"></p>
+      </div>
+      <div class="section-title layer-title"><h2>Observation layers</h2><button id="rgb" class="quiet" aria-pressed="true" data-needs-image disabled>RGB</button></div>
+      <p class="layer-hint">Select a filter to inspect it in grayscale.</p>
+      <div id="layers" class="layers"></div>
+      <button id="cleanup" hidden aria-pressed="true">Artifact cleanup</button>
+    </aside>
+  </main>
+  <dialog id="import-dialog" aria-labelledby="import-title">
+    <form id="import-form">
+      <h2 id="import-title">Open FITS layers</h2>
+      <p>Load one monochrome FITS or three aligned bands. Choose which observations become red, green, and blue.</p>
+      <div class="file-fields">
+        <label>Red or monochrome<input type="file" id="fits-red" accept=".fits,.fit,.fts,.fits.gz,.fit.gz,.fts.gz" required></label>
+        <label>Green<input type="file" id="fits-green" accept=".fits,.fit,.fts,.fits.gz,.fit.gz,.fts.gz"></label>
+        <label>Blue<input type="file" id="fits-blue" accept=".fits,.fit,.fts,.fits.gz,.fit.gz,.fts.gz"></label>
+      </div>
+      <p id="import-error" role="status"></p>
+      <div class="dialog-actions"><button id="cancel-import" type="button">Cancel</button><button class="primary" type="submit">Load layers</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
