@@ -1,0 +1,136 @@
+{
+  "same_survey_ranking_denominator": 44,
+  "review_budget": 5,
+  "model_summaries": {
+    "frozen-24-matched": {
+      "scored": 46,
+      "fresh_ranks": {
+        "PEARLS-J172244": 4,
+        "PEARLS-J172340": 9,
+        "PEARLS-J172312": 20
+      },
+      "fresh_in_budget": 1,
+      "critical_cutoff": 0.6646180152893066,
+      "budget_rows": [
+        {
+          "DJA-NEP-41485": 0.6769231557846069
+        },
+        {
+          "DJA-NEP-37566": 0.6768484115600586
+        },
+        {
+          "DJA-NEP-23705": 0.6700516939163208
+        },
+        {
+          "PEARLS-J172244": 0.6687626838684082
+        },
+        {
+          "DJA-NEP-21637": 0.6646180152893066
+        }
+      ],
+      "specials": {
+        "PEARLS-J172239": {
+          "score": 0.4934028387069702,
+          "same_survey_rank": null,
+          "group": "opened_regression"
+        },
+        "PEARLS-J172243": {
+          "score": 0.48556962609291077,
+          "same_survey_rank": 34,
+          "group": "host_starburst"
+        },
+        "PEARLS-J172244": {
+          "score": 0.6687626838684082,
+          "same_survey_rank": 4,
+          "group": "fresh_positive"
+        },
+        "PEARLS-J172245": {
+          "score": 0.5257514119148254,
+          "same_survey_rank": 24,
+          "group": "host_starburst"
+        },
+        "PEARLS-J172312": {
+          "score": 0.5767678022384644,
+          "same_survey_rank": 20,
+          "group": "fresh_positive"
+        },
+        "PEARLS-J172340": {
+          "score": 0.6424781084060669,
+          "same_survey_rank": 9,
+          "group": "fresh_positive"
+        },
+        "SPT0418-47": {
+          "score": 0.6587622761726379,
+          "same_survey_rank": null,
+          "group": "red_ring_transfer"
+        }
+      }
+    },
+    "solo-250-regression": {
+      "scored": 46,
+      "fresh_ranks": {
+        "PEARLS-J172244": 15,
+        "PEARLS-J172340": 23,
+        "PEARLS-J172312": 30
+      },
+      "fresh_in_budget": 0,
+      "critical_cutoff": 0.9993433356285095,
+      "budget_rows": [
+        {
+          "DJA-NEP-40903": 0.9996899366378784
+        },
+        {
+          "DJA-NEP-43015": 0.9995185136795044
+        },
+        {
+          "DJA-NEP-41485": 0.9994081258773804
+        },
+        {
+          "DJA-NEP-32466": 0.9993793964385986
+        },
+        {
+          "DJA-NEP-34582": 0.9993433356285095
+        }
+      ],
+      "specials": {
+        "PEARLS-J172239": {
+          "score": 0.9950703382492065,
+          "same_survey_rank": null,
+          "group": "opened_regression"
+        },
+        "PEARLS-J172243": {
+          "score": 0.0005729161784984171,
+          "same_survey_rank": 44,
+          "group": "host_starburst"
+        },
+        "PEARLS-J172244": {
+          "score": 0.9951446652412415,
+          "same_survey_rank": 15,
+          "group": "fresh_positive"
+        },
+        "PEARLS-J172245": {
+          "score": 0.8810932040214539,
+          "same_survey_rank": 28,
+          "group": "host_starburst"
+        },
+        "PEARLS-J172312": {
+          "score": 0.7066665291786194,
+          "same_survey_rank": 30,
+          "group": "fresh_positive"
+        },
+        "PEARLS-J172340": {
+          "score": 0.9574676752090454,
+          "same_survey_rank": 23,
+          "group": "fresh_positive"
+        },
+        "SPT0418-47": {
+          "score": 0.9854635000228882,
+          "same_survey_rank": null,
+          "group": "red_ring_transfer"
+        }
+      }
+    }
+  },
+  "spearman_same_survey": 0.4019732205778717,
+  "top5_overlap": 1
+}

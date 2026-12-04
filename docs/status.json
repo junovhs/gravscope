@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T03:29:18.734Z",
-  "valid_until": "2026-12-04T04:04:18.734Z",
-  "state": "working",
+  "observed_at": "2026-12-04T03:38:18.381Z",
+  "valid_until": "2026-12-04T04:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,38 +16,43 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Isolated AnomalyMatch training",
-      "state": "working",
-      "detail": "126/250 steps observed at 7:29 p.m. PST, past the last failed attempt at 86. The model saves only at completion."
+      "title": "Published-pipeline validation",
+      "state": "queued",
+      "detail": "Keep the 24-step reference. Build a fresh holdout with compact and red-arc lenses, plus more realistic comparison objects."
+    },
+    {
+      "title": "BEACON discovery",
+      "state": "queued",
+      "detail": "Custom detection remains stopped. No field has enough validation to rule out lenses."
     }
   ],
   "results": [
+    {
+      "title": "Isolated 250-step fit completed",
+      "detail": "The official ESA process saved verified weights after about 13½ minutes.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1930/README.md",
+      "at": "2026-12-04T03:38:18.381Z"
+    },
+    {
+      "title": "Longer training missed all three known PEARLS lenses",
+      "detail": "0/3 made the fixed top five, versus 1/3 for the 24-step reference. No new system advanced.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1930/README.md",
+      "at": "2026-12-04T03:38:18.381Z"
+    },
+    {
+      "title": "A brighter model score was not a better rank",
+      "detail": "The known red ring moved from fifth to 18th in its separate comparison.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1930/README.md",
+      "at": "2026-12-04T03:38:18.381Z"
+    },
     {
       "title": "One of three PEARLS controls reached the top five",
       "detail": "Frozen AnomalyMatch scored 46 images. Published lenses ranked 4th, 9th and 20th out of 44 same-survey stamps.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1830/README.md",
       "at": "2026-12-04T02:32:46.743Z"
-    },
-    {
-      "title": "Known red ring recovered in a separate check",
-      "detail": "SPT0418−47 ranked fifth versus 39 PEARLS comparators. No new lens advanced.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1830/README.md",
-      "at": "2026-12-04T02:32:46.743Z"
-    },
-    {
-      "title": "Longer fit stopped before saving weights",
-      "detail": "The 250-step run was killed after at least 86 iterations. No result from that model was counted.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1830/README.md",
-      "at": "2026-12-04T02:32:46.743Z"
-    },
-    {
-      "title": "AnomalyMatch ran on real Webb images",
-      "detail": "129 scored inputs and 10 alerts inspected; no new lens advanced.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1730/README.md",
-      "at": "2026-12-04T01:32:39.495Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -352,10 +357,5 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T04:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "The isolated AnomalyMatch fit has completed 126 of 250 steps and is still running. No new scores yet.",
-    "changed_at": "2026-12-04T03:29:18.734Z",
-    "valid_until": "2026-12-04T04:04:18.734Z"
-  }
+  "coordinator": null
 }

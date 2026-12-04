@@ -1,0 +1,56 @@
+versions 2.6.0+cpu external-1730/AnomalyMatch-58d44f73ede20dc3b48c9709440488409d78e9aa/anomaly_match/__init__.py CUDA False
+2026-12-03 19:35:59.740 -08:00 | DEBUG    | anomaly_match.pipeline.session:__init__:83 - Initializing session
+19:35:59|AnomalyMatch-INFO| Config: validation successful
+19:35:59|AnomalyMatch-INFO| Evaluating all images
+19:35:59|AnomalyMatch-INFO| Auto-detected prediction file type: image_folder
+19:35:59|AnomalyMatch-INFO| Counting sources in external-1930/test (46 detected type: DataSourceType.IMAGE_FOLDER)...
+19:35:59|AnomalyMatch-INFO| Found total of 46 images to process in 46 files
+19:35:59|AnomalyMatch-INFO| Run status: chunk 1/1 | 0/46 sources (0.0%) | runtime 0:00:00 | measuring | ETA unknown | now processing 46 in evaluate_all_images_grouped_0.txt
+19:35:59|AnomalyMatch-INFO| Launching prediction subprocess: prediction_process.py
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.188 -08:00 | INFO     | prediction_utils:load_prediction_config:526 - Loading config from tmp/model_MyRun_2026-12-03_19-35-59.safetensors_config.pkl
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.190 -08:00 | INFO     | prediction_utils:load_prediction_config:535 - Setting batch size
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.190 -08:00 | INFO     | prediction_utils:load_prediction_config:539 - Batch size set to: 16
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.191 -08:00 | INFO     | __main__:main:200 - Loading file list from tmp/model_MyRun_2026-12-03_19-35-59.safetensors_file_list.txt
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.191 -08:00 | INFO     | __main__:main:206 - Found 46 files to process
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.191 -08:00 | INFO     | __main__:main:208 - Starting evaluation...
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.191 -08:00 | INFO     | prediction_utils:load_model:377 - Loading model with following configuration:
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.191 -08:00 | INFO     | prediction_utils:load_model:378 -   Model path: external-1930/anomaly_match_results/sessions/solo-250_20261203_192221/iteration_0/model.safetensors
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.191 -08:00 | INFO     | prediction_utils:load_model:380 - Attempting to load model from: external-1930/anomaly_match_results/sessions/solo-250_20261203_192221/iteration_0/model.safetensors
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.212 -08:00 | INFO     | prediction_utils:load_model:393 -   Architecture from checkpoint: efficientnet-lite0
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.213 -08:00 | INFO     | prediction_utils:load_model:398 -   Channels from checkpoint: 3
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.331 -08:00 | WARNING  | anomaly_match.utils.get_net_builder:build_model:158 - Bundled pretrained weights not available (clone with git-lfs to avoid re-downloading). Downloading tf_efficientnet_lite0.in1k from HuggingFace.
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.496 -08:00 | INFO     | prediction_utils:load_model:413 - Using CPU for inference
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.501 -08:00 | INFO     | prediction_utils:load_model:448 - Synced normalisation from model checkpoint: image_size=[224, 224], method=0, channels=3
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.501 -08:00 | SUCCESS  | prediction_utils:load_model:455 - Successfully loaded model from external-1930/anomaly_match_results/sessions/solo-250_20261203_192221/iteration_0/model.safetensors
+19:36:05|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:05.578 -08:00 | INFO     | prediction_utils:load_excluded_label_ids:900 - Excluding 40 already-labelled source(s) from scoring
+19:36:07|AnomalyMatch-INFO| [subprocess] Processing batches:   0%|          | 0/3 [00:00<?, ?it/s]
+19:36:07|AnomalyMatch-INFO| [subprocess] Processing batches:  67%|██████▋   | 2/3 [00:01<00:00,  1.17it/s]
+19:36:08|AnomalyMatch-INFO| [subprocess] Processing batches: 100%|██████████| 3/3 [00:02<00:00,  1.40it/s]
+19:36:08|AnomalyMatch-INFO| [subprocess] Processing batches: 100%|██████████| 3/3 [00:02<00:00,  1.10it/s]
+19:36:08|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:08.315 -08:00 | INFO     | anomaly_match.utils.prediction_profiler:save_partial_report:248 - Profiler partial report saved to anomaly_match_results/sessions/solo-250-regression_20261203_193559/profiling/performance_partial_0.json
+19:36:08|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:08.316 -08:00 | SUCCESS  | __main__:main:210 - Evaluation complete. Results written to predictions.db
+19:36:08|AnomalyMatch-INFO| [subprocess] 2026-12-03 19:36:08.316 -08:00 | SUCCESS  | __main__:main:213 - Script completed in 3.13 seconds
+19:36:09|AnomalyMatch-INFO| Chunk 1/1 finished — 46 new rows (total 46)
+19:36:09|AnomalyMatch-SUCCESS| Completed processing 46 images in 0:00:09 (4.8 img/s)
+19:36:09|AnomalyMatch-INFO| Profiler merged report saved to anomaly_match_results/sessions/solo-250-regression_20261203_193559/profiling/performance_report.json
+19:36:09|AnomalyMatch-INFO| Processed 1 files with DataSourceType.IMAGE_FOLDER format
+19:36:09|AnomalyMatch-INFO| Saving session to: anomaly_match_results/sessions/solo-250-regression_20261203_193559
+SCORED_ROWS 46
+RANK 1 external-1930/test/DJA-NEP-40903.jpg 0.9996899366378784
+RANK 2 external-1930/test/DJA-NEP-43015.jpg 0.9995185136795044
+RANK 3 external-1930/test/DJA-NEP-41485.jpg 0.9994081258773804
+RANK 4 external-1930/test/DJA-NEP-32466.jpg 0.9993793964385986
+RANK 5 external-1930/test/DJA-NEP-34582.jpg 0.9993433356285095
+RANK 6 external-1930/test/DJA-NEP-42380.jpg 0.9992189407348633
+RANK 7 external-1930/test/DJA-NEP-37001.jpg 0.9989738464355469
+RANK 8 external-1930/test/DJA-NEP-33849.jpg 0.9986129999160767
+RANK 9 external-1930/test/DJA-NEP-40138.jpg 0.9980167150497437
+RANK 10 external-1930/test/DJA-NEP-53492.jpg 0.9979185461997986
+RANK 11 external-1930/test/DJA-NEP-37326.jpg 0.9978454113006592
+RANK 12 external-1930/test/DJA-NEP-54190.jpg 0.9975960850715637
+RANK 15 external-1930/test/PEARLS-J172244.jpg 0.9951446652412415
+RANK 16 external-1930/test/PEARLS-J172239.jpg 0.9950703382492065
+RANK 25 external-1930/test/PEARLS-J172340.jpg 0.9574676752090454
+RANK 30 external-1930/test/PEARLS-J172245.jpg 0.8810932040214539
+RANK 32 external-1930/test/PEARLS-J172312.jpg 0.7066665291786194
+RANK 46 external-1930/test/PEARLS-J172243.jpg 0.0005729161784984171

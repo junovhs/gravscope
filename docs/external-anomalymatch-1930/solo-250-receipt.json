@@ -1,0 +1,30 @@
+{
+  "returncode": 0,
+  "checkpoint_exists": true,
+  "steps": 250,
+  "batch": 4,
+  "last_sampled_iteration": 249,
+  "elapsed_s": 811.818,
+  "before": {
+    "cgroup": "0::/",
+    "metrics": {
+      "/sys/fs/cgroup/memory.current": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.max": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.peak": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.events": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.events.local": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.swap.events": "FileNotFoundError"
+    }
+  },
+  "after": {
+    "cgroup": "0::/",
+    "metrics": {
+      "/sys/fs/cgroup/memory.current": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.max": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.peak": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.events": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.events.local": "FileNotFoundError",
+      "/sys/fs/cgroup/memory.swap.events": "FileNotFoundError"
+    }
+  }
+}

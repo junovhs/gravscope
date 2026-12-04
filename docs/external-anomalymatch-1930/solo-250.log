@@ -1,0 +1,27 @@
+version 2.6.0+cpu threads 1 {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OPENBLAS_NUM_THREADS': '1', 'MALLOC_ARENA_MAX': '2'}
+2026-12-03 19:22:21.195 -08:00 | DEBUG    | anomaly_match.pipeline.session:__init__:83 - Initializing session
+19:22:21|AnomalyMatch-INFO| Config: validation successful
+19:22:21|AnomalyMatch-INFO| Launching training subprocess: external-1730/.venv/bin/python external-1730/AnomalyMatch-58d44f73ede20dc3b48c9709440488409d78e9aa/subprocess_scripts/training_process.py external-1930/tmp/am_train_iu7qgrfd/config.pkl external-1930/tmp/am_train_iu7qgrfd/labelled_data.csv external-1930/tmp/am_train_iu7qgrfd/progress.jsonl
+2026-12-03 19:22:25.869 -08:00 | INFO     | prediction_utils:load_prediction_config:526 - Loading config from external-1930/tmp/am_train_iu7qgrfd/config.pkl
+2026-12-03 19:22:25.869 -08:00 | INFO     | prediction_utils:load_prediction_config:535 - Setting batch size
+2026-12-03 19:22:25.870 -08:00 | INFO     | prediction_utils:load_prediction_config:539 - Batch size set to: 16
+2026-12-03 19:22:25.873 -08:00 | INFO     | __main__:main:167 - N_unlabeled = 2000 (cap=10000)
+2026-12-03 19:22:25.874 -08:00 | INFO     | anomaly_match.utils.validate_config:validate_config:624 - Config: validation successful
+2026-12-03 19:22:25.877 -08:00 | INFO     | anomaly_match.datasets.training_data_source:create_training_data_source:272 - Training data source: DataSourceType.IMAGE_FOLDER (data_dir=external-1730/train)
+2026-12-03 19:22:25.880 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:__init__:116 - Found 226 total images in external-1730/train
+Loading labeled images:   0%|          | 0/40 [00:00<?, ?it/s]Loading labeled images: 100%|██████████| 40/40 [00:00<00:00, 1101.39it/s]
+2026-12-03 19:22:25.922 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:_load_from_source:155 - Loaded 40 labeled images
+2026-12-03 19:22:25.922 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:_load_from_source:158 - Loading up to 226 unlabeled images...
+Loading unlabeled batch:   0%|          | 0/186 [00:00<?, ?it/s]Loading unlabeled batch:  72%|███████▏  | 134/186 [00:00<00:00, 1338.81it/s]Loading unlabeled batch: 100%|██████████| 186/186 [00:00<00:00, 1324.20it/s]
+2026-12-03 19:22:26.067 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:_load_from_source:194 - Loaded 186 unlabeled images
+2026-12-03 19:22:26.127 -08:00 | INFO     | __main__:main:213 - Datasets ready — 40 labeled, 186 unlabeled
+2026-12-03 19:22:26.128 -08:00 | INFO     | __main__:main:221 - Small dataset pool — forcing num_workers=0 (was 0)
+2026-12-03 19:22:26.417 -08:00 | WARNING  | anomaly_match.utils.get_net_builder:build_model:158 - Bundled pretrained weights not available (clone with git-lfs to avoid re-downloading). Downloading tf_efficientnet_lite0.in1k from HuggingFace.
+2026-12-03 19:22:26.532 -08:00 | INFO     | __main__:main:263 - Training for 250 iterations...
+2026-12-03 19:22:26.533 -08:00 | INFO     | anomaly_match.models.FixMatch:train:201 - Starting FixMatch training for 250 iterations on 0 GPUs with normalisation CONVERSION_ONLY
+2026-12-03 19:35:51.341 -08:00 | INFO     | anomaly_match.models.FixMatch:evaluate:367 - Test ratio is 0, skipping evaluation
+2026-12-03 19:35:51.344 -08:00 | INFO     | __main__:main:280 - Training complete.
+2026-12-03 19:35:51.420 -08:00 | INFO     | __main__:main:298 - Model saved to: anomaly_match_results/sessions/solo-250_20261203_192221/iteration_0/model.safetensors
+2026-12-03 19:35:51.435 -08:00 | INFO     | __main__:main:304 - Labels saved to: anomaly_match_results/sessions/solo-250_20261203_192221/iteration_0/labelled_data.csv
+2026-12-03 19:35:51.435 -08:00 | SUCCESS  | __main__:main:315 - Training subprocess completed in 805.6s
+TRAIN_RETURN 0 MODEL_EXISTS True ITERATION 249
