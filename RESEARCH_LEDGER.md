@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 2:30 p.m. PST — native-band comparison adjudication
+- [Corpus v0.9](docs/webb-lens-corpus-v0.9/README.md): inspected 52 development cases (208 band views). 19 unique visually smooth provisional comparisons remain, but compact A7 has one and compact/extended B7 strata have none in the strict smooth subset. No fit-grade labels, model training, or new lens. The author data staging job still reports running.
+
 ## 2026-12-04, 1:30 p.m. PST — comparison adjudication and extended depth
 - [Corpus v0.8](docs/webb-lens-corpus-v0.8/README.md): 419/419 second reads, 333 agreements and 86 disagreements, no new fit-grade labels. Among 61 same-tile comparables, 34 agreed ordinary and 16 agreed lookalike. Extended tier preselected 64 new B7 positions on catalog and geometric evidence only. Author archive staging still reports running; no fit, external science scoring, or new lens.
 
