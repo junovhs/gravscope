@@ -1,0 +1,362 @@
+{
+  "129": [
+    {
+      "band": "F115W",
+      "sky": 0.007894551381468773,
+      "annulus_mad_sigma": 0.026245465502142906,
+      "peak_subtracted": 3.2507412433624268,
+      "display_white": 1.0402371978759766
+    },
+    {
+      "band": "F150W",
+      "sky": 0.009212668985128403,
+      "annulus_mad_sigma": 0.021855123341083527,
+      "peak_subtracted": 5.616560935974121,
+      "display_white": 1.7972994995117189
+    },
+    {
+      "band": "F277W",
+      "sky": 0.007873313501477242,
+      "annulus_mad_sigma": 0.01140647567808628,
+      "peak_subtracted": 5.58227014541626,
+      "display_white": 1.7863264465332032
+    },
+    {
+      "band": "F444W",
+      "sky": 0.0073710340075194836,
+      "annulus_mad_sigma": 0.012642543762922287,
+      "peak_subtracted": 2.4602434635162354,
+      "display_white": 0.7872779083251953
+    }
+  ],
+  "139": [
+    {
+      "band": "F115W",
+      "sky": 0.028890062123537064,
+      "annulus_mad_sigma": 0.03940583020448685,
+      "peak_subtracted": 7.67127799987793,
+      "display_white": 2.4548089599609377
+    },
+    {
+      "band": "F150W",
+      "sky": 0.04085824266076088,
+      "annulus_mad_sigma": 0.04121425002813339,
+      "peak_subtracted": 12.888265609741211,
+      "display_white": 4.124244995117188
+    },
+    {
+      "band": "F277W",
+      "sky": 0.06114894151687622,
+      "annulus_mad_sigma": 0.04453400894999504,
+      "peak_subtracted": 18.08054542541504,
+      "display_white": 5.785774536132813
+    },
+    {
+      "band": "F444W",
+      "sky": 0.04455702751874924,
+      "annulus_mad_sigma": 0.031002795323729515,
+      "peak_subtracted": 9.070710182189941,
+      "display_white": 2.9026272583007815
+    }
+  ],
+  "156": [
+    {
+      "band": "F115W",
+      "sky": -0.00036736929905600846,
+      "annulus_mad_sigma": 0.018887890502810478,
+      "peak_subtracted": 0.3261321485042572,
+      "display_white": 0.1699910145252943
+    },
+    {
+      "band": "F150W",
+      "sky": -0.00104321981780231,
+      "annulus_mad_sigma": 0.01562788337469101,
+      "peak_subtracted": 0.5848406553268433,
+      "display_white": 0.18714900970458984
+    },
+    {
+      "band": "F277W",
+      "sky": 0.0013408288359642029,
+      "annulus_mad_sigma": 0.004091682378202677,
+      "peak_subtracted": 1.6036100387573242,
+      "display_white": 0.5131552124023437
+    },
+    {
+      "band": "F444W",
+      "sky": 0.0019702338613569736,
+      "annulus_mad_sigma": 0.005256165750324726,
+      "peak_subtracted": 2.2399604320526123,
+      "display_white": 0.7167873382568359
+    }
+  ],
+  "166": [
+    {
+      "band": "F115W",
+      "sky": 0.02076582983136177,
+      "annulus_mad_sigma": 0.032088443636894226,
+      "peak_subtracted": 9.162732124328613,
+      "display_white": 2.9320742797851564
+    },
+    {
+      "band": "F150W",
+      "sky": 0.023626001551747322,
+      "annulus_mad_sigma": 0.03201249986886978,
+      "peak_subtracted": 14.576972961425781,
+      "display_white": 4.66463134765625
+    },
+    {
+      "band": "F277W",
+      "sky": 0.02309410460293293,
+      "annulus_mad_sigma": 0.025133619084954262,
+      "peak_subtracted": 17.039541244506836,
+      "display_white": 5.452653198242188
+    },
+    {
+      "band": "F444W",
+      "sky": 0.015441136434674263,
+      "annulus_mad_sigma": 0.01670231483876705,
+      "peak_subtracted": 8.274218559265137,
+      "display_white": 2.647749938964844
+    }
+  ],
+  "207": [
+    {
+      "band": "F115W",
+      "sky": 0.007330920547246933,
+      "annulus_mad_sigma": 0.028631974011659622,
+      "peak_subtracted": 2.097893238067627,
+      "display_white": 0.6713258361816407
+    },
+    {
+      "band": "F150W",
+      "sky": 0.009002182632684708,
+      "annulus_mad_sigma": 0.024951037019491196,
+      "peak_subtracted": 4.187098979949951,
+      "display_white": 1.3398716735839844
+    },
+    {
+      "band": "F277W",
+      "sky": 0.009196417406201363,
+      "annulus_mad_sigma": 0.009434990584850311,
+      "peak_subtracted": 8.941675186157227,
+      "display_white": 2.8613360595703123
+    },
+    {
+      "band": "F444W",
+      "sky": 0.008846975862979889,
+      "annulus_mad_sigma": 0.010185359045863152,
+      "peak_subtracted": 8.747161865234375,
+      "display_white": 2.799091796875
+    }
+  ],
+  "230": [
+    {
+      "band": "F115W",
+      "sky": -0.0011907340958714485,
+      "annulus_mad_sigma": 0.02278321422636509,
+      "peak_subtracted": 0.6608438491821289,
+      "display_white": 0.21147003173828124
+    },
+    {
+      "band": "F150W",
+      "sky": -0.00038086125277914107,
+      "annulus_mad_sigma": 0.01719372533261776,
+      "peak_subtracted": 0.927402138710022,
+      "display_white": 0.29676868438720705
+    },
+    {
+      "band": "F277W",
+      "sky": 0.0011574157979339361,
+      "annulus_mad_sigma": 0.003929256461560726,
+      "peak_subtracted": 0.9756856560707092,
+      "display_white": 0.312219409942627
+    },
+    {
+      "band": "F444W",
+      "sky": 0.00042595533886924386,
+      "annulus_mad_sigma": 0.004624742548912764,
+      "peak_subtracted": 0.5379073619842529,
+      "display_white": 0.17213035583496095
+    }
+  ],
+  "259": [
+    {
+      "band": "F115W",
+      "sky": 0.004258757457137108,
+      "annulus_mad_sigma": 0.0234069786965847,
+      "peak_subtracted": 1.5292788743972778,
+      "display_white": 0.48936923980712893
+    },
+    {
+      "band": "F150W",
+      "sky": 0.006472656037658453,
+      "annulus_mad_sigma": 0.01888737641274929,
+      "peak_subtracted": 3.2908995151519775,
+      "display_white": 1.053087844848633
+    },
+    {
+      "band": "F277W",
+      "sky": 0.008014574646949768,
+      "annulus_mad_sigma": 0.008046578615903854,
+      "peak_subtracted": 7.886283874511719,
+      "display_white": 2.5236108398437502
+    },
+    {
+      "band": "F444W",
+      "sky": 0.009229844436049461,
+      "annulus_mad_sigma": 0.00925989355891943,
+      "peak_subtracted": 8.27967643737793,
+      "display_white": 2.6494964599609374
+    }
+  ],
+  "290": [
+    {
+      "band": "F115W",
+      "sky": 0.0992056354880333,
+      "annulus_mad_sigma": 0.09138137847185135,
+      "peak_subtracted": 9.607610702514648,
+      "display_white": 3.0744354248046877
+    },
+    {
+      "band": "F150W",
+      "sky": 0.1119358092546463,
+      "annulus_mad_sigma": 0.10219375789165497,
+      "peak_subtracted": 11.346616744995117,
+      "display_white": 3.6309173583984378
+    },
+    {
+      "band": "F277W",
+      "sky": 0.0882391482591629,
+      "annulus_mad_sigma": 0.07707024365663528,
+      "peak_subtracted": 6.8459625244140625,
+      "display_white": 2.1907080078125
+    },
+    {
+      "band": "F444W",
+      "sky": 0.05682259798049927,
+      "annulus_mad_sigma": 0.0500616654753685,
+      "peak_subtracted": 3.919595241546631,
+      "display_white": 1.2542704772949218
+    }
+  ],
+  "304": [
+    {
+      "band": "F115W",
+      "sky": 0.005641516763716936,
+      "annulus_mad_sigma": 0.019046233966946602,
+      "peak_subtracted": 142.34561157226562,
+      "display_white": 45.550595703125
+    },
+    {
+      "band": "F150W",
+      "sky": 0.0064803482964634895,
+      "annulus_mad_sigma": 0.015513837337493896,
+      "peak_subtracted": 128.8682403564453,
+      "display_white": 41.2378369140625
+    },
+    {
+      "band": "F277W",
+      "sky": 0.0038844458758831024,
+      "annulus_mad_sigma": 0.005338446237146854,
+      "peak_subtracted": 25.802345275878906,
+      "display_white": 8.25675048828125
+    },
+    {
+      "band": "F444W",
+      "sky": 0.001220089034177363,
+      "annulus_mad_sigma": 0.0050914594903588295,
+      "peak_subtracted": 13.964177131652832,
+      "display_white": 4.4685366821289065
+    }
+  ],
+  "311": [
+    {
+      "band": "F115W",
+      "sky": 0.00993282813578844,
+      "annulus_mad_sigma": 0.029445020481944084,
+      "peak_subtracted": 2.0373451709747314,
+      "display_white": 0.651950454711914
+    },
+    {
+      "band": "F150W",
+      "sky": 0.012680595740675926,
+      "annulus_mad_sigma": 0.02321297489106655,
+      "peak_subtracted": 2.885960340499878,
+      "display_white": 0.9235073089599609
+    },
+    {
+      "band": "F277W",
+      "sky": 0.01872164197266102,
+      "annulus_mad_sigma": 0.013573729433119297,
+      "peak_subtracted": 3.369158983230591,
+      "display_white": 1.078130874633789
+    },
+    {
+      "band": "F444W",
+      "sky": 0.011263889260590076,
+      "annulus_mad_sigma": 0.00965140201151371,
+      "peak_subtracted": 1.5888535976409912,
+      "display_white": 0.5084331512451172
+    }
+  ],
+  "336": [
+    {
+      "band": "F115W",
+      "sky": -0.0004663947329390794,
+      "annulus_mad_sigma": 0.017583981156349182,
+      "peak_subtracted": 0.26647722721099854,
+      "display_white": 0.15825583040714264
+    },
+    {
+      "band": "F150W",
+      "sky": -0.0017263608751818538,
+      "annulus_mad_sigma": 0.013890615664422512,
+      "peak_subtracted": 0.31990551948547363,
+      "display_white": 0.1250155409798026
+    },
+    {
+      "band": "F277W",
+      "sky": 4.563572019833373e-06,
+      "annulus_mad_sigma": 0.004545627627521753,
+      "peak_subtracted": 1.070037841796875,
+      "display_white": 0.342412109375
+    },
+    {
+      "band": "F444W",
+      "sky": 0.0014394422760233283,
+      "annulus_mad_sigma": 0.005211742129176855,
+      "peak_subtracted": 1.8392488956451416,
+      "display_white": 0.5885596466064453
+    }
+  ],
+  "388": [
+    {
+      "band": "F115W",
+      "sky": 0.006057212129235268,
+      "annulus_mad_sigma": 0.0190802700817585,
+      "peak_subtracted": 7.700712203979492,
+      "display_white": 2.4642279052734377
+    },
+    {
+      "band": "F150W",
+      "sky": 0.011127451434731483,
+      "annulus_mad_sigma": 0.016477005556225777,
+      "peak_subtracted": 13.382336616516113,
+      "display_white": 4.282347717285156
+    },
+    {
+      "band": "F277W",
+      "sky": 0.014596929773688316,
+      "annulus_mad_sigma": 0.009607854299247265,
+      "peak_subtracted": 18.059871673583984,
+      "display_white": 5.779158935546875
+    },
+    {
+      "band": "F444W",
+      "sky": 0.008818225935101509,
+      "annulus_mad_sigma": 0.007449688855558634,
+      "peak_subtracted": 8.431514739990234,
+      "display_white": 2.698084716796875
+    }
+  ]
+}
