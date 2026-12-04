@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T16:21:58.659Z",
+  "observed_at": "2026-12-04T16:25:27.264Z",
   "valid_until": "2026-12-04T17:04:58.660Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -64,7 +64,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 48,
+  "completed_agents": 49,
   "agents": [
     {
       "id": "jwst",
@@ -251,9 +251,9 @@
     {
       "id": "pack-gate-0830",
       "title": "Corpus packing and split checks",
-      "assignment": "Joining exact-image manifests and making the validation fail if training geometry is missing.",
-      "state": "working",
-      "changed_at": "2026-12-04T16:21:58.659Z"
+      "assignment": "Verified and standardized 84 exact images. The training gate rejects unverified footprints and provisional binary labels.",
+      "state": "finished",
+      "changed_at": "2026-12-04T16:25:27.264Z"
     },
     {
       "id": "nominal-0830",
@@ -461,13 +461,19 @@
       "agent": "New Webb comparison review",
       "event": "Started",
       "detail": "Retrieving and inspecting a disjoint tranche of real author RGB images."
+    },
+    {
+      "at": "2026-12-04T16:25:27.264Z",
+      "agent": "Corpus packing and split checks",
+      "event": "Finished",
+      "detail": "Verified and standardized 84 exact images. The training gate rejects unverified footprints and provisional binary labels."
     }
   ],
   "next_checkpoint_at": "2026-12-04T16:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Building the next Webb corpus tranche and checking whether the reserved test field has usable original data in all four bands.",
-    "changed_at": "2026-12-04T16:21:58.659Z",
+    "assignment": "Four native bands are verified for one reserved stress test. I’m assembling the updated corpus and keeping it separate from training.",
+    "changed_at": "2026-12-04T16:25:27.264Z",
     "valid_until": "2026-12-04T17:04:58.660Z"
   }
 }
