@@ -1,0 +1,82 @@
+{
+  "metadata_rows": 614015,
+  "finite_coordinate_rows": 614015,
+  "footprint_entries": 3663,
+  "controls": [
+    {
+      "id": "EL-ANZUELO",
+      "coords": [
+        15.7057851,
+        -49.2518014
+      ],
+      "nearest_release_centers": [
+        {
+          "entry": 292427,
+          "sep_arcsec": 75228.21068788302,
+          "row": {
+            "RA": 3.618336,
+            "DEC": -30.460675,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02561-o002_t001_nircam_clear-3.618336--30.460675.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 292491,
+          "sep_arcsec": 75228.28731126388,
+          "row": {
+            "RA": 3.619488,
+            "DEC": -30.46024,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02561-o002_t001_nircam_clear-3.619488--30.46024.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 292082,
+          "sep_arcsec": 75228.49166020578,
+          "row": {
+            "RA": 3.620267,
+            "DEC": -30.4599,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02561-o002_t001_nircam_clear-3.620267--30.4599.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 292364,
+          "sep_arcsec": 75228.85449103233,
+          "row": {
+            "RA": 3.620166,
+            "DEC": -30.459827,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02561-o002_t001_nircam_clear-3.620166--30.459827.png",
+            "CATALOGUE": "astrodeep"
+          }
+        },
+        {
+          "entry": 292669,
+          "sep_arcsec": 75228.86918415093,
+          "row": {
+            "RA": 3.619035,
+            "DEC": -30.460227,
+            "file_path": "/media/home/team_workspaces/AnomalyMatch-JWST-Lenses/dataset_v2/training_images/astrodeep_jw02561-o002_t001_nircam_clear-3.619035--30.460227.png",
+            "CATALOGUE": "astrodeep"
+          }
+        }
+      ],
+      "within_1arcsec": 0,
+      "within_10arcsec": 0,
+      "author_stage3_polygons_at_center": [
+        "jw01176-o241_t012_nircam_clear-f115w_i2d.fits.gz",
+        "jw01176-o241_t012_nircam_clear-f444w_i2d.fits.gz",
+        "jw01176-o241_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw01176-o241_t012_nircam_clear-f150w_i2d.fits.gz"
+      ],
+      "release_rows_for_those_associations": {
+        "jw01176-o241_t012_nircam_clear-f115w_i2d.fits.gz": 0,
+        "jw01176-o241_t012_nircam_clear-f444w_i2d.fits.gz": 0,
+        "jw01176-o241_t012_nircam_clear-f277w_i2d.fits.gz": 0,
+        "jw01176-o241_t012_nircam_clear-f150w_i2d.fits.gz": 0
+      }
+    }
+  ],
+  "handoff_sha256": "081f286b4925a837bf1cb0cfc397768d4d92b1b1e0a56f7896d626fec6cc75ac",
+  "caution": "Point-in-polygon and center distances only; polygons may overlap blank pixels. This is not proof of train/cycle independence."
+}

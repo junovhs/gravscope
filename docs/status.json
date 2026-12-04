@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T12:29:11.441Z",
-  "valid_until": "2026-12-04T13:14:11.441Z",
-  "state": "working",
+  "observed_at": "2026-12-04T12:37:14.970Z",
+  "valid_until": "2026-12-04T13:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -22,8 +22,8 @@
     },
     {
       "title": "Webb training corpus",
-      "state": "working",
-      "detail": "Running a controlled wavelength comparison and locating additional published lenses for an independent test."
+      "state": "queued",
+      "detail": "Next: add fresh compact lenses with full coverage in both filter sets; keep more obvious extended lenses separate."
     },
     {
       "title": "Published Webb model",
@@ -32,6 +32,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Short-wave data helped one known lens, but neither passed",
+      "detail": "Changing only the blue display channel moved ID14 from 26th to ninth. The extended El Anzuelo control ranked first in a separate 12-object test.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-paired-0430/README.md",
+      "at": "2026-12-04T12:37:14.970Z"
+    },
     {
       "title": "Two harder known lenses missed the review budget",
       "detail": "Both MACS0416 galaxy-scale anchors landed outside the top two in their neighborhoods. The ring-shaped comparison remains unresolved.",
@@ -55,15 +61,9 @@
       "detail": "The suspected counterimage has different relative line emission. Neither cataloged foreground lies between the two.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0030/README.md",
       "at": "2026-12-04T08:30:22.517Z"
-    },
-    {
-      "title": "Prism spectrum accounts for the bright feature",
-      "detail": "Released NIRSpec light supports z=5.6453 for one source; no second spectrum confirms a match.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0030/README.md",
-      "at": "2026-12-04T08:30:22.517Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -368,10 +368,5 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T13:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Comparing shorter-wavelength Webb pixels on known lenses while holding the model fixed",
-    "changed_at": "2026-12-04T12:29:11.441Z",
-    "valid_until": "2026-12-04T13:14:11.441Z"
-  }
+  "coordinator": null
 }

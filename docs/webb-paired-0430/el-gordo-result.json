@@ -1,0 +1,16 @@
+{
+  "known": {
+    "long": {
+      "known_rank": 1,
+      "known_score": 0.5914543271064758,
+      "best_comparison_score": 0.5242360234260559,
+      "known_minus_best_comparison": 0.06721830368041992
+    }
+  },
+  "n": 12,
+  "nearest_local_training_deg": 35.65094755844334,
+  "reference_aperture_f444_surfacebrightness_ratio_range": [
+    0.14175768673412661,
+    0.5786643259824688
+  ]
+}
