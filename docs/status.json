@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T16:29:54.648Z",
-  "valid_until": "2026-12-04T17:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T17:34:18.621Z",
+  "valid_until": "2026-12-04T18:19:18.621Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -17,7 +17,7 @@
   "workstreams": [
     {
       "title": "Build the matched Webb corpus",
-      "state": "queued",
+      "state": "working",
       "detail": "Retry missing A7 science and weight cutouts, then bring in model-backed B7/B4 examples on the same representation."
     },
     {
@@ -63,7 +63,7 @@
       "at": "2026-12-04T12:37:14.970Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 51,
   "agents": [
     {
@@ -481,6 +481,11 @@
       "detail": "Verified eight official headers and actual paired pixels; archive timeouts left complete parent cutouts pending."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T17:30:00.000Z",
-  "coordinator": null
+  "next_checkpoint_at": "2026-12-04T18:30:00.000Z",
+  "coordinator": {
+    "state": "working",
+    "assignment": "Verifying archive cutout options for matched Webb training and independent controls.",
+    "changed_at": "2026-12-04T17:34:18.621Z",
+    "valid_until": "2026-12-04T18:19:18.621Z"
+  }
 }
