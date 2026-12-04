@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T17:34:18.621Z",
+  "observed_at": "2026-12-04T17:35:36.002Z",
   "valid_until": "2026-12-04T18:19:18.621Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -261,6 +261,13 @@
       "assignment": "Retrieved and reviewed 48 original PNGs: 19 provisional ordinary, one lookalike, 24 unlabeled and four withheld.",
       "state": "finished",
       "changed_at": "2026-12-04T16:26:29.308Z"
+    },
+    {
+      "id": "compact-holdout-0930",
+      "title": "Find an independent compact Webb control",
+      "assignment": "Check published compact lenses against released native Webb coverage without opening the held-out images.",
+      "state": "working",
+      "changed_at": "2026-12-04T17:35:36.002Z"
     }
   ],
   "agent_events": [
@@ -479,12 +486,20 @@
       "agent": "A7 native training images",
       "event": "Finished",
       "detail": "Verified eight official headers and actual paired pixels; archive timeouts left complete parent cutouts pending."
+    },
+    {
+      "id": "compact-holdout-0930",
+      "title": "Find an independent compact Webb control",
+      "assignment": "Check published compact lenses against released native Webb coverage without opening the held-out images.",
+      "state": "working",
+      "changed_at": "2026-12-04T17:35:36.002Z",
+      "at": "2026-12-04T17:35:36.002Z"
     }
   ],
   "next_checkpoint_at": "2026-12-04T18:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Verifying archive cutout options for matched Webb training and independent controls.",
+    "assignment": "Validating same-survey Webb science cutouts and trying matching weight maps.",
     "changed_at": "2026-12-04T17:34:18.621Z",
     "valid_until": "2026-12-04T18:19:18.621Z"
   }
