@@ -1,65 +1,65 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:46:16.362Z",
-  "valid_until": "2026-12-04T01:13:38.253Z",
-  "state": "working",
+  "observed_at": "2026-12-04T00:49:56.415Z",
+  "valid_until": "2026-12-04T01:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
-    "visual_fields": 31,
+    "visual_fields": 34,
     "published_fields": 36,
     "archive_fields": 44
   },
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Remaining BEACON fields",
+      "title": "Final preliminary Webb fields",
       "state": "queued",
-      "detail": "Check actual overlap in 1526+3559 and +3560 before counting distinct sky."
+      "detail": "Use a separately labeled band route in 0014−3025 and exclude previously reviewed sky in 0332−2745."
     },
     {
-      "title": "Complementary BEACON review",
+      "title": "Review-budget calibration",
       "state": "queued",
-      "detail": "Choose an earlier field with sufficient native long-band data and clear prior exclusions."
+      "detail": "Measure incremental localized recovery using actual sky backgrounds and previously untouched test data."
     },
     {
       "title": "High-redshift spectroscopy search",
       "state": "queued",
-      "detail": "Join a fresh set of secure redshift anchors and test native counterimage predictions."
+      "detail": "Choose independent spectrum-backed foreground/background systems and test an observable science gain."
     }
   ],
   "results": [
     {
-      "title": "1420+5253 wider Webb search",
-      "detail": "147 distinct centers. Image prediction failed; archived spectrum corrected the proposed deflector redshift.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1420+5253/visual/README.md",
-      "at": "2026-12-03T23:49:23.925Z"
+      "title": "1526 adjacent Webb fields",
+      "detail": "231 distinct visual centers across both pointings; measured 2.532 arcmin² of shared available sky. No new lens.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1526+3559/visual/README.md",
+      "at": "2026-12-04T00:49:56.415Z"
     },
     {
-      "title": "0332−2749 wider Webb search",
-      "detail": "117 reviewed centers and 70 focused views. No repeat passed the checks.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0332-2749/visual/README.md",
-      "at": "2026-12-03T23:49:23.925Z"
+      "title": "1526+3560 withheld-image test",
+      "detail": "The strongest linked prediction lost to a separate ordinary neighbor in all three PSF checks.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1526+3560/visual/README.md",
+      "at": "2026-12-04T00:49:56.415Z"
     },
     {
-      "title": "0055−3749 complementary review",
-      "detail": "84 new visual centers; previously reserved compact double is still unresolved.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/0055-3749/second-pass/README.md",
-      "at": "2026-12-03T23:49:23.925Z"
+      "title": "2325−1216 wider Webb search",
+      "detail": "154 distinct centers and 72 native views; the strongest proposed arc did not pass the held-out test.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2325-1216/visual/README.md",
+      "at": "2026-12-04T00:49:56.415Z"
     },
     {
-      "title": "PRIMER-UDS independent spectra",
-      "detail": "One nearby spectroscopic foreground among 17 targets. Native images did not support the predicted bright repeat.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/primer-uds-spectroscopic-pilot/README.md",
-      "at": "2026-12-03T23:49:23.925Z"
+      "title": "Published arc controls",
+      "detail": "The score located neither published arc in the tested bands and center offsets. This is not a completeness estimate.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/control-calibration-1630/README.md",
+      "at": "2026-12-04T00:49:56.415Z"
     },
     {
-      "title": "31 preliminary fields, five deeper reviews",
-      "detail": "Five published fields remain without a preliminary pass. No confirmed new lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1530.md",
-      "at": "2026-12-03T23:49:23.925Z"
+      "title": "34 preliminary fields, five deeper reviews",
+      "detail": "Two published fields remain without a preliminary wide pass. No confirmed new lens.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/beacon-coverage-1630.md",
+      "at": "2026-12-04T00:49:56.415Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -363,11 +363,6 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T00:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Verifying science evidence and preparing the three-field checkpoint for GitHub.",
-    "changed_at": "2026-12-04T00:46:16.089Z",
-    "valid_until": "2026-12-04T01:10:16.089Z"
-  }
+  "next_checkpoint_at": "2026-12-04T01:30:00Z",
+  "coordinator": null
 }

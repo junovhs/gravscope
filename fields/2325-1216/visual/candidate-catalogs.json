@@ -1,0 +1,160 @@
+{
+  "LensCat": {
+    "source": "https://github.com/lenscat/lenscat",
+    "snapshot_sha256": "7de5111afb6486c119198cb2df868a2e6a15f79869e6cdc8109ec7d59b06a7cc",
+    "rows": 32838,
+    "centers": [
+      {
+        "id": "55073",
+        "min_separation_arcsec": 276.0827622414699,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "34630",
+        "min_separation_arcsec": 336.7896540465785,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "53116",
+        "min_separation_arcsec": 278.36435289286817,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "67065",
+        "min_separation_arcsec": 246.24174869421708,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "67138",
+        "min_separation_arcsec": 236.9846760954283,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "53930",
+        "min_separation_arcsec": 245.65413371657954,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "37703",
+        "min_separation_arcsec": 263.08119426263653,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "17444",
+        "min_separation_arcsec": 313.60094083969074,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "30345",
+        "min_separation_arcsec": 276.24517461789907,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "21528",
+        "min_separation_arcsec": 306.5848061385945,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "15946",
+        "min_separation_arcsec": 311.72654733262925,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "55612",
+        "min_separation_arcsec": 235.08981551198184,
+        "nearest_name": "DESI-351.4290-12.2431",
+        "match_within_10_arcsec": false
+      }
+    ]
+  },
+  "ECLIPSE Q1": {
+    "source": "https://zenodo.org/records/19654904",
+    "snapshot_sha256": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+    "rows": 26662,
+    "centers": [
+      {
+        "id": "55073",
+        "min_separation_arcsec": 59237.28203178145,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "34630",
+        "min_separation_arcsec": 59258.90721494291,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "53116",
+        "min_separation_arcsec": 59219.258748248525,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "67065",
+        "min_separation_arcsec": 59231.48168032807,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "67138",
+        "min_separation_arcsec": 59230.28726236438,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "53930",
+        "min_separation_arcsec": 58986.17863397223,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "37703",
+        "min_separation_arcsec": 59106.11837442449,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "17444",
+        "min_separation_arcsec": 58977.26006512891,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "30345",
+        "min_separation_arcsec": 59087.22843893557,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "21528",
+        "min_separation_arcsec": 58981.457974352714,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "15946",
+        "min_separation_arcsec": 58992.018333306965,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      },
+      {
+        "id": "55612",
+        "min_separation_arcsec": 59123.4581548075,
+        "nearest_name": "J234637.902-275515.58",
+        "match_within_10_arcsec": false
+      }
+    ]
+  }
+}

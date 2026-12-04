@@ -40,6 +40,9 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 | 1114+3235 | 860 | [Wider preliminary visual pilot](fields/1114+3235/visual/README.md); no advance |
 | 1420+5253 | 810 | [Preliminary native visual pilot](fields/1420+5253/visual/README.md); no advance |
 | 0332−2749 | 357 | [Preliminary native strip pilot](fields/0332-2749/visual/README.md); no advance |
+| 1526+3559 | 880 | [Preliminary native exclusive-sky visual pass](fields/1526+3559/visual/README.md); no advance |
+| 1526+3560 | 903 | [Preliminary native exclusive-sky visual pass](fields/1526+3560/visual/README.md); withheld image fails |
+| 2325−1216 | 1,892 | [Preliminary native visual pass](fields/2325-1216/visual/README.md); withheld image fails |
 | Other BEACON DR2 pointings | — | Listed in MAST inventory, not yet pilot-ranked |
 
 ## Candidates
@@ -208,3 +211,14 @@ Next: a fresh BEACON native sample (2304−6250 or 0338−0454), independent ear
 - **0332−2749:** 117 distinct reviews, 70 native views; 0.612382 arcmin² after measured earlier and adjacent exclusions. 18982 looks connected/disk-like, and 16437 and 5997 fail extra-image or brightness checks. [Evidence](fields/0332-2749/visual/README.md).
 - **0055−3749 L2:** 84 new visual centers out of 4,914 scored, 0.28814 arcmin² outside matched previous windows. Prior 33254 passes conditional positions and one-band brightness but both image profiles can be unresolved. Existing coarse optical data are inconclusive; no extension of the evidence gate. [Evidence](fields/0055-3749/second-pass/README.md).
 - **PRIMER-UDS:** 17 published anchors, 37 independently cataloged lower-redshift groups within 10″; only UDS-70629 has a spectroscopic foreground within 2″. Native four-band SCI/WHT checks disfavor a bright comparable-color counterimage in the tested grid. The other two spectroscopic geometries within 3″ are inconclusive. [Evidence](docs/primer-uds-spectroscopic-pilot/README.md).
+
+## 4:30 p.m. PST hourly checkpoint · 2026-12-03
+
+**34/36 published BEACON L1 (34/44 archive), five bounded L2, 37,225 cumulative raw legacy ranks. No confirmed new lens.** [Coverage, exact counts and next steps](docs/beacon-coverage-1630.md).
+
+- [1526+3559](fields/1526+3559/visual/README.md): 114 distinct views, 72 focused single-band views. 7837 had an apparently color-compatible compact pair; best conditional point-model ratios were ≥1.804 versus F356W 0.687±0.044. No repeated resolved image.
+- [1526+3560](fields/1526+3560/visual/README.md): 117 distinct centers and 60 weighted native views. 12855 tested on genuinely withheld F356W B pixels, the best linked prediction lost to ordinary neighbor for all three PSFs (nominal losses 7,344 vs 382). Joint available footprint overlap with +3559 is 2.532009 arcmin², not additional searched sky. Both published high-redshift anchors had already been tested and are excluded from this pass.
+- [2325−1216](fields/2325-1216/visual/README.md): 154 distinct centers, 72 focused views, 0.78077 arcmin² selected valid union. 53116 independent-neighbor forecast scored 2,177–2,331 versus lens 8,048–8,627 across four PSF variants; retain no-advance decision.
+- [Observed controls](docs/control-calibration-1630/README.md): unchanged legacy pixel term misses the arc location in 7/7 exact-band PRIMER center trials and 10/10 COWLS shared-filter center/band trials; not a rank or recall test. [Abell 2744 source-first preflight](docs/beacon-a2744-preflight/README.md): crossmatch to a published spectrum at z≈9.32, no new system.
+
+Next: 0014−3025 and 0332−2745 are the two published fields without broad preliminary passes. Carry useful science as a separate criterion from confirmation; keep legacy unchanged pending a matched-budget benchmark and continue independent real-data searches.

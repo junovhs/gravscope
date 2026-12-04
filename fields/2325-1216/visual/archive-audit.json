@@ -1,0 +1,197 @@
+{
+  "MAST_beacon_inventory_queried": {
+    "status": "COMPLETE",
+    "archive_rows": 44,
+    "two_2325_archive_rows": [
+      {
+        "obsid": 453698383,
+        "s_region": "POLYGON 351.3298102685623 -12.0783756279168 351.2960280926822 -12.09712595614075 351.25278028689775 -12.022591847755695 351.2865561036949 -12.003846725846623 351.3298102685623 -12.0783756279168",
+        "provenance_name": "BEACON",
+        "filters": "F090W;F115W;F150W;F200W;F277W;F356W;F410M;F444W",
+        "target_name": "beacon-2325-1203",
+        "obs_id": "hlsp_beacon_beacon-2325-1203",
+        "s_ra": 351.30344213700744,
+        "s_dec": -12.072139488434052
+      },
+      {
+        "obsid": 453698384,
+        "s_region": "POLYGON 351.3571089715856 -12.316734225849595 351.30738671385814 -12.225164463149461 351.3499182700582 -12.203109053226008 351.39965113979974 -12.294671154841962 351.3571089715856 -12.316734225849595",
+        "provenance_name": "BEACON",
+        "filters": "F115W;F150W;F200W;F277W;F356W;F444W",
+        "target_name": "beacon-2325-1216",
+        "obs_id": "hlsp_beacon_beacon-2325-1216",
+        "s_ra": 351.3606305839165,
+        "s_dec": -12.28450332084476
+      }
+    ]
+  },
+  "native_OFFICIAL_product_listing": {
+    "mast-products-raw": {
+      "status": "COMPLETE",
+      "rows": 16,
+      "data": [
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_det_v1_drz-rms.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_det_v1_drz-rms.fits",
+          "size": 254952000,
+          "productType": "AUXILIARY",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f115w_v1_drz-rms.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f115w_v1_drz-rms.fits",
+          "size": 254952000,
+          "productType": "AUXILIARY",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f150w_v1_drz-rms.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f150w_v1_drz-rms.fits",
+          "size": 254952000,
+          "productType": "AUXILIARY",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f200w_v1_drz-rms.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f200w_v1_drz-rms.fits",
+          "size": 254952000,
+          "productType": "AUXILIARY",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f277w_v1_drz-rms.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f277w_v1_drz-rms.fits",
+          "size": 254952000,
+          "productType": "AUXILIARY",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f356w_v1_drz-rms.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f356w_v1_drz-rms.fits",
+          "size": 254952000,
+          "productType": "AUXILIARY",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f444w_v1_drz-rms.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f444w_v1_drz-rms.fits",
+          "size": 254952000,
+          "productType": "AUXILIARY",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_det_v1_drz-sci.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_det_v1_drz-sci.fits",
+          "size": 254952000,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f115w_v1_drz-sci.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f115w_v1_drz-sci.fits",
+          "size": 254952000,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f150w_v1_drz-sci.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f150w_v1_drz-sci.fits",
+          "size": 254952000,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f200w_v1_drz-sci.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f200w_v1_drz-sci.fits",
+          "size": 254952000,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f277w_v1_drz-sci.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f277w_v1_drz-sci.fits",
+          "size": 254952000,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f356w_v1_drz-sci.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f356w_v1_drz-sci.fits",
+          "size": 254952000,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_f444w_v1_drz-sci.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/beacon-2325-1216_DRZ_IMAGES/hlsp_beacon_jwst_nircam_beacon-2325-1216_f444w_v1_drz-sci.fits",
+          "size": 254952000,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_multi_v1_sedfit-cat.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/eazy/hlsp_beacon_jwst_nircam_beacon-2325-1216_multi_v1_sedfit-cat.fits",
+          "size": 9241920,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        },
+        {
+          "productFilename": "hlsp_beacon_jwst_nircam_beacon-2325-1216_multi_v1_phot-cat.fits",
+          "dataURI": "mast:HLSP/beacon/beacon-2325-1216/photometry/hlsp_beacon_jwst_nircam_beacon-2325-1216_multi_v1_phot-cat.fits",
+          "size": 73624320,
+          "productType": "SCIENCE",
+          "productSubGroupDescription": null
+        }
+      ]
+    }
+  },
+  "available_15_arcsec_MAST_spectrum_cones": {
+    "mast-spectrum-34630": {
+      "status": "ERROR",
+      "rows": 0,
+      "data": []
+    },
+    "mast-spectrum-53116": {
+      "status": "ERROR",
+      "rows": 0,
+      "data": []
+    },
+    "mast-spectrum-55612": {
+      "status": "ERROR",
+      "rows": 0,
+      "data": []
+    }
+  },
+  "failed_queries_not_nondetections": {
+    "desi-center": "curl: (28) Connection timed out after 12003 milliseconds",
+    "mast-all-stdatu.stsci.edu": "curl: (22) The requested URL returned error: 404",
+    "mast-position": "curl: (28) Connection timed out after 12002 milliseconds",
+    "sdss-center": "curl: (28) Connection timed out after 12003 milliseconds"
+  },
+  "corrected_positional_spectrum_queries": {
+    "53116": {
+      "status": null,
+      "message": null,
+      "rows": null,
+      "data": null,
+      "curl_error": "curl: (28) Connection timed out after 8002 milliseconds",
+      "radius_arcsec": 15
+    },
+    "34630": {
+      "status": null,
+      "message": null,
+      "rows": null,
+      "data": null,
+      "curl_error": "curl: (28) Connection timed out after 8002 milliseconds",
+      "radius_arcsec": 15
+    },
+    "55612": {
+      "status": null,
+      "message": null,
+      "rows": null,
+      "data": null,
+      "curl_error": "curl: (28) Connection timed out after 8002 milliseconds",
+      "radius_arcsec": 15
+    }
+  }
+}

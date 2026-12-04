@@ -1,0 +1,81 @@
+{
+  "F150W": {
+    "blob_sha": {
+      "data.fits": "c455ebcac7bcb8580565f049c108c8e1b81a6c61",
+      "noise_map.fits": "369f6ab74ad4a07e5b69a4106d1db9ec90714269",
+      "psf.fits": "494433f83bc37b257bc27154df611576785f77c0",
+      "result/lens_light.fits": "3e1a0daca028893421cf1771208b82974926b601",
+      "result/source_light.fits": "cd5305d3c8b7906ad1a1f9481ea444a53d9ff4b8",
+      "mask_extra_galaxies.fits": "9a50b6e443ce7dd41066a36bca4a050cdd964e5f"
+    },
+    "shape": [
+      419,
+      419
+    ],
+    "positive_rms": true,
+    "pixel_by_model_header_arcsec": 0.03,
+    "reference_peak_divide_rms": 0.602370850507204,
+    "reference_peak_xy": [
+      150,
+      234
+    ],
+    "psf_raw_sum": 0.9680300232201564
+  },
+  "F277W": {
+    "blob_sha": {
+      "data.fits": "79efd30f9f014c9cd2ae6daa6d1466ce6ebc3f54",
+      "noise_map.fits": "d5e442ad85b254748bd2c97c8d9275fe84f64428",
+      "psf.fits": "0c741165dd9dc129ec1574c0c0a4a833c0f6652d",
+      "result/lens_light.fits": "5bc0a78b553fcf5c09818472fcfc3087d7c58f23",
+      "result/source_light.fits": "43620f2506af48ba080a76c2bfe67c7558b42c69",
+      "mask_extra_galaxies.fits": "8687173488c8feaf339eb821953a3b1934061ea3"
+    },
+    "shape": [
+      209,
+      209
+    ],
+    "positive_rms": true,
+    "pixel_by_model_header_arcsec": 0.06,
+    "reference_peak_divide_rms": 9.707732013792606,
+    "reference_peak_xy": [
+      75,
+      117
+    ],
+    "psf_raw_sum": 0.9380873677957613
+  },
+  "F444W": {
+    "blob_sha": {
+      "data.fits": "48f7da031c365b4320c008fc0f718e9680e088eb",
+      "noise_map.fits": "c783200ed493c417679f53b4fd4e5793a6219f70",
+      "psf.fits": "b4fb66f95d462c4b8fa9e072a32addb29bc9170a",
+      "result/lens_light.fits": "d976bea603a26101372552b71bcaa7b6ae46166e",
+      "result/source_light.fits": "0d4bce17016ed056744bf814e82e000a5b868bd1",
+      "mask_extra_galaxies.fits": "5a3bab8636f93e6ae80a50c5169b55b60bf7375a"
+    },
+    "shape": [
+      209,
+      209
+    ],
+    "positive_rms": true,
+    "pixel_by_model_header_arcsec": 0.06,
+    "reference_peak_divide_rms": 13.193496170410807,
+    "reference_peak_xy": [
+      79,
+      124
+    ],
+    "psf_raw_sum": 0.9734068940067693
+  },
+  "authors_repo_commit": "c93d2889b82feabfe55f4c238ec782973aaa9e33",
+  "info.json": "5fcd6ffb5dddabc0baf7d45c71b739d794d40ccd",
+  "result.json": "ad089491643f3579a5994d8f18ecf98afc6ba4df",
+  "positions.json": "387b204ba8558c67073be8551aab173e3e51819d",
+  "primer": {
+    "source": "https://grizli-cutout.herokuapp.com/thumb?ra=34.404784&dec=-5.224862&size=5.2&filters=f090w-clear%2Cf115w-clear%2Cf150w-clear%2Cf200w-clear%2Cf277w-clear%2Cf356w-clear%2Cf410m-clear%2Cf444w-clear&output=fits_weight",
+    "weight_sha256": "95e136cf80489030248468bc8c2a010a948ce14563dde1e60c98efe37b341233",
+    "science_sha256": "c0481a5ecb703faae7f636fb74a5fab399c95b199fb7be32dd578f98ebdcd59d",
+    "minerva_phot_sha256": "5aaf79814477066835b55cc9dbb89419ffc8edf283891b9f8e832df4270e3c1b",
+    "minerva_eazy_sha256": "4937458646f051456c301df1c18c52a58ab7bb5fd8c9b3b38bd678d388d1a713",
+    "gravscope_reference_commit": "16f2ff04c1b6b854f05ff99dce55c7a9421359f6",
+    "injection_pilot_blob_sha": "afcbeb570677776c795b8674d46e203c0d8688c5"
+  }
+}
