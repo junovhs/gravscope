@@ -1,0 +1,659 @@
+{
+  "full_mast_catalogue": {
+    "rows": 415,
+    "sha256": "c8978003d8dd617cb980ed7ba5acde1485cd742db43846c25ed251f110dc2417",
+    "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/model/hlsp_canucs_jwst-hst_multi_macs0416-allmultim-cat_multi_v1_model.txt"
+  },
+  "vizier_appendix_tables": [
+    {
+      "table": "tablea1",
+      "rows": 41,
+      "sha256": "5c091d766e32a72ce81454cbc14d63b2381a17e8e5d4f552197eb6c71eb8076f",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F696%2FA15%2Ftablea1&-out.all&-out.max=unlimited"
+    },
+    {
+      "table": "tablea2",
+      "rows": 27,
+      "sha256": "d63c4b44fbb0998c5422d3f7754abddd6809d679469cd2195d33b2c51c5821f1",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F696%2FA15%2Ftablea2&-out.all&-out.max=unlimited"
+    },
+    {
+      "table": "tablea3",
+      "rows": 9,
+      "sha256": "1730b148a2302320cb2cb4141c48cdb89c95708ea26bacc1f2fafdc0b46f35af",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F696%2FA15%2Ftablea3&-out.all&-out.max=unlimited"
+    }
+  ],
+  "radius_arcsec": 2.68,
+  "summary": [
+    {
+      "full_mast_nearest_arcsec": 7.7013454544327855,
+      "full_mast_matches": [],
+      "file": "ID14-3100844.png",
+      "pooled_rank": 1,
+      "nearest_arcsec": 8.061878001154676,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 1.5274107488711808,
+      "full_mast_matches": [
+        {
+          "id": "K1a.3",
+          "ra": 64.04095,
+          "dec": -24.07121,
+          "published_z": 0.94,
+          "published_class": "Q",
+          "sep_arcsec": 1.5274107488711808
+        }
+      ],
+      "file": "ID14-3100982.png",
+      "pooled_rank": 2,
+      "nearest_arcsec": 5.617682088205996,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 3.694023668188128,
+      "full_mast_matches": [],
+      "file": "ID16-3101615.png",
+      "pooled_rank": 3,
+      "nearest_arcsec": 11.516841112958932,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 12.846598983884993,
+      "full_mast_matches": [],
+      "file": "CRG-3100678.png",
+      "pooled_rank": 4,
+      "nearest_arcsec": 12.846598983884993,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 0.4212518047124513,
+      "full_mast_matches": [
+        {
+          "id": "K24.2",
+          "ra": 64.0327,
+          "dec": -24.07853,
+          "published_z": 2.542,
+          "published_class": "G",
+          "sep_arcsec": 0.4212518047124513
+        }
+      ],
+      "file": "ID14-3100816.png",
+      "pooled_rank": 5,
+      "nearest_arcsec": 6.831056492427672,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 1.8915811463656873,
+      "full_mast_matches": [
+        {
+          "id": "K21.1",
+          "ra": 64.03432,
+          "dec": -24.06302,
+          "published_z": 2.281,
+          "published_class": "G",
+          "sep_arcsec": 1.8915811463656873
+        }
+      ],
+      "file": "ID16-3101649.png",
+      "pooled_rank": 6,
+      "nearest_arcsec": 7.6146170866304885,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 2.528458863279396,
+      "full_mast_matches": [
+        {
+          "id": "K38.1",
+          "ra": 64.04162,
+          "dec": -24.06002,
+          "published_z": 3.289,
+          "published_class": "G",
+          "sep_arcsec": 2.528458863279396
+        }
+      ],
+      "file": "ID14-3101659.png",
+      "pooled_rank": 7,
+      "nearest_arcsec": 11.67115742910278,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 1.1771312628488497,
+      "full_mast_matches": [
+        {
+          "id": "K46.1",
+          "ra": 64.02692,
+          "dec": -24.06997,
+          "published_z": 3.871,
+          "published_class": "G",
+          "sep_arcsec": 1.1771312628488497
+        },
+        {
+          "id": "K52b.1",
+          "ra": 64.0267,
+          "dec": -24.0705,
+          "published_z": 4.103,
+          "published_class": "G",
+          "sep_arcsec": 1.2802944732561252
+        },
+        {
+          "id": "K52c.1",
+          "ra": 64.02659,
+          "dec": -24.07052,
+          "published_z": 4.103,
+          "published_class": "G",
+          "sep_arcsec": 1.330659777886049
+        },
+        {
+          "id": "K52a.1",
+          "ra": 64.02666,
+          "dec": -24.07052,
+          "published_z": 4.103,
+          "published_class": "G",
+          "sep_arcsec": 1.3322815024939714
+        }
+      ],
+      "file": "ID14-3101008.png",
+      "pooled_rank": 8,
+      "nearest_arcsec": 4.384698080634189,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 0.18164093526456151,
+      "full_mast_matches": [
+        {
+          "id": "K14b.6",
+          "ra": 64.03249,
+          "dec": -24.06851,
+          "published_z": 2.095,
+          "published_class": "B",
+          "sep_arcsec": 0.18164093526456151
+        },
+        {
+          "id": "K14b.1",
+          "ra": 64.03248,
+          "dec": -24.06843,
+          "published_z": 2.095,
+          "published_class": "G",
+          "sep_arcsec": 0.23410600345265753
+        },
+        {
+          "id": "K14b.5",
+          "ra": 64.03251,
+          "dec": -24.06846,
+          "published_z": 2.095,
+          "published_class": "B",
+          "sep_arcsec": 0.24095590726635052
+        },
+        {
+          "id": "K14a.1",
+          "ra": 64.03243,
+          "dec": -24.06839,
+          "published_z": 2.095,
+          "published_class": "G",
+          "sep_arcsec": 0.3442671067423299
+        },
+        {
+          "id": "K14a.2",
+          "ra": 64.03266,
+          "dec": -24.06863,
+          "published_z": 2.095,
+          "published_class": "G",
+          "sep_arcsec": 0.8865403082890078
+        },
+        {
+          "id": "K14b.2",
+          "ra": 64.03272,
+          "dec": -24.06868,
+          "published_z": 2.095,
+          "published_class": "G",
+          "sep_arcsec": 1.1523077806180502
+        }
+      ],
+      "file": "ID16-anchor.png",
+      "pooled_rank": 9,
+      "nearest_arcsec": 4.084652050659044,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 2.37860484180661,
+      "full_mast_matches": [
+        {
+          "id": "K24.1",
+          "ra": 64.02469,
+          "dec": -24.07148,
+          "published_z": 2.542,
+          "published_class": "G",
+          "sep_arcsec": 2.37860484180661
+        }
+      ],
+      "file": "ID14-3101614.png",
+      "pooled_rank": 10,
+      "nearest_arcsec": 4.754983424438694,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 7.681576710925577,
+      "full_mast_matches": [],
+      "file": "CRG-3100815.png",
+      "pooled_rank": 11,
+      "nearest_arcsec": 10.839528278258216,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 1.8192318625614372,
+      "full_mast_matches": [
+        {
+          "id": "K55b.1",
+          "ra": 64.023374,
+          "dec": -24.076192,
+          "published_z": 4.122,
+          "published_class": "G",
+          "sep_arcsec": 1.8192318625614372
+        },
+        {
+          "id": "K55a.1",
+          "ra": 64.02347,
+          "dec": -24.07614,
+          "published_z": 4.122,
+          "published_class": "G",
+          "sep_arcsec": 2.0106496448729447
+        },
+        {
+          "id": "K64a.1",
+          "ra": 64.02305,
+          "dec": -24.07728,
+          "published_z": 5.365,
+          "published_class": "G",
+          "sep_arcsec": 2.4171083178640878
+        },
+        {
+          "id": "K64b.1",
+          "ra": 64.023149,
+          "dec": -24.077375,
+          "published_z": 5.365,
+          "published_class": "G",
+          "sep_arcsec": 2.5935692141715845
+        }
+      ],
+      "file": "ID16-3101592.png",
+      "pooled_rank": 12,
+      "nearest_arcsec": 3.6305064283824513,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 18.825643311561073,
+      "full_mast_matches": [],
+      "file": "CRG-3101569.png",
+      "pooled_rank": 13,
+      "nearest_arcsec": 18.825643311561073,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 2.1979250392925542,
+      "full_mast_matches": [
+        {
+          "id": "K96.2",
+          "ra": 64.044884,
+          "dec": -24.068945,
+          "published_z": 0.0,
+          "published_class": "B",
+          "sep_arcsec": 2.1979250392925542
+        }
+      ],
+      "file": "ID14-3101619.png",
+      "pooled_rank": 14,
+      "nearest_arcsec": 12.6798044114829,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 2.45489641064443,
+      "full_mast_matches": [
+        {
+          "id": "K61.2",
+          "ra": 64.04692,
+          "dec": -24.06389,
+          "published_z": 5.1,
+          "published_class": "Q",
+          "sep_arcsec": 2.45489641064443
+        }
+      ],
+      "file": "ID14-3101158.png",
+      "pooled_rank": 15,
+      "nearest_arcsec": 9.005307300734835,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 1.6348997104864247,
+      "full_mast_matches": [
+        {
+          "id": "K62b.1",
+          "ra": 64.02935,
+          "dec": -24.07335,
+          "published_z": 5.106,
+          "published_class": "G",
+          "sep_arcsec": 1.6348997104864247
+        },
+        {
+          "id": "K62c.1",
+          "ra": 64.02923,
+          "dec": -24.07341,
+          "published_z": 5.106,
+          "published_class": "Q",
+          "sep_arcsec": 1.9587259155645038
+        },
+        {
+          "id": "K62a.1",
+          "ra": 64.02929,
+          "dec": -24.07325,
+          "published_z": 5.106,
+          "published_class": "G",
+          "sep_arcsec": 1.9639261787638564
+        }
+      ],
+      "file": "ID16-3100934.png",
+      "pooled_rank": 16,
+      "nearest_arcsec": 10.628279285388217,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 14.658789422174332,
+      "full_mast_matches": [],
+      "file": "CRG-3100745.png",
+      "pooled_rank": 17,
+      "nearest_arcsec": 14.658789422174332,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 31.66210741302986,
+      "full_mast_matches": [],
+      "file": "CRG-anchor.png",
+      "pooled_rank": 18,
+      "nearest_arcsec": 31.66210741302986,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 1.7040396156452722,
+      "full_mast_matches": [
+        {
+          "id": "K35.2",
+          "ra": 64.02639,
+          "dec": -24.07672,
+          "published_z": 3.253,
+          "published_class": "G",
+          "sep_arcsec": 1.7040396156452722
+        },
+        {
+          "id": "K26.1",
+          "ra": 64.02628,
+          "dec": -24.07604,
+          "published_z": 2.926,
+          "published_class": "G",
+          "sep_arcsec": 2.099533973756884
+        },
+        {
+          "id": "K23.1",
+          "ra": 64.02693,
+          "dec": -24.07576,
+          "published_z": 2.334,
+          "published_class": "G",
+          "sep_arcsec": 2.3777264237939684
+        }
+      ],
+      "file": "ID16-3100863.png",
+      "pooled_rank": 19,
+      "nearest_arcsec": 4.3050930825424025,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 2.186257113406114,
+      "full_mast_matches": [
+        {
+          "id": "K90.2",
+          "ra": 64.033103,
+          "dec": -24.073967,
+          "published_z": 3.067,
+          "published_class": "G",
+          "sep_arcsec": 2.186257113406114
+        }
+      ],
+      "file": "ID16-3100931.png",
+      "pooled_rank": 20,
+      "nearest_arcsec": 2.186257113406114,
+      "within_circumscribed_radius": [
+        {
+          "table": "tablea1",
+          "id": "K90.2",
+          "ra": 64.033103,
+          "dec": -24.073967,
+          "published_class": "",
+          "sep_arcsec": 2.186257113406114
+        }
+      ]
+    },
+    {
+      "full_mast_nearest_arcsec": 0.9124742588802673,
+      "full_mast_matches": [
+        {
+          "id": "K65.3",
+          "ra": 64.03379,
+          "dec": -24.08572,
+          "published_z": 5.638,
+          "published_class": "G",
+          "sep_arcsec": 0.9124742588802673
+        }
+      ],
+      "file": "CRG-3100659.png",
+      "pooled_rank": 21,
+      "nearest_arcsec": 5.333057152981249,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 21.086632147753075,
+      "full_mast_matches": [],
+      "file": "CRG-3101531.png",
+      "pooled_rank": 22,
+      "nearest_arcsec": 25.146854866263084,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 1.7117261474107115,
+      "full_mast_matches": [
+        {
+          "id": "C7.2",
+          "ra": 64.038313,
+          "dec": -24.080469,
+          "published_z": 0.0,
+          "published_class": "S",
+          "sep_arcsec": 1.7117261474107115
+        }
+      ],
+      "file": "CRG-3100785.png",
+      "pooled_rank": 23,
+      "nearest_arcsec": 1.7117261474107115,
+      "within_circumscribed_radius": [
+        {
+          "table": "tablea2",
+          "id": "C7.2",
+          "ra": 64.038313,
+          "dec": -24.080469,
+          "published_class": "b",
+          "sep_arcsec": 1.7117261474107115
+        }
+      ]
+    },
+    {
+      "full_mast_nearest_arcsec": 4.409060711067684,
+      "full_mast_matches": [],
+      "file": "ID16-3100907.png",
+      "pooled_rank": 24,
+      "nearest_arcsec": 6.213121941984461,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 31.84878438157427,
+      "full_mast_matches": [],
+      "file": "CRG-3100474.png",
+      "pooled_rank": 25,
+      "nearest_arcsec": 34.87298376878034,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 0.661460811292339,
+      "full_mast_matches": [
+        {
+          "id": "K33.3",
+          "ra": 64.03403,
+          "dec": -24.06692,
+          "published_z": 3.221,
+          "published_class": "G",
+          "sep_arcsec": 0.661460811292339
+        },
+        {
+          "id": "K77.3",
+          "ra": 64.03399,
+          "dec": -24.066915,
+          "published_z": 3.221,
+          "published_class": "G",
+          "sep_arcsec": 0.6920109491884651
+        },
+        {
+          "id": "K77.4",
+          "ra": 64.033961,
+          "dec": -24.066514,
+          "published_z": 3.221,
+          "published_class": "Q",
+          "sep_arcsec": 0.9182050388252253
+        },
+        {
+          "id": "K33.5",
+          "ra": 64.03406,
+          "dec": -24.06646,
+          "published_z": 3.221,
+          "published_class": "G",
+          "sep_arcsec": 1.0218497841275431
+        },
+        {
+          "id": "K33.2",
+          "ra": 64.03425,
+          "dec": -24.0665,
+          "published_z": 3.221,
+          "published_class": "G",
+          "sep_arcsec": 1.0310241957190112
+        },
+        {
+          "id": "K77.1",
+          "ra": 64.03437,
+          "dec": -24.06657,
+          "published_z": 3.221,
+          "published_class": "G",
+          "sep_arcsec": 1.127681323353195
+        },
+        {
+          "id": "K77.2",
+          "ra": 64.03453,
+          "dec": -24.06688,
+          "published_z": 3.221,
+          "published_class": "G",
+          "sep_arcsec": 1.5467639405715181
+        },
+        {
+          "id": "K102.1",
+          "ra": 64.033738,
+          "dec": -24.066442,
+          "published_z": 0.0,
+          "published_class": "B",
+          "sep_arcsec": 1.57088882349001
+        },
+        {
+          "id": "K33.1",
+          "ra": 64.03455,
+          "dec": -24.06698,
+          "published_z": 3.221,
+          "published_class": "G",
+          "sep_arcsec": 1.7533565015914208
+        },
+        {
+          "id": "K106.1",
+          "ra": 64.033572,
+          "dec": -24.066483,
+          "published_z": 2.707,
+          "published_class": "G",
+          "sep_arcsec": 1.9257461649758403
+        },
+        {
+          "id": "K2.3",
+          "ra": 64.0343,
+          "dec": -24.06604,
+          "published_z": 1.005,
+          "published_class": "G",
+          "sep_arcsec": 2.6285085383965523
+        },
+        {
+          "id": "K105.1",
+          "ra": 64.033574,
+          "dec": -24.066175,
+          "published_z": 0.0,
+          "published_class": "B",
+          "sep_arcsec": 2.6441503654830236
+        }
+      ],
+      "file": "ID14-anchor.png",
+      "pooled_rank": 26,
+      "nearest_arcsec": 1.9257461649758403,
+      "within_circumscribed_radius": [
+        {
+          "table": "tablea1",
+          "id": "K106.1",
+          "ra": 64.033572,
+          "dec": -24.066483,
+          "published_class": "g",
+          "sep_arcsec": 1.9257461649758403
+        }
+      ]
+    },
+    {
+      "full_mast_nearest_arcsec": 15.912239203910977,
+      "full_mast_matches": [],
+      "file": "ID16-3101215.png",
+      "pooled_rank": 27,
+      "nearest_arcsec": 21.225172526150956,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 0.8474465780754752,
+      "full_mast_matches": [
+        {
+          "id": "K41.3",
+          "ra": 64.03858,
+          "dec": -24.06598,
+          "published_z": 3.292,
+          "published_class": "G",
+          "sep_arcsec": 0.8474465780754752
+        }
+      ],
+      "file": "ID14-3101108.png",
+      "pooled_rank": 28,
+      "nearest_arcsec": 10.388814003054438,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 21.378742840136976,
+      "full_mast_matches": [],
+      "file": "ID16-3101245.png",
+      "pooled_rank": 29,
+      "nearest_arcsec": 28.224966558378217,
+      "within_circumscribed_radius": []
+    },
+    {
+      "full_mast_nearest_arcsec": 18.953368196416992,
+      "full_mast_matches": [],
+      "file": "CRG-3100548.png",
+      "pooled_rank": 30,
+      "nearest_arcsec": 21.719582655927685,
+      "within_circumscribed_radius": []
+    }
+  ],
+  "caution": "Circular context extends to square corners. VizieR appendix tables are a subset, not all 303 model constraints or every reported lens. A near row does not label the image center or prove a lens at the comparator."
+}

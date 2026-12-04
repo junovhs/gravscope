@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T11:31:43.797Z",
-  "valid_until": "2026-12-04T12:16:43.797Z",
-  "state": "working",
+  "observed_at": "2026-12-04T11:36:29.346Z",
+  "valid_until": "2026-12-04T12:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -22,8 +22,8 @@
     },
     {
       "title": "Webb training corpus",
-      "state": "working",
-      "detail": "Building a documented test with a deliberately ambiguous ring, not labeling it a non-lens."
+      "state": "queued",
+      "detail": "Next: freeze a fresh compact-lens sample for a short-wave-inclusive test. Do not use the current long-wave ranking to clear fields."
     },
     {
       "title": "Published Webb model",
@@ -32,6 +32,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Two harder known lenses missed the review budget",
+      "detail": "Both MACS0416 galaxy-scale anchors landed outside the top two in their neighborhoods. The ring-shaped comparison remains unresolved.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-hard-controls-0330/README.md",
+      "at": "2026-12-04T11:36:29.346Z"
+    },
     {
       "title": "Two published lenses reached the top two in their fields",
       "detail": "Both recovered in 24 native Webb cutouts. One comparison object outranked the known lens in each field; this is not survey sensitivity.",
@@ -55,15 +61,9 @@
       "detail": "Released NIRSpec light supports z=5.6453 for one source; no second spectrum confirms a match.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-followup-0030/README.md",
       "at": "2026-12-04T08:30:22.517Z"
-    },
-    {
-      "title": "60 independent-sky Webb cutouts scored",
-      "detail": "An exploratory CANUCS run using unchanged ESA AnomalyMatch. Ten top alerts inspected; none advanced.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
-      "at": "2026-12-04T07:31:25.316Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -368,10 +368,5 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T12:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Checking a published ring-shaped lookalike and confirmed lenses on matched original Webb pixels",
-    "changed_at": "2026-12-04T11:31:43.797Z",
-    "valid_until": "2026-12-04T12:16:43.797Z"
-  }
+  "coordinator": null
 }

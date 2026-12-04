@@ -1,0 +1,54 @@
+{
+  "url": "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0416-v4/macs0416-v4_prism-clear_1208_3100560.spec.fits",
+  "bytes": 673920,
+  "sha256": "5f3901bcbc048d6a079cfa9975923d500d15d719ef826f8d2a72ac22049eaaf8",
+  "release_z_adopted": 4.0148,
+  "release_quality": 3,
+  "matched_targets": [
+    [
+      3100560,
+      64.04630308332257,
+      -24.09025106296332
+    ]
+  ],
+  "original_exposures_in_slit_table": 6,
+  "sample_count": 473,
+  "nearest_line_raw_bins": {
+    "Halpha_NII_complex": {
+      "observer_expected_mu_m": 3.2920206228,
+      "peak_wavelength_mu_m": 3.2969727257010892,
+      "flux_uJy": 8.338417960978703,
+      "error_uJy": 0.14123948788392676,
+      "raw_flux_over_error": 59.037441199385896
+    },
+    "SII_6716_6731_blend": {
+      "observer_expected_mu_m": 3.371750928,
+      "peak_wavelength_mu_m": 3.378099756121469,
+      "flux_uJy": 3.0771137558538246,
+      "error_uJy": 0.10495987325023863,
+      "raw_flux_over_error": 29.317049083296492
+    },
+    "SIII_9069": {
+      "observer_expected_mu_m": 4.548975228,
+      "peak_wavelength_mu_m": 4.52786029467967,
+      "flux_uJy": 3.5277821079497254,
+      "error_uJy": 0.14774478492967189,
+      "raw_flux_over_error": 23.87754064976972
+    },
+    "SIII_9531": {
+      "observer_expected_mu_m": 4.780709136,
+      "peak_wavelength_mu_m": 4.774001482716932,
+      "flux_uJy": 5.805207778305275,
+      "error_uJy": 0.21020984046203334,
+      "raw_flux_over_error": 27.61625129225942
+    },
+    "HeI_10830": {
+      "observer_expected_mu_m": 5.4326832839999994,
+      "peak_wavelength_mu_m": 5.4194143138494955,
+      "flux_uJy": 8.314131954006909,
+      "error_uJy": 0.5376921637413542,
+      "raw_flux_over_error": 15.4626243688503
+    }
+  },
+  "caveat": "Descriptive raw flux/error in the highest bin of each expected small window; continuum and blends not separated, no new redshift fit, no inference about a separately resolved foreground."
+}
