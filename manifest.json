@@ -330,6 +330,16 @@
       "source_sha256": "fba988898e9764cb36a0c89ce97295cb0eec331577f5de0e00077d01fb37ba4f"
     },
     {
+      "source": "docs/webb-lens-corpus-v0.4/science-review.png",
+      "report": "docs/webb-lens-corpus-v0.4/README.md",
+      "field": null,
+      "title": "View the eight registered cutouts and their coverage masks",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/4cfcf9ec407b84d9e07d.webp",
+      "source_sha256": "b5c9cf1b196875fec9e288a5edddbc2bb481e2bbd38bb695ce433794d0088481"
+    },
+    {
       "source": "docs/webb-paired-0430/paired-review.jpg",
       "report": "docs/webb-paired-0430/README.md",
       "field": null,
