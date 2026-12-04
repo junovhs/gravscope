@@ -1,0 +1,42 @@
+{
+  "n": 419,
+  "categories": [
+    "provisional_ordinary",
+    "lookalike_review",
+    "low_information",
+    "unresolved"
+  ],
+  "first_pass_rows_second_pass_cols": [
+    [
+      158,
+      41,
+      2,
+      26
+    ],
+    [
+      2,
+      131,
+      1,
+      1
+    ],
+    [
+      2,
+      5,
+      41,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      3
+    ]
+  ],
+  "agreement_count": 333,
+  "discordant": 86,
+  "fraction_agree": 0.7947494033412887,
+  "cohen_kappa": 0.6773748768913957,
+  "both_ordinary": 158,
+  "both_lookalike": 131,
+  "fit_grade_labels_admitted": 0
+}
