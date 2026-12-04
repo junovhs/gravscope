@@ -1,0 +1,550 @@
+{
+  "held_sample_type": "exploratory spectrum-selected independent sky, not a lens control or valid prevalence sample",
+  "native_window_arcsec": 3.78,
+  "maximum_review_count": 10,
+  "truth_labels": 0,
+  "rule": "prior-qualified 65 AND strict four-band output support; no lens or redshift ranking",
+  "source_order": "All passed rows; ESA rank only selects reviews. No scientific threshold assigned.",
+  "inputs": [
+    {
+      "filename": "CANUCS-NCF-1200021.png",
+      "sha256": "ae308d68eda50b65be0df9bc05114505c546a4943cc10b7d2743c319534ff04e",
+      "source": "1200021",
+      "ra_icrs_deg": 64.36445057941079,
+      "dec_icrs_deg": -11.856661316089262,
+      "z_spec": 2.10914564297017,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200095.png",
+      "sha256": "a20cdd6358b17309d4f88f1f145e22cf0fc3316a8d7c173c83915da2aabeae19",
+      "source": "1200095",
+      "ra_icrs_deg": 64.36243032303034,
+      "dec_icrs_deg": -11.847864731041822,
+      "z_spec": 1.62720258577868,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200120.png",
+      "sha256": "1689753d28917e429face7e57649558a609a0b2fff9e8afd87667bd952b78574",
+      "source": "1200120",
+      "ra_icrs_deg": 64.37055468283172,
+      "dec_icrs_deg": -11.84577236386795,
+      "z_spec": 1.28517070808072,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200177.png",
+      "sha256": "972ef8218a90d204ae8d5dd948b071ac216a3e3f83950c2b47f244e12b3b97c2",
+      "source": "1200177",
+      "ra_icrs_deg": 64.35108038446108,
+      "dec_icrs_deg": -11.84212989718984,
+      "z_spec": 2.06630085521336,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200193.png",
+      "sha256": "9afb9cf70d92d25288e9c99e7c5d8a24a895f1e77fd70f91fd18a4ad4725cd32",
+      "source": "1200193",
+      "ra_icrs_deg": 64.35768529225908,
+      "dec_icrs_deg": -11.840622026698162,
+      "z_spec": 2.1075970612565,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200198.png",
+      "sha256": "23f06df94e3dba7409a41bae1d5fbf891df54f335fd2b835edc2e5014559dde9",
+      "source": "1200198",
+      "ra_icrs_deg": 64.3435713278683,
+      "dec_icrs_deg": -11.840470246909055,
+      "z_spec": 0.44110000133514404,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200202.png",
+      "sha256": "76e35799d5a31682153da12b3a0e362265a9f7acb1a196fccb9d558ea72f5819",
+      "source": "1200202",
+      "ra_icrs_deg": 64.3791027733678,
+      "dec_icrs_deg": -11.83999357195701,
+      "z_spec": 1.1384999752044678,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200246.png",
+      "sha256": "e58528461c7520b8dd1bd92d4bd0c21ad463430482310d27dec6b54fd15fb3ca",
+      "source": "1200246",
+      "ra_icrs_deg": 64.36928558553097,
+      "dec_icrs_deg": -11.837512600656106,
+      "z_spec": 1.31025203101135,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200252.png",
+      "sha256": "67817b14343f56cf30e35fd9bc41e08df9ea787c1183d2894f60ce5fcc579333",
+      "source": "1200252",
+      "ra_icrs_deg": 64.37442970920904,
+      "dec_icrs_deg": -11.837028785982236,
+      "z_spec": 3.102099895477295,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200279.png",
+      "sha256": "2577da8b24b0b28906c840129f531c06fcad0dc6631b7faf142a3d99c20ce10a",
+      "source": "1200279",
+      "ra_icrs_deg": 64.36908322118619,
+      "dec_icrs_deg": -11.835202434902854,
+      "z_spec": 1.2866908845696,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200328.png",
+      "sha256": "eae6bc2de63cc6cce0a45609671a05c372de65c1419707cd9644df3a398d6e90",
+      "source": "1200328",
+      "ra_icrs_deg": 64.35605234532696,
+      "dec_icrs_deg": -11.832098059617863,
+      "z_spec": 1.44013997823981,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200387.png",
+      "sha256": "8448f7f1fce4843fe1cda286830b8973817ca1d651800fa14d98de397a008bdd",
+      "source": "1200387",
+      "ra_icrs_deg": 64.35076029458865,
+      "dec_icrs_deg": -11.827496464499626,
+      "z_spec": 2.2616000175476074,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200390.png",
+      "sha256": "6a240712a83d6b0bdc63fbdd122988ae84d7af6f49be72e45810db8201549a1a",
+      "source": "1200390",
+      "ra_icrs_deg": 64.36675572809571,
+      "dec_icrs_deg": -11.827466741394893,
+      "z_spec": 2.08523433754866,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200430.png",
+      "sha256": "b153d85f7abd04f52478889dcc3810527feb7f9b95d4c487c624285aa08070f9",
+      "source": "1200430",
+      "ra_icrs_deg": 64.35636975386078,
+      "dec_icrs_deg": -11.824934076524027,
+      "z_spec": 1.33783388305791,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200467.png",
+      "sha256": "6a32a6643d7c0dad5b53ae782a26fabb0fea3ac3def03a64cccc20541fcf1e6c",
+      "source": "1200467",
+      "ra_icrs_deg": 64.3623144215814,
+      "dec_icrs_deg": -11.821189042864736,
+      "z_spec": 2.10610484915046,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200468.png",
+      "sha256": "a5ae3b7bd524125367616815a70acc7be406ec3e37f7b32f3934dcdeb3d8a122",
+      "source": "1200468",
+      "ra_icrs_deg": 64.36252492164905,
+      "dec_icrs_deg": -11.820873636194163,
+      "z_spec": 2.10604563147827,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200527.png",
+      "sha256": "0e8816c22170aac135d3fce106db2ddb5131b6e16fa31f689c0d5cdce7d1fd2c",
+      "source": "1200527",
+      "ra_icrs_deg": 64.37491126899003,
+      "dec_icrs_deg": -11.808979579875253,
+      "z_spec": 0.44440001249313354,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200554.png",
+      "sha256": "52325323c14bc67bc39e5fe3be0eb2d5d876c38b80ca9462458bd77266f732c2",
+      "source": "1200554",
+      "ra_icrs_deg": 64.36837741739505,
+      "dec_icrs_deg": -11.805818957667505,
+      "z_spec": 2.6342999935150146,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200579.png",
+      "sha256": "12c55b02cb5c1de772766f662fa3b6058c811c1a46df75dd876db6083b176bed",
+      "source": "1200579",
+      "ra_icrs_deg": 64.38184294156987,
+      "dec_icrs_deg": -11.80410080571562,
+      "z_spec": 1.32662347217309,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200581.png",
+      "sha256": "f5502fa070656c84e3e3e306ddbacadcf25380ddfec8d6df38e617a6483bd815",
+      "source": "1200581",
+      "ra_icrs_deg": 64.36451072625852,
+      "dec_icrs_deg": -11.804036617611105,
+      "z_spec": 2.6338999271392822,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200593.png",
+      "sha256": "9ee6a1294e749f279958038a2c513ea7ee5283a2a509f521305d806d75840d92",
+      "source": "1200593",
+      "ra_icrs_deg": 64.35913288729589,
+      "dec_icrs_deg": -11.80282583348808,
+      "z_spec": 2.09450755396299,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200601.png",
+      "sha256": "6aafcb563f15cef0f34696e57e5b2377bc515434a9512359a1bcf9f9368e2b97",
+      "source": "1200601",
+      "ra_icrs_deg": 64.38091265525878,
+      "dec_icrs_deg": -11.801496342417817,
+      "z_spec": 2.085200071334839,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200604.png",
+      "sha256": "99aecc228f863a7faf2004f728af63bb4d2b6ed2028ff465332e1794195f49a8",
+      "source": "1200604",
+      "ra_icrs_deg": 64.38713594502852,
+      "dec_icrs_deg": -11.801459695978547,
+      "z_spec": 1.4392999410629272,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200633.png",
+      "sha256": "26d628c3b570c514c4af6ee4cd96d7a9ac5261f5183e69f36dcb47755704ebb3",
+      "source": "1200633",
+      "ra_icrs_deg": 64.37246498051684,
+      "dec_icrs_deg": -11.798915786871621,
+      "z_spec": 1.54206345956554,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200646.png",
+      "sha256": "feaa080c3ae6c899c164e5b04626204860eb9f5e4aacf3fee6435648f2fcf9d5",
+      "source": "1200646",
+      "ra_icrs_deg": 64.38095005289205,
+      "dec_icrs_deg": -11.798046720036172,
+      "z_spec": 1.2812999486923218,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200676.png",
+      "sha256": "6c92f0ccfcf5684b0abf25d4e84d629b032185ae4292f9609970fe70ca201067",
+      "source": "1200676",
+      "ra_icrs_deg": 64.38166199806463,
+      "dec_icrs_deg": -11.796500472059346,
+      "z_spec": 3.1017000675201416,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200774.png",
+      "sha256": "4c1851d00577ece1e72ade361c62e42bcc0accfe57f7a321f8da5dc2ba6b7d8a",
+      "source": "1200774",
+      "ra_icrs_deg": 64.38923811081051,
+      "dec_icrs_deg": -11.78789139787321,
+      "z_spec": 1.43964551698844,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200820.png",
+      "sha256": "70d04d52bc1932e685ac6c2b3b65c650a602d26a86d37d15fd540a0d7e69be81",
+      "source": "1200820",
+      "ra_icrs_deg": 64.37650517225286,
+      "dec_icrs_deg": -11.783570296474888,
+      "z_spec": 1.66643836425804,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200870.png",
+      "sha256": "3b04328a9a3b2a3b0f64e3258749aaad9ceecebb92c1302ba67d2ffd63114429",
+      "source": "1200870",
+      "ra_icrs_deg": 64.36800060464617,
+      "dec_icrs_deg": -11.779313711382224,
+      "z_spec": 2.47111853335742,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200881.png",
+      "sha256": "68215b599a0c89f33ed535de493362791d7cd4370821035b4fbfb4f49528fca8",
+      "source": "1200881",
+      "ra_icrs_deg": 64.37902636861438,
+      "dec_icrs_deg": -11.778584639670544,
+      "z_spec": 1.30015888025568,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200897.png",
+      "sha256": "6658bea125817a84d435d69b21b47eae1099b0b2d62bf464cf9432fc6f04f5e2",
+      "source": "1200897",
+      "ra_icrs_deg": 64.37375187818488,
+      "dec_icrs_deg": -11.777423706454956,
+      "z_spec": 2.07658672493551,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200904.png",
+      "sha256": "66bb66f0ba7794f6444707c5c6bc5a4adfde57731756007f8037a06e719aa19f",
+      "source": "1200904",
+      "ra_icrs_deg": 64.37140725551723,
+      "dec_icrs_deg": -11.776503291832002,
+      "z_spec": 1.32690320695109,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1200999.png",
+      "sha256": "0d6b00a2f647eb3174c358b2bb75cf2d2d3c5f5e9b3567ff4d4dfb943af50a0f",
+      "source": "1200999",
+      "ra_icrs_deg": 64.37125607085379,
+      "dec_icrs_deg": -11.823968429130176,
+      "z_spec": 2.107800006866455,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1201057.png",
+      "sha256": "ccfe55466514d005e287f5ea21a29087f2af7b123ec29164dcd3dce20c8e68ff",
+      "source": "1201057",
+      "ra_icrs_deg": 64.3698204185983,
+      "dec_icrs_deg": -11.781098726532848,
+      "z_spec": 2.30524547087886,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1202418.png",
+      "sha256": "2c6c91da3b5b506de22045f587016decaab5c1c75961a7d5a6ab7c8433752711",
+      "source": "1202418",
+      "ra_icrs_deg": 64.3643600500764,
+      "dec_icrs_deg": -11.842825190398973,
+      "z_spec": 1.4818999767303467,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1202547.png",
+      "sha256": "1e3fe1591e2e64be3e4c7f29c8d3595957d25535c278832f2ce8377e04c56a51",
+      "source": "1202547",
+      "ra_icrs_deg": 64.34557829702219,
+      "dec_icrs_deg": -11.841527303722879,
+      "z_spec": 2.088900089263916,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1202822.png",
+      "sha256": "b2230933d76be65cc20409397bf09dcd34732742a4962f0e44045079a515d81c",
+      "source": "1202822",
+      "ra_icrs_deg": 64.34385412626055,
+      "dec_icrs_deg": -11.839322500249146,
+      "z_spec": 2.766700029373169,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1202876.png",
+      "sha256": "d31b53bf841b209d4d9147ff0cae30aa865c7ace3c7785eb7720d1393018a78b",
+      "source": "1202876",
+      "ra_icrs_deg": 64.34884832525609,
+      "dec_icrs_deg": -11.838811794665693,
+      "z_spec": 4.963200092315674,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1203221.png",
+      "sha256": "c8b00a97bf1d363e249e1b5dcc929f38ba1fafd65c87b4c2731871c9aef44259",
+      "source": "1203221",
+      "ra_icrs_deg": 64.37839294767998,
+      "dec_icrs_deg": -11.836164683332113,
+      "z_spec": 3.3206000328063965,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1203415.png",
+      "sha256": "3b587431fc2d6b4004d101439d3cc2f809035df834aacfafe89ed4e8de784893",
+      "source": "1203415",
+      "ra_icrs_deg": 64.3812019848527,
+      "dec_icrs_deg": -11.83453895355977,
+      "z_spec": 2.7822000980377197,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1203466.png",
+      "sha256": "26c62f83f3e6ca9afe5135ff49738b6e4404ef6e990873fb95f7db86307f1ec6",
+      "source": "1203466",
+      "ra_icrs_deg": 64.3442338261213,
+      "dec_icrs_deg": -11.834116370190605,
+      "z_spec": 0.7728999853134155,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1203645.png",
+      "sha256": "32829aaf46aa505c9628f3f28d92ec9af32e93fae3812e4470c3aca300034b76",
+      "source": "1203645",
+      "ra_icrs_deg": 64.3801689500708,
+      "dec_icrs_deg": -11.832760560788845,
+      "z_spec": 2.06030011177063,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1203946.png",
+      "sha256": "e2842d2aaa315e5739093807d05e681bf40623aba3e72784ae960987cc0621f1",
+      "source": "1203946",
+      "ra_icrs_deg": 64.37146480715407,
+      "dec_icrs_deg": -11.83078059006315,
+      "z_spec": 6.159999847412109,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1204201.png",
+      "sha256": "5216ff19a31b2d373a9c8f1afb9421c4b1f02c31a3d09c0ea4a93c80ca7f23e8",
+      "source": "1204201",
+      "ra_icrs_deg": 64.34968981568228,
+      "dec_icrs_deg": -11.828899801349865,
+      "z_spec": 2.8541998863220215,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1204275.png",
+      "sha256": "69b131145cd287044454328dec7f55208789ac89368d90d23cc9c830f1c72f4e",
+      "source": "1204275",
+      "ra_icrs_deg": 64.37498752556088,
+      "dec_icrs_deg": -11.828435601042674,
+      "z_spec": 3.1421000957489014,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1204372.png",
+      "sha256": "8354da97251cd2ceda0dfe7c5cf7cf649c194d4f0efd3f569874fdf7d5663321",
+      "source": "1204372",
+      "ra_icrs_deg": 64.38073419518113,
+      "dec_icrs_deg": -11.82773516908264,
+      "z_spec": 2.771199941635132,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1204730.png",
+      "sha256": "ac9fb18d2af6844685f3c98565654add13276caeed32796ca50445f00d685e98",
+      "source": "1204730",
+      "ra_icrs_deg": 64.34901122076707,
+      "dec_icrs_deg": -11.825562430147935,
+      "z_spec": 6.431300163269043,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1204916.png",
+      "sha256": "875a3f0dc8f0fcf6a5c43c5e39ef23ec6ad05a5028463956da7206b687e7ceac",
+      "source": "1204916",
+      "ra_icrs_deg": 64.34781401581475,
+      "dec_icrs_deg": -11.824245236600767,
+      "z_spec": 5.092800140380859,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1205071.png",
+      "sha256": "c3a4974d616f1dddd02dfbb7510c4047218670e6ae4bd5f8a8acf7e619ff3e7a",
+      "source": "1205071",
+      "ra_icrs_deg": 64.35189565849257,
+      "dec_icrs_deg": -11.822733724984992,
+      "z_spec": 5.501299858093262,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1206035.png",
+      "sha256": "275d7d14776b5efd0e7b9d18900198ebb0e17d7740be0f5faf718a00f3582675",
+      "source": "1206035",
+      "ra_icrs_deg": 64.38036669242375,
+      "dec_icrs_deg": -11.811538504934136,
+      "z_spec": 6.353499889373779,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1206387.png",
+      "sha256": "de3d9267d5e23bd8d2757066989c3cef79bb4bfc86060535486c4452a0fa6235",
+      "source": "1206387",
+      "ra_icrs_deg": 64.37096097646722,
+      "dec_icrs_deg": -11.807751246982647,
+      "z_spec": 5.645299911499023,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1206554.png",
+      "sha256": "5bd07db7f5c9f75c35f796f0c1b06b1cea0628dcf0f15b84c76fa4786282ecca",
+      "source": "1206554",
+      "ra_icrs_deg": 64.36646717276314,
+      "dec_icrs_deg": -11.806486338512212,
+      "z_spec": 2.6082000732421875,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1206691.png",
+      "sha256": "bd1fef55ae7282e3a4ccb328eb545a8d1f31a74738f978e36b862a7020c95b6f",
+      "source": "1206691",
+      "ra_icrs_deg": 64.38069644976667,
+      "dec_icrs_deg": -11.80535999407404,
+      "z_spec": 4.613699913024902,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1207145.png",
+      "sha256": "aacb94035ce30fa69baa3020b9d5fe7a647d01401c7113423e8a57237494ff84",
+      "source": "1207145",
+      "ra_icrs_deg": 64.36647683187707,
+      "dec_icrs_deg": -11.801773354212,
+      "z_spec": 3.2177999019622803,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1207257.png",
+      "sha256": "31478311252175901f3ba753068f344b2b1163bfc3bd87abacc373257911ccc6",
+      "source": "1207257",
+      "ra_icrs_deg": 64.36818836099464,
+      "dec_icrs_deg": -11.800933567303042,
+      "z_spec": 2.2585999965667725,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1207412.png",
+      "sha256": "cb39d88cce11d54b2f2c88c8ea01f16eeebec5705885a11d3eb40ae246d73c37",
+      "source": "1207412",
+      "ra_icrs_deg": 64.3662557151864,
+      "dec_icrs_deg": -11.799584009909315,
+      "z_spec": 4.9679999351501465,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1207435.png",
+      "sha256": "30aa571c2a53e5062a0fe32c299a54351bc598b545d9368790d50fb9f566a78a",
+      "source": "1207435",
+      "ra_icrs_deg": 64.38091199983529,
+      "dec_icrs_deg": -11.799479954132686,
+      "z_spec": 5.010499954223633,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1207557.png",
+      "sha256": "37345943d69e6474eee0049462c6ec8ad3c6a6ba072837b5b69ac515831c98b0",
+      "source": "1207557",
+      "ra_icrs_deg": 64.3684653245635,
+      "dec_icrs_deg": -11.798441704572994,
+      "z_spec": 2.26419997215271,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1210918.png",
+      "sha256": "5786ecb2fd66f7afbe4999227a4232bdb6b41fe877af99fb0aae10fd140e2ec2",
+      "source": "1210918",
+      "ra_icrs_deg": 64.34599693798238,
+      "dec_icrs_deg": -11.836385643196495,
+      "z_spec": 6.802299976348877,
+      "possible_lens_label": "unknown"
+    },
+    {
+      "filename": "CANUCS-NCF-1211867.png",
+      "sha256": "0f0c4960634c269f8ed3ed65cfe9db1d33e02aa93958a1ea5ecf2cde0c93e159",
+      "source": "1211867",
+      "ra_icrs_deg": 64.38479816667301,
+      "dec_icrs_deg": -11.803037727729743,
+      "z_spec": 5.614799976348877,
+      "possible_lens_label": "unknown"
+    }
+  ]
+}

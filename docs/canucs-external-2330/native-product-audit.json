@@ -1,0 +1,180 @@
+{
+  "summary": {
+    "all_positive_redshifts": {
+      "inspected": 88,
+      "circle3_pass": 70,
+      "square_pass": 64,
+      "square_fail_per_band": {
+        "f115w": 20,
+        "f150w": 21,
+        "f277w": 7,
+        "f444w": 5
+      }
+    },
+    "previously_qualified_65": {
+      "inspected": 65,
+      "circle3_pass": 65,
+      "square_pass": 60,
+      "square_fail_per_band": {
+        "f115w": 3,
+        "f150w": 3,
+        "f277w": 1,
+        "f444w": 0
+      }
+    }
+  },
+  "products": {
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_sci.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_sci.fits.gz",
+      "archive_sha256": "4a023ab9ebc1d60d03666ed38faa3539e0d17d7c3e1f8622879830f75af25626",
+      "decoded_bytes": 335568960,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_rms.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_rms.fits.gz",
+      "archive_sha256": "499e76fdffa673856554a8ecfa5976ae27015451ed4d00caae7dc9f86775fd96",
+      "decoded_bytes": 335568960,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_psf.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f115w_v1_psf.fits.gz",
+      "archive_sha256": "8886ea46167d8ddfe8bd97b50c4a62e9ce7bc41d16eee527c2ffddc2cfb57f1d",
+      "shape": [
+        101,
+        101
+      ],
+      "finite": true,
+      "sum": 1.0
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_sci.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_sci.fits.gz",
+      "archive_sha256": "e84edb56e9e1b9c10173dd12d2f3870746b7032f03078ea5c5587e44a7963bf2",
+      "decoded_bytes": 335568960,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_rms.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_rms.fits.gz",
+      "archive_sha256": "7251cb139310d550a4b0f0b5148ae50ddd87039d112effaa261f185a0358c9a0",
+      "decoded_bytes": 335568960,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_psf.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f150w_v1_psf.fits.gz",
+      "archive_sha256": "4d43949b2261b3227c2bbe8ac7a9f3e7da8674262a9e17fff66a06b8027fa4d1",
+      "shape": [
+        101,
+        101
+      ],
+      "finite": true,
+      "sum": 1.0
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_sci.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_sci.fits.gz",
+      "archive_sha256": "3b2a44e5ce42c7066fbf7cce46e3ad0eaefd8f3f7399d8654f1e049c286c3c53",
+      "decoded_bytes": 335557440,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_rms.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_rms.fits.gz",
+      "archive_sha256": "094012b2d136ca423d0956c90f856c963abe6832f34eb7696324af9fb6621b1e",
+      "decoded_bytes": 335557440,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_psf.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f277w_v1_psf.fits.gz",
+      "archive_sha256": "6ffa3c8dd0e5505e9c0f9ed4fd7ab6bdec92f8752cab3975bd512c5547dfb33b",
+      "shape": [
+        101,
+        101
+      ],
+      "finite": true,
+      "sum": 1.0
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_sci.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_sci.fits.gz",
+      "archive_sha256": "14501c89a4d23ab1e19de1ded8d22a4b71ce4fe0b34b8ccd681fbd9c7214703d",
+      "decoded_bytes": 335557440,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_rms.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_rms.fits.gz",
+      "archive_sha256": "fc51c72238411c70f3d0fbf076bd71d7a326f584131556525b9f8d6c31214ec8",
+      "decoded_bytes": 335557440,
+      "shape": [
+        10240,
+        8192
+      ],
+      "pixel_scale_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ],
+      "bunit": "nJy"
+    },
+    "hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_psf.fits": {
+      "source": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/ncf/hlsp_canucs_jwst_nircam_macs0417-ncf-40mas_f444w_v1_psf.fits.gz",
+      "archive_sha256": "a3442933e058a3323c4f82399b10b88954074241c40261a84ef7012bdb897972",
+      "shape": [
+        101,
+        101
+      ],
+      "finite": true,
+      "sum": 1.0
+    }
+  }
+}

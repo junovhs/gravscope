@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T07:29:25.241Z",
-  "valid_until": "2026-12-04T08:12:25.241Z",
-  "state": "working",
+  "observed_at": "2026-12-04T07:31:25.316Z",
+  "valid_until": "2026-12-04T08:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,22 +16,40 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Webb training corpus",
+      "title": "CANUCS external pipeline",
       "state": "queued",
-      "detail": "Expand the strict native-mask cohort and preserve survey splits. Two segmentation-scaled reference images now pass the four-band mask check."
+      "detail": "60 masked inputs scored by frozen ESA AnomalyMatch; ten inspected, none advanced. Need independent known controls before using negative results."
     },
     {
-      "title": "CANUCS native coverage",
-      "state": "working",
-      "detail": "Public model maps and most science products verified. The four-image ESA check completed without training."
+      "title": "Webb training corpus",
+      "state": "queued",
+      "detail": "The same-source representation check showed changed scores. Continue matching preprocessing and independent control data."
     },
     {
       "title": "Published Webb model",
       "state": "queued",
-      "detail": "No task-specific checkpoint or complete original training configuration acquired. No fitting on the old six positives."
+      "detail": "Task-specific weights and exact training configuration remain unavailable; no additional fitting on old six positives."
     }
   ],
   "results": [
+    {
+      "title": "60 independent-sky Webb cutouts scored",
+      "detail": "An exploratory CANUCS run using unchanged ESA AnomalyMatch. Ten top alerts inspected; none advanced.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
+      "at": "2026-12-04T07:31:25.316Z"
+    },
+    {
+      "title": "Native CANUCS coverage verified",
+      "detail": "65 catalog-qualified spectra passed 3″ circle checks; 60 passed the larger four-band square.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
+      "at": "2026-12-04T07:31:25.316Z"
+    },
+    {
+      "title": "Image representation changed anomaly scores",
+      "detail": "Same-source positive/comparison score gap narrowed from 0.10686 to 0.06029.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/canucs-external-2330/README.md",
+      "at": "2026-12-04T07:31:25.316Z"
+    },
     {
       "title": "All 36 original Webb images audited",
       "detail": "27 published reproduction examples and nine unlabeled comparisons. The last archive retry succeeded; six images had substantial black edges.",
@@ -43,27 +61,9 @@
       "detail": "Both source-dependent windows passed strict four-band SCI and WHT checks without shrinking the target crops.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-corpus-2230/README.md",
       "at": "2026-12-04T06:28:17.435Z"
-    },
-    {
-      "title": "65 high-quality spectroscopic anchors checked",
-      "detail": "CANUCS catalog preflight for a future independent test. No detection run or new lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-corpus-2230/README.md",
-      "at": "2026-12-04T06:28:17.435Z"
-    },
-    {
-      "title": "Retrieved 12 original Webb images by byte range",
-      "detail": "The 40.8 GB archive was not downloaded. The 69 labels and 614,015 metadata rows were independently verified.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/README.md",
-      "at": "2026-12-04T05:26:01.406Z"
-    },
-    {
-      "title": "Eight native science and weight cutouts passed",
-      "detail": "Four filters each for a known PRIMER lens and its comparison, from the same MAST parent products.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/README.md",
-      "at": "2026-12-04T05:26:01.406Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -367,11 +367,6 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T07:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Checking exact CANUCS science and uncertainty pixels. The frozen ESA representation check finished; a limited field review follows only for cutouts that pass.",
-    "changed_at": "2026-12-04T07:29:25.241Z",
-    "valid_until": "2026-12-04T08:12:25.241Z"
-  }
+  "next_checkpoint_at": "2026-12-04T08:30:00.000Z",
+  "coordinator": null
 }

@@ -1,0 +1,18 @@
+23:29:48|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:29:48.363 -08:00 | INFO     | __main__:main:206 - Found 60 files to process
+23:29:48|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:29:48.513 -08:00 | INFO     | prediction_utils:load_model:413 - Using CPU for inference
+23:29:48|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:29:48.517 -08:00 | INFO     | prediction_utils:load_model:448 - Synced normalisation from model checkpoint: image_size=[224, 224], method=0, channels=3
+23:29:51|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:29:51.109 -08:00 | SUCCESS  | __main__:main:213 - Script completed in 2.75 seconds
+23:29:52|AnomalyMatch-SUCCESS| Completed processing 60 images in 0:00:08 (7.1 img/s)
+SCORED_ROWS 60
+RANK 1 canucs-test/CANUCS-NCF-1200904.png 0.5845887660980225
+RANK 2 canucs-test/CANUCS-NCF-1200095.png 0.5791621804237366
+RANK 3 canucs-test/CANUCS-NCF-1200328.png 0.5738394260406494
+RANK 4 canucs-test/CANUCS-NCF-1200593.png 0.5683143138885498
+RANK 5 canucs-test/CANUCS-NCF-1206387.png 0.5503414273262024
+RANK 6 canucs-test/CANUCS-NCF-1200198.png 0.5444722175598145
+RANK 7 canucs-test/CANUCS-NCF-1200120.png 0.5402392148971558
+RANK 8 canucs-test/CANUCS-NCF-1206035.png 0.5348019599914551
+RANK 9 canucs-test/CANUCS-NCF-1206554.png 0.531632661819458
+RANK 10 canucs-test/CANUCS-NCF-1200390.png 0.5316033959388733
+RANK 11 canucs-test/CANUCS-NCF-1200646.png 0.531441867351532
+RANK 12 canucs-test/CANUCS-NCF-1200202.png 0.5249056816101074

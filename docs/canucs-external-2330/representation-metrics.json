@@ -1,0 +1,20 @@
+{
+  "checkpoint_sha256": "ade09083609c2f87098de29f5a0c31dc10e3693b02e8888ef83fb4a659273ce0",
+  "upstream_revision": "58d44f73ede20dc3b48c9709440488409d78e9aa",
+  "model_role": "local frozen 24-step reference, not published Webb weights",
+  "pairs": {
+    "UDS49028": {
+      "author_rgb": 0.6293861865997314,
+      "native_mtf": 0.6642597317695618,
+      "delta_native_minus_author": 0.03487354516983032
+    },
+    "UDS49028-comparator": {
+      "author_rgb": 0.5225270986557007,
+      "native_mtf": 0.603973388671875,
+      "delta_native_minus_author": 0.08144629001617432
+    }
+  },
+  "author_pair_gap": 0.10685908794403076,
+  "native_pair_gap": 0.06028634309768677,
+  "model_or_data_tuning_performed": false
+}

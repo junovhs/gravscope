@@ -1,0 +1,10 @@
+23:28:14|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:28:14.433 -08:00 | INFO     | __main__:main:206 - Found 4 files to process
+23:28:14|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:28:14.564 -08:00 | INFO     | prediction_utils:load_model:413 - Using CPU for inference
+23:28:14|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:28:14.570 -08:00 | INFO     | prediction_utils:load_model:448 - Synced normalisation from model checkpoint: image_size=[224, 224], method=0, channels=3
+23:28:14|AnomalyMatch-INFO| [subprocess] 2026-12-03 23:28:14.841 -08:00 | SUCCESS  | __main__:main:213 - Script completed in 0.41 seconds
+23:28:16|AnomalyMatch-SUCCESS| Completed processing 4 images in 0:00:06 (0.6 img/s)
+SCORED_ROWS 4
+RANK 1 representation-test/UDS49028-native_mtf.png 0.6642597317695618
+RANK 2 representation-test/UDS49028-author_rgb.png 0.6293861865997314
+RANK 3 representation-test/UDS49028-comparator-native_mtf.png 0.603973388671875
+RANK 4 representation-test/UDS49028-comparator-author_rgb.png 0.5225270986557007

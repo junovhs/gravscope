@@ -1,0 +1,76 @@
+{
+  "1206387": [
+    {
+      "source": 1206387,
+      "separation_arcsec": 0.0,
+      "spec_z": 5.645299911499023,
+      "photo_z": 5.718543529510498,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1211711,
+      "separation_arcsec": 0.8532873143678904,
+      "spec_z": null,
+      "photo_z": 5.721213340759277,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1206364,
+      "separation_arcsec": 0.9674228451756561,
+      "spec_z": null,
+      "photo_z": 2.0907740592956543,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1206378,
+      "separation_arcsec": 1.250218053709746,
+      "spec_z": null,
+      "photo_z": 1.0507034063339233,
+      "photometry_flag_0p3": true
+    }
+  ],
+  "1200095": [
+    {
+      "source": 1200095,
+      "separation_arcsec": 0.0,
+      "spec_z": 1.62720258577868,
+      "photo_z": 1.644199252128601,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1214440,
+      "separation_arcsec": 0.8004051873018277,
+      "spec_z": null,
+      "photo_z": 6.736649513244629,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1213415,
+      "separation_arcsec": 0.9063760351011751,
+      "spec_z": null,
+      "photo_z": 2.3943216800689697,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1213414,
+      "separation_arcsec": 1.1978444416623437,
+      "spec_z": null,
+      "photo_z": 3.033046007156372,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1210572,
+      "separation_arcsec": 1.241556591798731,
+      "spec_z": null,
+      "photo_z": 0.17293009161949158,
+      "photometry_flag_0p3": true
+    },
+    {
+      "source": 1214424,
+      "separation_arcsec": 1.4065995327543577,
+      "spec_z": null,
+      "photo_z": 2.015153169631958,
+      "photometry_flag_0p3": true
+    }
+  ]
+}

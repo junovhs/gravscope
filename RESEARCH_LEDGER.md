@@ -261,3 +261,9 @@ We did not follow the earlier direction to execute established discovery softwar
 - No trained weights acquired, no new model, no BEACON coverage cleared. Preserve research artifacts; no authors contacted.
 
 **Late retry:** final COWLS member verified; complete expanded sample is now 36/36 (27 grade-A reproduction, nine unlabeled). No additional edge flag, classification, fit or discovery.
+
+## 11:30 p.m. PST hourly checkpoint · 2026-12-03 · CANUCS native coverage and established-pipeline pilot
+
+- [Science report](docs/canucs-external-2330/README.md). Verified 12 public MAST CANUCS NCF SCI/RMS/PSF FITS products; all 88 positive spec-z centers measured; 70 pass a native 3″ circular footprint and 64 a strict 3.78″ square. Prior 65 catalog-qualified subset passed the circle 65/65 and square 60/65. Normalized cluster shear at the 65 has median 0.1317; preserve cluster context, not individual magnifications. Highest-redshift anchor failed the wider short-wave pixel mask and was not scored.
+- Unmodified ESA AnomalyMatch with the frozen local 24-step weights completed controlled inference on four exact same-source representation inputs. Positive–comparison score gap narrowed 0.10686→0.06029, with no causal attribution or sensitivity claim.
+- The same pinned external pipeline actually scored 60 real four-band CANUCS images selected by spectral catalog and native coverage only. Top ten reviewed across 40 band views. No system advanced. Source 1206387 (zspec=5.6453) is an unverified technical lead only; no confirmed deflector or counterimage, multiple plausible explanations. No model was trained, no BEACON coverage was cleared, no CANUCS completeness claim, no announcement or outreach.
