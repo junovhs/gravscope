@@ -70,6 +70,26 @@
       "source_sha256": "1b61b936602dd5082cb9c9e3999aba90bc876505242d02801d8fb37b108818f5"
     },
     {
+      "source": "docs/external-anomalymatch-1830/frozen-24-matched-review.jpg",
+      "report": "docs/external-anomalymatch-1830/README.md",
+      "field": null,
+      "title": "Ranked RGB and exact controls",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/7bad25f0c2f74e8f40bc.webp",
+      "source_sha256": "4c10d360073fa5ebcff68462b0bb9dda4a068dfa433faa02e9e286083c82fb39"
+    },
+    {
+      "source": "docs/external-anomalymatch-1830/native-review.jpg",
+      "report": "docs/external-anomalymatch-1830/README.md",
+      "field": null,
+      "title": "24 original-grid filter views: top five plus SPT",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/6d567d81e533cc657cf0.webp",
+      "source_sha256": "4c5537eeb7bd39539310e0582c27f6201c0c9585a0af60e5bc45e254de8023b7"
+    },
+    {
       "source": "docs/goods-n-spectroscopic-pilot/observed-01-05.jpg",
       "report": "docs/goods-n-spectroscopic-pilot/README.md",
       "field": null,
