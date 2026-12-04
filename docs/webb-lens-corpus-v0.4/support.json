@@ -1,0 +1,114 @@
+[
+  {
+    "key": "red",
+    "id": "COSJ095920+015851",
+    "tile": "A7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  },
+  {
+    "key": "seam",
+    "id": "COSJ095917+015424",
+    "tile": "A7",
+    "per_band": [
+      9216,
+      9216,
+      8388,
+      8402
+    ],
+    "joint": 8388,
+    "largest_full_center_square": 62,
+    "original_support_px": 9216
+  },
+  {
+    "key": "ordinary",
+    "id": "comparison-32",
+    "tile": "A7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  },
+  {
+    "key": "secondary",
+    "id": "COSJ100012+022015",
+    "tile": "B7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  },
+  {
+    "key": "extended",
+    "id": "COSJ095955+021900",
+    "tile": "B7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  },
+  {
+    "key": "b4",
+    "id": "COSJ100121+022740",
+    "tile": "B4",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  },
+  {
+    "key": "ordinary37",
+    "id": "comparison-37",
+    "tile": "A7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  },
+  {
+    "key": "ordinary25",
+    "id": "v0.3 comparison-25",
+    "tile": "A7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  }
+]
