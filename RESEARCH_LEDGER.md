@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 1:30 p.m. PST — comparison adjudication and extended depth
+- [Corpus v0.8](docs/webb-lens-corpus-v0.8/README.md): 419/419 second reads, 333 agreements and 86 disagreements, no new fit-grade labels. Among 61 same-tile comparables, 34 agreed ordinary and 16 agreed lookalike. Extended tier preselected 64 new B7 positions on catalog and geometric evidence only. Author archive staging still reports running; no fit, external science scoring, or new lens.
+
 ## 2026-12-04, 12:30 p.m. PST — initial matched review complete
 - [Corpus v0.7](docs/webb-lens-corpus-v0.7/README.md): 419/419 reviewed, including 293 newly reviewed, with no definitive negatives. Twelve systems checked in four native bands. Five of six known training-side positives have comparable long-wave brightness/depth; the extended case does not. Pinned ESA high-resolution default would halve the unlabeled pool; preflight documented. Author archive staging remains in progress; no fit or new lens.
 
