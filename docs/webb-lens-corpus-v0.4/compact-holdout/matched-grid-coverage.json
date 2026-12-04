@@ -1,0 +1,61 @@
+{
+  "center": [
+    177.4028221,
+    22.4366292
+  ],
+  "tan_pixel_scale_arcsec": 0.06,
+  "grid": [
+    96,
+    96
+  ],
+  "side_arcsec": 5.76,
+  "per_band": {
+    "f115w": {
+      "valid": 9215,
+      "total": 9216,
+      "missing_nearest_radius_arcsec": 2.0961393083476105
+    },
+    "f150w": {
+      "valid": 9216,
+      "total": 9216,
+      "missing_nearest_radius_arcsec": null
+    },
+    "f277w": {
+      "valid": 9213,
+      "total": 9216,
+      "missing_nearest_radius_arcsec": 3.9456558390209353
+    },
+    "f444w": {
+      "valid": 9213,
+      "total": 9216,
+      "missing_nearest_radius_arcsec": 3.9456558390209353
+    }
+  },
+  "scored": false,
+  "rendered": false,
+  "viewed": false,
+  "joint": {
+    "valid": 9212,
+    "total": 9216,
+    "invalid_grid_indices_yx": [
+      [
+        82,
+        53
+      ],
+      [
+        94,
+        94
+      ],
+      [
+        95,
+        94
+      ],
+      [
+        95,
+        95
+      ]
+    ],
+    "valid_inside_2arcsec": 3480,
+    "total_inside_2arcsec": 3480
+  }
+}

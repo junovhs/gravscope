@@ -1,0 +1,37 @@
+{
+  "MACS1149-GGL1": {
+    "icrs_deg": [
+      177.4028221,
+      22.4366292
+    ],
+    "nearest_author_center_arcsec": 119130.32959829818,
+    "nearest_prior_local_train_arcsec": 119819.51433281685,
+    "nearest_prior_local_train_id": "DIMA-PC46427.jpg",
+    "author_public_footprint_products": [
+      "/media/home/data/user/jwst_jw01/jw01199/jw01199-o005_t001_nircam_clear-f444w_i2d.fits.gz",
+      "/media/home/data/user/jwst_jw01/jw01199/jw01199-o005_t001_nircam_clear-f277w_i2d.fits.gz",
+      "/media/home/data/user/jwst_jw01/jw01199/jw01199-o005_t001_nircam_clear-f150w_i2d.fits.gz",
+      "/media/home/data/user/jwst_jw01/jw01199/jw01199-o005_t001_nircam_clear-f115w_i2d.fits.gz"
+    ]
+  },
+  "MACS0329-GGL1": {
+    "icrs_deg": [
+      52.4201304,
+      -2.2216321
+    ],
+    "nearest_author_center_arcsec": 65137.46301034303,
+    "nearest_prior_local_train_arcsec": 65887.32116984221,
+    "nearest_prior_local_train_id": "DIMA-PU753.jpg",
+    "author_public_footprint_products": []
+  },
+  "RXJ2129-GGL1": {
+    "icrs_deg": [
+      322.4287798,
+      0.1080707
+    ],
+    "nearest_author_center_arcsec": 177957.07669796015,
+    "nearest_prior_local_train_arcsec": 258967.91890748238,
+    "nearest_prior_local_train_id": "DIMA-PU50243.jpg",
+    "author_public_footprint_products": []
+  }
+}

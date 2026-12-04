@@ -1,0 +1,263 @@
+{
+  "MACS1149-GGL1": {
+    "publication": {
+      "doi": "10.1093/mnras/sty1666",
+      "preprint": "https://arxiv.org/html/1806.08120",
+      "center_table": 1,
+      "multiple_image_table": 8
+    },
+    "lens_center": [
+      177.4028221,
+      22.4366292
+    ],
+    "observations": [
+      {
+        "name": "jw01199-o005_t001_nircam_clear-f115w",
+        "band": "F115W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60469.73995367
+      },
+      {
+        "name": "jw01199-o005_t001_nircam_clear-f150w",
+        "band": "F150W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60469.73995367
+      },
+      {
+        "name": "jw01199-o005_t001_nircam_clear-f200w",
+        "band": "F200W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60469.73995367
+      },
+      {
+        "name": "jw01199-o005_t001_nircam_clear-f277w",
+        "band": "F277W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60469.73995367
+      },
+      {
+        "name": "jw01199-o005_t001_nircam_clear-f356w",
+        "band": "F356W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60469.73995367
+      },
+      {
+        "name": "jw01199-o005_t001_nircam_clear-f444w",
+        "band": "F444W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60469.73995367
+      }
+    ],
+    "observed_image_astrometry": [
+      {
+        "id": "A.1",
+        "icrs_deg": [
+          177.40254166666665,
+          22.436688888888888
+        ],
+        "radius_arcsec": 0.9575597130908021
+      },
+      {
+        "id": "A.2",
+        "icrs_deg": [
+          177.402875,
+          22.43686111111111
+        ],
+        "radius_arcsec": 0.853234464815311
+      },
+      {
+        "id": "A.3",
+        "icrs_deg": [
+          177.4030833333333,
+          22.436552777777777
+        ],
+        "radius_arcsec": 0.9117501624932791
+      },
+      {
+        "id": "A.4",
+        "icrs_deg": [
+          177.40275,
+          22.436411111111113
+        ],
+        "radius_arcsec": 0.8209575006701726
+      }
+    ],
+    "median_observed_image_radius_arcsec": 0.882492313654295,
+    "max_observed_image_radius_arcsec": 0.9575597130908021
+  },
+  "MACS0329-GGL1": {
+    "publication": {
+      "doi": "10.1093/mnras/sty1666",
+      "preprint": "https://arxiv.org/html/1806.08120",
+      "center_table": 1,
+      "multiple_image_table": 10
+    },
+    "lens_center": [
+      52.4201304,
+      -2.2216321
+    ],
+    "observations": [
+      {
+        "name": "jw06882-o017_t017_nircam_clear-f277w",
+        "band": "F277W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60907.0419792
+      },
+      {
+        "name": "jw06882-o017_t017_nircam_clear-f444w",
+        "band": "F444W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60907.0419792
+      },
+      {
+        "name": "jw06882-o017_t017_nircam_clear-f300m",
+        "band": "F300M",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60907.0419792
+      },
+      {
+        "name": "jw06882-o017_t017_nircam_clear-f410m",
+        "band": "F410M",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60907.0419792
+      },
+      {
+        "name": "jw06882-o017_t017_nircam_clear-f356w",
+        "band": "F356W",
+        "center_in_polygon": true,
+        "grid_nodes_in_polygon": 225,
+        "grid_total_nodes": 225,
+        "release_mjd": 60907.0419792
+      }
+    ],
+    "observed_image_astrometry": [
+      {
+        "id": "A.1",
+        "icrs_deg": [
+          52.41974999999999,
+          -2.221638888888889
+        ],
+        "radius_arcsec": 1.3686288932511046
+      },
+      {
+        "id": "A.2",
+        "icrs_deg": [
+          52.42020833333333,
+          -2.2214416666666668
+        ],
+        "radius_arcsec": 0.740667368967115
+      },
+      {
+        "id": "A.3",
+        "icrs_deg": [
+          52.420291666666664,
+          -2.2215111111111114
+        ],
+        "radius_arcsec": 0.7254350138089214
+      },
+      {
+        "id": "B.1",
+        "icrs_deg": [
+          52.41979166666666,
+          -2.2217083333333334
+        ],
+        "radius_arcsec": 1.2490462513665852
+      },
+      {
+        "id": "B.2",
+        "icrs_deg": [
+          52.42012499999999,
+          -2.221436111111111
+        ],
+        "radius_arcsec": 0.7058273580334192
+      },
+      {
+        "id": "B.3",
+        "icrs_deg": [
+          52.420333333333325,
+          -2.2216472222222223
+        ],
+        "radius_arcsec": 0.732037968303109
+      },
+      {
+        "id": "B.4",
+        "icrs_deg": [
+          52.42020833333333,
+          -2.2218166666666668
+        ],
+        "radius_arcsec": 0.721163040857071
+      }
+    ],
+    "median_observed_image_radius_arcsec": 0.732037968303109,
+    "max_observed_image_radius_arcsec": 1.3686288932511046
+  },
+  "RXJ2129-GGL1": {
+    "publication": {
+      "doi": "10.1093/mnras/sty1666",
+      "preprint": "https://arxiv.org/html/1806.08120",
+      "center_table": 1,
+      "multiple_image_table": 6
+    },
+    "lens_center": [
+      322.4287798,
+      0.1080707
+    ],
+    "observations": [],
+    "observed_image_astrometry": [
+      {
+        "id": "A.1",
+        "icrs_deg": [
+          322.42854166666666,
+          0.10840833333333334
+        ],
+        "radius_arcsec": 1.4873863002601222
+      },
+      {
+        "id": "A.2",
+        "icrs_deg": [
+          322.429,
+          0.10833055555555555
+        ],
+        "radius_arcsec": 1.2261833416748547
+      },
+      {
+        "id": "A.3",
+        "icrs_deg": [
+          322.42912499999994,
+          0.10807222222222222
+        ],
+        "radius_arcsec": 1.242729871643151
+      },
+      {
+        "id": "A.4",
+        "icrs_deg": [
+          322.42866666666663,
+          0.10790277777777778
+        ],
+        "radius_arcsec": 0.7289175808532142
+      }
+    ],
+    "median_observed_image_radius_arcsec": 1.2344566066590028,
+    "max_observed_image_radius_arcsec": 1.4873863002601222
+  }
+}

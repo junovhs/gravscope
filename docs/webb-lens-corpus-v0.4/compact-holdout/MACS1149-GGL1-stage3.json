@@ -1,0 +1,418 @@
+{
+  "target": "MACS1149-GGL1",
+  "center_icrs_deg": [
+    177.4028221,
+    22.4366292
+  ],
+  "same_assoc": "jw01199-o005_t001",
+  "grid": "224 x 224 TAN square 8 arcsec; covers all four bilinear neighbors at every required pixel",
+  "scored": false,
+  "viewed": false,
+  "products": [
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f115w_i2d.fits",
+      "fname": "jw01199-o005_t001_nircam_clear-f115w_i2d.fits",
+      "band": "f115w",
+      "headers": [
+        {
+          "extension": "SCI",
+          "data_offset": 31680,
+          "sha256": "2ca2babf13cfacb121eecf2b87be9a6b9b46693017b4a1642fb5715edb608bfb",
+          "source": {
+            "byte_start": 23040,
+            "byte_end": 80639,
+            "sha256": "e78467d821708d18b2264d88135bf737cd0acff30bb91eb9764e7754cdbf6f0f",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "ERR",
+          "data_offset": 238078080,
+          "sha256": "97ad2aaa89cfc577edd4b1c84bf8e707dc7dbbf88711385afab4ee0521d5ff5f",
+          "source": {
+            "byte_start": 238075200,
+            "byte_end": 238132799,
+            "sha256": "5016171fdedf5bed929f56a415c365e713344f5409acd40964ca556f27dcad1c",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "CON",
+          "data_offset": 476124480,
+          "sha256": "e18220418d3ef09392d6edbd718b967a6de3dd8cac33f93b1f41801d94aeb2d1",
+          "source": {
+            "byte_start": 476121600,
+            "byte_end": 476179199,
+            "sha256": "1217aed7bd2e502699f51a38ab3e309c4dcaa737c461d81e17baddc344fdf137",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "WHT",
+          "data_offset": 714170880,
+          "sha256": "2c66247923541332e7821e2ff9b2cd339c6c41aa67781b9143a94ec0690d568f",
+          "source": {
+            "byte_start": 714168000,
+            "byte_end": 714225599,
+            "sha256": "6eeab32f6b6a34f4f2564eed45491967083e94fd1a9ad970be2577d25fe18306",
+            "bytes": 57600,
+            "status": 206
+          }
+        }
+      ],
+      "identity": [
+        "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f115w_i2d.fits",
+        1666630080,
+        "\"6adb7ec4-6356c1c0\"",
+        "Fri, 23 Oct 2026 15:35:32 GMT"
+      ],
+      "primary_filter": "F115W",
+      "primary_header_sha256": "68bf75249f43cac0fe845e7fc52d1e900a930efe416c080dc8d19f5d7f95b183",
+      "native_shape_xy": [
+        11451,
+        5197
+      ],
+      "box_xyxy": [
+        10412,
+        827,
+        10759,
+        1174
+      ],
+      "science_unit": "MJy/sr",
+      "wht_celestial_alignment": "same Stage 3 product WHT, same dimensions, native same indices; WHT lacks celestial WCS",
+      "SCI": {
+        "source": {
+          "byte_start": 37953236,
+          "byte_end": 53802807,
+          "sha256": "635190e2ea037d87d63b1e7f8b41a5214f0e61feb060315216af0781bc4be45e",
+          "bytes": 15849572,
+          "status": 206
+        },
+        "sha256_native_big_endian": "e3a70b33812a8f414646166ea723cb113e349e46251e6fbe9c0173dc92425b3d",
+        "sha256_npy": "6fd8151f31f5a89e91d0034d8f3f7c80b3fc813c9a8a653a8428f9cc5a7e05af"
+      },
+      "WHT": {
+        "source": {
+          "byte_start": 752092436,
+          "byte_end": 767942007,
+          "sha256": "ddaccb724f307f0e3418e5207de8c526f137e3f164e27f3f0d0d096ca46d593c",
+          "bytes": 15849572,
+          "status": 206
+        },
+        "sha256_native_big_endian": "1a2fa16461c83480ae5cd6c5b8b67dfee377537bff5f011992e181be13f785de",
+        "sha256_npy": "7f40239075dd1ab6ac0a5d14acfbce22b9efc78650d78734903fb182aec7215b"
+      },
+      "native_valid_pixels": 120404,
+      "native_total_pixels": 120409,
+      "tan_grid_valid_pixels": 50173,
+      "tan_grid_total_pixels": 50176
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f150w_i2d.fits",
+      "fname": "jw01199-o005_t001_nircam_clear-f150w_i2d.fits",
+      "band": "f150w",
+      "headers": [
+        {
+          "extension": "SCI",
+          "data_offset": 31680,
+          "sha256": "643e488dbfb901b25789ebe731789cc62402fd6eecd3f38bf8430fe2d0d4c1c5",
+          "source": {
+            "byte_start": 23040,
+            "byte_end": 80639,
+            "sha256": "e5bd390188688043da672d73540b7f110306b40021802347761296c27839c2d4",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "ERR",
+          "data_offset": 238101120,
+          "sha256": "9b7e9cde8178609c5d27baac8b77ad4ce83423d78cf41c8724bf60808d8798ec",
+          "source": {
+            "byte_start": 238098240,
+            "byte_end": 238155839,
+            "sha256": "190bfb42a8264b569fe944d0f158e799a62c99b421e40179d05927c9873f6a30",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "CON",
+          "data_offset": 476170560,
+          "sha256": "6248412211c8b29c17a5dc40b79c8f2019bb118ccf6313cf8bdfa072692476fa",
+          "source": {
+            "byte_start": 476167680,
+            "byte_end": 476225279,
+            "sha256": "698c445b7e0626be93792d7934976c0c663c91e150f921f7f88b089cddbc8491",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "WHT",
+          "data_offset": 714240000,
+          "sha256": "9f65c128937b5b244610454eb377399f669e4fbf87481f59ee9833e16891dd1c",
+          "source": {
+            "byte_start": 714237120,
+            "byte_end": 714294719,
+            "sha256": "bf7bfc9d552389350a4c63b8d50881048e7affa34fefe1989eaa51db2709d13c",
+            "bytes": 57600,
+            "status": 206
+          }
+        }
+      ],
+      "identity": [
+        "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f150w_i2d.fits",
+        1666791360,
+        "\"6adb7edb-635937c0\"",
+        "Fri, 23 Oct 2026 15:35:55 GMT"
+      ],
+      "primary_filter": "F150W",
+      "primary_header_sha256": "fc8a8a887fce4c935ca696669a5e76d9732809d55224c00d0b1df032d292baf9",
+      "native_shape_xy": [
+        11452,
+        5197
+      ],
+      "box_xyxy": [
+        10413,
+        827,
+        10759,
+        1173
+      ],
+      "science_unit": "MJy/sr",
+      "wht_celestial_alignment": "same Stage 3 product WHT, same dimensions, native same indices; WHT lacks celestial WCS",
+      "SCI": {
+        "source": {
+          "byte_start": 37956548,
+          "byte_end": 53761691,
+          "sha256": "5229b25540e3087e19d9f706d1d2cfccb148f85c526b99eef7d78b96e4b6ea66",
+          "bytes": 15805144,
+          "status": 206
+        },
+        "sha256_native_big_endian": "addc25d320d3f9afd90aa691b15dca0c3f77bc7f7e60138261f0c13e3634a0c7",
+        "sha256_npy": "6474a5fe7b23b7be0b64909441da78fa6067feb40b2c0cc0378c93b6a27c5009"
+      },
+      "WHT": {
+        "source": {
+          "byte_start": 752164868,
+          "byte_end": 767970011,
+          "sha256": "d96270871ccd6104ead6da77d06f3e858001b13944e0b65b6f58d832dd5f7cbc",
+          "bytes": 15805144,
+          "status": 206
+        },
+        "sha256_native_big_endian": "b1e17f678f38df12e8d1c7eaf0b9bb1b0b83a202af3246e3d8c32ea6b9231bdc",
+        "sha256_npy": "4a8ddb5e52d40fd6a9d7757866480741fff159beb38e75fb3a6fdfe424d155fe"
+      },
+      "native_valid_pixels": 119711,
+      "native_total_pixels": 119716,
+      "tan_grid_valid_pixels": 50173,
+      "tan_grid_total_pixels": 50176
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f277w_i2d.fits",
+      "fname": "jw01199-o005_t001_nircam_clear-f277w_i2d.fits",
+      "band": "f277w",
+      "headers": [
+        {
+          "extension": "SCI",
+          "data_offset": 31680,
+          "sha256": "47be1b15a6bb7d4fc6d6d10d3c6908556e23eb56fe1457cee987df59d174e36a",
+          "source": {
+            "byte_start": 23040,
+            "byte_end": 80639,
+            "sha256": "f4239cc12a874f131c27310d2baab11eea6ddaf39b166cf691e696544d13527e",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "ERR",
+          "data_offset": 56666880,
+          "sha256": "a131e4aff183dd3ba89bc69d4d90b884101ee478bfefefa300e69cf545a5d0d0",
+          "source": {
+            "byte_start": 56664000,
+            "byte_end": 56721599,
+            "sha256": "89d7973682600f29de85e6c9ead428dd091c7793e8e3383a9a56770f266ff077",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "CON",
+          "data_offset": 113302080,
+          "sha256": "2f2f1681ad0458f517445526ada167ebf09c6559d1569317fb21d393d08ef2ad",
+          "source": {
+            "byte_start": 113299200,
+            "byte_end": 113356799,
+            "sha256": "8017c1e7cff0d2603b7e586b1b590635a03f0c7bc6db44fa1356a1aa471ffa8f",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "WHT",
+          "data_offset": 169937280,
+          "sha256": "7611200c316363feff6a91a2d76f3f56af47e9bf97aaec0967fd8ed62e78cdae",
+          "source": {
+            "byte_start": 169934400,
+            "byte_end": 169991999,
+            "sha256": "ea888feae24f08a79f08de58717e992a35e628fe99e4e9f4b99f977dafbc2da1",
+            "bytes": 57600,
+            "status": 206
+          }
+        }
+      ],
+      "identity": [
+        "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f277w_i2d.fits",
+        396648000,
+        "\"6adb7e5d-17a45e40\"",
+        "Fri, 23 Oct 2026 15:33:49 GMT"
+      ],
+      "primary_filter": "F277W",
+      "primary_header_sha256": "220be70d10d6db241a486b327e7c481990b18044ce8f19ad2c057cd71f57d436",
+      "native_shape_xy": [
+        5645,
+        2508
+      ],
+      "box_xyxy": [
+        5140,
+        352,
+        5314,
+        525
+      ],
+      "science_unit": "MJy/sr",
+      "wht_celestial_alignment": "same Stage 3 product WHT, same dimensions, native same indices; WHT lacks celestial WCS",
+      "SCI": {
+        "source": {
+          "byte_start": 8000400,
+          "byte_end": 11884855,
+          "sha256": "45785b240857d68a5a381068e4deb309f050f7b00a47b163bf4f31861396ccae",
+          "bytes": 3884456,
+          "status": 206
+        },
+        "sha256_native_big_endian": "4cf0b4828f18b187ac1482c74b809d9ad794706fddaaed2b796b8f85662bb361",
+        "sha256_npy": "34c3b033298323f8ffe486bfe47db61c4137504603b8c900ae2013233e7598e6"
+      },
+      "WHT": {
+        "source": {
+          "byte_start": 177906000,
+          "byte_end": 181790455,
+          "sha256": "be1010359fe204b7d0cdd31158d2c410fced47aa1e28c19fe284ed714068ef26",
+          "bytes": 3884456,
+          "status": 206
+        },
+        "sha256_native_big_endian": "34858604054e03eb5b81bd9d0699b330c8a4ddf919444bbbe8dee8d99e4936ef",
+        "sha256_npy": "5de82bd75b227f791dd8d00c76109bc8d7ca1874063fde620f2f6b10d47fd764"
+      },
+      "native_valid_pixels": 30097,
+      "native_total_pixels": 30102,
+      "tan_grid_valid_pixels": 50145,
+      "tan_grid_total_pixels": 50176
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f444w_i2d.fits",
+      "fname": "jw01199-o005_t001_nircam_clear-f444w_i2d.fits",
+      "band": "f444w",
+      "headers": [
+        {
+          "extension": "SCI",
+          "data_offset": 31680,
+          "sha256": "5abd668ca09ec4fbdc73a42d1c5ab9d674eec4349b81fe03f9ba3a92dbc30682",
+          "source": {
+            "byte_start": 23040,
+            "byte_end": 80639,
+            "sha256": "ae1f8aaa9e9f1f8e3cbf71ff7e310b3346d60c97da8a5a99146f94f5816382f0",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "ERR",
+          "data_offset": 56635200,
+          "sha256": "10a70dcdbf4b40c406b73caf0a928fad1a8401c50b16d0d3bc49ff1363c84a42",
+          "source": {
+            "byte_start": 56632320,
+            "byte_end": 56689919,
+            "sha256": "180838949c6ac446ac36437c72d5844fb76b7ac28afb4cfc936670f9f4773abb",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "CON",
+          "data_offset": 113238720,
+          "sha256": "c14c09c09e6f8c3c0a3fd5f7c64e64e240091c3d184638b82bf55b52897317a0",
+          "source": {
+            "byte_start": 113235840,
+            "byte_end": 113293439,
+            "sha256": "1f116772af975871a3cf32affbddc5f02d125a507cffe9b851e7bb137149801c",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "WHT",
+          "data_offset": 169842240,
+          "sha256": "4bc3df1530d253f8d785b7481a6551e7081647ea7bfa682d6ee4eb62c5da1872",
+          "source": {
+            "byte_start": 169839360,
+            "byte_end": 169896959,
+            "sha256": "a7f36a5a5bbeaa860ef1d93b3c361d73b9f86a2bd38b085e9b18ca03ab6cf4b3",
+            "bytes": 57600,
+            "status": 206
+          }
+        }
+      ],
+      "identity": [
+        "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01199-o005_t001_nircam_clear-f444w_i2d.fits",
+        396426240,
+        "\"6adb766b-17a0fc00\"",
+        "Fri, 23 Oct 2026 14:59:55 GMT"
+      ],
+      "primary_filter": "F444W",
+      "primary_header_sha256": "a834a4977deaea730fef82e78844bc7a9c769c506772beb34068f998e5da228a",
+      "native_shape_xy": [
+        5644,
+        2507
+      ],
+      "box_xyxy": [
+        5140,
+        352,
+        5313,
+        525
+      ],
+      "science_unit": "MJy/sr",
+      "wht_celestial_alignment": "same Stage 3 product WHT, same dimensions, native same indices; WHT lacks celestial WCS",
+      "SCI": {
+        "source": {
+          "byte_start": 7998992,
+          "byte_end": 11882755,
+          "sha256": "678d99e3e0c0f2e905e2307e5d9842a7e4e7b673d279426c75b6b3e6eaaaee8a",
+          "bytes": 3883764,
+          "status": 206
+        },
+        "sha256_native_big_endian": "9d18a9cbfa2356a5e303e648f1a768ed4d5da9cb33014cfe230f255d4c781c70",
+        "sha256_npy": "3f4d159129e6a025698da8cc1d342d11d8868c6053c4b1f8fb1fc357f020d7f4"
+      },
+      "WHT": {
+        "source": {
+          "byte_start": 177809552,
+          "byte_end": 181693315,
+          "sha256": "aa128ae354b9799b6f6e68ddbc83af07bf3aab936045efcd202b65e6b184c98a",
+          "bytes": 3883764,
+          "status": 206
+        },
+        "sha256_native_big_endian": "e9e82eef0b25ee3327d05efcbc9b79d139da665449fe5fee26db87eece572a07",
+        "sha256_npy": "4baab45ba49c3a0f1f80611784204192a76a9c4659caec51be5c80dabc76a2f0"
+      },
+      "native_valid_pixels": 29924,
+      "native_total_pixels": 29929,
+      "tan_grid_valid_pixels": 50145,
+      "tan_grid_total_pixels": 50176
+    }
+  ],
+  "total_wire_fits_bytes_including_duplicate_sci_header_verification": 80228272
+}

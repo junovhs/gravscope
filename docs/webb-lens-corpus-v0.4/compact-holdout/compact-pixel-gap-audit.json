@@ -1,0 +1,179 @@
+[
+  {
+    "obj": "MACS0329-GGL1",
+    "band": "f115w",
+    "npixels": 50176,
+    "support": 0,
+    "support_inside_2arcsec": 0,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 0.02525381361380527,
+    "nominal_image_positions_valid": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "native_finite_sci": 0,
+    "native_nonzero_finite_sci": 0,
+    "native_positive_finite_wht": 0
+  },
+  {
+    "obj": "MACS0329-GGL1",
+    "band": "f150w",
+    "npixels": 50176,
+    "support": 0,
+    "support_inside_2arcsec": 0,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 0.02525381361380527,
+    "nominal_image_positions_valid": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "native_finite_sci": 0,
+    "native_nonzero_finite_sci": 0,
+    "native_positive_finite_wht": 0
+  },
+  {
+    "obj": "MACS0329-GGL1",
+    "band": "f277w",
+    "npixels": 50176,
+    "support": 0,
+    "support_inside_2arcsec": 0,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 0.02525381361380527,
+    "nominal_image_positions_valid": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "native_finite_sci": 0,
+    "native_nonzero_finite_sci": 0,
+    "native_positive_finite_wht": 0
+  },
+  {
+    "obj": "MACS0329-GGL1",
+    "band": "f356w",
+    "npixels": 50176,
+    "support": 0,
+    "support_inside_2arcsec": 0,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 0.02525381361380527,
+    "nominal_image_positions_valid": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "native_finite_sci": 0,
+    "native_nonzero_finite_sci": 0,
+    "native_positive_finite_wht": 0
+  },
+  {
+    "obj": "MACS0329-GGL1",
+    "band": "f444w",
+    "npixels": 50176,
+    "support": 0,
+    "support_inside_2arcsec": 0,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 0.02525381361380527,
+    "nominal_image_positions_valid": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "native_finite_sci": 0,
+    "native_nonzero_finite_sci": 0,
+    "native_positive_finite_wht": 0
+  },
+  {
+    "obj": "MACS1149-GGL1",
+    "band": "f115w",
+    "npixels": 50176,
+    "support": 50173,
+    "support_inside_2arcsec": 9856,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 2.0461823586616026,
+    "nominal_image_positions_valid": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "native_finite_sci": 120404,
+    "native_nonzero_finite_sci": 120404,
+    "native_positive_finite_wht": 120404
+  },
+  {
+    "obj": "MACS1149-GGL1",
+    "band": "f150w",
+    "npixels": 50176,
+    "support": 50173,
+    "support_inside_2arcsec": 9856,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 2.0461823586616026,
+    "nominal_image_positions_valid": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "native_finite_sci": 119711,
+    "native_nonzero_finite_sci": 119711,
+    "native_positive_finite_wht": 119711
+  },
+  {
+    "obj": "MACS1149-GGL1",
+    "band": "f277w",
+    "npixels": 50176,
+    "support": 50145,
+    "support_inside_2arcsec": 9856,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 3.939675864632438,
+    "nominal_image_positions_valid": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "native_finite_sci": 30097,
+    "native_nonzero_finite_sci": 30097,
+    "native_positive_finite_wht": 30097
+  },
+  {
+    "obj": "MACS1149-GGL1",
+    "band": "f444w",
+    "npixels": 50176,
+    "support": 50145,
+    "support_inside_2arcsec": 9856,
+    "pixels_inside_2arcsec": 9856,
+    "closest_missing_radius_arcsec": 3.964848737367427,
+    "nominal_image_positions_valid": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "native_finite_sci": 29924,
+    "native_nonzero_finite_sci": 29924,
+    "native_positive_finite_wht": 29924
+  }
+]
