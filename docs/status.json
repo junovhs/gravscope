@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:32:49.706Z",
+  "observed_at": "2026-12-04T00:33:03.169Z",
   "valid_until": "2026-12-04T01:13:38.253Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 31,
     "published_fields": 36,
@@ -201,15 +201,16 @@
       "assignment": "Review the northern field and two published distant-source neighborhoods.",
       "changed_at": "2026-12-04T00:32:49.706Z",
       "state": "running"
+    },
+    {
+      "id": "beacon2325-1630",
+      "title": "BEACON 2325−1216",
+      "assignment": "Run a preliminary native Webb screen, distinct from 2325−1203.",
+      "changed_at": "2026-12-04T00:33:03.169Z",
+      "state": "running"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T20:26:39.297Z",
-      "agent": "Earlier BEACON sky, second pass",
-      "event": "Started",
-      "detail": "Searching for red, faint or one-sided features outside the original visual ranking."
-    },
     {
       "at": "2026-12-03T20:26:58.616Z",
       "agent": "2252−1744 wider Webb search",
@@ -347,6 +348,12 @@
       "agent": "BEACON 1526+3560",
       "event": "Started",
       "detail": "Review the northern field and two published distant-source neighborhoods."
+    },
+    {
+      "at": "2026-12-04T00:33:03.169Z",
+      "agent": "BEACON 2325−1216",
+      "event": "Started",
+      "detail": "Run a preliminary native Webb screen, distinct from 2325−1203."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
