@@ -320,6 +320,26 @@
       "source_sha256": "fba988898e9764cb36a0c89ce97295cb0eec331577f5de0e00077d01fb37ba4f"
     },
     {
+      "source": "docs/webb-paired-0430/paired-review.jpg",
+      "report": "docs/webb-paired-0430/README.md",
+      "field": null,
+      "title": "Same 30 sky centers, original at left and F150W blue replacement at right within each pair",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/cd27f2170312d9ce634e.webp",
+      "source_sha256": "19546cea0261696a590e16119589f5ca57154f4d1e2d4c89be3409132ebddaf5"
+    },
+    {
+      "source": "docs/webb-paired-0430/el-gordo-paired.jpg",
+      "report": "docs/webb-paired-0430/README.md",
+      "field": null,
+      "title": "El Gordo long-wave detector inputs, starting with the published positive",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/bfe4031487d94c80d432.webp",
+      "source_sha256": "9e5b627873267ecbe4297470d7329168854b386ceec3ba4cf2a28fa69549bf16"
+    },
+    {
       "source": "fields/0338-0454/visual/three-native-neighborhoods.jpg",
       "report": "fields/0338-0454/visual/README.md",
       "field": "0338-0454",
