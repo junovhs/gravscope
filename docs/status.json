@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T17:39:05.886Z",
-  "valid_until": "2026-12-04T18:19:18.621Z",
-  "state": "working",
-  "active_agents": 1,
+  "observed_at": "2026-12-04T17:40:00.668Z",
+  "valid_until": "2026-12-04T18:50:00.000Z",
+  "state": "queued",
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,22 +16,28 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Build the matched Webb corpus",
-      "state": "working",
-      "detail": "32 matched science and weight pairs verified in A7, B7 and B4. Seven of eight targets have full four-band coverage."
+      "title": "Balance the Webb training examples",
+      "state": "queued",
+      "detail": "Find brighter same-tile comparison galaxies. The current controls would let the model learn brightness instead of lensing."
     },
     {
-      "title": "Review comparison galaxies",
-      "state": "working",
-      "detail": "Comparing real-image brightness across same-tile positives and ordinary galaxies to catch training shortcuts."
+      "title": "Expand the matched Webb corpus",
+      "state": "queued",
+      "detail": "Recover four more model-backed systems and verify compared data on the same detector and angular scale."
     },
     {
       "title": "Evaluate independently",
-      "state": "working",
-      "detail": "Checking public Webb archive access for two published, compact lenses as independent controls."
+      "state": "queued",
+      "detail": "One compact and one extended known lens stay unviewed. Freeze the fit and review budget before either test."
     }
   ],
   "results": [
+    {
+      "title": "32 Webb science and weight pairs verified",
+      "detail": "Four published lenses are ready in the native corpus. Three comparisons are too faint for a fair fit; a compact control was held out.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.4/README.md",
+      "at": "2026-12-04T17:40:00.668Z"
+    },
     {
       "title": "48 more Webb images reviewed; one stress test reserved",
       "detail": "The exact-source pack now rejects unsafe training. One independent four-band stress control is frozen, and no model was fit.",
@@ -55,16 +61,10 @@
       "detail": "Changing one Webb band pushed the lens outside the review budget. An independent archive check also flagged one disputed training label.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-controls-0530/README.md",
       "at": "2026-12-04T13:37:08.167Z"
-    },
-    {
-      "title": "Short-wave data helped one known lens, but neither passed",
-      "detail": "Changing only the blue display channel moved ID14 from 26th to ninth. The extended El Anzuelo control ranked first in a separate 12-object test.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-paired-0430/README.md",
-      "at": "2026-12-04T12:37:14.970Z"
     }
   ],
-  "coordinator_active": true,
-  "completed_agents": 51,
+  "coordinator_active": false,
+  "completed_agents": 52,
   "agents": [
     {
       "id": "jwst",
@@ -265,9 +265,9 @@
     {
       "id": "compact-holdout-0930",
       "title": "Find an independent compact Webb control",
-      "assignment": "Check published compact lenses against released native Webb coverage without opening the held-out images.",
-      "state": "working",
-      "changed_at": "2026-12-04T17:35:36.002Z"
+      "assignment": "Preserved one published compact Webb lens unviewed; rejected another whose native pixels were blank.",
+      "state": "finished",
+      "changed_at": "2026-12-04T17:40:00.668Z"
     }
   ],
   "agent_events": [
@@ -494,13 +494,16 @@
       "state": "working",
       "changed_at": "2026-12-04T17:35:36.002Z",
       "at": "2026-12-04T17:35:36.002Z"
+    },
+    {
+      "id": "compact-holdout-0930",
+      "title": "Find an independent compact Webb control",
+      "assignment": "Preserved one published compact Webb lens unviewed; rejected another whose native pixels were blank.",
+      "state": "finished",
+      "changed_at": "2026-12-04T17:40:00.668Z",
+      "at": "2026-12-04T17:40:00.668Z"
     }
   ],
   "next_checkpoint_at": "2026-12-04T18:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Publishing the native corpus evidence; waiting on the blind compact control's gap audit.",
-    "changed_at": "2026-12-04T17:39:05.886Z",
-    "valid_until": "2026-12-04T18:19:18.621Z"
-  }
+  "coordinator": null
 }
