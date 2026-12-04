@@ -1,0 +1,1070 @@
+[
+  {
+    "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+    "ra_icrs_deg": 214.888879,
+    "dec_icrs_deg": 52.883553,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01345-o012_t026_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 39.113
+        },
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 8.956
+        },
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 5.176
+        },
+        {
+          "product_basename": "jw01345-o064_t044_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 3.494
+        },
+        {
+          "product_basename": "jw01345-o063_t050_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 3.37
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 8.382
+        },
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 7.835
+        },
+        {
+          "product_basename": "jw01345-o064_t044_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 3.509
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 5.981
+        },
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 5.966
+        },
+        {
+          "product_basename": "jw01345-o063_t050_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 2.375
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01345-a3001_t022_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 54.635
+        },
+        {
+          "product_basename": "jw01345-o052_t022_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 51.776
+        },
+        {
+          "product_basename": "jw02279-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 23.877
+        },
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 5.114
+        },
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 4.945
+        },
+        {
+          "product_basename": "jw01345-o064_t044_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 2.493
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.920086-52.953767.png",
+    "ra_icrs_deg": 214.920086,
+    "dec_icrs_deg": 52.953767,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw05398-c1208_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.931
+        },
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 11.9
+        },
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 11.689
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw05398-c1207_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.94
+        },
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 12.254
+        },
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 12.203
+        },
+        {
+          "product_basename": "jw01345-c1000_t021_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 1.508
+        },
+        {
+          "product_basename": "jw01345-c1001_t021_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 1.508
+        },
+        {
+          "product_basename": "jw01345-c1002_t021_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 1.508
+        },
+        {
+          "product_basename": "jw01345-o001_t021_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 1.383
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw05398-c1208_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 15.945
+        },
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 10.493
+        },
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 10.491
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw05398-c1206_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.004
+        },
+        {
+          "product_basename": "jw01345-a3001_t022_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 9.944
+        },
+        {
+          "product_basename": "jw01345-o002_t022_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 9.889
+        },
+        {
+          "product_basename": "jw01345-c1000_t022_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 9.879
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.275995--5.221575.png",
+    "ra_icrs_deg": 34.275995,
+    "dec_icrs_deg": -5.221575,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 139.997
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 139.997
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 139.972
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.376
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.376
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.456
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.448
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 139.985
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 139.985
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 139.972
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.379
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.379
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.463
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.449
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 137.562
+        },
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 137.561
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 137.561
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.535
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.535
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.204
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.202
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 137.594
+        },
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 137.587
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 137.587
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.473
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 112.473
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.15
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.147
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.269848--5.255027.png",
+    "ra_icrs_deg": 34.269848,
+    "dec_icrs_deg": -5.255027,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 178.069
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 178.069
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 178.069
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 49.507
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 49.507
+        },
+        {
+          "product_basename": "jw01837-c1002_t010_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 37.661
+        },
+        {
+          "product_basename": "jw01837-o008_t010_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 37.66
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 20.445
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 20.443
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 178.065
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 178.065
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 178.065
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 49.51
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 49.51
+        },
+        {
+          "product_basename": "jw01837-c1002_t010_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 37.655
+        },
+        {
+          "product_basename": "jw01837-o008_t010_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 37.648
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 20.436
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 20.427
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 175.428
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 175.428
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 175.428
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 50.565
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 50.565
+        },
+        {
+          "product_basename": "jw01837-c1002_t010_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 34.583
+        },
+        {
+          "product_basename": "jw01837-o008_t010_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 34.583
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.975
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.974
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 175.435
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 175.435
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 175.435
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 50.503
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 50.503
+        },
+        {
+          "product_basename": "jw01837-c1002_t010_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 34.59
+        },
+        {
+          "product_basename": "jw01837-o008_t010_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 34.584
+        },
+        {
+          "product_basename": "jw01837-c1002_t011_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.984
+        },
+        {
+          "product_basename": "jw01837-o009_t011_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 17.982
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.183582-2.252408.png",
+    "ra_icrs_deg": 150.183582,
+    "dec_icrs_deg": 2.252408,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw05893-o015_t015_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 88.607
+        },
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 40.736
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 25.828
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 40.729
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 25.823
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 38.859
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 23.191
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 38.868
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 23.198
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.173939-2.283379.png",
+    "ra_icrs_deg": 150.173939,
+    "dec_icrs_deg": 2.283379,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw05893-o015_t015_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 182.192
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 98.891
+        },
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 42.127
+        },
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 27.611
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 98.886
+        },
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 42.131
+        },
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 27.618
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 97.027
+        },
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 42.885
+        },
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 24.228
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 97.034
+        },
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 42.855
+        },
+        {
+          "product_basename": "jw01727-o060_t084_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 24.228
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.404784--5.224862.png",
+    "ra_icrs_deg": 34.404784,
+    "dec_icrs_deg": -5.224862,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 313.253
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 313.253
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 313.228
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 61.725
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 61.725
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 313.241
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 313.241
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 313.228
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 61.701
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 61.701
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 307.167
+        },
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 307.166
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 307.166
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 57.216
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 57.216
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 307.2
+        },
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 307.192
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 307.192
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 57.191
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 57.191
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.406218--5.24197.png",
+    "ra_icrs_deg": 34.406218,
+    "dec_icrs_deg": -5.24197,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 372.722
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 372.722
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 372.697
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 2.249
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 2.249
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 372.71
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 372.71
+        },
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 372.697
+        },
+        {
+          "product_basename": "jw01837-c1001_t000_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 2.225
+        },
+        {
+          "product_basename": "jw01837-o002_t002_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 2.225
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 366.777
+        },
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 366.776
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 366.776
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01837-c1002_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 366.81
+        },
+        {
+          "product_basename": "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 366.803
+        },
+        {
+          "product_basename": "jw01837-o001_t001_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 366.803
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.100356--27.870796.png",
+    "ra_icrs_deg": 53.100356,
+    "dec_icrs_deg": -27.870796,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 32.28
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 32.113
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 18.025
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 32.265
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 32.096
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 18.018
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 30.433
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 29.734
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.975
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw02516-o003_t003_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 46.938
+        },
+        {
+          "product_basename": "jw02198-o001_t005_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 42.591
+        },
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 30.445
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 29.747
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.979
+        },
+        {
+          "product_basename": "jw01895-o001_t002_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 4.713
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.088985--27.868139.png",
+    "ra_icrs_deg": 53.088985,
+    "dec_icrs_deg": -27.868139,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 66.825
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 66.664
+        },
+        {
+          "product_basename": "jw01210-o001_t002_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 22.909
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 19.939
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 66.81
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 66.646
+        },
+        {
+          "product_basename": "jw01210-o001_t002_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 22.717
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 19.956
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 64.852
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 64.158
+        },
+        {
+          "product_basename": "jw01210-o001_t002_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 21.437
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.968
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01180-o027_t028_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 64.864
+        },
+        {
+          "product_basename": "jw01180-o028_t028_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 64.171
+        },
+        {
+          "product_basename": "jw02516-o003_t003_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 55.591
+        },
+        {
+          "product_basename": "jw02198-o001_t005_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 51.823
+        },
+        {
+          "product_basename": "jw01210-o001_t002_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 21.446
+        },
+        {
+          "product_basename": "jw01286-o005_t010_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 16.906
+        },
+        {
+          "product_basename": "jw01895-o001_t002_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 14.322
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "COWLS-jwst-17-9.png",
+    "ra_icrs_deg": 150.055775,
+    "dec_icrs_deg": 2.573347,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw01727-o009_t033_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 64.753
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01727-o009_t033_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 64.753
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01727-o009_t033_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 62.928
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01727-o009_t033_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 62.938
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  },
+  {
+    "filename": "COWLS-jwst-17-11.png",
+    "ra_icrs_deg": 150.076935,
+    "dec_icrs_deg": 2.360757,
+    "bands": {
+      "f115w": [
+        {
+          "product_basename": "jw05893-o014_t014_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 137.61
+        },
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 81.162
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 58.503
+        },
+        {
+          "product_basename": "jw05398-c1113_t000_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 27.04
+        },
+        {
+          "product_basename": "jw01727-o051_t051_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 6.529
+        },
+        {
+          "product_basename": "jw01727-o053_t059_nircam_clear-f115w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 5.902
+        }
+      ],
+      "f150w": [
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 81.158
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 26.964
+        },
+        {
+          "product_basename": "jw01727-o051_t051_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 6.532
+        },
+        {
+          "product_basename": "jw01727-o053_t059_nircam_clear-f150w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 5.902
+        }
+      ],
+      "f277w": [
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 79.683
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 60.001
+        },
+        {
+          "product_basename": "jw01727-o053_t059_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 4.269
+        },
+        {
+          "product_basename": "jw01727-o051_t051_nircam_clear-f277w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 3.733
+        }
+      ],
+      "f444w": [
+        {
+          "product_basename": "jw01837-o003_t003_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 79.691
+        },
+        {
+          "product_basename": "jw01837-o004_t004_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 27.759
+        },
+        {
+          "product_basename": "jw05398-c1113_t000_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 24.627
+        },
+        {
+          "product_basename": "jw01727-o053_t059_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 4.264
+        },
+        {
+          "product_basename": "jw01727-o051_t051_nircam_clear-f444w_i2d.fits.gz",
+          "approx_polygon_edge_arcsec": 3.731
+        }
+      ]
+    },
+    "bands_with_geometry": 4,
+    "footprint_records_failing_polygon_shape": 0,
+    "pixel_coverage_is_verified": false
+  }
+]

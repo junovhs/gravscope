@@ -1,0 +1,30 @@
+{
+  "astrodeep": {
+    "sources": 314449,
+    "exact_coord_match": 314449,
+    "ambiguous_exact": 0,
+    "finite_flag": 314449,
+    "flag_exactly_equals_linked_area": 287,
+    "flag_nonfinite_and_linked_area": 0,
+    "accepted_area_lt_paper_12px_floor": 0,
+    "width_detection_pixels_quantiles_p05_p50_p95": [
+      12.797,
+      23.531,
+      98.654
+    ]
+  },
+  "cosmos": {
+    "sources": 299566,
+    "exact_coord_match": 299566,
+    "ambiguous_exact": 0,
+    "finite_flag": 0,
+    "flag_exactly_equals_linked_area": 0,
+    "flag_nonfinite_and_linked_area": 299566,
+    "accepted_area_lt_paper_12px_floor": 0,
+    "width_detection_pixels_quantiles_p05_p50_p95": [
+      12.644,
+      23.778,
+      94.907
+    ]
+  }
+}

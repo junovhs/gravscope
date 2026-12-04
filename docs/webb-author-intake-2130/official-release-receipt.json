@@ -1,0 +1,152 @@
+{
+  "zenodo_doi": "10.5281/zenodo.19147582",
+  "zenodo_title": "AnomalyMatch JWST lens dataset",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "record_sha256": "19f1494354f8a153211f29a58673ec2afad9e497df8c2a8a26fff57c5e480551",
+  "release_files": [
+    {
+      "key": "all_cutouts_df.parquet",
+      "size": 18399702,
+      "checksum": "md5:d2af34ae4117351ac0cca23a215f1492"
+    },
+    {
+      "key": "galaxy-lens-class-voting-classifications.csv",
+      "size": 262560,
+      "checksum": "md5:ef36332aa8633965dac8da8040e1a39a"
+    },
+    {
+      "key": "COSMOS_cat.csv",
+      "size": 33716286,
+      "checksum": "md5:842d07cd0e0cc7710254e2bb321a67ff"
+    },
+    {
+      "key": "lenses_confirmed.csv",
+      "size": 25464,
+      "checksum": "md5:d140bcb70861f1f3f6780de8cfa2e162"
+    },
+    {
+      "key": "astrodeep_footprint_matches.parquet",
+      "size": 10240394,
+      "checksum": "md5:657652485927acf5ba29c07372c4f876"
+    },
+    {
+      "key": "cosmos_footprint_matches.parquet",
+      "size": 7777891,
+      "checksum": "md5:76c6bc6967a7fc28e9e64c19e194b594"
+    },
+    {
+      "key": "jwst_stage3_footprints.parquet",
+      "size": 357891,
+      "checksum": "md5:3013b47cec859aa746f5b2cc973e8f8b"
+    },
+    {
+      "key": "training_images.zip",
+      "size": 40792004415,
+      "checksum": "md5:4c43d1b50c308eb9ff18a00882977ffa"
+    },
+    {
+      "key": "all_COSMOS_photoz_df.csv",
+      "size": 153092096,
+      "checksum": "md5:857de27c54b9d4af72eaad2fa2a8f757"
+    },
+    {
+      "key": "ASTRODEEP_cat.csv",
+      "size": 199896162,
+      "checksum": "md5:e55def4ac4d0cc83e3780c4a1d097759"
+    },
+    {
+      "key": "all_ASTRODEEP_photoz_df.csv",
+      "size": 30966567,
+      "checksum": "md5:7325d689963753161df465634638e08b"
+    }
+  ],
+  "verified_members": [
+    {
+      "member": "lenses_confirmed.csv",
+      "size_bytes": 25464,
+      "md5": "d140bcb70861f1f3f6780de8cfa2e162",
+      "sha256": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+      "release_identity_match": true,
+      "rows": 69
+    },
+    {
+      "member": "all_cutouts_df.parquet",
+      "size_bytes": 18399702,
+      "md5": "d2af34ae4117351ac0cca23a215f1492",
+      "sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+      "release_identity_match": true,
+      "rows": 614015,
+      "row_groups": 1,
+      "columns": [
+        "file_path",
+        "RA",
+        "DEC",
+        "CATALOGUE",
+        "zphot",
+        "flag",
+        "__index_level_0__"
+      ],
+      "by_catalogue": [
+        {
+          "values": "astrodeep",
+          "counts": 314449
+        },
+        {
+          "values": "cosmos",
+          "counts": 299566
+        }
+      ]
+    },
+    {
+      "member": "astrodeep_footprint_matches.parquet",
+      "size_bytes": 10240394,
+      "md5": "657652485927acf5ba29c07372c4f876",
+      "sha256": "09901eb5d02ccd0601d35f770d581bd9c823ffbf599e32994a46dbfb6b263d36",
+      "release_identity_match": true,
+      "rows": 472493,
+      "row_groups": 1,
+      "columns": [
+        "RA",
+        "DEC",
+        "ID",
+        "seg_area",
+        "file_path",
+        "__index_level_0__"
+      ]
+    },
+    {
+      "member": "cosmos_footprint_matches.parquet",
+      "size_bytes": 7777891,
+      "md5": "76c6bc6967a7fc28e9e64c19e194b594",
+      "sha256": "aec2e3d5a3cdc0ec7a16724086c40b24f27f01b9834c66c60dd1357f523e6507",
+      "release_identity_match": true,
+      "rows": 393429,
+      "row_groups": 1,
+      "columns": [
+        "seg_area",
+        "RA",
+        "DEC",
+        "file_path",
+        "__index_level_0__"
+      ]
+    },
+    {
+      "member": "jwst_stage3_footprints.parquet",
+      "size_bytes": 357891,
+      "md5": "3013b47cec859aa746f5b2cc973e8f8b",
+      "sha256": "0a9238c2e0be3586d38fedc748854bf754873cb81e39fde4c243fe45064a5594",
+      "release_identity_match": true,
+      "rows": 3663,
+      "row_groups": 1,
+      "columns": [
+        "file_path",
+        "RA",
+        "DEC",
+        "footprint"
+      ]
+    }
+  ],
+  "handoff_manifest_checks": 7
+}

@@ -1,0 +1,138 @@
+{
+  "seed": "gravscope-2026-12-03-2130",
+  "selected": [
+    {
+      "original_label_row": 12,
+      "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+      "ra_icrs_deg": 214.888879,
+      "dec_icrs_deg": 52.883553,
+      "grade_as_published": "Class A.",
+      "source_id": "CEERS_56193",
+      "role": "published_exposed_reproduction_only"
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.920086-52.953767.png",
+      "ra_icrs_deg": 214.920086,
+      "dec_icrs_deg": 52.953767,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 12,
+      "target_seg_area_px": 40566.0,
+      "seg_area_px": 42509.0,
+      "square_width_detection_pixels": 407.1304191034954,
+      "observational_parent": "astrodeep_jw01345-o002_t022_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only"
+    },
+    {
+      "original_label_row": 16,
+      "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.275995--5.221575.png",
+      "ra_icrs_deg": 34.275995,
+      "dec_icrs_deg": -5.221575,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-UDS_50243",
+      "role": "published_exposed_reproduction_only"
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.269848--5.255027.png",
+      "ra_icrs_deg": 34.269848,
+      "dec_icrs_deg": -5.255027,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 16,
+      "target_seg_area_px": 51732.0,
+      "seg_area_px": 48595.0,
+      "square_width_detection_pixels": 435.3002346185803,
+      "observational_parent": "astrodeep_jw01837-o009_t011_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only"
+    },
+    {
+      "original_label_row": 25,
+      "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.183582-2.252408.png",
+      "ra_icrs_deg": 150.183582,
+      "dec_icrs_deg": 2.252408,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-COSMOS_26353",
+      "role": "published_exposed_reproduction_only"
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.173939-2.283379.png",
+      "ra_icrs_deg": 150.173939,
+      "dec_icrs_deg": 2.283379,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 25,
+      "target_seg_area_px": 5251.0,
+      "seg_area_px": 3662.0,
+      "square_width_detection_pixels": 119.49570008691424,
+      "observational_parent": "astrodeep_jw01727-o060_t084_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only"
+    },
+    {
+      "original_label_row": 26,
+      "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.404784--5.224862.png",
+      "ra_icrs_deg": 34.404784,
+      "dec_icrs_deg": -5.224862,
+      "grade_as_published": "Class A.",
+      "source_id": "PRIMER-UDS_49028",
+      "role": "published_exposed_reproduction_only"
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.406218--5.24197.png",
+      "ra_icrs_deg": 34.406218,
+      "dec_icrs_deg": -5.24197,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 26,
+      "target_seg_area_px": 36578.0,
+      "seg_area_px": 38199.0,
+      "square_width_detection_pixels": 385.9393889506474,
+      "observational_parent": "astrodeep_jw01837-c1002_t000_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only"
+    },
+    {
+      "original_label_row": 39,
+      "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.100356--27.870796.png",
+      "ra_icrs_deg": 53.100356,
+      "dec_icrs_deg": -27.870796,
+      "grade_as_published": "Class A.",
+      "source_id": "JADES-GS_14262",
+      "role": "published_exposed_reproduction_only"
+    },
+    {
+      "original_label_row": null,
+      "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.088985--27.868139.png",
+      "ra_icrs_deg": 53.088985,
+      "dec_icrs_deg": -27.868139,
+      "grade_as_published": null,
+      "source_id": null,
+      "matched_target_label_row": 39,
+      "target_seg_area_px": 9089.0,
+      "seg_area_px": 11552.0,
+      "square_width_detection_pixels": 212.2372931735622,
+      "observational_parent": "astrodeep_jw01180-o028_t028_nircam_clear-",
+      "role": "unlabelled_size_matched_review_only"
+    },
+    {
+      "original_label_row": 61,
+      "filename": "COWLS-jwst-17-9.png",
+      "ra_icrs_deg": 150.055775,
+      "dec_icrs_deg": 2.573347,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100013+023424",
+      "role": "published_exposed_reproduction_only"
+    },
+    {
+      "original_label_row": 64,
+      "filename": "COWLS-jwst-17-11.png",
+      "ra_icrs_deg": 150.076935,
+      "dec_icrs_deg": 2.360757,
+      "grade_as_published": "Class A.",
+      "source_id": "COSJ100018+022138",
+      "role": "published_exposed_reproduction_only"
+    }
+  ]
+}

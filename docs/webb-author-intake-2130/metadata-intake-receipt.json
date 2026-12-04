@@ -1,0 +1,108 @@
+{
+  "zip_sha256": "081f286b4925a837bf1cb0cfc397768d4d92b1b1e0a56f7896d626fec6cc75ac",
+  "zip_bytes": 35852089,
+  "members": [
+    {
+      "member": "lenses_confirmed.csv",
+      "bytes": 25464,
+      "compressed_bytes": 3992,
+      "crc32": "03ad0b20",
+      "sha256": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+      "table": {
+        "header": [
+          "filename",
+          "label",
+          "filename_before",
+          "file_path",
+          "RA",
+          "DEC",
+          "CATALOGUE",
+          "zspec",
+          "zphot",
+          "Identified",
+          "ID",
+          "voted_class",
+          "zlens",
+          "our_ID"
+        ],
+        "rows": 69,
+        "wrong_width": 0,
+        "categories": {
+          "label": {
+            "anomaly": 69
+          },
+          "CATALOGUE": {
+            "astrodeep": 41,
+            "COWLS": 21,
+            "cosmos": 7
+          }
+        },
+        "invalid_coordinates": {
+          "ra": 0,
+          "dec": 0
+        }
+      }
+    },
+    {
+      "member": "all_cutouts_df.parquet",
+      "bytes": 18399702,
+      "compressed_bytes": 17664959,
+      "crc32": "fcfe0860",
+      "sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b"
+    },
+    {
+      "member": "astrodeep_footprint_matches.parquet",
+      "bytes": 10240394,
+      "compressed_bytes": 10101469,
+      "crc32": "00b43580",
+      "sha256": "09901eb5d02ccd0601d35f770d581bd9c823ffbf599e32994a46dbfb6b263d36"
+    },
+    {
+      "member": "cosmos_footprint_matches.parquet",
+      "bytes": 7777891,
+      "compressed_bytes": 7725337,
+      "crc32": "bbd52fb5",
+      "sha256": "aec2e3d5a3cdc0ec7a16724086c40b24f27f01b9834c66c60dd1357f523e6507"
+    },
+    {
+      "member": "jwst_stage3_footprints.parquet",
+      "bytes": 357891,
+      "compressed_bytes": 352864,
+      "crc32": "4ba74094",
+      "sha256": "0a9238c2e0be3586d38fedc748854bf754873cb81e39fde4c243fe45064a5594"
+    },
+    {
+      "member": "likely_original_positive_seeds.csv",
+      "bytes": 1202,
+      "compressed_bytes": 419,
+      "crc32": "636ffd85",
+      "sha256": "2fe1f210ea5c77f98d1c1c0a2865e741a81f543e0389d702a0495b2b3ff47bcf",
+      "table": {
+        "header": [
+          "cowls_system_id",
+          "published_filename",
+          "ra_icrs_deg",
+          "dec_icrs_deg",
+          "cowls_separation_arcsec",
+          "seed_status"
+        ],
+        "rows": 11,
+        "wrong_width": 0
+      }
+    },
+    {
+      "member": "README.txt",
+      "bytes": 2931,
+      "compressed_bytes": 1619,
+      "crc32": "dc3c0b2b",
+      "sha256": "9a62ca08796628f2112bbeb2dc8557d7de356b0af855974dc330acb891a074ee"
+    },
+    {
+      "member": "SHA256SUMS",
+      "bytes": 652,
+      "compressed_bytes": 414,
+      "crc32": "355c3f8f",
+      "sha256": "500d893daa34b4d176e7f943dd2f35927617a93aa4cb706cb53f38aca7ae1d53"
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "panel": 0,
+    "status": "verified",
+    "source_id": "CEERS_56193",
+    "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "published_exposed_reproduction_only",
+    "black_pixels": 14877,
+    "channels_min_max": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ]
+    ],
+    "sha256": "7ccb523726b2bfb714bb70e0c4dc379d41e7fbdc64cdc93dc50efdb53c8ff4fd"
+  },
+  {
+    "panel": 1,
+    "status": "verified",
+    "source_id": null,
+    "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.920086-52.953767.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "unlabelled_size_matched_review_only",
+    "black_pixels": 50,
+    "channels_min_max": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ]
+    ],
+    "sha256": "afc2b714eab4dab6b07eb279a188db571ea36dfacd8d1679acb064f8eec88535"
+  },
+  {
+    "panel": 2,
+    "status": "verified",
+    "source_id": "PRIMER-UDS_50243",
+    "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.275995--5.221575.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "published_exposed_reproduction_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        13,
+        255
+      ],
+      [
+        16,
+        255
+      ],
+      [
+        0,
+        255
+      ]
+    ],
+    "sha256": "49315d89358886c11cd708cfed2dc3d23364a3ea5c5531aa8ceab7a31b88b855"
+  },
+  {
+    "panel": 3,
+    "status": "verified",
+    "source_id": null,
+    "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.269848--5.255027.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "unlabelled_size_matched_review_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        10,
+        255
+      ],
+      [
+        18,
+        255
+      ],
+      [
+        17,
+        255
+      ]
+    ],
+    "sha256": "da793e0371b41d66ef403ccf94d61d33356255b25b56d44d2cf9227de7ea3f9f"
+  },
+  {
+    "panel": 4,
+    "status": "verified",
+    "source_id": "PRIMER-COSMOS_26353",
+    "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.183582-2.252408.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "published_exposed_reproduction_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        6,
+        255
+      ],
+      [
+        18,
+        255
+      ],
+      [
+        11,
+        255
+      ]
+    ],
+    "sha256": "15d79ec10b0efac579e575ade22ea5de9846e942d63fd24f6a06e9b04d038789"
+  },
+  {
+    "panel": 5,
+    "status": "verified",
+    "source_id": null,
+    "filename": "astrodeep_jw01727-o060_t084_nircam_clear-150.173939-2.283379.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "unlabelled_size_matched_review_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        12,
+        255
+      ],
+      [
+        17,
+        255
+      ],
+      [
+        14,
+        255
+      ]
+    ],
+    "sha256": "b6bc0f0817b4b54cff8ba2e6a1bda80ea7ed42ae9afd08b46b663ef121f943f7"
+  },
+  {
+    "panel": 6,
+    "status": "verified",
+    "source_id": "PRIMER-UDS_49028",
+    "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.404784--5.224862.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "published_exposed_reproduction_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        6,
+        255
+      ],
+      [
+        27,
+        255
+      ],
+      [
+        16,
+        255
+      ]
+    ],
+    "sha256": "60450b39b5497707c5628eeace3f51cdc4fad1933a0b5113fd9555c7ae3d771d"
+  },
+  {
+    "panel": 7,
+    "status": "verified",
+    "source_id": null,
+    "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.406218--5.24197.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "unlabelled_size_matched_review_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        16,
+        255
+      ],
+      [
+        14,
+        255
+      ],
+      [
+        5,
+        255
+      ]
+    ],
+    "sha256": "75056b8a031587de60276489271832220aa73b3242b028326c0de3c14f636405"
+  },
+  {
+    "panel": 8,
+    "status": "verified",
+    "source_id": "JADES-GS_14262",
+    "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.100356--27.870796.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "published_exposed_reproduction_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        17,
+        255
+      ],
+      [
+        20,
+        255
+      ],
+      [
+        12,
+        255
+      ]
+    ],
+    "sha256": "d605dde1ff8ee19d27b0a24910957edf5a861667f80f596be44fe1eb443dcc97"
+  },
+  {
+    "panel": 9,
+    "status": "verified",
+    "source_id": null,
+    "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.088985--27.868139.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "unlabelled_size_matched_review_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        15,
+        255
+      ],
+      [
+        13,
+        255
+      ],
+      [
+        4,
+        255
+      ]
+    ],
+    "sha256": "b2794b5911a36f981f79ab91ee7c648bf88d468012af4c16885601a9cd69f5ed"
+  },
+  {
+    "panel": 10,
+    "status": "verified",
+    "source_id": "COSJ100013+023424",
+    "filename": "COWLS-jwst-17-9.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "published_exposed_reproduction_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        8,
+        255
+      ],
+      [
+        13,
+        255
+      ],
+      [
+        20,
+        255
+      ]
+    ],
+    "sha256": "79e81703608c2982458498cc534734c634ad01bfd8ef577fd5d8aaff6aa329d0"
+  },
+  {
+    "panel": 11,
+    "status": "verified",
+    "source_id": "COSJ100018+022138",
+    "filename": "COWLS-jwst-17-11.png",
+    "format": "PNG",
+    "mode": "RGB",
+    "width": 224,
+    "height": 224,
+    "source_role": "published_exposed_reproduction_only",
+    "black_pixels": null,
+    "channels_min_max": [
+      [
+        6,
+        255
+      ],
+      [
+        9,
+        255
+      ],
+      [
+        13,
+        255
+      ]
+    ],
+    "sha256": "9033533c8638de25eea47c44be10fb77126eca2751b63fc4f6a60232419777b3"
+  }
+]

@@ -1,0 +1,13 @@
+panel,source_or_review_group,observed_pixels,disposition
+0,CEERS_56193,"Large contiguous black band and colored coverage seam; 14877/50176 RGB pixels all zero",exclude from future model-ready intake until native SCI/WHT crop and footprint verified; preserve exact original
+1,unlabeled CEERS comparison,"Bright star-like PSF with saturated core and strong diffraction spikes",provisional artifact comparator; do not label in current run
+2,PRIMER-UDS_50243,"Smooth bright main lens light; faint neighboring structures without a clear arc in this preview",published grade A unmodified; do not infer non-lens from preview
+3,unlabeled PRIMER-UDS comparison,"Smooth central light with neighboring compact and extended sources",ordinary comparison candidate; do not label in current run
+4,PRIMER-COSMOS_26353,"Asymmetric hook around compact center with diffuse off-center structures",published grade A reproduction only
+5,unlabeled PRIMER-COSMOS comparison,"Elongated narrow body with compact knots along its major axis",provisional edge-on or clumpy-galaxy comparison; no label
+6,PRIMER-UDS_49028,"Clear two-sided arcuate structure and a compact foreground core",published grade A; original representation is distinct from earlier locally rejected SCI/WHT cutout
+7,unlabeled PRIMER-UDS comparison,"Bright blue point-like core plus neighbors and faint resolved blue patches",ordinary or mixed-field comparison; no label
+8,JADES-GS_14262,"Bright core with nearby thin curved light and separate compact sources",published grade A reproduction only
+9,unlabeled JADES comparison,"Resolved run of clumps in spiral-like structure",provisional spiral lookalike comparator; no label
+10,COSJ100013+023424,"Red/orange wide arc separated from compact core",inferred COWLS seed; exact author representation no holdout
+11,COSJ100018+022138,"Compact bright ring-like light closely around center",inferred COWLS seed; exact author representation no holdout

@@ -1,0 +1,286 @@
+[
+  {
+    "filter": "f115w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f115w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f115w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "cf2991ef446e4d6a5ebec5c43f8ed2d94e9a341a0920ddf51ae00ccd687a0b21",
+    "parent_bytes_received": 51850561,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f115w.fits",
+        "sha256": "4144aabb59dc643a8a6ac7ce87855557857a07e334369549db38142cd196c77c",
+        "shape": [
+          129,
+          129
+        ],
+        "native_pixel_scale_arcsec": [
+          0.031223827829933493,
+          0.031223827829933493
+        ],
+        "valid_pixels": 16641,
+        "pixels": 16641,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            2141874160,
+            2154805119
+          ],
+          [
+            55046155120,
+            55059086079
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f115w.fits",
+        "sha256": "6f53907fb7b5f2f465e879e6b5871ee1e302c5f111d0cd616c20571a6069fa3d",
+        "shape": [
+          129,
+          129
+        ],
+        "native_pixel_scale_arcsec": [
+          0.031223827829933493,
+          0.031223827829933493
+        ],
+        "valid_pixels": 16641,
+        "pixels": 16641,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            2087844800,
+            2100775759
+          ],
+          [
+            54992125760,
+            55005056719
+          ]
+        ]
+      }
+    ],
+    "science_role": "fixed_4arcsec_qa_not_segmentation_scaled_model_input"
+  },
+  {
+    "filter": "f150w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f150w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f150w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "cf7fdf300c29f42ff2d8c9253e4316d1a21d2b491dce7e92ebb2f3d4716202fa",
+    "parent_bytes_received": 51850561,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f150w.fits",
+        "sha256": "44ee1f8098e05d5e36d42239f52800b0de5346c598ccc959ed6ad5bfc963edbb",
+        "shape": [
+          129,
+          129
+        ],
+        "native_pixel_scale_arcsec": [
+          0.031223806058160504,
+          0.031223806058160504
+        ],
+        "valid_pixels": 16641,
+        "pixels": 16641,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            2141874160,
+            2154805119
+          ],
+          [
+            55046155120,
+            55059086079
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f150w.fits",
+        "sha256": "badc21aadf9e2c01e1863e44ce8c8514540014c4ba7f74a168de61e929b292c7",
+        "shape": [
+          129,
+          129
+        ],
+        "native_pixel_scale_arcsec": [
+          0.031223806058160504,
+          0.031223806058160504
+        ],
+        "valid_pixels": 16641,
+        "pixels": 16641,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            2087844800,
+            2100775759
+          ],
+          [
+            54992125760,
+            55005056719
+          ]
+        ]
+      }
+    ],
+    "science_role": "fixed_4arcsec_qa_not_segmentation_scaled_model_input"
+  },
+  {
+    "filter": "f277w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f277w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "ae777538ef3274d88da988199c733b00a0e774fd8dac45e330ccd22b6e334757",
+    "parent_bytes_received": 12869601,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f277w.fits",
+        "sha256": "04a1c9f390665a25abe041b2a8f47fe2d1fcfac2f119444768e92b267d2c729c",
+        "shape": [
+          65,
+          65
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290028601917516,
+          0.06290028601917516
+        ],
+        "valid_pixels": 4225,
+        "pixels": 4225,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            519634072,
+            522828431
+          ],
+          [
+            5335659352,
+            5338853711
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f277w.fits",
+        "sha256": "8154ef4515e8feea3b4cfd75423cb9e23e120cd9a8b3c407d2861dc46cb05193",
+        "shape": [
+          65,
+          64
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290028601917516,
+          0.06290028601917516
+        ],
+        "valid_pixels": 4160,
+        "pixels": 4160,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            506905776,
+            510100135
+          ],
+          [
+            5322931056,
+            5326125415
+          ]
+        ]
+      }
+    ],
+    "science_role": "fixed_4arcsec_qa_not_segmentation_scaled_model_input"
+  },
+  {
+    "filter": "f444w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f444w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "375ec5b3919818044d821af92440c35ac88f17403b67ca1ba64d36f5a88a707a",
+    "parent_bytes_received": 12771313,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f444w.fits",
+        "sha256": "d895459d120eb0a5bd8bc3e4db5f27f17597a1018f7bff782e335c0dc9450bbc",
+        "shape": [
+          64,
+          65
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290471284773948,
+          0.06290471284773948
+        ],
+        "valid_pixels": 4160,
+        "pixels": 4160,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            519634072,
+            522779287
+          ],
+          [
+            5335071832,
+            5338217047
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f444w.fits",
+        "sha256": "1097c8eb27b0488ae19ec12bf2a9d7352f7880be7de6c95ebed8f5ca4494635c",
+        "shape": [
+          65,
+          64
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290471284773948,
+          0.06290471284773948
+        ],
+        "valid_pixels": 4160,
+        "pixels": 4160,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            506856632,
+            510050991
+          ],
+          [
+            5322294392,
+            5325488751
+          ]
+        ]
+      }
+    ],
+    "science_role": "fixed_4arcsec_qa_not_segmentation_scaled_model_input"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "filter": "f115w",
+    "attempts": [
+      {
+        "product": "jw01837-c1002_t000_nircam_clear-f115w_i2d.fits",
+        "status": null,
+        "error_type": "OSError",
+        "reason": "Read would exceed the strict archive byte cap"
+      },
+      {
+        "product": "jw01837-o001_t001_nircam_clear-f115w_i2d.fits",
+        "status": null,
+        "error_type": "OSError",
+        "reason": "Read would exceed the strict archive byte cap"
+      },
+      {
+        "product": "jw01837-c1002_t001_nircam_clear-f115w_i2d.fits",
+        "status": 404,
+        "error_type": "HTTPError",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    ],
+    "cutouts": []
+  },
+  {
+    "filter": "f150w",
+    "attempts": [
+      {
+        "product": "jw01837-c1002_t000_nircam_clear-f150w_i2d.fits",
+        "status": null,
+        "error_type": "OSError",
+        "reason": "Read would exceed the strict archive byte cap"
+      },
+      {
+        "product": "jw01837-o001_t001_nircam_clear-f150w_i2d.fits",
+        "status": null,
+        "error_type": "OSError",
+        "reason": "Read would exceed the strict archive byte cap"
+      },
+      {
+        "product": "jw01837-c1002_t001_nircam_clear-f150w_i2d.fits",
+        "status": 404,
+        "error_type": "HTTPError",
+        "reason": "HTTP Error 404: Not Found"
+      }
+    ],
+    "cutouts": []
+  },
+  {
+    "filter": "f277w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f277w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f277w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "ae777538ef3274d88da988199c733b00a0e774fd8dac45e330ccd22b6e334757",
+    "parent_bytes_received": 12869601,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f277w.fits",
+        "sha256": "04a1c9f390665a25abe041b2a8f47fe2d1fcfac2f119444768e92b267d2c729c",
+        "shape": [
+          65,
+          65
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290028601917516,
+          0.06290028601917516
+        ],
+        "valid_pixels": 4225,
+        "pixels": 4225,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            519634072,
+            522828431
+          ],
+          [
+            5335659352,
+            5338853711
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f277w.fits",
+        "sha256": "8154ef4515e8feea3b4cfd75423cb9e23e120cd9a8b3c407d2861dc46cb05193",
+        "shape": [
+          65,
+          64
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290028601917516,
+          0.06290028601917516
+        ],
+        "valid_pixels": 4160,
+        "pixels": 4160,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            506905776,
+            510100135
+          ],
+          [
+            5322931056,
+            5326125415
+          ]
+        ]
+      }
+    ],
+    "science_role": "fixed_4arcsec_qa_not_segmentation_scaled_model_input"
+  },
+  {
+    "filter": "f444w",
+    "attempts": [],
+    "source_product": "jw01837-c1002_t000_nircam_clear-f444w_i2d.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01837/L3/t/c1002/jw01837-c1002_t000_nircam_clear-f444w_i2d.fits",
+    "cal_ver": "3.0.0",
+    "crds_ctx": "jwst_1584.pmap",
+    "sci_wht_header_sha256": "375ec5b3919818044d821af92440c35ac88f17403b67ca1ba64d36f5a88a707a",
+    "parent_bytes_received": 12771313,
+    "cutouts": [
+      {
+        "target": "UDS49028",
+        "ra_icrs_deg": 34.404784,
+        "dec_icrs_deg": -5.224862,
+        "fits": "UDS49028-f444w.fits",
+        "sha256": "d895459d120eb0a5bd8bc3e4db5f27f17597a1018f7bff782e335c0dc9450bbc",
+        "shape": [
+          64,
+          65
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290471284773948,
+          0.06290471284773948
+        ],
+        "valid_pixels": 4160,
+        "pixels": 4160,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            519634072,
+            522779287
+          ],
+          [
+            5335071832,
+            5338217047
+          ]
+        ]
+      },
+      {
+        "target": "UDS49028-comparator",
+        "ra_icrs_deg": 34.406218,
+        "dec_icrs_deg": -5.24197,
+        "fits": "UDS49028-comparator-f444w.fits",
+        "sha256": "1097c8eb27b0488ae19ec12bf2a9d7352f7880be7de6c95ebed8f5ca4494635c",
+        "shape": [
+          65,
+          64
+        ],
+        "native_pixel_scale_arcsec": [
+          0.06290471284773948,
+          0.06290471284773948
+        ],
+        "valid_pixels": 4160,
+        "pixels": 4160,
+        "center_valid": true,
+        "coverage_pass": true,
+        "source_byte_ranges": [
+          [
+            506856632,
+            510050991
+          ],
+          [
+            5322294392,
+            5325488751
+          ]
+        ]
+      }
+    ],
+    "science_role": "fixed_4arcsec_qa_not_segmentation_scaled_model_input"
+  }
+]

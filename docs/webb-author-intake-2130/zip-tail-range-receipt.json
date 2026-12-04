@@ -1,0 +1,25 @@
+{
+  "archive_size_bytes": 40792004415,
+  "zip64": true,
+  "total_central_count": 614030,
+  "total_central_bytes": 103004460,
+  "verified_tail_entries": 12927,
+  "received_bytes": 2097253,
+  "ranges": [
+    {
+      "http": 206,
+      "content_range": "bytes 0-0/40792004415",
+      "bytes": 1
+    },
+    {
+      "http": 206,
+      "content_range": "bytes 40792004315-40792004414/40792004415",
+      "bytes": 100
+    },
+    {
+      "http": 206,
+      "content_range": "bytes 40789907165-40792004316/40792004415",
+      "bytes": 2097152
+    }
+  ]
+}
