@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T15:30:46.619Z",
-  "valid_until": "2026-12-04T16:50:00.000Z",
-  "state": "queued",
-  "active_agents": 0,
+  "observed_at": "2026-12-04T16:21:58.659Z",
+  "valid_until": "2026-12-04T17:04:58.660Z",
+  "state": "working",
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,19 +16,19 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Make Webb corpus usable",
-      "state": "queued",
-      "detail": "Add more model-backed systems and reviewed ordinary examples; the first tranche has actual image receipts and labels."
+      "title": "A7 native training images",
+      "state": "working",
+      "detail": "Acquiring uniform four-band cuts for model-backed lenses and comparison galaxies."
     },
     {
-      "title": "Build independent evaluations",
-      "state": "queued",
-      "detail": "Finish native coverage and reserve a separate compact field. Two SGAS controls each have one verified band."
+      "title": "Corpus packing and split checks",
+      "state": "working",
+      "detail": "Joining exact-image manifests and making the validation fail if training geometry is missing."
     },
     {
-      "title": "Published JWST weights",
-      "state": "queued",
-      "detail": "Exact task weights, run configuration and per-cycle manifests remain unavailable; inquiry not sent."
+      "title": "New Webb comparison review",
+      "state": "working",
+      "detail": "Retrieving and inspecting a disjoint tranche of real author RGB images."
     }
   ],
   "results": [
@@ -63,7 +63,7 @@
       "at": "2026-12-04T11:36:29.346Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 48,
   "agents": [
     {
@@ -240,6 +240,27 @@
       "assignment": "Froze the split and quarantine rules. Verified one native band in each of two reserves; zero complete holdouts admitted.",
       "state": "finished",
       "changed_at": "2026-12-04T15:30:46.619Z"
+    },
+    {
+      "id": "a7-native-0830",
+      "title": "A7 native training images",
+      "assignment": "Acquiring uniform four-band cuts for model-backed lenses and comparison galaxies.",
+      "state": "working",
+      "changed_at": "2026-12-04T16:21:58.659Z"
+    },
+    {
+      "id": "pack-gate-0830",
+      "title": "Corpus packing and split checks",
+      "assignment": "Joining exact-image manifests and making the validation fail if training geometry is missing.",
+      "state": "working",
+      "changed_at": "2026-12-04T16:21:58.659Z"
+    },
+    {
+      "id": "nominal-0830",
+      "title": "New Webb comparison review",
+      "assignment": "Retrieving and inspecting a disjoint tranche of real author RGB images.",
+      "state": "working",
+      "changed_at": "2026-12-04T16:21:58.659Z"
     }
   ],
   "agent_events": [
@@ -422,8 +443,31 @@
       "agent": "Training and test split audit",
       "event": "Finished",
       "detail": "Froze the split and quarantine rules. Verified one native band in each of two reserves; zero complete holdouts admitted."
+    },
+    {
+      "at": "2026-12-04T16:21:58.659Z",
+      "agent": "A7 native training images",
+      "event": "Started",
+      "detail": "Acquiring uniform four-band cuts for model-backed lenses and comparison galaxies."
+    },
+    {
+      "at": "2026-12-04T16:21:58.659Z",
+      "agent": "Corpus packing and split checks",
+      "event": "Started",
+      "detail": "Joining exact-image manifests and making the validation fail if training geometry is missing."
+    },
+    {
+      "at": "2026-12-04T16:21:58.659Z",
+      "agent": "New Webb comparison review",
+      "event": "Started",
+      "detail": "Retrieving and inspecting a disjoint tranche of real author RGB images."
     }
   ],
   "next_checkpoint_at": "2026-12-04T16:30:00.000Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Building the next Webb corpus tranche and checking whether the reserved test field has usable original data in all four bands.",
+    "changed_at": "2026-12-04T16:21:58.659Z",
+    "valid_until": "2026-12-04T17:04:58.660Z"
+  }
 }
