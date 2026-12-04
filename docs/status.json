@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T16:25:27.264Z",
+  "observed_at": "2026-12-04T16:26:29.308Z",
   "valid_until": "2026-12-04T17:04:58.660Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -64,7 +64,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 49,
+  "completed_agents": 50,
   "agents": [
     {
       "id": "jwst",
@@ -258,9 +258,9 @@
     {
       "id": "nominal-0830",
       "title": "New Webb comparison review",
-      "assignment": "Retrieving and inspecting a disjoint tranche of real author RGB images.",
-      "state": "working",
-      "changed_at": "2026-12-04T16:21:58.659Z"
+      "assignment": "Retrieved and reviewed 48 original PNGs: 19 provisional ordinary, one lookalike, 24 unlabeled and four withheld.",
+      "state": "finished",
+      "changed_at": "2026-12-04T16:26:29.308Z"
     }
   ],
   "agent_events": [
@@ -467,13 +467,19 @@
       "agent": "Corpus packing and split checks",
       "event": "Finished",
       "detail": "Verified and standardized 84 exact images. The training gate rejects unverified footprints and provisional binary labels."
+    },
+    {
+      "at": "2026-12-04T16:26:29.308Z",
+      "agent": "New Webb comparison review",
+      "event": "Finished",
+      "detail": "Retrieved and reviewed 48 original PNGs: 19 provisional ordinary, one lookalike, 24 unlabeled and four withheld."
     }
   ],
   "next_checkpoint_at": "2026-12-04T16:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Four native bands are verified for one reserved stress test. I’m assembling the updated corpus and keeping it separate from training.",
-    "changed_at": "2026-12-04T16:25:27.264Z",
+    "assignment": "Checking the exact comparison archive and the independent test inputs. The A7 native coverage check is still running.",
+    "changed_at": "2026-12-04T16:26:29.308Z",
     "valid_until": "2026-12-04T17:04:58.660Z"
   }
 }
