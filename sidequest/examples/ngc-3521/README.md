@@ -1,5 +1,8 @@
 # NGC 3521 (The Bubble Galaxy) — 18.7 MP JWST/NIRCam Sidequest Portrait
 
+> **Independent postmortem (2026-12-03):** Read [POSTMORTEM.md](POSTMORTEM.md) for the owner-requested quality review, verified rendering limitations and future corrective workflow. This is a calibrated Level-3 real-data display composite, not raw detector imagery. Its 18.7 MP output grid includes interpolated long-wave channels and cosmetic invalid-pixel reconstruction; neither should be interpreted as independently measured resolution or flux. The original portrait is retained for comparison. This retrospective does not authorize diverting primary lens-discovery effort to Sidequest.
+
+
 > *"I built this 18.7-megapixel portrait of galaxy NGC 3521 directly from raw James Webb Space Telescope data—no AI, no official NASA release—revealing glowing star-forming dust rings 35 million light-years away."*
 
 ![NGC 3521 pure 3-band natural broadband JWST/NIRCam portrait](ngc3521-pure3band-preview.jpg)
