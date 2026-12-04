@@ -1,5 +1,10 @@
 # Agent instructions — Gravscope
 
+## Latest owner instruction — training data and published JWST weights (read immediately)
+
+Read [5 — mandatory training-data and model acquisition directive](https://github.com/junovhs/gravscope/issues/5). Stop longer fits on the unchanged six-positive corpus. First seek actual published JWST-specific AnomalyMatch weights, labels, preprocessing/configuration and authorized access. In parallel, research and assemble an organized, diverse, confidence-tiered real-JWST training dataset from published lens catalogs and genuine nominal/hard-negative images, with disjoint system/field splits, provenance, cutout manifests, and independent holdouts. Reproduce the published active-learning workflow at feasible scale, and demonstrate actual recovery before trusting results. Report actual dataset acquisition and model availability at next checkpoint. Prepare any author request for owner approval; do not send it. Prior mandatory prohibition on custom detectors remains in force.
+
+
 ## STOP — mandatory owner directive: established detection pipelines only (2026-12-03)
 
 **You did not follow the owner's instructions.** You were explicitly told to use the best available established discovery software first. Instead, you continued to rely on Gravscope's own demonstrably weak detector across the survey, while treating crossmatches of published pipeline outputs as a substitute for actually running those pipelines. That is not compliance. The owner has now explicitly ordered you to stop using your own detector. This is not optional and supersedes all previous permission to use custom detectors as complementary search methods.
