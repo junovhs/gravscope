@@ -81,3 +81,7 @@ The owner wants the public Gravscope dashboard to show real research imagery lin
 ## Public case study writing
 
 When writing or revising case studies, deep dives, their index summaries, or their public captions, follow the owner’s [case study editorial guide](docs/case-study-writing.md). Use a natural-language science story with precise, clearly separated technical callouts and a plain-language recap. Preserve scientific uncertainty, attribution and reproducibility. This guidance applies to public communication and does not override research priorities or evidence standards.
+
+## Cosmic 100 — owner directive (2026-12-04)
+
+Publish the [Cosmic 100](docs/case-studies.html) as an independent aspiration: 85 known phenomena, ten bounded investigations, five opportunistic longshots. Scientific surprise, real detail and compelling visual revelations matter more than output dimensions. A celebrated older image is a benchmark, not a disqualifier: systematically check the actual exposures and their epochs/calibration against the latest accessible data. Before **any** new Sidequest production, pass and record the [mandatory prior-art and newest-data gate](sidequest/PRIOR_ART.md). No target queue, bulk acquisition, production or novelty claim outside that gate. McNeil's Nebula is the first lead in review, not production-approved. Preserve all lens-search priorities, model training, schedules, configuration and compute budgets; Sidequest remains opt-in.
