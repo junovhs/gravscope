@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T14:36:38.125Z",
-  "valid_until": "2026-12-04T15:50:00.000Z",
-  "state": "queued",
-  "active_agents": 0,
+  "observed_at": "2026-12-04T15:20:44.789Z",
+  "valid_until": "2026-12-04T16:00:44.789Z",
+  "state": "working",
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,19 +16,19 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Independent Webb lens search",
-      "state": "queued",
-      "detail": "Next: select a fresh field with a compact reference and full coverage in all four Webb bands."
+      "title": "Published lens intake",
+      "state": "working",
+      "detail": "Retrieve remaining relevant original Webb PNGs and check real image support."
     },
     {
-      "title": "Webb training corpus",
-      "state": "queued",
-      "detail": "Keep the disputed CEERS source separate; find better-matched compact examples, not another fit on the original six."
+      "title": "Comparison image review",
+      "state": "working",
+      "detail": "Prepare ordinary, difficult and unlabeled examples without treating uncertain objects as negatives."
     },
     {
-      "title": "CANUCS candidate verification",
-      "state": "queued",
-      "detail": "The alert remains parked pending a shared redshift or repeated resolved structure."
+      "title": "Split and provenance audit",
+      "state": "working",
+      "detail": "Freeze fields for independent tests and group duplicate physical systems."
     }
   ],
   "results": [
@@ -63,7 +63,7 @@
       "at": "2026-12-04T10:35:24.135Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 45,
   "agents": [
     {
@@ -219,6 +219,27 @@
       "assignment": "Unchanged score missed the arc location in 7 exact-band and 10 shared-band trials; this is not a recall estimate.",
       "changed_at": "2026-12-04T00:41:51.179Z",
       "state": "finished"
+    },
+    {
+      "id": "corpus-positive-0730",
+      "title": "Published lens intake",
+      "assignment": "Retrieving original Webb lens images and checking labels and coverage.",
+      "state": "working",
+      "changed_at": "2026-12-04T15:20:26Z"
+    },
+    {
+      "id": "corpus-comparison-0730",
+      "title": "Nominal and lookalike intake",
+      "assignment": "Sampling real Webb comparison images and reviewing which are fit for labels.",
+      "state": "working",
+      "changed_at": "2026-12-04T15:20:30Z"
+    },
+    {
+      "id": "corpus-split-0730",
+      "title": "Training and test split audit",
+      "assignment": "Grouping repeated systems and protecting independent test fields.",
+      "state": "working",
+      "changed_at": "2026-12-04T15:20:34Z"
     }
   ],
   "agent_events": [
@@ -365,8 +386,31 @@
       "agent": "BEACON 2325−1216",
       "event": "Finished",
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
+    },
+    {
+      "at": "2026-12-04T15:20:26Z",
+      "agent": "Published lens intake",
+      "event": "Started",
+      "detail": "Retrieving original Webb lens images and checking labels and coverage."
+    },
+    {
+      "at": "2026-12-04T15:20:30Z",
+      "agent": "Nominal and lookalike intake",
+      "event": "Started",
+      "detail": "Sampling real Webb comparison images and reviewing which are fit for labels."
+    },
+    {
+      "at": "2026-12-04T15:20:34Z",
+      "agent": "Training and test split audit",
+      "event": "Started",
+      "detail": "Grouping repeated systems and protecting independent test fields."
     }
   ],
   "next_checkpoint_at": "2026-12-04T15:30:00.000Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Assembling the training corpus requested in GitHub issue 5; checking actual image intake and keeping independent test data separate.",
+    "changed_at": "2026-12-04T15:20:44.789Z",
+    "valid_until": "2026-12-04T16:00:44.789Z"
+  }
 }
