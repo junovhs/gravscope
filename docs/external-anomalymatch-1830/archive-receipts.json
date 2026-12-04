@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Gravscope-PEARLS-1830-FITS-01.zip",
+    "sha256": "5cf5f884a81847a8debb74a8e9e8876be7152419d29b7b88cc752c79fd6cc9bc",
+    "bytes": 11195337,
+    "fits_count": 15
+  },
+  {
+    "file": "Gravscope-PEARLS-1830-FITS-02.zip",
+    "sha256": "42ba8fbb643f89247d9f971146edd52d969b355c77c5bc7c3d3d49216634d6c3",
+    "bytes": 11245941,
+    "fits_count": 15
+  },
+  {
+    "file": "Gravscope-PEARLS-1830-FITS-03.zip",
+    "sha256": "00c5be767f164d7fd649ba8a0acf7c9a24250bcf4e8e7b76327670751cbe26fd",
+    "bytes": 11279186,
+    "fits_count": 15
+  },
+  {
+    "file": "Gravscope-PEARLS-1830-FITS-04.zip",
+    "sha256": "160cdad3282aeefe2cae292f19507e4923a67eb20102553503b8bd4d64690bdf",
+    "bytes": 742661,
+    "fits_count": 1
+  },
+  {
+    "file": "Gravscope-PEARLS-1830-exact-rendered-inputs.zip",
+    "sha256": "d9f03f206f46179ac4c5a201397510d477ab010ee342b13c5e3d9c710f3b98e4",
+    "bytes": 698684,
+    "jpeg_count": 46
+  }
+]

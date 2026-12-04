@@ -1,0 +1,3116 @@
+{
+  "catalog": "jwst-nep-tdf-nrc-grizli-v7.5_phot.fits",
+  "catalog_sha256": "4ffc37fc41bcc15d23e7dc05d68769dccded6356079d7919d2ec4afed1874d56",
+  "flux_column": "f444w_flux_aper_2",
+  "catalog_rows": 54342,
+  "comparators_per_stratum": {
+    "PEARLS-J172312": 13,
+    "PEARLS-J172244": 13,
+    "PEARLS-J172340": 13
+  },
+  "items": [
+    {
+      "id": "PEARLS-J172312",
+      "ra": 260.7997083333333,
+      "dec": 65.8373111111111,
+      "group": "fresh_positive",
+      "nearest_phot_id": 37980,
+      "nearest_phot_sep_arcsec": 0.03394757817966153,
+      "nearest_f444w_mag_ab": 19.43545258067536,
+      "matching_radius_limit_arcsec": 180,
+      "matching_mag_limit": 1.5,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.799708333333&dec=65.837311111111&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "local cached FITS",
+      "fits_sha256": "1de3f0cb47d00b0ca539d73609ac8f859db8baef081a36a75169ccd14939ca31",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 24
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "5865fac9c87081d1a293338e109a9e69130b08c7db63829fcda7300edebd8bb0",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "PEARLS-J172244",
+      "ra": 260.68291666666664,
+      "dec": 65.93971388888889,
+      "group": "fresh_positive",
+      "nearest_phot_id": 54098,
+      "nearest_phot_sep_arcsec": 0.5712533307614178,
+      "nearest_f444w_mag_ab": 20.47156252477992,
+      "matching_radius_limit_arcsec": 120,
+      "matching_mag_limit": 1,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.682916666667&dec=65.939713888889&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "local cached FITS",
+      "fits_sha256": "22bffc6746fcf1d0964082c0029be3553bdd30fcee888df4460ded84399cb4e5",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "02cf08ccf8fbd7bcb32f9f3d75cb1f8b98cc77c7408e44195c61c91082f3bd93",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "PEARLS-J172340",
+      "ra": 260.91499999999996,
+      "dec": 65.82659722222222,
+      "group": "fresh_positive",
+      "nearest_phot_id": 39030,
+      "nearest_phot_sep_arcsec": 0.07826491698481025,
+      "nearest_f444w_mag_ab": 20.211904376455042,
+      "matching_radius_limit_arcsec": 120,
+      "matching_mag_limit": 1,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.915000000000&dec=65.826597222222&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "local cached FITS",
+      "fits_sha256": "54ded22ccce569bc5bce3201f0f1e1d9475faf0b3abcb14cb7026216868553f0",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "a07ba2ce541ddd446e92107e8c19818aa9856422c4b9e4927c2b539afbebdb81",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "PEARLS-J172243",
+      "ra": 260.6778333333333,
+      "dec": 65.72722777777778,
+      "group": "host_starburst",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.677833333333&dec=65.727227777778&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "local cached FITS",
+      "fits_sha256": "0d277007a0a8b5bc1eb23456de6bfa62dff1759f32941518a54129dc2bfc0ca3",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "be708cd84a343c5f8674355742da0f39080321bc56dfc954635abbb7582e4d08",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "PEARLS-J172245",
+      "ra": 260.6885833333333,
+      "dec": 65.91165555555555,
+      "group": "host_starburst",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.688583333333&dec=65.911655555556&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "local cached FITS",
+      "fits_sha256": "8d76b468746308f7ecbd0d28df01b4512d50f5dfb01999b869d1a4e370185f9c",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "8c18df7755b131def5ee050fa0928350edd6871bc545822ec1b35afd7dab0870",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "PEARLS-J172239",
+      "ra": 260.6624166666666,
+      "dec": 65.86198888888889,
+      "group": "opened_regression",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.662416666667&dec=65.861988888889&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "local cached FITS",
+      "fits_sha256": "8b533906498d3349c9eec3dfaddde93b1d2eaf1272d2735efd87edae7be0a90b",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 11
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 22
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        }
+      ],
+      "jpeg_sha256": "49d6389dd9613de224fffb89d94ea22ef97bd614d17e229639dcf50c9f76262b",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "SPT0418-47",
+      "ra": 64.66529166666665,
+      "dec": -47.864583333333336,
+      "group": "red_ring_transfer",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=64.665291666667&dec=-47.864583333333&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "local cached FITS",
+      "fits_sha256": "99cf33ad704dff5772bc49325a429a3fbed2584243b698951666d93ec120ef76",
+      "wcs_reference_ra": [
+        62.55737704918,
+        62.55737704918,
+        62.55737704918,
+        62.55737704918
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 2
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 2
+        }
+      ],
+      "jpeg_sha256": "8194be33b4e196199cbee6adc458a3e018ec2b65e8053571cb4cbf10c2ab761d",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-23705",
+      "ra": 260.72305646529725,
+      "dec": 65.80433130333047,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 19.945324056579295,
+      "sep_arcsec": 163.92353366028385,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.723056465297&dec=65.804331303330&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 889920",
+      "curl_exit": 0,
+      "fits_sha256": "86981e709ab8149a7fb5e296bd683ebe8214f7f506bfb2fa39e374bcf26c447f",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "406fd38e2080337764d300406c42c26677a868c7419602dbbd961b37ba655007",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-38663",
+      "ra": 260.71488441341126,
+      "dec": 65.85107800412746,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 19.828990737166087,
+      "sep_arcsec": 134.43104844732136,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.714884413411&dec=65.851078004127&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "640b7446a469fd7fc0cd07169c9a073d44435983521a91c5b2362d0d3d7bdab6",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 10
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 20
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        }
+      ],
+      "jpeg_sha256": "7356eb5843e514e9bdd40367862e8bf6d2358d36d19b40f834cc7be75d3a4119",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-28005",
+      "ra": 260.7556488206819,
+      "dec": 65.81741861772633,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.915219296502393,
+      "sep_arcsec": 96.67982918263418,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.755648820682&dec=65.817418617726&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "4a47542d80b5bc4c7c6b0d0fe92a7827eef52353ffc004504e7b823f4cd6c1a8",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-23493",
+      "ra": 260.79377518917016,
+      "dec": 65.7953601534309,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.229454137323557,
+      "sep_arcsec": 151.27672118572437,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.793775189170&dec=65.795360153431&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "a0171629865631f09a999822bfd65f82d8978bb01329cb8c1ede056ea5748259",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "1c666f1ef3033e43801f8968d5bd3093ebf6c0e6c5ca68e8936ef8657a978b99",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-43990",
+      "ra": 260.85159362171873,
+      "dec": 65.84513590854256,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 19.9730011383065,
+      "sep_arcsec": 81.47057298250138,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.851593621719&dec=65.845135908543&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "b0246feb1fa6efb9209e817d24370a482f9830888ddd0a7e13d48449269aac86",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-45551",
+      "ra": 260.7341535946996,
+      "dec": 65.86468077105097,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.25933764248437,
+      "sep_arcsec": 137.94935192502075,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.734153594700&dec=65.864680771051&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "80fb2d165d9e2036552cc0d3585d3368e552eb3f416c1f555ff9c5d0ea9d13a9",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-42380",
+      "ra": 260.7371630114153,
+      "dec": 65.85756548399766,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.934433992898654,
+      "sep_arcsec": 117.4927603573351,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.737163011415&dec=65.857565483998&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 889920",
+      "curl_exit": 0,
+      "fits_sha256": "1b0ad07168a94ea9b7a0a3ecd84d11009e1863d65b5f05c76405c992b7344b93",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "97014931cde95f37b40b521091acdcd03d06d309f9314f3a083554bc308e75ff",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-31382",
+      "ra": 260.83162798420966,
+      "dec": 65.82026209911012,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.33960522132016,
+      "sep_arcsec": 77.33659264351012,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.831627984210&dec=65.820262099110&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "2d6246cf622cac7d8b12d1d3ea717328a33cbfeaa24c5ff3030e3d91ad4ca541",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-33849",
+      "ra": 260.8967647453443,
+      "dec": 65.8174761253776,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.196606687688327,
+      "sep_arcsec": 159.90480459823615,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.896764745344&dec=65.817476125378&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "e5e7f621f06997eda9d63f7ad72b9d4a1412466339721e2590405120b4334e0f",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        }
+      ],
+      "jpeg_sha256": "68fe645032bcf7f1ef77a60a716cc29a9e7e86ddfbbae618688cf5658ab320d4",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-43029",
+      "ra": 260.75556554789557,
+      "dec": 65.8565679850565,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.36031171758356,
+      "sep_arcsec": 95.04740085307742,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.755565547896&dec=65.856567985057&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "e420eaed29243f3654c9a18ffb2b6366c92e5a8a3194f7058a5a4bae093cb0e6",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-38321",
+      "ra": 260.8978547164044,
+      "dec": 65.82796757464723,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.347764111071307,
+      "sep_arcsec": 148.5126044141659,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.897854716404&dec=65.827967574647&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 904320",
+      "curl_exit": 0,
+      "fits_sha256": "ff2de557bfba8d0cca25840355e14fa038715eebf8fb63cb03b69a86a09e8aff",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-21637",
+      "ra": 260.7340034328762,
+      "dec": 65.79850101897044,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 19.49940803292227,
+      "sep_arcsec": 170.02721825618292,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.734003432876&dec=65.798501018970&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "d412afe39c9872ce6147143213458099ef83db8b8ce492078a40c9c798114eda",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 10
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 20
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        }
+      ],
+      "jpeg_sha256": "fef10f7b153984d5a48a1dd89e27ad9b9b957952fb9acdf85cf26018ee2dab94",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-41485",
+      "ra": 260.919442687487,
+      "dec": 65.83133825448492,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.129641780160455,
+      "sep_arcsec": 177.76440736597746,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.919442687487&dec=65.831338254485&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "d006cec3f3b525f7ea7cf82a88f8aec249043d738fe12b7b0777eef1d15225cf",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "b8f716ed222a253ad451aae8dfa394f2d2eeb78b12a0df72284142be580711d3",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-25797",
+      "ra": 260.7892332882687,
+      "dec": 65.80243027958821,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.705865027928844,
+      "sep_arcsec": 126.51744404011983,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.789233288269&dec=65.802430279588&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 889920",
+      "curl_exit": 0,
+      "fits_sha256": "74362336d360a104d4ce05f6b1d89f33d0cc9fcb1479093e1e6774ec1f438fca",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "f6dd58495717352db5d33d066ad5dfa905ed59952eb2c1a53bc51c25587b636e",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-43015",
+      "ra": 260.8387786286413,
+      "dec": 65.84556478571628,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.578239136439407,
+      "sep_arcsec": 64.78043740275966,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.838778628641&dec=65.845564785716&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 904320",
+      "curl_exit": 0,
+      "fits_sha256": "04d8253fe0145ac763174f0fb65c582bbd3ab9e71603aeb01b2c9f6f1a0b5fb6",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 24
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        }
+      ],
+      "jpeg_sha256": "d09385d43d9f2a8389b502b0a526df782a9bdc9d5e4b1210d44a7eafbe45e035",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-46248",
+      "ra": 260.8022596475944,
+      "dec": 65.8577047310412,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.915454010887803,
+      "sep_arcsec": 73.51315362009348,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.802259647594&dec=65.857704731041&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "629e323058cbd1dd36182b40412c81152abf1131a9771b8e0f64a5a848e4dc99",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-36383",
+      "ra": 260.8370518511451,
+      "dec": 65.8302500355374,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.426190869715207,
+      "sep_arcsec": 60.62320498184046,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.837051851145&dec=65.830250035537&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 910080",
+      "curl_exit": 0,
+      "fits_sha256": "fd4f94f6920e9cc62819efa0e79edc4a2ac3a5c2e39d32884b2c51392df82268",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-24502",
+      "ra": 260.7586513523007,
+      "dec": 65.80080376131127,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 19.022803505711515,
+      "sep_arcsec": 144.70133360169206,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.758651352301&dec=65.800803761311&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "e7b66270f02a62b0434afe41e65c58ffddc4d04404a75652b58fa76cb5c4d4b5",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-34582",
+      "ra": 260.6798641395997,
+      "dec": 65.84467061517451,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.25823203682972,
+      "sep_arcsec": 178.55183899920445,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.679864139600&dec=65.844670615175&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "81a4eddb8bbf05465719b2c20fc282e1b9f65d8336769db14b87c83076ebc2a7",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "f7c1a0af0f79b4fd0b02b84465cda9893a849e35321c08ecfedb73d6af03e0c1",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-36484",
+      "ra": 260.6951248979259,
+      "dec": 65.84909504108413,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.80976659664772,
+      "sep_arcsec": 159.8105657072487,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.695124897926&dec=65.849095041084&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "624e492e2f3dafbab14bd790aed3ce6859bdf5f79bc0d9f993eb09efa1b5e4b0",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-37566",
+      "ra": 260.6860259445441,
+      "dec": 65.85199058223331,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.63969658981137,
+      "sep_arcsec": 175.61273130300546,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.686025944544&dec=65.851990582233&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "6984cb522a2678ed223d12f2e758491cfe15732a4e4000ef570d08b66e409b8e",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 15
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 30
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 24
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        }
+      ],
+      "jpeg_sha256": "8dfdb6fb8e78047fab27091b22cb164d87e4909f8de15d069686388bb300478e",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-42322",
+      "ra": 260.8942358700253,
+      "dec": 65.83647593457937,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 19.97213966180963,
+      "sep_arcsec": 139.32900153300778,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.894235870025&dec=65.836475934579&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 904320",
+      "curl_exit": 0,
+      "fits_sha256": "9dca1ff1c4f813f5664c2db03fc0d7410141ab5ac252d9a5901676358e6f9608",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 32
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 24
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        }
+      ],
+      "jpeg_sha256": "c7db5e55f323be6ca8aa80d095f1380f351b505170dce23e92107c813a50196b",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-37001",
+      "ra": 260.81244247464747,
+      "dec": 65.83552087513917,
+      "group": "nominal",
+      "stratum": "PEARLS-J172312",
+      "f444w_mag_ab": 20.90256861277255,
+      "sep_arcsec": 19.841357857795565,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.812442474647&dec=65.835520875139&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 904320",
+      "curl_exit": 0,
+      "fits_sha256": "570073d38232db05768b310f7238d60e91ed3f812f9d088cf87b1c323e281ce7",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 32
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        }
+      ],
+      "jpeg_sha256": "c6ddcfe7e1107cca9f148278ad989dd16133ddebbe506ee9e3465ab920e365f3",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53037",
+      "ra": 260.72956277581505,
+      "dec": 65.91703251923158,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 19.916264593837273,
+      "sep_arcsec": 106.57647129560611,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.729562775815&dec=65.917032519232&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "b47cdbfea88455911f4a330fd47a21c88d9b4879c4cf3638ba6ae5d080db7a2d",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-53722",
+      "ra": 260.69518770829626,
+      "dec": 65.93537197912946,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.02984979792786,
+      "sep_arcsec": 23.84852169179322,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.695187708296&dec=65.935371979129&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "7acbcee191e00add5938cf919ef6e596453f8c5e3fa5319581a6e16a1ea726ff",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "0e49ccb2eb92cf16bcc309edecc7100abdc6239a8548ac001d9b7f71bfc96480",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53446",
+      "ra": 260.6727780353845,
+      "dec": 65.93009804606864,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.641641969231777,
+      "sep_arcsec": 37.68095178562119,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.672778035385&dec=65.930098046069&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "669f9ac28e5c5b421b0349879e264798c1be646233f626b19b31a0d9236d3da5",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-54314",
+      "ra": 260.6972203124794,
+      "dec": 65.9411387990064,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.6888854532182,
+      "sep_arcsec": 21.610676724888076,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.697220312479&dec=65.941138799006&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "873d8ec2cc6c7db0eda751e1bd6b3e61c77f39ed3811afb4514a72a546caab47",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-53212",
+      "ra": 260.7399567359206,
+      "dec": 65.92510389339782,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.589024721154395,
+      "sep_arcsec": 98.88936017902772,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.739956735921&dec=65.925103893398&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "c2219dbe2d517bbd2a13ad9e96f2b1af64ad03630107042451c65154de8871db",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-54331",
+      "ra": 260.76054486530353,
+      "dec": 65.93409096349069,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.343364227499986,
+      "sep_arcsec": 115.732364575441,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.760544865304&dec=65.934090963491&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "17f8d90c45d7fd8b1abdbb1a15cae226a48bc6f5adbbb2473f3d79b199d7447a",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-50782",
+      "ra": 260.6728192100041,
+      "dec": 65.91112463302889,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.44133384979917,
+      "sep_arcsec": 103.98404105183057,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.672819210004&dec=65.911124633029&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "49ebf99537579ca3c78c109424cda233bf8466d3569322ac896d1f3b2aa82eab",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "f6fd46d5c2e9fdd165565772f7d5e47d8e7f229d36b44345a915443308ecf993",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53880",
+      "ra": 260.70087386810997,
+      "dec": 65.93660777964209,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.384661224547227,
+      "sep_arcsec": 28.631444142466503,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.700873868110&dec=65.936607779642&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "26f926377859da56cad987dcbb64014019ebdb0426340d8ae56f3fc4829f9dc6",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "48bab2f9aa88ecf66933bdce2b520013baec9e7638f643f6c58b0cf0460c1718",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53483",
+      "ra": 260.67679129449436,
+      "dec": 65.93503045326892,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.30134997947103,
+      "sep_arcsec": 19.107902437845716,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.676791294494&dec=65.935030453269&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "6cabe6bd1463307ac33fe72950856693fe146f5844543e5c93b3f809eb53656c",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "8564bc53248d518b890ce54065a8bded910fa596b6e2c4f24662ec40c96ec471",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-54273",
+      "ra": 260.732680632834,
+      "dec": 65.93672155657767,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.894239066144337,
+      "sep_arcsec": 73.83349775928909,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.732680632834&dec=65.936721556578&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "46de2cd81799d67696bead77e65ca595f1cc2d55e59a086f55cbc95f75ac6dac",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-53795",
+      "ra": 260.73874333691253,
+      "dec": 65.93016905942021,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.353152298868192,
+      "sep_arcsec": 88.86481385571035,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.738743336913&dec=65.930169059420&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "34dd1c9929fc40f1c25212ef09e862922d51bf279a587553d28c799f6b8373f7",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "a3b4f548857cc0e839f3a90d05f22c4344dd9b83d0942e4cdda42025b0ed1ce4",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-52279",
+      "ra": 260.70571386033936,
+      "dec": 65.91936708382538,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.562723746452136,
+      "sep_arcsec": 80.53437056079696,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.705713860339&dec=65.919367083825&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "542c6eb725e03199355e45f36d726b0bfc7397fb62c2a6812255d3742f184d5e",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 14
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 28
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "99fe97f4bdb09a7914c70d682f7fdd1e86694b1910c4b8c5257dc103f518f725",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53492",
+      "ra": 260.72546213208494,
+      "dec": 65.9294626105337,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.42423385399104,
+      "sep_arcsec": 72.54532429096905,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.725462132085&dec=65.929462610534&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "6ba5400df9b67b329661618061183db1f3f33a676756aca0dcc50746848a4f66",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "4caec7a627a0f12dadab201b317a27059bbc880aa41dc17546d636b6d63a58b1",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-51162",
+      "ra": 260.6775333865395,
+      "dec": 65.91337620094647,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.03038287427845,
+      "sep_arcsec": 95.14464897562286,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.677533386539&dec=65.913376200946&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "fd88681d9a8383be6ed432f515930eb8e0aadad265e848887420cdac31942df9",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "a0dc7a5558153357330d839ebcdee0af8b9dfbb97d2ade935c836eb72b1338e8",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-51415",
+      "ra": 260.67511856926694,
+      "dec": 65.91606261133313,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.155193088318924,
+      "sep_arcsec": 85.91111749609746,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.675118569267&dec=65.916062611333&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "4c27beb2665a851f5532533616c0d9553fbea52a6abbadd638a45cee0e331b65",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "76820ee94de51a3ebbb1af5faab6ced0b2e0c1d0ace24d0f9d92befabb667ff7",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53340",
+      "ra": 260.6924332243551,
+      "dec": 65.93129963412247,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.59563465264822,
+      "sep_arcsec": 33.35747046669661,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.692433224355&dec=65.931299634122&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "07e4dbe24845cf82f60682c30e2d4719a5eaac167c4ee29c5ecd47a27540e3c5",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-54190",
+      "ra": 260.7180195002455,
+      "dec": 65.93727149223413,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 19.918738701601214,
+      "sep_arcsec": 52.26815437850206,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.718019500245&dec=65.937271492234&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "7fcd2345d8ba4c1c42a5de81feee8f254b28c5b97b6fd6370013e81f245b43e9",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "7879d70286d62782a03aaba671abc33fac17e5ce55f8e7744e748f13306ad085",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-50984",
+      "ra": 260.7102147556918,
+      "dec": 65.9083127528309,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.122107957116285,
+      "sep_arcsec": 119.94248211511223,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.710214755692&dec=65.908312752831&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "06dfe95d3ece0b68541c5b95ef711ea619f4950c96fba369323a4bfadae4444d",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        }
+      ],
+      "jpeg_sha256": "415628007a29ff232f08bc6f0da3d44eef28dc61e0c76e2f346748f23b8eb03f",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53236",
+      "ra": 260.72970205367653,
+      "dec": 65.9261091258507,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.509624300554044,
+      "sep_arcsec": 84.35927708673371,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.729702053677&dec=65.926109125851&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "505094832fa93638d6156a432927e9ee4d69d21ab9616f14568848822abfcf1e",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "6fed7d8478d76c0049dbaddfe8f85f50ab73ac3fc0b6940b2e807d534c9e65cc",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-52790",
+      "ra": 260.72869430031426,
+      "dec": 65.92218699453359,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.943931032439938,
+      "sep_arcsec": 92.18773036997518,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.728694300314&dec=65.922186994534&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "45808abbc9fee59fece2d1ce95883254bde09296f3454f6acb8146699f963b1f",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "b147ed4edbd0662780830633795ac5cc7bd8fba265d30f9b7314588fe3e2dd20",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-53461",
+      "ra": 260.6630583422644,
+      "dec": 65.92581701062679,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.362317827366205,
+      "sep_arcsec": 57.903754856388275,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.663058342264&dec=65.925817010627&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "d6b810d6aac3a2ee5581f7d38210176142a0535ad5fe73e6e43ff520c4a44329",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-52923",
+      "ra": 260.7176182411823,
+      "dec": 65.92518333692307,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 20.94551458434298,
+      "sep_arcsec": 73.01963308907615,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.717618241182&dec=65.925183336923&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "981d133cbbba112b7f1c6abd405bee2924d775a8661e26aa4cf69c76610d0a33",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-51603",
+      "ra": 260.7233890081238,
+      "dec": 65.91151688015137,
+      "group": "nominal",
+      "stratum": "PEARLS-J172244",
+      "f444w_mag_ab": 21.04468464361984,
+      "sep_arcsec": 117.62898749571355,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.723389008124&dec=65.911516880151&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "81e60512d205dc5b4f3c96f135e9209086b6a1df8c140dbe4575d405b6f24f2a",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "a780bf60b488474101ebfc477e04a232b1d044fbe51cefe8f0e49e508243be3e",
+      "accepted": true,
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-37326",
+      "ra": 260.88369373972716,
+      "dec": 65.82744150582434,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.18383551242835,
+      "sep_arcsec": 46.25086080072996,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.883693739727&dec=65.827441505824&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "469b6cdf9881eab7b8d7dfc98abaf50097dcb1a67c7310e0fd41243c2888c522",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "d1ec9369ba8a3d6c940ad09bc62c98b78777796fbb14fe256b061bc1e7e7cfdf",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-40903",
+      "ra": 260.92495645844116,
+      "dec": 65.82983969366015,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.125293692174935,
+      "sep_arcsec": 18.752787974711538,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.924956458441&dec=65.829839693660&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "b8dbdabaeee83b54b8d46a4b6f6e949d0f40d9176b2124a01901f9db204cb286",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "681ec66adf4cbaef3548fe570ba0720529bfdc4e2e9652f30c333097faa7be8a",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-35586",
+      "ra": 260.9811359059985,
+      "dec": 65.81075590847543,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.62057459485356,
+      "sep_arcsec": 112.97736493454046,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.981135905998&dec=65.810755908475&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "eacadd0d479a9ba14225797c2652fffbef8030d8d34596e7926fd569db6d283a",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-44666",
+      "ra": 260.8844935262169,
+      "dec": 65.8438433889051,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.748543853131732,
+      "sep_arcsec": 76.65425365038656,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.884493526217&dec=65.843843388905&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "2402c468565cbae3bbe5fe16af01d2d286c2449c1f5b59ec764376131abc12b4",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-45094",
+      "ra": 260.90843097842014,
+      "dec": 65.84196785095398,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.91231426817736,
+      "sep_arcsec": 56.174774838339374,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.908430978420&dec=65.841967850954&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "7145bee1a56462b01a9ee02567e7a271bc41d1fade50a68d962d90fd3bb4d9c7",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-37574",
+      "ra": 260.9453303571586,
+      "dec": 65.81940101059034,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.089665601946763,
+      "sep_arcsec": 51.681218806886505,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.945330357159&dec=65.819401010590&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "1daa5f6904fc60e354f4af142d23dcdbd6b5c7661e65b18e00e3a648f470aa63",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 11
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 22
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "3874328fde535762dbabd8e6c6dfa040794e55c99ec8a5bfec2fbd7299706378",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-42595",
+      "ra": 260.8840909032272,
+      "dec": 65.83954713850613,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.982859491304247,
+      "sep_arcsec": 65.1814722534956,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.884090903227&dec=65.839547138506&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "75bc3e2d3450fec1e54598234f9801310a37325862055b1467a2b4290ace7a58",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        }
+      ],
+      "jpeg_sha256": "60c2c8fd082b2b0423465376f9ec3d5e502a9944fcd03b2007c2bbf29f45664f",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-40138",
+      "ra": 260.905022365369,
+      "dec": 65.81755661637632,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.254103748024416,
+      "sep_arcsec": 35.716733417792206,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.905022365369&dec=65.817556616376&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "5f157d6e2c6d41af386960a7e6faa0aa426cb1e43ca2b197d362af4cd3e214c7",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 6
+        }
+      ],
+      "jpeg_sha256": "40543ad3880f67a2b601dc77391930d637e5386aa30cbcb888b73b7d79d0a296",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-40124",
+      "ra": 260.92238566205907,
+      "dec": 65.82045565932,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.02013476573834,
+      "sep_arcsec": 24.645708546893772,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.922385662059&dec=65.820455659320&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "f7ed704c4e2acb99fcc889004c9a5786863ff242b2490397f258b12763a631a6",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-39931",
+      "ra": 260.93820747129456,
+      "dec": 65.82679710229961,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.20865011667659,
+      "sep_arcsec": 34.219852050114326,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.938207471295&dec=65.826797102300&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "e49d0747886aa0c05fb8fa9f04947418c44f7a34b983f7450f0e0ed2beae1408",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 11
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 22
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "8972f388e68a162bb4de6196faae591ba3dffb4ce522e38e44f9ab18e7770efc",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-40132",
+      "ra": 260.93529414369425,
+      "dec": 65.82132641018691,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 19.699113135472533,
+      "sep_arcsec": 35.43012405760433,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.935294143694&dec=65.821326410187&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "ee5aa1276f9373c8ea0dd377e9c823b474d7e7b3a360486968ac58b89b12fc86",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 14
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 28
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "b6e84a9d9117c5132555203159c895cdf6c534cbb06bbbe0aa4bdde264d81ba1",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-32466",
+      "ra": 260.9213044154833,
+      "dec": 65.81121954504755,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.100615876451332,
+      "sep_arcsec": 56.13482734974629,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.921304415483&dec=65.811219545048&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "4556f34b9c5ac15f286aec958fa858dee49a1c7dae21d8d5fa57cba7eded3c20",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "8cf0d47b8ef91203a3f9569150c0bc008321bf414c139e6f6143e5c22babd361",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-39949",
+      "ra": 260.95851800240416,
+      "dec": 65.82405135639544,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.13980073401162,
+      "sep_arcsec": 64.80867741182811,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.958518002404&dec=65.824051356395&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "512ef83780bda988e39d10587a1e5971d68e8ee6615000d3822de798ee8a523f",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-40139",
+      "ra": 260.9383061251883,
+      "dec": 65.81438102847908,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.97001720986481,
+      "sep_arcsec": 55.81320248981659,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.938306125188&dec=65.814381028479&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "9ffb86ca124f3a0d437b2b2793fa11d5f66d1a0d30eef623acbd7c322ddbb7e3",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "03c7a7df65aaa549633c1be2667251ecbb1724d357748814286189b13f72000c",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-41883",
+      "ra": 260.9871306162408,
+      "dec": 65.82469892700875,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.783452309390192,
+      "sep_arcsec": 106.55813146634037,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.987130616241&dec=65.824698927009&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "97ee013dfde24f4d314950373f2c6ab7060d065a2ac5f6d99ef916b87b80cbc8",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-40130",
+      "ra": 260.91756323537413,
+      "dec": 65.81355655984407,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.580962471385313,
+      "sep_arcsec": 47.0982905380753,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.917563235374&dec=65.813556559844&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "66ad032fd91c75f107cda4381c54aa0fe754f4a7c5220ed505d855a67b66ca48",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "58f6436ecf1a3a7fecc5bf55c97b513c6c6fc175d11b74b6bda626d9670f9b6b",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-40804",
+      "ra": 260.91278011747687,
+      "dec": 65.83191216401222,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.0205160073447,
+      "sep_arcsec": 19.411576190165434,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.912780117477&dec=65.831912164012&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "8ad245281a40e1135382a34ffc2a0580fc092fa57e8eb755e9761d128ad706f1",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "c7626013859dd65b9c483f907c52d3ad54124a2992f6046c00cbac6058a264a8",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-38579",
+      "ra": 260.9548187950513,
+      "dec": 65.82147389855923,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.18012635907252,
+      "sep_arcsec": 61.53577042047296,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.954818795051&dec=65.821473898559&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "02321100ef40faa715813d9ce11c0594c071b6b96df3148550e97cafe8963c2c",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 10
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 20
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "4352ffdb0d95464b137bf7a7316baca65855e31efaff20ddac347bb02196e1b1",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-36753",
+      "ra": 260.8932303773164,
+      "dec": 65.8248459115108,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.45265889438024,
+      "sep_arcsec": 32.707244780681556,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.893230377316&dec=65.824845911511&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 892800",
+      "curl_exit": 0,
+      "fits_sha256": "6b1604cc6beac1449ca1541909dfe84bcbdbf06352add11c00f75a57b98b792c",
+      "accepted": false,
+      "error": "ValueError('mask')",
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-31439",
+      "ra": 260.8386814528783,
+      "dec": 65.81922011210438,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.18122395084905,
+      "sep_arcsec": 115.61635450387953,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.838681452878&dec=65.819220112104&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "f5282473669157b6e27d9fac13285175b8e952f38d911e77449f4cc55ba88a95",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 24
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        }
+      ],
+      "jpeg_sha256": "d48089425a63c85989ce38fb1296df19823c94209804c034a2cb1514275e965d",
+      "accepted": true,
+      "inference_included": true
+    },
+    {
+      "id": "DJA-NEP-36062",
+      "ra": 260.84379924237345,
+      "dec": 65.82935185709793,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 21.043078903355788,
+      "sep_arcsec": 105.42586007572964,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.843799242373&dec=65.829351857098&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 910080",
+      "curl_exit": 0,
+      "fits_sha256": "8bfdb49f6e47587013211a09be651879b010daab01e0e68d2c6c40ad88a9b665",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 22
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 44
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 16
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        }
+      ],
+      "jpeg_sha256": "e7883602b42752f6ea78b1b02928ab9bdaeb76fcd8f819ec2fff9bdd768249b8",
+      "accepted": true,
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-45247",
+      "ra": 260.96502824909453,
+      "dec": 65.83463121762013,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 20.01861471207669,
+      "sep_arcsec": 79.2092104076674,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.965028249095&dec=65.834631217620&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 887040",
+      "curl_exit": 0,
+      "fits_sha256": "4b541bdbcb2dd0c33672bb8f404cdce05104ae593faaf1d308b11f3fa4af20a3",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 8
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 4
+        }
+      ],
+      "jpeg_sha256": "df4bed707ea508ff1bb719e29b9f2939016feb2adef42968f9751cdfef95b777",
+      "accepted": true,
+      "inference_included": false
+    },
+    {
+      "id": "DJA-NEP-44255",
+      "ra": 260.8943095340294,
+      "dec": 65.84167403461228,
+      "group": "nominal",
+      "stratum": "PEARLS-J172340",
+      "f444w_mag_ab": 19.62066389108487,
+      "sep_arcsec": 62.255592717431135,
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.894309534029&dec=65.841674034612&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+      "http": "200 898560",
+      "curl_exit": 0,
+      "fits_sha256": "f1a0fa2c2f92deccc0fe20867a4f9651023f7fa89919ddc99f147b4fbcb2547d",
+      "wcs_reference_ra": [
+        259.90243902439,
+        259.90243902439,
+        259.90243902439,
+        259.90243902439
+      ],
+      "scale_deg": [
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05,
+        1.3888888888888e-05
+      ],
+      "sci_wht_source": [
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 24
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 24
+        },
+        {
+          "TELESCOP": "JWST",
+          "INSTRUME": "NIRCAM",
+          "BUNIT": "10.0*nanoJansky",
+          "NDRIZIM": 12
+        }
+      ],
+      "jpeg_sha256": "9b255758bbeea22546c628d6605fa0a18750f4132c4472067124628b0376db99",
+      "accepted": true,
+      "inference_included": false
+    }
+  ]
+}

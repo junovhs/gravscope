@@ -1,0 +1,279 @@
+{
+  "count_by_group": {
+    "fresh_positive": 3,
+    "host_starburst": 2,
+    "opened_regression": 1,
+    "red_ring_transfer": 1,
+    "nominal": 39
+  },
+  "nominal_strata": {
+    "PEARLS-J172312": {
+      "match_sep_arcsec": 0.03394757817966153,
+      "ref_mag_ab": 19.43545258067536,
+      "matched_count": 13,
+      "mag_range_ab": [
+        19.49940803292227,
+        20.934433992898654
+      ],
+      "radius_arcsec": 180,
+      "mag_tolerance": 1.5
+    },
+    "PEARLS-J172244": {
+      "match_sep_arcsec": 0.5712533307614178,
+      "ref_mag_ab": 20.47156252477992,
+      "matched_count": 13,
+      "mag_range_ab": [
+        19.918738701601214,
+        21.44133384979917
+      ],
+      "radius_arcsec": 120,
+      "mag_tolerance": 1
+    },
+    "PEARLS-J172340": {
+      "match_sep_arcsec": 0.07826491698481025,
+      "ref_mag_ab": 20.211904376455042,
+      "matched_count": 13,
+      "mag_range_ab": [
+        19.699113135472533,
+        21.20865011667659
+      ],
+      "radius_arcsec": 120,
+      "mag_tolerance": 1
+    }
+  },
+  "old_input_vs_new": {
+    "PEARLS-J172312": {
+      "nearest_original_arcsec": 220.86853672021084,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "PEARLS-J172244": {
+      "nearest_original_arcsec": 281.4279285698107,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "PEARLS-J172340": {
+      "nearest_original_arcsec": 393.3099952589476,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "PEARLS-J172243": {
+      "nearest_original_arcsec": 485.6733760777991,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "PEARLS-J172245": {
+      "nearest_original_arcsec": 182.89476661652367,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "PEARLS-J172239": {
+      "nearest_original_arcsec": 7.162746116748207e-10,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "SPT0418-47": {
+      "nearest_original_arcsec": 78921.19059386499,
+      "nearest_original_id": "DIMA-GS14262.jpg",
+      "nearest_original_role": "train"
+    },
+    "DJA-NEP-23705": {
+      "nearest_original_arcsec": 225.99022409990857,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-38663": {
+      "nearest_original_arcsec": 86.66963415264983,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-23493": {
+      "nearest_original_arcsec": 308.2662636446875,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-42380": {
+      "nearest_original_arcsec": 111.19492412789188,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-33849": {
+      "nearest_original_arcsec": 380.6704771616095,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-21637": {
+      "nearest_original_arcsec": 251.7380657560818,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-41485": {
+      "nearest_original_arcsec": 394.36275779667403,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-25797": {
+      "nearest_original_arcsec": 284.4435519414139,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-43015": {
+      "nearest_original_arcsec": 266.36295732823817,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-34582": {
+      "nearest_original_arcsec": 67.43288426994147,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-37566": {
+      "nearest_original_arcsec": 50.04069041406724,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-42322": {
+      "nearest_original_arcsec": 353.58378460903776,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-37001": {
+      "nearest_original_arcsec": 240.64519511745527,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-53722": {
+      "nearest_original_arcsec": 268.5358275398871,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-50782": {
+      "nearest_original_arcsec": 177.54910258582194,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-53880": {
+      "nearest_original_arcsec": 274.5123047208719,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-53483": {
+      "nearest_original_arcsec": 263.79738461179767,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-53795": {
+      "nearest_original_arcsec": 269.8843414425678,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-52279": {
+      "nearest_original_arcsec": 216.15148226987472,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-53492": {
+      "nearest_original_arcsec": 259.9899140239944,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-51162": {
+      "nearest_original_arcsec": 186.32542893749076,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-51415": {
+      "nearest_original_arcsec": 195.55957545676182,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-54190": {
+      "nearest_original_arcsec": 283.0747245020807,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-50984": {
+      "nearest_original_arcsec": 180.97909459921365,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-53236": {
+      "nearest_original_arcsec": 251.13997595000035,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-52790": {
+      "nearest_original_arcsec": 237.61850569452804,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-37326": {
+      "nearest_original_arcsec": 348.8961967319466,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-40903": {
+      "nearest_original_arcsec": 403.69111158314195,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-37574": {
+      "nearest_original_arcsec": 444.14297413620363,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-42595": {
+      "nearest_original_arcsec": 336.3319367330166,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-40138": {
+      "nearest_original_arcsec": 391.62157091563915,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-39931": {
+      "nearest_original_arcsec": 425.5830050169348,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-40132": {
+      "nearest_original_arcsec": 427.8601665283574,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-32466": {
+      "nearest_original_arcsec": 423.0239209004617,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-40139": {
+      "nearest_original_arcsec": 441.1827843823061,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-40130": {
+      "nearest_original_arcsec": 414.43417750233175,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-40804": {
+      "nearest_original_arcsec": 384.35920995414045,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-38579": {
+      "nearest_original_arcsec": 454.8251820529098,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    },
+    "DJA-NEP-31439": {
+      "nearest_original_arcsec": 301.9172705733072,
+      "nearest_original_id": "PEARLS-J172238.jpg",
+      "nearest_original_role": "test"
+    }
+  },
+  "nearest_arcsec_fresh_non_regression": 50.04069041406724,
+  "full_cutout_mask_rejections": 26,
+  "total_acquisition_attempts": 76
+}

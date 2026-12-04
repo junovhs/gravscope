@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T02:16:23.846Z",
-  "valid_until": "2026-12-04T03:00:23.847Z",
-  "state": "working",
+  "observed_at": "2026-12-04T02:32:46.743Z",
+  "valid_until": "2026-12-04T03:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,32 +16,43 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Independent PEARLS validation",
-      "state": "working",
-      "detail": "Use published lens examples and same-survey galaxy cutouts at a fixed review budget."
+      "title": "Established-pipeline validation",
+      "state": "queued",
+      "detail": "Build a fresh compact and faint lens holdout; attempt a longer official fit without simultaneous inference."
+    },
+    {
+      "title": "BEACON discovery",
+      "state": "queued",
+      "detail": "Custom detection remains stopped. No field has been cleared by an established pipeline."
     }
   ],
   "results": [
+    {
+      "title": "One of three PEARLS controls reached the top five",
+      "detail": "Frozen AnomalyMatch scored 46 images. Published lenses ranked 4th, 9th and 20th out of 44 same-survey stamps.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1830/README.md",
+      "at": "2026-12-04T02:32:46.743Z"
+    },
+    {
+      "title": "Known red ring recovered in a separate check",
+      "detail": "SPT0418−47 ranked fifth versus 39 PEARLS comparators. No new lens advanced.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1830/README.md",
+      "at": "2026-12-04T02:32:46.743Z"
+    },
+    {
+      "title": "Longer fit stopped before saving weights",
+      "detail": "The 250-step run was killed after at least 86 iterations. No result from that model was counted.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1830/README.md",
+      "at": "2026-12-04T02:32:46.743Z"
+    },
     {
       "title": "AnomalyMatch ran on real Webb images",
       "detail": "129 scored inputs and 10 alerts inspected; no new lens advanced.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1730/README.md",
       "at": "2026-12-04T01:32:39.495Z"
-    },
-    {
-      "title": "Held-out PEARLS control missed the budget",
-      "detail": "Rank 36/129 at a fixed top-10 review budget. Validation has not passed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1730/README.md",
-      "at": "2026-12-04T01:32:39.495Z"
-    },
-    {
-      "title": "Custom detection stopped",
-      "detail": "34 preliminary fields and five bounded passes are preserved as historical, unvalidated work.",
-      "href": "https://github.com/junovhs/gravscope/issues/3#issuecomment-7397514568",
-      "at": "2026-12-04T01:32:39.495Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -345,11 +356,6 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T02:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Testing the frozen ESA AnomalyMatch model on new published PEARLS lenses and comparison images from the same survey.",
-    "changed_at": "2026-12-04T02:16:23.846Z",
-    "valid_until": "2026-12-04T03:00:23.847Z"
-  }
+  "next_checkpoint_at": "2026-12-04T03:30:00Z",
+  "coordinator": null
 }
