@@ -1,0 +1,76 @@
+[
+  {
+    "key": "compact_b7",
+    "id": "COSJ100018+022138",
+    "tile": "B7",
+    "cowls_model_row": {
+      "score": "M25",
+      "ra": "150.07693452226474",
+      "dec": "2.3607571280031108",
+      "einstein_radius": "0.3832509558574795",
+      "lens_spec_z": "1.53",
+      "F115W_source_magnitude_ab": "22.38171467481702"
+    },
+    "nearest_prior_staged_positive_id": "positive:64",
+    "nearest_prior_staged_positive_arcsec": 0.0017791013723918766,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 0.24297220952634627,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.018982310479236077,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 0.42785341111144026,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.01495943720751041,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 1.0338448229381432,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.004327812043692028,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 1.4008117911120368,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.005213997792115175,
+        "annulus_valid_n": 1972
+      }
+    }
+  },
+  {
+    "key": "double_b7",
+    "id": "COSJ095950+022057",
+    "tile": "B7",
+    "cowls_model_row": {
+      "score": "M25",
+      "ra": "149.96143032013242",
+      "dec": "2.349411544212197",
+      "einstein_radius": "1.0403317706496362",
+      "lens_spec_z": "0.9392737746238708",
+      "F115W_source_magnitude_ab": "25.318300993636235"
+    },
+    "nearest_prior_staged_positive_id": "positive:59",
+    "nearest_prior_staged_positive_arcsec": 0.0020045731737175208,
+    "diagnostic": {
+      "f115w": {
+        "core_mean_minus_local_background_MJy_sr": 1.5055204653135696,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.01913221422088119,
+        "annulus_valid_n": 1972
+      },
+      "f150w": {
+        "core_mean_minus_local_background_MJy_sr": 2.3268282728932177,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.01582562505895023,
+        "annulus_valid_n": 1972
+      },
+      "f277w": {
+        "core_mean_minus_local_background_MJy_sr": 4.387240302083074,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.010255743613446056,
+        "annulus_valid_n": 1972
+      },
+      "f444w": {
+        "core_mean_minus_local_background_MJy_sr": 3.3837274737409895,
+        "annulus_pixel_MAD_sigma_MJy_sr": 0.008856552771338204,
+        "annulus_valid_n": 1972
+      }
+    }
+  }
+]
