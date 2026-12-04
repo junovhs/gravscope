@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:28:38.253Z",
+  "observed_at": "2026-12-04T00:32:49.706Z",
   "valid_until": "2026-12-04T01:13:38.253Z",
   "state": "working",
-  "active_agents": 0,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 31,
     "published_fields": 36,
@@ -194,15 +194,16 @@
       "assignment": "One measured foreground within 2 arcsec of 17 sources. Four native bands did not support the predicted repeat.",
       "state": "finished",
       "changed_at": "2026-12-03T23:42:30.253Z"
+    },
+    {
+      "id": "beacon1526n-1630",
+      "title": "BEACON 1526+3560",
+      "assignment": "Review the northern field and two published distant-source neighborhoods.",
+      "changed_at": "2026-12-04T00:32:49.706Z",
+      "state": "running"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T20:26:17.871Z",
-      "agent": "NEXUS and Euclid overlap",
-      "event": "Started",
-      "detail": "Inspecting covered Webb and Euclid data around infrared-selected objects, optical comparisons and separate published controls."
-    },
     {
       "at": "2026-12-03T20:26:39.297Z",
       "agent": "Earlier BEACON sky, second pass",
@@ -340,6 +341,12 @@
       "agent": "PRIMER-UDS spectrum-first pilot",
       "event": "Finished",
       "detail": "One measured foreground within 2 arcsec of 17 sources. Four native bands did not support the predicted repeat."
+    },
+    {
+      "at": "2026-12-04T00:32:49.706Z",
+      "agent": "BEACON 1526+3560",
+      "event": "Started",
+      "detail": "Review the northern field and two published distant-source neighborhoods."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
