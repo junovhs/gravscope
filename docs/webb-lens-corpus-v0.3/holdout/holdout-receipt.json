@@ -1,0 +1,137 @@
+{
+  "system": "SGAS1723",
+  "position_icrs_deg": [
+    260.9016916667,
+    34.198525
+  ],
+  "width_arcsec": 16.0,
+  "n": 224,
+  "products": {
+    "f115w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f115w_i2d.fits",
+      "actual_bytes": 625884480,
+      "expected_bytes": 625884480,
+      "transfer": [
+        "200 625884480 https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f115w_i2d.fits"
+      ],
+      "sha256": "af70e6a0acbcf69fc844e6120d5c2de7475878b97e958158869fe2efc65b2fee",
+      "native_shape": [
+        4850,
+        4607
+      ],
+      "native_scale_arcsec": [
+        0.030744589792951395,
+        0.030744589792951395
+      ],
+      "valid_sci_wht": 50176,
+      "total": 50176,
+      "fits_last_hdu_verified": true,
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr",
+      "native_box_zero_index_xyxy": [
+        949,
+        1125,
+        1597,
+        1774
+      ]
+    },
+    "f150w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f150w_i2d.fits",
+      "actual_bytes": 625884480,
+      "expected_bytes": 625884480,
+      "transfer": [
+        "200 625884480 https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f150w_i2d.fits"
+      ],
+      "sha256": "1a0a655032b22f535bdde0a52033f0672e5b14cde9a2574b39f71364462994eb",
+      "native_shape": [
+        4850,
+        4607
+      ],
+      "native_scale_arcsec": [
+        0.03074559660283068,
+        0.03074559660283068
+      ],
+      "valid_sci_wht": 50176,
+      "total": 50176,
+      "fits_last_hdu_verified": true,
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr",
+      "native_box_zero_index_xyxy": [
+        949,
+        1125,
+        1597,
+        1774
+      ]
+    },
+    "f277w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f277w_i2d.fits",
+      "actual_bytes": 144000000,
+      "expected_bytes": 144000000,
+      "transfer": [
+        "200 144000000 https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f277w_i2d.fits"
+      ],
+      "sha256": "84c16a0c76984391540cf2c8e824f2822ccdd4d64f2c75af9c3f44750d05c53a",
+      "native_shape": [
+        2328,
+        2206
+      ],
+      "native_scale_arcsec": [
+        0.06299958590130418,
+        0.06299958590130418
+      ],
+      "valid_sci_wht": 50176,
+      "total": 50176,
+      "fits_last_hdu_verified": true,
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr",
+      "native_box_zero_index_xyxy": [
+        425,
+        525,
+        743,
+        843
+      ]
+    },
+    "f444w": {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f444w_i2d.fits",
+      "actual_bytes": 143939520,
+      "expected_bytes": 143939520,
+      "transfer": [
+        "200 143939520 https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o009_t009_nircam_clear-f444w_i2d.fits"
+      ],
+      "sha256": "921513c129fa4e2b086c38783016deb4b7f622478eb65b8baabdf5dadaaa0cd4",
+      "native_shape": [
+        2328,
+        2205
+      ],
+      "native_scale_arcsec": [
+        0.06300464148371628,
+        0.06300464148371628
+      ],
+      "valid_sci_wht": 50176,
+      "total": 50176,
+      "fits_last_hdu_verified": true,
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr",
+      "native_box_zero_index_xyxy": [
+        424,
+        525,
+        743,
+        843
+      ]
+    }
+  },
+  "complete_four_band": true,
+  "physically_unique_holdout_count": 1,
+  "role": "group-scale independent local stress reserve; not compact; no preview or scoring",
+  "artifacts": {
+    "sgas1723-original-cutout-planes.fits.gz": {
+      "sha256": "711dad7f4785259b8d3178da3bff7476e0e126c1a11f31dd7225d4fecb484e6e",
+      "bytes": 7082514
+    },
+    "sgas1723-16arcsec-stress-reserve.png": {
+      "sha256": "555b5295fc9e40cf9bba37a6de70308ee97da39294c1a2d8f5315cfef8986cd6",
+      "bytes": 105601
+    }
+  },
+  "rgb_method": "clip per band 2\u201399.8 percentiles, midtone transfer with alpha 0.27/0.25/0.23/0.25, red 0.3 F277+0.7 F444, green equal F150/F277, blue 0.7 F115+0.3 F150"
+}

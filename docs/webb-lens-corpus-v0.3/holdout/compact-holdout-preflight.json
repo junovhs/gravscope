@@ -1,0 +1,17 @@
+{
+  "scope": "Published Euclid A, excluding catalog large-system warnings; archive polygon search only, no detection, compactness or science/WHT claim.",
+  "rows_grade_a_no_large_warning": 5988,
+  "author_footprint_rows": 3663,
+  "recognized_relevant_products": 3182,
+  "sgas1723_geometry_control_matches": [
+    "jw01355-o009_t009_nircam_clear-f115w_i2d.fits.gz",
+    "jw01355-o009_t009_nircam_clear-f150w_i2d.fits.gz",
+    "jw01355-o009_t009_nircam_clear-f277w_i2d.fits.gz",
+    "jw01355-o009_t009_nircam_clear-f444w_i2d.fits.gz"
+  ],
+  "any_band_crossmatches": 0,
+  "four_same_association_crossmatches": 0,
+  "train_coord_count": 226,
+  "published_author_coord_count": 614015,
+  "data": []
+}

@@ -1,0 +1,16 @@
+test_comparison_label_still_provisional (test_corpus_packing.PackingTests.test_comparison_label_still_provisional) ... ok
+test_empty (test_corpus_packing.PackingTests.test_empty) ... ok
+test_fixture_complete (test_corpus_packing.PackingTests.test_fixture_complete) ... ok
+test_parent_hints_not_native_ids (test_corpus_packing.PackingTests.test_parent_hints_not_native_ids) ... ok
+test_raw_csv_v02_cli_fails (test_corpus_packing.PackingTests.test_raw_csv_v02_cli_fails) ... ok
+test_raw_manifest_wrong_schema (test_corpus_packing.PackingTests.test_raw_manifest_wrong_schema) ... ok
+test_unlabeled_blocks_overlap (test_corpus_packing.PackingTests.test_unlabeled_blocks_overlap) ... ok
+test_unlabeled_missing_extent (test_corpus_packing.PackingTests.test_unlabeled_missing_extent) ... ok
+test_unlabeled_not_reclassified (test_corpus_packing.PackingTests.test_unlabeled_not_reclassified) ... ok
+test_wrong_count (test_corpus_packing.PackingTests.test_wrong_count) ... ok
+test_zero_geometry_is_not_tested (test_corpus_packing.PackingTests.test_zero_geometry_is_not_tested) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

@@ -1,0 +1,1458 @@
+{
+  "url": "https://zenodo.org/records/19147582/files/training_images.zip?download=1",
+  "archive_size": 40792004415,
+  "etag": null,
+  "modified": null,
+  "verified": 48,
+  "requested": 48,
+  "members": [
+    {
+      "filename": "cosmos_jw01727-o104_t110_nircam_clear-150.19895240176828-2.054460595592973.png",
+      "ra_icrs_deg": 150.19895240176828,
+      "dec_icrs_deg": 2.054460595592973,
+      "seg_area_px": 117,
+      "width_detection_pixels": 21.359251961923153,
+      "observational_parent": "jw01727-o104_t110",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 61.38856918273999,
+      "known_exclusion_arcsec": 16.51032719033479,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o104_t110_nircam_clear-150.19895240176828-2.054460595592973.png",
+      "bytes": 67334,
+      "compressed_bytes": 66965,
+      "header_offset": 14646862225,
+      "crc32": "13bd53b7",
+      "ranges": [
+        {
+          "range": "bytes 14646862225-14646933285/40792004415",
+          "status": 206,
+          "received": 71061
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "bf35f1e3f0888d909c68d5dac2780748336b612d5d72ed1f45ef81f8de51afb3",
+      "saved_as": "cosmos_jw01727-o104_t110_nircam_clear-150.19895240176828-2.054460595592973.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o156_t077_nircam_clear-150.1271529648354-2.178339120822961.png",
+      "ra_icrs_deg": 150.1271529648354,
+      "dec_icrs_deg": 2.178339120822961,
+      "seg_area_px": 40,
+      "width_detection_pixels": 12.488868813069399,
+      "observational_parent": "jw01727-o156_t077",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 77.6372775073062,
+      "known_exclusion_arcsec": 15.883096382707055,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o156_t077_nircam_clear-150.1271529648354-2.178339120822961.png",
+      "bytes": 61639,
+      "compressed_bytes": 60647,
+      "header_offset": 37661888843,
+      "crc32": "0080a236",
+      "ranges": [
+        {
+          "range": "bytes 37661888843-37661953585/40792004415",
+          "status": 206,
+          "received": 64743
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "7a0bb6db7c6d211412b0740e57f0b22611c40668e65a89c771ff3c705ca835ad",
+      "saved_as": "cosmos_jw01727-o156_t077_nircam_clear-150.1271529648354-2.178339120822961.png",
+      "status": "verified"
+    },
+    {
+      "filename": "astrodeep_jw01727-o056_t068_nircam_clear-150.109903-2.276016.png",
+      "ra_icrs_deg": 150.109903,
+      "dec_icrs_deg": 2.276016,
+      "seg_area_px": 107,
+      "width_detection_pixels": 20.426078510458233,
+      "observational_parent": "jw01727-o056_t068",
+      "catalogue": "astrodeep",
+      "nearest_known_as_listed_arcsec": 43.5813818247615,
+      "known_exclusion_arcsec": 16.444341862779382,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/astrodeep_jw01727-o056_t068_nircam_clear-150.109903-2.276016.png",
+      "bytes": 72034,
+      "compressed_bytes": 71751,
+      "header_offset": 17969329154,
+      "crc32": "523a81d1",
+      "ranges": [
+        {
+          "range": "bytes 17969329154-17969405000/40792004415",
+          "status": 206,
+          "received": 75847
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "b0056744cdaedddaaae84971a4d4fb029d9e7fdb4a228b2988c39f514248e12b",
+      "saved_as": "astrodeep_jw01727-o056_t068_nircam_clear-150.109903-2.276016.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o144_t120_nircam_clear-150.17929952703506-1.8763687380652176.png",
+      "ra_icrs_deg": 150.17929952703506,
+      "dec_icrs_deg": 1.8763687380652176,
+      "seg_area_px": 66,
+      "width_detection_pixels": 16.042242454831392,
+      "observational_parent": "jw01727-o144_t120",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 40.26743292773503,
+      "known_exclusion_arcsec": 16.134357842525,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o144_t120_nircam_clear-150.17929952703506-1.8763687380652176.png",
+      "bytes": 56358,
+      "compressed_bytes": 55636,
+      "header_offset": 33092461463,
+      "crc32": "14bc9f4a",
+      "ranges": [
+        {
+          "range": "bytes 33092461463-33092521194/40792004415",
+          "status": 206,
+          "received": 59732
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "3049e2eb966462d8b1b70be55e323c0698649701a5b8fd09547e35b410f02533",
+      "saved_as": "cosmos_jw01727-o144_t120_nircam_clear-150.17929952703506-1.8763687380652176.png",
+      "status": "verified"
+    },
+    {
+      "filename": "astrodeep_jw01727-o018_t066_nircam_clear-150.157774-2.432894.png",
+      "ra_icrs_deg": 150.157774,
+      "dec_icrs_deg": 2.432894,
+      "seg_area_px": 42,
+      "width_detection_pixels": 12.797282385005042,
+      "observational_parent": "jw01727-o018_t066",
+      "catalogue": "astrodeep",
+      "nearest_known_as_listed_arcsec": 63.047988403546924,
+      "known_exclusion_arcsec": 15.904904515519622,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/astrodeep_jw01727-o018_t066_nircam_clear-150.157774-2.432894.png",
+      "bytes": 59331,
+      "compressed_bytes": 58118,
+      "header_offset": 15796660316,
+      "crc32": "50bc5b9f",
+      "ranges": [
+        {
+          "range": "bytes 15796660316-15796722529/40792004415",
+          "status": 206,
+          "received": 62214
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "6a7e2fe3ec263b80d4cb89e8b9d8963becb782103d4d003c0d380b7697e75ca7",
+      "saved_as": "astrodeep_jw01727-o018_t066_nircam_clear-150.157774-2.432894.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o078_t006_nircam_clear-149.7414630091538-2.155806264332637.png",
+      "ra_icrs_deg": 149.7414630091538,
+      "dec_icrs_deg": 2.155806264332637,
+      "seg_area_px": 111,
+      "width_detection_pixels": 20.8043713612887,
+      "observational_parent": "jw01727-o078_t006",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 46.96330905599418,
+      "known_exclusion_arcsec": 16.471091206789044,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o078_t006_nircam_clear-149.7414630091538-2.155806264332637.png",
+      "bytes": 62804,
+      "compressed_bytes": 62446,
+      "header_offset": 3032923423,
+      "crc32": "2d022e5f",
+      "ranges": [
+        {
+          "range": "bytes 3032923423-3032989964/40792004415",
+          "status": 206,
+          "received": 66542
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "8c022b5778ba6f632ee7dd6d9921755d716f4f8bc31ee3bc1e26ae4c9cbc32fa",
+      "saved_as": "cosmos_jw01727-o078_t006_nircam_clear-149.7414630091538-2.155806264332637.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o137_t095_nircam_clear-150.0880148210582-1.9160703590946129.png",
+      "ra_icrs_deg": 150.0880148210582,
+      "dec_icrs_deg": 1.9160703590946129,
+      "seg_area_px": 96,
+      "width_detection_pixels": 19.34767237039479,
+      "observational_parent": "jw01727-o137_t095",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 72.0545788324834,
+      "known_exclusion_arcsec": 16.368087033328177,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o137_t095_nircam_clear-150.0880148210582-1.9160703590946129.png",
+      "bytes": 62448,
+      "compressed_bytes": 61920,
+      "header_offset": 29471684865,
+      "crc32": "3aea395d",
+      "ranges": [
+        {
+          "range": "bytes 29471684865-29471750880/40792004415",
+          "status": 206,
+          "received": 66016
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "4cf19becd657a763ce7930ed7fd7b2e903b71a9d290cd00221cb9b7b0a041f4a",
+      "saved_as": "cosmos_jw01727-o137_t095_nircam_clear-150.0880148210582-1.9160703590946129.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o141_t111_nircam_clear-150.15030222366332-1.9058420655325017.png",
+      "ra_icrs_deg": 150.15030222366332,
+      "dec_icrs_deg": 1.9058420655325017,
+      "seg_area_px": 57,
+      "width_detection_pixels": 14.908382810614702,
+      "observational_parent": "jw01727-o141_t111",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 20.185447260047628,
+      "known_exclusion_arcsec": 16.05418185819106,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o141_t111_nircam_clear-150.15030222366332-1.9058420655325017.png",
+      "bytes": 62471,
+      "compressed_bytes": 61681,
+      "header_offset": 31668723735,
+      "crc32": "04009e1d",
+      "ranges": [
+        {
+          "range": "bytes 31668723735-31668789511/40792004415",
+          "status": 206,
+          "received": 65777
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "82833dddfb4de649fc8b59c3242f26cb9d87c0ef037e5f439b3f083e3d3d6632",
+      "saved_as": "cosmos_jw01727-o141_t111_nircam_clear-150.15030222366332-1.9058420655325017.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o151_t151_nircam_clear-150.34214015074286-1.866811381497533.png",
+      "ra_icrs_deg": 150.34214015074286,
+      "dec_icrs_deg": 1.866811381497533,
+      "seg_area_px": 66,
+      "width_detection_pixels": 16.042242454831392,
+      "observational_parent": "jw01727-o151_t151",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 34.31518593909726,
+      "known_exclusion_arcsec": 16.134357842525,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o151_t151_nircam_clear-150.34214015074286-1.866811381497533.png",
+      "bytes": 57751,
+      "compressed_bytes": 56951,
+      "header_offset": 36154800157,
+      "crc32": "4792b434",
+      "ranges": [
+        {
+          "range": "bytes 36154800157-36154861203/40792004415",
+          "status": 206,
+          "received": 61047
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "93067a7110a1cde5fd8cad7592adaac78dcf89ef8a142a8d81b59c6cc788d60f",
+      "saved_as": "cosmos_jw01727-o151_t151_nircam_clear-150.34214015074286-1.866811381497533.png",
+      "status": "verified"
+    },
+    {
+      "filename": "astrodeep_jw01727-o097_t085_nircam_clear-150.134405-2.188436.png",
+      "ra_icrs_deg": 150.134405,
+      "dec_icrs_deg": 2.188436,
+      "seg_area_px": 44,
+      "width_detection_pixels": 13.098436114783443,
+      "observational_parent": "jw01727-o097_t085",
+      "catalogue": "astrodeep",
+      "nearest_known_as_listed_arcsec": 35.44038526669202,
+      "known_exclusion_arcsec": 15.926199299970214,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/astrodeep_jw01727-o097_t085_nircam_clear-150.134405-2.188436.png",
+      "bytes": 54210,
+      "compressed_bytes": 52959,
+      "header_offset": 20293285228,
+      "crc32": "738fd03d",
+      "ranges": [
+        {
+          "range": "bytes 20293285228-20293342282/40792004415",
+          "status": 206,
+          "received": 57055
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "8cf590c6a5e9d2dd5a8bf9c5ca0bcf19f3de90410005ae24eac69298e8d33f21",
+      "saved_as": "astrodeep_jw01727-o097_t085_nircam_clear-150.134405-2.188436.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10579680730046-1.896511715391344.png",
+      "ra_icrs_deg": 150.10579680730046,
+      "dec_icrs_deg": 1.896511715391344,
+      "seg_area_px": 119,
+      "width_detection_pixels": 21.541036107495408,
+      "observational_parent": "jw01727-o140_t104",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 22.910427462773598,
+      "known_exclusion_arcsec": 16.52318127053943,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10579680730046-1.896511715391344.png",
+      "bytes": 73596,
+      "compressed_bytes": 73312,
+      "header_offset": 31069013195,
+      "crc32": "ac339d6e",
+      "ranges": [
+        {
+          "range": "bytes 31069013195-31069090602/40792004415",
+          "status": 206,
+          "received": 77408
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "12d70162b31ff9690ea937b6546a274f187fcb9bb4954a7ea17c0e99b0d8c826",
+      "saved_as": "cosmos_jw01727-o140_t104_nircam_clear-150.10579680730046-1.896511715391344.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o091_t061_nircam_clear-150.04512765082228-2.2105863356015387.png",
+      "ra_icrs_deg": 150.04512765082228,
+      "dec_icrs_deg": 2.2105863356015387,
+      "seg_area_px": 128,
+      "width_detection_pixels": 22.340767702480232,
+      "observational_parent": "jw01727-o091_t061",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 28.70752245895421,
+      "known_exclusion_arcsec": 16.579730833933716,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243600,
+      "member": "training_images/cosmos_jw01727-o091_t061_nircam_clear-150.04512765082228-2.2105863356015387.png",
+      "bytes": 67807,
+      "compressed_bytes": 67560,
+      "header_offset": 8859782784,
+      "crc32": "7fa125a7",
+      "ranges": [
+        {
+          "range": "bytes 8859782784-8859854439/40792004415",
+          "status": 206,
+          "received": 71656
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "7e4ddba374187af5a01ea7e10fb11a7293d8c258950c780916fd68f2ac9aabf1",
+      "saved_as": "cosmos_jw01727-o091_t061_nircam_clear-150.04512765082228-2.2105863356015387.png",
+      "status": "verified"
+    },
+    {
+      "filename": "astrodeep_jw01727-o054_t060_nircam_clear-150.055955-2.240345.png",
+      "ra_icrs_deg": 150.055955,
+      "dec_icrs_deg": 2.240345,
+      "seg_area_px": 178,
+      "width_detection_pixels": 26.34529762260726,
+      "observational_parent": "jw01727-o054_t060",
+      "catalogue": "astrodeep",
+      "nearest_known_as_listed_arcsec": 86.48799548339117,
+      "known_exclusion_arcsec": 16.862893860132342,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/astrodeep_jw01727-o054_t060_nircam_clear-150.055955-2.240345.png",
+      "bytes": 64677,
+      "compressed_bytes": 64482,
+      "header_offset": 17312411329,
+      "crc32": "c4ef6116",
+      "ranges": [
+        {
+          "range": "bytes 17312411329-17312479906/40792004415",
+          "status": 206,
+          "received": 68578
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "00d44f9abe37f0f1d16e35d41980a754a5d03cb67458cd3ea34aa7889ee36f1b",
+      "saved_as": "astrodeep_jw01727-o054_t060_nircam_clear-150.055955-2.240345.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o115_t007_nircam_clear-149.7496889710728-2.1236137079611024.png",
+      "ra_icrs_deg": 149.7496889710728,
+      "dec_icrs_deg": 2.1236137079611024,
+      "seg_area_px": 160,
+      "width_detection_pixels": 24.977737626138797,
+      "observational_parent": "jw01727-o115_t007",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 103.55594141588473,
+      "known_exclusion_arcsec": 16.76619276541411,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o115_t007_nircam_clear-149.7496889710728-2.1236137079611024.png",
+      "bytes": 69028,
+      "compressed_bytes": 68864,
+      "header_offset": 20109664121,
+      "crc32": "c4617902",
+      "ranges": [
+        {
+          "range": "bytes 20109664121-20109737080/40792004415",
+          "status": 206,
+          "received": 72960
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "fa13a6b12366dbe79670888e909a4ca894903fa385caf42b807a16b6c7b2a4e5",
+      "saved_as": "cosmos_jw01727-o115_t007_nircam_clear-149.7496889710728-2.1236137079611024.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o004_t010_nircam_clear-149.9155101021911-2.539377209226577.png",
+      "ra_icrs_deg": 149.9155101021911,
+      "dec_icrs_deg": 2.539377209226577,
+      "seg_area_px": 312,
+      "width_detection_pixels": 34.87951239616815,
+      "observational_parent": "jw01727-o004_t010",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 18.551066444818755,
+      "known_exclusion_arcsec": 17.466353973981075,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o004_t010_nircam_clear-149.9155101021911-2.539377209226577.png",
+      "bytes": 56976,
+      "compressed_bytes": 56986,
+      "header_offset": 638188840,
+      "crc32": "ddd106e7",
+      "ranges": [
+        {
+          "range": "bytes 638188840-638249921/40792004415",
+          "status": 206,
+          "received": 61082
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "93ffc8005399a04ae5d546e3d977ded2bffa782964573da5535cf3aa8a840323",
+      "saved_as": "cosmos_jw01727-o004_t010_nircam_clear-149.9155101021911-2.539377209226577.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o098_t086_nircam_clear-150.09332054989716-2.021874969850074.png",
+      "ra_icrs_deg": 150.09332054989716,
+      "dec_icrs_deg": 2.021874969850074,
+      "seg_area_px": 300,
+      "width_detection_pixels": 34.20217583320439,
+      "observational_parent": "jw01727-o098_t086",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 76.72531516245127,
+      "known_exclusion_arcsec": 17.418459046299347,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o098_t086_nircam_clear-150.09332054989716-2.021874969850074.png",
+      "bytes": 60370,
+      "compressed_bytes": 60151,
+      "header_offset": 11540018268,
+      "crc32": "48f7f45b",
+      "ranges": [
+        {
+          "range": "bytes 11540018268-11540082514/40792004415",
+          "status": 206,
+          "received": 64247
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "3ff38b59b5baf5a808f7dfd5bc90986fe841ca3f9cbbb13e5195cadaa93a2724",
+      "saved_as": "cosmos_jw01727-o098_t086_nircam_clear-150.09332054989716-2.021874969850074.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o088_t046_nircam_clear-149.91190983096308-2.111909009303836.png",
+      "ra_icrs_deg": 149.91190983096308,
+      "dec_icrs_deg": 2.111909009303836,
+      "seg_area_px": 142,
+      "width_detection_pixels": 23.53083183860494,
+      "observational_parent": "jw01727-o088_t046",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 61.94149188676101,
+      "known_exclusion_arcsec": 16.663881076003786,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o088_t046_nircam_clear-149.91190983096308-2.111909009303836.png",
+      "bytes": 73454,
+      "compressed_bytes": 73278,
+      "header_offset": 7262260493,
+      "crc32": "076fcff7",
+      "ranges": [
+        {
+          "range": "bytes 7262260493-7262337866/40792004415",
+          "status": 206,
+          "received": 77374
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "f0b2ecbcf166d68b16397765ae488826f5e56b13076f5a53684cefef0798b42f",
+      "saved_as": "cosmos_jw01727-o088_t046_nircam_clear-149.91190983096308-2.111909009303836.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o136_t088_nircam_clear-150.05007323170318-1.8733989700405047.png",
+      "ra_icrs_deg": 150.05007323170318,
+      "dec_icrs_deg": 1.8733989700405047,
+      "seg_area_px": 155,
+      "width_detection_pixels": 24.584362842902244,
+      "observational_parent": "jw01727-o136_t088",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 66.88482858860152,
+      "known_exclusion_arcsec": 16.738376967736677,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o136_t088_nircam_clear-150.05007323170318-1.8733989700405047.png",
+      "bytes": 68326,
+      "compressed_bytes": 68074,
+      "header_offset": 28775374360,
+      "crc32": "48abe1fc",
+      "ranges": [
+        {
+          "range": "bytes 28775374360-28775446529/40792004415",
+          "status": 206,
+          "received": 72170
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "1feb63dfa72a0678ffbd7fe93fb3a1c5f02ea7bd1da37caf8f5a09cfb975ec8e",
+      "saved_as": "cosmos_jw01727-o136_t088_nircam_clear-150.05007323170318-1.8733989700405047.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o137_t095_nircam_clear-150.1226823746496-1.9713126786375423.png",
+      "ra_icrs_deg": 150.1226823746496,
+      "dec_icrs_deg": 1.9713126786375423,
+      "seg_area_px": 178,
+      "width_detection_pixels": 26.34529762260726,
+      "observational_parent": "jw01727-o137_t095",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 19.36699138897984,
+      "known_exclusion_arcsec": 16.862893860132342,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o137_t095_nircam_clear-150.1226823746496-1.9713126786375423.png",
+      "bytes": 58675,
+      "compressed_bytes": 58398,
+      "header_offset": 29376840809,
+      "crc32": "a9073263",
+      "ranges": [
+        {
+          "range": "bytes 29376840809-29376903302/40792004415",
+          "status": 206,
+          "received": 62494
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "885e029f6d509da0589f4b9026cdaa54cdcbea25dbc5529b0dee53acd016cbe6",
+      "saved_as": "cosmos_jw01727-o137_t095_nircam_clear-150.1226823746496-1.9713126786375423.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.96475639510322-2.497909912850343.png",
+      "ra_icrs_deg": 149.96475639510322,
+      "dec_icrs_deg": 2.497909912850343,
+      "seg_area_px": 142,
+      "width_detection_pixels": 23.53083183860494,
+      "observational_parent": "jw01727-o006_t018",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 64.95078457718783,
+      "known_exclusion_arcsec": 16.663881076003786,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o006_t018_nircam_clear-149.96475639510322-2.497909912850343.png",
+      "bytes": 71168,
+      "compressed_bytes": 70953,
+      "header_offset": 1226151338,
+      "crc32": "df9be7df",
+      "ranges": [
+        {
+          "range": "bytes 1226151338-1226226386/40792004415",
+          "status": 206,
+          "received": 75049
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "1f9a82bb2814737052aa81a228fb6241ae5f7e8c8d8a91828cf658f360a3d7b2",
+      "saved_as": "cosmos_jw01727-o006_t018_nircam_clear-149.96475639510322-2.497909912850343.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o119_t023_nircam_clear-149.78857223494086-2.0528745222309497.png",
+      "ra_icrs_deg": 149.78857223494086,
+      "dec_icrs_deg": 2.0528745222309497,
+      "seg_area_px": 206,
+      "width_detection_pixels": 28.34175361167329,
+      "observational_parent": "jw01727-o119_t023",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 75.36801119571774,
+      "known_exclusion_arcsec": 17.00406461695325,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o119_t023_nircam_clear-149.78857223494086-2.0528745222309497.png",
+      "bytes": 66273,
+      "compressed_bytes": 66023,
+      "header_offset": 21573391324,
+      "crc32": "cce6c2a2",
+      "ranges": [
+        {
+          "range": "bytes 21573391324-21573461442/40792004415",
+          "status": 206,
+          "received": 70119
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "19555c8b6e1726327338d77889b3052bb6a3a164dd34cf38bfebe460ca4c5dfc",
+      "saved_as": "cosmos_jw01727-o119_t023_nircam_clear-149.78857223494086-2.0528745222309497.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o123_t039_nircam_clear-149.88663065576736-2.0647478205590866.png",
+      "ra_icrs_deg": 149.88663065576736,
+      "dec_icrs_deg": 2.0647478205590866,
+      "seg_area_px": 267,
+      "width_detection_pixels": 32.26626814857326,
+      "observational_parent": "jw01727-o123_t039",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 48.098741443950615,
+      "known_exclusion_arcsec": 17.281569701143965,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o123_t039_nircam_clear-149.88663065576736-2.0647478205590866.png",
+      "bytes": 73075,
+      "compressed_bytes": 73031,
+      "header_offset": 22970181772,
+      "crc32": "1632c901",
+      "ranges": [
+        {
+          "range": "bytes 22970181772-22970258898/40792004415",
+          "status": 206,
+          "received": 77127
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "15579a6f33a66bf2986dc5a570eee5417bf5df7af71fe09efc46656524fae944",
+      "saved_as": "cosmos_jw01727-o123_t039_nircam_clear-149.88663065576736-2.0647478205590866.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o151_t151_nircam_clear-150.3610087120398-1.8729200090772264.png",
+      "ra_icrs_deg": 150.3610087120398,
+      "dec_icrs_deg": 1.8729200090772264,
+      "seg_area_px": 224,
+      "width_detection_pixels": 29.554057719513267,
+      "observational_parent": "jw01727-o151_t151",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 69.39226589941758,
+      "known_exclusion_arcsec": 17.089787462504646,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/cosmos_jw01727-o151_t151_nircam_clear-150.3610087120398-1.8729200090772264.png",
+      "bytes": 72377,
+      "compressed_bytes": 72291,
+      "header_offset": 36001178144,
+      "crc32": "11f87111",
+      "ranges": [
+        {
+          "range": "bytes 36001178144-36001254530/40792004415",
+          "status": 206,
+          "received": 76387
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "3a5f062cba93bc211c0150a64d1dd2d9f3dcf724cdcbc9a23a1a5c0434310395",
+      "saved_as": "cosmos_jw01727-o151_t151_nircam_clear-150.3610087120398-1.8729200090772264.png",
+      "status": "verified"
+    },
+    {
+      "filename": "astrodeep_jw01727-o156_t077_nircam_clear-150.119866-2.183755.png",
+      "ra_icrs_deg": 150.119866,
+      "dec_icrs_deg": 2.183755,
+      "seg_area_px": 250,
+      "width_detection_pixels": 31.222172032673498,
+      "observational_parent": "jw01727-o156_t077",
+      "catalogue": "astrodeep",
+      "nearest_known_as_listed_arcsec": 90.21448755003983,
+      "known_exclusion_arcsec": 17.20774095676764,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243601,
+      "member": "training_images/astrodeep_jw01727-o156_t077_nircam_clear-150.119866-2.183755.png",
+      "bytes": 71563,
+      "compressed_bytes": 71478,
+      "header_offset": 20381817859,
+      "crc32": "16f93e48",
+      "ranges": [
+        {
+          "range": "bytes 20381817859-20381893432/40792004415",
+          "status": 206,
+          "received": 75574
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "3c7196a1ea9ebcf2f08a9aa9a6d0b6b2542188c78e83f7cbff858fa4c13095fe",
+      "saved_as": "astrodeep_jw01727-o156_t077_nircam_clear-150.119866-2.183755.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.95604925823056-1.903844073464659.png",
+      "ra_icrs_deg": 149.95604925823056,
+      "dec_icrs_deg": 1.903844073464659,
+      "seg_area_px": 531,
+      "width_detection_pixels": 45.5030354169259,
+      "observational_parent": "jw01727-o132_t072",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 66.86583718552703,
+      "known_exclusion_arcsec": 18.217550490787993,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o132_t072_nircam_clear-149.95604925823056-1.903844073464659.png",
+      "bytes": 79419,
+      "compressed_bytes": 79434,
+      "header_offset": 27413034590,
+      "crc32": "b429a8dd",
+      "ranges": [
+        {
+          "range": "bytes 27413034590-27413118119/40792004415",
+          "status": 206,
+          "received": 83530
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "a6062a88ba134f7c69bc2030e8da4fad20aee9430e85d53b9d61a9c438de78fc",
+      "saved_as": "cosmos_jw01727-o132_t072_nircam_clear-149.95604925823056-1.903844073464659.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o117_t015_nircam_clear-149.74436541897086-2.052704781826764.png",
+      "ra_icrs_deg": 149.74436541897086,
+      "dec_icrs_deg": 2.052704781826764,
+      "seg_area_px": 498,
+      "width_detection_pixels": 44.06642101038176,
+      "observational_parent": "jw01727-o117_t015",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 56.52962859776876,
+      "known_exclusion_arcsec": 18.11596651190623,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o117_t015_nircam_clear-149.74436541897086-2.052704781826764.png",
+      "bytes": 76203,
+      "compressed_bytes": 76218,
+      "header_offset": 20902223645,
+      "crc32": "8b4e7c42",
+      "ranges": [
+        {
+          "range": "bytes 20902223645-20902303958/40792004415",
+          "status": 206,
+          "received": 80314
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "eeefcdd7736349d0adebb48dae688fea9a831b2bcb819fcb1ce9b3dc033ba6d4",
+      "saved_as": "cosmos_jw01727-o117_t015_nircam_clear-149.74436541897086-2.052704781826764.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o144_t120_nircam_clear-150.16623537918278-1.8328856468999064.png",
+      "ra_icrs_deg": 150.16623537918278,
+      "dec_icrs_deg": 1.8328856468999064,
+      "seg_area_px": 602,
+      "width_detection_pixels": 48.449729159845305,
+      "observational_parent": "jw01727-o144_t120",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 72.13338436558057,
+      "known_exclusion_arcsec": 18.425913203557823,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o144_t120_nircam_clear-150.16623537918278-1.8328856468999064.png",
+      "bytes": 76173,
+      "compressed_bytes": 76188,
+      "header_offset": 32863347905,
+      "crc32": "c6214fa5",
+      "ranges": [
+        {
+          "range": "bytes 32863347905-32863428188/40792004415",
+          "status": 206,
+          "received": 80284
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "707d662366d22d190b3913b00ea3210f7316da79027abb127c83864e557ebf7e",
+      "saved_as": "cosmos_jw01727-o144_t120_nircam_clear-150.16623537918278-1.8328856468999064.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o106_t118_nircam_clear-150.24199024670466-1.9736560178772664.png",
+      "ra_icrs_deg": 150.24199024670466,
+      "dec_icrs_deg": 1.9736560178772664,
+      "seg_area_px": 1516,
+      "width_detection_pixels": 76.88519295884727,
+      "observational_parent": "jw01727-o106_t118",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 79.0699514844085,
+      "known_exclusion_arcsec": 20.436604131403712,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o106_t118_nircam_clear-150.24199024670466-1.9736560178772664.png",
+      "bytes": 71442,
+      "compressed_bytes": 71457,
+      "header_offset": 15366658668,
+      "crc32": "77382a5a",
+      "ranges": [
+        {
+          "range": "bytes 15366658668-15366734220/40792004415",
+          "status": 206,
+          "received": 75553
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "308c18b6ccf2c2331b3911253e6b4167ae7ea2647634a6900833620e3c4a81f3",
+      "saved_as": "cosmos_jw01727-o106_t118_nircam_clear-150.24199024670466-1.9736560178772664.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o131_t071_nircam_clear-150.00910379351902-2.024290147504098.png",
+      "ra_icrs_deg": 150.00910379351902,
+      "dec_icrs_deg": 2.024290147504098,
+      "seg_area_px": 726,
+      "width_detection_pixels": 53.20609901858566,
+      "observational_parent": "jw01727-o131_t071",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 39.24055515458243,
+      "known_exclusion_arcsec": 18.76223934165248,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o131_t071_nircam_clear-150.00910379351902-2.024290147504098.png",
+      "bytes": 71493,
+      "compressed_bytes": 71508,
+      "header_offset": 26959630388,
+      "crc32": "19a65984",
+      "ranges": [
+        {
+          "range": "bytes 26959630388-26959705991/40792004415",
+          "status": 206,
+          "received": 75604
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "3b22eba2331d09662d439369784dcc047377f22b8ab34aa8342584d63e561878",
+      "saved_as": "cosmos_jw01727-o131_t071_nircam_clear-150.00910379351902-2.024290147504098.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o106_t118_nircam_clear-150.2282899404416-2.014348376679552.png",
+      "ra_icrs_deg": 150.2282899404416,
+      "dec_icrs_deg": 2.014348376679552,
+      "seg_area_px": 812,
+      "width_detection_pixels": 56.269249487354685,
+      "observational_parent": "jw01727-o106_t118",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 22.8806654962482,
+      "known_exclusion_arcsec": 18.978836788478617,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o106_t118_nircam_clear-150.2282899404416-2.014348376679552.png",
+      "bytes": 70657,
+      "compressed_bytes": 70618,
+      "header_offset": 15394270153,
+      "crc32": "96428310",
+      "ranges": [
+        {
+          "range": "bytes 15394270153-15394344866/40792004415",
+          "status": 206,
+          "received": 74714
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "2ec16e25d46add2bad7ebced4a9637d95254f663884c31c1766dca51c0ce556a",
+      "saved_as": "cosmos_jw01727-o106_t118_nircam_clear-150.2282899404416-2.014348376679552.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o150_t144_nircam_clear-150.27039239217473-1.7895545184002453.png",
+      "ra_icrs_deg": 150.27039239217473,
+      "dec_icrs_deg": 1.7895545184002453,
+      "seg_area_px": 533,
+      "width_detection_pixels": 45.58864797694175,
+      "observational_parent": "jw01727-o150_t144",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 35.02608111169721,
+      "known_exclusion_arcsec": 18.22360421296219,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o150_t144_nircam_clear-150.27039239217473-1.7895545184002453.png",
+      "bytes": 68611,
+      "compressed_bytes": 68584,
+      "header_offset": 35421601717,
+      "crc32": "508ffb41",
+      "ranges": [
+        {
+          "range": "bytes 35421601717-35421674396/40792004415",
+          "status": 206,
+          "received": 72680
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "fb5a122bc461b7be3705f4267d8bd236ca38f633d8d83b28d36496f9e8493269",
+      "saved_as": "cosmos_jw01727-o150_t144_nircam_clear-150.27039239217473-1.7895545184002453.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.8935556525805-2.1811742395528304.png",
+      "ra_icrs_deg": 149.8935556525805,
+      "dec_icrs_deg": 2.1811742395528304,
+      "seg_area_px": 1404,
+      "width_detection_pixels": 73.99061921943223,
+      "observational_parent": "jw01727-o084_t030",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 50.23767607395372,
+      "known_exclusion_arcsec": 20.231926859425222,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "nominal_random_review",
+      "selection_seed": 7415243602,
+      "member": "training_images/cosmos_jw01727-o084_t030_nircam_clear-149.8935556525805-2.1811742395528304.png",
+      "bytes": 83338,
+      "compressed_bytes": 83353,
+      "header_offset": 5031754196,
+      "crc32": "6eef21ba",
+      "ranges": [
+        {
+          "range": "bytes 5031754196-5031841644/40792004415",
+          "status": 206,
+          "received": 87449
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "79dbea4692d9c0dcfbd4d08ad7c5c00c05c0a71698b70eb95b46317663b99344",
+      "saved_as": "cosmos_jw01727-o084_t030_nircam_clear-149.8935556525805-2.1811742395528304.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o089_t053_nircam_clear-150.01986363127023-2.230131501426514.png",
+      "ra_icrs_deg": 150.01986363127023,
+      "dec_icrs_deg": 2.230131501426514,
+      "seg_area_px": 212,
+      "width_detection_pixels": 28.751535166305544,
+      "observational_parent": "jw01727-o089_t053",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 83.76639039901204,
+      "known_exclusion_arcsec": 17.033040548561814,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243610,
+      "member": "training_images/cosmos_jw01727-o089_t053_nircam_clear-150.01986363127023-2.230131501426514.png",
+      "bytes": 66385,
+      "compressed_bytes": 66201,
+      "header_offset": 7735470533,
+      "crc32": "dfc8728f",
+      "ranges": [
+        {
+          "range": "bytes 7735470533-7735540829/40792004415",
+          "status": 206,
+          "received": 70297
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "fbb934a6c9806bbc58021d90b341def2ec4efa05314b85ad7a21593cce2ed0bb",
+      "saved_as": "cosmos_jw01727-o089_t053_nircam_clear-150.01986363127023-2.230131501426514.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o115_t007_nircam_clear-149.74718767248046-2.096119309823806.png",
+      "ra_icrs_deg": 149.74718767248046,
+      "dec_icrs_deg": 2.096119309823806,
+      "seg_area_px": 321,
+      "width_detection_pixels": 35.379005779504475,
+      "observational_parent": "jw01727-o115_t007",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 20.465633795020114,
+      "known_exclusion_arcsec": 17.501673489832566,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243610,
+      "member": "training_images/cosmos_jw01727-o115_t007_nircam_clear-149.74718767248046-2.096119309823806.png",
+      "bytes": 68592,
+      "compressed_bytes": 68559,
+      "header_offset": 20039006261,
+      "crc32": "badf6897",
+      "ranges": [
+        {
+          "range": "bytes 20039006261-20039078915/40792004415",
+          "status": 206,
+          "received": 72655
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "f4178ac1ca2abd8f4cefb8fbcc5849c076b48f696db04e75dc78b893b0034068",
+      "saved_as": "cosmos_jw01727-o115_t007_nircam_clear-149.74718767248046-2.096119309823806.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o092_t062_nircam_clear-150.01651503783202-2.0994867800014734.png",
+      "ra_icrs_deg": 150.01651503783202,
+      "dec_icrs_deg": 2.0994867800014734,
+      "seg_area_px": 577,
+      "width_detection_pixels": 47.433046001902284,
+      "observational_parent": "jw01727-o092_t062",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 69.4949940197964,
+      "known_exclusion_arcsec": 18.354022848027856,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243610,
+      "member": "training_images/cosmos_jw01727-o092_t062_nircam_clear-150.01651503783202-2.0994867800014734.png",
+      "bytes": 72021,
+      "compressed_bytes": 72024,
+      "header_offset": 9131902294,
+      "crc32": "6595af35",
+      "ranges": [
+        {
+          "range": "bytes 9131902294-9131978413/40792004415",
+          "status": 206,
+          "received": 76120
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "bc132ebb400ec46ca91c1e1221fca89f9c971d4e19fedb6b500aed78ed031fc1",
+      "saved_as": "cosmos_jw01727-o092_t062_nircam_clear-150.01651503783202-2.0994867800014734.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o135_t087_nircam_clear-150.08115660075464-2.012079631467848.png",
+      "ra_icrs_deg": 150.08115660075464,
+      "dec_icrs_deg": 2.012079631467848,
+      "seg_area_px": 362,
+      "width_detection_pixels": 37.570536199021966,
+      "observational_parent": "jw01727-o135_t087",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 115.62187320451571,
+      "known_exclusion_arcsec": 17.65663809191431,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243610,
+      "member": "training_images/cosmos_jw01727-o135_t087_nircam_clear-150.08115660075464-2.012079631467848.png",
+      "bytes": 68210,
+      "compressed_bytes": 68156,
+      "header_offset": 28491665554,
+      "crc32": "d2383e61",
+      "ranges": [
+        {
+          "range": "bytes 28491665554-28491737805/40792004415",
+          "status": 206,
+          "received": 72252
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "544165302758261056a0a6cc4da8c7eb47e4ed0e98a607b2c3d804332a79f97a",
+      "saved_as": "cosmos_jw01727-o135_t087_nircam_clear-150.08115660075464-2.012079631467848.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o144_t120_nircam_clear-150.17720647255308-1.857238446907893.png",
+      "ra_icrs_deg": 150.17720647255308,
+      "dec_icrs_deg": 1.857238446907893,
+      "seg_area_px": 442,
+      "width_detection_pixels": 41.514923566618,
+      "observational_parent": "jw01727-o144_t120",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 54.62920303930117,
+      "known_exclusion_arcsec": 17.935548397439682,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243610,
+      "member": "training_images/cosmos_jw01727-o144_t120_nircam_clear-150.17720647255308-1.857238446907893.png",
+      "bytes": 70757,
+      "compressed_bytes": 70756,
+      "header_offset": 32888491815,
+      "crc32": "79f411ad",
+      "ranges": [
+        {
+          "range": "bytes 32888491815-32888566666/40792004415",
+          "status": 206,
+          "received": 74852
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "e4294edadb2ec71bba73b6f840717a577e94f4e02969e48ac968d5746b5a6a2e",
+      "saved_as": "cosmos_jw01727-o144_t120_nircam_clear-150.17720647255308-1.857238446907893.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o131_t071_nircam_clear-150.00866636574997-2.00004355718856.png",
+      "ra_icrs_deg": 150.00866636574997,
+      "dec_icrs_deg": 2.00004355718856,
+      "seg_area_px": 377,
+      "width_detection_pixels": 38.341030657355724,
+      "observational_parent": "jw01727-o131_t071",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 46.29493047577116,
+      "known_exclusion_arcsec": 17.711120277549753,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243610,
+      "member": "training_images/cosmos_jw01727-o131_t071_nircam_clear-150.00866636574997-2.00004355718856.png",
+      "bytes": 77473,
+      "compressed_bytes": 77469,
+      "header_offset": 27004193871,
+      "crc32": "8c2bb48f",
+      "ranges": [
+        {
+          "range": "bytes 27004193871-27004275435/40792004415",
+          "status": 206,
+          "received": 81565
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "4d3f015e7af569e28628b48b4f43c00860566bfab7c592dad898e688a8b3d332",
+      "saved_as": "cosmos_jw01727-o131_t071_nircam_clear-150.00866636574997-2.00004355718856.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o139_t103_nircam_clear-150.13984659900058-1.985704458541342.png",
+      "ra_icrs_deg": 150.13984659900058,
+      "dec_icrs_deg": 1.985704458541342,
+      "seg_area_px": 1009,
+      "width_detection_pixels": 62.72471419387416,
+      "observational_parent": "jw01727-o139_t103",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 99.9344999222915,
+      "known_exclusion_arcsec": 19.43530707544765,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243611,
+      "member": "training_images/cosmos_jw01727-o139_t103_nircam_clear-150.13984659900058-1.985704458541342.png",
+      "bytes": 80601,
+      "compressed_bytes": 80616,
+      "header_offset": 30335593751,
+      "crc32": "af648440",
+      "ranges": [
+        {
+          "range": "bytes 30335593751-30335678462/40792004415",
+          "status": 206,
+          "received": 84712
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "2c8a05d188e40004bb35deaa77fe1e2c12de43f7ba39f1ec0e58c76b2e78d5bb",
+      "saved_as": "cosmos_jw01727-o139_t103_nircam_clear-150.13984659900058-1.985704458541342.png",
+      "status": "verified"
+    },
+    {
+      "filename": "astrodeep_jw01727-o053_t059_nircam_clear-150.096428-2.40612.png",
+      "ra_icrs_deg": 150.096428,
+      "dec_icrs_deg": 2.40612,
+      "seg_area_px": 702,
+      "width_detection_pixels": 52.31926859425223,
+      "observational_parent": "jw01727-o053_t059",
+      "catalogue": "astrodeep",
+      "nearest_known_as_listed_arcsec": 54.57854826071462,
+      "known_exclusion_arcsec": 18.69953096097161,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243611,
+      "member": "training_images/astrodeep_jw01727-o053_t059_nircam_clear-150.096428-2.40612.png",
+      "bytes": 84051,
+      "compressed_bytes": 84066,
+      "header_offset": 16748841200,
+      "crc32": "fdfbc0cc",
+      "ranges": [
+        {
+          "range": "bytes 16748841200-16748929361/40792004415",
+          "status": 206,
+          "received": 88162
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "9773b3622f0bccff114c05352071f38fac2274118747d6a2c9a0a1e28b55a7d9",
+      "saved_as": "astrodeep_jw01727-o053_t059_nircam_clear-150.096428-2.40612.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o122_t032_nircam_clear-149.7903998240585-1.9520948489471093.png",
+      "ra_icrs_deg": 149.7903998240585,
+      "dec_icrs_deg": 1.9520948489471093,
+      "seg_area_px": 692,
+      "width_detection_pixels": 51.9452876128335,
+      "observational_parent": "jw01727-o122_t032",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 150.61084072912104,
+      "known_exclusion_arcsec": 18.673086512172013,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243611,
+      "member": "training_images/cosmos_jw01727-o122_t032_nircam_clear-149.7903998240585-1.9520948489471093.png",
+      "bytes": 70644,
+      "compressed_bytes": 70627,
+      "header_offset": 22651575648,
+      "crc32": "fb729705",
+      "ranges": [
+        {
+          "range": "bytes 22651575648-22651650370/40792004415",
+          "status": 206,
+          "received": 74723
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "6bddbf9f1f1b35d8ae3167a456fb730960b8840b81461a1042a08d243c365125",
+      "saved_as": "cosmos_jw01727-o122_t032_nircam_clear-149.7903998240585-1.9520948489471093.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o008_t026_nircam_clear-149.97434186905647-2.496641207896767.png",
+      "ra_icrs_deg": 149.97434186905647,
+      "dec_icrs_deg": 2.496641207896767,
+      "seg_area_px": 1061,
+      "width_detection_pixels": 64.32070559471711,
+      "observational_parent": "jw01727-o008_t026",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 53.381207614204236,
+      "known_exclusion_arcsec": 19.548160709672796,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243611,
+      "member": "training_images/cosmos_jw01727-o008_t026_nircam_clear-149.97434186905647-2.496641207896767.png",
+      "bytes": 68787,
+      "compressed_bytes": 68698,
+      "header_offset": 1463008393,
+      "crc32": "e8e774b8",
+      "ranges": [
+        {
+          "range": "bytes 1463008393-1463081186/40792004415",
+          "status": 206,
+          "received": 72794
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "c804a52143e1014eb896f98c79025ce7963d99f80b14d4e21c1870c83c7709b0",
+      "saved_as": "cosmos_jw01727-o008_t026_nircam_clear-149.97434186905647-2.496641207896767.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o128_t056_nircam_clear-149.87816807850464-1.918165223337648.png",
+      "ra_icrs_deg": 149.87816807850464,
+      "dec_icrs_deg": 1.918165223337648,
+      "seg_area_px": 885,
+      "width_detection_pixels": 58.744166123880085,
+      "observational_parent": "jw01727-o128_t056",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 81.05015986740449,
+      "known_exclusion_arcsec": 19.15383982213447,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243611,
+      "member": "training_images/cosmos_jw01727-o128_t056_nircam_clear-149.87816807850464-1.918165223337648.png",
+      "bytes": 68781,
+      "compressed_bytes": 68667,
+      "header_offset": 25273921162,
+      "crc32": "2b6f16bf",
+      "ranges": [
+        {
+          "range": "bytes 25273921162-25273993924/40792004415",
+          "status": 206,
+          "received": 72763
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "8bed0d0660ddf435bb2f84be5008cb425224f058cba2dd10791db8c5877f7391",
+      "saved_as": "cosmos_jw01727-o128_t056_nircam_clear-149.87816807850464-1.918165223337648.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o147_t135_nircam_clear-150.28312022402142-1.912234946414597.png",
+      "ra_icrs_deg": 150.28312022402142,
+      "dec_icrs_deg": 1.912234946414597,
+      "seg_area_px": 665,
+      "width_detection_pixels": 50.9218215534824,
+      "observational_parent": "jw01727-o147_t135",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 21.61338879253036,
+      "known_exclusion_arcsec": 18.60071653308387,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243611,
+      "member": "training_images/cosmos_jw01727-o147_t135_nircam_clear-150.28312022402142-1.912234946414597.png",
+      "bytes": 83810,
+      "compressed_bytes": 83825,
+      "header_offset": 33875392434,
+      "crc32": "ab4d6dde",
+      "ranges": [
+        {
+          "range": "bytes 33875392434-33875480354/40792004415",
+          "status": 206,
+          "received": 87921
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "21615f7fb827474f09853d6a527625f4e0c8436c948d92aaa86177b29dac71e3",
+      "saved_as": "cosmos_jw01727-o147_t135_nircam_clear-150.28312022402142-1.912234946414597.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o093_t069_nircam_clear-150.05203232939576-2.1630711226688333.png",
+      "ra_icrs_deg": 150.05203232939576,
+      "dec_icrs_deg": 2.1630711226688333,
+      "seg_area_px": 2655,
+      "width_detection_pixels": 101.74788037482679,
+      "observational_parent": "jw01727-o093_t069",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 47.36777181527817,
+      "known_exclusion_arcsec": 22.194661618439767,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243612,
+      "member": "training_images/cosmos_jw01727-o093_t069_nircam_clear-150.05203232939576-2.1630711226688333.png",
+      "bytes": 77468,
+      "compressed_bytes": 77483,
+      "header_offset": 9575391853,
+      "crc32": "9eb2a22c",
+      "ranges": [
+        {
+          "range": "bytes 9575391853-9575473431/40792004415",
+          "status": 206,
+          "received": 81579
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "3a42a462002b9cf53cf1821bf3b5186eba3cd342353dcedb4dcdfcae291e146f",
+      "saved_as": "cosmos_jw01727-o093_t069_nircam_clear-150.05203232939576-2.1630711226688333.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o091_t061_nircam_clear-150.02874956597-2.1810760100574704.png",
+      "ra_icrs_deg": 150.02874956597,
+      "dec_icrs_deg": 2.1810760100574704,
+      "seg_area_px": 2194,
+      "width_detection_pixels": 92.49354386128067,
+      "observational_parent": "jw01727-o091_t061",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 59.81987756764207,
+      "known_exclusion_arcsec": 21.54028120802869,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243612,
+      "member": "training_images/cosmos_jw01727-o091_t061_nircam_clear-150.02874956597-2.1810760100574704.png",
+      "bytes": 78051,
+      "compressed_bytes": 78066,
+      "header_offset": 8577214400,
+      "crc32": "5d2b1539",
+      "ranges": [
+        {
+          "range": "bytes 8577214400-8577296561/40792004415",
+          "status": 206,
+          "received": 82162
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "0be8412b1c81fcc80bc434670aa8ff0d913b197ba48ff4a093b2b828ddce5569",
+      "saved_as": "cosmos_jw01727-o091_t061_nircam_clear-150.02874956597-2.1810760100574704.png",
+      "status": "verified"
+    },
+    {
+      "filename": "cosmos_jw01727-o128_t056_nircam_clear-149.88589411696032-1.9066614311820944.png",
+      "ra_icrs_deg": 149.88589411696032,
+      "dec_icrs_deg": 1.9066614311820944,
+      "seg_area_px": 1935,
+      "width_detection_pixels": 86.86275360952489,
+      "observational_parent": "jw01727-o128_t056",
+      "catalogue": "cosmos",
+      "nearest_known_as_listed_arcsec": 63.93985733721023,
+      "known_exclusion_arcsec": 21.14212421098313,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243612,
+      "member": "training_images/cosmos_jw01727-o128_t056_nircam_clear-149.88589411696032-1.9066614311820944.png",
+      "bytes": 95139,
+      "compressed_bytes": 95154,
+      "header_offset": 25235008064,
+      "crc32": "e9f8c4b9",
+      "ranges": [
+        {
+          "range": "bytes 25235008064-25235107313/40792004415",
+          "status": 206,
+          "received": 99250
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "160321572815ca6f8aa150a148f22f552d2206f3c3c1d6339a43caf9fe4cdcbf",
+      "saved_as": "cosmos_jw01727-o128_t056_nircam_clear-149.88589411696032-1.9066614311820944.png",
+      "status": "verified"
+    },
+    {
+      "filename": "astrodeep_jw01837-o038_t042_nircam_clear-150.100952-2.337741.png",
+      "ra_icrs_deg": 150.100952,
+      "dec_icrs_deg": 2.337741,
+      "seg_area_px": 2473,
+      "width_detection_pixels": 98.19857060835102,
+      "observational_parent": "jw01837-o038_t042",
+      "catalogue": "astrodeep",
+      "nearest_known_as_listed_arcsec": 23.651368232217663,
+      "known_exclusion_arcsec": 21.943687517999102,
+      "field_group": "COSMOS-Web+PRIMER-COSMOS",
+      "role": "extended_morphology_review",
+      "selection_seed": 7415243612,
+      "member": "training_images/astrodeep_jw01837-o038_t042_nircam_clear-150.100952-2.337741.png",
+      "bytes": 91707,
+      "compressed_bytes": 91722,
+      "header_offset": 37679763600,
+      "crc32": "1edbf944",
+      "ranges": [
+        {
+          "range": "bytes 37679763600-37679859417/40792004415",
+          "status": 206,
+          "received": 95818
+        }
+      ],
+      "previous_attempt_errors": [],
+      "sha256": "b9f4644c18253162d85b19d03f83da839ea40e1bdd49f42c15d8970deb36a231",
+      "saved_as": "astrodeep_jw01837-o038_t042_nircam_clear-150.100952-2.337741.png",
+      "status": "verified"
+    }
+  ],
+  "initial_probe": [
+    {
+      "http": 206,
+      "content_range": "bytes 0-0/40792004415",
+      "bytes": 1
+    }
+  ],
+  "window_budget_bytes": 3570012
+}

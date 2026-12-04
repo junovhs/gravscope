@@ -1,0 +1,34 @@
+# Webb lens training corpus v0.3: comparison intake, split gate and untouched stress reserve
+December 4, 2026 · 8:30 a.m. PST checkpoint
+
+[Owner priority correction](https://github.com/junovhs/gravscope/issues/5#issuecomment-7415243490): build and verify the corpus before fitting. No model was run and no new lens was claimed.
+
+| Lane | Actual result this checkpoint | Admitted or retained |
+| --- | --- | --- |
+| New COSMOS comparisons | **48 original Webb PNGs acquired, decoded and visually reviewed** | 19 provisional ordinary examples; one provisional hard lookalike; 24 ambiguous unlabeled; four withheld |
+| Existing exact-author cohorts | **84 prior PNGs re-read and byte-verified** (10 positive, 26 ordinary, 2 lookalikes, 46 unlabeled) | One canonical staging manifest. Comparison labels and independent split are not certified for fit. |
+| Independent local test reserve | **One SGAS1723 four-band reserve frozen**, zero scores | Retain in a separate extended group-scale stress stratum. Zero new compact holdouts. |
+| A7 model-backed additions | See [bounded native and model-cutout receipts](a7/status.md) | **Zero added to the matched training corpus.** |
+
+## Comparison images and evidence
+
+All 48 are original author [CC BY 4.0 release](https://doi.org/10.5281/zenodo.19147582) 224×224 RGB, each checked with ZIP CRC, SHA-256, byte count and PNG decode. 3,383,558 original PNG bytes; strict ranges transferred 3,570,013 bytes including initial one-byte probe. Zero exact name/hash reuse across the preceding 60 comparisons, 48 unlabeled and 36 previously verified originals. This tranche used 32 prospectively randomized ordinary draws and 16 extended-object review draws in the same COSMOS training family, not a test split. These are provisional rendered-RGB morphology judgments; no image is asserted to be a physically confirmed non-lens. The arc-like hard visual example is a contiguous inclined knotty body in the observed view. Other ambiguous objects stay unlabeled; notably a curved candidate was not taught as negative. One strong coverage seam was withheld even though the exact-black screen alone did not catch it.
+
+Cumulative comparison review is **108 original images**: 45 provisional ordinary, three provisional hard visual, 49 ambiguous/unlabeled, 11 withheld. The separately staged 46 unlabeled remain distinct and are not added to ambiguous counts as verified negatives. Total physically admitted model-backed positives remains 10 in the author-RGB stratum.
+
+- [Frozen draw](comparison/frozen-intake.json) · [Exact original archive receipts](comparison/acquired/image-receipts.json) · [Per-image decisions](comparison/comparison-manifest.csv) · [Counts](comparison/counts.json).
+- The 20 admitted-to-review comparison images are bundled in `comparison/nominal-stage.zip.part-0[0-4]` in sequence, combined byte count **1,371,135**, SHA-256 `11df0ad21fc8a316287863153e62cc1e5bfe43ac0377b2d6aec96450df4aa50f`. Other verified image bytes remain exactly reproducible via archived central-directory offsets, receipts and the official source. This ZIP retains exact PNGs but is not a set of binary negative labels.
+
+## Canonical staging and fit gate
+
+The [canonical manifest](pack/joined-staged.jsonl) normalizes the preceding first tranche, retains the actual source family and nullable binary labels, places unlabeled on the train side for overlap checks, and preserves unknown exact angular extent and parent-product IDs instead of inventing them. It reverified 84 exact PNGs (5,853,175 bytes) before writing. The 48 newer comparison images are a distinct frozen intake until they are separately merged and audited; do not confuse 84 byte-verified pack rows with cumulative corpus counts. The corrected CLI actually exited **3** with `fit_ready:false` for that baseline. All **11 tests passed**, explicitly including empty input, raw unnormalized schema, and synthetic unlabeled overlap across splits. On real inputs, actual angular-footprint/parent product certification and final comparison labels were missing, and that frozen first tranche had no admitted independent test. The separate SGAS stress reserve below does not supply compact test coverage or retrofit a pass to the earlier pack. See [gate result](pack/packing-report.json) and [test receipt](pack/tests.txt).
+
+Nine of ten admitted positives have the COWLS-jwst-17 lineage, versus zero of the 28 baseline comparison and 46 unlabeled images. One descriptive image statistic, median absolute vertical-neighbor change, was 4.895 RGB ADU for these nine positives vs 2.557 ordinary, 2.504 hard and 1.909 unlabeled. This small sample is confounded by different sources and crops; it neither shows causation nor proves a classifier would use the shortcut. It is a reason to acquire same-parent, identically rendered real positives and comparisons before trusting a fit. [Audit](pack/packing-report.json).
+
+## Independent holdout reserve
+
+[SGAS1723+34](https://arxiv.org/html/2312.10465#S8.T1) is an already published extended lens at source redshift **1.3293**, Einstein scale **4.8″**. From the same official MAST observation 1355/009, all four original F115W/F150W/F277W/F444W mosaics were obtained (1,539,708,480 bytes); all **50,176/50,176** target TAN positions in the frozen **16″** grid had finite SCI and positive WHT in all four bilinear neighbors in each band. This completes one real independent-local extended stress reserve, with the raw native arrays and checksum-fixed RGB retained without visual inspection, scoring or model use. The public [reproduction code, frozen rule and exact original receipts](holdout/holdout-receipt.json) preserve its evidence without adding the holdout pixels to train artifacts. The known IFS pointing is a reference center, not a fitted deflector. It is disjoint from the local training positions and released author cutout centers; the corresponding product names still appear in the author footprint inventory. Original author fit independence is not proven.
+
+A targeted compact-reserve metadata check crossed 5,988 published [Euclid ECLIPSE](https://arxiv.org/abs/2611.15883) Grade A objects without large-system warnings against 3,182 relevant polygons from the staged author Webb footprint inventory. No overlaps surfaced; the same code recovered all four exact SGAS polygons as a geometry sanity check. This is limited to those released footprints, not a general MAST archives null or a compact classification. No independent compact holdout was admitted.
+
+Next: resolve A7 same-parent SCI/WHT footprints then try the verified B7/B4 sources, expand reviewed ordinary and realistic lookalikes beyond 48 provisional comparisons, and establish one independent **compact** test with exact pixels. Match the representation across classes before fitting. The published original task weights remain unverified; no outbound inquiry or use of the old six-positive fit.
