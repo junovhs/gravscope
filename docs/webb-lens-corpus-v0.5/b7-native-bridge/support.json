@@ -1,0 +1,30 @@
+[
+  {
+    "key": "compact_b7",
+    "id": "COSJ100018+022138",
+    "tile": "B7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  },
+  {
+    "key": "double_b7",
+    "id": "COSJ095950+022057",
+    "tile": "B7",
+    "per_band": [
+      9216,
+      9216,
+      9216,
+      9216
+    ],
+    "joint": 9216,
+    "largest_full_center_square": 96,
+    "original_support_px": 9216
+  }
+]

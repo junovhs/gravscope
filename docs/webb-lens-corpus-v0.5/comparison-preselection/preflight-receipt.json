@@ -1,0 +1,135 @@
+{
+  "queued": 461,
+  "tiles": [
+    {
+      "tile": "A7",
+      "query": "SELECT id,ra,dec,uvista_ks_mag_auto,uvista_ks_magerr_auto,uvista_ks_imaflags_iso,lp_type,irac_ch1_mag,irac_ch2_mag,flux_radius,ez_z_phot,flag_combined FROM cosmos2020c WHERE ra BETWEEN 149.78968150 AND 150.01107280 AND dec BETWEEN 1.85565275 AND 2.10536016 AND uvista_ks_mag_auto BETWEEN 16 AND 23 AND lp_type = 0 AND uvista_ks_imaflags_iso = 0 AND flag_combined = 0",
+      "count_query": "SELECT COUNT(*) AS n FROM cosmos2020c WHERE ra BETWEEN 149.78968150 AND 150.01107280 AND dec BETWEEN 1.85565275 AND 2.10536016 AND uvista_ks_mag_auto BETWEEN 16 AND 23 AND lp_type = 0 AND uvista_ks_imaflags_iso = 0 AND flag_combined = 0",
+      "rows": 2990,
+      "geometry_supported_only": 1655,
+      "known_lens_guard_removed": 72,
+      "preselection_eligible": 1583,
+      "sha256": "80c25ee6cf4cbc79a3239be18ec27eda520dfda124e0987d1800aad7d0bf3068",
+      "strata": [
+        {
+          "min_ks": 16,
+          "max_ks_exclusive": 18.5,
+          "eligible": 13,
+          "queued": 13
+        },
+        {
+          "min_ks": 18.5,
+          "max_ks_exclusive": 19.5,
+          "eligible": 53,
+          "queued": 32
+        },
+        {
+          "min_ks": 19.5,
+          "max_ks_exclusive": 20.5,
+          "eligible": 162,
+          "queued": 32
+        },
+        {
+          "min_ks": 20.5,
+          "max_ks_exclusive": 21.5,
+          "eligible": 279,
+          "queued": 32
+        },
+        {
+          "min_ks": 21.5,
+          "max_ks_exclusive": 23.001,
+          "eligible": 1076,
+          "queued": 32
+        }
+      ]
+    },
+    {
+      "tile": "B7",
+      "query": "SELECT id,ra,dec,uvista_ks_mag_auto,uvista_ks_magerr_auto,uvista_ks_imaflags_iso,lp_type,irac_ch1_mag,irac_ch2_mag,flux_radius,ez_z_phot,flag_combined FROM cosmos2020c WHERE ra BETWEEN 149.92127235 AND 150.14273240 AND dec BETWEEN 2.21714076 AND 2.46685742 AND uvista_ks_mag_auto BETWEEN 16 AND 23 AND lp_type = 0 AND uvista_ks_imaflags_iso = 0 AND flag_combined = 0",
+      "count_query": "SELECT COUNT(*) AS n FROM cosmos2020c WHERE ra BETWEEN 149.92127235 AND 150.14273240 AND dec BETWEEN 2.21714076 AND 2.46685742 AND uvista_ks_mag_auto BETWEEN 16 AND 23 AND lp_type = 0 AND uvista_ks_imaflags_iso = 0 AND flag_combined = 0",
+      "rows": 3986,
+      "geometry_supported_only": 2313,
+      "known_lens_guard_removed": 160,
+      "preselection_eligible": 2153,
+      "sha256": "959f4a4fa7331979cb10a0062123a70f5fde01161b334580fa088ba8a5d50ad4",
+      "strata": [
+        {
+          "min_ks": 16,
+          "max_ks_exclusive": 18.5,
+          "eligible": 36,
+          "queued": 32
+        },
+        {
+          "min_ks": 18.5,
+          "max_ks_exclusive": 19.5,
+          "eligible": 92,
+          "queued": 32
+        },
+        {
+          "min_ks": 19.5,
+          "max_ks_exclusive": 20.5,
+          "eligible": 227,
+          "queued": 32
+        },
+        {
+          "min_ks": 20.5,
+          "max_ks_exclusive": 21.5,
+          "eligible": 418,
+          "queued": 32
+        },
+        {
+          "min_ks": 21.5,
+          "max_ks_exclusive": 23.001,
+          "eligible": 1380,
+          "queued": 32
+        }
+      ]
+    },
+    {
+      "tile": "B4",
+      "query": "SELECT id,ra,dec,uvista_ks_mag_auto,uvista_ks_magerr_auto,uvista_ks_imaflags_iso,lp_type,irac_ch1_mag,irac_ch2_mag,flux_radius,ez_z_phot,flag_combined FROM cosmos2020c WHERE ra BETWEEN 150.25827318 AND 150.47977332 AND dec BETWEEN 2.29923767 AND 2.54896946 AND uvista_ks_mag_auto BETWEEN 16 AND 23 AND lp_type = 0 AND uvista_ks_imaflags_iso = 0 AND flag_combined = 0",
+      "count_query": "SELECT COUNT(*) AS n FROM cosmos2020c WHERE ra BETWEEN 150.25827318 AND 150.47977332 AND dec BETWEEN 2.29923767 AND 2.54896946 AND uvista_ks_mag_auto BETWEEN 16 AND 23 AND lp_type = 0 AND uvista_ks_imaflags_iso = 0 AND flag_combined = 0",
+      "rows": 3669,
+      "geometry_supported_only": 2483,
+      "known_lens_guard_removed": 166,
+      "preselection_eligible": 2317,
+      "sha256": "bbeccf55b66f1d376b8c24768b6008f775c3c37b5df8d2626d6f315b502e9abf",
+      "strata": [
+        {
+          "min_ks": 16,
+          "max_ks_exclusive": 18.5,
+          "eligible": 40,
+          "queued": 32
+        },
+        {
+          "min_ks": 18.5,
+          "max_ks_exclusive": 19.5,
+          "eligible": 97,
+          "queued": 32
+        },
+        {
+          "min_ks": 19.5,
+          "max_ks_exclusive": 20.5,
+          "eligible": 234,
+          "queued": 32
+        },
+        {
+          "min_ks": 20.5,
+          "max_ks_exclusive": 21.5,
+          "eligible": 452,
+          "queued": 32
+        },
+        {
+          "min_ks": 21.5,
+          "max_ks_exclusive": 23.001,
+          "eligible": 1494,
+          "queued": 32
+        }
+      ]
+    }
+  ],
+  "source": "IRSA COSMOS2020 Classic; K_s proxy, not Webb science brightness or non-lens label",
+  "fits_geometry_only": true,
+  "known_cowls_catalog_rows": 440,
+  "draw_sha256": "afd9b161f76999c626e8f40ec590c5525cd2a3bee7a585091b1a561ae97818fb"
+}

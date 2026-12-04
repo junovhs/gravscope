@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T18:31:09.667Z",
+  "observed_at": "2026-12-04T18:33:36.691Z",
   "valid_until": "2026-12-04T19:15:53.170Z",
   "state": "working",
   "active_agents": 1,
@@ -18,12 +18,12 @@
     {
       "title": "Balance the Webb training examples",
       "state": "working",
-      "detail": "Find brighter same-tile comparison galaxies. The current controls would let the model learn brightness instead of lensing."
+      "detail": "461 catalog positions frozen; four-band native extraction is in progress. No labels assigned."
     },
     {
       "title": "Expand the matched Webb corpus",
-      "state": "queued",
-      "detail": "Recover four more model-backed systems and verify compared data on the same detector and angular scale."
+      "state": "working",
+      "detail": "Two exact known-lens aliases now have matched native data; display contrast differs from the author inputs."
     },
     {
       "title": "Evaluate independently",
@@ -522,8 +522,8 @@
   "next_checkpoint_at": "2026-12-04T19:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Freezing a brighter Webb comparison cohort and verifying the native-data preparation run.",
-    "changed_at": "2026-12-04T18:30:53.170Z",
+    "assignment": "Verifying the 461-position comparison cohort and comparing two native known-lens representations.",
+    "changed_at": "2026-12-04T18:33:36.691Z",
     "valid_until": "2026-12-04T19:15:53.170Z"
   }
 }
