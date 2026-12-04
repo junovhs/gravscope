@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Gravscope Deep Dive #01: Eight-band JWST/NIRCam portrait, independent photometry check, Fourier bar/spiral analysis, and astrophysical context of BEACON 1329+4709 / 26948 (WISEA J132854.01+470717.8).">
+<meta name="description" content="Explore a barred spiral galaxy as it appeared before the Earth existed. Eight Webb filters reveal its giant central bar and a possible stellar nursery; follow the science and inspect the original technical analysis of WISEA J132854.01+470717.8 (BEACON 26948).">
 <title>Deep Dive #01 · WISEA J132854.01+470717.8 (BEACON 26948) · Gravscope</title>
 <link rel="stylesheet" href="../status.css?v=20261203-7">
-<link rel="stylesheet" href="deep-dive.css?v=20261203-2">
+<link rel="stylesheet" href="deep-dive.css?v=20261204-3">
 </head>
-<body>
+<body class="dd-editorial">
 <main>
  <header>
   <div class="topbar">
@@ -35,10 +35,11 @@
    </div>
    <h1 id="dd-title">WISEA J132854.01+470717.8</h1>
    <p class="dd-subid">BEACON DR2 1329+4709 / Object 26948 · 13h 28m 53.99s, +47° 07′ 17.97″ (ICRS)</p>
-   <p class="dd-lede">When the light in this photograph left its home galaxy, <strong>our Sun and Earth did not exist yet</strong>. Traveling for 6.4 billion years across an expanding universe, it reveals a massive barred spiral galaxy in Canes Venatici—not a gravitational lens, but a 145-billion-solar-mass giant with a 51,000-light-year central bar and a colossal, glowing blue star-forming region embedded in its northern arm.</p>
+   <p class="dd-lede">When the light in this photograph began its journey toward us, <strong>our Sun and Earth did not exist yet.</strong> If the galaxy’s estimated distance is right, we are looking at a spiral galaxy as it appeared about 6.4 billion years ago. Follow its sweeping arms and you will find a remarkably bright blue patch. Could that tiny spot be a stellar nursery more than 2,000 light-years across?</p>
    <div class="dd-actions">
-    <a class="dd-btn primary" href="#nknot">Zoom into N-knot ↓</a>
-    <a class="dd-btn" href="#anatomy">8-band anatomy ↓</a>
+    <a class="dd-btn primary" href="#nknot">Explore the bright blue knot ↓</a>
+    <a class="dd-btn" href="#sed">How far away is it? ↓</a>
+    <a class="dd-btn" href="#anatomy">Explore the galaxy ↓</a>
     <a class="dd-btn" href="https://ned.ipac.caltech.edu/byname?objname=WISEA%20J132854.01%2B470717.8" target="_blank" rel="noopener">NASA/IPAC NED ↗</a>
     <a class="dd-btn" href="https://skyserver.sdss.org/dr18/VisualTools/navi?ra=202.22497559&dec=47.12165833&scale=0.2" target="_blank" rel="noopener">SDSS Navigate ↗</a>
     <a class="dd-btn" href="https://doi.org/10.17909/f2rf-hc66" target="_blank" rel="noopener">MAST BEACON DR2 ↗</a>
@@ -47,8 +48,8 @@
   <figure class="dd-portrait">
    <img src="assets/26948-8band-rgb.jpg" alt="Eight-band JWST/NIRCam false-color portrait of barred spiral galaxy BEACON 1329+4709 / 26948 showing golden central bar, sweeping spiral arms, and a bright blue northern knot" fetchpriority="high">
    <figcaption>
-    <strong>Eight-band JWST/NIRCam Lupton RGB (F090W–F444W)</strong>
-    8.2″ × 8.2″ (~195,000 × 195,000 light-years at z = 0.687). Source-masked 1/f SW destriping, white-balanced Lupton asinh stretch, low-SNR sky chroma damping. Display stretch only; not a lens confirmation.
+    <strong>One galaxy, eight views of infrared light.</strong>
+    Webb’s eight infrared filters are combined into this color portrait. At the estimated distance, the view spans nearly 196,000 light-years. Credit: NASA, ESA, CSA, STScI/MAST and the BEACON team; image processing by Gravscope. <a href="#portrait-method">Image processing and scale</a>.
    </figcaption>
   </figure>
  </section>
@@ -56,42 +57,129 @@
  <section class="dd-stats" aria-label="Key physical estimates">
   <article class="dd-stat">
    <div class="dd-stat-label">Light-travel time</div>
-   <div class="dd-stat-val mint">6.415 Gyr</div>
-   <p class="dd-stat-note">Emitted ~1.88 billion years before Earth formed (universe age 7.372 Gyr, Planck18).</p>
+   <div class="dd-stat-val mint">6.4 billion years</div>
+   <p class="dd-stat-note">6.415 Gyr in the adopted model, about 1.88 billion years before Earth formed (Planck18; universe age then 7.372 Gyr).</p>
   </article>
   <article class="dd-stat">
-   <div class="dd-stat-label">Comoving distance</div>
-   <div class="dd-stat-val blue">8.286 Gly</div>
-   <p class="dd-stat-note">Present-day distance assuming official MAST z<sub>phot</sub> = 0.687 (proper scale 7.301 kpc/″).</p>
+   <div class="dd-stat-label">Distance today (model estimate)</div>
+   <div class="dd-stat-val blue">8.3 billion ly</div>
+   <p class="dd-stat-note">Comoving distance: 8.286 Gly at MAST z<sub>phot</sub> = 0.687 (proper scale 7.301 kpc/″).</p>
   </article>
   <article class="dd-stat">
    <div class="dd-stat-label">Estimated stellar mass</div>
-   <div class="dd-stat-val gold">~1.45 × 10¹¹ M☉</div>
-   <p class="dd-stat-note">~145 billion solar masses (FAST++ log₁₀ M★ = 11.16 at grid z = 0.7; ~2–3× the Milky Way).</p>
+   <div class="dd-stat-val gold">~145 billion Suns</div>
+   <p class="dd-stat-note">Stellar mass ~1.45 × 10¹¹ M☉ (FAST++ log₁₀ M★ = 11.16 at grid z = 0.7; ~2–3× the Milky Way’s stellar mass).</p>
   </article>
   <article class="dd-stat">
-   <div class="dd-stat-label">Photometric redshift</div>
+   <div class="dd-stat-label">Estimated redshift</div>
    <div class="dd-stat-val">0.687</div>
    <p class="dd-stat-note">16th–84th pct: 0.522–0.789 (χ² = 0.583 over 8 bands). No spectroscopic redshift yet.</p>
   </article>
  </section>
 
- <div class="dd-callout">
-  <p><strong>Why study a non-lens in a gravitational-lens survey?</strong> Most objects Gravscope screens are not lenses—and honest science means never stretching a spiral arm into a fake Einstein ring. Yet JWST’s deep eight-band mosaics still reveal real, measurable astrophysics in the galaxies we pass along the way. With ~145 billion solar masses, 26948 is a heavyweight galaxy worth understanding both as a barred spiral and as a textbook lensing-mass lookalike.</p>
- </div>
 
- <section class="dd-section" id="anatomy" aria-labelledby="anatomy-h">
-  <p class="kicker">01 / EIGHT-BAND ANATOMY</p>
-  <h2 id="anatomy-h">Dissecting a 51,000-light-year bar and its sweeping arms</h2>
-  <div class="dd-prose">
-   <p>In a single-filter preview, symmetric spiral arms curving around a bright core can mimic a gravitational arc—which is why Gravscope’s morphology ranker surfaced 26948 in the first place. Combining all eight native JWST/NIRCam filters (<code>F090W</code> through <code>F444W</code>) and subtracting a smooth elliptical radial profile makes the true geometry unmistakable: two continuous logarithmic spiral arms anchored cleanly to the ends of a prominent central stellar bar.</p>
+ <nav class="dd-story-nav" aria-label="On this page">
+  <span>Explore the story</span>
+  <a href="#sed">Looking back in time</a>
+  <a href="#anatomy">Inside the spiral</a>
+  <a href="#nknot">The bright blue knot</a>
+  <a href="#science">A lesson in lensing</a>
+  <a href="#provenance">Sources &amp; next questions</a>
+ </nav>
+  <section class="dd-section dd-story-section" id="sed" aria-labelledby="sed-h">
+  <p class="kicker">01 / LOOKING BACK IN TIME</p>
+  <h2 id="sed-h">A photograph from before Earth existed</h2>
+   <div class="dd-prose"><p>Looking out into space is also a way of looking back in time. Light takes time to travel, so the farther away we look, the older the view we receive. The light in this portrait has an estimated travel time of 6.4 billion years. But the galaxy would be farther away today, because the universe expanded while that light was traveling.</p><p>How can we tell? Webb measures the galaxy’s brightness in eight different infrared filters. Older populations of stars leave a broad, recognizable bump in infrared light. As the universe expands, that bump shifts toward longer wavelengths. The pattern we see fits a redshift of about 0.69.</p><p>There is a catch: the catalog warned us that some of its brightness measurements might be affected by how the image was extracted. So we went back to the original telescope pixels, measured the light independently, and found the same broad peak. The distance estimate has real support, but we still need a spectrum to confirm it.</p></div>
+  <div class="dd-story-chart">
+   <div class="dd-card">
+    <h3>8-Band SED: MAST catalog vs. independent raw pixels</h3>
+    <svg class="dd-chart" viewBox="0 0 460 220" role="img" aria-label="Eight-band JWST SED of BEACON 26948 showing strong peak at F277W matching the redshifted 1.6 micron stellar bump">
+     <rect x="0" y="0" width="460" height="220" rx="10" fill="#0b1520"/>
+     <!-- 1.6 um bump marker at 2.70 um -->
+     <line x1="258" y1="22" x2="258" y2="175" stroke="#f3ca89" stroke-width="1.2" stroke-dasharray="4 4"/>
+     <text x="264" y="34" fill="#f3ca89" font-size="9.5" font-family="ui-monospace,monospace">1.6 µm bump @ z=0.687 (2.70 µm)</text>
+     <!-- Horizontal grid -->
+     <g stroke="#223546" stroke-width="1">
+      <line x1="52" y1="175" x2="438" y2="175"/>
+      <line x1="52" y1="138" x2="438" y2="138" stroke-dasharray="3 4"/>
+      <line x1="52" y1="101" x2="438" y2="101" stroke-dasharray="3 4"/>
+      <line x1="52" y1="64" x2="438" y2="64" stroke-dasharray="3 4"/>
+      <line x1="52" y1="27" x2="438" y2="27" stroke-dasharray="3 4"/>
+     </g>
+     <g fill="#9aafbe" font-size="10" font-family="ui-monospace,monospace" text-anchor="end">
+      <text x="46" y="179">0</text><text x="46" y="142">50</text><text x="46" y="105">100</text><text x="46" y="68">150</text><text x="46" y="31">200</text>
+     </g>
+     <!-- Wavelength mapping: 0.7 to 4.7 um -> x = 52 + ((lam-0.7)/4.0)*386 ; y = 175 - (flux/200)*148 -->
+     <!-- Filters: F090W(0.90)->71, F115W(1.15)->95, F150W(1.50)->129, F200W(2.00)->177, F277W(2.77)->252, F356W(3.56)->328, F410M(4.10)->380, F444W(4.44)->413 -->
+     <!-- MAST: 26.5, 46.8, 75.0, 117.5, 157.2, 145.3, 113.8, 105.0 -->
+     <polyline fill="none" stroke="#83e6cf" stroke-width="2.5" points="71,155 95,140 129,120 177,88 252,59 328,68 380,91 413,97"/>
+     <!-- Indep 2.77": 20.6, 49.4, 73.7, 115.8, 171.5, 146.6, 103.2, 100.7 -->
+     <polyline fill="none" stroke="#9bc5fa" stroke-width="2" stroke-dasharray="5 3" points="71,160 95,138 129,120 177,89 252,48 328,67 380,99 413,100"/>
+     <g fill="#83e6cf" stroke="#0b1520" stroke-width="1.2">
+      <circle cx="71" cy="155" r="4"/><circle cx="95" cy="140" r="4"/><circle cx="129" cy="120" r="4"/><circle cx="177" cy="88" r="4"/>
+      <circle cx="252" cy="59" r="4.5"/><circle cx="328" cy="68" r="4"/><circle cx="380" cy="91" r="4"/><circle cx="413" cy="97" r="4"/>
+     </g>
+     <g fill="#9bc5fa">
+      <rect x="68" y="157" width="6" height="6"/><rect x="92" y="135" width="6" height="6"/><rect x="126" y="117" width="6" height="6"/><rect x="174" y="86" width="6" height="6"/>
+      <rect x="249" y="45" width="6" height="6"/><rect x="325" y="64" width="6" height="6"/><rect x="377" y="96" width="6" height="6"/><rect x="410" y="97" width="6" height="6"/>
+     </g>
+     <g fill="#9aafbe" font-size="9.5" font-family="ui-monospace,monospace" text-anchor="middle">
+      <text x="71" y="191">0.9</text><text x="129" y="191">1.5</text><text x="177" y="191">2.0</text><text x="252" y="191">2.8</text><text x="328" y="191">3.6</text><text x="413" y="191">4.4 µm</text>
+      <text x="245" y="210" fill="#afc1d0">Observed wavelength (µm) · Flux density (µJy)</text>
+     </g>
+    </svg>
+    <div class="dd-chart-legend">
+     <span><i class="dd-legend-dot" style="background:#83e6cf"></i>MAST BEACON DR2 catalog</span>
+     <span><i class="dd-legend-dot" style="background:#9bc5fa"></i>Independent raw 2.77″ aperture</span>
+    </div>
+   </div>
+   <p class="dd-plot-explanation">The two lines show brightness measured from the same galaxy in two different ways. Both rise toward the same infrared filter and then fall. The agreement is a useful check that the broad pattern is not just an artifact of the catalog’s measurements.</p>
   </div>
-  <figure class="dd-figure">
+    <details class="dd-technical" id="photometry-audit">
+   <summary><span class="dd-tech-label">TECHNICAL NOTE</span><span>Redshift fit, extraction flags and all eight photometry measurements</span></summary>
+   <div class="dd-tech-body">
+    <p>The official MAST BEACON DR2 EAZY fit favors <strong>z<sub>phot</sub> = 0.687</strong> (<code>χ² = 0.583</code> across all eight filters), strongly disfavoring the catalog’s high-redshift alternative within those fits (<code>z = 6.581</code>, <code>χ² = 173.339</code>). Physically, the reason is visible by eye in the 8-band spectral energy distribution: evolved stars produce a broad peak around rest-frame <strong>1.6 µm</strong> (the H⁻ opacity minimum). Redshifted by <code>1 + z = 1.687</code>, that bump lands at <strong>2.70 µm</strong>—right inside JWST’s <code>F277W</code> filter.</p>
+   <div class="dd-tech-warning"><p><strong>Catalog flag audit (<code>flag_use = 0</code>, SExtractor flags 18 &amp; 19):</strong> The official MAST photometry row carries <code>flag_use = 0</code>, extraction flag <code>18</code> across seven filters (in SExtractor bitmasks: bit 2 deblended + bit 16 incomplete/corrupted aperture), and flag <code>19</code> in <code>F410M</code> (adding bit 1 neighbor/bad pixels, where a chip gap removes 10.9% of the aperture). To test whether those flags corrupted the galaxy’s SED, we ran an <strong>independent large-aperture (r = 2.77″) photometry check</strong> directly on the raw unmodified float32 pixels.</p></div>
+   <div class="dd-card">
+    <h3>Band-by-band photometry comparison</h3>
+    <div class="dd-table-wrap">
+     <table class="dd-table">
+      <thead><tr><th>Filter</th><th class="num">MAST (µJy)</th><th class="num">Indep. 2.77″</th><th class="num">Valid %</th><th class="num">Flag</th></tr></thead>
+      <tbody>
+       <tr><td>F090W</td><td class="num">26.46 ± 0.36</td><td class="num">20.58</td><td class="num">100.0%</td><td class="num">18</td></tr>
+       <tr><td>F115W</td><td class="num">46.83 ± 0.39</td><td class="num">49.41</td><td class="num">100.0%</td><td class="num">18</td></tr>
+       <tr><td>F150W</td><td class="num">74.98 ± 0.33</td><td class="num">73.66</td><td class="num">100.0%</td><td class="num">18</td></tr>
+       <tr><td>F200W</td><td class="num">117.45 ± 0.31</td><td class="num">115.81</td><td class="num">100.0%</td><td class="num">18</td></tr>
+       <tr class="highlight"><td>F277W</td><td class="num">157.15 ± 0.32</td><td class="num">171.49</td><td class="num">100.0%</td><td class="num">18</td></tr>
+       <tr><td>F356W</td><td class="num">145.28 ± 0.30</td><td class="num">146.60</td><td class="num">100.0%</td><td class="num">18</td></tr>
+       <tr><td>F410M</td><td class="num">113.78 ± 0.58</td><td class="num">103.24</td><td class="num">89.1%</td><td class="num">19</td></tr>
+       <tr><td>F444W</td><td class="num">104.99 ± 0.34</td><td class="num">100.70</td><td class="num">100.0%</td><td class="num">18</td></tr>
+      </tbody>
+     </table>
+    </div>
+    <p style="margin-top:.75rem;font-size:.8rem;color:var(--muted)">Independent raw-pixel aperture sums agree with MAST to within 1–9% across <code>F115W–F444W</code> and independently confirm the <code>F277W</code> peak; <code>F410M</code>’s lower raw sum reflects its 10.9% chip-gap loss.</p>
+   </div>
+   <p>The independent aperture is a cross-check on the broad SED, not an independent spectroscopic redshift or proof that every flagged catalog flux is accurate. The reported redshift interval and all derived scales remain conditional on the photometric fit.</p>
+   </div>
+  </details>
+    <div class="dd-prose"><p>Think about what that means: this is not a photograph of a galaxy as it is today. It is a view of its history, from a time long before our solar system formed.</p></div>
+ </section>
+  <section class="dd-section dd-story-section" id="anatomy" aria-labelledby="anatomy-h">
+  <p class="kicker">02 / INSIDE THE SPIRAL</p>
+  <h2 id="anatomy-h">A bridge of stars 51,000 light-years long</h2>
+   <div class="dd-prose"><p>Look closely at the bright center of the galaxy. Instead of a round bulge alone, there is an elongated bar of starlight. Two sweeping arms appear to begin at its ends and curve out into the surrounding disk. At the estimated distance, light would take roughly 51,000 years just to travel from one end of the bar to the other.</p><p>To make these structures easier to see, we combined Webb’s eight filters, then subtracted a smooth model of the galaxy’s brightness. Removing that smooth glow reveals where the light is concentrated in the bar and arms. In a second view, we highlight regions that are relatively bright at shorter infrared wavelengths.</p></div>
+ <figure class="dd-figure">
    <img src="assets/26948-showcase.jpg" alt="Three-panel view of BEACON 26948: 8-band Lupton RGB with N-knot marked, elliptical-profile-subtracted spiral arms, and F150W minus 0.35 F444W blue-excess map" loading="lazy">
-   <figcaption><strong>Left:</strong> 8-band Lupton RGB highlighting the bright northern knot (<code>N-knot</code>). <strong>Center:</strong> Smooth elliptical-profile-subtracted residual revealing the locked central bar and unwinding two-arm spiral structure. <strong>Right:</strong> Short-minus-long blue-excess map (<code>F150W − 0.35×F444W</code>), showing the compact core and the distinctly bluer northern knot.</figcaption>
+   <figcaption>The left image is our eight-filter portrait. In the center, subtracting the smooth glow exposes the bar and its two spiral arms. On the right, a map of relatively short-wavelength light draws attention to the blue northern knot. The middle and right panels are processed measurements, not additional photographs.</figcaption>
   </figure>
-
-  <div class="dd-two-col">
+   <details class="dd-technical" id="portrait-method">
+   <summary><span class="dd-tech-label">TECHNICAL NOTE</span><span>Eight-filter rendering, physical dimensions and Fourier analysis</span></summary>
+   <div class="dd-tech-body">
+    <p><strong>Portrait rendering:</strong> Eight-band JWST/NIRCam Lupton RGB (F090W–F444W)
+    8.2″ × 8.2″ (~195,000 × 195,000 light-years at z = 0.687). Source-masked 1/f SW destriping, white-balanced Lupton asinh stretch, low-SNR sky chroma damping. Display stretch only; not a lens confirmation.</p>
+    <p><strong>Three-panel figure:</strong> <strong>Left:</strong> 8-band Lupton RGB highlighting the bright northern knot (<code>N-knot</code>). <strong>Center:</strong> Smooth elliptical-profile-subtracted residual revealing the locked central bar and unwinding two-arm spiral structure. <strong>Right:</strong> Short-minus-long blue-excess map (<code>F150W − 0.35×F444W</code>), showing the compact core and the distinctly bluer northern knot.</p>
+    <p>In a single-filter preview, symmetric spiral arms curving around a bright core can mimic a gravitational arc—which is why the archived preliminary morphology ranker surfaced 26948. Combining all eight native JWST/NIRCam filters (<code>F090W</code> through <code>F444W</code>) and subtracting a smooth elliptical radial profile reveals a morphology strongly consistent with a barred spiral: two continuous logarithmic spiral arms anchored cleanly to the ends of a prominent central stellar bar.</p>
+    <div class="dd-two-col">
    <div class="dd-card">
     <h3>Physical scale at z<sub>phot</sub> = 0.687</h3>
     <p>Using Planck18 cosmology at the official MAST photometric redshift (<code>1″ = 7.301 kpc = 23,812 light-years</code>), angular measurements on the native <code>0.0315″/px</code> pixels translate into physical dimensions:</p>
@@ -151,134 +239,36 @@
     </svg>
    </div>
   </div>
- </section>
-
- <section class="dd-section" id="sed" aria-labelledby="sed-h">
-  <p class="kicker">02 / SPECTRUM &amp; PHOTOMETRY AUDIT</p>
-  <h2 id="sed-h">Why z ≈ 0.69 fits so cleanly—and checking the catalog flags</h2>
-  <div class="dd-prose">
-   <p>The official MAST BEACON DR2 EAZY fit favors <strong>z<sub>phot</sub> = 0.687</strong> (<code>χ² = 0.583</code> across all eight filters), decisively rejecting the catalog’s high-redshift alternative (<code>z = 6.581</code>, <code>χ² = 173.339</code>). Physically, the reason is visible by eye in the 8-band spectral energy distribution: evolved stars produce a broad peak around rest-frame <strong>1.6 µm</strong> (the H⁻ opacity minimum). Redshifted by <code>1 + z = 1.687</code>, that bump lands at <strong>2.70 µm</strong>—right inside JWST’s <code>F277W</code> filter.</p>
-  </div>
-
-  <div class="dd-callout warn">
-   <p><strong>Catalog flag audit (<code>flag_use = 0</code>, SExtractor flags 18 &amp; 19):</strong> The official MAST photometry row carries <code>flag_use = 0</code>, extraction flag <code>18</code> across seven filters (in SExtractor bitmasks: bit 2 deblended + bit 16 incomplete/corrupted aperture), and flag <code>19</code> in <code>F410M</code> (adding bit 1 neighbor/bad pixels, where a chip gap removes 10.9% of the aperture). To test whether those flags corrupted the galaxy’s SED, we ran an <strong>independent large-aperture (r = 2.77″) photometry check</strong> directly on the raw unmodified float32 pixels.</p>
-  </div>
-
-  <div class="dd-two-col">
-   <div class="dd-card">
-    <h3>8-Band SED: MAST catalog vs. independent raw pixels</h3>
-    <svg class="dd-chart" viewBox="0 0 460 220" role="img" aria-label="Eight-band JWST SED of BEACON 26948 showing strong peak at F277W matching the redshifted 1.6 micron stellar bump">
-     <rect x="0" y="0" width="460" height="220" rx="10" fill="#0b1520"/>
-     <!-- 1.6 um bump marker at 2.70 um -->
-     <line x1="258" y1="22" x2="258" y2="175" stroke="#f3ca89" stroke-width="1.2" stroke-dasharray="4 4"/>
-     <text x="264" y="34" fill="#f3ca89" font-size="9.5" font-family="ui-monospace,monospace">1.6 µm bump @ z=0.687 (2.70 µm)</text>
-     <!-- Horizontal grid -->
-     <g stroke="#223546" stroke-width="1">
-      <line x1="52" y1="175" x2="438" y2="175"/>
-      <line x1="52" y1="138" x2="438" y2="138" stroke-dasharray="3 4"/>
-      <line x1="52" y1="101" x2="438" y2="101" stroke-dasharray="3 4"/>
-      <line x1="52" y1="64" x2="438" y2="64" stroke-dasharray="3 4"/>
-      <line x1="52" y1="27" x2="438" y2="27" stroke-dasharray="3 4"/>
-     </g>
-     <g fill="#9aafbe" font-size="10" font-family="ui-monospace,monospace" text-anchor="end">
-      <text x="46" y="179">0</text><text x="46" y="142">50</text><text x="46" y="105">100</text><text x="46" y="68">150</text><text x="46" y="31">200</text>
-     </g>
-     <!-- Wavelength mapping: 0.7 to 4.7 um -> x = 52 + ((lam-0.7)/4.0)*386 ; y = 175 - (flux/200)*148 -->
-     <!-- Filters: F090W(0.90)->71, F115W(1.15)->95, F150W(1.50)->129, F200W(2.00)->177, F277W(2.77)->252, F356W(3.56)->328, F410M(4.10)->380, F444W(4.44)->413 -->
-     <!-- MAST: 26.5, 46.8, 75.0, 117.5, 157.2, 145.3, 113.8, 105.0 -->
-     <polyline fill="none" stroke="#83e6cf" stroke-width="2.5" points="71,155 95,140 129,120 177,88 252,59 328,68 380,91 413,97"/>
-     <!-- Indep 2.77": 20.6, 49.4, 73.7, 115.8, 171.5, 146.6, 103.2, 100.7 -->
-     <polyline fill="none" stroke="#9bc5fa" stroke-width="2" stroke-dasharray="5 3" points="71,160 95,138 129,120 177,89 252,48 328,67 380,99 413,100"/>
-     <g fill="#83e6cf" stroke="#0b1520" stroke-width="1.2">
-      <circle cx="71" cy="155" r="4"/><circle cx="95" cy="140" r="4"/><circle cx="129" cy="120" r="4"/><circle cx="177" cy="88" r="4"/>
-      <circle cx="252" cy="59" r="4.5"/><circle cx="328" cy="68" r="4"/><circle cx="380" cy="91" r="4"/><circle cx="413" cy="97" r="4"/>
-     </g>
-     <g fill="#9bc5fa">
-      <rect x="68" y="157" width="6" height="6"/><rect x="92" y="135" width="6" height="6"/><rect x="126" y="117" width="6" height="6"/><rect x="174" y="86" width="6" height="6"/>
-      <rect x="249" y="45" width="6" height="6"/><rect x="325" y="64" width="6" height="6"/><rect x="377" y="96" width="6" height="6"/><rect x="410" y="97" width="6" height="6"/>
-     </g>
-     <g fill="#9aafbe" font-size="9.5" font-family="ui-monospace,monospace" text-anchor="middle">
-      <text x="71" y="191">0.9</text><text x="129" y="191">1.5</text><text x="177" y="191">2.0</text><text x="252" y="191">2.8</text><text x="328" y="191">3.6</text><text x="413" y="191">4.4 µm</text>
-      <text x="245" y="210" fill="#afc1d0">Observed wavelength (µm) · Flux density (µJy)</text>
-     </g>
-    </svg>
-    <div class="dd-chart-legend">
-     <span><i class="dd-legend-dot" style="background:#83e6cf"></i>MAST BEACON DR2 catalog</span>
-     <span><i class="dd-legend-dot" style="background:#9bc5fa"></i>Independent raw 2.77″ aperture</span>
-    </div>
    </div>
-
-   <div class="dd-card">
-    <h3>Band-by-band photometry comparison</h3>
-    <div class="dd-table-wrap">
-     <table class="dd-table">
-      <thead><tr><th>Filter</th><th class="num">MAST (µJy)</th><th class="num">Indep. 2.77″</th><th class="num">Valid %</th><th class="num">Flag</th></tr></thead>
-      <tbody>
-       <tr><td>F090W</td><td class="num">26.46 ± 0.36</td><td class="num">20.58</td><td class="num">100.0%</td><td class="num">18</td></tr>
-       <tr><td>F115W</td><td class="num">46.83 ± 0.39</td><td class="num">49.41</td><td class="num">100.0%</td><td class="num">18</td></tr>
-       <tr><td>F150W</td><td class="num">74.98 ± 0.33</td><td class="num">73.66</td><td class="num">100.0%</td><td class="num">18</td></tr>
-       <tr><td>F200W</td><td class="num">117.45 ± 0.31</td><td class="num">115.81</td><td class="num">100.0%</td><td class="num">18</td></tr>
-       <tr class="highlight"><td>F277W</td><td class="num">157.15 ± 0.32</td><td class="num">171.49</td><td class="num">100.0%</td><td class="num">18</td></tr>
-       <tr><td>F356W</td><td class="num">145.28 ± 0.30</td><td class="num">146.60</td><td class="num">100.0%</td><td class="num">18</td></tr>
-       <tr><td>F410M</td><td class="num">113.78 ± 0.58</td><td class="num">103.24</td><td class="num">89.1%</td><td class="num">19</td></tr>
-       <tr><td>F444W</td><td class="num">104.99 ± 0.34</td><td class="num">100.70</td><td class="num">100.0%</td><td class="num">18</td></tr>
-      </tbody>
-     </table>
-    </div>
-    <p style="margin-top:.75rem;font-size:.8rem;color:var(--muted)">Independent raw-pixel aperture sums agree with MAST to within 1–9% across <code>F115W–F444W</code> and independently confirm the <code>F277W</code> peak; <code>F410M</code>’s lower raw sum reflects its 10.9% chip-gap loss.</p>
-   </div>
-  </div>
+  </details>
+   <div class="dd-prose"><p>We can also measure the pattern mathematically: the bar keeps almost the same orientation as we move outward from the center, then the arms begin to turn. The measurements help explain why this galaxy looks like a barred spiral rather than an isolated curved arc.</p></div>
  </section>
-
- <section class="dd-section" id="science" aria-labelledby="science-h">
-  <p class="kicker">03 / WHAT WE CAN STILL LEARN</p>
-  <h2 id="science-h">Three real scientific questions inside a 145-billion-solar-mass spiral</h2>
-  <div class="dd-three-col">
-   <article class="dd-angle">
-    <span class="dd-angle-num">ANGLE 01 · STAR FORMATION / SATELLITE</span>
-    <h3>What is the bright blue N-knot?</h3>
-    <p>Sitting <code>1.83″</code> (~43,500 ly) north of the nucleus right along the upper spiral arm, <code>N-knot</code> is detected at <strong>19–36σ in all 8 JWST bands</strong>. Its <code>F277W</code> concentration (<code>r&lt;3/r&lt;7 = 0.507</code> vs. empirical PSF <code>0.64–0.69</code>) proves it is <strong>marginally resolved</strong>—not a foreground star. At <code>F150W − F444W = −0.111 mag</code>, it is <strong>0.66 mag bluer</strong> than the outer arms (<code>+0.547</code>): either an extreme giant HII star-forming complex, an accreting blue dwarf satellite, or a chance projected background galaxy.</p>
-   </article>
-   <article class="dd-angle">
-    <span class="dd-angle-num">ANGLE 02 · LENSING MASS SCALE</span>
-    <h3>A textbook deflector-mass galaxy</h3>
-    <p>With an estimated stellar mass of <code>~1.45 × 10¹¹ M☉</code> at <code>z = 0.687</code>, 26948 sits right in the mass/redshift sweet spot for galaxy-scale strong gravitational lenses (typically producing <code>θ_E ~ 0.8″–1.4″</code> for <code>z_s = 2–5</code> background sources inside a standard dark-matter halo). Our elliptical-profile residual shows no obvious bright counterimage to <code>N-knot</code>, keeping 26948 classified as a non-lens—yet it illustrates why massive spirals at <code>z ~ 0.7</code> are key controls for Gravscope’s search.</p>
-   </article>
-   <article class="dd-angle">
-    <span class="dd-angle-num">ANGLE 03 · HONEST COSMIC CONTEXT</span>
-    <h3>Impressive, not a high-z outlier</h3>
-    <p>A 2025 JWST Galaxy Zoo CEERS study found bars in ~25% of disk galaxies at <code>z = 0.5–1.0</code>, compared to only ~3% at <code>z = 3–4</code>. Object 26948 is therefore a striking, unusually massive barred spiral in an epoch where bars were already common—not a cosmic-dawn anomaly. Its FAST++ <code>lsfr = −99</code> sentinel is a model-fit zero, not a measured star-formation rate; independent SED modeling of the bulge vs. blue arms/N-knot would pin down its true ongoing star formation.</p>
-    <div class="dd-bar-compare" aria-label="Barred disk fraction by redshift (Galaxy Zoo CEERS 2025)">
-     <div class="dd-bar-row"><span>z = 0.5–1.0</span><div class="dd-bar-track"><div class="dd-bar-fill" style="width:100%"></div></div><span>~25%</span></div>
-     <div class="dd-bar-row"><span>z = 3.0–4.0</span><div class="dd-bar-track"><div class="dd-bar-fill gold" style="width:12%"></div></div><span>~3%</span></div>
-    </div>
-   </article>
-  </div>
- </section>
-
- <section class="dd-section" id="nknot" aria-labelledby="nknot-h">
-  <p class="kicker">04 / ULTRA-RESOLUTION SHORT-WAVELENGTH ATLAS &amp; THE NORTHERN KNOT</p>
-  <h2 id="nknot-h">How close can Webb zoom in? Inside a 2,200-light-year stellar nursery</h2>
-  <div class="dd-prose">
-   <p>At 6.4 billion light-years of lookback time, even James Webb cannot pick out individual stars—each native pixel in this image spans roughly <strong>750 light-years</strong>. Yet Webb’s sharpest short-wavelength filters (<code>F090W</code> at ~786 ly resolution, <code>F115W</code> at ~952 ly, and <code>F150W</code> at ~1,191 ly) still see <strong>three to four times finer detail</strong> than its longest infrared filter (<code>F444W</code> at ~3,453 ly)—sharp enough to map entire stellar nurseries and dust lanes inside the spiral arms.</p>
-   <p>Even better, at this galaxy’s distance (<code>z = 0.687</code>), the signature crimson glow of newborn stars ionizing hydrogen gas (<strong>Hα</strong>, rest wavelength 6563 Å) gets stretched by cosmic expansion to <strong>1.107 microns</strong>—landing squarely inside Webb’s <code>F115W</code> filter.</p>
-  </div>
-
-  <figure class="dd-figure">
+  <section class="dd-section dd-story-section" id="nknot" aria-labelledby="nknot-h">
+  <p class="kicker">03 / THE BRIGHT BLUE KNOT</p>
+  <h2 id="nknot-h">What is that tiny patch of blue light?</h2>
+   <div class="dd-prose"><p>Follow the upper spiral arm until you reach the brightest blue knot, which we call the northern knot, or N-knot. It is about 43,500 light-years from the center in projection, if the galaxy’s estimated redshift is correct.</p><p>At this distance, a single native image pixel spans about 750 light-years. Webb cannot resolve individual stars here. But its shorter-wavelength infrared filters reveal much finer structure than its longest-wavelength filter, and the blue patch is wide enough to study.</p><p>One clue is hydrogen. Young, hot stars can make surrounding hydrogen gas glow at a characteristic wavelength. The expansion of the universe shifts that light into one of Webb’s infrared filters at this galaxy’s estimated redshift. The knot is unusually bright in that filter, and its infrared colors also resemble the rest of the galaxy.</p></div>
+ <figure class="dd-figure">
    <img src="assets/26948-nknot-zoom.jpg" alt="Five-panel ultra-resolution short-wavelength zoom of N-knot (2.24 by 2.24 arcseconds): F090W, F115W, F150W, SW RGB, and conservative 8-iteration Richardson-Lucy deconvolved SW RGB" loading="lazy">
-   <figcaption><strong>Ultra-resolution 2.24″ × 2.24″ (~53,300 × 53,300 ly) zoom on N-knot</strong> using only the sharpest short-wavelength NIRCam bands (no generative AI upscaling). Notice how <code>N-knot</code> brightens dramatically in <code>F115W</code> (redshifted Hα) and resolves cleanly above the local mosaic PSF. Conservative 8-iteration Richardson–Lucy deconvolution (right) sharpens the knot and connecting arm filament while keeping reconstruction residuals at 0.29–0.37σ.</figcaption>
+   <figcaption>A closer look at the northern knot in Webb’s three sharpest infrared bands, a combined color view, and a carefully sharpened version. The square covers about 53,300 light-years at the estimated distance. Sharpening uses measured image structure rather than generative AI.</figcaption>
   </figure>
-
-  <div class="dd-callout">
-   <p><strong>Key local finding on N-knot:</strong> Isolating <code>N-knot</code> from the underlying spiral arm (<code>r = 0.14″</code> aperture with local <code>0.25″–0.41″</code> arm annulus subtraction) reveals <strong>two simultaneous redshift signatures matching galaxy 26948 itself</strong>: (1) a <strong>+31.3% flux jump in <code>F115W</code></strong> (<code>0.382 ± 0.011 µJy</code>, 24.94 AB, brighter than <code>F150W</code> at <code>0.354 µJy</code>) right where redshifted Hα lands at <code>z = 0.687</code>; and (2) a long-wavelength peak in <code>F277W</code> (<code>0.454 µJy</code>) turning down through <code>F444W</code> (<code>0.330 µJy</code>)—the same 1.6 µm stellar bump as the host galaxy. Across all four short-wavelength bands, <code>N-knot</code> is consistently resolved at a <strong>deconvolved intrinsic FWHM of ~2,080–2,650 light-years (~640–810 pc)</strong>—roughly 3–4× larger than the Tarantula Nebula. This strongly favors an in-situ giant star-forming HII super-complex (or an accreting dwarf satellite) physically belonging to 26948 rather than a foreground star or distant lensed background galaxy.</p>
-  </div>
-
-  <figure class="dd-figure">
+   <div class="dd-prose"><p>If the knot belongs to this galaxy, our estimates put its width at around 2,100–2,650 light-years. Imagine an enormous star-forming region spanning several times the size of the Tarantula Nebula. That is a plausible interpretation of this apparently tiny speck—not a confirmed identification.</p><p>There is another clue on the opposite arm. The knot atlas below shows three prominent regions, and the one on the southwestern arm has an even stronger blue color excess than the northern one. The blue patches may be part of a larger pattern of star formation rather than a single unusual object.</p></div>
+ <figure class="dd-figure">
    <img src="assets/26948-sw-knot-atlas.jpg" alt="Two-panel short-wavelength knot atlas of BEACON 26948: RL-deconvolved F150W/F115W/F090W RGB with top luminous knots K1, K2, K3 labeled, alongside a continuum-subtracted young stellar population map" loading="lazy">
-   <figcaption><strong>Left:</strong> Conservative RL-deconvolved short-wavelength RGB (<code>F150W / F115W / F090W</code>) with the top statistically significant (<code>&gt;6σ</code>) spiral-arm knots labeled. <strong>Right:</strong> Continuum-subtracted young-stellar / Hα map (<code>SW stack − 0.72 α·F356W</code>), suppressing the old red bar to isolate active star-forming regions across both arms.</figcaption>
+   <figcaption>The left view marks three bright knots: K1 in the north, K2 near the end of the bar, and K3 on the southwestern arm. The right view suppresses much of the older stellar light to make short-wavelength-bright regions stand out. Their colors are consistent with young stellar populations and possible hydrogen emission.</figcaption>
   </figure>
-
-  <div class="dd-two-col">
+   <details class="dd-technical" id="knot-measurements">
+   <summary><span class="dd-tech-label">TECHNICAL NOTE</span><span>Native resolution, deconvolution, isolated SED and the spiral-arm knot census</span></summary>
+   <div class="dd-tech-body">
+    <p>At a lookback time of 6.4 billion years, even James Webb cannot pick out individual stars—each native pixel in this image spans roughly <strong>750 light-years</strong>. Yet Webb’s sharpest short-wavelength filters (<code>F090W</code> at ~786 ly resolution, <code>F115W</code> at ~952 ly, and <code>F150W</code> at ~1,191 ly) still see <strong>three to four times finer detail</strong> than its longest infrared filter (<code>F444W</code> at ~3,453 ly)—sharp enough to study large-scale structures such as stellar nurseries and dust lanes in the arms.</p>
+   <p>Even better, at this galaxy’s distance (<code>z = 0.687</code>), the signature crimson glow of newborn stars ionizing hydrogen gas (<strong>Hα</strong>, rest wavelength 6563 Å) gets stretched by cosmic expansion to <strong>1.107 microns</strong>—landing squarely inside Webb’s <code>F115W</code> filter.</p>
+    <p><strong>Zoom figure:</strong> <strong>Ultra-resolution 2.24″ × 2.24″ (~53,300 × 53,300 ly) zoom on N-knot</strong> using only the sharpest short-wavelength NIRCam bands (no generative AI upscaling). Notice how <code>N-knot</code> brightens dramatically in <code>F115W</code> (redshifted Hα) and appears resolved relative to the local mosaic PSF. Conservative 8-iteration Richardson–Lucy deconvolution (right) sharpens the knot and connecting arm filament while keeping reconstruction residuals at 0.29–0.37σ.</p>
+    <div class="dd-card"><span class="dd-angle-num">ANGLE 01 · STAR FORMATION / SATELLITE</span>
+    <h3>What is the bright blue N-knot?</h3>
+    <p>Sitting <code>1.83″</code> (~43,500 ly) north of the nucleus right along the upper spiral arm, <code>N-knot</code> is detected at <strong>19–36σ in all 8 JWST bands</strong>. Its <code>F277W</code> concentration (<code>r&lt;3/r&lt;7 = 0.507</code> vs. empirical PSF <code>0.64–0.69</code>) suggests it is <strong>marginally resolved</strong>, disfavoring a simple unresolved foreground star. At <code>F150W − F444W = −0.111 mag</code>, it is <strong>0.66 mag bluer</strong> than the outer arms (<code>+0.547</code>): either an extreme giant HII star-forming complex, an accreting blue dwarf satellite, or a chance projected background galaxy.</p></div>
+    <div class="dd-tech-highlight"><p><strong>Key local finding on N-knot:</strong> Isolating <code>N-knot</code> from the underlying spiral arm (<code>r = 0.14″</code> aperture with local <code>0.25″–0.41″</code> arm annulus subtraction) reveals <strong>two broad-band signatures consistent with the estimated redshift of galaxy 26948</strong>: (1) a reported <strong>+31.3% continuum-relative excess in <code>F115W</code></strong> (<code>0.382 ± 0.011 µJy</code>, 24.94 AB, brighter than <code>F150W</code> at <code>0.354 µJy</code>) right where redshifted Hα lands at <code>z = 0.687</code>; and (2) a long-wavelength peak in <code>F277W</code> (<code>0.454 µJy</code>) turning down through <code>F444W</code> (<code>0.330 µJy</code>)—the same 1.6 µm stellar bump as the host galaxy. Across all four short-wavelength bands, <code>N-knot</code> is consistently resolved at a <strong>deconvolved intrinsic FWHM of ~2,080–2,650 light-years (~640–810 pc)</strong>—roughly 3–4× larger than the Tarantula Nebula. The analysis favors an in-situ giant star-forming HII super-complex (or an accreting dwarf satellite) physically belonging to 26948 over a simple foreground star or a distant lensed background galaxy, but these alternatives are not spectroscopically excluded.</p></div>
+    <p>The reported 31.3% excess is a continuum-relative diagnostic, not the ratio of the two tabulated raw filter fluxes (0.382 and 0.354 µJy). The original analysis does not give a full continuum-model uncertainty in this page. Broadband colors can suggest Hα but do not measure an emission line directly. The deconvolved sizes are model-dependent FWHM estimates, not physical edge-to-edge diameters. A dwarf companion or projected background source remains possible.</p>
+    <p><strong>Atlas figure:</strong> <strong>Left:</strong> Conservative RL-deconvolved short-wavelength RGB (<code>F150W / F115W / F090W</code>) with the top statistically significant (<code>&gt;6σ</code>) spiral-arm knots labeled. <strong>Right:</strong> Continuum-subtracted young-stellar / Hα map (<code>SW stack − 0.72 α·F356W</code>), suppressing the old red bar to isolate active star-forming regions across both arms.</p>
+    <div class="dd-two-col">
    <div class="dd-card">
     <h3>N-knot isolated 8-band SED &amp; resolved size</h3>
     <p>Local spiral-arm-subtracted aperture photometry (<code>r = 4.5 px = 0.142″</code>) and deconvolved intrinsic FWHM across the sharpest bands:</p>
@@ -312,21 +302,59 @@
       </tbody>
      </table>
     </div>
-    <p style="margin-top:.85rem;font-size:.82rem;color:var(--sub)">Notice <strong>K3</strong> on the opposite southwestern outer arm (54,800 ly out): it shows an even stronger blue/<code>F115W</code> Hα excess (<code>F115W − F150W = −0.24 mag</code>, <code>F150W − F444W = −0.69 mag</code>) at a similar resolved scale (<code>F115W</code> FWHM 3.40 px ≈ 2,280 ly deconvolved). Both K1 and K3 trace active outer-arm star formation 6.4 billion years ago.</p>
+    <p style="margin-top:.85rem;font-size:.82rem;color:var(--sub)">Notice <strong>K3</strong> on the opposite southwestern outer arm (54,800 ly out): it shows an even stronger blue/<code>F115W</code> Hα excess (<code>F115W − F150W = −0.24 mag</code>, <code>F150W − F444W = −0.69 mag</code>) at a similar resolved scale (<code>F115W</code> FWHM 3.40 px ≈ 2,280 ly deconvolved). Both K1 and K3 are consistent with active outer-arm star formation at the estimated lookback time of 6.4 billion years.</p>
     <p style="margin-top:.55rem;font-size:.78rem;color:var(--muted)"><strong>Next resolution frontier:</strong> Going back to individual calibrated JWST dither exposures (<code>_cal.fits</code>) with subpixel drizzling and empirical field-star PSFs could test whether K1 and K3 break into multiple sub-kiloparsec star-forming clumps.</p>
    </div>
   </div>
+   </div>
+  </details>
+   <div class="dd-prose"><p>We have a good reason to look more closely at these patches, but not enough evidence to say exactly what they are. A spectrum of the northern knot could tell us whether it really shares the galaxy’s distance and whether glowing hydrogen accounts for the extra light.</p></div>
  </section>
-
- <section class="dd-section" id="provenance" aria-labelledby="prov-h">
-  <p class="kicker">05 / PROVENANCE &amp; CROSS-IDENTIFICATION</p>
-  <h2 id="prov-h">Catalog receipts and open next steps</h2>
-  <div class="dd-card">
+  <section class="dd-section dd-story-section" id="science" aria-labelledby="science-h">
+  <p class="kicker">04 / A LESSON IN LENSING</p>
+  <h2 id="science-h">Why a galaxy that looks like a lens can teach us so much</h2>
+   <div class="dd-prose"><p>Gravscope searches for natural telescopes: massive objects whose gravity bends the light of distant galaxies. A curved arc around a bright center can be an important clue. But a spiral galaxy can make much the same shape all on its own.</p><p>This galaxy was flagged during a preliminary search. It has an estimated stellar mass of about 145 billion times the Sun’s mass, making it a potentially interesting example of the kind of galaxy that could act as a deflector. Yet the continuous arms connect to a central bar, and our examination found no obvious bright matching image of the northern knot. We have not established that this is a gravitational lens.</p><p>It is also worth putting the spectacular bar into cosmic context. In a 2025 study of Webb images, roughly one in four disk galaxies in this redshift range had a bar, compared with about three in a hundred in the earlier, higher-redshift sample. This galaxy is a striking example of a structure that was already common by that epoch.</p></div>
+  <div class="dd-context-chart">
+   <h3>How common were bars in disk galaxies?</h3>
+   <div class="dd-bar-compare" aria-label="Barred disk fraction by redshift (Galaxy Zoo CEERS 2025)">
+     <div class="dd-bar-row"><span>z = 0.5–1.0</span><div class="dd-bar-track"><div class="dd-bar-fill" style="width:100%"></div></div><span>~25%</span></div>
+     <div class="dd-bar-row"><span>z = 3.0–4.0</span><div class="dd-bar-track"><div class="dd-bar-fill gold" style="width:12%"></div></div><span>~3%</span></div>
+    </div>
+   <p class="dd-plot-explanation">The published fractions compare two redshift ranges in the 2025 JWST Galaxy Zoo CEERS study cited in the original case study; they do not give this galaxy an individual probability of being barred.</p>
+  </div>
+   <details class="dd-technical" id="lensing-context">
+   <summary><span class="dd-tech-label">TECHNICAL NOTE</span><span>Conditional lensing mass scale, morphology population and stellar-population caveats</span></summary>
+   <div class="dd-tech-body">
+    <div class="dd-two-col">
+    <div class="dd-card"><span class="dd-angle-num">ANGLE 02 · LENSING MASS SCALE</span>
+    <h3>A textbook deflector-mass galaxy</h3>
+    <p>With an estimated stellar mass of <code>~1.45 × 10¹¹ M☉</code> at <code>z = 0.687</code>, 26948 sits right in the mass/redshift sweet spot for galaxy-scale strong gravitational lenses (typically producing <code>θ_E ~ 0.8″–1.4″</code> for <code>z_s = 2–5</code> background sources inside a standard dark-matter halo). Our elliptical-profile residual shows no obvious bright counterimage to <code>N-knot</code>, supporting the current disposition: not a confirmed lens—yet it illustrates why massive spirals at <code>z ~ 0.7</code> are key controls for Gravscope’s search.</p><p>The Einstein angle range is an illustrative conditional scale for assumed source redshifts and halo properties, not a measured Einstein radius for this object. The field pilot was preliminary and did not establish lens completeness.</p></div>
+    <div class="dd-card"><span class="dd-angle-num">ANGLE 03 · HONEST COSMIC CONTEXT</span>
+    <h3>Impressive, not a high-z outlier</h3>
+    <p>A 2025 JWST Galaxy Zoo CEERS study found bars in ~25% of disk galaxies at <code>z = 0.5–1.0</code>, compared to only ~3% at <code>z = 3–4</code>. Object 26948 is therefore a striking, unusually massive barred spiral in an epoch where bars were already common—not a cosmic-dawn anomaly. Its FAST++ <code>lsfr = −99</code> sentinel is a model-fit zero, not a measured star-formation rate; independent SED modeling of the bulge vs. blue arms/N-knot would pin down its true ongoing star formation.</p><p>Source: the 2025 Galaxy Zoo CEERS comparison cited in the original analysis. The original study identifier was not specified on the case-study page.</p></div>
+   </div>
+   </div>
+  </details>
+   <div class="dd-prose"><p>A false alarm in a search is not wasted science. Learning what an ordinary galaxy really looks like is one way to get better at recognizing the extraordinary cases. And here the same observations give us a chance to study how a distant spiral was building stars.</p></div>
+ </section>
+  <section class="dd-section dd-story-section" id="provenance" aria-labelledby="prov-h">
+  <p class="kicker">05 / THE NEXT QUESTIONS</p>
+  <h2 id="prov-h">What we know, and what remains to be discovered</h2>
+   <div class="dd-prose"><p>We can trace this object to earlier surveys under the names WISEA J132854.01+470717.8, SDSS J132854.04+470718.0 and GALEXMSC J132854.03+470718.3. The likely matches and the Webb observations help us connect this photograph with the astronomical record. We did not find a confirmed spectroscopic redshift in the catalog checks recorded for this study.</p><p>There are still several good questions to ask. Does the northern knot truly sit inside the galaxy, or is it something along the same line of sight? How much of the galaxy’s light comes from its central bar? Could the original individual Webb exposures reveal structure inside the knots that the current mosaic cannot resolve?</p><p>Our observations come from <a href="https://doi.org/10.17909/f2rf-hc66">BEACON DR2 at MAST</a>, the BEACON team’s James Webb Space Telescope survey. See the <a href="https://github.com/junovhs/gravscope/blob/main/fields/1329+4709/README.md">original field report</a> for the preliminary lens-search evidence and data provenance.</p></div>
+   <details class="dd-technical" id="catalog-receipts">
+   <summary><span class="dd-tech-label">TECHNICAL NOTE</span><span>Catalog cross-identifications, archive records and proposed follow-up</span></summary>
+   <div class="dd-tech-body">
+    <div class="dd-card">
    <p><strong>Likely archival counterparts (NED):</strong> <code>WISEA J132854.01+470717.8</code> (0.254″ separation), with aliases <code>SDSS J132854.04+470718.0</code> and <code>GALEXMSC J132854.03+470718.3</code>. Neither NED nor CDS SIMBAD (30″ cone and identifier lookup) records a spectroscopic redshift.</p>
    <p><strong>Primary data sources:</strong> <a href="https://doi.org/10.17909/f2rf-hc66">BEACON DR2 HLSP v1 at MAST</a> (JWST/NIRCam Program 3990, field <code>1329+4709</code>), <a href="https://beacon-jwst.s3.us-west-1.amazonaws.com/beacon_1329p4709/fast/beacon_1329p4709_master_eazy.fout">BEACON FAST++ catalog</a>, and Gravscope’s exclusive-sky pilot report (<a href="https://github.com/junovhs/gravscope/blob/main/fields/1329+4709/README.md">fields/1329+4709/README.md</a>).</p>
    <p><strong>Next measurements worth doing on 26948:</strong> (1) Multi-band PSF-matched SED fit of <code>N-knot</code> alone to test whether its photometric redshift matches <code>z ≈ 0.69</code> (in-situ star-forming complex) or sits behind the spiral (background source); (2) Check public SDSS/DESI optical imaging and spectroscopy archives for a confirmation spectrum; (3) Decompose bulge, bar, and disk separately to measure the bar-to-total light fraction.</p>
   </div>
-
+   </div>
+  </details>
+  <div class="dd-story-end">
+   <h2>More than a photograph</h2>
+     <div class="dd-prose"><p>Look back at the portrait. A little patch of light may represent a star-forming region larger than some entire nebulae we know nearby. A line of stars through the middle may stretch for tens of thousands of light-years. And all of it is light that began its journey before our own planet existed.</p><p>We have not found a confirmed natural telescope here. What we have is an opportunity to study a distant galaxy in remarkable detail, to ask questions we could not have asked from a blur of light, and to be precise about the answers we do and do not have. That is what makes this view worth exploring.</p></div>
+  </div>
   <div class="dd-next">
    <div>
     <p class="kicker" style="margin-bottom:.25rem">UP NEXT IN DEEP DIVES</p>
@@ -336,7 +364,6 @@
    <a class="dd-btn primary" href="../">Return to Gravscope dashboard →</a>
   </div>
  </section>
-
  <footer>
   <p>Gravscope Deep Dives document interesting astrophysical objects encountered during open gravitational-lens searches. Display composites are for visualization; all measurements use unmodified native JWST pixels. No unverified candidate is presented as a confirmed lens.</p>
  </footer>
