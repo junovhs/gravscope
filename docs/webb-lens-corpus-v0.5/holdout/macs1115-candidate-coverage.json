@@ -1,0 +1,20 @@
+{
+  "target":"MACS1115-GGL1 (Desprez Appendix A row L; not Chirivì G1/G2)",
+  "ra_deg":168.9562589,"dec_deg":1.4974098,
+  "published_class":"candidate only; unstarred catalog entry, not one of the three modeled systems",
+  "sim_ref":"2018MNRAS.479.2630D","sim_object_type":"LS?",
+  "stem":"jw06882-o028_t029",
+  "mast_download_prefix":"https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw06882-o028_t029_nircam_clear-",
+  "mast_download_suffix":"_i2d.fits",
+  "grid":{"samples":[96,96],"pixel_scale_arcsec":0.06,"support_per_band":9216,"joint_support":9216,"inner_2arcseconds_joint":3480},
+  "transport_bytes":49210672,
+  "author_audit":{"parent_footprints_covering_exact_center":0,"nearest_released_cutout_deg":18.5164,"does_not_prove_unreleased_training_independence":true},
+  "box_bounds":"native x0,y0,x1,y1 exclusive; byte ranges inclusive",
+  "bands":[
+    {"band":"f115w","parent_bytes":1289960640,"etag":"6aaae73b-4ce33cc0","last_modified":"2026-09-16T19:00:11Z","shape":[10074,4572],"box":[1394,1055,1634,1295],"native_valid":57600,"SCI":[42549536,52181239,"cf865ad9b3eb27f50088220accfd512bade359f9cb82be726aaaba2e823ad54a"],"WHT":[595258976,604890679,"01183b10b507c3707120a8691e24a32bbf4e4bf41de4e46b652e18b265a13df7"]},
+    {"band":"f150w","parent_bytes":1289678400,"etag":"6aaae725-4cdeee40","last_modified":"2026-09-16T18:59:49Z","shape":[10074,4571],"box":[1393,1055,1633,1295],"native_valid":57600,"SCI":[42549532,52181235,"5fdb448c374cac475db37142897a7684b8053931cd6677aa60245b76c1a6415d"],"WHT":[595138012,604769715,"9ad472ae7521e66386976c2cd6b28b29f6154ca286000e1134e5b6f8687a3332"]},
+    {"band":"f277w","parent_bytes":306573120,"etag":"6aaae709-1245ef40","last_modified":"2026-09-16T18:59:21Z","shape":[4964,2204],"box":[666,504,787,625],"native_valid":14641,"SCI":[10041768,12424971,"930e7ee37f8f39395599929168ef221d5c4988b70b344b12434be35446b15b2f"],"WHT":[141343848,143727051,"6f1925f5c09eef437e42b448e26333d27f3556f29002270121630b8b40cd187d"]},
+    {"band":"f444w","parent_bytes":306512640,"etag":"6aaae70d-12450300","last_modified":"2026-09-16T18:59:25Z","shape":[4963,2204],"box":[666,504,787,625],"native_valid":14641,"SCI":[10039752,12422475,"6ef65e8ecf4f2e1a2beb4abac76a4913a12945bacd5e0458b029df32eb2c7a81"],"WHT":[141315912,143698635,"10dccdc9ad0d70708a0ecbf93ea4d065feb3c1d98f846ec560a1bbb3ed1a623b"]}
+  ],
+  "disposition":"blind candidate reserve only; do not count as positive or negative, infer redshift, or fit; no image preview"
+}
