@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T01:32:39.495Z",
-  "valid_until": "2026-12-04T02:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T02:16:23.846Z",
+  "valid_until": "2026-12-04T03:00:23.847Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,14 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "AnomalyMatch validation",
-      "state": "queued",
-      "detail": "Add relevant held-out lenses and same-survey comparison images. The first published control ranked 36th, outside the top-10 budget."
-    },
-    {
-      "title": "BEACON discovery",
-      "state": "queued",
-      "detail": "Published software sampled one field; no field is cleared. Custom detection is stopped."
+      "title": "Independent PEARLS validation",
+      "state": "working",
+      "detail": "Use published lens examples and same-survey galaxy cutouts at a fixed review budget."
     }
   ],
   "results": [
@@ -46,7 +41,7 @@
       "at": "2026-12-04T01:32:39.495Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 45,
   "agents": [
     {
@@ -351,5 +346,10 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T02:30:00Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Testing the frozen ESA AnomalyMatch model on new published PEARLS lenses and comparison images from the same survey.",
+    "changed_at": "2026-12-04T02:16:23.846Z",
+    "valid_until": "2026-12-04T03:00:23.847Z"
+  }
 }
