@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T15:25:56.712Z",
+  "observed_at": "2026-12-04T15:28:26.485Z",
   "valid_until": "2026-12-04T16:00:44.789Z",
   "state": "working",
-  "active_agents": 3,
+  "active_agents": 2,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -64,7 +64,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 45,
+  "completed_agents": 46,
   "agents": [
     {
       "id": "jwst",
@@ -223,9 +223,9 @@
     {
       "id": "corpus-positive-0730",
       "title": "Published lens intake",
-      "assignment": "Retrieving original Webb lens images and checking labels and coverage.",
-      "state": "working",
-      "changed_at": "2026-12-04T15:20:36Z"
+      "assignment": "Reverified and reviewed 27 prior PNGs; admitted ten model-backed COSMOS systems in exact author representation.",
+      "state": "finished",
+      "changed_at": "2026-12-04T15:28:26.485Z"
     },
     {
       "id": "corpus-comparison-0730",
@@ -404,13 +404,19 @@
       "agent": "Training and test split audit",
       "event": "Started",
       "detail": "Grouping repeated systems and protecting independent test fields."
+    },
+    {
+      "at": "2026-12-04T15:28:26.485Z",
+      "agent": "Published lens intake",
+      "event": "Finished",
+      "detail": "Reverified and reviewed 27 prior PNGs; admitted ten model-backed COSMOS systems in exact author representation."
     }
   ],
   "next_checkpoint_at": "2026-12-04T15:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Reconciled 36 prior Webb image receipts. Checking the split rules and retrying the computer needed to review pixels and retrieve comparisons.",
-    "changed_at": "2026-12-04T15:25:56.712Z",
+    "assignment": "Reviewing and freezing the first exact-image training tranche. The positive lane finished with ten admitted physical systems.",
+    "changed_at": "2026-12-04T15:28:26.485Z",
     "valid_until": "2026-12-04T16:00:44.789Z"
   }
 }
