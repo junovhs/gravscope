@@ -1,0 +1,45 @@
+{
+  "core_arcsec": [
+    0,
+    0.3
+  ],
+  "ring_arcsec": [
+    0.95,
+    1.4
+  ],
+  "local_arcsec": [
+    1.6,
+    1.8
+  ],
+  "data": [
+    {
+      "filter": "F150W",
+      "local_median_MJy_sr": 0.38253217935562134,
+      "core_median_above_local_MJy_sr": 8.679265975952148,
+      "ring_annulus_median_above_local_MJy_sr": 0.35244613885879517,
+      "annulus_over_core": 0.04060782864689827
+    },
+    {
+      "filter": "F277W",
+      "local_median_MJy_sr": 0.340162456035614,
+      "core_median_above_local_MJy_sr": 9.17180061340332,
+      "ring_annulus_median_above_local_MJy_sr": 0.3767252564430237,
+      "annulus_over_core": 0.04107429459691048
+    },
+    {
+      "filter": "F356W",
+      "local_median_MJy_sr": 0.2668774127960205,
+      "core_median_above_local_MJy_sr": 5.950044631958008,
+      "ring_annulus_median_above_local_MJy_sr": 0.31604015827178955,
+      "annulus_over_core": 0.0531155951321125
+    },
+    {
+      "filter": "F444W",
+      "local_median_MJy_sr": 0.41446638107299805,
+      "core_median_above_local_MJy_sr": 4.894969463348389,
+      "ring_annulus_median_above_local_MJy_sr": 0.3645355701446533,
+      "annulus_over_core": 0.07447146624326706
+    }
+  ],
+  "caveat": "Same reference center, descriptive image-plane brightness only. No PSF matching, component subtraction, correlated-error propagation or flux measurement of the lensed galaxy. The local ring can include companion and foreground light."
+}

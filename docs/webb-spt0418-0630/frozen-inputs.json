@@ -1,0 +1,881 @@
+{
+  "armed": true,
+  "measurement_grid_arcsec": 3.78,
+  "grid_n": 224,
+  "bands": [
+    "f150w",
+    "f277w",
+    "f356w",
+    "f444w"
+  ],
+  "band_files": {
+    "f150w": {
+      "product": "jw01355-o016_t001_nircam_clear-f150w_i2d.fits",
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f150w_i2d.fits",
+      "http": "200",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f150w_i2d.fits",
+      "sha256": "e2a856230545ebe97237a35ee2bfa514868dddc7f9fb3cc1509168d82f6b08ec",
+      "bytes": 591410880,
+      "scale_arcsec": [
+        0.03074731759301677,
+        0.03074731759301677
+      ],
+      "shape": [
+        4583,
+        4607
+      ],
+      "wht_shape": [
+        4583,
+        4607
+      ],
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr"
+    },
+    "f277w": {
+      "product": "jw01355-o016_t001_nircam_clear-f277w_i2d.fits",
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f277w_i2d.fits",
+      "http": "200",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f277w_i2d.fits",
+      "sha256": "b1d3cfbfd770fc0d8c8f7533e4f6ee81234524862a382f1c39c797342c1483e8",
+      "bytes": 135967680,
+      "scale_arcsec": [
+        0.06300311411239416,
+        0.06300311411239416
+      ],
+      "shape": [
+        2198,
+        2206
+      ],
+      "wht_shape": [
+        2198,
+        2206
+      ],
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr"
+    },
+    "f356w": {
+      "product": "jw01355-o016_t001_nircam_clear-f356w_i2d.fits",
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f356w_i2d.fits",
+      "http": "200",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f356w_i2d.fits",
+      "sha256": "2cc614c28f5f8bb730be67f38716b95a8f56b6fabb18ea9e063f0d3478ee70e8",
+      "bytes": 135907200,
+      "scale_arcsec": [
+        0.06300416783768545,
+        0.06300416783768545
+      ],
+      "shape": [
+        2198,
+        2205
+      ],
+      "wht_shape": [
+        2198,
+        2205
+      ],
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr"
+    },
+    "f444w": {
+      "product": "jw01355-o016_t001_nircam_clear-f444w_i2d.fits",
+      "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f444w_i2d.fits",
+      "http": "200",
+      "resolved_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01355-o016_t001_nircam_clear-f444w_i2d.fits",
+      "sha256": "f057d717862e8c4a0dd33355018ecb9b7ec8c7e4eb137f8684af9cc67a86d653",
+      "bytes": 135967680,
+      "scale_arcsec": [
+        0.06300817082234353,
+        0.06300817082234353
+      ],
+      "shape": [
+        2198,
+        2206
+      ],
+      "wht_shape": [
+        2198,
+        2206
+      ],
+      "cal_ver": "3.0.0",
+      "units": "MJy/sr"
+    }
+  },
+  "catalog": {
+    "url": "https://s3.amazonaws.com/grizli-v2/JwstMosaics/v4/spt0418-grizli-v4.0-ir.cat.fits",
+    "bytes": 1681920,
+    "sha256": "9a054c8e9cb57af9d39af61307ac7083b69dcecd66c49d5d3acb224a70ae4a14",
+    "rows": 2474,
+    "comparisons_eligible_before_qa": 899,
+    "reference_sep_arcsec": 0.021873180923092275,
+    "reference_ra": 64.66533358280589,
+    "reference_dec": -47.8646386379216
+  },
+  "inputs": [
+    {
+      "filename": "SPT0418-published.png",
+      "role": "published_positive",
+      "ra_deg": 64.66532916666667,
+      "dec_deg": -47.86463333333334,
+      "catalog_id": 2043,
+      "dja_mag_auto": 20.5356016767765,
+      "dja_flux_radius": 17.685044722413497,
+      "separation_from_anchor_arcsec": 0.0,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "1aadb39f08aa2ae656fd32d65ac09c332e3d37f720ee0065bff550c46f7c58b4",
+        "short": "1bec96461fd7401721b06fdd5b156d548073dc1d16e28b2afff5db5e1548fb17"
+      }
+    },
+    {
+      "filename": "SPT0418-1414.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.66064384201198,
+      "dec_deg": -47.87303694540203,
+      "catalog_id": 1414,
+      "dja_mag_auto": 21.933096078896835,
+      "dja_flux_radius": 14.71836997160028,
+      "separation_from_anchor_arcsec": 32.29974526613259,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "dcc0d96cfece4a869fe5ebdc5493341ebf49b38da835793a5693e951b44ad5f5",
+        "short": "5c79fb45e85d812195f98dcf7c3f71b9dfb81ab2309296dfcaf5a169ebf9741c"
+      }
+    },
+    {
+      "filename": "SPT0418-1279.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.67129749477446,
+      "dec_deg": -47.875156319305844,
+      "catalog_id": 1279,
+      "dja_mag_auto": 22.580821804477264,
+      "dja_flux_radius": 6.731451076554535,
+      "separation_from_anchor_arcsec": 40.53198180980019,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "2443c19a53b32b7f74424b6fc3a1ec14fee5046fdd8d2e1f405c3a3512cf629f",
+        "short": "9fa031dec9b93a468413465d1acd2c16299116027fd5069124e455f4be297780"
+      }
+    },
+    {
+      "filename": "SPT0418-1474.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.6720383314013,
+      "dec_deg": -47.87198612102128,
+      "catalog_id": 1474,
+      "dja_mag_auto": 23.574415058351033,
+      "dja_flux_radius": 8.165076438907004,
+      "separation_from_anchor_arcsec": 31.035316842391932,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "99fd52462c1c87fe9ed25df81af99232fef51cac6c492eacf9c78cf557eb372c",
+        "short": "ba96d386137d6b2be3f7617f2ded601eb64125cb48fd43c98e98a45472ceaed8"
+      }
+    },
+    {
+      "filename": "SPT0418-1577.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.66391421339499,
+      "dec_deg": -47.87066243632384,
+      "catalog_id": 1577,
+      "dja_mag_auto": 23.285794507180473,
+      "dja_flux_radius": 6.920215494190416,
+      "separation_from_anchor_arcsec": 21.972122152610268,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "017a8bfc1b88c05c0892fefd392a31f542063400fd7c560ef58b13631f18f7d9",
+        "short": "73005ee440c89aa1611c25f3b896c967ef2d3ceb30a2bb3aadedc6324603efa2"
+      }
+    },
+    {
+      "filename": "SPT0418-1946.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.67309270013276,
+      "dec_deg": -47.86551693315806,
+      "catalog_id": 1946,
+      "dja_mag_auto": 23.54211939224772,
+      "dja_flux_radius": 7.551727322761989,
+      "separation_from_anchor_arcsec": 19.018112983788747,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "09b81398d5f3389e88213556470a80093c007c9be8d9bad28b21051aa79bd096",
+        "short": "0808b392344458f7ec812331886e650ec87ee32ff000c25ef9dc2e0e367cab57"
+      }
+    },
+    {
+      "filename": "SPT0418-1144.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.68312289582053,
+      "dec_deg": -47.87700521319257,
+      "catalog_id": 1144,
+      "dja_mag_auto": 24.49864256057535,
+      "dja_flux_radius": 9.063352305504004,
+      "separation_from_anchor_arcsec": 61.887987483365364,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "fe4afcc24c91e0f0d6e2dc5f1086dfb69b93e27d7bb6c0f5dbb785142aa8b158",
+        "short": "b5ed8e327ee617ea90e1d11866d55265b33c5921c46b4b8cfdd465156c1f161b"
+      }
+    },
+    {
+      "filename": "SPT0418-1022.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.66635441113506,
+      "dec_deg": -47.87879804278311,
+      "catalog_id": 1022,
+      "dja_mag_auto": 24.23697998191595,
+      "dja_flux_radius": 6.828398588889878,
+      "separation_from_anchor_arcsec": 51.05302168901359,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "e1914293875bd04c892d4a551153e59cb26e880b69ec71f2f0da8250498639f4",
+        "short": "9007b54bd66b924dd452cdd6d899c70c091f0f8ff515701e68e39207ebacf1a3"
+      }
+    },
+    {
+      "filename": "SPT0418-2432.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.67567017902708,
+      "dec_deg": -47.85462952661109,
+      "catalog_id": 2432,
+      "dja_mag_auto": 24.535305754404668,
+      "dja_flux_radius": 7.89675144156554,
+      "separation_from_anchor_arcsec": 43.82784877593184,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "f0d790264585e8ec2f06b54eba2ec213acd18acce9d9251403386de6406195e7",
+        "short": "40bf82f09790d532280d72e6e50fac36e5bf3e1084d5487e7d70aab2812dd4e9"
+      }
+    },
+    {
+      "filename": "SPT0418-2204.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.6780473125742,
+      "dec_deg": -47.86086606630333,
+      "catalog_id": 2204,
+      "dja_mag_auto": 24.36798320135963,
+      "dja_flux_radius": 5.886011707026062,
+      "separation_from_anchor_arcsec": 33.57847916600652,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "b28c0946f66ecb9345352473781c7dbe56c6afa19c47928829addfff9c73cdb8",
+        "short": "02fa25526c3e435c29c3352c4d6475646867579f9d3046ff5560d1369a3c71d9"
+      }
+    },
+    {
+      "filename": "SPT0418-1972.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.64421403610179,
+      "dec_deg": -47.865005864264795,
+      "catalog_id": 1972,
+      "dja_mag_auto": 25.09870214404677,
+      "dja_flux_radius": 7.739300712844028,
+      "separation_from_anchor_arcsec": 51.01437651304645,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "ea50570529aec134f513b7705fe738062636f2346096c82c19e90d293ccada71",
+        "short": "ed34af990770045a5447b211878b72490f0a43935c2d5aadbf23cdf92ad8dcaf"
+      }
+    },
+    {
+      "filename": "SPT0418-2288.png",
+      "role": "unlabeled_comparison",
+      "ra_deg": 64.66880071765479,
+      "dec_deg": -47.85881091078445,
+      "catalog_id": 2288,
+      "dja_mag_auto": 25.98033363626417,
+      "dja_flux_radius": 11.544678261557223,
+      "separation_from_anchor_arcsec": 22.57561687870868,
+      "coverage": {
+        "f150w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      },
+      "sha256": {
+        "long": "5deb9df3d8b05a0858f93818e4aa8bb29e52684190c67a2c1c145f3cb77d314a",
+        "short": "615e1690cc4f9148d1382bd1d67b92a3292c3c7a9b78aee4f498cdf3496d6220"
+      }
+    }
+  ],
+  "excluded_before_cohort_filled": [
+    {
+      "catalog_id": 1214,
+      "role": "comparison",
+      "reason": "insufficient weight or science support",
+      "details": {
+        "f150w": {
+          "valid": 39561,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 41636
+          },
+          "all_valid": false,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 50176,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 0,
+            "neighbor_invalid_sci_or_rms_inbounds": 0
+          },
+          "all_valid": true,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      }
+    },
+    {
+      "catalog_id": 2074,
+      "role": "comparison",
+      "reason": "insufficient weight or science support",
+      "details": {
+        "f150w": {
+          "valid": 49275,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 146,
+            "neighbor_invalid_sci_or_rms_inbounds": 3216
+          },
+          "all_valid": false,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f277w": {
+          "valid": 34746,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 41590,
+            "neighbor_invalid_sci_or_rms_inbounds": 18286
+          },
+          "all_valid": false,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f356w": {
+          "valid": 34712,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 41716,
+            "neighbor_invalid_sci_or_rms_inbounds": 18294
+          },
+          "all_valid": false,
+          "max_sci_rms_grid_difference_px": 0.0
+        },
+        "f444w": {
+          "valid": 35185,
+          "total": 50176,
+          "neighbor_failures": {
+            "neighbor_outside": 39952,
+            "neighbor_invalid_sci_or_rms_inbounds": 18168
+          },
+          "all_valid": false,
+          "max_sci_rms_grid_difference_px": 0.0
+        }
+      }
+    }
+  ]
+}

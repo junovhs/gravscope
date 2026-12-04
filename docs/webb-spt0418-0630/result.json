@@ -1,0 +1,55 @@
+{
+  "fields": 1,
+  "inputs_per_arm": 12,
+  "fixed_top_n": 2,
+  "known": {
+    "filename": "SPT0418-published.png",
+    "class": "published_positive",
+    "long_rank": 1,
+    "long_score": 0.5191434621810913,
+    "short_rank": 1,
+    "short_score": 0.6353213787078857,
+    "delta": 0.11617791652679443
+  },
+  "median_unlabeled_delta": 0.004390239715576172,
+  "long_top_2": [
+    {
+      "filename": "SPT0418-published.png",
+      "class": "published_positive",
+      "long_rank": 1,
+      "long_score": 0.5191434621810913,
+      "short_rank": 1,
+      "short_score": 0.6353213787078857,
+      "delta": 0.11617791652679443
+    },
+    {
+      "filename": "SPT0418-1414.png",
+      "class": "unlabeled_comparison",
+      "long_rank": 2,
+      "long_score": 0.4913746416568756,
+      "short_rank": 2,
+      "short_score": 0.6073121428489685,
+      "delta": 0.1159375011920929
+    }
+  ],
+  "short_top_2": [
+    {
+      "filename": "SPT0418-published.png",
+      "class": "published_positive",
+      "long_rank": 1,
+      "long_score": 0.5191434621810913,
+      "short_rank": 1,
+      "short_score": 0.6353213787078857,
+      "delta": 0.11617791652679443
+    },
+    {
+      "filename": "SPT0418-1414.png",
+      "class": "unlabeled_comparison",
+      "long_rank": 2,
+      "long_score": 0.4913746416568756,
+      "short_rank": 2,
+      "short_score": 0.6073121428489685,
+      "delta": 0.1159375011920929
+    }
+  ]
+}
