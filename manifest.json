@@ -280,6 +280,26 @@
       "source_sha256": "6c865f0b2a2066a22e2d093ce691f3752a990ef76da15f56777600d6f2cbb688"
     },
     {
+      "source": "docs/webb-hard-controls-0330/native-review.jpg",
+      "report": "docs/webb-hard-controls-0330/README.md",
+      "field": null,
+      "title": "Thirty real Webb model inputs",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/4c241929af2d6ebaa61a.webp",
+      "source_sha256": "7f119735dd75cbf7a94a64856d58f52ab57f77598df16706dccdc59444f34cdb"
+    },
+    {
+      "source": "docs/webb-hard-controls-0330/shortwave-diagnostic.jpg",
+      "report": "docs/webb-hard-controls-0330/README.md",
+      "field": null,
+      "title": "Matched-field F150W and F444W diagnostic with published lens-image positions marked in cyan",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/116bc810246ab8383ad1.webp",
+      "source_sha256": "22afa50bb7a078bfcfaf2ceeaa08889b15b12a19e79f8cbbd5a63bbb11a807d2"
+    },
+    {
       "source": "docs/webb-lens-corpus-v0.1/cowls-native-preview.png",
       "report": "docs/webb-lens-corpus-v0.1/README.md",
       "field": null,
