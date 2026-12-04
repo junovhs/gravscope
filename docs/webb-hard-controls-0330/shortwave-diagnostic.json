@@ -1,0 +1,93 @@
+{
+  "products": {
+    "sci": {
+      "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/clu/hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f150w_v1_sci.fits.gz",
+      "sha256": "846efddaa218216cd12f223f8e6f195cd1e56627d78576e5a30ab40a95676076",
+      "compressed_bytes": 104366037,
+      "native_bunit": "nJy",
+      "grid_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ]
+    },
+    "rms": {
+      "url": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/clu/hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f150w_v1_rms.fits.gz",
+      "sha256": "b8590c3765dc863e16126e3db444c5328f4f87675a332d2773a8027893b0e1da",
+      "compressed_bytes": 93785399,
+      "native_bunit": "nJy",
+      "grid_arcsec": [
+        0.0399999999999996,
+        0.0399999999999996
+      ]
+    }
+  },
+  "centers": {
+    "ID14": {
+      "F150W": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "F444W": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      }
+    },
+    "ID16": {
+      "F150W": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "F444W": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      }
+    },
+    "CRG": {
+      "F150W": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "F444W": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      }
+    }
+  },
+  "scope": "Standard independent multi-band inspection; cyan crosses mark published gold image positions; not an inference run or source-light measurement."
+}
