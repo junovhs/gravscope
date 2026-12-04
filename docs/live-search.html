@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Gravscope survey telemetry, active research and the latest verified checkpoint.">
+<title>Live Search · Gravscope</title>
+<link rel="stylesheet" href="status.css?v=20261203-8">
+</head>
+<body>
+<!-- Inline stroke icons adapted from Lucide (ISC; portions Feather, MIT). -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs><symbol id="icon-external" viewBox="0 0 24 24"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol><symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="icon-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol><symbol id="icon-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol><symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="icon-radar" viewBox="0 0 24 24"><path d="M19.07 4.93A10 10 0 1 0 21.94 13M12 2v4m0 6 8-8"/><circle cx="12" cy="12" r="2"/><path d="M12 6a6 6 0 1 0 6 6"/></symbol><symbol id="icon-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h8"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="icon-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8V4Z"/></symbol><symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></symbol><symbol id="icon-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="icon-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 2.65 6.35M3 12V4m0 8h8m1-4v5l3 2"/></symbol><symbol id="icon-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4m8-10-4 12"/></symbol><symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></symbol></defs></svg>
+<header class="site-header">
+ <div class="topbar">
+  <a class="brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">JWST &amp; Euclid Open Search</span></a>
+  <nav class="links" aria-label="Primary navigation">
+   <a href="case-studies.html">Case Studies</a>
+   <a href="gallery.html">Gallery</a>
+   <a href="live-search.html" aria-current="page">Live Search</a>
+   <a href="how-it-works.html">How It Works</a>
+   <a href="https://github.com/junovhs/gravscope">GitHub<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="band alt" id="workspace" aria-labelledby="live-title">
+ <div class="wrap">
+  <div class="band-head"><h1 id="live-title">Live Search</h1></div>
+  <div id="tab-live">
+   <div id="research-status">
+    <div class="section-head">
+     <div class="heading-group"><h2 id="status-heading" style="font-size:1.35rem">Survey telemetry</h2><span id="freshness" class="badge" role="status">Loading</span></div>
+     <div class="timestamps"><div><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg><p id="snapshot" class="meta"></p></div><div><svg class="icon" aria-hidden="true"><use href="#icon-calendar"></use></svg><p id="next-run" class="meta"></p></div></div>
+    </div>
+    <p id="fetch-status" class="meta" aria-live="polite"></p>
+
+    <div class="metrics">
+     <article class="metric agents-metric"><div class="metric-top"><h3>Active research agents</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg></span></div><span class="metric-value" id="agents">–</span><p id="agents-note">No verified count yet.</p></article>
+     <article class="metric coverage-metric"><div class="metric-top"><h3>BEACON visual pilots</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg></span></div><span class="metric-value" id="coverage">–</span><progress id="coverage-progress" aria-label="Published BEACON fields visually piloted" hidden></progress><p id="coverage-note">Field count, not unique sky area.</p></article>
+     <article class="metric confirmed-metric"><div class="metric-top"><h3>New confirmed lenses</h3><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#icon-target"></use></svg></span></div><span class="metric-value" id="confirmed">–</span><p>Candidate rankings are not discoveries.</p></article>
+    </div>
+   </div>
+
+   <div class="research-grid">
+    <section aria-labelledby="work-heading">
+     <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-radar"></use></svg><h3 id="work-heading">Current work</h3></div><p class="meta" id="work-summary"></p></div>
+     <ul id="work" class="entry-list"></ul>
+    </section>
+    <section aria-labelledby="result-heading">
+     <div class="panel-head"><div class="heading-group"><svg class="icon section-icon" aria-hidden="true"><use href="#icon-file"></use></svg><h3 id="result-heading">Latest checkpoint</h3></div><p class="meta">Verified findings and supporting evidence.</p></div>
+     <ul id="results" class="entry-list"></ul>
+    </section>
+   </div>
+
+   <details>
+    <summary><span>Agent activity log</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+    <div style="padding-top:.5rem">
+     <div class="legend"><span><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg> Started</span><span><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg> Finished</span></div>
+     <ul id="events" class="entry-list"></ul>
+     <details id="older-activity" hidden>
+      <summary><span id="older-label">Earlier activity</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
+      <ul id="older-events" class="entry-list"></ul>
+     </details>
+    </div>
+   </details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="site-footer">
+ <svg class="icon" aria-hidden="true" style="margin-top:.15rem"><use href="#icon-info"></use></svg>
+ <p>Built on public JWST/BEACON DR2 and ESA Euclid DR1 observations. Research checkpoints post hourly on <code>main</code> (Pacific time). Display composites are for viewing; candidates are never presented as confirmed lenses.</p>
+</footer>
+<noscript><div class="wrap"><p class="meta">View the <a href="status.json">timestamped status JSON</a>.</p></div></noscript>
+<script src="visuals.js?v=1" defer></script>
+<script src="status.js?v=20261203-5" defer></script>
+</body>
+</html>
