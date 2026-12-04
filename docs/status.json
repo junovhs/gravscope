@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T03:15:48.942Z",
-  "valid_until": "2026-12-04T03:59:48.942Z",
+  "observed_at": "2026-12-04T03:29:18.734Z",
+  "valid_until": "2026-12-04T04:04:18.734Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Isolated AnomalyMatch training",
       "state": "working",
-      "detail": "Keep training images fixed and collect worker resource measurements before scoring again."
+      "detail": "126/250 steps observed at 7:29 p.m. PST, past the last failed attempt at 86. The model saves only at completion."
     }
   ],
   "results": [
@@ -351,11 +351,11 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T03:30:00Z",
+  "next_checkpoint_at": "2026-12-04T04:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Preparing an isolated ESA AnomalyMatch fit to test why the longer training runs stopped.",
-    "changed_at": "2026-12-04T03:15:48.942Z",
-    "valid_until": "2026-12-04T03:59:48.942Z"
+    "assignment": "The isolated AnomalyMatch fit has completed 126 of 250 steps and is still running. No new scores yet.",
+    "changed_at": "2026-12-04T03:29:18.734Z",
+    "valid_until": "2026-12-04T04:04:18.734Z"
   }
 }
