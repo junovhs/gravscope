@@ -1,0 +1,115 @@
+{
+  "target": "A370-GGLF",
+  "center_icrs_deg": [
+    39.991642,
+    -1.5952948
+  ],
+  "same_assoc": "jw05324-o014_t026",
+  "grid": "96 x 96 TAN square 5.76 arcsec; covers all four bilinear neighbors at every required pixel",
+  "scored": false,
+  "viewed": false,
+  "products": [
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw05324-o014_t026_nircam_clear-f115w_i2d.fits",
+      "fname": "jw05324-o014_t026_nircam_clear-f115w_i2d.fits",
+      "band": "f115w",
+      "headers": [
+        {
+          "extension": "SCI",
+          "data_offset": 34560,
+          "sha256": "70d362e9566a8c87ed75d9b53081dfc04055ab76bcc2dfc4c2af03d0da8cb2b4",
+          "source": {
+            "byte_start": 23040,
+            "byte_end": 80639,
+            "sha256": "372003a50d30071b48bc94e5aa96171ed57bdedb2dc115bed5dcb49be1b1e099",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "ERR",
+          "data_offset": 172788480,
+          "sha256": "11515d3ed97bbc68d1856505ec148163ade337b8b0e9cb7e4b18e2309c4a2fd6",
+          "source": {
+            "byte_start": 172785600,
+            "byte_end": 172843199,
+            "sha256": "6c49ebfe3d30c284d2fce3020ef5ffef32e173f305f8ee5beb7c7ab6926b505b",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "CON",
+          "data_offset": 345542400,
+          "sha256": "2ea8cf0efa1198758aebd2d161a756edddb4501c4ca4ca9b47687bf7ace3077a",
+          "source": {
+            "byte_start": 345539520,
+            "byte_end": 345597119,
+            "sha256": "7f6cbe601007c9f994c6f5d95843afff2b0a1377101ce6a25cbb7fffa04946ca",
+            "bytes": 57600,
+            "status": 206
+          }
+        },
+        {
+          "extension": "WHT",
+          "data_offset": 518296320,
+          "sha256": "4e580caf3889ae9e63fdfdc936997dfde2cecf21395cf954bc943cc0e9233e24",
+          "source": {
+            "byte_start": 518293440,
+            "byte_end": 518351039,
+            "sha256": "7eaf3cb4544e2987086ff97253d31bb41e562757287ee543b8a4d61638531522",
+            "bytes": 57600,
+            "status": 206
+          }
+        }
+      ],
+      "identity": [
+        "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw05324-o014_t026_nircam_clear-f115w_i2d.fits",
+        1209594240,
+        "\"6ac15797-4818f180\"",
+        "Sat, 03 Oct 2026 19:29:27 GMT"
+      ],
+      "primary_filter": "F115W",
+      "primary_header_sha256": "a489cf25ba0ee87eab136fd72885e31121254b2e37d1d5cbc2612c7349a43e42",
+      "native_shape_xy": [
+        9876,
+        4373
+      ],
+      "box_xyxy": [
+        6452,
+        3302,
+        6686,
+        3537
+      ],
+      "science_unit": "MJy/sr",
+      "wht_celestial_alignment": "same Stage 3 product WHT, same dimensions, native same indices; WHT lacks celestial WCS",
+      "SCI": {
+        "source": {
+          "byte_start": 130502576,
+          "byte_end": 139747447,
+          "sha256": "10f84b51e2fa27afda7ab3f8fb8dd9fe91246ea757ace18d6247e9fa624844bd",
+          "bytes": 9244872,
+          "status": 206
+        },
+        "sha256_native_big_endian": "035f5337ee3a9723380b1eee05de3addc6c35b97e546e1ea7bf0a2b8ee5151bc",
+        "sha256_npy": "23c88fcd8a0ed00d74f726e3d6d2a973e99c3965dfc3fea4d5f67971c3b38531"
+      },
+      "WHT": {
+        "source": {
+          "byte_start": 648764336,
+          "byte_end": 658009207,
+          "sha256": "7be5a7b244a569e78a770507fb21092e74b3fa3b9db4a002ab916d691e67de63",
+          "bytes": 9244872,
+          "status": 206
+        },
+        "sha256_native_big_endian": "4ebf0247cd6eea948b336b9449325e833ba1a5cbf7aae836cf8515a770126153",
+        "sha256_npy": "1c02cb060e8748c0eac87537b8504cf69e83b77202e5e7e1c1a752199a52e5b1"
+      },
+      "joint_mask_sha256": "f9de1ef79c9d385cf14b1a1b1fd761391f3e985ce004b1a5942cb94a9275ba17",
+      "native_valid_pixels": 54990,
+      "native_total_pixels": 54990,
+      "tan_grid_valid_pixels": 9216,
+      "tan_grid_total_pixels": 9216
+    }
+  ]
+}
