@@ -1,5 +1,10 @@
 # Agent instructions — Gravscope
 
+## Current owner priority (Dec 4 morning) — complete the actual training corpus
+
+Read [the owner-approved priority correction](https://github.com/junovhs/gravscope/issues/5#issuecomment-7415243490) before starting another batch. Concentrate the next several research cycles on assembling, reviewing, labeling and freezing a model-ready dataset under Issue #5, not repeated small tests of the old 24-step model. Report acquired/reviewed/admitted counts and split manifests, actual blockers and concrete milestones. Keep a bounded published-weight acquisition lane; request specific authorized Dropbox handoffs if necessary. Train the established ESA pipeline as soon as a defensible improved corpus is ready. Custom detectors remain prohibited.
+
+
 ## Latest owner instruction — training data and published JWST weights (read immediately)
 
 Read [5 — mandatory training-data and model acquisition directive](https://github.com/junovhs/gravscope/issues/5). Stop longer fits on the unchanged six-positive corpus. First seek actual published JWST-specific AnomalyMatch weights, labels, preprocessing/configuration and authorized access. In parallel, research and assemble an organized, diverse, confidence-tiered real-JWST training dataset from published lens catalogs and genuine nominal/hard-negative images, with disjoint system/field splits, provenance, cutout manifests, and independent holdouts. Reproduce the published active-learning workflow at feasible scale, and demonstrate actual recovery before trusting results. Report actual dataset acquisition and model availability at next checkpoint. Prepare any author request for owner approval; do not send it. Prior mandatory prohibition on custom detectors remains in force.
