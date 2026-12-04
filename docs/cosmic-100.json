@@ -1,0 +1,810 @@
+{
+  "title": "The Gravscope Cosmic 100",
+  "as_of": "2026-12-04",
+  "completion_rule": "Complete only when a prior-art and newest-data feasibility approved, evidence-backed visual experience and case study are published. Known phenomena count; scientific novelty claims require independent validation. Related challenges require distinct contributions.",
+  "entries": [
+    {
+      "id": 1,
+      "track": "established",
+      "phenomenon": "Watch an entire nebula disappear",
+      "lead": "McNeil's Nebula (V1647 Ori)",
+      "format": "Time",
+      "status": "review",
+      "receipt": "sidequest/scout/cosmic-001-mcneils-nebula.md"
+    },
+    {
+      "id": 2,
+      "track": "established",
+      "phenomenon": "Watch a newborn star launch material that crashes into earlier ejecta",
+      "lead": "HH 34",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 3,
+      "track": "established",
+      "phenomenon": "A dying star leaves its own nebula behind",
+      "lead": "HFG 1",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 4,
+      "track": "established",
+      "phenomenon": "A stellar eruption illuminates a cloud that appears to expand faster than light",
+      "lead": "V838 Monocerotis",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 5,
+      "track": "established",
+      "phenomenon": "A nebula changes shape as its illuminating star changes",
+      "lead": "PV Cephei",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 6,
+      "track": "established",
+      "phenomenon": "A cloud still glows from the past activity of a faded quasar",
+      "lead": "UGC 7342",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 7,
+      "track": "established",
+      "phenomenon": "Two stars repeatedly manufacture expanding rings of dust",
+      "lead": "WR 140",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 8,
+      "track": "established",
+      "phenomenon": "A disrupted galaxy leaves a giant ribbon of stars",
+      "lead": "NGC 4013",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 9,
+      "track": "established",
+      "phenomenon": "A galaxy grows stars in material being stripped away",
+      "lead": "JO206",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 10,
+      "track": "established",
+      "phenomenon": "Watch the expanding remains of a rare helium nova",
+      "lead": "V445 Puppis",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 11,
+      "track": "established",
+      "phenomenon": "A star has a comet-like tail spanning light-years",
+      "lead": "Mira",
+      "format": "Wide + Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 12,
+      "track": "established",
+      "phenomenon": "A dying star briefly reignites and ejects a second nebula",
+      "lead": "Abell 30",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 13,
+      "track": "established",
+      "phenomenon": "A small stellar disk casts an enormous moving shadow",
+      "lead": "Serpens Bat Shadow",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 14,
+      "track": "established",
+      "phenomenon": "A massive star creates a bow wave as it travels through space",
+      "lead": "BD+43°3654",
+      "format": "Wide + Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 15,
+      "track": "established",
+      "phenomenon": "Watch the expanding shell of a nova that erupted in 1901",
+      "lead": "GK Persei",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 16,
+      "track": "established",
+      "phenomenon": "An exploded star continues illuminating surrounding dust",
+      "lead": "SN 2014J",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 17,
+      "track": "established",
+      "phenomenon": "A galaxy is surrounded by enormous ripples from past collisions",
+      "lead": "NGC 7600",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 18,
+      "track": "established",
+      "phenomenon": "Two orbiting stars create a spiral of dust",
+      "lead": "WR 104",
+      "format": "Close-up",
+      "status": "planned"
+    },
+    {
+      "id": 19,
+      "track": "established",
+      "phenomenon": "A pulsating star sends changing illumination through a cloud",
+      "lead": "RS Puppis",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 20,
+      "track": "established",
+      "phenomenon": "A dying star's precessing jets carve symmetrical patterns into space",
+      "lead": "Fleming 1",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 21,
+      "track": "established",
+      "phenomenon": "Watch a nearby star travel across the background sky",
+      "lead": "Barnard's Star",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 22,
+      "track": "established",
+      "phenomenon": "Watch the expanding debris of a supernova from 1604",
+      "lead": "Kepler's remnant",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 23,
+      "track": "established",
+      "phenomenon": "Watch supernova debris interact with an older ring of gas",
+      "lead": "SN 1987A",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 24,
+      "track": "established",
+      "phenomenon": "A stellar explosion occurs inside an existing planetary nebula",
+      "lead": "V458 Vulpeculae",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 25,
+      "track": "established",
+      "phenomenon": "An ancient shell reveals a forgotten stellar eruption",
+      "lead": "Z Camelopardalis",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 26,
+      "track": "established",
+      "phenomenon": "A dying star leaves successive concentric shells",
+      "lead": "Cat's Eye Nebula",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 27,
+      "track": "established",
+      "phenomenon": "Two interacting stars create a tangled nebula of jets and loops",
+      "lead": "R Aquarii",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 28,
+      "track": "established",
+      "phenomenon": "Two stars create a glowing necklace of gas",
+      "lead": "Necklace Nebula",
+      "format": "Close-up",
+      "status": "planned"
+    },
+    {
+      "id": 29,
+      "track": "established",
+      "phenomenon": "A dying star ejects material into enormous opposing wings",
+      "lead": "NGC 6302",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 30,
+      "track": "established",
+      "phenomenon": "A bright nebula is surrounded by a much larger, faint older halo",
+      "lead": "NGC 6826",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 31,
+      "track": "established",
+      "phenomenon": "A dying star produces an almost spherical shell",
+      "lead": "Abell 39",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 32,
+      "track": "established",
+      "phenomenon": "Clouds of gas resemble comets but are not moving comets",
+      "lead": "CG 4",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 33,
+      "track": "established",
+      "phenomenon": "Nearby massive stars erode developing planetary systems",
+      "lead": "NGC 1977",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 34,
+      "track": "established",
+      "phenomenon": "A star is hidden behind its own edge-on planet-forming disk",
+      "lead": "HH 30",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 35,
+      "track": "established",
+      "phenomenon": "Stellar radiation carves pillars out of enormous clouds of gas",
+      "lead": "RCW 49",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 36,
+      "track": "established",
+      "phenomenon": "A single massive star blows a gigantic bubble in space",
+      "lead": "NGC 7635",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 37,
+      "track": "established",
+      "phenomenon": "Successive stellar winds collide to create turbulent glowing filaments",
+      "lead": "Crescent Nebula",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 38,
+      "track": "established",
+      "phenomenon": "An ancient stellar explosion creates a web of filaments across the sky",
+      "lead": "Vela remnant",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 39,
+      "track": "established",
+      "phenomenon": "A supernova shock crashes into a molecular cloud",
+      "lead": "IC 443",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 40,
+      "track": "established",
+      "phenomenon": "Stellar winds and explosions excavate a gigantic cavity",
+      "lead": "N44 superbubble",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 41,
+      "track": "established",
+      "phenomenon": "A galaxy launches enormous winds beyond its disk",
+      "lead": "M82",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 42,
+      "track": "established",
+      "phenomenon": "A galaxy contains structures orbiting in nearly perpendicular planes",
+      "lead": "NGC 4650A",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 43,
+      "track": "established",
+      "phenomenon": "A galactic collision produces an expanding ring of star formation",
+      "lead": "Cartwheel Galaxy",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 44,
+      "track": "established",
+      "phenomenon": "Dwarf galaxies form from collision debris",
+      "lead": "NGC 5291",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 45,
+      "track": "established",
+      "phenomenon": "Two galaxies are connected by a bridge of stars",
+      "lead": "NGC 5216/5218",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 46,
+      "track": "established",
+      "phenomenon": "A galaxy's disk becomes dramatically warped",
+      "lead": "ESO 510-G13",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 47,
+      "track": "established",
+      "phenomenon": "A galaxy's stars are spread so thinly that it nearly disappears",
+      "lead": "Dragonfly 44",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 48,
+      "track": "established",
+      "phenomenon": "A globular cluster is pulled apart into enormous stellar streams",
+      "lead": "Palomar 5",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 49,
+      "track": "established",
+      "phenomenon": "Dust clouds glow from the combined light of the Milky Way",
+      "lead": "M81/M82 foreground cirrus",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 50,
+      "track": "established",
+      "phenomenon": "Stars belonging to no individual galaxy fill the space between galaxies",
+      "lead": "Abell 2744",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 51,
+      "track": "established",
+      "phenomenon": "Radio lobes extend millions of light-years beyond a host galaxy",
+      "lead": "Alcyoneus",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 52,
+      "track": "established",
+      "phenomenon": "A black hole restarts its jets, leaving multiple generations of lobes",
+      "lead": "J1453+3308",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 53,
+      "track": "established",
+      "phenomenon": "A black hole's jet triggers star formation",
+      "lead": "Minkowski's Object",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 54,
+      "track": "established",
+      "phenomenon": "Watch knots move through a relativistic jet",
+      "lead": "M87",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 55,
+      "track": "established",
+      "phenomenon": "Black hole activity excavates vast cavities in hot gas",
+      "lead": "Perseus cluster",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 56,
+      "track": "established",
+      "phenomenon": "Radiation escapes a galactic nucleus in enormous glowing cones",
+      "lead": "NGC 5252",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 57,
+      "track": "established",
+      "phenomenon": "A black hole fires jets far beyond its galaxy",
+      "lead": "Centaurus A",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 58,
+      "track": "established",
+      "phenomenon": "A rapidly moving pulsar drags an energetic wake through space",
+      "lead": "Mouse Nebula",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 59,
+      "track": "established",
+      "phenomenon": "A stellar remnant powers a structure resembling a gigantic hand",
+      "lead": "MSH 15-52",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 60,
+      "track": "established",
+      "phenomenon": "Two active supermassive black holes occupy the same merging system",
+      "lead": "NGC 6240",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 61,
+      "track": "established",
+      "phenomenon": "A collision separates inferred dark matter from visible hot gas",
+      "lead": "Bullet Cluster",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 62,
+      "track": "established",
+      "phenomenon": "The same stellar explosion appears multiple times and reappears later",
+      "lead": "SN Refsdal",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 63,
+      "track": "established",
+      "phenomenon": "Four apparent quasars turn out to be one",
+      "lead": "Einstein Cross",
+      "format": "Close-up",
+      "status": "planned"
+    },
+    {
+      "id": 64,
+      "track": "established",
+      "phenomenon": "Two background galaxies form concentric gravitational rings",
+      "lead": "SDSS J0946+1006",
+      "format": "Close-up",
+      "status": "planned"
+    },
+    {
+      "id": 65,
+      "track": "established",
+      "phenomenon": "A galaxy's gravity stretches another galaxy into a nearly perfect ring",
+      "lead": "NGC 6505",
+      "format": "Close-up",
+      "status": "planned"
+    },
+    {
+      "id": 66,
+      "track": "established",
+      "phenomenon": "Gravity reveals a star from the universe's first billion years",
+      "lead": "Earendel",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 67,
+      "track": "established",
+      "phenomenon": "A dead star's gravity deflects another star's apparent position",
+      "lead": "Stein 2051 B",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 68,
+      "track": "established",
+      "phenomenon": "An unseen compact object magnifies a background star",
+      "lead": "OGLE-2011-BLG-0462",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 69,
+      "track": "established",
+      "phenomenon": "A black hole tears apart a passing star, producing a flare",
+      "lead": "ASASSN-14li",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 70,
+      "track": "established",
+      "phenomenon": "A massive star disappears without a conventional bright supernova",
+      "lead": "M31-2014-DS1",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 71,
+      "track": "established",
+      "phenomenon": "Two stars merge into one during a luminous eruption",
+      "lead": "V1309 Scorpii",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 72,
+      "track": "established",
+      "phenomenon": "A giant star dims behind expelled material",
+      "lead": "Betelgeuse",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 73,
+      "track": "established",
+      "phenomenon": "A star experiences a catastrophic eruption without being destroyed",
+      "lead": "Eta Carinae",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 74,
+      "track": "established",
+      "phenomenon": "Dust from a violent collision appears in another planetary system",
+      "lead": "Fomalhaut",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 75,
+      "track": "established",
+      "phenomenon": "Shadows move around a planet-forming disk",
+      "lead": "TW Hydrae",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 76,
+      "track": "established",
+      "phenomenon": "A planet is directly photographed while it is forming",
+      "lead": "PDS 70",
+      "format": "Close-up",
+      "status": "planned"
+    },
+    {
+      "id": 77,
+      "track": "established",
+      "phenomenon": "Multiple planets visibly orbit another star",
+      "lead": "HR 8799",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 78,
+      "track": "established",
+      "phenomenon": "Potential planet formation leaves rings and gaps in a disk",
+      "lead": "HL Tauri",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 79,
+      "track": "established",
+      "phenomenon": "A star's escaping atmosphere forms a vast spiral",
+      "lead": "R Sculptoris",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 80,
+      "track": "established",
+      "phenomenon": "An asteroid develops six comet-like tails",
+      "lead": "311P/PANSTARRS",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 81,
+      "track": "established",
+      "phenomenon": "An asteroid breaks into numerous fragments",
+      "lead": "P/2013 R3",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 82,
+      "track": "established",
+      "phenomenon": "A spacecraft impact on an asteroid creates enormous dust tails",
+      "lead": "Dimorphos",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 83,
+      "track": "established",
+      "phenomenon": "A moon ejects vast plumes of water into space",
+      "lead": "Enceladus",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 84,
+      "track": "established",
+      "phenomenon": "A planet develops a comet-like sodium tail",
+      "lead": "Mercury",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 85,
+      "track": "established",
+      "phenomenon": "A comet from another star system visits our solar system",
+      "lead": "2I/Borisov",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 86,
+      "track": "exploratory",
+      "phenomenon": "Validate foreground stars moving across a distant galaxy",
+      "lead": "ESO 300-014",
+      "format": "Time",
+      "status": "planned",
+      "related_case_study": "deep-dives/eso-300-014.html"
+    },
+    {
+      "id": 87,
+      "track": "exploratory",
+      "phenomenon": "Investigate a possible enormous stellar nursery in a distant galaxy",
+      "lead": "WISEA J132854.01+470717.8",
+      "format": "Reveal",
+      "status": "planned",
+      "related_case_study": "deep-dives/26948.html"
+    },
+    {
+      "id": 88,
+      "track": "exploratory",
+      "phenomenon": "Reveal an overlooked stellar stream around a nearby galaxy",
+      "lead": "Published nearby stream hosts",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 89,
+      "track": "exploratory",
+      "phenomenon": "Recover a previously unreported faint shell around an old planetary nebula",
+      "lead": "HASH and deep narrowband archives",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 90,
+      "track": "exploratory",
+      "phenomenon": "Measure previously unreported expansion in a documented stellar jet",
+      "lead": "Herbig–Haro objects",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 91,
+      "track": "exploratory",
+      "phenomenon": "Investigate motion in circumstellar dust shells",
+      "lead": "Wolf–Rayet systems",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 92,
+      "track": "exploratory",
+      "phenomenon": "Investigate an overlooked ionized gas extension around an active galaxy",
+      "lead": "Published ionization-echo systems",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 93,
+      "track": "exploratory",
+      "phenomenon": "Identify a previously undocumented stellar bow shock",
+      "lead": "Gaia runaway stars and IR archives",
+      "format": "Reveal",
+      "status": "planned"
+    },
+    {
+      "id": 94,
+      "track": "exploratory",
+      "phenomenon": "Document changing illumination in a lesser-known reflection nebula",
+      "lead": "Published variable nebulae",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 95,
+      "track": "exploratory",
+      "phenomenon": "Reveal a previously unreported tidal feature in an interacting galaxy",
+      "lead": "Known interacting systems",
+      "format": "Wide",
+      "status": "planned"
+    },
+    {
+      "id": 96,
+      "track": "longshot",
+      "phenomenon": "Find another convincing example of direct stellar collapse into a black hole",
+      "lead": "Documented disappearing-source alerts",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 97,
+      "track": "longshot",
+      "phenomenon": "Identify a new catastrophic collision in another planetary system",
+      "lead": "High-contrast imaging archives",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 98,
+      "track": "longshot",
+      "phenomenon": "Discover a previously undocumented spectacular light echo",
+      "lead": "Transient and dust-cloud archives",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 99,
+      "track": "longshot",
+      "phenomenon": "Discover an extraordinary gravitationally magnified stellar event",
+      "lead": "Established lens and transient catalogs",
+      "format": "Time",
+      "status": "planned"
+    },
+    {
+      "id": 100,
+      "track": "longshot",
+      "phenomenon": "Discover and explain an unusual astronomical appearance or disappearance",
+      "lead": "Established time-domain alert brokers",
+      "format": "Time",
+      "status": "planned"
+    }
+  ]
+}
