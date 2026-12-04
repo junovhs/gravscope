@@ -1,0 +1,37 @@
+{
+  "n": 12,
+  "fixed_top_n": 2,
+  "known": {
+    "filename": "SMACS0723SL-published.png",
+    "class": "published_positive",
+    "long_rank": 2,
+    "short_rank": 6,
+    "long_score": 0.5683594942092896,
+    "short_score": 0.6030248999595642,
+    "score_change": 0.03466540575027466,
+    "baseline_sha256": "f69fac4258e15a78fc87afa53f5283cc45d2502bb0ecb4144aacbf03428d8485",
+    "replacement_sha256": "a5aefbd891b0955925fc51a62dcb25122103cf699f70b25bb90f02082a6920b9"
+  },
+  "median_comparison_change": 0.06852072477340698,
+  "rows_improved_score": 10,
+  "old_top2": [
+    [
+      "SMACS0723SL-3668.png",
+      0.5779388546943665
+    ],
+    [
+      "SMACS0723SL-published.png",
+      0.5683594942092896
+    ]
+  ],
+  "new_top2": [
+    [
+      "SMACS0723SL-4836.png",
+      0.636229395866394
+    ],
+    [
+      "SMACS0723SL-5925.png",
+      0.6245309114456177
+    ]
+  ]
+}

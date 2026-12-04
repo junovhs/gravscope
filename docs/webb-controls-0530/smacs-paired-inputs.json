@@ -1,0 +1,248 @@
+{
+  "product": "jw02736-o001_t001_nircam_clear-f150w_i2d.fits",
+  "request_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw02736-o001_t001_nircam_clear-f150w_i2d.fits",
+  "bytes": 1759423680,
+  "sha256": "924ca4dcd492176d1e2b7a9d6a667d0392b4c894c8b522ec5a3cfa8ee47e6cd9",
+  "content_range": "content-range: bytes 988364764-1759423679/1759423680",
+  "dimensions": [
+    4756,
+    10273
+  ],
+  "science_units": "MJy/sr",
+  "cal_ver": "3.0.0",
+  "native_scale_arcsec": [
+    0.031226622303338964,
+    0.031226622303338964
+  ],
+  "grid_arcsec": 3.78,
+  "inputs": [
+    {
+      "RA": 110.8505367546833,
+      "DEC": -73.46852975351437,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-3605.png",
+      "catalog_number": 3605,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "2eaa8374120367f71b169beae5afee89c89b9a49d102b9dde0431dd90797a734",
+      "replacement_sha256": "2ae60492379cc0e1cd473bdd8ca821e4e986485c5001cbc4affbad3a7f0664e7"
+    },
+    {
+      "RA": 110.80877655157532,
+      "DEC": -73.46810214211173,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-3668.png",
+      "catalog_number": 3668,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "45e4aa61593d4b007ca1ebd5341968eb313ba949795d105ec5620a3eaa3f1d9f",
+      "replacement_sha256": "b031ae4561601a35fedf96fadd823fd919e5890c4defdb9ac8cd81a958d2efad"
+    },
+    {
+      "RA": 110.86197962614706,
+      "DEC": -73.46759492447639,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-3737.png",
+      "catalog_number": 3737,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "2c089e4644253c8571f3bd61b4d440c53421605006211ad36e6f7b8e14e525e5",
+      "replacement_sha256": "ea4cb68c9266daa8b2fe5630f2bbef083a33b21281cbae7ca06f1965d3a7f567"
+    },
+    {
+      "RA": 110.88274604017379,
+      "DEC": -73.46130590480529,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-4635.png",
+      "catalog_number": 4635,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "7670d167f39430da11305ce8d0b76ce6207992d547f06457703540281d41e870",
+      "replacement_sha256": "9171c4a3bdbc8b35656e00d7e4c8959e1a868d46b056b3650e263306b6c48709"
+    },
+    {
+      "RA": 110.79239120633926,
+      "DEC": -73.46004060478924,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-4836.png",
+      "catalog_number": 4836,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "928525f41e5882422f5866c47a7a510ef63f07d8325a6e0cd78463bd187bb71e",
+      "replacement_sha256": "de241fdb347e919c5cc633ad08c2f989b2b5ccb3b7f4198f001b6fc3d2192ae5"
+    },
+    {
+      "RA": 110.85909111679501,
+      "DEC": -73.45700751960001,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-5179.png",
+      "catalog_number": 5179,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "313d477cf25e1c7ccb8a94cbece2f2b5363f4b65bf1a514cb924245bfebae6f3",
+      "replacement_sha256": "4dd26b1d7fb38c11f15cdc7153b87374c1ce85e46d8f8cfa9e77493f7dbb7eaa"
+    },
+    {
+      "RA": 110.83069806344572,
+      "DEC": -73.45637094576227,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-5297.png",
+      "catalog_number": 5297,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "dd6699377825a4e885b0f39ebd9c51a488b9f03568ca5103de131cc54f0208ca",
+      "replacement_sha256": "6650939ea88d8ad0c8d390407d3e6014063c5df384b02ce11183733f0f89dfe2"
+    },
+    {
+      "RA": 110.85226478691798,
+      "DEC": -73.45560553935789,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-5357.png",
+      "catalog_number": 5357,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "d70b3c5b07f3fa900601c8dc22ad3ae8cd298b8e342d08d25844b3e3564f34c1",
+      "replacement_sha256": "0ec25ff75a70bf1db16f248f1578e1637f9a8d58b55548d59e7bf42c2fba3fd2"
+    },
+    {
+      "RA": 110.88473859869876,
+      "DEC": -73.45506967614409,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-5404.png",
+      "catalog_number": 5404,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "4bd8f4721c78e17aa8d547badeae61ac917191021aa06be0823d1783e7f08d17",
+      "replacement_sha256": "49984098dc009d579099a5d55fde799a9df29a2631ccca175910584519c833e3"
+    },
+    {
+      "RA": 110.89351665200132,
+      "DEC": -73.450311282021,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-5925.png",
+      "catalog_number": 5925,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "1c8e26f363663792ba6be0cd7a75466281e6d825c87e8b782bfc9c6ac3ccf8e9",
+      "replacement_sha256": "4c6e5165039d959948026d68011cd44c2d37dfa38c2c7ed0608fd86618090412"
+    },
+    {
+      "RA": 110.81185357151224,
+      "DEC": -73.44990439845844,
+      "role": "unlabeled_catalog_comparison",
+      "filename": "SMACS0723SL-5959.png",
+      "catalog_number": 5959,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "7632ff81c07b0e7d99cd9e3440bc6a1c499dea737b79d3ddfd20b89e9f165ae7",
+      "replacement_sha256": "1570b2532fd72306f5d7947c83e4d9acaab930a2b8e7f7451aa8eccddc7af9ba"
+    },
+    {
+      "RA": 110.8488458,
+      "DEC": -73.4606771,
+      "role": "published_positive",
+      "filename": "SMACS0723SL-published.png",
+      "catalog_number": 5001,
+      "coverage": {
+        "valid": 50176,
+        "total": 50176,
+        "neighbor_failures": {
+          "neighbor_outside": 0,
+          "neighbor_invalid_sci_or_rms_inbounds": 0
+        },
+        "all_valid": true,
+        "max_sci_rms_grid_difference_px": 0.0
+      },
+      "baseline_sha256": "f69fac4258e15a78fc87afa53f5283cc45d2502bb0ecb4144aacbf03428d8485",
+      "replacement_sha256": "a5aefbd891b0955925fc51a62dcb25122103cf699f70b25bb90f02082a6920b9"
+    }
+  ]
+}
