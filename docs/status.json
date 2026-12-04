@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T06:28:17.435Z",
+  "observed_at": "2026-12-04T06:29:28.634Z",
   "valid_until": "2026-12-04T07:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -33,10 +33,10 @@
   ],
   "results": [
     {
-      "title": "35 original Webb images audited",
-      "detail": "26 published reproduction examples and nine unlabelled comparisons. Six had substantial black edges.",
+      "title": "All 36 original Webb images audited",
+      "detail": "27 published reproduction examples and nine unlabeled comparisons. The last archive retry succeeded; six images had substantial black edges.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-corpus-2230/README.md",
-      "at": "2026-12-04T06:28:17.435Z"
+      "at": "2026-12-04T06:29:28.634Z"
     },
     {
       "title": "Full-size Webb reference cutouts passed",
