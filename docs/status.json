@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T15:28:26.485Z",
+  "observed_at": "2026-12-04T15:29:48.036Z",
   "valid_until": "2026-12-04T16:00:44.789Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -64,7 +64,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 46,
+  "completed_agents": 47,
   "agents": [
     {
       "id": "jwst",
@@ -230,9 +230,9 @@
     {
       "id": "corpus-comparison-0730",
       "title": "Nominal and lookalike intake",
-      "assignment": "Sampling real Webb comparison images and reviewing which are fit for labels.",
-      "state": "working",
-      "changed_at": "2026-12-04T15:20:36Z"
+      "assignment": "Acquired and reviewed 60 exact author images: 26 ordinary, two visual lookalikes, 25 unlabeled and seven withheld.",
+      "state": "finished",
+      "changed_at": "2026-12-04T15:29:48.036Z"
     },
     {
       "id": "corpus-split-0730",
@@ -410,13 +410,19 @@
       "agent": "Published lens intake",
       "event": "Finished",
       "detail": "Reverified and reviewed 27 prior PNGs; admitted ten model-backed COSMOS systems in exact author representation."
+    },
+    {
+      "at": "2026-12-04T15:29:48.036Z",
+      "agent": "Nominal and lookalike intake",
+      "event": "Finished",
+      "detail": "Acquired and reviewed 60 exact author images: 26 ordinary, two visual lookalikes, 25 unlabeled and seven withheld."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T15:30:00.000Z",
+  "next_checkpoint_at": "2026-12-04T16:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Reviewing and freezing the first exact-image training tranche. The positive lane finished with ten admitted physical systems.",
-    "changed_at": "2026-12-04T15:28:26.485Z",
+    "assignment": "Assembling the verified dataset manifest: positive and comparison reviews are complete, and independent holdout coverage is being checked.",
+    "changed_at": "2026-12-04T15:29:48.036Z",
     "valid_until": "2026-12-04T16:00:44.789Z"
   }
 }
