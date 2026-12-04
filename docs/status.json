@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:45:54.731Z",
+  "observed_at": "2026-12-04T00:46:16.362Z",
   "valid_until": "2026-12-04T01:13:38.253Z",
   "state": "working",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 31,
     "published_fields": 36,
@@ -60,7 +60,7 @@
     }
   ],
   "coordinator_active": true,
-  "completed_agents": 44,
+  "completed_agents": 45,
   "agents": [
     {
       "id": "jwst",
@@ -205,9 +205,9 @@
     {
       "id": "beacon2325-1630",
       "title": "BEACON 2325−1216",
-      "assignment": "Run a preliminary native Webb screen, distinct from 2325−1203.",
-      "changed_at": "2026-12-04T00:33:03.169Z",
-      "state": "running"
+      "assignment": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants.",
+      "changed_at": "2026-12-04T00:46:16.362Z",
+      "state": "finished"
     },
     {
       "id": "controls-1630",
@@ -218,12 +218,6 @@
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T20:34:27.333Z",
-      "agent": "2252−1744 wider Webb search",
-      "event": "Finished",
-      "detail": "Reviewed 127 distinct centers and 72 focused native cutouts. The strongest apparent double failed brightness and extra-image tests."
-    },
     {
       "at": "2026-12-03T21:32:35.220Z",
       "agent": "Fresh BEACON 2304−6250 field",
@@ -361,13 +355,19 @@
       "agent": "BEACON 1526+3560",
       "event": "Finished",
       "detail": "117 distinct visual centers and 60 six-band views; the strongest lens forecast lost on withheld pixels."
+    },
+    {
+      "at": "2026-12-04T00:46:16.362Z",
+      "agent": "BEACON 2325−1216",
+      "event": "Finished",
+      "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Checking native Webb coverage in the two adjacent 1526 fields and preparing independent lens controls.",
-    "changed_at": "2026-12-04T00:28:38.253Z",
-    "valid_until": "2026-12-04T01:13:38.253Z"
+    "assignment": "Verifying science evidence and preparing the three-field checkpoint for GitHub.",
+    "changed_at": "2026-12-04T00:46:16.089Z",
+    "valid_until": "2026-12-04T01:10:16.089Z"
   }
 }
