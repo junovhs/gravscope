@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T03:38:18.381Z",
-  "valid_until": "2026-12-04T04:50:00Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T04:17:50.049Z",
+  "valid_until": "2026-12-04T05:02:50.049Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Published-pipeline validation",
-      "state": "queued",
-      "detail": "Keep the 24-step reference. Build a fresh holdout with compact and red-arc lenses, plus more realistic comparison objects."
+      "title": "Published Webb model and training corpus",
+      "state": "working",
+      "detail": "Checking the original release for weights and assembling survey-grouped real Webb lens and comparison images. No further fits on the old six positives."
     },
     {
       "title": "BEACON discovery",
@@ -52,7 +52,7 @@
       "at": "2026-12-04T02:32:46.743Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 45,
   "agents": [
     {
@@ -357,5 +357,10 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T04:30:00Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Checking for Dima’s published Webb lens weights and assembling a versioned corpus from observed JWST images.",
+    "changed_at": "2026-12-04T04:17:50.049Z",
+    "valid_until": "2026-12-04T05:02:50.049Z"
+  }
 }
