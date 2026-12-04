@@ -1,0 +1,92 @@
+versions 2.6.0+cpu ./AnomalyMatch-58d44f73ede20dc3b48c9709440488409d78e9aa/anomaly_match/__init__.py CUDA False
+2026-12-03 17:25:47.310 -08:00 | DEBUG    | anomaly_match.pipeline.session:__init__:83 - Initializing session
+17:25:47|AnomalyMatch-INFO| Config: validation successful
+17:25:47|AnomalyMatch-INFO| Launching training subprocess: ./.venv/bin/python ./AnomalyMatch-58d44f73ede20dc3b48c9709440488409d78e9aa/subprocess_scripts/training_process.py ./tmp/am_train_jt9r7rds/config.pkl ./tmp/am_train_jt9r7rds/labelled_data.csv ./tmp/am_train_jt9r7rds/progress.jsonl
+./.venv/lib/python3.12/site-packages/albumentations/check_version.py:147: UserWarning: Error fetching version info <urlopen error timed out>
+  data = fetch_version_info()
+2026-12-03 17:25:54.405 -08:00 | INFO     | prediction_utils:load_prediction_config:526 - Loading config from ./tmp/am_train_jt9r7rds/config.pkl
+2026-12-03 17:25:54.405 -08:00 | INFO     | prediction_utils:load_prediction_config:535 - Setting batch size
+2026-12-03 17:25:54.405 -08:00 | INFO     | prediction_utils:load_prediction_config:539 - Batch size set to: 16
+2026-12-03 17:25:54.409 -08:00 | INFO     | __main__:main:167 - N_unlabeled = 192 (cap=10000)
+2026-12-03 17:25:54.410 -08:00 | INFO     | anomaly_match.utils.validate_config:validate_config:624 - Config: validation successful
+2026-12-03 17:25:54.412 -08:00 | INFO     | anomaly_match.datasets.training_data_source:create_training_data_source:272 - Training data source: DataSourceType.IMAGE_FOLDER (data_dir=./train)
+2026-12-03 17:25:54.416 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:__init__:116 - Found 226 total images in ./train
+
+Loading labeled images:   0%|          | 0/40 [00:00<?, ?it/s]
+Loading labeled images: 100%|██████████| 40/40 [00:00<00:00, 997.98it/s]
+2026-12-03 17:25:54.461 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:_load_from_source:155 - Loaded 40 labeled images
+2026-12-03 17:25:54.462 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:_load_from_source:158 - Loading up to 192 unlabeled images...
+
+Loading unlabeled batch:   0%|          | 0/186 [00:00<?, ?it/s]
+Loading unlabeled batch:  52%|█████▏    | 96/186 [00:00<00:00, 950.88it/s]
+Loading unlabeled batch: 100%|██████████| 186/186 [00:00<00:00, 864.96it/s]
+2026-12-03 17:25:54.683 -08:00 | INFO     | anomaly_match.datasets.AnomalyDetectionDataset:_load_from_source:194 - Loaded 186 unlabeled images
+2026-12-03 17:25:54.782 -08:00 | INFO     | __main__:main:213 - Datasets ready — 40 labeled, 186 unlabeled
+2026-12-03 17:25:54.783 -08:00 | INFO     | __main__:main:221 - Small dataset pool — forcing num_workers=0 (was 0)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-03 17:26:03.017 -08:00 | WARNING  | anomaly_match.utils.get_net_builder:build_model:158 - Bundled pretrained weights not available (clone with git-lfs to avoid re-downloading). Downloading tf_efficientnet_lite0.in1k from HuggingFace.
+2026-12-03 17:26:06.999 -08:00 | INFO     | __main__:main:263 - Training for 24 iterations...
+2026-12-03 17:26:07.000 -08:00 | INFO     | anomaly_match.models.FixMatch:train:201 - Starting FixMatch training for 24 iterations on 0 GPUs with normalisation CONVERSION_ONLY
+2026-12-03 17:26:37.957 -08:00 | INFO     | anomaly_match.models.FixMatch:evaluate:367 - Test ratio is 0, skipping evaluation
+2026-12-03 17:26:37.964 -08:00 | INFO     | __main__:main:280 - Training complete.
+2026-12-03 17:26:38.000 -08:00 | INFO     | __main__:main:298 - Model saved to: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors
+2026-12-03 17:26:38.004 -08:00 | INFO     | __main__:main:304 - Labels saved to: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/labelled_data.csv
+2026-12-03 17:26:38.004 -08:00 | SUCCESS  | __main__:main:315 - Training subprocess completed in 43.6s
+TRAIN_RETURN 0 MODEL anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors OUTPUT anomaly_match_results/sessions/jwst-external-03_20261203_172547
+17:26:39|AnomalyMatch-INFO| Evaluating all images
+17:26:39|AnomalyMatch-INFO| Auto-detected prediction file type: image_folder
+17:26:39|AnomalyMatch-INFO| Counting sources in ./test (129 detected type: DataSourceType.IMAGE_FOLDER)...
+17:26:39|AnomalyMatch-INFO| Found total of 129 images to process in 129 files
+17:26:39|AnomalyMatch-INFO| Run status: chunk 1/1 | 0/129 sources (0.0%) | runtime 0:00:00 | measuring | ETA unknown | now processing 129 in evaluate_all_images_grouped_0.txt
+17:26:39|AnomalyMatch-INFO| Launching prediction subprocess: prediction_process.py
+17:26:45|AnomalyMatch-INFO| [subprocess] ./.venv/lib/python3.12/site-packages/albumentations/check_version.py:147: UserWarning: Error fetching version info <urlopen error timed out>
+17:26:45|AnomalyMatch-INFO| [subprocess]   data = fetch_version_info()
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.678 -08:00 | INFO     | prediction_utils:load_prediction_config:526 - Loading config from tmp/model_MyRun_2026-12-03_17-25-47.safetensors_config.pkl
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.679 -08:00 | INFO     | prediction_utils:load_prediction_config:535 - Setting batch size
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.679 -08:00 | INFO     | prediction_utils:load_prediction_config:539 - Batch size set to: 16
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.679 -08:00 | INFO     | __main__:main:200 - Loading file list from tmp/model_MyRun_2026-12-03_17-25-47.safetensors_file_list.txt
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.679 -08:00 | INFO     | __main__:main:206 - Found 129 files to process
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.679 -08:00 | INFO     | __main__:main:208 - Starting evaluation...
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.679 -08:00 | INFO     | prediction_utils:load_model:377 - Loading model with following configuration:
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.680 -08:00 | INFO     | prediction_utils:load_model:378 -   Model path: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.680 -08:00 | INFO     | prediction_utils:load_model:380 - Attempting to load model from: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.696 -08:00 | INFO     | prediction_utils:load_model:393 -   Architecture from checkpoint: efficientnet-lite0
+17:26:45|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:45.696 -08:00 | INFO     | prediction_utils:load_model:398 -   Channels from checkpoint: 3
+17:26:50|AnomalyMatch-INFO| [subprocess] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+17:26:50|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:50.116 -08:00 | WARNING  | anomaly_match.utils.get_net_builder:build_model:158 - Bundled pretrained weights not available (clone with git-lfs to avoid re-downloading). Downloading tf_efficientnet_lite0.in1k from HuggingFace.
+17:26:50|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:50.395 -08:00 | INFO     | prediction_utils:load_model:413 - Using CPU for inference
+17:26:50|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:50.400 -08:00 | INFO     | prediction_utils:load_model:448 - Synced normalisation from model checkpoint: image_size=[224, 224], method=0, channels=3
+17:26:50|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:50.400 -08:00 | SUCCESS  | prediction_utils:load_model:455 - Successfully loaded model from anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors
+17:26:50|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:50.483 -08:00 | INFO     | prediction_utils:load_excluded_label_ids:900 - Excluding 40 already-labelled source(s) from scoring
+17:26:51|AnomalyMatch-INFO| [subprocess] Processing batches:   0%|          | 0/9 [00:00<?, ?it/s]
+17:26:51|AnomalyMatch-INFO| [subprocess] Processing batches:  22%|██▏       | 2/9 [00:00<00:01,  3.55it/s]
+17:26:51|AnomalyMatch-INFO| [subprocess] Processing batches:  33%|███▎      | 3/9 [00:01<00:02,  2.71it/s]
+17:26:51|AnomalyMatch-INFO| [subprocess] Processing batches:  44%|████▍     | 4/9 [00:01<00:01,  3.18it/s]
+17:26:52|AnomalyMatch-INFO| [subprocess] Processing batches:  56%|█████▌    | 5/9 [00:01<00:01,  3.62it/s]
+17:26:52|AnomalyMatch-INFO| [subprocess] Processing batches:  67%|██████▋   | 6/9 [00:01<00:00,  3.77it/s]
+17:26:52|AnomalyMatch-INFO| [subprocess] Processing batches:  78%|███████▊  | 7/9 [00:01<00:00,  3.90it/s]
+17:26:52|AnomalyMatch-INFO| [subprocess] Processing batches:  89%|████████▉ | 8/9 [00:02<00:00,  3.91it/s]
+17:26:52|AnomalyMatch-INFO| [subprocess] Processing batches: 100%|██████████| 9/9 [00:02<00:00,  3.96it/s]
+17:26:52|AnomalyMatch-INFO| [subprocess] Processing batches: 100%|██████████| 9/9 [00:02<00:00,  3.60it/s]
+17:26:52|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:52.993 -08:00 | INFO     | anomaly_match.utils.prediction_profiler:save_partial_report:248 - Profiler partial report saved to anomaly_match_results/sessions/jwst-external-03_20261203_172547/profiling/performance_partial_0.json
+17:26:52|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:52.994 -08:00 | SUCCESS  | __main__:main:210 - Evaluation complete. Results written to predictions.db
+17:26:52|AnomalyMatch-INFO| [subprocess] 2026-12-03 17:26:52.994 -08:00 | SUCCESS  | __main__:main:213 - Script completed in 7.32 seconds
+17:26:54|AnomalyMatch-INFO| Chunk 1/1 finished — 129 new rows (total 129)
+17:26:54|AnomalyMatch-SUCCESS| Completed processing 129 images in 0:00:14 (8.7 img/s)
+17:26:54|AnomalyMatch-INFO| Profiler merged report saved to anomaly_match_results/sessions/jwst-external-03_20261203_172547/profiling/performance_report.json
+17:26:54|AnomalyMatch-INFO| Processed 1 files with DataSourceType.IMAGE_FOLDER format
+17:26:54|AnomalyMatch-INFO| Saving session to: anomaly_match_results/sessions/jwst-external-03_20261203_172547
+SCORED_ROWS 129
+RANK 1 ./test/BEACON-2325-1216-39260.jpg 0.5685529708862305
+RANK 2 ./test/BEACON-2325-1216-35984.jpg 0.5548076629638672
+RANK 3 ./test/BEACON-2325-1216-13322.jpg 0.5387749671936035
+RANK 4 ./test/BEACON-2325-1216-55051.jpg 0.52967768907547
+RANK 5 ./test/BEACON-2325-1216-52742.jpg 0.5254554748535156
+RANK 6 ./test/BEACON-2325-1216-6095.jpg 0.5217083096504211
+RANK 7 ./test/BEACON-2325-1216-3679.jpg 0.5212385058403015
+RANK 8 ./test/BEACON-2325-1216-49320.jpg 0.5206975340843201
+RANK 9 ./test/BEACON-2325-1216-21749.jpg 0.5204530358314514
+RANK 10 ./test/BEACON-2325-1216-5264.jpg 0.5199283361434937
+RANK 11 ./test/BEACON-2325-1216-59216.jpg 0.5169147849082947
+RANK 12 ./test/BEACON-2325-1216-23810.jpg 0.5168547630310059
+RANK 36 ./test/PEARLS-J172238.jpg 0.4934028387069702

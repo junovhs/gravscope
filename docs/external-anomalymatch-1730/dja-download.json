@@ -1,0 +1,202 @@
+[
+  {
+    "id": "DIMA-COSMOS",
+    "ra": 149.79404,
+    "dec": 2.00824,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=149.79404&dec=2.00824&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-COSMOS-fits.fits",
+    "response": "200 449280",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-COSMOS",
+    "ra": 149.79404,
+    "dec": 2.00824,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=149.79404&dec=2.00824&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-COSMOS-fits_weight.fits",
+    "response": "200 898560",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-CEERS56193",
+    "ra": 214.888879,
+    "dec": 52.883553,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=214.888879&dec=52.883553&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-CEERS56193-fits.fits",
+    "response": "200 457920",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-CEERS56193",
+    "ra": 214.888879,
+    "dec": 52.883553,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=214.888879&dec=52.883553&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-CEERS56193-fits_weight.fits",
+    "response": "200 915840",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-GS14262",
+    "ra": 53.100356,
+    "dec": -27.870796,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=53.100356&dec=-27.870796&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-GS14262-fits.fits",
+    "response": "200 483840",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-GS14262",
+    "ra": 53.100356,
+    "dec": -27.870796,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=53.100356&dec=-27.870796&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-GS14262-fits_weight.fits",
+    "response": "200 967680",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PC8436",
+    "ra": 150.092521,
+    "dec": 2.202988,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.092521&dec=2.202988&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-PC8436-fits.fits",
+    "response": "200 457920",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PC8436",
+    "ra": 150.092521,
+    "dec": 2.202988,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.092521&dec=2.202988&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-PC8436-fits_weight.fits",
+    "response": "200 918720",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PU50243",
+    "ra": 34.275995,
+    "dec": -5.221575,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.275995&dec=-5.221575&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-PU50243-fits.fits",
+    "response": "200 449280",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PU50243",
+    "ra": 34.275995,
+    "dec": -5.221575,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.275995&dec=-5.221575&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-PU50243-fits_weight.fits",
+    "response": "200 898560",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PU753",
+    "ra": 34.340047,
+    "dec": -5.316749,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.340047&dec=-5.316749&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-PU753-fits.fits",
+    "response": "200 449280",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PU753",
+    "ra": 34.340047,
+    "dec": -5.316749,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.340047&dec=-5.316749&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-PU753-fits_weight.fits",
+    "response": "200 898560",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PU49028",
+    "ra": 34.404784,
+    "dec": -5.224862,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.404784&dec=-5.224862&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-PU49028-fits.fits",
+    "response": "200 449280",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PU49028",
+    "ra": 34.404784,
+    "dec": -5.224862,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.404784&dec=-5.224862&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-PU49028-fits_weight.fits",
+    "response": "200 898560",
+    "exit": 0
+  },
+  {
+    "id": "PEARLS-J172238",
+    "ra": 260.662416666667,
+    "dec": 65.861988888889,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.662416666667&dec=65.861988888889&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/PEARLS-J172238-fits.fits",
+    "response": "200 449280",
+    "exit": 0
+  },
+  {
+    "id": "PEARLS-J172238",
+    "ra": 260.662416666667,
+    "dec": 65.861988888889,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=260.662416666667&dec=65.861988888889&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/PEARLS-J172238-fits_weight.fits",
+    "response": "200 898560",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PC46427",
+    "ra": 150.100094,
+    "dec": 2.297128,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.100094&dec=2.297128&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-PC46427-fits.fits",
+    "response": "200 469440",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-PC46427",
+    "ra": 150.100094,
+    "dec": 2.297128,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.100094&dec=2.297128&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-PC46427-fits_weight.fits",
+    "response": "200 938880",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-COSJ095912",
+    "ra": 149.801604,
+    "dec": 2.130819,
+    "output": "fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=149.801604&dec=2.130819&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits",
+    "path": "djacontrol/DIMA-COSJ095912-fits.fits",
+    "response": "200 449280",
+    "exit": 0
+  },
+  {
+    "id": "DIMA-COSJ095912",
+    "ra": 149.801604,
+    "dec": 2.130819,
+    "output": "fits_weight",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=149.801604&dec=2.130819&size=4&filters=f115w-clear%2Cf150w-clear%2Cf277w-clear%2Cf444w-clear&output=fits_weight",
+    "path": "djacontrol/DIMA-COSJ095912-fits_weight.fits",
+    "response": "200 898560",
+    "exit": 0
+  }
+]

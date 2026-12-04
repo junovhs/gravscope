@@ -1,55 +1,52 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T01:17:35.257Z",
-  "valid_until": "2026-12-04T01:57:35.257Z",
-  "state": "working",
+  "observed_at": "2026-12-04T01:32:39.495Z",
+  "valid_until": "2026-12-04T02:50:00Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
-    "visual_fields": 34,
+    "visual_fields": 0,
     "published_fields": 36,
-    "archive_fields": 44
+    "archive_fields": 44,
+    "historical_unvalidated_fields": 34,
+    "historical_unvalidated_bounded_passes": 5,
+    "external_sampled_fields": 1,
+    "external_validated_fields": 0
   },
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Published lens-detector validation",
-      "state": "working",
-      "detail": "Check ESA AnomalyMatch and a published Euclid model on genuine archival images. No custom fallback."
+      "title": "AnomalyMatch validation",
+      "state": "queued",
+      "detail": "Add relevant held-out lenses and same-survey comparison images. The first published control ranked 36th, outside the top-10 budget."
+    },
+    {
+      "title": "BEACON discovery",
+      "state": "queued",
+      "detail": "Published software sampled one field; no field is cleared. Custom detection is stopped."
     }
   ],
   "results": [
     {
+      "title": "AnomalyMatch ran on real Webb images",
+      "detail": "129 scored inputs and 10 alerts inspected; no new lens advanced.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1730/README.md",
+      "at": "2026-12-04T01:32:39.495Z"
+    },
+    {
+      "title": "Held-out PEARLS control missed the budget",
+      "detail": "Rank 36/129 at a fixed top-10 review budget. Validation has not passed.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/external-anomalymatch-1730/README.md",
+      "at": "2026-12-04T01:32:39.495Z"
+    },
+    {
       "title": "Custom detection stopped",
-      "detail": "The 34 preliminary fields and five bounded passes were unvalidated discovery coverage; none is cleared.",
-      "href": "https://github.com/junovhs/gravscope/commit/b16a1aa114f512eea64860840be6af1ff827d250",
-      "at": "2026-12-04T01:17:35.257Z"
-    },
-    {
-      "title": "1526 adjacent Webb fields",
-      "detail": "231 distinct visual centers across both pointings; measured 2.532 arcmin² of shared available sky. No new lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1526+3559/visual/README.md",
-      "at": "2026-12-04T00:49:56.415Z"
-    },
-    {
-      "title": "1526+3560 withheld-image test",
-      "detail": "The strongest linked prediction lost to a separate ordinary neighbor in all three PSF checks.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/1526+3560/visual/README.md",
-      "at": "2026-12-04T00:49:56.415Z"
-    },
-    {
-      "title": "2325−1216 wider Webb search",
-      "detail": "154 distinct centers and 72 native views; the strongest proposed arc did not pass the held-out test.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/fields/2325-1216/visual/README.md",
-      "at": "2026-12-04T00:49:56.415Z"
-    },
-    {
-      "title": "Published arc controls",
-      "detail": "The score located neither published arc in the tested bands and center offsets. This is not a completeness estimate.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/control-calibration-1630/README.md",
-      "at": "2026-12-04T00:49:56.415Z"
+      "detail": "34 preliminary fields and five bounded passes are preserved as historical, unvalidated work.",
+      "href": "https://github.com/junovhs/gravscope/issues/3#issuecomment-7397514568",
+      "at": "2026-12-04T01:32:39.495Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 45,
   "agents": [
     {
@@ -353,11 +350,6 @@
       "detail": "154 distinct centers; the strongest arc failed the withheld-image prediction across four PSF variants."
     }
   ],
-  "next_checkpoint_at": "2026-12-04T01:30:00Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Custom detection stopped. Preparing an actual run of published lens software on public images.",
-    "changed_at": "2026-12-04T01:17:35.257Z",
-    "valid_until": "2026-12-04T01:57:35.257Z"
-  }
+  "next_checkpoint_at": "2026-12-04T02:30:00Z",
+  "coordinator": null
 }

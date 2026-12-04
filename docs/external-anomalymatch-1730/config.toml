@@ -1,0 +1,101 @@
+name = "jwst-external-03"
+log_level = "INFO"
+save_dir = "anomaly_match_results/sessions/jwst-external-03_20261203_172547"
+data_dir = "./train"
+output_dir = "anomaly_match_results/sessions/jwst-external-03_20261203_172547"
+label_file = "./labels.csv"
+metadata_file = "null"
+prediction_search_dir = "./test"
+save_path = "anomaly_match_results/sessions/"
+save_file = "model_MyRun_2026-12-03_17-25-47.safetensors"
+model_path = "anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors"
+N_batch_prediction = 16
+subprocess_buffer_size = 500000
+seed = 26948
+test_ratio = 0.0
+N_to_load = 1000
+pin_memory = true
+oversample = true
+gpu = 0
+num_workers = 0
+num_channels = 3
+ema_m = 0.99
+hard_label = true
+temperature = 0.5
+ulb_loss_ratio = 1.0
+p_cutoff = 0.95
+uratio = 2
+batch_size = 4
+lr = 0.0075
+weight_decay = 0.00075
+opt = "SGD"
+momentum = 0.9
+bn_momentum = 0.010000000000000009
+num_train_iter = 24
+eval_batch_size = 16
+num_eval_iter = -1
+top_N = 5000
+unlabeled_pool_cap = 20000
+unlabeled_pool_cap_hires = 10000
+unlabeled_pool_hires_threshold = 200
+cutana_streaming_batch_size = 1000
+cutana_max_unlabeled_tiles = 16
+cutana_stratify_source_size = false
+cutana_size_stratify_bins = 30
+cutana_size_stratify_max_px = 200
+cutana_min_workers = 4
+cutana_max_workers = 16
+pretrained = true
+net = "efficientnet-lite0"
+compile_model = false
+fits_extension = "null"
+normalisation_method = "null"
+"normalisation.maximum_value" = "null"
+"normalisation.minimum_value" = "null"
+"normalisation.crop_for_maximum_value" = "null"
+"normalisation.log_calculate_minimum_value" = "null"
+interpolation_order = "null"
+
+[fitsbolt_cfg]
+log_level = "WARNING"
+output_dtype = "<class 'numpy.uint8'>"
+size = [ 224, 224,]
+n_output_channels = 3
+num_workers = 1
+force_dtype = true
+interpolation_order = 1
+normalisation_method = "<NormalisationMethod.CONVERSION_ONLY: 0>"
+
+[normalisation]
+output_dtype = "<class 'numpy.uint8'>"
+image_size = [ 224, 224,]
+n_output_channels = 3
+interpolation_order = 1
+normalisation_method = "<NormalisationMethod.CONVERSION_ONLY: 0>"
+norm_log_calculate_minimum_value = false
+norm_asinh_scale = [ 0.7, 0.7, 0.7,]
+norm_asinh_clip = [ 99.8, 99.8, 99.8,]
+norm_asinh_n_samples = 2000
+cutout_padding_factor = 1.0
+apply_flux_conversion = true
+flux_conversion_zeropoint_keyword = "MAGZERO"
+
+[fitsbolt_cfg.normalisation]
+log_calculate_minimum_value = false
+log_scale_a = 1000.0
+asinh_scale = [ 0.7, 0.7, 0.7,]
+asinh_clip = [ 99.8, 99.8, 99.8,]
+asinh_n_samples = 2000
+percentile_n_samples = 2000
+
+[fitsbolt_cfg.normalisation.zscale]
+n_samples = 1000
+contrast = 0.25
+max_reject = 0.5
+min_npixels = 5
+krej = 2.5
+max_iterations = 5
+
+[fitsbolt_cfg.normalisation.midtones]
+percentile = [ 99.8,]
+desired_mean = [ 0.2,]

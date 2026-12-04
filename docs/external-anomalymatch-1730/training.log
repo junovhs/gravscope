@@ -1,0 +1,37 @@
+2026-12-03 17:25:54 | INFO     | N_unlabeled = 192 (cap=10000)
+2026-12-03 17:25:54 | DEBUG    | fitsbolt configuration validated successfully
+2026-12-03 17:25:54 | INFO     | Config: validation successful
+2026-12-03 17:25:54 | INFO     | Training data source: DataSourceType.IMAGE_FOLDER (data_dir=./train)
+2026-12-03 17:25:54 | DEBUG    | Getting image names from folder: ./train
+2026-12-03 17:25:54 | DEBUG    | Found 226 images in ./train
+2026-12-03 17:25:54 | DEBUG    | Loading AnomalyDetectionDataset from ./train
+2026-12-03 17:25:54 | DEBUG    | Detected 3 channels from BEACON-1526+3559-19163.jpg
+2026-12-03 17:25:54 | INFO     | Found 226 total images in ./train
+2026-12-03 17:25:54 | INFO     | Loaded 40 labeled images
+2026-12-03 17:25:54 | INFO     | Loading up to 192 unlabeled images...
+2026-12-03 17:25:54 | INFO     | Loaded 186 unlabeled images
+2026-12-03 17:25:54 | DEBUG    | Reloading CSV files from ./tmp/am_train_jt9r7rds/labelled_data.csv and applying labels
+2026-12-03 17:25:54 | DEBUG    | Label distribution in CSV file: Normal: 34, Anomaly: 6, Removed: 0
+2026-12-03 17:25:54 | DEBUG    | Updating labels for 40 images
+2026-12-03 17:25:54 | DEBUG    | Updated 0 existing labels
+2026-12-03 17:25:54 | DEBUG    | Splitting data with seed=26948
+2026-12-03 17:25:54 | DEBUG    | Number of labeled training samples: 40
+2026-12-03 17:25:54 | DEBUG    | Number of unlabeled samples: 186
+2026-12-03 17:25:54 | DEBUG    | Label distribution (0: 34, 1: 6)
+2026-12-03 17:25:54 | INFO     | Datasets ready — 40 labeled, 186 unlabeled
+2026-12-03 17:25:54 | INFO     | Small dataset pool — forcing num_workers=0 (was 0)
+2026-12-03 17:25:54 | DEBUG    | Using pretrained efficientnet-lite0 (timm: tf_efficientnet_lite0.in1k)
+2026-12-03 17:26:03 | WARNING  | Bundled pretrained weights not available (clone with git-lfs to avoid re-downloading). Downloading tf_efficientnet_lite0.in1k from HuggingFace.
+2026-12-03 17:26:06 | DEBUG    | Setting up data loaders
+2026-12-03 17:26:06 | DEBUG    | Class distribution: [34  6], weights: [0.02941176 0.16666667]
+2026-12-03 17:26:06 | INFO     | Training for 24 iterations...
+2026-12-03 17:26:07 | INFO     | Starting FixMatch training for 24 iterations on 0 GPUs with normalisation CONVERSION_ONLY
+2026-12-03 17:26:37 | INFO     | Test ratio is 0, skipping evaluation
+2026-12-03 17:26:37 | INFO     | Training complete.
+2026-12-03 17:26:37 | DEBUG    | Initialized SessionIOHandler with base path: anomaly_match_results/sessions
+2026-12-03 17:26:37 | DEBUG    | Including fitsbolt config in model checkpoint
+2026-12-03 17:26:37 | DEBUG    | Saved checkpoint in safetensors format: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors
+2026-12-03 17:26:37 | DEBUG    | Model saved successfully to: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors
+2026-12-03 17:26:38 | INFO     | Model saved to: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/model.safetensors
+2026-12-03 17:26:38 | INFO     | Labels saved to: anomaly_match_results/sessions/jwst-external-03_20261203_172547/iteration_0/labelled_data.csv
+2026-12-03 17:26:38 | SUCCESS  | Training subprocess completed in 43.6s

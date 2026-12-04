@@ -7,6 +7,8 @@ Updated 2026-12-03 UTC · public astronomical data only · evidence is not disco
 - Preserve the pixel inputs actually fitted, PSFs, original archive URLs and hashes, fit parameters, masks, models, residual arrays, code and uncertainty caveats. Filter coefficients and local error estimates are not a redshift posterior.
 
 ## Regions
+
+Historical custom-detector entries below are preliminary, unvalidated discovery coverage, not cleared fields. Custom discovery stopped at the [5:30 p.m. PST external-only checkpoint](#530-pm-pst-hourly-checkpoint--2026-12-03--established-detector-only).
 | BEACON field | Centers ranked | Status |
 |---|---:|---|
 | 1420+5252 | 816 | [Bounded L2 complementary pass](fields/1420+5252/second-pass/README.md); no advance |
@@ -222,3 +224,9 @@ Next: a fresh BEACON native sample (2304−6250 or 0338−0454), independent ear
 - [Observed controls](docs/control-calibration-1630/README.md): unchanged legacy pixel term misses the arc location in 7/7 exact-band PRIMER center trials and 10/10 COWLS shared-filter center/band trials; not a rank or recall test. [Abell 2744 source-first preflight](docs/beacon-a2744-preflight/README.md): crossmatch to a published spectrum at z≈9.32, no new system.
 
 Next: 0014−3025 and 0332−2745 are the two published fields without broad preliminary passes. Carry useful science as a separate criterion from confirmation; keep legacy unchanged pending a matched-budget benchmark and continue independent real-data searches.
+
+## 5:30 p.m. PST hourly checkpoint · 2026-12-03 · established detector only
+
+We did not follow the earlier direction to execute established discovery software first. Custom discovery is now stopped, including the two queued preliminary passes. The 34 historical fields and five bounded passes are retained as unvalidated work. Published catalogs and crossmatches do not count as pipeline runs.
+
+[AnomalyMatch run, exact score table and review](docs/external-anomalymatch-1730/README.md): the unmodified ESA pipeline trained on 226 real Webb cutouts and scored 129 disjoint cutouts, including 128 BEACON centers and the independent PEARLS positive. The positive ranked **36 of 129**, outside the frozen top-ten budget; none of the ten visually reviewed alerts advanced. This pilot does not validate non-detection or clear any field. Next: improve published preprocessing fidelity and add independent compact/red/one-sided controls at a frozen budget, with no custom fallback.
