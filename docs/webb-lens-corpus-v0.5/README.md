@@ -1,0 +1,12 @@
+# Webb lens corpus v0.5 · 10:30 a.m. PST checkpoint
+**Primary deliverable: divide the matched comparison workload into real reviewable data, not repeat the old model tests.**
+
+1. [Frozen comparison preselection](comparison-preselection/README.md): 461 distinct positions in three COSMOS-Web tiles from an independently queried stratified brightness proxy. 6,053 eligible catalog positions after WCS geometry and the published-lens safeguard. Native preparation is underway; no automated or visual non-lens labels were assigned to the 461. Native F277W/F444W central contrast, local depth and reference to actual scenes will determine which can serve as ordinary or hard comparisons.
+2. [B7 physical-system bridge](b7-native-bridge/README.md): eight additional exact calibrated SCI/WHT pairs, two complete four-band grids, two exact original author-image aliases. Two native representations added, zero unique systems added to the 224px author cohort. A compact ring is substantially less apparent in the matched preview than in the author image, evidence to preserve for choosing a common rendering on training-side data before blind evaluation. No scores or model fits.
+3. [Blind coverage and label tier](holdout/README.md): a distinct MACS1115-GGL1 candidate has complete independent Webb coverage but no verified positive label. Do not use it for recall. The modeled A370 GGL-F has three complete paired Webb bands; its fourth WHT mask passed separately but the joint mask is not verified. It is not admitted to the four-band test yet. No blind reserve was opened for morphology tuning.
+
+The broad timing workflow regenerated all 10,000 engineering inputs. The first scoring attempt stopped before inference because the wheel does not ship its prediction worker. A bounded source-checkout retry, with identical engineering inputs and no lens-trained weights, is queued behind science preparation. This timing lane is not coverage, a training run, or a substitute for the comparison cohort. No release of the published JWST-specific weights was verified in the bounded source check; no outreach was sent.
+
+**Next science action:** review the same-tile native control outputs after the coverage and brightness receipts arrive; balance bright and fainter controls to the known-lens distribution, then freeze one reproducible representation for positive/control data and hold out entire fields. None of the historical custom passes qualifies as cleared lens-search sky. No new lens was confirmed.
+
+[Validation and split contract](validation-contract.md).

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T18:33:36.691Z",
-  "valid_until": "2026-12-04T19:15:53.170Z",
-  "state": "working",
-  "active_agents": 1,
+  "observed_at": "2026-12-04T18:36:19.812Z",
+  "valid_until": "2026-12-04T19:50:00.000Z",
+  "state": "queued",
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,22 +16,28 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Balance the Webb training examples",
+      "title": "Prepare the 461 Webb comparison images",
       "state": "working",
-      "detail": "461 catalog positions frozen; four-band native extraction is in progress. No labels assigned."
+      "detail": "Native four-band coverage and brightness measurements are underway on three COSMOS-Web tiles."
     },
     {
-      "title": "Expand the matched Webb corpus",
-      "state": "working",
-      "detail": "Two exact known-lens aliases now have matched native data; display contrast differs from the author inputs."
+      "title": "Balance and review the matched cohort",
+      "state": "queued",
+      "detail": "Compare real brightness and morphology against known lenses before assigning any negative labels."
     },
     {
-      "title": "Evaluate independently",
-      "state": "working",
-      "detail": "One compact and one extended known lens stay unviewed. Freeze the fit and review budget before either test."
+      "title": "Complete the blind compact control",
+      "state": "queued",
+      "detail": "A modeled compact lens has three verified bands; measure the fourth joint mask before admitting it."
     }
   ],
   "results": [
+    {
+      "title": "461 comparison positions frozen; two known lenses verified in both formats",
+      "detail": "Matched comparison preparation is underway. A four-band candidate remains unconfirmed, and no model was fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.5/README.md",
+      "at": "2026-12-04T18:36:19.812Z"
+    },
     {
       "title": "32 Webb science and weight pairs verified",
       "detail": "Four published lenses are ready in the native corpus. Three comparisons are too faint for a fair fit; a compact control was held out.",
@@ -55,16 +61,10 @@
       "detail": "The published ring ranked first in both filter mixes. None of the eight new views inspected showed convincing repeated structure.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-spt0418-0630/README.md",
       "at": "2026-12-04T14:36:38.125Z"
-    },
-    {
-      "title": "A known compact lens dropped from second to sixth",
-      "detail": "Changing one Webb band pushed the lens outside the review budget. An independent archive check also flagged one disputed training label.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-controls-0530/README.md",
-      "at": "2026-12-04T13:37:08.167Z"
     }
   ],
-  "coordinator_active": true,
-  "completed_agents": 52,
+  "coordinator_active": false,
+  "completed_agents": 53,
   "agents": [
     {
       "id": "jwst",
@@ -272,9 +272,9 @@
     {
       "id": "independent-controls-1030",
       "title": "Test independent compact-lens archive coverage",
-      "assignment": "Verify whether a published, field-disjoint compact lens has real four-band Webb pixels before reserving it for blind tests.",
-      "state": "working",
-      "changed_at": "2026-12-04T18:31:09.667Z"
+      "assignment": "Verified four bands on an unconfirmed candidate, and three paired bands on a modeled compact lens.",
+      "state": "finished",
+      "changed_at": "2026-12-04T18:36:19.812Z"
     }
   ],
   "agent_events": [
@@ -517,13 +517,16 @@
       "state": "working",
       "changed_at": "2026-12-04T18:31:09.667Z",
       "at": "2026-12-04T18:31:09.667Z"
+    },
+    {
+      "id": "independent-controls-1030",
+      "title": "Test independent compact-lens archive coverage",
+      "assignment": "Verified four bands on an unconfirmed candidate, and three paired bands on a modeled compact lens.",
+      "state": "finished",
+      "changed_at": "2026-12-04T18:36:19.812Z",
+      "at": "2026-12-04T18:36:19.812Z"
     }
   ],
   "next_checkpoint_at": "2026-12-04T19:30:00.000Z",
-  "coordinator": {
-    "state": "working",
-    "assignment": "Verifying the 461-position comparison cohort and comparing two native known-lens representations.",
-    "changed_at": "2026-12-04T18:33:36.691Z",
-    "valid_until": "2026-12-04T19:15:53.170Z"
-  }
+  "coordinator": null
 }

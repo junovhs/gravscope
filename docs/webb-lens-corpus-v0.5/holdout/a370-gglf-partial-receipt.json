@@ -1,0 +1,151 @@
+{
+  "disposition": "published strong lens; not yet admitted to the four-band blind holdout because paired F115W SCI/WHT joint support has not been measured",
+  "source": "Lagattuta et al. 2022, 10.1093/mnras/stac418, Table 1 and section 4.2.2",
+  "system": "Abell 370 GGL-F",
+  "ra_deg": 39.991642,
+  "dec_deg": -1.5952948,
+  "source_spec_z": 1.0655,
+  "public_parent_stem": "jw05324-o014_t026",
+  "program": 5324,
+  "public_release_utc": "2026-07-27T09:08:00Z",
+  "indexed_but_not_accessed_stem": "jw05324-o015_t026",
+  "indexed_exclusive_until": "2027-02-15",
+  "author_audit": {
+    "nearest_released_center_deg": 6.4984,
+    "intersecting_parent_polygons": 18,
+    "exact_o014_not_in_public_author_inventory": true,
+    "older_pid1208_rectangles_are_not_actual_segmented_support": true
+  },
+  "grid": {
+    "samples": [
+      96,
+      96
+    ],
+    "pixel_scale_arcsec": 0.06,
+    "matched_joint_three_band": 9216
+  },
+  "format": "box x0,y0,x1,y1 exclusive; ranges inclusive; identity values parent bytes, ETag, last modified",
+  "bands": [
+    {
+      "band": "f150w",
+      "box": [
+        6452,
+        3302,
+        6686,
+        3537
+      ],
+      "shape": [
+        9877,
+        4374
+      ],
+      "id": [
+        1209997440,
+        "6ac15797-481f1880",
+        "2026-10-03T19:29:27Z"
+      ],
+      "SCI": [
+        130515784,
+        139761591,
+        "bd198019d4b1e8f53fd3a4b7bcd197c04d7759be3ec5ef2e96af9115213262ab"
+      ],
+      "WHT": [
+        648950344,
+        658196151,
+        "4db82d75e46224fb06040a26551a9a75d175e0cb88e1b8a195c7b44eb1e04dc9"
+      ],
+      "valid": 9216
+    },
+    {
+      "band": "f277w",
+      "box": [
+        3188,
+        1598,
+        3305,
+        1715
+      ],
+      "shape": [
+        4866,
+        2107
+      ],
+      "id": [
+        287300160,
+        "6ac1578c-111fda40",
+        "2026-10-03T19:29:16Z"
+      ],
+      "SCI": [
+        31147904,
+        33406195,
+        "9e5f40119aea8513647b3efd4ca7b2847eeb708821b66ebb5d957bacf8e480b9"
+      ],
+      "WHT": [
+        154190144,
+        156448435,
+        "869c7954a911d22fa0c08a97ec66d0be4055b420d140fc7dab98287f2ec55a8d"
+      ],
+      "valid": 9216
+    },
+    {
+      "band": "f444w",
+      "box": [
+        3188,
+        1598,
+        3305,
+        1715
+      ],
+      "shape": [
+        4866,
+        2106
+      ],
+      "id": [
+        287179200,
+        "6ac1578f-111e01c0",
+        "2026-10-03T19:29:19Z"
+      ],
+      "SCI": [
+        31147904,
+        33406195,
+        "1147d7268c8f11616fc381a19d01eb38a4a732be6cde2021d1dc34d4625297bd"
+      ],
+      "WHT": [
+        154138304,
+        156396595,
+        "12a29cb36f397e66708c32c88c9262178ef8e52ff74c64008d779b99eb2824f1"
+      ],
+      "valid": 9216
+    },
+    {
+      "band": "f115w",
+      "SCI_range_bytes": 9244872,
+      "SCI_range_sha256": "10f84b51e2fa27afda7ab3f8fb8dd9fe91246ea757ace18d6247e9fa624844bd",
+      "paired_grid_coverage": null,
+      "box": [
+        6452,
+        3302,
+        6686,
+        3537
+      ],
+      "shape": [
+        9876,
+        4373
+      ],
+      "id": [
+        1209594240,
+        "6ac15797-4818f180",
+        "2026-10-03T19:29:27Z"
+      ],
+      "SCI": [
+        130502576,
+        139747447,
+        "10f84b51e2fa27afda7ab3f8fb8dd9fe91246ea757ace18d6247e9fa624844bd"
+      ],
+      "WHT": [
+        648764336,
+        658009207,
+        "7be5a7b244a569e78a770507fb21092e74b3fa3b9db4a002ab916d691e67de63"
+      ],
+      "native_WHT_positive_samples": 54990,
+      "WHT_only_grid_support": 9216
+    }
+  ],
+  "transport_bytes": 47281728
+}
