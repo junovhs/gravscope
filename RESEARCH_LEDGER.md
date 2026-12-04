@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 12:30 p.m. PST — initial matched review complete
+- [Corpus v0.7](docs/webb-lens-corpus-v0.7/README.md): 419/419 reviewed, including 293 newly reviewed, with no definitive negatives. Twelve systems checked in four native bands. Five of six known training-side positives have comparable long-wave brightness/depth; the extended case does not. Pinned ESA high-resolution default would halve the unlabeled pool; preflight documented. Author archive staging remains in progress; no fit or new lens.
+
 ## 2026-12-04, 11:30 a.m. PST — four-band matched review and full release staging
 - [Corpus v0.6](docs/webb-lens-corpus-v0.6/README.md): 419/461 qualified, 126/419 visually triaged and no definitive new labels; old model was not fit. A370 GGL-F gained a complete blind fourth band. Full author archive staging started; untrained checkpoint timing is engineering only.
 

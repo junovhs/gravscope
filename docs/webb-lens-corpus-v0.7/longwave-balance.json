@@ -1,0 +1,1040 @@
+{
+  "bands": [
+    "f277w",
+    "f444w"
+  ],
+  "measurements": [
+    "core contrast above median background",
+    "annulus pixel MAD scale"
+  ],
+  "within_tile_core_factor": 2,
+  "within_tile_mad_factor": 1.75,
+  "interpretation": "descriptive comparability, not a label or design calibration; matches may overlap",
+  "positives": [
+    {
+      "positive": "COSJ095920+015851",
+      "tile": "A7",
+      "positive_diagnostic": [
+        [
+          1.4666575930839894,
+          0.021404978270957723
+        ],
+        [
+          1.3489564819972963,
+          0.018838382443948667
+        ]
+      ],
+      "matches": [
+        {
+          "review_id": 151,
+          "catalog_id": 592199,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.9007804727599664,
+              1.239467646249306
+            ],
+            [
+              1.1511276902451664,
+              0.804642166568512
+            ]
+          ]
+        },
+        {
+          "review_id": 227,
+          "catalog_id": 550641,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              1.3105477055622055,
+              0.7358688871068269
+            ],
+            [
+              0.7915289117421664,
+              0.8479264301082348
+            ]
+          ]
+        },
+        {
+          "review_id": 249,
+          "catalog_id": 536391,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.789954974591985,
+              1.3527925540909196
+            ],
+            [
+              1.1313187796866202,
+              1.0153499921311344
+            ]
+          ]
+        },
+        {
+          "review_id": 338,
+          "catalog_id": 547606,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              1.1766919680825174,
+              0.6794166281836983
+            ],
+            [
+              0.9765799533224688,
+              0.7834714955389368
+            ]
+          ]
+        },
+        {
+          "review_id": 395,
+          "catalog_id": 555592,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.5446727578488677,
+              1.037307222916154
+            ],
+            [
+              1.0869248332096335,
+              0.6323516801982916
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "positive": "COSJ100012+022015",
+      "tile": "B7",
+      "positive_diagnostic": [
+        [
+          9.085921447851511,
+          0.029079154228363283
+        ],
+        [
+          4.593541781507227,
+          0.016109087191837825
+        ]
+      ],
+      "matches": [
+        {
+          "review_id": 51,
+          "catalog_id": 983193,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5635675627073554,
+              0.9180406499790048
+            ],
+            [
+              0.6285704502688528,
+              1.1491398067053031
+            ]
+          ]
+        },
+        {
+          "review_id": 61,
+          "catalog_id": 1050408,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5423100245974126,
+              1.2749036709828003
+            ],
+            [
+              0.5356335171917337,
+              1.3238662843559008
+            ]
+          ]
+        },
+        {
+          "review_id": 66,
+          "catalog_id": 968891,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5117599068917745,
+              0.6959085671274233
+            ],
+            [
+              0.5809724966904658,
+              0.7756069540807113
+            ]
+          ]
+        },
+        {
+          "review_id": 84,
+          "catalog_id": 1092040,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.893132115671473,
+              1.1350681167861578
+            ],
+            [
+              0.9418388178640112,
+              1.1166973034708012
+            ]
+          ]
+        },
+        {
+          "review_id": 88,
+          "catalog_id": 926798,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5243057237919638,
+              1.2375765344701974
+            ],
+            [
+              0.5094735769364338,
+              1.1319785655305838
+            ]
+          ]
+        },
+        {
+          "review_id": 94,
+          "catalog_id": 933945,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.9002680459617934,
+              0.7990874412705434
+            ],
+            [
+              0.9246804141442115,
+              0.8066104795130493
+            ]
+          ]
+        },
+        {
+          "review_id": 117,
+          "catalog_id": 1061207,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5397011475443273,
+              1.4773716572613864
+            ],
+            [
+              0.5760375598641072,
+              1.6355762798995732
+            ]
+          ]
+        },
+        {
+          "review_id": 120,
+          "catalog_id": 880705,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.531559578620883,
+              1.0945063657449756
+            ],
+            [
+              0.7947757800276881,
+              1.5161390410342679
+            ]
+          ]
+        },
+        {
+          "review_id": 158,
+          "catalog_id": 991111,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.6494944034722261,
+              0.6064665880683769
+            ],
+            [
+              0.6843770183182021,
+              0.6242264892930571
+            ]
+          ]
+        },
+        {
+          "review_id": 183,
+          "catalog_id": 937031,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.6065846710305948,
+              0.9495389083679948
+            ],
+            [
+              0.7259230307008568,
+              1.1680437777662591
+            ]
+          ]
+        },
+        {
+          "review_id": 242,
+          "catalog_id": 857228,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.6134693228648356,
+              0.9721962628308178
+            ],
+            [
+              0.7398881026133184,
+              1.0302905310480335
+            ]
+          ]
+        },
+        {
+          "review_id": 258,
+          "catalog_id": 1001997,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5649361066294915,
+              1.411392771826219
+            ],
+            [
+              0.5934047693354051,
+              1.3364259184922336
+            ]
+          ]
+        },
+        {
+          "review_id": 276,
+          "catalog_id": 962939,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.70217434400345,
+              1.1307816023845472
+            ],
+            [
+              0.8616274093572514,
+              1.1557604921190523
+            ]
+          ]
+        },
+        {
+          "review_id": 286,
+          "catalog_id": 987868,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5037467062021588,
+              0.6312429231486488
+            ],
+            [
+              0.5154948434617372,
+              0.7500101463686779
+            ]
+          ]
+        },
+        {
+          "review_id": 291,
+          "catalog_id": 1082159,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.8120397086612263,
+              0.6396132200618357
+            ],
+            [
+              0.8263881299759726,
+              0.7548144475080845
+            ]
+          ]
+        },
+        {
+          "review_id": 375,
+          "catalog_id": 1017051,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5452406094482773,
+              0.6373562024070965
+            ],
+            [
+              0.5390768657291157,
+              0.7081905260751243
+            ]
+          ]
+        },
+        {
+          "review_id": 384,
+          "catalog_id": 886249,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.8493683093797499,
+              0.8951413623886433
+            ],
+            [
+              1.5129622540030154,
+              0.9524133877131675
+            ]
+          ]
+        },
+        {
+          "review_id": 408,
+          "catalog_id": 1008694,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5643459066468116,
+              1.5833992187174597
+            ],
+            [
+              0.5570466170769091,
+              1.6256838133777458
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "positive": "COSJ095955+021900",
+      "tile": "B7",
+      "positive_diagnostic": [
+        [
+          0.5275229288367211,
+          0.06937713372570424
+        ],
+        [
+          0.41688389341869836,
+          0.05611285383004998
+        ]
+      ],
+      "matches": []
+    },
+    {
+      "positive": "COSJ100121+022740",
+      "tile": "B4",
+      "positive_diagnostic": [
+        [
+          8.219369644578752,
+          0.017129526178902857
+        ],
+        [
+          4.070151765223006,
+          0.010848098383823968
+        ]
+      ],
+      "matches": [
+        {
+          "review_id": 4,
+          "catalog_id": 1160008,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.028721403288086,
+              0.7951569915413078
+            ],
+            [
+              1.6750647183086356,
+              1.0467433372763577
+            ]
+          ]
+        },
+        {
+          "review_id": 55,
+          "catalog_id": 1011606,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.6840764644173097,
+              0.5987239380517825
+            ],
+            [
+              0.6948738003504886,
+              0.6422042350024261
+            ]
+          ]
+        },
+        {
+          "review_id": 210,
+          "catalog_id": 998221,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.5549728810658748,
+              1.6897733949973097
+            ],
+            [
+              0.5800977525943108,
+              1.4762271579146933
+            ]
+          ]
+        },
+        {
+          "review_id": 225,
+          "catalog_id": 1084278,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.8291793353691785,
+              1.2362407906292456
+            ],
+            [
+              0.8756641437405726,
+              1.3108738282564714
+            ]
+          ]
+        },
+        {
+          "review_id": 248,
+          "catalog_id": 1061610,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.9551344498559834,
+              1.0059355822461398
+            ],
+            [
+              1.2072769083326205,
+              1.019699255892503
+            ]
+          ]
+        },
+        {
+          "review_id": 388,
+          "catalog_id": 1126979,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.7091096084628309,
+              0.9670713350282912
+            ],
+            [
+              0.7608603303350989,
+              0.9287570493983898
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "positive": "COSJ100018+022138",
+      "tile": "B7",
+      "positive_diagnostic": [
+        [
+          1.0338448229381432,
+          0.004327812043692028
+        ],
+        [
+          1.4008117911120368,
+          0.005213997792115175
+        ]
+      ],
+      "matches": [
+        {
+          "review_id": 10,
+          "catalog_id": 1061055,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              1.47104746267345,
+              1.603990684745542
+            ],
+            [
+              0.8164605982582138,
+              1.4738610205942138
+            ]
+          ]
+        },
+        {
+          "review_id": 28,
+          "catalog_id": 916615,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.772290851626748,
+              1.2671327332795812
+            ],
+            [
+              1.569110723380473,
+              1.234572998590648
+            ]
+          ]
+        },
+        {
+          "review_id": 30,
+          "catalog_id": 892885,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.4569881102905475,
+              1.1973491537780003
+            ],
+            [
+              1.3464452522651906,
+              1.2359829329703371
+            ]
+          ]
+        },
+        {
+          "review_id": 33,
+          "catalog_id": 1055290,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.5952000829628975,
+              1.0933024760848442
+            ],
+            [
+              0.5640074800865201,
+              1.048785408626875
+            ]
+          ]
+        },
+        {
+          "review_id": 60,
+          "catalog_id": 984205,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.9687293906252411,
+              1.6447610579873
+            ],
+            [
+              0.6321985258470099,
+              1.408150058477427
+            ]
+          ]
+        },
+        {
+          "review_id": 95,
+          "catalog_id": 891909,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.1285576951349965,
+              1.36447146678719
+            ],
+            [
+              0.5369055511240373,
+              1.2906861005704824
+            ]
+          ]
+        },
+        {
+          "review_id": 146,
+          "catalog_id": 863012,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.9286182646759081,
+              1.1266519648242037
+            ],
+            [
+              0.6538934893102014,
+              1.2680429313201798
+            ]
+          ]
+        },
+        {
+          "review_id": 147,
+          "catalog_id": 992914,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.4318597708548353,
+              1.2127315996756702
+            ],
+            [
+              1.364324537880618,
+              1.1556400725050586
+            ]
+          ]
+        },
+        {
+          "review_id": 152,
+          "catalog_id": 856940,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.9632256894838367,
+              1.6524779429140355
+            ],
+            [
+              1.0977867922049156,
+              1.4427141260068304
+            ]
+          ]
+        },
+        {
+          "review_id": 173,
+          "catalog_id": 997666,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.8950258906958608,
+              1.016579725603132
+            ],
+            [
+              0.6426699287533203,
+              0.9033747954831146
+            ]
+          ]
+        },
+        {
+          "review_id": 182,
+          "catalog_id": 932648,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.4462627373614239,
+              1.7442498025741895
+            ],
+            [
+              0.5870627268518046,
+              1.501252793820451
+            ]
+          ]
+        },
+        {
+          "review_id": 299,
+          "catalog_id": 968389,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.1193520652092899,
+              1.720648637515285
+            ],
+            [
+              0.689549855264331,
+              1.5933751750945673
+            ]
+          ]
+        },
+        {
+          "review_id": 325,
+          "catalog_id": 912772,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.6760841379699181,
+              1.3713829852376758
+            ],
+            [
+              0.698391547802677,
+              1.4037376167239
+            ]
+          ]
+        },
+        {
+          "review_id": 340,
+          "catalog_id": 880667,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.901868135760449,
+              0.8928561749181082
+            ],
+            [
+              0.6760038265916242,
+              0.9550943000848016
+            ]
+          ]
+        },
+        {
+          "review_id": 344,
+          "catalog_id": 1024979,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.5388955649010913,
+              1.5904072672357001
+            ],
+            [
+              0.5818420030245475,
+              1.3828977023706839
+            ]
+          ]
+        },
+        {
+          "review_id": 352,
+          "catalog_id": 856135,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.9607250841047775,
+              1.2784541308254695
+            ],
+            [
+              1.3419630275148868,
+              1.266920485302321
+            ]
+          ]
+        },
+        {
+          "review_id": 392,
+          "catalog_id": 1007040,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.9113086455418431,
+              1.3974078891401338
+            ],
+            [
+              0.8135348551992535,
+              1.3742245562748605
+            ]
+          ]
+        },
+        {
+          "review_id": 393,
+          "catalog_id": 918468,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.9610819585050489,
+              1.0914203825106883
+            ],
+            [
+              0.6544767231686827,
+              1.0605430485259122
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "positive": "COSJ095950+022057",
+      "tile": "B7",
+      "positive_diagnostic": [
+        [
+          4.387240302083074,
+          0.010255743613446056
+        ],
+        [
+          3.3837274737409895,
+          0.008856552771338204
+        ]
+      ],
+      "matches": [
+        {
+          "review_id": 54,
+          "catalog_id": 1053185,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.7425243451662823,
+              0.6477472749630068
+            ],
+            [
+              0.6612563847922208,
+              0.7990581776850179
+            ]
+          ]
+        },
+        {
+          "review_id": 113,
+          "catalog_id": 988307,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.7769339187510128,
+              0.6808405195937921
+            ],
+            [
+              0.6018334479566075,
+              0.6913163703030731
+            ]
+          ]
+        },
+        {
+          "review_id": 118,
+          "catalog_id": 992386,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.626651545546695,
+              0.776663167770019
+            ],
+            [
+              0.5593510081745877,
+              0.7880555132757642
+            ]
+          ]
+        },
+        {
+          "review_id": 144,
+          "catalog_id": 942392,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.720290625700616,
+              1.0821394327177773
+            ],
+            [
+              0.6619557036398368,
+              1.0631737026863457
+            ]
+          ]
+        },
+        {
+          "review_id": 157,
+          "catalog_id": 953750,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.4342484791009156,
+              1.439507081415829
+            ],
+            [
+              1.1954165540991046,
+              1.2888324541305676
+            ]
+          ]
+        },
+        {
+          "review_id": 158,
+          "catalog_id": 991111,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              1.3450950311442684,
+              1.71957647475392
+            ],
+            [
+              0.9290684466596132,
+              1.1353987497279128
+            ]
+          ]
+        },
+        {
+          "review_id": 171,
+          "catalog_id": 1015178,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.7636017407980994,
+              1.3561489029150675
+            ],
+            [
+              0.6305462467838162,
+              1.3660073147216676
+            ]
+          ]
+        },
+        {
+          "review_id": 195,
+          "catalog_id": 1022787,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.8032943307146122,
+              1.2164122441850636
+            ],
+            [
+              0.6633489863494346,
+              1.011442362237828
+            ]
+          ]
+        },
+        {
+          "review_id": 198,
+          "catalog_id": 897384,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.9536903364566017,
+              0.8989968445640805
+            ],
+            [
+              0.6216821954318986,
+              0.735736138637002
+            ]
+          ]
+        },
+        {
+          "review_id": 207,
+          "catalog_id": 942448,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.6501100618244346,
+              1.0218857328021698
+            ],
+            [
+              0.9149568616879273,
+              1.3238095521919155
+            ]
+          ]
+        },
+        {
+          "review_id": 212,
+          "catalog_id": 966244,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.5607397284264447,
+              1.1060802700532575
+            ],
+            [
+              0.5703937636158891,
+              1.0780702533702151
+            ]
+          ]
+        },
+        {
+          "review_id": 234,
+          "catalog_id": 1080541,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.6403832035495486,
+              0.6431186513274469
+            ],
+            [
+              0.5648907760432714,
+              0.66206987153206
+            ]
+          ]
+        },
+        {
+          "review_id": 267,
+          "catalog_id": 932117,
+          "review_disposition": "lookalike_review",
+          "ratio": [
+            [
+              0.5921377952165237,
+              0.7975864844850222
+            ],
+            [
+              0.5245535364602533,
+              0.8992228932223366
+            ]
+          ]
+        },
+        {
+          "review_id": 280,
+          "catalog_id": 922240,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.6847357600396389,
+              0.5926898056719833
+            ],
+            [
+              0.5404006299997606,
+              0.6282127409498244
+            ]
+          ]
+        },
+        {
+          "review_id": 321,
+          "catalog_id": 913564,
+          "review_disposition": "provisional_ordinary",
+          "ratio": [
+            [
+              0.6362135795811419,
+              0.7238094720026566
+            ],
+            [
+              0.775084707384598,
+              0.8896928906187476
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
