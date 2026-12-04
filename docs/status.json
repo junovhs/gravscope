@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T00:33:03.169Z",
+  "observed_at": "2026-12-04T00:33:19.393Z",
   "valid_until": "2026-12-04T01:13:38.253Z",
   "state": "working",
-  "active_agents": 2,
+  "active_agents": 3,
   "coverage": {
     "visual_fields": 31,
     "published_fields": 36,
@@ -208,15 +208,16 @@
       "assignment": "Run a preliminary native Webb screen, distinct from 2325−1203.",
       "changed_at": "2026-12-04T00:33:03.169Z",
       "state": "running"
+    },
+    {
+      "id": "controls-1630",
+      "title": "Measured red-arc controls",
+      "assignment": "Test archived known lenses against the search score without changing the selector.",
+      "changed_at": "2026-12-04T00:33:19.393Z",
+      "state": "running"
     }
   ],
   "agent_events": [
-    {
-      "at": "2026-12-03T20:26:58.616Z",
-      "agent": "2252−1744 wider Webb search",
-      "event": "Started",
-      "detail": "Reviewing the first broad visual sample beyond this field’s previously checked distant galaxies."
-    },
     {
       "at": "2026-12-03T20:33:31.243Z",
       "agent": "NEXUS and Euclid overlap",
@@ -354,6 +355,12 @@
       "agent": "BEACON 2325−1216",
       "event": "Started",
       "detail": "Run a preliminary native Webb screen, distinct from 2325−1203."
+    },
+    {
+      "at": "2026-12-04T00:33:19.393Z",
+      "agent": "Measured red-arc controls",
+      "event": "Started",
+      "detail": "Test archived known lenses against the search score without changing the selector."
     }
   ],
   "next_checkpoint_at": "2026-12-04T00:30:00Z",
