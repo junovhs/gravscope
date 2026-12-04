@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T07:26:06.248Z",
-  "valid_until": "2026-12-04T08:09:06.249Z",
+  "observed_at": "2026-12-04T07:29:25.241Z",
+  "valid_until": "2026-12-04T08:12:25.241Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -21,9 +21,9 @@
       "detail": "Expand the strict native-mask cohort and preserve survey splits. Two segmentation-scaled reference images now pass the four-band mask check."
     },
     {
-      "title": "Independent CANUCS validation",
+      "title": "CANUCS native coverage",
       "state": "working",
-      "detail": "Matching public source coordinates to native science and uncertainty products."
+      "detail": "Public model maps and most science products verified. The four-image ESA check completed without training."
     },
     {
       "title": "Published Webb model",
@@ -370,8 +370,8 @@
   "next_checkpoint_at": "2026-12-04T07:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "assignment": "Checking native four-filter coverage for independent CANUCS validation and preparing real Webb inputs without using the old detector.",
-    "changed_at": "2026-12-04T07:26:06.248Z",
-    "valid_until": "2026-12-04T08:09:06.249Z"
+    "assignment": "Checking exact CANUCS science and uncertainty pixels. The frozen ESA representation check finished; a limited field review follows only for cutouts that pass.",
+    "changed_at": "2026-12-04T07:29:25.241Z",
+    "valid_until": "2026-12-04T08:12:25.241Z"
   }
 }
