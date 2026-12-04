@@ -1,0 +1,47 @@
+{
+  "series": {
+    "gamma": {
+      "source_product": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/model/hlsp_canucs_jwst-hst_multi_macs0417-gamma-dlsds1-best-300mas_multi_v1_model.fits.gz",
+      "archive_sha256": "a70b6ed2e2dd47e88774e4333b4fb59c4f2492d7c2e65c8b383546b7443ee543",
+      "bytes": 55133419,
+      "centers_with_finite_value": 88,
+      "quantiles_0_50_95_100": [
+        0.0674976110458374,
+        0.1324276402592659,
+        0.18256762176752087,
+        0.23812662065029144
+      ]
+    },
+    "kappa": {
+      "source_product": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0417/model/hlsp_canucs_jwst-hst_multi_macs0417-kappa-dlsds1-best-300mas_multi_v1_model.fits.gz",
+      "archive_sha256": "a28085dde8bb583989c384649dd34e236e172947c54e4d118e6ac94b0fe4e963",
+      "bytes": 57470971,
+      "centers_with_finite_value": 88,
+      "quantiles_0_50_95_100": [
+        0.01701963320374489,
+        0.06636645644903183,
+        0.12429179102182385,
+        0.19514834880828857
+      ]
+    }
+  },
+  "all_positive_rows": 88,
+  "eligible_prior_subset": 65,
+  "metric_definition": "DR1 best-model maps normalized to D_ls/D_s=1. Not individual source magnification.",
+  "gamma_qualified": {
+    "n": 65,
+    "min_median_max": [
+      0.07145743817090988,
+      0.13166996836662292,
+      0.23812662065029144
+    ]
+  },
+  "kappa_qualified": {
+    "n": 65,
+    "min_median_max": [
+      0.01844814233481884,
+      0.06321515887975693,
+      0.19514834880828857
+    ]
+  }
+}
