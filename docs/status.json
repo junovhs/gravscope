@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-04T04:28:07.578Z",
-  "valid_until": "2026-12-04T05:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-04T05:11:47.011Z",
+  "valid_until": "2026-12-04T05:56:47.011Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Webb training corpus",
-      "state": "queued",
-      "detail": "Match the first nine audited Webb systems to parent coverage and segmentation; add survey-matched comparison images before fitting."
+      "title": "Webb author archive intake",
+      "state": "working",
+      "detail": "Verify label and footprint manifests, suspected training seeds, and selective access to original cutouts."
     },
     {
       "title": "Published Webb model",
@@ -63,7 +63,7 @@
       "at": "2026-12-04T03:38:18.381Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 45,
   "agents": [
     {
@@ -368,5 +368,10 @@
     }
   ],
   "next_checkpoint_at": "2026-12-04T05:30:00.000Z",
-  "coordinator": null
+  "coordinator": {
+    "state": "working",
+    "assignment": "Verifying the author-data handoff and testing whether original Webb cutouts can be retrieved without downloading the whole archive.",
+    "changed_at": "2026-12-04T05:11:47.011Z",
+    "valid_until": "2026-12-04T05:56:47.011Z"
+  }
 }
