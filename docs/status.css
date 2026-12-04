@@ -44,7 +44,7 @@ code { font: .88em/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 .links { display: flex; align-items: center; gap: .25rem; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .links::-webkit-scrollbar { display: none; }
 .links a { display: inline-flex; align-items: center; gap: .35rem; padding: .45rem .7rem; color: var(--sub); text-decoration: none; font-size: .84rem; font-weight: 500; white-space: nowrap; border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
-.links a:hover { color: var(--text); border-bottom-color: var(--accent); }
+.links a:hover, .links a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
 
 /* Editorial Typography */
 .kicker { margin: 0 0 .75rem; font: 700 .72rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: .55rem; }
@@ -136,6 +136,12 @@ h3 { margin: 0; font-size: 1.12rem; line-height: 1.3; font-weight: 650; }
 .visual-card p { margin: 0; color: var(--sub); font-size: .86rem; line-height: 1.55; }
 .visual-card figcaption a { font-size: .84rem; font-weight: 600; margin-top: .2rem; text-decoration: none; }
 .visual-card figcaption a:hover { text-decoration: underline; }
+.portrait-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.portrait-card img { aspect-ratio: 16 / 9; object-fit: contain; cursor: pointer; }
+.portrait-heading { margin: 1rem 0 1.8rem; }
+.portrait-stage img { display: block; width: 100%; height: auto; }
+.portrait-stage > a { display: block; }
+.portrait-size { align-self: center; font-size: .88rem; color: var(--muted); }
 
 .visual-gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.2rem, 2.5vw, 2rem); margin-top: 1.25rem; }
 #visual-status { margin-top: 1rem; }
@@ -147,13 +153,6 @@ summary::-webkit-scrollbar, summary::-webkit-details-marker { display: none; }
 summary:hover { color: var(--accent); }
 .disclosure-chevron { margin-left: auto; transition: transform .2s; }
 details[open] .disclosure-chevron { transform: rotate(180deg); }
-
-/* Tabbed Workspace (Live Mission Status | How Gravitational Lensing Works) */
-.ws-bar { display: flex; gap: 0; border-bottom: 1px solid var(--line); margin-bottom: 1.8rem; overflow-x: auto; scrollbar-width: none; }
-.ws-bar::-webkit-scrollbar { display: none; }
-.ws-tab { appearance: none; background: transparent; border: 0; border-bottom: 2px solid transparent; color: var(--muted); font: 600 .92rem/1.3 inherit; padding: .85rem 1.25rem; min-height: 46px; white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; cursor: pointer; }
-.ws-tab:hover { color: var(--text); }
-.ws-tab.active { color: var(--text); border-bottom-color: var(--accent); }
 
 /* Live Mission Status (compatible with status.js — flat hairline style) */
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; margin-bottom: 1rem; }
@@ -248,8 +247,8 @@ progress::-moz-progress-bar { background: var(--accent); }
 @media (max-width: 600px) {
  .topbar { flex-direction: column; align-items: flex-start; gap: .55rem; padding: .75rem var(--pad); }
  .brand-sub { display: none; }
- .links { width: 100%; border-top: 1px solid var(--line); padding-top: .35rem; }
- .links a { padding: .45rem .6rem .45rem 0; margin-right: .55rem; }
+ .links { width: 100%; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: .35rem; }
+ .links a { padding: .45rem .5rem .45rem 0; }
  .gallery-grid, .visual-gallery-grid, .steps-strip { grid-template-columns: 1fr; }
  .stat-strip { grid-template-columns: 1fr 1fr; gap: 0 1rem; }
  .kb-row { grid-template-columns: 122px minmax(0, 1fr) 62px; font-size: .78rem; }
