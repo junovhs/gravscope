@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T10:33:39.612Z",
-  "valid_until": "2026-12-05T11:50:00.000Z",
+  "observed_at": "2026-12-05T11:34:14.442Z",
+  "valid_until": "2026-12-05T12:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -28,10 +28,16 @@
     {
       "title": "Verify cached PNG members",
       "state": "working",
-      "detail": "Read-only Linux job started. Checks CRCs, PNG framing and duplicate bytes across 614,029 members; no terminal count yet."
+      "detail": "614,028 of 614,029 passed CRC and PNG framing checks. A follow-up will identify the one exception and nine exact duplicate groups."
     }
   ],
   "results": [
+    {
+      "title": "Completed the first member-level Webb archive pass",
+      "detail": "The archive hash matched. 614,028 of 614,029 members passed the structural check; nine exact duplicate groups. No scores or fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
+      "at": "2026-12-05T11:34:14.442Z"
+    },
     {
       "title": "Started full Webb archive member validation",
       "detail": "The Linux job is reading the existing verified archive, without extracting files or scoring images. Results pending.",
@@ -55,12 +61,6 @@
       "detail": "11 exclusions are not negatives. Two excluded centers match locations graded by another paper, one Grade A. No labels added.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-APPENDIX-A.md",
       "at": "2026-12-05T07:28:01.611Z"
-    },
-    {
-      "title": "Crossmatched HSC grades against 614,015 Webb cutout centers",
-      "detail": "Two close optical matches, each with two inspectors. None of 992 grade-zero entries with at least four inspectors matched within 5″. No labels or model fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/HSC-WEBB-OVERLAP.md",
-      "at": "2026-12-05T06:28:50.052Z"
     }
   ],
   "coordinator_active": false,
@@ -603,6 +603,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T11:30:00.000Z",
-  "next_wake": "2026-12-05T11:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T12:30:00.000Z",
+  "next_wake": "2026-12-05T12:30:00.000Z"
 }

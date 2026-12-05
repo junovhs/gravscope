@@ -1,7 +1,15 @@
-# Full Webb archive member integrity check
+# Webb archive member integrity check: first pass complete
 
-**December 5, 2026, 2:30 a.m. PST. The archive read is in progress.** The complete 40,792,004,415-byte archive was already [verified against the release checksum](archive-staging-verified.md). This check reads that existing copy without downloading or extracting another.
+**December 5, 2026, 3:30 a.m. PST checkpoint.** The [complete 40,792,004,415-byte archive](archive-staging-verified.md) again matched its pinned SHA-256. A separate read-only check attempted every **614,029** PNG member on Linux. **614,028** passed the combined ZIP CRC/length and PNG signature, IHDR CRC and terminal IEND checks. One did not pass; the job returned a failure rather than marking the bundle clean.
 
-The job rechecks the archive SHA-256, then streams all **614,029 PNG members** in ZIP offset order. It verifies member lengths and ZIP CRCs, checks PNG signature and IHDR/IEND framing, counts declared dimensions and format, and finds exact duplicate member bytes by SHA-256. The denominator includes 14 PNGs outside the 614,015-row catalog. It does not decode pixel arrays or establish valid science coverage, class labels, or split independence.
+| Check | Result |
+| --- | ---: |
+| PNG member reads attempted | 614,029 |
+| Passed combined check | 614,028 |
+| Declared 224×224, 8-bit RGB, noninterlaced among passing members | 614,028 |
+| Distinct exact byte hashes among passing members | 614,019 |
+| Duplicate byte-hash groups | 9 groups, 18 members |
 
-Synthetic checks passed for a valid header, bad signature, truncated trailer, bad IHDR CRC, and ZIP round-trip. The Linux job reached the archive verification step. No completed member count or duplicate count is verified yet. No labels, fitting or scoring.
+The first pass did not capture the exception's filename or distinguish ZIP CRC from PNG framing for that member. The known catalogue and passing filename counts localize the shortfall to the COSMOS prefix (299,565 of 299,566), not to a precise file or cause. A follow-up adds the exact exception stage and duplicate-group identities without relaxing any check. Until then, don't treat all archive members as clean or split byte duplicates across training and evaluation.
+
+The checks did not decode image arrays, confirm valid science pixels or create new labels, fits or scores. See the [sanitized first-pass JSON receipt](png-integrity-first-pass.json).
