@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T09:31:27.973Z",
-  "valid_until": "2026-12-05T10:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-05T10:33:39.612Z",
+  "valid_until": "2026-12-05T11:50:00.000Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -23,10 +23,21 @@
     {
       "title": "Verify independent labels and sky separation",
       "state": "queued",
-      "detail": "The four-band bounds expose 619 links missed by center matching. Verified negatives and independent labeled tests are still missing."
+      "detail": "Verified training negatives and independent test labels are still missing. No fit queued."
+    },
+    {
+      "title": "Verify cached PNG members",
+      "state": "working",
+      "detail": "Read-only Linux job started. Checks CRCs, PNG framing and duplicate bytes across 614,029 members; no terminal count yet."
     }
   ],
   "results": [
+    {
+      "title": "Started full Webb archive member validation",
+      "detail": "The Linux job is reading the existing verified archive, without extracting files or scoring images. Results pending.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
+      "at": "2026-12-05T10:33:39.612Z"
+    },
     {
       "title": "Mapped nominal four-band Webb coverage overlap",
       "detail": "914 parent pairs overlap, including 619 not linked by the 1″ center test. No split certified; no model fit.",
@@ -50,12 +61,6 @@
       "detail": "Two close optical matches, each with two inspectors. None of 992 grade-zero entries with at least four inspectors matched within 5″. No labels or model fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/HSC-WEBB-OVERLAP.md",
       "at": "2026-12-05T06:28:50.052Z"
-    },
-    {
-      "title": "Checked 58 released grades against the vote export",
-      "detail": "Replays reproduced only 43/58 with four options or 48/58 using A/B/C. No labels added or model fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-VOTE-RECONCILIATION.md",
-      "at": "2026-12-05T05:28:18.926Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +603,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T10:30:00.000Z",
-  "next_wake": "2026-12-05T10:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T11:30:00.000Z",
+  "next_wake": "2026-12-05T11:30:00.000Z"
 }
