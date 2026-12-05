@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T13:33:23.443Z",
-  "valid_until": "2026-12-05T14:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-05T14:30:12.714Z",
+  "valid_until": "2026-12-05T15:50:00.000Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -17,8 +17,8 @@
   "workstreams": [
     {
       "title": "Resolve inconsistent archive checksums",
-      "state": "blocked",
-      "detail": "Two full reads matched both digests, but a later SHA-256 gate still failed. Cached archive remains on hold."
+      "state": "working",
+      "detail": "Read-only comparison across three read passes and two independent checksum programs is running. Cache still blocked for use."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Started an isolated comparison of cache reads",
+      "detail": "The Linux test will report actual digests and block differences without opening PNGs or changing the archive.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
+      "at": "2026-12-05T14:30:12.714Z"
+    },
     {
       "title": "Verified inconsistent Webb cache read results",
       "detail": "Two full reads matched both digests. The next verification gate failed again. No archive writes, scores or model fit.",
@@ -50,12 +56,6 @@
       "detail": "The Linux job is reading the existing verified archive, without extracting files or scoring images. Results pending.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
       "at": "2026-12-05T10:33:39.612Z"
-    },
-    {
-      "title": "Mapped nominal four-band Webb coverage overlap",
-      "detail": "914 parent pairs overlap, including 619 not linked by the 1″ center test. No split certified; no model fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-FOOTPRINT-OVERLAP.md",
-      "at": "2026-12-05T09:31:27.973Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T14:30:00.000Z",
-  "next_wake": "2026-12-05T14:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T15:30:00.000Z",
+  "next_wake": "2026-12-05T15:30:00.000Z"
 }
