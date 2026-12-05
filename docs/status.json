@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T16:32:49.310Z",
-  "valid_until": "2026-12-05T17:50:00.000Z",
+  "observed_at": "2026-12-05T17:32:09.877Z",
+  "valid_until": "2026-12-05T18:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Compare checksum tools on one archive read",
+      "title": "Verify the bytes used to read archive members",
       "state": "working",
-      "detail": "Linux is running a single read-only pass so Python and GNU hash the same buffers. Archive remains blocked."
+      "detail": "Python and GNU agreed on one full read. Linux is now checking each block before the ZIP parser uses it. Archive remains blocked."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified one whole-file stream with Python and GNU",
+      "detail": "Both implementations matched the expected checksums for all 40,792,004,415 streamed bytes. Earlier inconsistent reads are still unexplained. The member audit is underway.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-verified-members.md",
+      "at": "2026-12-05T17:32:09.877Z"
+    },
     {
       "title": "Started a controlled same-stream checksum test",
       "detail": "Four small fixtures passed. This Linux check separates the bytes read from how they are hashed. No archive members are being opened.",
@@ -50,12 +56,6 @@
       "detail": "Two full reads matched both digests. The next verification gate failed again. No archive writes, scores or model fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
       "at": "2026-12-05T13:33:23.443Z"
-    },
-    {
-      "title": "Stopped archive processing on a checksum mismatch",
-      "detail": "The follow-up read did not match the pinned SHA-256. Double-checking on Linux without writing to the cache. No fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
-      "at": "2026-12-05T12:29:40.199Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T17:30:00.000Z",
-  "next_wake": "2026-12-05T17:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T18:30:00.000Z",
+  "next_wake": "2026-12-05T18:30:00.000Z"
 }
