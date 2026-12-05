@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 8:30 p.m. PST — quarantine conflicting training labels
+- [Gate regression and exact pack receipt](docs/webb-external-labels-v1/CONFLICT-CHECK.md): both contradictory-label synthetic tests failed on the original gate; all ten tests pass after the fix. The 84-image pack has zero current conflicts, ten admitted train positives, zero train negatives and no independent test labels. No fit. The archive continuation remains active without a new verified byte count.
+
 ## 2026-12-04, 7:30 p.m. PST — verify render registration and field exposure
 - [Registration and field receipts](docs/webb-external-labels-v1/DIMA-REGISTRATION.md): five matched vote/archive pairs had held-tile correlations of 0.8051–0.9139, versus a 0.1594 maximum across 20 mismatches. Two references share the canonical COSMOS training field and three are in Abell 2744. None is a certified blind-test label. No model fit. The archive continuation stayed active; no verified new byte count or final checksum.
 

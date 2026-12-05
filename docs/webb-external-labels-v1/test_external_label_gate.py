@@ -31,4 +31,34 @@ class GateTest(unittest.TestCase):
         self.rows[0]['binary_label']=None
         self.assertEqual(self.r()['recorded_labels']['null'],1)
         self.assertEqual(self.r()['issues']['empty_train_class_0'],1)
+    def test_conflicting_labels_for_same_system_in_one_split(self):
+        sid = self.rows[0]['physical_system_id']
+        self.rows[1]['physical_system_id'] = sid
+        self.evidence['example1']['physical_system_id'] = sid
+        got = self.r()
+        self.assertFalse(got['structural_gate_pass'])
+        self.assertEqual(got['issues']['system_conflicting_binary_labels'], 1)
+        self.assertEqual(got['accepted_unique_systems_by_split']['train'], {'0': 0, '1': 0})
+
+    def test_conflicting_labels_for_same_digest_in_one_split(self):
+        digest = self.rows[0]['sha256']
+        self.rows[1]['sha256'] = digest
+        self.evidence['example1']['image_sha256'] = digest
+        # Another hash for an implicated system must not rescue its class.
+        alternate = dict(self.rows[1], image_id='alternate', sha256='c'*64)
+        self.rows.append(alternate)
+        self.evidence['alternate'] = dict(self.evidence['example1'], image_sha256='c'*64)
+        got = self.r()
+        self.assertFalse(got['structural_gate_pass'])
+        self.assertEqual(got['issues']['image_digest_conflicting_binary_labels'], 1)
+        self.assertEqual(got['accepted_unique_systems_by_split']['train'], {'0': 0, '1': 0})
+
+    def test_same_class_renders_of_one_system_count_once(self):
+        alternate = dict(self.rows[1], image_id='alternate', sha256='c'*64)
+        self.rows.append(alternate)
+        self.evidence['alternate'] = dict(self.evidence['example1'], image_sha256='c'*64)
+        got = self.r()
+        self.assertTrue(got['structural_gate_pass'])
+        self.assertEqual(got['accepted_unique_systems_by_split']['train'], {'0': 1, '1': 1})
+
 if __name__=='__main__':unittest.main(verbosity=2)

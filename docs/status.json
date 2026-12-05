@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T03:34:58.467Z",
-  "valid_until": "2026-12-05T04:50:00.000Z",
+  "observed_at": "2026-12-05T04:30:13.800Z",
+  "valid_until": "2026-12-05T05:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -21,12 +21,18 @@
       "detail": "The same-cache continuation is running. Last logged before timeout: 23.89 of 40.79 GB (58.6%). Final checksum pending."
     },
     {
-      "title": "Verify labels and separate test fields",
+      "title": "Verify training labels and split integrity",
       "state": "queued",
-      "detail": "Five vote renders matched their archive scene. Two are in the training field; three are outside it but are not blind-test examples."
+      "detail": "Conflicting labels cannot fill both classes. The pack still lacks verified train negatives and independently labeled test examples."
     }
   ],
   "results": [
+    {
+      "title": "Training label gate now rejects conflicting classes",
+      "detail": "Two regression cases reproduced. All ten tests pass after the fix. The 84-image pack remains unchanged and blocked.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CONFLICT-CHECK.md",
+      "at": "2026-12-05T04:30:13.800Z"
+    },
     {
       "title": "Verified five vote-to-archive render matches",
       "detail": "5 correct pairs beat all 20 wrong pairs. Two share the training field. No binary labels admitted or model fit.",
@@ -50,12 +56,6 @@
       "detail": "84 rows checked: 10 accepted train positives, 74 nulls, zero train negatives and zero independent test labels. No fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-II.md",
       "at": "2026-12-05T00:27:37.326Z"
-    },
-    {
-      "title": "Training-label gate and external catalog checks completed",
-      "detail": "84 rows checked, zero recorded negatives, and zero matches from 2,580 Grade X records. No model fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/README.md",
-      "at": "2026-12-04T23:26:43.245Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T04:30:00.000Z",
-  "next_wake": "2026-12-05T04:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T05:30:00.000Z",
+  "next_wake": "2026-12-05T05:30:00.000Z"
 }
