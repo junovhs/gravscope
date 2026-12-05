@@ -1,0 +1,261 @@
+{
+  "subject_order": [
+    "113162860",
+    "113162861",
+    "113162895",
+    "113162914",
+    "113162922"
+  ],
+  "matrix": [
+    [
+      {
+        "fit_corr": 0.8220516443252563,
+        "held_tile_corr": 0.8469926683628151,
+        "scale": 1.78,
+        "x": 50,
+        "y": 50,
+        "template_size": 299,
+        "withheld_pixels": 44700
+      },
+      {
+        "fit_corr": 0.2790868282318115,
+        "held_tile_corr": 0.12977678636151935,
+        "scale": 0.72,
+        "x": 273,
+        "y": 144,
+        "template_size": 121,
+        "withheld_pixels": 7320
+      },
+      {
+        "fit_corr": 0.21459613740444183,
+        "held_tile_corr": 0.08632976782734726,
+        "scale": 0.66,
+        "x": 151,
+        "y": 227,
+        "template_size": 111,
+        "withheld_pixels": 6160
+      },
+      {
+        "fit_corr": 0.2299540936946869,
+        "held_tile_corr": 0.11854383048054473,
+        "scale": 0.62,
+        "x": 10,
+        "y": 105,
+        "template_size": 104,
+        "withheld_pixels": 5408
+      },
+      {
+        "fit_corr": 0.13761022686958313,
+        "held_tile_corr": 0.025777953299576113,
+        "scale": 0.64,
+        "x": 72,
+        "y": 216,
+        "template_size": 108,
+        "withheld_pixels": 5830
+      }
+    ],
+    [
+      {
+        "fit_corr": 0.1956508457660675,
+        "held_tile_corr": 0.012588449771142022,
+        "scale": 0.64,
+        "x": 187,
+        "y": 259,
+        "template_size": 108,
+        "withheld_pixels": 5830
+      },
+      {
+        "fit_corr": 0.9067707061767578,
+        "held_tile_corr": 0.9139020452194083,
+        "scale": 1.78,
+        "x": 50,
+        "y": 51,
+        "template_size": 299,
+        "withheld_pixels": 44700
+      },
+      {
+        "fit_corr": 0.22296850383281708,
+        "held_tile_corr": 0.05966758775979428,
+        "scale": 0.68,
+        "x": 166,
+        "y": 229,
+        "template_size": 114,
+        "withheld_pixels": 6498
+      },
+      {
+        "fit_corr": 0.23407365381717682,
+        "held_tile_corr": 0.009898390105873177,
+        "scale": 0.68,
+        "x": 124,
+        "y": 233,
+        "template_size": 114,
+        "withheld_pixels": 6498
+      },
+      {
+        "fit_corr": 0.13657335937023163,
+        "held_tile_corr": 0.039185158146704424,
+        "scale": 0.6,
+        "x": 66,
+        "y": 174,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      }
+    ],
+    [
+      {
+        "fit_corr": 0.24205170571804047,
+        "held_tile_corr": -0.020397415899588756,
+        "scale": 0.72,
+        "x": 113,
+        "y": 270,
+        "template_size": 121,
+        "withheld_pixels": 7320
+      },
+      {
+        "fit_corr": 0.2948712706565857,
+        "held_tile_corr": 0.06754624560465604,
+        "scale": 0.6,
+        "x": 272,
+        "y": 122,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      },
+      {
+        "fit_corr": 0.8618447184562683,
+        "held_tile_corr": 0.8467138173784646,
+        "scale": 1.78,
+        "x": 51,
+        "y": 50,
+        "template_size": 299,
+        "withheld_pixels": 44700
+      },
+      {
+        "fit_corr": 0.2330077886581421,
+        "held_tile_corr": -0.005485912118160232,
+        "scale": 0.82,
+        "x": 5,
+        "y": 227,
+        "template_size": 138,
+        "withheld_pixels": 9522
+      },
+      {
+        "fit_corr": 0.1438400149345398,
+        "held_tile_corr": 0.009963725491846874,
+        "scale": 0.6,
+        "x": 227,
+        "y": 16,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      }
+    ],
+    [
+      {
+        "fit_corr": 0.3517417907714844,
+        "held_tile_corr": 0.1126669288034649,
+        "scale": 0.64,
+        "x": 136,
+        "y": 275,
+        "template_size": 108,
+        "withheld_pixels": 5830
+      },
+      {
+        "fit_corr": 0.3716479539871216,
+        "held_tile_corr": 0.04196432631834165,
+        "scale": 0.6,
+        "x": 251,
+        "y": 70,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      },
+      {
+        "fit_corr": 0.2752087414264679,
+        "held_tile_corr": 0.13314758638957477,
+        "scale": 0.6,
+        "x": 68,
+        "y": 152,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      },
+      {
+        "fit_corr": 0.8504347801208496,
+        "held_tile_corr": 0.8276806018156,
+        "scale": 1.78,
+        "x": 50,
+        "y": 50,
+        "template_size": 299,
+        "withheld_pixels": 44700
+      },
+      {
+        "fit_corr": 0.15414677560329437,
+        "held_tile_corr": 0.09321809814262419,
+        "scale": 0.6,
+        "x": 149,
+        "y": 144,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      }
+    ],
+    [
+      {
+        "fit_corr": 0.21331946551799774,
+        "held_tile_corr": 0.010457179560990761,
+        "scale": 0.6,
+        "x": 142,
+        "y": 110,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      },
+      {
+        "fit_corr": 0.21424728631973267,
+        "held_tile_corr": 0.042054307549484776,
+        "scale": 0.6,
+        "x": 1,
+        "y": 291,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      },
+      {
+        "fit_corr": 0.21937505900859833,
+        "held_tile_corr": 0.09083592403743732,
+        "scale": 0.62,
+        "x": 182,
+        "y": 177,
+        "template_size": 104,
+        "withheld_pixels": 5408
+      },
+      {
+        "fit_corr": 0.29619574546813965,
+        "held_tile_corr": 0.15935032624466164,
+        "scale": 0.6,
+        "x": 37,
+        "y": 258,
+        "template_size": 101,
+        "withheld_pixels": 5100
+      },
+      {
+        "fit_corr": 0.812018096446991,
+        "held_tile_corr": 0.8050865310516927,
+        "scale": 1.78,
+        "x": 50,
+        "y": 49,
+        "template_size": 299,
+        "withheld_pixels": 44700
+      }
+    ]
+  ],
+  "diagnostic_only": true,
+  "labels_admitted": 0,
+  "versions": {
+    "opencv": "5.1.0",
+    "numpy": "2.5.5"
+  },
+  "frozen_script_sha256": "5abb158289fd000fe6a4d472a083dbaf848adcb7694a41bbe19f448e441cb677",
+  "paired_min_held_corr": 0.8050865310516927,
+  "paired_max_held_corr": 0.9139020452194083,
+  "wrong_max_held_corr": 0.15935032624466164,
+  "paired_row_top_held_count": 5,
+  "notes": [
+    "Rescaled/translated render similarity on alternate image tiles. Not pixel equality or a scientifically certified classification.",
+    "Wrong pairs are empirical controls for these five images only. These visible votes and prior acquisition are not blind evaluation."
+  ]
+}

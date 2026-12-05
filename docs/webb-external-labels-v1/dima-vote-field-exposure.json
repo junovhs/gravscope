@@ -1,0 +1,278 @@
+{
+  "git_source_commit": "73f65362e67c3c2ee1ee557e2c5def724d972182",
+  "canonical_rows": 84,
+  "stage_fields_and_splits": {
+    "COSMOS/train": 84
+  },
+  "sources": [
+    "docs/webb-external-labels-v1/dima-vote-provenance.json",
+    "docs/webb-lens-corpus-v0.3/pack/joined-staged.jsonl",
+    "docs/external-anomalymatch-1730/model-inputs.csv",
+    "docs/external-anomalymatch-1730/scored.csv",
+    "docs/external-anomalymatch-1830/paired-scores.csv",
+    "docs/external-anomalymatch-1930/paired-scores.csv",
+    "docs/webb-author-intake-2130/author-crossmatch.csv",
+    "docs/webb-author-intake-2130/published-parent-exposure.csv"
+  ],
+  "notes": [
+    "All coordinates are parsed from released filenames. Full parent/window overlap is not inferred from a bounding box or point distances.",
+    "No subject gets a binary class or blind-test status from this check. Abell 2744 is field-disjoint relative to this staged snapshot, not certified independent of Dima training nor all historical local exposure."
+  ],
+  "records": [
+    {
+      "public_subject_id": "113162860",
+      "archive_basename": "astrodeep_jw01176-o221_t010_nircam_clear-3.559228--30.349188.png",
+      "ra_deg": 3.559228,
+      "dec_deg": -30.349188,
+      "field_group": "ABELL2744",
+      "parent_association_stem": "jw01176-o221_t010",
+      "staged_exact_hash_matches": 0,
+      "same_staged_field_rows": 0,
+      "same_association_staged_rows": 0,
+      "parent_center_bounds_contain_point": true,
+      "nearest_center_checks": {
+        "webb-lens-corpus-v0.3/pack/joined-staged.jsonl": {
+          "valid_centers": 84,
+          "nearest_id": "unlabeled:465572",
+          "separation_arcsec": 493880.416361,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/model-inputs.csv": {
+          "valid_centers": 355,
+          "nearest_id": "BEACON-2325-1216-40873.jpg",
+          "separation_arcsec": 76600.7356,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/scored.csv": {
+          "valid_centers": 129,
+          "nearest_id": "BEACON-2325-1216-40873.jpg",
+          "separation_arcsec": 76600.7356,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1830/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 176844.907841,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1930/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 176844.907841,
+          "within_10arcsec": 0
+        },
+        "webb-author-intake-2130/author-crossmatch.csv": {
+          "valid_centers": 69,
+          "nearest_id": "astrodeep_jw01176-o221_t010_nircam_clear-3.557337--30.340738.png",
+          "separation_arcsec": 30.982116,
+          "within_10arcsec": 0
+        }
+      },
+      "test_admitted": false
+    },
+    {
+      "public_subject_id": "113162861",
+      "archive_basename": "astrodeep_jw01176-o221_t010_nircam_clear-3.561898--30.331056.png",
+      "ra_deg": 3.561898,
+      "dec_deg": -30.331056,
+      "field_group": "ABELL2744",
+      "parent_association_stem": "jw01176-o221_t010",
+      "staged_exact_hash_matches": 0,
+      "same_staged_field_rows": 0,
+      "same_association_staged_rows": 0,
+      "parent_center_bounds_contain_point": true,
+      "nearest_center_checks": {
+        "webb-lens-corpus-v0.3/pack/joined-staged.jsonl": {
+          "valid_centers": 84,
+          "nearest_id": "unlabeled:465572",
+          "separation_arcsec": 493911.015967,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/model-inputs.csv": {
+          "valid_centers": 355,
+          "nearest_id": "BEACON-2325-1216-40873.jpg",
+          "separation_arcsec": 76551.736776,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/scored.csv": {
+          "valid_centers": 129,
+          "nearest_id": "BEACON-2325-1216-40873.jpg",
+          "separation_arcsec": 76551.736776,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1830/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 176879.574977,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1930/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 176879.574977,
+          "within_10arcsec": 0
+        },
+        "webb-author-intake-2130/author-crossmatch.csv": {
+          "valid_centers": 69,
+          "nearest_id": "astrodeep_jw01176-o221_t010_nircam_clear-3.557337--30.340738.png",
+          "separation_arcsec": 37.625975,
+          "within_10arcsec": 0
+        }
+      },
+      "test_admitted": false
+    },
+    {
+      "public_subject_id": "113162895",
+      "archive_basename": "astrodeep_jw02561-o001_t003_nircam_clear-3.576947--30.413419.png",
+      "ra_deg": 3.576947,
+      "dec_deg": -30.413419,
+      "field_group": "ABELL2744",
+      "parent_association_stem": "jw02561-o001_t003",
+      "staged_exact_hash_matches": 0,
+      "same_staged_field_rows": 0,
+      "same_association_staged_rows": 0,
+      "parent_center_bounds_contain_point": true,
+      "nearest_center_checks": {
+        "webb-lens-corpus-v0.3/pack/joined-staged.jsonl": {
+          "valid_centers": 84,
+          "nearest_id": "unlabeled:465572",
+          "separation_arcsec": 493702.75458,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/model-inputs.csv": {
+          "valid_centers": 355,
+          "nearest_id": "BEACON-2325-1216-40873.jpg",
+          "separation_arcsec": 76822.341216,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/scored.csv": {
+          "valid_centers": 129,
+          "nearest_id": "BEACON-2325-1216-40873.jpg",
+          "separation_arcsec": 76822.341216,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1830/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 176656.603701,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1930/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 176656.603701,
+          "within_10arcsec": 0
+        },
+        "webb-author-intake-2130/author-crossmatch.csv": {
+          "valid_centers": 69,
+          "nearest_id": "astrodeep_jw02561-o001_t003_nircam_clear-3.58462--30.421733.png",
+          "separation_arcsec": 38.252544,
+          "within_10arcsec": 0
+        }
+      },
+      "test_admitted": false
+    },
+    {
+      "public_subject_id": "113162914",
+      "archive_basename": "cosmos_jw01727-o091_t061_nircam_clear-150.04830349054535-2.2140987349522723.png",
+      "ra_deg": 150.04830349054535,
+      "dec_deg": 2.2140987349522723,
+      "field_group": "COSMOS",
+      "parent_association_stem": "jw01727-o091_t061",
+      "staged_exact_hash_matches": 0,
+      "same_staged_field_rows": 84,
+      "same_association_staged_rows": 2,
+      "parent_center_bounds_contain_point": true,
+      "nearest_center_checks": {
+        "webb-lens-corpus-v0.3/pack/joined-staged.jsonl": {
+          "valid_centers": 84,
+          "nearest_id": "unlabeled:372996",
+          "separation_arcsec": 58.528068,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/model-inputs.csv": {
+          "valid_centers": 355,
+          "nearest_id": "DIMA-PC8436.jpg",
+          "separation_arcsec": 164.016764,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/scored.csv": {
+          "valid_centers": 129,
+          "nearest_id": "PEARLS-J172238.jpg",
+          "separation_arcsec": 346447.076729,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1830/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 318778.267222,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1930/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 318778.267222,
+          "within_10arcsec": 0
+        },
+        "webb-author-intake-2130/author-crossmatch.csv": {
+          "valid_centers": 69,
+          "nearest_id": "cosmos_jw01727-o091_t061_nircam_clear-150.0496918200376-2.217150081889714.png",
+          "separation_arcsec": 12.066873,
+          "within_10arcsec": 0
+        }
+      },
+      "test_admitted": false
+    },
+    {
+      "public_subject_id": "113162922",
+      "archive_basename": "cosmos_jw01727-o153_t005_nircam_clear-149.77040659616918-2.2571665990795395.png",
+      "ra_deg": 149.77040659616918,
+      "dec_deg": 2.2571665990795395,
+      "field_group": "COSMOS",
+      "parent_association_stem": "jw01727-o153_t005",
+      "staged_exact_hash_matches": 0,
+      "same_staged_field_rows": 84,
+      "same_association_staged_rows": 1,
+      "parent_center_bounds_contain_point": true,
+      "nearest_center_checks": {
+        "webb-lens-corpus-v0.3/pack/joined-staged.jsonl": {
+          "valid_centers": 84,
+          "nearest_id": "unlabeled:325954",
+          "separation_arcsec": 160.566583,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/model-inputs.csv": {
+          "valid_centers": 355,
+          "nearest_id": "DIMA-PC8436.jpg",
+          "separation_arcsec": 1175.034125,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1730/scored.csv": {
+          "valid_centers": 129,
+          "nearest_id": "PEARLS-J172238.jpg",
+          "separation_arcsec": 346688.539222,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1830/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 318224.942126,
+          "within_10arcsec": 0
+        },
+        "external-anomalymatch-1930/paired-scores.csv": {
+          "valid_centers": 46,
+          "nearest_id": "SPT0418-47",
+          "separation_arcsec": 318224.942126,
+          "within_10arcsec": 0
+        },
+        "webb-author-intake-2130/author-crossmatch.csv": {
+          "valid_centers": 69,
+          "nearest_id": "cosmos_jw01727-o080_t014_nircam_clear-149.81140746038685-2.2054253447495427.png",
+          "separation_arcsec": 237.591216,
+          "within_10arcsec": 0
+        }
+      },
+      "test_admitted": false
+    }
+  ]
+}

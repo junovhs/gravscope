@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T02:28:54.381Z",
-  "valid_until": "2026-12-05T03:50:00.000Z",
+  "observed_at": "2026-12-05T03:34:58.467Z",
+  "valid_until": "2026-12-05T04:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -21,12 +21,18 @@
       "detail": "The same-cache continuation is running. Last logged before timeout: 23.89 of 40.79 GB (58.6%). Final checksum pending."
     },
     {
-      "title": "Verify vote labels against the model inputs",
+      "title": "Verify labels and separate test fields",
       "state": "queued",
-      "detail": "Five unanimous non-lens votes matched archive filenames, but all five vote images differ from the 224-pixel inputs. No training negatives admitted."
+      "detail": "Five vote renders matched their archive scene. Two are in the training field; three are outside it but are not blind-test examples."
     }
   ],
   "results": [
+    {
+      "title": "Verified five vote-to-archive render matches",
+      "detail": "5 correct pairs beat all 20 wrong pairs. Two share the training field. No binary labels admitted or model fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-REGISTRATION.md",
+      "at": "2026-12-05T03:34:58.467Z"
+    },
     {
       "title": "Verified the original vote images for five filename matches",
       "detail": "58 released label names recovered by removing a duplicate suffix. Five unanimous subjects have separate 400-pixel vote renders; none is identical to the archive input. No fit.",
@@ -50,12 +56,6 @@
       "detail": "84 rows checked, zero recorded negatives, and zero matches from 2,580 Grade X records. No model fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/README.md",
       "at": "2026-12-04T23:26:43.245Z"
-    },
-    {
-      "title": "52 matched Webb scenes checked in four native bands",
-      "detail": "19 remain smooth provisional comparisons. Compact and extended strata still lack good matches; no new fit or lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.9/README.md",
-      "at": "2026-12-04T22:32:06.176Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T03:30:00.000Z",
-  "next_wake": "2026-12-05T03:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T04:30:00.000Z",
+  "next_wake": "2026-12-05T04:30:00.000Z"
 }

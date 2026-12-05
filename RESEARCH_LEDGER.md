@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 7:30 p.m. PST — verify render registration and field exposure
+- [Registration and field receipts](docs/webb-external-labels-v1/DIMA-REGISTRATION.md): five matched vote/archive pairs had held-tile correlations of 0.8051–0.9139, versus a 0.1594 maximum across 20 mismatches. Two references share the canonical COSMOS training field and three are in Abell 2744. None is a certified blind-test label. No model fit. The archive continuation stayed active; no verified new byte count or final checksum.
+
 ## 2026-12-04, 6:30 p.m. PST — verify the published voting export and image identities
 - [Vote/PNG provenance](docs/webb-external-labels-v1/DIMA-VOTING.md): 208 ballots on 82 subjects. Removing an extra filename extension yielded 66 archive matches, including 5 unanimous-negative subjects. Fetched both renderings for all 5: zero byte or grid identities. Zero negatives admitted to the staged pack. Verified the 37/21 split in Dima Table 2 and its actual literature-reference flag semantics. No fit, scoring or scientific verdict. The separate image-archive continuation remained active without a new verified byte count.
 
