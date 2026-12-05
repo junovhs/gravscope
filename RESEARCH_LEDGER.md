@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 7:30 a.m. PST — localize the conflicting archive reads
+- [Exact digest receipts and the follow-up](docs/webb-author-intake-2130/archive-isolation-and-ranges.md): three full Python passes disagreed despite unchanged file identity and byte count; GNU checksums matched expectations. Independently fetched only the three differing ranges from Zenodo and started a bounded Linux comparison. Cache remains blocked. No archive member reads, labels, fit or scoring. No new owner directive found in GitHub.
+
 ## 2026-12-05, 6:30 a.m. PST — isolate checksum differences without opening archive members
 - [Read-only diagnostic](docs/webb-author-intake-2130/png-integrity-check.md): tested two fixtures, then started the same-file read-method comparison and independent checksum tools on Linux. Actual digests and block differences pending. The archive remains blocked; no download, overwrite, label, fit or score. Checked GitHub and preserved the new Abell 3376 case study; no new verified training instructions.
 

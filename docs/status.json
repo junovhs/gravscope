@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T14:30:12.714Z",
-  "valid_until": "2026-12-05T15:50:00.000Z",
+  "observed_at": "2026-12-05T15:33:41.035Z",
+  "valid_until": "2026-12-05T16:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,15 +18,21 @@
     {
       "title": "Resolve inconsistent archive checksums",
       "state": "working",
-      "detail": "Read-only comparison across three read passes and two independent checksum programs is running. Cache still blocked for use."
+      "detail": "Three full Python reads disagreed; GNU checksums matched. Linux is checking the three differing blocks against independent Zenodo downloads. Cache remains blocked."
     },
     {
       "title": "Verify independent labels and sky separation",
       "state": "queued",
-      "detail": "Verified training negatives and independent test labels are still missing. No fit queued."
+      "detail": "10 source-backed training positives, zero verified training negatives, and zero independent labeled test examples. No fit queued."
     }
   ],
   "results": [
+    {
+      "title": "Isolated checksum disagreements to three archive blocks",
+      "detail": "Downloaded just those three 16 MiB blocks independently from Zenodo. A read-only Linux comparison is running. No member extraction, scores, or training.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-isolation-and-ranges.md",
+      "at": "2026-12-05T15:33:41.035Z"
+    },
     {
       "title": "Started an isolated comparison of cache reads",
       "detail": "The Linux test will report actual digests and block differences without opening PNGs or changing the archive.",
@@ -50,12 +56,6 @@
       "detail": "The archive hash matched. 614,028 of 614,029 members passed the structural check; nine exact duplicate groups. No scores or fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
       "at": "2026-12-05T11:34:14.442Z"
-    },
-    {
-      "title": "Started full Webb archive member validation",
-      "detail": "The Linux job is reading the existing verified archive, without extracting files or scoring images. Results pending.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
-      "at": "2026-12-05T10:33:39.612Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T15:30:00.000Z",
-  "next_wake": "2026-12-05T15:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T16:30:00.000Z",
+  "next_wake": "2026-12-05T16:30:00.000Z"
 }
