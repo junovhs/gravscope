@@ -23,6 +23,9 @@ def gate(rows, evidence, domain):
     system_splits = collections.defaultdict(set)
     used_images = set()
     used_hashes = collections.defaultdict(set)
+    accepted_rows = []
+    labels_by_system = collections.defaultdict(set)
+    labels_by_digest = collections.defaultdict(set)
     for r in rows:
         i, field, sid, sp = (r.get(k) for k in ('image_id','field_group','physical_system_id','split'))
         digest = r.get('sha256')
@@ -62,7 +65,24 @@ def gate(rows, evidence, domain):
         if (e.get('physical_system_id'),e.get('label_domain'),e.get('binary_label'),e.get('image_sha256')) != (sid,domain,label,digest) or type(e.get('binary_label')) is not int:
             problems['external_evidence_domain_or_identity_mismatch'] += 1
             continue
-        by_split[sp][label].add(sid)
+        accepted_rows.append((sp, label, sid, digest))
+        labels_by_system[sid].add(label)
+        if isinstance(digest, str) and re.fullmatch('[0-9a-f]{64}', digest):
+            labels_by_digest[digest].add(label)
+
+    conflicting_systems = {sid for sid, labels in labels_by_system.items() if len(labels) > 1}
+    conflicting_digests = {digest for digest, labels in labels_by_digest.items() if len(labels) > 1}
+    problems['system_conflicting_binary_labels'] += len(conflicting_systems)
+    problems['image_digest_conflicting_binary_labels'] += len(conflicting_digests)
+    # Exclude both labels and any other render of a system implicated by a
+    # conflicting digest, so that contradictory examples never fill a class.
+    excluded_systems = conflicting_systems | {
+        sid for _, _, sid, digest in accepted_rows
+        if isinstance(digest, str) and digest in conflicting_digests
+    }
+    for sp, label, sid, _ in accepted_rows:
+        if sid not in excluded_systems:
+            by_split[sp][label].add(sid)
     for k,m in [('field',field_splits),('system',system_splits),('image_digest',used_hashes)]:
         problems[k+'_cross_split']+=sum(len(v)>1 for v in m.values())
     groups={s:{str(k):len(v) for k,v in c.items()} for s,c in sorted(by_split.items())}
