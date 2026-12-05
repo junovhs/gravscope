@@ -1,5 +1,8 @@
 # Gravscope research ledger
-Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
+Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
+
+## 2026-12-04, 10:30 p.m. PST — test the HSC inspection catalog against Webb metadata
+- [Reproducible coordinate join](docs/webb-external-labels-v1/HSC-WEBB-OVERLAP.md): 9,921 grade-zero optical rows versus 614,015 Webb cutout centers. Two COSMOS matches inside 0.25″, each with two inspectors; zero of 992 grade-zero rows with at least four inspectors match inside 5″. Spherical tree and haversine counts agree. No optical labels transferred, no independent tests added, and no model fit. Archive checksum remains verified. Checked main, issues, PRs and comments; no new verified owner instructions.
 
 ## 2026-12-04, 9:30 p.m. PST — check published grades against the vote transcript
 - [Vote-replay verification](docs/webb-external-labels-v1/DIMA-VOTE-RECONCILIATION.md): both exact files verified and all 58 matched grade names replayed. Four-option replay reproduced 43/58 and A/B/C-only reproduced 48/58; the transcript is not an adjudicated label table. No scientific verdict or model fit. The full archive staging milestone remains verified.
