@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 6:30 a.m. PST — isolate checksum differences without opening archive members
+- [Read-only diagnostic](docs/webb-author-intake-2130/png-integrity-check.md): tested two fixtures, then started the same-file read-method comparison and independent checksum tools on Linux. Actual digests and block differences pending. The archive remains blocked; no download, overwrite, label, fit or score. Checked GitHub and preserved the new Abell 3376 case study; no new verified training instructions.
+
 ## 2026-12-05, 5:30 a.m. PST — record inconsistent archive verification outcomes
 - [Recheck receipt](docs/webb-author-intake-2130/png-integrity-check.md): two exact full-length reads matched pinned SHA-256 and publisher MD5; all 608 piece hashes agreed between them. A subsequent full SHA-256 gate in the same job failed before member reads. Cache remains on hold; cause unknown. No overwrite, fit, score, label or new verified repo instruction.
 
