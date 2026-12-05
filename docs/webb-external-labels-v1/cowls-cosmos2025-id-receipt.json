@@ -1,0 +1,460 @@
+{
+  "service_table": "J/A+A/704/A339/phot",
+  "service_release": "COSMOS2025 CDS mirror",
+  "exact_id_query": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CSegment-Id%2CTile%2CRAJ2000%2CDEJ2000%2CRAMdeg%2CDEMdeg%2Cseg-area&-out.max=20&Id=279838%2C272080%2C255925%2C255614%2C245097%2C170580",
+    "bytes": 3200,
+    "sha256": "3f17b8da23ce6a3795f4efe35d82840f2c22590da5042b35702233ba3dfef4d7",
+    "rows": [
+      {
+        "Id": "170580",
+        "Segment-Id": "15611",
+        "Tile": "A5",
+        "RAJ2000": "150.40060172",
+        "DEJ2000": "+02.02117085",
+        "RAMdeg": "150.40059929",
+        "DEMdeg": "2.02117323",
+        "seg-area": "24.0"
+      },
+      {
+        "Id": "245097",
+        "Segment-Id": "18118",
+        "Tile": "A7",
+        "RAJ2000": "149.89106858",
+        "DEJ2000": "+01.99328229",
+        "RAMdeg": "149.89107205",
+        "DEMdeg": "1.99329975",
+        "seg-area": "2096.0"
+      },
+      {
+        "Id": "255614",
+        "Segment-Id": "30294",
+        "Tile": "A7",
+        "RAJ2000": "149.95740289",
+        "DEJ2000": "+02.04363502",
+        "RAMdeg": "149.95739893",
+        "DEMdeg": "2.04364216",
+        "seg-area": "66.0"
+      },
+      {
+        "Id": "255925",
+        "Segment-Id": "30660",
+        "Tile": "A7",
+        "RAJ2000": "149.86118489",
+        "DEJ2000": "+02.08059161",
+        "RAMdeg": "149.86118527",
+        "DEMdeg": "2.08059145",
+        "seg-area": "85.0"
+      },
+      {
+        "Id": "272080",
+        "Segment-Id": "1966",
+        "Tile": "A8",
+        "RAJ2000": "149.99919503",
+        "DEJ2000": "+01.85715537",
+        "RAMdeg": "149.99914067",
+        "DEMdeg": "1.85713003",
+        "seg-area": "183.0"
+      },
+      {
+        "Id": "279838",
+        "Segment-Id": "10880",
+        "Tile": "A8",
+        "RAJ2000": "149.97027242",
+        "DEJ2000": "+01.92545049",
+        "RAMdeg": "149.97026677",
+        "DEMdeg": "1.92544824",
+        "seg-area": "40991.0"
+      }
+    ]
+  },
+  "results": [
+    {
+      "cowls_code": "COSJ100051+015724",
+      "cowls_recorded_catalogue_number": "279838",
+      "exact_old_number_in_current_release": {
+        "Id": "279838",
+        "Segment-Id": "10880",
+        "Tile": "A8",
+        "RAJ2000": "149.97027242",
+        "DEJ2000": "+01.92545049",
+        "RAMdeg": "149.97026677",
+        "DEMdeg": "1.92544824",
+        "seg-area": "40991.0"
+      },
+      "old_number_from_cowls": {
+        "to_detection_arcsec": 890.9027330426778,
+        "to_model_arcsec": 890.9239243495311
+      },
+      "old_number_from_dima": {
+        "to_detection_arcsec": 890.9630964973718,
+        "to_model_arcsec": 890.9842880415807
+      },
+      "dima_companion_csv_row_zero_based": 334830,
+      "cone_request": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CSegment-Id%2CTile%2CRAJ2000%2CDEJ2000%2CRAMdeg%2CDEMdeg%2Cseg-area&-out.max=20&-c=150.2159076393082+%2B1.95681518826005&-c.rs=0.25",
+        "bytes": 2869,
+        "sha256": "dacd5cc9ec65ae5b5be19ed7eebe90a4f4e25b9e4d04e15b68b973c8a8dd14d8",
+        "rows": [
+          {
+            "Id": "334830",
+            "Segment-Id": "27887",
+            "Tile": "A9",
+            "RAJ2000": "150.21590764",
+            "DEJ2000": "+01.95681519",
+            "RAMdeg": "150.21593176",
+            "DEMdeg": "1.95677586",
+            "seg-area": "7761.0"
+          }
+        ]
+      },
+      "nearby_current_release_records": [
+        {
+          "row": {
+            "Id": "334830",
+            "Segment-Id": "27887",
+            "Tile": "A9",
+            "RAJ2000": "150.21590764",
+            "DEJ2000": "+01.95681519",
+            "RAMdeg": "150.21593176",
+            "DEMdeg": "1.95677586",
+            "seg-area": "7761.0"
+          },
+          "from_dima": {
+            "to_detection_arcsec": 6.740246539984234e-06,
+            "to_model_arcsec": 0.16606271490767052
+          },
+          "from_cowls": {
+            "to_detection_arcsec": 0.07173677165565996,
+            "to_model_arcsec": 0.17092208915045476
+          },
+          "tile_agrees": true,
+          "seg_area_agrees": true
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ100048+015412",
+      "cowls_recorded_catalogue_number": "272080",
+      "exact_old_number_in_current_release": {
+        "Id": "272080",
+        "Segment-Id": "1966",
+        "Tile": "A8",
+        "RAJ2000": "149.99919503",
+        "DEJ2000": "+01.85715537",
+        "RAMdeg": "149.99914067",
+        "DEMdeg": "1.85713003",
+        "seg-area": "183.0"
+      },
+      "old_number_from_cowls": {
+        "to_detection_arcsec": 753.0202223793016,
+        "to_model_arcsec": 753.2311647969443
+      },
+      "old_number_from_dima": {
+        "to_detection_arcsec": 753.021330368096,
+        "to_model_arcsec": 753.23227440025
+      },
+      "dima_companion_csv_row_zero_based": 327675,
+      "cone_request": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CSegment-Id%2CTile%2CRAJ2000%2CDEJ2000%2CRAMdeg%2CDEMdeg%2Cseg-area&-out.max=20&-c=150.20328263048657+%2B1.90348322186839&-c.rs=0.25",
+        "bytes": 2870,
+        "sha256": "8d1f9f9d06292d1d41b13e882df6c0852f1254145ae60f410ffe8ca5feb5382e",
+        "rows": [
+          {
+            "Id": "327675",
+            "Segment-Id": "19701",
+            "Tile": "A9",
+            "RAJ2000": "150.20328263",
+            "DEJ2000": "+01.90348322",
+            "RAMdeg": "150.20332101",
+            "DEMdeg": "1.90348586",
+            "seg-area": "3794.0"
+          }
+        ]
+      },
+      "nearby_current_release_records": [
+        {
+          "row": {
+            "Id": "327675",
+            "Segment-Id": "19701",
+            "Tile": "A9",
+            "RAJ2000": "150.20328263",
+            "DEJ2000": "+01.90348322",
+            "RAMdeg": "150.20332101",
+            "DEMdeg": "1.90348586",
+            "seg-area": "3794.0"
+          },
+          "from_dima": {
+            "to_detection_arcsec": 6.950313450496783e-06,
+            "to_model_arcsec": 0.13841621467705315
+          },
+          "from_cowls": {
+            "to_detection_arcsec": 0.026668283741468988,
+            "to_model_arcsec": 0.13797690809593757
+          },
+          "tile_agrees": true,
+          "seg_area_agrees": true
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ100045+014712",
+      "cowls_recorded_catalogue_number": "255925",
+      "exact_old_number_in_current_release": {
+        "Id": "255925",
+        "Segment-Id": "30660",
+        "Tile": "A7",
+        "RAJ2000": "149.86118489",
+        "DEJ2000": "+02.08059161",
+        "RAMdeg": "149.86118527",
+        "DEMdeg": "2.08059145",
+        "seg-area": "85.0"
+      },
+      "old_number_from_cowls": {
+        "to_detection_arcsec": 1584.7800113120568,
+        "to_model_arcsec": 1584.7786088236223
+      },
+      "old_number_from_dima": {
+        "to_detection_arcsec": 1584.7426051965065,
+        "to_model_arcsec": 1584.7412027035048
+      },
+      "dima_companion_csv_row_zero_based": 312032,
+      "cone_request": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CSegment-Id%2CTile%2CRAJ2000%2CDEJ2000%2CRAMdeg%2CDEMdeg%2Cseg-area&-out.max=20&-c=150.18916031153847+%2B1.78676104546894&-c.rs=0.25",
+        "bytes": 2870,
+        "sha256": "5594cd699276bb49c1bd53234d180bbd88ec05c5abd4028ae0875b6ce0703f09",
+        "rows": [
+          {
+            "Id": "312032",
+            "Segment-Id": "1885",
+            "Tile": "A9",
+            "RAJ2000": "150.18916031",
+            "DEJ2000": "+01.78676105",
+            "RAMdeg": "150.18916530",
+            "DEMdeg": "1.78676041",
+            "seg-area": "20639.0"
+          }
+        ]
+      },
+      "nearby_current_release_records": [
+        {
+          "row": {
+            "Id": "312032",
+            "Segment-Id": "1885",
+            "Tile": "A9",
+            "RAJ2000": "150.18916031",
+            "DEJ2000": "+01.78676105",
+            "RAMdeg": "150.18916530",
+            "DEMdeg": "1.78676041",
+            "seg-area": "20639.0"
+          },
+          "from_dima": {
+            "to_detection_arcsec": 1.7225566215527805e-05,
+            "to_model_arcsec": 0.018094925412263138
+          },
+          "from_cowls": {
+            "to_detection_arcsec": 0.04030758471462817,
+            "to_model_arcsec": 0.03382937268584685
+          },
+          "tile_agrees": true,
+          "seg_area_agrees": true
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ100021+014915",
+      "cowls_recorded_catalogue_number": "255614",
+      "exact_old_number_in_current_release": {
+        "Id": "255614",
+        "Segment-Id": "30294",
+        "Tile": "A7",
+        "RAJ2000": "149.95740289",
+        "DEJ2000": "+02.04363502",
+        "RAMdeg": "149.95739893",
+        "DEMdeg": "2.04364216",
+        "seg-area": "66.0"
+      },
+      "old_number_from_cowls": {
+        "to_detection_arcsec": 933.852992818828,
+        "to_model_arcsec": 933.8823645303153
+      },
+      "old_number_from_dima": {
+        "to_detection_arcsec": 933.7622788355436,
+        "to_model_arcsec": 933.7916505643783
+      },
+      "dima_companion_csv_row_zero_based": 311781,
+      "cone_request": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CSegment-Id%2CTile%2CRAJ2000%2CDEJ2000%2CRAMdeg%2CDEMdeg%2Cseg-area&-out.max=20&-c=150.09075302154858+%2B1.82111503479555&-c.rs=0.25",
+        "bytes": 2870,
+        "sha256": "ec5cd5da815b64b3d8eb67d5a4965b06a504422a6e9980e310fe0a6c02888232",
+        "rows": [
+          {
+            "Id": "311781",
+            "Segment-Id": "1600",
+            "Tile": "A9",
+            "RAJ2000": "150.09075302",
+            "DEJ2000": "+01.82111503",
+            "RAMdeg": "150.09075112",
+            "DEMdeg": "1.82110776",
+            "seg-area": "6155.0"
+          }
+        ]
+      },
+      "nearby_current_release_records": [
+        {
+          "row": {
+            "Id": "311781",
+            "Segment-Id": "1600",
+            "Tile": "A9",
+            "RAJ2000": "150.09075302",
+            "DEJ2000": "+01.82111503",
+            "RAMdeg": "150.09075112",
+            "DEMdeg": "1.82110776",
+            "seg-area": "6155.0"
+          },
+          "from_dima": {
+            "to_detection_arcsec": 1.8140950339994686e-05,
+            "to_model_arcsec": 0.027068286201515475
+          },
+          "from_cowls": {
+            "to_detection_arcsec": 0.09217952394392064,
+            "to_model_arcsec": 0.08017333655716495
+          },
+          "tile_agrees": true,
+          "seg_area_agrees": true
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ095959+020105",
+      "cowls_recorded_catalogue_number": "245097",
+      "exact_old_number_in_current_release": {
+        "Id": "245097",
+        "Segment-Id": "18118",
+        "Tile": "A7",
+        "RAJ2000": "149.89106858",
+        "DEJ2000": "+01.99328229",
+        "RAMdeg": "149.89107205",
+        "DEMdeg": "1.99329975",
+        "seg-area": "2096.0"
+      },
+      "old_number_from_cowls": {
+        "to_detection_arcsec": 402.0856806774017,
+        "to_model_arcsec": 402.05943203428586
+      },
+      "old_number_from_dima": {
+        "to_detection_arcsec": 402.0038481034543,
+        "to_model_arcsec": 401.9775927882423
+      },
+      "dima_companion_csv_row_zero_based": 293228,
+      "cone_request": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CSegment-Id%2CTile%2CRAJ2000%2CDEJ2000%2CRAMdeg%2CDEMdeg%2Cseg-area&-out.max=20&-c=149.99996089140555+%2B2.01831574558617&-c.rs=0.25",
+        "bytes": 2870,
+        "sha256": "82e7aed31d1885f9a1ce6005e30d5491d6a785e12c6e1e31030abef41d14e7d4",
+        "rows": [
+          {
+            "Id": "293228",
+            "Segment-Id": "26080",
+            "Tile": "A8",
+            "RAJ2000": "149.99996089",
+            "DEJ2000": "+02.01831575",
+            "RAMdeg": "149.99997117",
+            "DEMdeg": "2.01830604",
+            "seg-area": "3393.0"
+          }
+        ]
+      },
+      "nearby_current_release_records": [
+        {
+          "row": {
+            "Id": "293228",
+            "Segment-Id": "26080",
+            "Tile": "A8",
+            "RAJ2000": "149.99996089",
+            "DEJ2000": "+02.01831575",
+            "RAMdeg": "149.99997117",
+            "DEMdeg": "2.01830604",
+            "seg-area": "3393.0"
+          },
+          "from_dima": {
+            "to_detection_arcsec": 1.66750552752745e-05,
+            "to_model_arcsec": 0.050875637907024006
+          },
+          "from_cowls": {
+            "to_detection_arcsec": 0.09383084810807593,
+            "to_model_arcsec": 0.05374027650812118
+          },
+          "tile_agrees": true,
+          "seg_area_agrees": true
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ095846+020304",
+      "cowls_recorded_catalogue_number": "170580",
+      "exact_old_number_in_current_release": {
+        "Id": "170580",
+        "Segment-Id": "15611",
+        "Tile": "A5",
+        "RAJ2000": "150.40060172",
+        "DEJ2000": "+02.02117085",
+        "RAMdeg": "150.40059929",
+        "DEMdeg": "2.02117323",
+        "seg-area": "24.0"
+      },
+      "old_number_from_cowls": {
+        "to_detection_arcsec": 2550.9363065582734,
+        "to_model_arcsec": 2550.9272050025907
+      },
+      "old_number_from_dima": {
+        "to_detection_arcsec": 2550.909675016896,
+        "to_model_arcsec": 2550.9005735097217
+      },
+      "dima_companion_csv_row_zero_based": 202028,
+      "cone_request": {
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CSegment-Id%2CTile%2CRAJ2000%2CDEJ2000%2CRAMdeg%2CDEMdeg%2Cseg-area&-out.max=20&-c=149.69221201148764+%2B2.05136600802574&-c.rs=0.25",
+        "bytes": 2870,
+        "sha256": "2526ad92fc8cf8f880060502716c865ff9e502b9d094bc87d81c47e7c53c5894",
+        "rows": [
+          {
+            "Id": "202028",
+            "Segment-Id": "15532",
+            "Tile": "A6",
+            "RAJ2000": "149.69221201",
+            "DEJ2000": "+02.05136601",
+            "RAMdeg": "149.69220130",
+            "DEMdeg": "2.05137895",
+            "seg-area": "11635.0"
+          }
+        ]
+      },
+      "nearby_current_release_records": [
+        {
+          "row": {
+            "Id": "202028",
+            "Segment-Id": "15532",
+            "Tile": "A6",
+            "RAJ2000": "149.69221201",
+            "DEJ2000": "+02.05136601",
+            "RAMdeg": "149.69220130",
+            "DEMdeg": "2.05137895",
+            "seg-area": "11635.0"
+          },
+          "from_dima": {
+            "to_detection_arcsec": 8.897179037168074e-06,
+            "to_model_arcsec": 0.060463246094749803
+          },
+          "from_cowls": {
+            "to_detection_arcsec": 0.030614206773132285,
+            "to_model_arcsec": 0.03285875497946082
+          },
+          "tile_agrees": true,
+          "seg_area_agrees": true
+        }
+      ]
+    }
+  ],
+  "current_id_is_not_assigned_as_a_cowls_id": true,
+  "labels_admitted": 0,
+  "new_scores": 0
+}
