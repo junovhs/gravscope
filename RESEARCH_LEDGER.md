@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 1:30 p.m. PST — crossmatch six unanimous COWLS assessments
+- [Exact metadata crossmatch](docs/webb-external-labels-v1/COWLS-UNANIMOUS-X-JOIN.md): compared six published unanimous X targets with all 614,015 Dima metadata centers. Each had one COSMOS center within 0.25″ (0.027″–0.094″). Retained all alternatives within 5″. Source-ID and reviewed-input equivalence remain unverified, and all six are training-side only. No new verified GitHub directive, label admission, fit or scores.
+
 ## 2026-12-05, 12:30 p.m. PST — enforce the original release ledger before sampling
 - [Release intake guard](docs/webb-lens-corpus-v0.2/unlabeled/RELEASE-INTAKE-GUARD.md): the older coordinate-exclusion flag silently ignored the release ledger. The updated sampler requires the pinned ledger separately, verifies the metadata digest and exact 19 basenames, excludes the malformed file before selection, and counts one representative per duplicate pair while retaining both aliases. Five fixture tests passed; no new draw, image reads, label changes, fit or scores. No new verified GitHub directive.
 
