@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T15:33:41.035Z",
+  "observed_at": "2026-12-05T15:34:41.429Z",
   "valid_until": "2026-12-05T16:50:00.000Z",
-  "state": "working",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -17,8 +17,8 @@
   "workstreams": [
     {
       "title": "Resolve inconsistent archive checksums",
-      "state": "working",
-      "detail": "Three full Python reads disagreed; GNU checksums matched. Linux is checking the three differing blocks against independent Zenodo downloads. Cache remains blocked."
+      "state": "blocked",
+      "detail": "All 72 focused reads matched Zenodo. The earlier whole-archive reads still disagree; archive stays blocked."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -28,10 +28,10 @@
   ],
   "results": [
     {
-      "title": "Isolated checksum disagreements to three archive blocks",
-      "detail": "Downloaded just those three 16 MiB blocks independently from Zenodo. A read-only Linux comparison is running. No member extraction, scores, or training.",
+      "title": "Verified all 72 focused range reads",
+      "detail": "All three sampled blocks matched the original Zenodo range downloads on every read. This does not clear the full archive. No scores or training.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-isolation-and-ranges.md",
-      "at": "2026-12-05T15:33:41.035Z"
+      "at": "2026-12-05T15:34:41.429Z"
     },
     {
       "title": "Started an isolated comparison of cache reads",
