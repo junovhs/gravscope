@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 2:30 a.m. PST — start a full-member check of the cached Webb archive
+- [Read-only integrity check](docs/webb-author-intake-2130/png-integrity-check.md): synthetic tests passed; Linux job reached archive verification. Target is all 614,029 PNG members. Final counts pending. No downloads, extraction, training or scoring. No new verified repo instructions.
+
 ## 2026-12-05, 1:30 a.m. PST — trace four-band Webb parent footprints
 - [Nominal footprint audit](docs/webb-external-labels-v1/WEBB-FOOTPRINT-OVERLAP.md): 231 parent stems with all four filters, 914 nominal overlap pairs, including all 295 pairs from center matching plus 619 additional. Exhaustive 26,565-pair cross-check passed. Footprint polygons are not valid-pixel masks. No new messages verified on GitHub, no label or split admitted, no model fit. Archive verification still holds.
 
