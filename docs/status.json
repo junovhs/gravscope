@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T22:32:18.769Z",
-  "valid_until": "2026-12-05T23:50:00.000Z",
+  "observed_at": "2026-12-05T23:33:51.644Z",
+  "valid_until": "2026-12-06T00:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Trace the six COWLS votes to verified Webb inputs",
+      "title": "Verify common image coverage for six COWLS assessments",
       "state": "queued",
-      "detail": "All six Webb centers match the publisher catalog exactly. Neither that catalog nor the primary FITS headers can establish exact image equivalence."
+      "detail": "Verified the current COSMOS2025 IDs by coordinates. The older COWLS numbers refer to different objects in this release; matching model and reviewed image coverage remains open."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Found a catalog ID mismatch and recovered six current IDs",
+      "detail": "All six printed COWLS numbers resolve to other objects in the current catalog. Coordinate queries found one current source per Webb center. No labels transferred.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-COSMOS2025-ID-CHECK.md",
+      "at": "2026-12-05T23:33:51.644Z"
+    },
     {
       "title": "Traced six Webb centers to exact companion catalog rows",
       "detail": "The companion catalog has no source IDs. None of the six COWLS primary FITS headers has a sky-coordinate solution. No label transfer.",
@@ -50,12 +56,6 @@
       "detail": "The new regression failed on the old gate and passed after the fix. All 13 tests pass. No changes to the 84 staged rows or scientific labels.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/EXACT-IMAGE-SYSTEM-IDENTITY.md",
       "at": "2026-12-05T19:31:06.163Z"
-    },
-    {
-      "title": "Verified every ZIP member and isolated one source defect",
-      "detail": "614,028 of 614,029 passed framing checks. Zenodo's original contains the same header-only PNG. Nine exact duplicate pairs must stay together when splitting the dataset.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-verified-members.md",
-      "at": "2026-12-05T18:33:06.459Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T23:30:00.000Z",
-  "next_wake": "2026-12-05T23:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T00:30:00.000Z",
+  "next_wake": "2026-12-06T00:30:00.000Z"
 }

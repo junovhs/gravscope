@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 3:30 p.m. PST — verify current COSMOS2025 source IDs instead of reusing catalogue numbers
+- [Exact catalog ID queries and conditional footprint checks](docs/webb-external-labels-v1/COWLS-COSMOS2025-ID-CHECK.md): all six COWLS catalogue numbers resolve to different positions when looked up by number in the current CDS table. Six 0.25″ cones each found one current source agreeing with the Webb center, tile and segmentation area. Image coverage has not been measured and no labels transferred. No new verified GitHub directive, fit or scores.
+
 ## 2026-12-05, 2:30 p.m. PST — verify the COWLS companion-catalog bridge
 - [Source bridge and primary FITS headers](docs/webb-external-labels-v1/COWLS-SOURCE-BRIDGE.md): 4,799,760 coordinate comparisons. Each of six Dima cutout centers has a unique exact companion-catalog row, also nearest to the corresponding COWLS target and in the same tile. The companion table carries no stable source ID; none of the six published primary-band FITS files supplies a celestial WCS. No transfer of labels, model fit, scores, or new verified GitHub directives.
 
