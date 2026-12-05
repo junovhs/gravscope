@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 12:30 p.m. PST — enforce the original release ledger before sampling
+- [Release intake guard](docs/webb-lens-corpus-v0.2/unlabeled/RELEASE-INTAKE-GUARD.md): the older coordinate-exclusion flag silently ignored the release ledger. The updated sampler requires the pinned ledger separately, verifies the metadata digest and exact 19 basenames, excludes the malformed file before selection, and counts one representative per duplicate pair while retaining both aliases. Five fixture tests passed; no new draw, image reads, label changes, fit or scores. No new verified GitHub directive.
+
 ## 2026-12-05, 11:30 a.m. PST — do not count identical renders as different labeled systems
 - [Evidence-gate regression](docs/webb-external-labels-v1/EXACT-IMAGE-SYSTEM-IDENTITY.md): the old standalone gate accepted identical bytes with one label but two competing system identities. The patched gate blocks the conflict and excludes the affected counts. All 13 tests pass after one reproduced failure on the old gate. Rechecked all 84 staged manifest rows: none match the source exclusion or the nine known duplicate pairs. No new verified GitHub directive, labels, training, or scoring.
 

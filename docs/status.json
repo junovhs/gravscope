@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T19:31:06.163Z",
-  "valid_until": "2026-12-05T20:50:00.000Z",
+  "observed_at": "2026-12-05T20:26:46.316Z",
+  "valid_until": "2026-12-05T21:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Enforce archive exclusions before bulk sampling",
+      "title": "Verify release-aware sampler before a new author-metadata draw",
       "state": "queued",
-      "detail": "The corpus validator now refuses identical bytes assigned to competing system IDs. The release-specific exclusions still need a check before bulk sampling."
+      "detail": "Pinned intake guard is implemented and fixture-tested. A full data run has not yet been made."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Bound new author-release selections to the exclusion ledger",
+      "detail": "Sampler refuses the malformed filename and permits only one representative per duplicate group within a draw. Five tests passed. No new draw ran.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.2/unlabeled/RELEASE-INTAKE-GUARD.md",
+      "at": "2026-12-05T20:26:46.316Z"
+    },
     {
       "title": "Stopped duplicate images from inflating system counts",
       "detail": "The new regression failed on the old gate and passed after the fix. All 13 tests pass. No changes to the 84 staged rows or scientific labels.",
@@ -50,12 +56,6 @@
       "detail": "Four small fixtures passed. This Linux check separates the bytes read from how they are hashed. No archive members are being opened.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-shared-stream.md",
       "at": "2026-12-05T16:32:49.310Z"
-    },
-    {
-      "title": "Verified all 72 focused range reads",
-      "detail": "All three sampled blocks matched the original Zenodo range downloads on every read. This does not clear the full archive. No scores or training.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-isolation-and-ranges.md",
-      "at": "2026-12-05T15:34:41.429Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T20:30:00.000Z",
-  "next_wake": "2026-12-05T20:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T21:30:00.000Z",
+  "next_wake": "2026-12-05T21:30:00.000Z"
 }
