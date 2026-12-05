@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T20:26:46.316Z",
-  "valid_until": "2026-12-05T21:50:00.000Z",
+  "observed_at": "2026-12-05T21:35:18.591Z",
+  "valid_until": "2026-12-05T22:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify release-aware sampler before a new author-metadata draw",
+      "title": "Verify the input behind six published JWST votes",
       "state": "queued",
-      "detail": "Pinned intake guard is implemented and fixture-tested. A full data run has not yet been made."
+      "detail": "Each COWLS target has one nearby COSMOS center. The shared source ID and equivalence of reviewed and model images are not verified."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Matched six published COWLS assessments by position",
+      "detail": "Each target has one Webb metadata center within 0.25 arcseconds. All are in training sky; no labels admitted.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-UNANIMOUS-X-JOIN.md",
+      "at": "2026-12-05T21:35:18.591Z"
+    },
     {
       "title": "Bound new author-release selections to the exclusion ledger",
       "detail": "Sampler refuses the malformed filename and permits only one representative per duplicate group within a draw. Five tests passed. No new draw ran.",
@@ -50,12 +56,6 @@
       "detail": "Both implementations matched the expected checksums for all 40,792,004,415 streamed bytes. Earlier inconsistent reads are still unexplained. The member audit is underway.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-verified-members.md",
       "at": "2026-12-05T17:32:09.877Z"
-    },
-    {
-      "title": "Started a controlled same-stream checksum test",
-      "detail": "Four small fixtures passed. This Linux check separates the bytes read from how they are hashed. No archive members are being opened.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-shared-stream.md",
-      "at": "2026-12-05T16:32:49.310Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T21:30:00.000Z",
-  "next_wake": "2026-12-05T21:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T22:30:00.000Z",
+  "next_wake": "2026-12-05T22:30:00.000Z"
 }
