@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 9:30 p.m. PST — check published grades against the vote transcript
+- [Vote-replay verification](docs/webb-external-labels-v1/DIMA-VOTE-RECONCILIATION.md): both exact files verified and all 58 matched grade names replayed. Four-option replay reproduced 43/58 and A/B/C-only reproduced 48/58; the transcript is not an adjudicated label table. No scientific verdict or model fit. The full archive staging milestone remains verified.
+
 ## 2026-12-04, 8:55 p.m. PST — complete archive verification
 - [Linux archive staging receipt](docs/webb-author-intake-2130/archive-staging-verified.md): all four public release lengths and official MD5s verified. ZIP totals 40,792,004,415 bytes, 614,029 PNGs including 614,015 catalogue members and 14 ZIP-only images, plus one directory. Zero extraction, no model fit or scores; training-label and split blockers are unchanged.
 

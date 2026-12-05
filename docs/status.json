@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T05:15:21.856Z",
-  "valid_until": "2026-12-05T05:50:00.000Z",
+  "observed_at": "2026-12-05T05:28:18.926Z",
+  "valid_until": "2026-12-05T06:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -21,12 +21,18 @@
       "detail": "40.79 GB verified against the release checksum at 8:55 p.m. PST. No extraction, training or scoring."
     },
     {
-      "title": "Verify training labels and split integrity",
+      "title": "Verify independent labels before training",
       "state": "queued",
-      "detail": "10 train positives, zero verified train negatives and zero eligible test examples. No fit."
+      "detail": "The available voting transcript does not reproduce the published grades. Zero verified train negatives or independent test labels in the current pack."
     }
   ],
   "results": [
+    {
+      "title": "Checked 58 released grades against the vote export",
+      "detail": "Replays reproduced only 43/58 with four options or 48/58 using A/B/C. No labels added or model fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-VOTE-RECONCILIATION.md",
+      "at": "2026-12-05T05:28:18.926Z"
+    },
     {
       "title": "Full Webb image archive verified",
       "detail": "614,015 catalogued images in the verified download. No new training or scores.",
@@ -50,12 +56,6 @@
       "detail": "58 released label names recovered by removing a duplicate suffix. Five unanimous subjects have separate 400-pixel vote renders; none is identical to the archive input. No fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-VOTING.md",
       "at": "2026-12-05T02:28:54.381Z"
-    },
-    {
-      "title": "Checked prior use of five published Webb controls",
-      "detail": "Four PEARLS sources were previously scored; one CEERS source was previously opened. None can be used as a blind holdout.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-HOLDOUT.md",
-      "at": "2026-12-05T01:33:34.886Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T05:30:00.000Z",
-  "next_wake": "2026-12-05T05:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T06:30:00.000Z",
+  "next_wake": "2026-12-05T06:30:00.000Z"
 }

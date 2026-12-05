@@ -1,0 +1,99 @@
+{
+  "vote_csv_sha256": "502e338a3b301d7a50f960e59a4d0f9853c4c035caacb3d36caefd648ed1dc69",
+  "release_crossmatch_csv_sha256": "f2506f26263a703b3f0521b1045fb66b3e90960e1e693996d2aafc3363b18466",
+  "ballot_rows": 208,
+  "export_subjects": 82,
+  "release_matches": 58,
+  "all_four_options_with_low_tie": {
+    "matches": 43,
+    "denominator": 58,
+    "tied": 21,
+    "no_options": 0,
+    "matrix": {
+      "Class A. / Class A.": 12,
+      "Class A. / Class B.": 3,
+      "Class A. / Not a lens.": 1,
+      "Class B. / Class A.": 2,
+      "Class B. / Class B.": 11,
+      "Class B. / Class C.": 1,
+      "Class B. / Not a lens.": 2,
+      "Class C. / Class B.": 4,
+      "Class C. / Class C.": 20,
+      "Class C. / Not a lens.": 2
+    },
+    "ballot_counts": {
+      "2": 27,
+      "3": 30,
+      "4": 1
+    }
+  },
+  "abc_only_with_low_tie": {
+    "matches": 48,
+    "denominator": 58,
+    "tied": 17,
+    "no_options": 0,
+    "matrix": {
+      "Class A. / Class A.": 13,
+      "Class A. / Class B.": 3,
+      "Class B. / Class A.": 2,
+      "Class B. / Class B.": 13,
+      "Class B. / Class C.": 1,
+      "Class C. / Class B.": 4,
+      "Class C. / Class C.": 22
+    },
+    "ballot_counts": {
+      "1": 4,
+      "2": 27,
+      "3": 26,
+      "4": 1
+    }
+  },
+  "workflow_9_21_only": {
+    "all_four_options_with_low_tie": {
+      "matches": 43,
+      "denominator": 58,
+      "tied": 21,
+      "no_options": 0,
+      "matrix": {
+        "Class A. / Class A.": 12,
+        "Class A. / Class B.": 3,
+        "Class A. / Not a lens.": 1,
+        "Class B. / Class A.": 2,
+        "Class B. / Class B.": 11,
+        "Class B. / Class C.": 1,
+        "Class B. / Not a lens.": 2,
+        "Class C. / Class B.": 4,
+        "Class C. / Class C.": 20,
+        "Class C. / Not a lens.": 2
+      },
+      "ballot_counts": {
+        "2": 28,
+        "3": 29,
+        "4": 1
+      }
+    },
+    "abc_only_with_low_tie": {
+      "matches": 48,
+      "denominator": 58,
+      "tied": 17,
+      "no_options": 0,
+      "matrix": {
+        "Class A. / Class A.": 13,
+        "Class A. / Class B.": 3,
+        "Class B. / Class A.": 2,
+        "Class B. / Class B.": 13,
+        "Class B. / Class C.": 1,
+        "Class C. / Class B.": 4,
+        "Class C. / Class C.": 22
+      },
+      "ballot_counts": {
+        "1": 4,
+        "2": 28,
+        "3": 25,
+        "4": 1
+      }
+    }
+  },
+  "cohort_is_not_a_training_or_test_label_source": true,
+  "labels_created": 0
+}
