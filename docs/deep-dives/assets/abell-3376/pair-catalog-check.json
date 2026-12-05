@@ -1,0 +1,81 @@
+{
+  "method": "SIFT registration of dossier Figure 3 to approved 60 arcminute master, followed by the 8K TAN WCS transform and 5 arcsecond catalog cones.",
+  "centers_icrs_deg": {
+    "Upper spiral": [
+      90.28228044,
+      -40.02919703
+    ],
+    "Inclined spiral": [
+      90.27998152,
+      -40.03547849
+    ],
+    "Southern spiral": [
+      90.27682872,
+      -40.04751756
+    ]
+  },
+  "services": [
+    {
+      "query": "https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+prefname%2Cra%2Cdec%2Cz%2Czunc%2Cz_bibcode+FROM+objdir+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.28228044%2C-40.02919703%2C0.001388888888888889%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.27998152%2C-40.03547849%2C0.001388888888888889%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.27682872%2C-40.04751756%2C0.001388888888888889%29%29",
+      "http_status": 200,
+      "rows": [
+        {
+          "prefname": "WISEA J060106.41-400250.8",
+          "ra": "90.2767103",
+          "dec": "-40.0474516",
+          "z": "0.044811",
+          "zunc": "2.07E-4",
+          "z_bibcode": "2009A&A...495..707C"
+        },
+        {
+          "prefname": "WISEA J060107.78-400145.1",
+          "ra": "90.2824223",
+          "dec": "-40.0292115",
+          "z": "0.049621",
+          "zunc": "1.5E-4",
+          "z_bibcode": "1988AJ.....95..284D"
+        },
+        {
+          "prefname": "WISEA J060107.20-400207.8",
+          "ra": "90.2800346",
+          "dec": "-40.035506",
+          "z": "0.048607",
+          "zunc": "7.3E-5",
+          "z_bibcode": "2004AJ....128.1558S"
+        }
+      ]
+    },
+    {
+      "query": "https://simbad.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec%2Crvz_redshift+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.28228044%2C-40.02919703%2C0.001388888888888889%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.27998152%2C-40.03547849%2C0.001388888888888889%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.27682872%2C-40.04751756%2C0.001388888888888889%29%29",
+      "http_status": 200,
+      "rows": [
+        {
+          "main_id": "2MASX J06010776-4001449",
+          "otype": "GiC",
+          "ra": "90.28230431193",
+          "dec": "-40.02915061574001",
+          "rvz_redshift": "0.049621"
+        },
+        {
+          "main_id": "LEDA  590895",
+          "otype": "GiC",
+          "ra": "90.27660833333333",
+          "dec": "-40.04746666666666",
+          "rvz_redshift": "0.04481100054891975"
+        },
+        {
+          "main_id": "2MASX J06010723-4002079",
+          "otype": "GiC",
+          "ra": "90.28003895351",
+          "dec": "-40.03550657965",
+          "rvz_redshift": "0.04873"
+        }
+      ]
+    },
+    {
+      "query": "https://simbad.u-strasbg.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec%2Crvz_redshift+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.28228044%2C-40.02919703%2C0.001388888888888889%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.27998152%2C-40.03547849%2C0.001388888888888889%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C90.27682872%2C-40.04751756%2C0.001388888888888889%29%29",
+      "http_status": 404,
+      "rows": []
+    }
+  ]
+}

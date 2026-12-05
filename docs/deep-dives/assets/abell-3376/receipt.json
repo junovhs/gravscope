@@ -1,0 +1,223 @@
+{
+  "center_icrs_deg": [
+    90.394091478936,
+    -40.015754699645
+  ],
+  "position_angle_deg": 71.65242444638646,
+  "extent_arcmin": [
+    60,
+    33.75
+  ],
+  "shape_px": [
+    7680,
+    4320
+  ],
+  "scale_arcsec_px": 0.46875,
+  "irsa_query": "https://irsa.ipac.caltech.edu/SIA?COLLECTION=euclid_dr1_wide_DpdMerBksMosaic&POS=POLYGON+89.88686478+-40.43899556+91.13052106+-40.12298814+90.89504941+-39.59032986+89.66002251+-39.90387484&MAXREC=2000",
+  "mer_tiles": [
+    "102029324",
+    "102029325",
+    "102029876",
+    "102029877",
+    "102029878",
+    "102029879",
+    "102030434",
+    "102030435"
+  ],
+  "new_edge_tiles": [],
+  "source_bytes": {
+    "new": 13849113600,
+    "cached": 28054656000
+  },
+  "optical_native_finite_pct": {
+    "VIS": 99.9366976680384,
+    "Y": 99.59582112482853,
+    "J": 99.53941687242798,
+    "H": 99.568187654321,
+    "G": 99.99697626886146,
+    "R": 99.99765034293553,
+    "Z": 99.9969451303155
+  },
+  "radio_margins": {
+    "Eastern": {
+      "36": {
+        "support_bounds_xy_fits_8k": [
+          1400.8704960392593,
+          449.10418694771874,
+          2595.81275770343,
+          3640.568362272811
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          10.948207000306713,
+          3.5125327105290527,
+          39.71630658044195,
+          5.304153419743662
+        ],
+        "included_fraction": 1.0
+      },
+      "48": {
+        "support_bounds_xy_fits_8k": [
+          1452.186371022192,
+          483.26665573764376,
+          2595.809118504155,
+          3614.9683259746407
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          11.349112273610874,
+          3.7794269979503423,
+          39.71633501168629,
+          5.50415370332312
+        ],
+        "included_fraction": 1.0
+      },
+      "60": {
+        "support_bounds_xy_fits_8k": [
+          1460.7196657530235,
+          491.7962797628302,
+          2595.809118504155,
+          3606.431339648493
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          11.415778638695496,
+          3.8460646856471112,
+          39.71633501168629,
+          5.570848908996148
+        ],
+        "included_fraction": 1.0
+      },
+      "72": {
+        "support_bounds_xy_fits_8k": [
+          1460.7196657530235,
+          491.7962797628302,
+          2595.809118504155,
+          3597.9125596719186
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          11.415778638695496,
+          3.8460646856471112,
+          39.71633501168629,
+          5.637401877563136
+        ],
+        "included_fraction": 1.0
+      },
+      "90": {
+        "support_bounds_xy_fits_8k": [
+          1469.25296061063,
+          867.4222285582359,
+          2595.5762098997493,
+          3469.948828569054
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          11.482445004770547,
+          6.780642410611218,
+          39.71815461015821,
+          6.637118526804264
+        ],
+        "included_fraction": 1.0
+      }
+    },
+    "Western": {
+      "36": {
+        "support_bounds_xy_fits_8k": [
+          5446.214609036797,
+          1599.4725294238024,
+          6333.424272317848,
+          3852.5409256035928
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          42.55245788309997,
+          12.499785386123456,
+          10.516216622516815,
+          3.6481177687219315
+        ],
+        "included_fraction": 1.0
+      },
+      "48": {
+        "support_bounds_xy_fits_8k": [
+          5463.3179861558465,
+          1812.8279322228632,
+          6324.846827424843,
+          3750.1076971028815
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          42.68607801684255,
+          14.166624470491119,
+          10.58322791074342,
+          4.448377366383738
+        ],
+        "included_fraction": 1.0
+      },
+      "60": {
+        "support_bounds_xy_fits_8k": [
+          5463.321651234595,
+          1974.9285510252903,
+          6316.313457790757,
+          3741.577965476697
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          42.686106650270276,
+          15.433035554885082,
+          10.649894861009711,
+          4.515015894713304
+        ],
+        "included_fraction": 1.0
+      },
+      "72": {
+        "support_bounds_xy_fits_8k": [
+          5471.851350283499,
+          1983.450935407212,
+          6290.91166702651,
+          3741.574325267743
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          42.75274492408984,
+          15.499616682868844,
+          10.848346351355389,
+          4.515044333845757
+        ],
+        "included_fraction": 1.0
+      },
+      "90": {
+        "support_bounds_xy_fits_8k": [
+          5531.62889106616,
+          2000.6089527059187,
+          6282.381966209625,
+          3434.3657567660885
+        ],
+        "margin_arcmin_left_bottom_right_top": [
+          43.21975696145437,
+          15.63366369301499,
+          10.914984638987306,
+          6.915111275264934
+        ],
+        "included_fraction": 1.0
+      }
+    }
+  },
+  "output_finite_science_pct": {
+    "VIS": 99.97023594232253,
+    "Y": 99.8573284384645,
+    "J": 99.84173659336419,
+    "H": 99.84232735339506,
+    "G": 99.99792028356481,
+    "R": 99.99830608603395,
+    "Z": 99.99791726948303,
+    "radio-diffuse": 100.0,
+    "radio-jet": 100.0
+  },
+  "output_joint_optical_pct": 99.7412410783179,
+  "worst_4x4_optical_sector_pct": 99.38773148148148,
+  "remapped_repairs": 80,
+  "explicitly_marked_repairs": 9,
+  "maximum_center_rounding_arcsec": 0.3181944301244739,
+  "wcs_8k": "WCSAXES =                    2 / Number of coordinate axes                      \nCRPIX1  =               3840.5 / Pixel coordinate of reference point            \nCRPIX2  =               2160.5 / Pixel coordinate of reference point            \nPC1_1   = -2.6365678519822E-05 / Coordinate transformation matrix element       \nPC1_2   = -8.7439084202087E-06 / Coordinate transformation matrix element       \nPC2_1   = -8.7439084202087E-06 / Coordinate transformation matrix element       \nPC2_2   =  2.6365678519822E-05 / Coordinate transformation matrix element       \nCDELT1  =               4.6875 / [deg] Coordinate increment at reference point  \nCDELT2  =               4.6875 / [deg] Coordinate increment at reference point  \nCUNIT1  = 'deg'                / Units of coordinate increment and value        \nCUNIT2  = 'deg'                / Units of coordinate increment and value        \nCTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           \nCTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               \nCRVAL1  =      90.394091478936 / [deg] Coordinate value at reference point      \nCRVAL2  =     -40.015754699645 / [deg] Coordinate value at reference point      \nLONPOLE =                180.0 / [deg] Native longitude of celestial pole       \nLATPOLE =     -40.015754699645 / [deg] Native latitude of celestial pole        \nMJDREF  =                  0.0 / [d] MJD of fiducial time                       \nRADESYS = 'ICRS'               / Equatorial coordinate system                   \nNAXIS   =                    2                                                  \nNAXIS1  =                 7680                                                  \nNAXIS2  =                 4320                                                  \nEND                                                                             \n",
+  "master_sha256": "a031072e95c383213619a03529664c1db214bbc86e3153fce8beb8694ef3353d",
+  "comparison_stamp_pixels": {
+    "euclid_vis": 1000,
+    "decam": 382
+  },
+  "radio_fits_sha256": {
+    "Abell_3376_aFix_pol_I_15arcsec_5pln_cor.fits.gz": "f82e50bec126328cad27c50e4d2f3b61b0ebc94cc9b223fbe3ae521f6d56b312",
+    "Abell_3376_aFix_pol_I_Farcsec_5pln_cor.fits.gz": "bb03d9af00b99d5420f2a346cb62799df99a421cb665fa22574e9310d1df108c"
+  }
+}
