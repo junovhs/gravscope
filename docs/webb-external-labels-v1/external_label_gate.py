@@ -26,6 +26,7 @@ def gate(rows, evidence, domain):
     accepted_rows = []
     labels_by_system = collections.defaultdict(set)
     labels_by_digest = collections.defaultdict(set)
+    systems_by_digest = collections.defaultdict(set)
     for r in rows:
         i, field, sid, sp = (r.get(k) for k in ('image_id','field_group','physical_system_id','split'))
         digest = r.get('sha256')
@@ -69,16 +70,20 @@ def gate(rows, evidence, domain):
         labels_by_system[sid].add(label)
         if isinstance(digest, str) and re.fullmatch('[0-9a-f]{64}', digest):
             labels_by_digest[digest].add(label)
+            systems_by_digest[digest].add(sid)
 
     conflicting_systems = {sid for sid, labels in labels_by_system.items() if len(labels) > 1}
     conflicting_digests = {digest for digest, labels in labels_by_digest.items() if len(labels) > 1}
     problems['system_conflicting_binary_labels'] += len(conflicting_systems)
     problems['image_digest_conflicting_binary_labels'] += len(conflicting_digests)
-    # Exclude both labels and any other render of a system implicated by a
-    # conflicting digest, so that contradictory examples never fill a class.
+    aliased_digests = {digest for digest, systems in systems_by_digest.items() if len(systems) > 1}
+    problems['image_digest_multiple_physical_system_ids'] += len(aliased_digests)
+    # Exclude all renders of a system implicated by a digest with conflicting
+    # labels or system identities, so no other render can fill its class.
+    disputed_digests = conflicting_digests | aliased_digests
     excluded_systems = conflicting_systems | {
         sid for _, _, sid, digest in accepted_rows
-        if isinstance(digest, str) and digest in conflicting_digests
+        if isinstance(digest, str) and digest in disputed_digests
     }
     for sp, label, sid, _ in accepted_rows:
         if sid not in excluded_systems:
