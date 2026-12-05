@@ -1,0 +1,636 @@
+{
+  "paper": "https://arxiv.org/html/2505.17318v2",
+  "paper_html_sha256": "df42e7da9d5d481623866607b04db8cd635045aadb8ce3ae550b53e8896d7065",
+  "zenodo": "https://zenodo.org/api/records/15846915",
+  "zenodo_record_sha256": "072b454bff49f5ae1a6d1f71342638c0dc2adc34ff80e9dbdd17caed298cd154",
+  "released_webb_manifest": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+  "released_webb_manifest_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "pinned_prior_tables": [
+    {
+      "url": "https://raw.githubusercontent.com/junovhs/gravscope/9f4e874b5c969d82a1082d67d7d117a724b799f0/docs/external-anomalymatch-1730/model-inputs.csv",
+      "sha256": "1d10f87d48d1f3d909b3a5209fc7f7de5a9a21bcacf0b472210763e5a5168b31",
+      "rows": 355
+    },
+    {
+      "url": "https://raw.githubusercontent.com/junovhs/gravscope/9f4e874b5c969d82a1082d67d7d117a724b799f0/docs/external-anomalymatch-1730/scored.csv",
+      "sha256": "966a09d7f7789e2de6acfc99ad3d5dc0cbe7f336f8df99f0a2dd071d8e311f8a",
+      "rows": 129
+    },
+    {
+      "url": "https://raw.githubusercontent.com/junovhs/gravscope/9f4e874b5c969d82a1082d67d7d117a724b799f0/docs/external-anomalymatch-1830/paired-scores.csv",
+      "sha256": "757248541d41b5c91d6d978170e6ede4bebbdd3ca5cd6dc9376f902905f14f89",
+      "rows": 46
+    },
+    {
+      "url": "https://raw.githubusercontent.com/junovhs/gravscope/9f4e874b5c969d82a1082d67d7d117a724b799f0/docs/external-anomalymatch-1930/paired-scores.csv",
+      "sha256": "e08bb4c44f367e29da79b123deac5a012cc7bfef89c82b374cc14341bae9710c",
+      "rows": 46
+    }
+  ],
+  "breakdown": {
+    "-": 5,
+    "lens model": 4,
+    "photo-z": 3,
+    "both": 4
+  },
+  "records": [
+    {
+      "system": "PEARLS J172311.9+655014",
+      "ra_deg": 260.7997083333,
+      "dec_deg": 65.8373111111,
+      "table_1_high_confidence": true,
+      "table_4_exclusion_reason": "-",
+      "appendix_comment_marker": "(a)",
+      "bundle_metadata": {
+        "filename": "PEARLS172312+655014.tar.gz",
+        "size_bytes": 98039454,
+        "declared_checksum": "md5:8e130e62c8c73906c9814e610f4bebba",
+        "filename_center_separation_arcsec": 0.53584022
+      },
+      "prior_center_matches_within_1_arcsec": [
+        {
+          "prior_index": 2,
+          "id": "PEARLS-J172312",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 3,
+          "id": "PEARLS-J172312",
+          "separation_arcsec": 0.0
+        }
+      ],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "PEARLS J172238.9+655143",
+      "ra_deg": 260.6624166667,
+      "dec_deg": 65.8619888889,
+      "table_1_high_confidence": true,
+      "table_4_exclusion_reason": "-",
+      "appendix_comment_marker": "(b)",
+      "bundle_metadata": {
+        "filename": "PEARLS172239+655143.tar.gz",
+        "size_bytes": 27237067,
+        "declared_checksum": "md5:deb9ec8c4ac3babe45ba55d4bcdc57d2",
+        "filename_center_separation_arcsec": 0.20161994
+      },
+      "prior_center_matches_within_1_arcsec": [
+        {
+          "prior_index": 0,
+          "id": "PEARLS-J172238.jpg",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 1,
+          "id": "PEARLS-J172238.jpg",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 2,
+          "id": "PEARLS-J172239",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 3,
+          "id": "PEARLS-J172239",
+          "separation_arcsec": 0.0
+        }
+      ],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "PEARLS J172243.9+655622",
+      "ra_deg": 260.6829166667,
+      "dec_deg": 65.9397138889,
+      "table_1_high_confidence": true,
+      "table_4_exclusion_reason": "-",
+      "appendix_comment_marker": "",
+      "bundle_metadata": {
+        "filename": "PEARLS172244+655623.tar.gz",
+        "size_bytes": 24921724,
+        "declared_checksum": "md5:e0e55a26e8517f525ee0db3bb639ed6f",
+        "filename_center_separation_arcsec": 0.61228176
+      },
+      "prior_center_matches_within_1_arcsec": [
+        {
+          "prior_index": 2,
+          "id": "PEARLS-J172244",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 3,
+          "id": "PEARLS-J172244",
+          "separation_arcsec": 0.0
+        }
+      ],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "PEARLS J172339.6+654936",
+      "ra_deg": 260.915,
+      "dec_deg": 65.8265972222,
+      "table_1_high_confidence": true,
+      "table_4_exclusion_reason": "-",
+      "appendix_comment_marker": "",
+      "bundle_metadata": {
+        "filename": "PEARLS172340+654936.tar.gz",
+        "size_bytes": 11841428,
+        "declared_checksum": "md5:24c5bfd6688f9b312e1d5d2490f2df10",
+        "filename_center_separation_arcsec": 2.46968018
+      },
+      "prior_center_matches_within_1_arcsec": [
+        {
+          "prior_index": 2,
+          "id": "PEARLS-J172340",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 3,
+          "id": "PEARLS-J172340",
+          "separation_arcsec": 0.0
+        }
+      ],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "PEARLS J172233.1+654753",
+      "ra_deg": 260.6381666667,
+      "dec_deg": 65.7982388889,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "lens model",
+      "appendix_comment_marker": "(c)",
+      "bundle_metadata": {
+        "filename": "PEARLS172233+654754.tar.gz",
+        "size_bytes": 11827119,
+        "declared_checksum": "md5:ad3bdd85f8423fbeead41b10acc22205",
+        "filename_center_separation_arcsec": 1.04097135
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "PEARLS J172253.1+654847",
+      "ra_deg": 260.7214166667,
+      "dec_deg": 65.8131722222,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "photo-z",
+      "appendix_comment_marker": "(d)",
+      "bundle_metadata": {
+        "filename": "PEARLS172253+654847.tar.gz",
+        "size_bytes": 11839548,
+        "declared_checksum": "md5:4893552a2a1417aaae3cc268e58a65c2",
+        "filename_center_separation_arcsec": 0.95743828
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "PEARLS J172242.6+654338",
+      "ra_deg": 260.6778333333,
+      "dec_deg": 65.7272277778,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "both",
+      "appendix_comment_marker": "(e)",
+      "bundle_metadata": {
+        "filename": "PEARLS172242+654338.tar.gz",
+        "size_bytes": 11848755,
+        "declared_checksum": "md5:277afede481904ba88e79865f7e415ad",
+        "filename_center_separation_arcsec": 4.19307639
+      },
+      "prior_center_matches_within_1_arcsec": [
+        {
+          "prior_index": 2,
+          "id": "PEARLS-J172243",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 3,
+          "id": "PEARLS-J172243",
+          "separation_arcsec": 0.0
+        }
+      ],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "PEARLS J172245.2+655441",
+      "ra_deg": 260.6885833333,
+      "dec_deg": 65.9116555556,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "both",
+      "appendix_comment_marker": "(e)",
+      "bundle_metadata": {
+        "filename": "PEARLS172245+655442.tar.gz",
+        "size_bytes": 11828705,
+        "declared_checksum": "md5:02abc25bcfa629e02ae813aec5180557",
+        "filename_center_separation_arcsec": 1.59226671
+      },
+      "prior_center_matches_within_1_arcsec": [
+        {
+          "prior_index": 2,
+          "id": "PEARLS-J172245",
+          "separation_arcsec": 0.0
+        },
+        {
+          "prior_index": 3,
+          "id": "PEARLS-J172245",
+          "separation_arcsec": 0.0
+        }
+      ],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J141956.2+525740",
+      "ra_deg": 214.9843333333,
+      "dec_deg": 52.9613333333,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "both",
+      "appendix_comment_marker": "",
+      "bundle_metadata": {
+        "filename": "CEERS141956+525740.tar.gz",
+        "size_bytes": 9329222,
+        "declared_checksum": "md5:5cae606f3491e748a9722eb587a0a2ef",
+        "filename_center_separation_arcsec": 2.31134227
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.984322-52.961309.png",
+          "separation_arcsec": 0.0909821
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.985118-52.960958.png",
+          "separation_arcsec": 2.17277888
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.9835-52.960724.png",
+          "separation_arcsec": 2.84207644
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.982969-52.961514.png",
+          "separation_arcsec": 3.02916345
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.984037-52.960455.png",
+          "separation_arcsec": 3.22663535
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.984552-52.960421.png",
+          "separation_arcsec": 3.31845267
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.983579-52.960445.png",
+          "separation_arcsec": 3.59206681
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.9825-52.96124.png",
+          "separation_arcsec": 3.98971329
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.985397-52.960382.png",
+          "separation_arcsec": 4.12910018
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.984408-52.962528.png",
+          "separation_arcsec": 4.30384661
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.986314-52.961171.png",
+          "separation_arcsec": 4.3346076
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.986319-52.96108.png",
+          "separation_arcsec": 4.40140172
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.985341-52.962472.png",
+          "separation_arcsec": 4.64520956
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.983541-52.960129.png",
+          "separation_arcsec": 4.6636427
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.982587-52.962096.png",
+          "separation_arcsec": 4.67744727
+        },
+        {
+          "filename": "astrodeep_jw01345-c1001_t021_nircam_clear-214.983184-52.962469.png",
+          "separation_arcsec": 4.7881528
+        }
+      ],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J141957.3+525926",
+      "ra_deg": 214.98875,
+      "dec_deg": 52.9906166667,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "both",
+      "appendix_comment_marker": "",
+      "bundle_metadata": {
+        "filename": "CEERS141957+525926.tar.gz",
+        "size_bytes": 9344553,
+        "declared_checksum": "md5:55a93048687e2315973b526477de4beb",
+        "filename_center_separation_arcsec": 2.71767735
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [
+        {
+          "filename": "astrodeep_jw01345-o001_t021_nircam_clear-214.988709-52.990604.png",
+          "separation_arcsec": 0.09986585
+        },
+        {
+          "filename": "astrodeep_jw01345-o001_t021_nircam_clear-214.989138-52.990623.png",
+          "separation_arcsec": 0.84110692
+        },
+        {
+          "filename": "astrodeep_jw01345-o001_t021_nircam_clear-214.989443-52.991128.png",
+          "separation_arcsec": 2.37565236
+        },
+        {
+          "filename": "astrodeep_jw01345-o001_t021_nircam_clear-214.989443-52.989848.png",
+          "separation_arcsec": 3.14843488
+        },
+        {
+          "filename": "astrodeep_jw01345-o001_t021_nircam_clear-214.990196-52.990404.png",
+          "separation_arcsec": 3.22566979
+        },
+        {
+          "filename": "astrodeep_jw01345-o001_t021_nircam_clear-214.990022-52.991152.png",
+          "separation_arcsec": 3.3633188
+        },
+        {
+          "filename": "astrodeep_jw01345-c1000_t021_nircam_clear-214.986958-52.990895.png",
+          "separation_arcsec": 4.01045065
+        },
+        {
+          "filename": "astrodeep_jw01345-c1000_t021_nircam_clear-214.986843-52.990288.png",
+          "separation_arcsec": 4.29854273
+        }
+      ],
+      "dima_table2_centers_within_1_arcsec": [
+        {
+          "id": "\u2013",
+          "ra_deg": 214.988924,
+          "dec_deg": 52.990572,
+          "lens_redshift": "1.243",
+          "redshift_type": "zspec",
+          "grade": "C",
+          "separation_arcsec": 0.40991483
+        }
+      ],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J141933.3+525300",
+      "ra_deg": 214.888875,
+      "dec_deg": 52.8835833333,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "lens model",
+      "appendix_comment_marker": "(f)",
+      "bundle_metadata": {
+        "filename": "CEERS141933+525301.tar.gz",
+        "size_bytes": 6909635,
+        "declared_checksum": "md5:86b390d3474a0770bc4386c32566e3d5",
+        "filename_center_separation_arcsec": 2.98868312
+      },
+      "prior_center_matches_within_1_arcsec": [
+        {
+          "prior_index": 0,
+          "id": "DIMA-CEERS56193.jpg",
+          "separation_arcsec": 0.10954518
+        }
+      ],
+      "released_webb_centers_within_5_arcsec": [
+        {
+          "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+          "separation_arcsec": 0.10954518
+        },
+        {
+          "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.889685-52.883701.png",
+          "separation_arcsec": 1.80988783
+        },
+        {
+          "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.890146-52.883502.png",
+          "separation_arcsec": 2.77656821
+        },
+        {
+          "filename": "astrodeep_jw01345-c1000_t022_nircam_clear-214.887458-52.884116.png",
+          "separation_arcsec": 3.62666483
+        },
+        {
+          "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.890747-52.883853.png",
+          "separation_arcsec": 4.18093644
+        },
+        {
+          "filename": "astrodeep_jw01345-c1000_t022_nircam_clear-214.887106-52.882984.png",
+          "separation_arcsec": 4.40721159
+        },
+        {
+          "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.890433-52.884393.png",
+          "separation_arcsec": 4.46666037
+        },
+        {
+          "filename": "astrodeep_jw01345-o002_t022_nircam_clear-214.889943-52.884741.png",
+          "separation_arcsec": 4.76986119
+        },
+        {
+          "filename": "astrodeep_jw01345-c1000_t022_nircam_clear-214.888892-52.882209.png",
+          "separation_arcsec": 4.94773783
+        }
+      ],
+      "dima_table2_centers_within_1_arcsec": [
+        {
+          "id": "CEERS_56193",
+          "ra_deg": 214.888879,
+          "dec_deg": 52.883553,
+          "lens_redshift": "1.060",
+          "redshift_type": "zspec",
+          "grade": "A",
+          "separation_arcsec": 0.10954518
+        }
+      ],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J141856.7+524542",
+      "ra_deg": 214.7364583333,
+      "dec_deg": 52.7617916667,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "photo-z",
+      "appendix_comment_marker": "(g)",
+      "bundle_metadata": {
+        "filename": "CEERS141857+524542.tar.gz",
+        "size_bytes": 9338158,
+        "declared_checksum": "md5:8937c28e0841f468fef1199935fb0926",
+        "filename_center_separation_arcsec": 2.31342954
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J141855.6+524527",
+      "ra_deg": 214.7316666667,
+      "dec_deg": 52.7577222222,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "photo-z",
+      "appendix_comment_marker": "(d)",
+      "bundle_metadata": {
+        "filename": "CEERS141856+524528.tar.gz",
+        "size_bytes": 9330974,
+        "declared_checksum": "md5:e991fb4e495ee4fe2b57076567daf34b",
+        "filename_center_separation_arcsec": 3.63662165
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J141937.5+525125",
+      "ra_deg": 214.906375,
+      "dec_deg": 52.8572138889,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "lens model",
+      "appendix_comment_marker": "",
+      "bundle_metadata": {
+        "filename": "CEERS141938+525126.tar.gz",
+        "size_bytes": 8736783,
+        "declared_checksum": "md5:5d1f4d5144d0f16319874a17c3c1108c",
+        "filename_center_separation_arcsec": 4.25691943
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.90642-52.8572.png",
+          "separation_arcsec": 0.10985446
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.906463-52.857977.png",
+          "separation_arcsec": 2.75385132
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.90762-52.85764.png",
+          "separation_arcsec": 3.11076463
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.904919-52.857478.png",
+          "separation_arcsec": 3.30462199
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.905731-52.856368.png",
+          "separation_arcsec": 3.35154938
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.907322-52.858183.png",
+          "separation_arcsec": 4.05080214
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.907318-52.856243.png",
+          "separation_arcsec": 4.05193333
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.905705-52.858283.png",
+          "separation_arcsec": 4.1151226
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.906712-52.855949.png",
+          "separation_arcsec": 4.61214648
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.90833-52.856667.png",
+          "separation_arcsec": 4.68350652
+        },
+        {
+          "filename": "astrodeep_jw01345-o004_t024_nircam_clear-214.904238-52.856807.png",
+          "separation_arcsec": 4.87068199
+        }
+      ],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J142031.8+525822",
+      "ra_deg": 215.1325,
+      "dec_deg": 52.9730277778,
+      "table_1_high_confidence": true,
+      "table_4_exclusion_reason": "-",
+      "appendix_comment_marker": "(h)",
+      "bundle_metadata": {
+        "filename": "CEERS142032+525823.tar.gz",
+        "size_bytes": 8004741,
+        "declared_checksum": "md5:98f7c8c7580355f3d499e57fcbcf2b9a",
+        "filename_center_separation_arcsec": 1.80933773
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    },
+    {
+      "system": "CEERS J142021.4+525543",
+      "ra_deg": 215.0895,
+      "dec_deg": 52.9286444444,
+      "table_1_high_confidence": false,
+      "table_4_exclusion_reason": "lens model",
+      "appendix_comment_marker": "",
+      "bundle_metadata": {
+        "filename": "CEERS142021+525543.tar.gz",
+        "size_bytes": 8795659,
+        "declared_checksum": "md5:988776fc6e6a382a98ecfd479c7ef931",
+        "filename_center_separation_arcsec": 4.34188627
+      },
+      "prior_center_matches_within_1_arcsec": [],
+      "released_webb_centers_within_5_arcsec": [
+        {
+          "filename": "astrodeep_jw06368-o047_t055_nircam_clear-215.089154-52.927678.png",
+          "separation_arcsec": 3.55930255
+        },
+        {
+          "filename": "astrodeep_jw06368-o047_t055_nircam_clear-215.089961-52.927643.png",
+          "separation_arcsec": 3.74143483
+        }
+      ],
+      "dima_table2_centers_within_1_arcsec": [],
+      "binary_label_added": null,
+      "blind_test_admitted": false
+    }
+  ],
+  "labels_added": 0,
+  "images_opened": 0,
+  "new_model_fits": 0
+}

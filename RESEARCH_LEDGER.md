@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 11:30 p.m. PST — audit published Webb exclusions and prior exposure
+- [Ferrami Appendix A audit](docs/webb-external-labels-v1/FERRAMI-APPENDIX-A.md): 16/16 catalog rows mapped to declared FITS bundles; 11 exclusions do not establish non-lenses. Two excluded centers align within 0.41″ of Dima graded entries (A and C). The Grade A entry appears in a prior Gravscope input table. No binary labels, blind controls, fits or scores added. Checked GitHub; no new verified owner instructions. Archive remains verified.
+
 ## 2026-12-04, 10:30 p.m. PST — test the HSC inspection catalog against Webb metadata
 - [Reproducible coordinate join](docs/webb-external-labels-v1/HSC-WEBB-OVERLAP.md): 9,921 grade-zero optical rows versus 614,015 Webb cutout centers. Two COSMOS matches inside 0.25″, each with two inspectors; zero of 992 grade-zero rows with at least four inspectors match inside 5″. Spherical tree and haversine counts agree. No optical labels transferred, no independent tests added, and no model fit. Archive checksum remains verified. Checked main, issues, PRs and comments; no new verified owner instructions.
 
