@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T00:27:37.326Z",
-  "valid_until": "2026-12-05T01:50:00.000Z",
+  "observed_at": "2026-12-05T01:33:34.886Z",
+  "valid_until": "2026-12-05T02:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,17 +16,23 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Stage the published Webb archive",
+      "title": "Resume the published Webb archive transfer",
       "state": "working",
-      "detail": "The staging job still reports running; its checksum receipt is pending."
+      "detail": "The same-cache continuation is running. Last logged before timeout: 23.89 of 40.79 GB (58.6%). Final checksum pending."
     },
     {
-      "title": "Verify external training labels",
+      "title": "Build an independent test set",
       "state": "queued",
-      "detail": "10 training positives verified. Training negatives and both independent test classes are missing."
+      "detail": "Four PEARLS controls are regression-only; the CEERS comparison was previously opened for coverage QA. Zero admitted blind test labels."
     }
   ],
   "results": [
+    {
+      "title": "Checked prior use of five published Webb controls",
+      "detail": "Four PEARLS sources were previously scored; one CEERS source was previously opened. None can be used as a blind holdout.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-HOLDOUT.md",
+      "at": "2026-12-05T01:33:34.886Z"
+    },
     {
       "title": "Verified 10 published Webb training positives",
       "detail": "84 rows checked: 10 accepted train positives, 74 nulls, zero train negatives and zero independent test labels. No fit.",
@@ -50,12 +56,6 @@
       "detail": "333 agreed; 86 disagreements stay unlabeled. The extended-lens depth diagnostic found a real confound, not a new lens.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.8/README.md",
       "at": "2026-12-04T21:30:00.819Z"
-    },
-    {
-      "title": "Full first-pass review: 419 matched Webb images",
-      "detail": "48 native follow-up views; five of six training lenses have brightness/depth comparisons. No definitive labels or new lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.7/README.md",
-      "at": "2026-12-04T20:36:02.563Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T01:30:00.000Z",
-  "next_wake": "2026-12-05T01:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T02:30:00.000Z",
+  "next_wake": "2026-12-05T02:30:00.000Z"
 }
