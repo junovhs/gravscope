@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "scope": "Zenodo 19147582 v1 archive intake only; not science labels or an archive release",
+  "archive_sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+  "metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "counts": {
+    "metadata_rows": 614015,
+    "metadata_rows_passed_structural_checks": 614014,
+    "distinct_sha256_of_passing_metadata_rows": 614005,
+    "source_malformed_metadata_rows": 1,
+    "exact_duplicate_groups": 9
+  },
+  "exclusions": [
+    {
+      "basename": "cosmos_jw01727-o004_t010_nircam_clear-149.9436178874143-2.557793323350308.png",
+      "archive_member": "training_images/cosmos_jw01727-o004_t010_nircam_clear-149.9436178874143-2.557793323350308.png",
+      "stage": "png_too_short",
+      "reason": "Publisher PNG contains only the signature and IHDR. No IDAT pixel data or IEND.",
+      "source_size": 33,
+      "source_sha256": "08f5729546b4770947970755b5c24a139cd164b6c9d328b6b5e3f9a74d81974a",
+      "keep_original_archive_and_metadata": true
+    }
+  ],
+  "must_link_exact_duplicate_groups": [
+    {
+      "sha256": "4c498319885997db9c8d03702407a871ac12e23203e016b15b3f7a2158e31eb3",
+      "basenames": [
+        "cosmos_jw01727-o093_t069_nircam_clear-150.0631698073362-2.1876471267137623.png",
+        "astrodeep_jw01727-o093_t069_nircam_clear-150.06317-2.187647.png"
+      ]
+    },
+    {
+      "sha256": "235f9d4ba2d346bb6ae7e909d993430d82381532b1a9f40e3e529a0823b34ce2",
+      "basenames": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.13940606713376-2.183121315828612.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.139403-2.183123.png"
+      ]
+    },
+    {
+      "sha256": "ac2fcf923b358b274b9b6614bdefff93c1e82037b4f3055b4125cabba63a08ee",
+      "basenames": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.13699240819008-2.165742653030052.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.136995-2.165743.png"
+      ]
+    },
+    {
+      "sha256": "4d286cd783958c8252cba464956ae7e59c894c4e98149927b1c4fa711af43e75",
+      "basenames": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.14383722759226-2.162606474195765.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.14384-2.16261.png"
+      ]
+    },
+    {
+      "sha256": "bd50a0bd914d4d5dfbd3fe3be00da849cb5debd99e3bfecbe4fc3c9b5c6d263f",
+      "basenames": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.14293106748735-2.1651959958519646.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.142929-2.165192.png"
+      ]
+    },
+    {
+      "sha256": "45daf353a1b856fa5e020c9ca7d60d7dc9cc4bc21fbdd9b819dda654b47b60f1",
+      "basenames": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.12859608953653-2.169075361784404.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.128594-2.169074.png"
+      ]
+    },
+    {
+      "sha256": "0226839f58270e96ff0d375109ddea574a395ae4ac96b0dc1523633fe161ba09",
+      "basenames": [
+        "astrodeep_jw01727-o156_t077_nircam_clear-150.129337-2.185275.png",
+        "cosmos_jw01727-o156_t077_nircam_clear-150.12933751694885-2.185274978130853.png"
+      ]
+    },
+    {
+      "sha256": "4ee4f4ad310e49b0439474aae3e086ba8bca7377cbef52c043ec03f6ee29331a",
+      "basenames": [
+        "astrodeep_jw01727-o156_t077_nircam_clear-150.121547-2.17816.png",
+        "cosmos_jw01727-o156_t077_nircam_clear-150.121547595847-2.1781601684587835.png"
+      ]
+    },
+    {
+      "sha256": "bcbe5f75f985b8ac50ac05f13efc484578d6b504a8dc938454aff246745818bc",
+      "basenames": [
+        "astrodeep_jw01727-o156_t077_nircam_clear-150.113993-2.175477.png",
+        "cosmos_jw01727-o156_t077_nircam_clear-150.11398937067648-2.1754757758430125.png"
+      ]
+    }
+  ]
+}

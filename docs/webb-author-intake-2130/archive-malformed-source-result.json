@@ -1,0 +1,44 @@
+{
+  "source": "https://zenodo.org/records/19147582/files/training_images.zip",
+  "range_requests": [
+    {
+      "content_range": "bytes 665049248-665049277/40792004415",
+      "bytes": 30,
+      "sha256": "8b4f7d234993599f7b262ad3bc7b97a039371094b11d568e5b5496e2b6416c5c"
+    },
+    {
+      "content_range": "bytes 665049278-665049370/40792004415",
+      "bytes": 93,
+      "sha256": "b904bdd3839a39aa4a428b19e3871e430f89888ce61bc4f7f7714ba33b3a8406"
+    },
+    {
+      "content_range": "bytes 665049399-665049428/40792004415",
+      "bytes": 30,
+      "sha256": "a8d1f79007feaaf27e9dbceeae3769642a4a64327b0e3765ded8ecb170325b6c"
+    }
+  ],
+  "total_range_bytes": 153,
+  "member": "training_images/cosmos_jw01727-o004_t010_nircam_clear-149.9436178874143-2.557793323350308.png",
+  "local_header_offset": 665049248,
+  "flags": 0,
+  "method": 8,
+  "extra_bytes": 28,
+  "compressed_size": 30,
+  "member_size": 33,
+  "member_crc32": "c491b258",
+  "member_sha256": "08f5729546b4770947970755b5c24a139cd164b6c9d328b6b5e3f9a74d81974a",
+  "member_hex": "89504e470d0a1a0a0000000d49484452000000e0000000e00802000000954ffdb6",
+  "png_ihdr": [
+    224,
+    224,
+    8,
+    2,
+    0,
+    0,
+    0
+  ],
+  "png_ihdr_crc_ok": true,
+  "has_idat": false,
+  "has_iend": false,
+  "pixel_decode_attempted": false
+}
