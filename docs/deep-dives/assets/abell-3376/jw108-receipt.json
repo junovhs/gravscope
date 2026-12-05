@@ -1,0 +1,66 @@
+{
+  "sia_url": "https://irsa.ipac.caltech.edu/SIA?COLLECTION=euclid_dr1_wide_DpdMerBksMosaic&POS=POLYGON+90.06057035+-39.97849682+90.33896965+-39.97849682+90.33872594+-39.85849703+90.06081406+-39.85849703&MAXREC=600",
+  "center": [
+    90.19977,
+    -39.91858
+  ],
+  "tile": "102029877",
+  "vis_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029877/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102029877-B1FD24_20250810T220259.802617Z_00.00.fits",
+  "vis_ranges": [
+    [
+      923756160,
+      931436159
+    ],
+    [
+      931436160,
+      939116159
+    ],
+    [
+      939116160,
+      946796159
+    ],
+    [
+      946796160,
+      954476159
+    ],
+    [
+      954476160,
+      962156159
+    ],
+    [
+      962156160,
+      969836159
+    ],
+    [
+      969836160,
+      977516159
+    ],
+    [
+      977516160,
+      985196159
+    ],
+    [
+      985196160,
+      992876159
+    ],
+    [
+      992876160,
+      1000556159
+    ]
+  ],
+  "native_shape": [
+    1000,
+    1000
+  ],
+  "valid_finite_nonzero": 0.997058,
+  "vis_sha256": "881bc735013762340a7b0d494d5d7098872767748f35fefdefc99bb3edaf435c",
+  "mask_audit": "none on native stamp; finite/nonzero statistic only",
+  "optical_url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=90.19977&dec=-39.91858&layer=ls-dr10&bands=r&pixscale=0.262&size=382",
+  "optical_shape": [
+    382,
+    382
+  ],
+  "vis_wcs": "WCSAXES =                    2 / Number of coordinate axes                      CRPIX1  =               4092.0 / Pixel coordinate of reference point            CRPIX2  =              -2428.0 / Pixel coordinate of reference point            PC1_1   =  -2.777777777778E-05 / Coordinate transformation matrix element       PC2_2   =   2.777777777778E-05 / Coordinate transformation matrix element       CDELT1  =                  1.0 / [deg] Coordinate increment at reference point  CDELT2  =                  1.0 / [deg] Coordinate increment at reference point  CUNIT1  = 'deg'                / Units of coordinate increment and value        CUNIT2  = 'deg'                / Units of coordinate increment and value        CTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           CTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               CRVAL1  =           90.0697068 / [deg] Coordinate value at reference point      CRVAL2  =                -40.0 / [deg] Coordinate value at reference point      LONPOLE =                180.0 / [deg] Native longitude of celestial pole       LATPOLE =                -40.0 / [deg] Native latitude of celestial pole        MJDREF  =                  0.0 / [d] MJD of fiducial time                       RADESYS = 'ICRS'               / Equatorial coordinate system                   END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ",
+  "decam_wcs": "WCSAXES =                    2 / Number of coordinate axes                      CRPIX1  =                191.5 / Pixel coordinate of reference point            CRPIX2  =                191.5 / Pixel coordinate of reference point            PC1_1   = -7.2777777777778E-05 / Coordinate transformation matrix element       PC2_2   =  7.2777777777778E-05 / Coordinate transformation matrix element       CDELT1  =                  1.0 / [deg] Coordinate increment at reference point  CDELT2  =                  1.0 / [deg] Coordinate increment at reference point  CUNIT1  = 'deg'                / Units of coordinate increment and value        CUNIT2  = 'deg'                / Units of coordinate increment and value        CTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           CTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               CRVAL1  =             90.19977 / [deg] Coordinate value at reference point      CRVAL2  =            -39.91858 / [deg] Coordinate value at reference point      LONPOLE =                180.0 / [deg] Native longitude of celestial pole       LATPOLE =            -39.91858 / [deg] Native latitude of celestial pole        MJDREF  =                  0.0 / [d] MJD of fiducial time                       RADESYS = 'ICRS'               / Equatorial coordinate system                   END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ",
+  "decam_fits_sha256": "146933d02fdd102a74eb1ad5fdfff03e77408bd4217740a16d0c0ee2120f14eb"
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Zoom into Abell 3376, a merger of galaxy clusters in Columba, and reveal its giant radio arcs in a registered Euclid, DECam and MeerKAT portrait.">
+<title>Abell 3376 · A collision written in radio waves · Gravscope</title>
+<link rel="stylesheet" href="../status.css?v=20261203-8">
+<link rel="stylesheet" href="abell-3376.css">
+<script defer src="vendor/openseadragon-6.1.1.min.js"></script>
+<script defer src="abell-3376.js"></script>
+</head>
+<body class="abell">
+<header class="site-header">
+ <div class="topbar">
+  <a class="brand" href="../"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">JWST &amp; Euclid Open Search</span></a>
+  <nav class="links" aria-label="Primary navigation">
+   <a href="../case-studies.html" aria-current="page">Cosmic 100</a><a href="../gallery.html">Gallery</a>
+   <a href="../live-search.html">Live Search</a><a href="../how-it-works.html">How It Works</a>
+   <a href="https://github.com/junovhs/gravscope">GitHub</a>
+  </nav>
+ </div>
+</header>
+<main>
+<article>
+ <header class="abell-intro">
+  <p class="abell-eyebrow">Abell 3376 <span aria-hidden="true">/</span> Columba</p>
+  <h1>A collision written<br> in radio waves</h1>
+  <p>Two galaxy clusters passed through each other hundreds of millions of years ago. Today, two enormous arcs of radio emission trace the aftermath. The galaxies between them are just the part we can see in ordinary light.</p>
+ </header>
+
+ <section class="abell-wide" aria-labelledby="explorer-title">
+  <h2 id="explorer-title" class="abell-sr">Explore Abell 3376</h2>
+  <figure class="abell-viewer">
+   <div class="abell-sky">
+    <img id="sky-fallback" src="assets/abell-3376/radio-1536.webp" srcset="assets/abell-3376/radio-768.webp 768w, assets/abell-3376/radio-1536.webp 1536w" sizes="(max-width: 1400px) 100vw, 1400px" width="1536" height="864" alt="Two curved, blue radio relics on opposite sides of a dense field of galaxies and stars.">
+    <div id="sky-viewer" aria-label="Zoomable image of Abell 3376" hidden></div>
+   </div>
+   <div class="abell-controls" id="sky-controls" hidden>
+    <div class="abell-radio">
+     <button id="radio-toggle" type="button" aria-pressed="true">Radio reveal</button>
+     <div class="abell-range">
+      <span aria-hidden="true">Optical / IR</span>
+      <input id="radio-amount" type="range" min="0" max="100" value="100" aria-label="MeerKAT radio reveal" aria-valuetext="100% radio reveal">
+      <span aria-hidden="true">+ Radio</span>
+     </div>
+    </div>
+    <div class="abell-zoom" aria-label="Zoom controls" role="group">
+     <button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-reset">Full frame</button>
+    </div>
+   </div>
+   <figcaption>Blue shows the strength of the MeerKAT radio signal in this rendering. The galaxies and stars come from Euclid and DECam. Drag to pan and scroll or pinch to zoom.</figcaption>
+  </figure>
+  <div class="abell-bookmarks" id="bookmarks" role="group" aria-label="Jump to a feature" hidden>
+   <button type="button" data-bookmark="east" data-reveal="100" aria-pressed="false">Eastern relic</button>
+   <button type="button" data-bookmark="west" data-reveal="100" aria-pressed="false">Western relic</button>
+   <button type="button" data-bookmark="jet" data-reveal="100" aria-pressed="false">MRC 0600−399</button>
+   <button type="button" data-bookmark="jw108" data-reveal="0" aria-pressed="false">JW108</button>
+   <button type="button" data-bookmark="pair" data-reveal="0" aria-pressed="false">Perpendicular spirals</button>
+  </div>
+  <p class="abell-tour-caption" id="tour-caption" aria-live="polite" hidden></p>
+  <noscript><p class="abell-tour-caption">The composite above is available as a full-size download below.</p></noscript>
+ </section>
+
+ <div class="abell-story">
+  <section aria-labelledby="relics-title">
+   <h2 id="relics-title">The waves kept going</h2>
+   <p>The arcs are known as radio relics. Think of a sonic boom stretched across millions of light-years. As the clusters passed through each other, shocks traveled outward through the hot gas between their galaxies. Near the shocks, fast-moving electrons spiral around magnetic fields and give off radio waves. The two arcs span a region roughly two megaparsecs across, about six and a half million light-years. <a href="https://academic.oup.com/pasj/article/75/Supplement_1/S97/6554020">MeerKAT relic study</a></p>
+   <details><summary>What the X-rays say about the shocks</summary>
+    <p>Suzaku detected a jump in gas temperature and brightness across the western relic and measured a shock speed of about Mach 2.8 there. It found a weaker shock to the east, near a notch in the eastern relic. The study estimated that the cluster cores passed one another roughly 600 million years ago. <a href="https://doi.org/10.1051/0004-6361/201732496">Urdampilleta and colleagues, 2018</a></p>
+   </details>
+  </section>
+  <section aria-labelledby="jet-title">
+   <h2 id="jet-title">A jet takes a right turn</h2>
+   <p>At the center of MRC 0600−399, a supermassive black hole powers two narrow jets. In MeerKAT images, both jets turn sharply. Researchers found that the bends line up with the boundary where cooler, denser gas meets hotter gas. Their observations and simulations suggest that a magnetic field running along that boundary guides the jets sideways. <a href="https://www.nature.com/articles/s41586-021-03434-1">Chibueze and colleagues, 2021</a></p>
+  </section>
+  <section aria-labelledby="galaxies-title">
+   <h2 id="galaxies-title">Two more things to look for</h2>
+   <p>JW108 is a galaxy that has been losing gas as it moves through the cluster. MUSE observations show a tail in the red light emitted by hydrogen, while ultraviolet images show star formation sharply truncated in its disk. The Euclid close-up shows the galaxy’s nearly edge-on stellar disk. <a href="https://doi.org/10.1051/0004-6361/202450302">Ultraviolet and MUSE observations of JW108</a></p>
+   <p>Near the middle of the portrait, two spiral galaxies sit almost at right angles, just 24 arcseconds apart on the sky. Their published redshifts, about 0.0496 and 0.0486, place them in the same broad slice of the universe. A third spiral sits just below them.</p>
+   <details><summary>Find the spirals in SIMBAD and NED</summary>
+    <p>The upright spiral is 2MASX J06010776−4001449. The inclined one is 2MASX J06010723−4002079. The third is LEDA 590895, at redshift 0.0448. The values in the main text are from NED. SIMBAD gives 0.04873 for the inclined spiral. <a href="assets/abell-3376/pair-catalog-check.json">Positions, catalog queries, and source rows</a></p>
+   </details>
+  </section>
+ </div>
+
+ <section class="abell-wide abell-resolution" aria-labelledby="resolution-title">
+  <div class="abell-story">
+   <h2 id="resolution-title">What Euclid brings into focus</h2>
+   <p>Put the same patch of sky under both telescopes. Euclid samples the scene at 0.10 arcseconds per pixel, compared with 0.262 for DECam. That gives Euclid about 2.6 times as many samples across the same frame. In the close-ups, fine structure in the galaxy’s light and small companions become easier to pick out.</p>
+  </div>
+  <div class="abell-comparison">
+   <div class="abell-bookmarks" id="comparison-controls" role="group" aria-label="Choose a comparison target" hidden>
+    <button type="button" data-target="jw108" aria-pressed="true">JW108</button>
+    <button type="button" data-target="mrc0600" aria-pressed="false">MRC 0600−399</button>
+   </div>
+   <figure>
+    <div class="abell-stamps" id="stamp-stage">
+     <img id="stamp-decam" src="assets/abell-3376/jw108-decam.webp" alt="JW108 observed in the DECam r band" width="1000" height="1000" loading="lazy">
+     <img id="stamp-euclid" src="assets/abell-3376/jw108-vis.webp" alt="JW108 observed with Euclid VIS" width="1000" height="1000" loading="lazy">
+     <span class="abell-divider" hidden></span>
+    </div>
+    <label class="abell-range abell-wipe" id="comparison-slider" hidden>
+     <span aria-hidden="true">DECam</span><input id="stamp-amount" aria-label="Reveal Euclid VIS in the comparison" type="range" min="0" max="100" value="55"><span aria-hidden="true">Euclid VIS</span>
+    </label>
+    <figcaption id="stamp-caption">JW108 · Matched 100″ × 100″ fields. Euclid VIS uses its native 1,000 × 1,000 samples. The DECam r-band image was registered onto the same display grid from 382 × 382 samples.</figcaption>
+   </figure>
+   <div class="abell-downloads" aria-label="Comparison image downloads">
+    <a id="download-vis" href="assets/abell-3376/jw108-vis.webp" download>Euclid native cutout</a>
+    <a id="download-decam" href="assets/abell-3376/jw108-decam-native.webp" download>DECam native cutout</a>
+    <a id="stamp-receipt" href="assets/abell-3376/jw108-receipt.json">Cutout provenance</a>
+   </div>
+  </div>
+ </section>
+
+ <div class="abell-story">
+  <section aria-labelledby="making-title">
+   <h2 id="making-title">Making the portrait</h2>
+   <p>The field is one degree wide, about two full Moons across. We started by framing the two bright cluster cores. Once we placed the radio map over those galaxies, the arcs showed how much farther the story extended. We widened the view until both relics had sky around their tips.</p>
+   <p>In 2010, Chandra’s image brought together X-rays, radio from the VLA, and light from the Digitized Sky Survey. A later MeerKAT study mapped the relics in finer detail. Here, Euclid’s optical and infrared images let you zoom from the full collision down to individual galaxies in the same view. <a href="https://chandra.si.edu/photo/2010/a3376/more.html">Chandra’s 2010 images</a> · <a href="https://academic.oup.com/pasj/article/75/Supplement_1/S97/6554020">MeerKAT’s view of Abell 3376</a></p>
+   <details><summary>Data, processing, and the eight-tile receipt</summary>
+    <dl>
+     <dt>Field</dt><dd>60′ × 33.75′. TAN projection centered at ICRS 90.39409148°, −40.01575470°, with position angle 71.6524°. The 8K grid samples 0.46875″ per pixel.</dd>
+     <dt>Optical and infrared</dt><dd>Euclid VIS provides the fine luminance detail. DECam g and r supply blue and green. Red combines DECam z and r with Euclid NISP H and J. The registered Y band provides an additional reference for restoring missing or saturated optical pixels.</dd>
+     <dt>Radio</dt><dd>MeerKAT L-band Stokes I continuum at 1.284 GHz. A 15″ beam reveals the diffuse relics and a 7.4″ × 7.3″ beam adds detail around compact sources and jets. Radio brightness is stretched and displayed as a blue tint. Some compact emission was selectively dimmed in the display grade.</dd>
+     <dt>Coverage and cleanup</dt><dd>99.74% of pixels on the 8K science grid are finite in all seven optical and IR planes. The export uses the registered alternate bands for gaps and for 80 reviewed display repairs, including the nine marked during review.</dd>
+     <dt>Euclid MER tile IDs</dt><dd>102029324, 102029325, 102029876, 102029877, 102029878, 102029879, 102030434, 102030435.</dd>
+    </dl>
+    <p><a href="assets/abell-3376/receipt.json">Read the WCS, coverage, source queries, and checksums</a>.</p>
+   </details>
+   <p class="abell-credit">This work uses Data Release 1 from ESA’s Euclid mission through NASA/IPAC IRSA, DECam observations, and radio data from the SARAO MeerKAT Galaxy Cluster Legacy Survey. Composite and interactive processing by Gravscope. <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid DR1</a> · <a href="https://www.legacysurvey.org/dr10/description/">Legacy Surveys DR10</a> · <a href="https://archive-gw-1.kat.ac.za/public/repository/10.48479/7epd-w356/index.html">MeerKAT archive</a></p>
+  </section>
+  <section class="abell-final" aria-labelledby="download-title">
+   <h2 id="download-title">Take the whole field with you</h2>
+   <p>All three files cover the final 60′ × 33.75′ field at 7,680 × 4,320 pixels.</p>
+   <div class="abell-downloads">
+    <a href="assets/abell-3376/abell-3376-60-8k.png" download>8K lossless master · PNG</a>
+    <a href="assets/abell-3376/abell-3376-wallpaper.jpg" download>8K wallpaper · JPEG</a>
+    <a href="assets/abell-3376/abell-3376-optical-8k.webp" download>8K optical / IR · WebP</a>
+   </div>
+  </section>
+ </div>
+</article>
+</main>
+<footer class="site-footer"><p>Gravscope processes and shares imagery from public astronomical observations.</p></footer>
+</body>
+</html>
