@@ -1,6 +1,6 @@
 {
   "title": "The Gravscope Cosmic 100",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "completion_rule": "Complete only when a prior-art and newest-data feasibility approved, evidence-backed visual experience and case study are published. Known phenomena count; scientific novelty claims require independent validation. Related challenges require distinct contributions.",
   "entries": [
     {
@@ -805,6 +805,16 @@
       "lead": "Established time-domain alert brokers",
       "format": "Time",
       "status": "planned"
+    },
+    {
+      "id": 101,
+      "track": "established",
+      "phenomenon": "Two colliding galaxy clusters send out shock waves traced by giant radio arcs",
+      "lead": "Abell 3376",
+      "format": "Wide + Reveal",
+      "status": "complete",
+      "related_case_study": "deep-dives/abell-3376.html",
+      "receipt": "docs/deep-dives/assets/abell-3376/native-receipt.json"
     }
   ]
 }

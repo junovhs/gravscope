@@ -29,10 +29,11 @@
 <section class="band c100-hero" aria-labelledby="page-title"><div class="wrap">
 <p class="kicker blue">GRAVSCOPE · THE COSMIC 100</p><h1 id="page-title">100 extraordinary things<br>the universe does.</h1>
 <p class="c100-lede">We want to show you things you never imagined you could actually see. A nebula vanishing. Stars leaving tails behind them. A distant explosion appearing again because gravity bent its light. One carefully researched visual experience at a time, we aim to document 100 extraordinary cosmic phenomena using real observations.</p>
-<div class="c100-progress"><div><strong>0<span> / 100</span></strong><p>Phenomena documented</p></div><p>This is our aspiration, not a claim of 100 discoveries. Known phenomena and dramatic upgrades to older images are welcome. We seek the best available observational data, not merely a bigger export. A box is checked only when a validated visual story is published.</p></div>
-<progress value="0" max="100" aria-label="Zero of 100 phenomena documented"></progress>
-<div class="c100-tracks"><div><b>85</b><span>Known phenomena</span></div><div><b>10</b><span>Bounded investigations</span></div><div><b>5</b><span>Opportunistic longshots</span></div></div>
+<div class="c100-progress"><div><strong>1<span> / 100</span></strong><p>Phenomena documented</p></div><p>Our goal is to document 100 phenomena with real astronomical observations. We check a box when we publish a visual story backed by evidence.</p></div>
+<progress value="1" max="100" aria-label="One of 100 phenomena documented"></progress>
+<div class="c100-tracks" aria-label="Registry entries by track"><div><b>86</b><span>Known phenomena</span></div><div><b>10</b><span>Bounded investigations</span></div><div><b>5</b><span>Opportunistic longshots</span></div></div>
 <p class="c100-mission">The Cosmic 100 is our independent <a href="https://github.com/junovhs/gravscope/tree/main/sidequest">Sidequest</a>. Our primary mission remains <a href="live-search.html">discovering a genuinely useful gravitational lens</a>. The two tracks remain separate.</p></div></section>
+<section class="band c100-first" aria-labelledby="abell-feature"><div class="wrap"><p class="kicker blue">FIRST PHENOMENON DOCUMENTED · ABELL 3376</p><h2 id="abell-feature">Two galaxy clusters collided. The shock waves kept going.</h2><p>Two vast arcs of radio emission trace the aftermath. Use the slider to bring the MeerKAT signal into view, then zoom from the entire collision down to individual galaxies at Euclid’s native sampling.</p><div class="btn-row"><a class="btn primary" href="deep-dives/abell-3376.html">Explore Abell 3376</a><a class="btn" href="#cosmic-101">See the registry entry</a></div></div></section>
 <section class="band c100-first"><div class="wrap"><p class="kicker gold">FIRST LEAD · PRIOR-ART REVIEW</p><h2>The nebula that keeps disappearing.</h2><p>McNeil's Nebula in Orion repeatedly brightens and fades as its young illuminating star changes. We aim to compare dated optical observations with a modern high-resolution portrait. Excellent existing imagery, including Euclid's 2024 release, is the benchmark. We are checking whether newer public data or a meaningful chronological reveal can surpass the best previous treatment. No new portrait or discovery is claimed yet.</p><div class="btn-row"><a class="btn primary" href="#cosmic-001">Challenge 001</a><a class="btn" href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/cosmic-001-mcneils-nebula.md">Read the review</a></div></div></section>
 <section class="band c100-registry" id="cosmic-list"><div class="wrap">
 <div class="band-head"><div><h2>The challenge list</h2><p>Example targets are leads, not pre-approved imaging jobs. A better target can be substituted after review.</p></div><a class="text-link" href="cosmic-100.json">Registry (JSON)</a></div>
@@ -40,6 +41,8 @@
 <div class="c100-controls" id="c100-controls" hidden><label for="c100-search">Find a phenomenon</label><input type="search" id="c100-search" placeholder="Light echo, nebula, target name"><button class="btn" type="button" id="c100-expand">Expand all</button><span id="c100-match" role="status"></span></div>
 <p class="c100-key">Time = multi-epoch · Wide = large-format portrait · Reveal = wavelength or hidden structure · Close-up = extraordinary meaning even at small angular scale.</p>
 <!-- cosmic-100:registry:start -->
+<details class="c100-group" open><summary><span class="c100-range">101</span><strong>Galaxy cluster collisions</strong><span class="c100-count">1/1</span></summary><ol class="c100-list" start="101">
+<li id="cosmic-101" class="c100-entry" data-status="complete"><span class="c100-check" role="img" aria-label="Documented"></span><span class="c100-id">101</span><div><strong>Two colliding galaxy clusters send out shock waves traced by giant radio arcs</strong><small>Abell 3376 · <a href="deep-dives/abell-3376.html">Case study and explorer</a> · <a href="deep-dives/assets/abell-3376/native-receipt.json">Native mosaic receipt</a></small></div><span class="c100-format">Wide + Reveal</span><span class="c100-state">Documented</span></li></ol></details>
 <details class="c100-group" open><summary><span class="c100-range">001–020</span><strong>Extraordinary changes and structures</strong><span class="c100-count">0/20</span></summary><ol class="c100-list" start="1">
 <li id="cosmic-001" class="c100-entry" data-status="review"><span class="c100-check" aria-label="Not yet documented"></span><span class="c100-id">001</span><div><strong>Watch an entire nebula disappear</strong><small>McNeil&#39;s Nebula (V1647 Ori) · <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/cosmic-001-mcneils-nebula.md">Review receipt</a></small></div><span class="c100-format">Time</span><span class="c100-state">Prior-art review</span></li>
 <li id="cosmic-002" class="c100-entry" data-status="planned"><span class="c100-check" aria-label="Not yet documented"></span><span class="c100-id">002</span><div><strong>Watch a newborn star launch material that crashes into earlier ejecta</strong><small>HH 34</small></div><span class="c100-format">Time</span><span class="c100-state">To explore</span></li>
@@ -152,7 +155,7 @@
 <section class="band" id="case-studies" aria-labelledby="existing-cases-title">
  <div class="wrap">
   <div class="band-head">
-   <div><h2 id="existing-cases-title">Our existing case studies</h2><p>The stories that led to the Cosmic 100. They remain available but are not counted until their specific challenge is validated.</p></div>
+   <div><h2 id="existing-cases-title">Case studies</h2><p>Explore the observations and the stories behind each image.</p></div>
   </div>
   <div class="gallery-grid portrait-grid">
    <figure class="visual-card portrait-card">
@@ -160,7 +163,7 @@
     <figcaption>
      <span class="visual-kicker">EUCLID + DECAM + MEERKAT</span>
      <strong>Abell 3376</strong>
-     <p>Two vast radio arcs trace the aftermath of a collision between galaxy clusters. Zoom into the field and bring the radio signal into view.</p>
+     <p>Two vast radio arcs trace the aftermath of a collision between galaxy clusters. Explore the 36,000 × 20,250 pixel mosaic and bring the MeerKAT radio signal into view.</p>
      <a href="deep-dives/abell-3376.html">Explore Abell 3376</a>
     </figcaption>
    </figure>
