@@ -1,0 +1,14 @@
+{
+  "staged_rows": 84,
+  "distinct_hashes": 84,
+  "source_constraint_matches": 0,
+  "assigned_splits": [
+    "train"
+  ],
+  "positive_rows": 10,
+  "negative_rows": 0,
+  "pre_patch_unit_tests": 13,
+  "pre_patch_failures": 1,
+  "post_patch_unit_tests": 13,
+  "post_patch_failures": 0
+}

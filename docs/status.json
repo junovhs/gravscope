@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T18:33:06.459Z",
-  "valid_until": "2026-12-05T19:50:00.000Z",
+  "observed_at": "2026-12-05T19:31:06.163Z",
+  "valid_until": "2026-12-05T20:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Apply source exclusions and prevent duplicate leakage",
+      "title": "Enforce archive exclusions before bulk sampling",
       "state": "queued",
-      "detail": "Archive audit finished: one malformed publisher file excluded from intake; nine exact duplicate pairs recorded. Future reads still require validated inputs."
+      "detail": "The corpus validator now refuses identical bytes assigned to competing system IDs. The release-specific exclusions still need a check before bulk sampling."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Stopped duplicate images from inflating system counts",
+      "detail": "The new regression failed on the old gate and passed after the fix. All 13 tests pass. No changes to the 84 staged rows or scientific labels.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/EXACT-IMAGE-SYSTEM-IDENTITY.md",
+      "at": "2026-12-05T19:31:06.163Z"
+    },
     {
       "title": "Verified every ZIP member and isolated one source defect",
       "detail": "614,028 of 614,029 passed framing checks. Zenodo's original contains the same header-only PNG. Nine exact duplicate pairs must stay together when splitting the dataset.",
@@ -50,12 +56,6 @@
       "detail": "All three sampled blocks matched the original Zenodo range downloads on every read. This does not clear the full archive. No scores or training.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-isolation-and-ranges.md",
       "at": "2026-12-05T15:34:41.429Z"
-    },
-    {
-      "title": "Started an isolated comparison of cache reads",
-      "detail": "The Linux test will report actual digests and block differences without opening PNGs or changing the archive.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
-      "at": "2026-12-05T14:30:12.714Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T19:30:00.000Z",
-  "next_wake": "2026-12-05T19:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T20:30:00.000Z",
+  "next_wake": "2026-12-05T20:30:00.000Z"
 }

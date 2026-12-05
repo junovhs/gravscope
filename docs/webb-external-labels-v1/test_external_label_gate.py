@@ -61,4 +61,37 @@ class GateTest(unittest.TestCase):
         self.assertTrue(got['structural_gate_pass'])
         self.assertEqual(got['accepted_unique_systems_by_split']['train'], {'0': 1, '1': 1})
 
+
+    def test_identical_digest_cannot_count_as_distinct_systems(self):
+        # The identical rendering and a different claimed system both appear
+        # in otherwise self-consistent published evidence records.
+        alias = dict(self.rows[1], image_id='alias', physical_system_id='claimed-distinct-system')
+        self.rows.append(alias)
+        self.evidence['alias'] = dict(self.evidence['example1'], source_row_id='alias',
+                                      physical_system_id=alias['physical_system_id'])
+        alternate = dict(self.rows[1], image_id='another-render', sha256='c'*64)
+        self.rows.append(alternate)
+        self.evidence['another-render'] = dict(self.evidence['example1'], image_sha256='c'*64)
+        got = self.r()
+        self.assertFalse(got['structural_gate_pass'])
+        self.assertEqual(got['issues']['image_digest_multiple_physical_system_ids'], 1)
+        self.assertEqual(got['accepted_unique_systems_by_split']['train'], {'0': 1, '1': 0})
+        self.assertEqual(got['accepted_unique_systems_by_split']['test'], {'0': 1, '1': 1})
+
+    def test_control_distinct_digest_and_system_count_twice(self):
+        another = dict(self.rows[1], image_id='another', sha256='c'*64, physical_system_id='another-system')
+        self.rows.append(another)
+        self.evidence['another'] = dict(self.evidence['example1'], source_row_id='another',
+                                        image_sha256=another['sha256'], physical_system_id=another['physical_system_id'])
+        got = self.r()
+        self.assertTrue(got['structural_gate_pass'])
+        self.assertEqual(got['accepted_unique_systems_by_split']['train'], {'0': 1, '1': 2})
+
+    def test_identical_alias_for_same_system_counts_once(self):
+        self.rows.append(dict(self.rows[1], image_id='same-system-alias'))
+        self.evidence['same-system-alias'] = dict(self.evidence['example1'])
+        got = self.r()
+        self.assertTrue(got['structural_gate_pass'])
+        self.assertEqual(got['accepted_unique_systems_by_split']['train'], {'0': 1, '1': 1})
+
 if __name__=='__main__':unittest.main(verbosity=2)
