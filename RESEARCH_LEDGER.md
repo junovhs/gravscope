@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 9:30 a.m. PST — verify archive bytes at the point of use
+- [Whole-stream result and member audit](docs/webb-author-intake-2130/archive-verified-members.md): Python and GNU agreed with both expected hashes over one 40,792,004,415-byte stream; all three independent range anchors also matched. Started one read-only member audit that validates the actual buffers passed to the ZIP parser. Neither the previously unidentified member failure nor the earlier inconsistent reads are resolved. No new owner GitHub directive; no training or scoring.
+
 ## 2026-12-05, 8:30 a.m. PST — compare independent checksum tools on the same bytes
 - [Same-stream diagnostic](docs/webb-author-intake-2130/archive-shared-stream.md): the earlier Python and GNU whole-file checks read the archive separately. Ran four small fixtures, then started one read-only Linux pass that feeds the same buffers to both implementations. The archive and the training gate remain blocked. No new owner directive found on GitHub.
 

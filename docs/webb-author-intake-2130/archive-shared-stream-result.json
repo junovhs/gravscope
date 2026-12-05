@@ -1,0 +1,44 @@
+{
+  "bytes_read": 40792004415,
+  "bytes_sent": {
+    "sha256": 40792004415,
+    "md5": 40792004415
+  },
+  "blocks": 2432,
+  "block_size": 16777216,
+  "file_identity_unchanged": true,
+  "python_digests": {
+    "sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+    "md5": "4c43d1b50c308eb9ff18a00882977ffa"
+  },
+  "gnu_stdin_digests": {
+    "sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+    "md5": "4c43d1b50c308eb9ff18a00882977ffa"
+  },
+  "expected_digests": {
+    "sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+    "md5": "4c43d1b50c308eb9ff18a00882977ffa"
+  },
+  "implementations_agree": true,
+  "pass_matches_reference": true,
+  "independent_range_checks": [
+    {
+      "block": 1416,
+      "sha256": "1518a4e9c561ea43dbdd1ff3948b692bc2a10242ede27446977a9d7fc8f8d187",
+      "match": true
+    },
+    {
+      "block": 1852,
+      "sha256": "220d53f9cb3681e5821ecda5da14b12451085d128493d194c0bb35c3d1ec0a1b",
+      "match": true
+    },
+    {
+      "block": 1898,
+      "sha256": "b5261248e99669084d176f8d7482636fdfaba27a1ffd4b877dcdd7f0a52ad246",
+      "match": true
+    }
+  ],
+  "archive_released": false,
+  "zip_members_opened": 0,
+  "cache_writes": 0
+}
