@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T08:37:06.709Z",
-  "valid_until": "2026-12-05T09:50:00.000Z",
+  "observed_at": "2026-12-05T09:31:27.973Z",
+  "valid_until": "2026-12-05T10:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -23,10 +23,16 @@
     {
       "title": "Verify independent labels and sky separation",
       "state": "queued",
-      "detail": "Nine Webb parent identifiers span both catalogues. Next: trace valid footprints and independent labels before freezing a split."
+      "detail": "The four-band bounds expose 619 links missed by center matching. Verified negatives and independent labeled tests are still missing."
     }
   ],
   "results": [
+    {
+      "title": "Mapped nominal four-band Webb coverage overlap",
+      "detail": "914 parent pairs overlap, including 619 not linked by the 1″ center test. No split certified; no model fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-FOOTPRINT-OVERLAP.md",
+      "at": "2026-12-05T09:31:27.973Z"
+    },
     {
       "title": "Measured split overlap across 614,015 Webb centers",
       "detail": "Nine parent identifiers span both catalogues. Found 3,173 cross-parent center pairs within 1″, including 2,057 cross-catalogue pairs. No fit.",
@@ -50,12 +56,6 @@
       "detail": "Replays reproduced only 43/58 with four options or 48/58 using A/B/C. No labels added or model fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-VOTE-RECONCILIATION.md",
       "at": "2026-12-05T05:28:18.926Z"
-    },
-    {
-      "title": "Full Webb image archive verified",
-      "detail": "614,015 catalogued images in the verified download. No new training or scores.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-staging-verified.md",
-      "at": "2026-12-05T04:55:03.3969368Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T09:30:00.000Z",
-  "next_wake": "2026-12-05T09:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T10:30:00.000Z",
+  "next_wake": "2026-12-05T10:30:00.000Z"
 }
