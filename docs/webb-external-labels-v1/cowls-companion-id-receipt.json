@@ -1,0 +1,336 @@
+{
+  "source": "https://zenodo.org/records/19147582/files/COSMOS_cat.csv",
+  "bytes": 33716286,
+  "official_md5": "842d07cd0e0cc7710254e2bb321a67ff",
+  "sha256": "59323b111deab9143c994d418d076693ccd9032b772a918c12cc2c827996249b",
+  "rows": 399980,
+  "schema": [
+    "tile",
+    "kron1_area",
+    "kron2_area",
+    "seg_area",
+    "warn_flag",
+    "RA",
+    "DEC"
+  ],
+  "has_explicit_source_id": false,
+  "candidate_count": 6,
+  "coordinate_comparisons": 4799760,
+  "results": [
+    {
+      "cowls_code": "COSJ100051+015724",
+      "cowls_source_id_from_cowls_only": "279838",
+      "dima_filename": "cosmos_jw01727-o143_t119_nircam_clear-150.2159076393082-1.9568151882600484.png",
+      "companion_from_cowls": {
+        "nearest": {
+          "csv_row_zero_based": 334830,
+          "separation_arcsec": 0.0717308400200097,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "2271.177067362774",
+            "kron2_area": "11731.286504973004",
+            "seg_area": "7761.0",
+            "warn_flag": "0",
+            "RA": "150.2159076393082",
+            "DEC": "1.9568151882600484"
+          }
+        },
+        "exact_float_coordinate_rows": 0,
+        "counts": {
+          "1e-05": 0,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 12
+        }
+      },
+      "companion_from_dima": {
+        "nearest": {
+          "csv_row_zero_based": 334830,
+          "separation_arcsec": 0.0,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "2271.177067362774",
+            "kron2_area": "11731.286504973004",
+            "seg_area": "7761.0",
+            "warn_flag": "0",
+            "RA": "150.2159076393082",
+            "DEC": "1.9568151882600484"
+          }
+        },
+        "exact_float_coordinate_rows": 1,
+        "counts": {
+          "1e-05": 1,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 12
+        }
+      },
+      "nearest_companion_row_same": true
+    },
+    {
+      "cowls_code": "COSJ100048+015412",
+      "cowls_source_id_from_cowls_only": "272080",
+      "dima_filename": "cosmos_jw01727-o143_t119_nircam_clear-150.20328263048657-1.903483221868392.png",
+      "companion_from_cowls": {
+        "nearest": {
+          "csv_row_zero_based": 327675,
+          "separation_arcsec": 0.02667458268511046,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "1722.6912841708215",
+            "kron2_area": "8898.198781874082",
+            "seg_area": "3794.0",
+            "warn_flag": "0",
+            "RA": "150.20328263048657",
+            "DEC": "1.903483221868392"
+          }
+        },
+        "exact_float_coordinate_rows": 0,
+        "counts": {
+          "1e-05": 0,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 2,
+          "5.0": 9
+        }
+      },
+      "companion_from_dima": {
+        "nearest": {
+          "csv_row_zero_based": 327675,
+          "separation_arcsec": 0.0,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "1722.6912841708215",
+            "kron2_area": "8898.198781874082",
+            "seg_area": "3794.0",
+            "warn_flag": "0",
+            "RA": "150.20328263048657",
+            "DEC": "1.903483221868392"
+          }
+        },
+        "exact_float_coordinate_rows": 1,
+        "counts": {
+          "1e-05": 1,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 2,
+          "5.0": 10
+        }
+      },
+      "nearest_companion_row_same": true
+    },
+    {
+      "cowls_code": "COSJ100045+014712",
+      "cowls_source_id_from_cowls_only": "255925",
+      "dima_filename": "cosmos_jw01727-o146_t128_nircam_clear-150.18916031153847-1.786761045468943.png",
+      "companion_from_cowls": {
+        "nearest": {
+          "csv_row_zero_based": 312032,
+          "separation_arcsec": 0.04029050895812061,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "1975.101968326318",
+            "kron2_area": "10201.972976892135",
+            "seg_area": "20639.0",
+            "warn_flag": "0",
+            "RA": "150.18916031153847",
+            "DEC": "1.786761045468943"
+          }
+        },
+        "exact_float_coordinate_rows": 0,
+        "counts": {
+          "1e-05": 0,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 9
+        }
+      },
+      "companion_from_dima": {
+        "nearest": {
+          "csv_row_zero_based": 312032,
+          "separation_arcsec": 0.0,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "1975.101968326318",
+            "kron2_area": "10201.972976892135",
+            "seg_area": "20639.0",
+            "warn_flag": "0",
+            "RA": "150.18916031153847",
+            "DEC": "1.786761045468943"
+          }
+        },
+        "exact_float_coordinate_rows": 1,
+        "counts": {
+          "1e-05": 1,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 9
+        }
+      },
+      "nearest_companion_row_same": true
+    },
+    {
+      "cowls_code": "COSJ100021+014915",
+      "cowls_source_id_from_cowls_only": "255614",
+      "dima_filename": "cosmos_jw01727-o140_t104_nircam_clear-150.09075302154858-1.8211150347955525.png",
+      "companion_from_cowls": {
+        "nearest": {
+          "csv_row_zero_based": 311781,
+          "separation_arcsec": 0.09218884755297159,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "1019.3335293264266",
+            "kron2_area": "5265.152527512535",
+            "seg_area": "6155.0",
+            "warn_flag": "0",
+            "RA": "150.09075302154858",
+            "DEC": "1.8211150347955525"
+          }
+        },
+        "exact_float_coordinate_rows": 0,
+        "counts": {
+          "1e-05": 0,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 7
+        }
+      },
+      "companion_from_dima": {
+        "nearest": {
+          "csv_row_zero_based": 311781,
+          "separation_arcsec": 0.0,
+          "record": {
+            "tile": "A9",
+            "kron1_area": "1019.3335293264266",
+            "kron2_area": "5265.152527512535",
+            "seg_area": "6155.0",
+            "warn_flag": "0",
+            "RA": "150.09075302154858",
+            "DEC": "1.8211150347955525"
+          }
+        },
+        "exact_float_coordinate_rows": 1,
+        "counts": {
+          "1e-05": 1,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 7
+        }
+      },
+      "nearest_companion_row_same": true
+    },
+    {
+      "cowls_code": "COSJ095959+020105",
+      "cowls_source_id_from_cowls_only": "245097",
+      "dima_filename": "cosmos_jw01727-o131_t071_nircam_clear-149.99996089140555-2.0183157455861664.png",
+      "companion_from_cowls": {
+        "nearest": {
+          "csv_row_zero_based": 293228,
+          "separation_arcsec": 0.09382152567429221,
+          "record": {
+            "tile": "A8",
+            "kron1_area": "3356.830029835436",
+            "kron2_area": "17338.998087992954",
+            "seg_area": "3393.0",
+            "warn_flag": "0",
+            "RA": "149.99996089140555",
+            "DEC": "2.0183157455861664"
+          }
+        },
+        "exact_float_coordinate_rows": 0,
+        "counts": {
+          "1e-05": 0,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 7
+        }
+      },
+      "companion_from_dima": {
+        "nearest": {
+          "csv_row_zero_based": 293228,
+          "separation_arcsec": 0.0,
+          "record": {
+            "tile": "A8",
+            "kron1_area": "3356.830029835436",
+            "kron2_area": "17338.998087992954",
+            "seg_area": "3393.0",
+            "warn_flag": "0",
+            "RA": "149.99996089140555",
+            "DEC": "2.0183157455861664"
+          }
+        },
+        "exact_float_coordinate_rows": 1,
+        "counts": {
+          "1e-05": 1,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 7
+        }
+      },
+      "nearest_companion_row_same": true
+    },
+    {
+      "cowls_code": "COSJ095846+020304",
+      "cowls_source_id_from_cowls_only": "170580",
+      "dima_filename": "cosmos_jw01727-o116_t008_nircam_clear-149.69221201148764-2.0513660080257377.png",
+      "companion_from_cowls": {
+        "nearest": {
+          "csv_row_zero_based": 202028,
+          "separation_arcsec": 0.030622512319429578,
+          "record": {
+            "tile": "A6",
+            "kron1_area": "1786.7276001693306",
+            "kron2_area": "9228.964876907698",
+            "seg_area": "11635.0",
+            "warn_flag": "0",
+            "RA": "149.69221201148764",
+            "DEC": "2.0513660080257377"
+          }
+        },
+        "exact_float_coordinate_rows": 0,
+        "counts": {
+          "1e-05": 0,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 7
+        }
+      },
+      "companion_from_dima": {
+        "nearest": {
+          "csv_row_zero_based": 202028,
+          "separation_arcsec": 0.0,
+          "record": {
+            "tile": "A6",
+            "kron1_area": "1786.7276001693306",
+            "kron2_area": "9228.964876907698",
+            "seg_area": "11635.0",
+            "warn_flag": "0",
+            "RA": "149.69221201148764",
+            "DEC": "2.0513660080257377"
+          }
+        },
+        "exact_float_coordinate_rows": 1,
+        "counts": {
+          "1e-05": 1,
+          "0.25": 1,
+          "0.5": 1,
+          "1.0": 1,
+          "5.0": 7
+        }
+      },
+      "nearest_companion_row_same": true
+    }
+  ],
+  "labels_admitted": 0,
+  "model_fits": 0,
+  "new_scores": 0
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "code": "COSJ100051+015724",
+    "band": "F277W",
+    "git_blob": "3f5681f81cef8be45eff3848a49896c4e51c9837",
+    "size_bytes": 354240,
+    "shape": [
+      209,
+      209
+    ],
+    "wcs_cards": {},
+    "pixel_scale_card": null,
+    "header_keywords": [
+      "SIMPLE",
+      "BITPIX",
+      "NAXIS",
+      "NAXIS1",
+      "NAXIS2",
+      "EXTEND"
+    ],
+    "pixel_values_decoded": false
+  },
+  {
+    "code": "COSJ100048+015412",
+    "band": "F444W",
+    "git_blob": "02f52bef4a9d65999aaf28a11768b59fe928a834",
+    "size_bytes": 354240,
+    "shape": [
+      209,
+      209
+    ],
+    "wcs_cards": {},
+    "pixel_scale_card": null,
+    "header_keywords": [
+      "SIMPLE",
+      "BITPIX",
+      "NAXIS",
+      "NAXIS1",
+      "NAXIS2",
+      "EXTEND"
+    ],
+    "pixel_values_decoded": false
+  },
+  {
+    "code": "COSJ100045+014712",
+    "band": "F277W",
+    "git_blob": "b132e683a815d159d3e569f542daa5a0a45c7544",
+    "size_bytes": 354240,
+    "shape": [
+      209,
+      209
+    ],
+    "wcs_cards": {},
+    "pixel_scale_card": null,
+    "header_keywords": [
+      "SIMPLE",
+      "BITPIX",
+      "NAXIS",
+      "NAXIS1",
+      "NAXIS2",
+      "EXTEND"
+    ],
+    "pixel_values_decoded": false
+  },
+  {
+    "code": "COSJ100021+014915",
+    "band": "F150W",
+    "git_blob": "0cfb74995fc89babc159118acf8a70c491470c6e",
+    "size_bytes": 1408320,
+    "shape": [
+      419,
+      419
+    ],
+    "wcs_cards": {},
+    "pixel_scale_card": null,
+    "header_keywords": [
+      "SIMPLE",
+      "BITPIX",
+      "NAXIS",
+      "NAXIS1",
+      "NAXIS2",
+      "EXTEND"
+    ],
+    "pixel_values_decoded": false
+  },
+  {
+    "code": "COSJ095959+020105",
+    "band": "F277W",
+    "git_blob": "e81ad5d71309498783eb4aa9f98659dcadf15b7f",
+    "size_bytes": 354240,
+    "shape": [
+      209,
+      209
+    ],
+    "wcs_cards": {},
+    "pixel_scale_card": null,
+    "header_keywords": [
+      "SIMPLE",
+      "BITPIX",
+      "NAXIS",
+      "NAXIS1",
+      "NAXIS2",
+      "EXTEND"
+    ],
+    "pixel_values_decoded": false
+  },
+  {
+    "code": "COSJ095846+020304",
+    "band": "F277W",
+    "git_blob": "a1781ed9d78aedf659e83edc6db9a5767f1f04de",
+    "size_bytes": 354240,
+    "shape": [
+      209,
+      209
+    ],
+    "wcs_cards": {},
+    "pixel_scale_card": "0.06",
+    "header_keywords": [
+      "SIMPLE",
+      "BITPIX",
+      "NAXIS",
+      "NAXIS1",
+      "NAXIS2",
+      "PIXSCALE"
+    ],
+    "pixel_values_decoded": false
+  }
+]
