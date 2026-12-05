@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 2:30 p.m. PST — verify the COWLS companion-catalog bridge
+- [Source bridge and primary FITS headers](docs/webb-external-labels-v1/COWLS-SOURCE-BRIDGE.md): 4,799,760 coordinate comparisons. Each of six Dima cutout centers has a unique exact companion-catalog row, also nearest to the corresponding COWLS target and in the same tile. The companion table carries no stable source ID; none of the six published primary-band FITS files supplies a celestial WCS. No transfer of labels, model fit, scores, or new verified GitHub directives.
+
 ## 2026-12-05, 1:30 p.m. PST — crossmatch six unanimous COWLS assessments
 - [Exact metadata crossmatch](docs/webb-external-labels-v1/COWLS-UNANIMOUS-X-JOIN.md): compared six published unanimous X targets with all 614,015 Dima metadata centers. Each had one COSMOS center within 0.25″ (0.027″–0.094″). Retained all alternatives within 5″. Source-ID and reviewed-input equivalence remain unverified, and all six are training-side only. No new verified GitHub directive, label admission, fit or scores.
 
