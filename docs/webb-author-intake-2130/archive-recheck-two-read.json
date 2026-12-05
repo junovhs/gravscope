@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "expected_bytes": 40792004415,
+  "expected_sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+  "official_md5": "4c43d1b50c308eb9ff18a00882977ffa",
+  "first": {
+    "bytes_read": 40792004415,
+    "sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+    "md5": "4c43d1b50c308eb9ff18a00882977ffa",
+    "descriptor_unchanged": true,
+    "path_unchanged": true
+  },
+  "second": {
+    "bytes_read": 40792004415,
+    "sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+    "md5": "4c43d1b50c308eb9ff18a00882977ffa",
+    "descriptor_unchanged": true,
+    "path_unchanged": true
+  },
+  "same_stat_across_reads": true,
+  "piece_bytes": 67108864,
+  "piece_counts": [
+    608,
+    608
+  ],
+  "differential_piece_indices": [],
+  "archive_changed_by_job": false,
+  "zip_members_opened_during_hash_checks": 0
+}

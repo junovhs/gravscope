@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T12:29:40.199Z",
-  "valid_until": "2026-12-05T13:50:00.000Z",
-  "state": "working",
+  "observed_at": "2026-12-05T13:33:23.443Z",
+  "valid_until": "2026-12-05T14:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Recheck the cached Webb archive",
-      "state": "working",
-      "detail": "The earlier checksum passed, but the follow-up SHA-256 did not match. Two read-only checksum passes are queued before any further use."
+      "title": "Resolve inconsistent archive checksums",
+      "state": "blocked",
+      "detail": "Two full reads matched both digests, but a later SHA-256 gate still failed. Cached archive remains on hold."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified inconsistent Webb cache read results",
+      "detail": "Two full reads matched both digests. The next verification gate failed again. No archive writes, scores or model fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
+      "at": "2026-12-05T13:33:23.443Z"
+    },
     {
       "title": "Stopped archive processing on a checksum mismatch",
       "detail": "The follow-up read did not match the pinned SHA-256. Double-checking on Linux without writing to the cache. No fit.",
@@ -50,12 +56,6 @@
       "detail": "914 parent pairs overlap, including 619 not linked by the 1″ center test. No split certified; no model fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-FOOTPRINT-OVERLAP.md",
       "at": "2026-12-05T09:31:27.973Z"
-    },
-    {
-      "title": "Measured split overlap across 614,015 Webb centers",
-      "detail": "Nine parent identifiers span both catalogues. Found 3,173 cross-parent center pairs within 1″, including 2,057 cross-catalogue pairs. No fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-PARENT-PROXIMITY.md",
-      "at": "2026-12-05T08:37:06.709Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T13:30:00.000Z",
-  "next_wake": "2026-12-05T13:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T14:30:00.000Z",
+  "next_wake": "2026-12-05T14:30:00.000Z"
 }

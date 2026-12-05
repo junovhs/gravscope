@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 5:30 a.m. PST — record inconsistent archive verification outcomes
+- [Recheck receipt](docs/webb-author-intake-2130/png-integrity-check.md): two exact full-length reads matched pinned SHA-256 and publisher MD5; all 608 piece hashes agreed between them. A subsequent full SHA-256 gate in the same job failed before member reads. Cache remains on hold; cause unknown. No overwrite, fit, score, label or new verified repo instruction.
+
 ## 2026-12-05, 4:30 a.m. PST — stop on a cache checksum discrepancy
 - [Archive status](docs/webb-author-intake-2130/png-integrity-check.md): localization stopped before member reads when staged SHA-256 differed from the pin. The earlier full-member pass is preserved. Dispatched a read-only two-pass SHA-256, publisher MD5 and byte-count comparison on Linux; no cache overwrite or replacement download. No new verified GitHub instructions, fits, or scores.
 
