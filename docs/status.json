@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T01:33:34.886Z",
-  "valid_until": "2026-12-05T02:50:00.000Z",
+  "observed_at": "2026-12-05T02:28:54.381Z",
+  "valid_until": "2026-12-05T03:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -21,12 +21,18 @@
       "detail": "The same-cache continuation is running. Last logged before timeout: 23.89 of 40.79 GB (58.6%). Final checksum pending."
     },
     {
-      "title": "Build an independent test set",
+      "title": "Verify vote labels against the model inputs",
       "state": "queued",
-      "detail": "Four PEARLS controls are regression-only; the CEERS comparison was previously opened for coverage QA. Zero admitted blind test labels."
+      "detail": "Five unanimous non-lens votes matched archive filenames, but all five vote images differ from the 224-pixel inputs. No training negatives admitted."
     }
   ],
   "results": [
+    {
+      "title": "Verified the original vote images for five filename matches",
+      "detail": "58 released label names recovered by removing a duplicate suffix. Five unanimous subjects have separate 400-pixel vote renders; none is identical to the archive input. No fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-VOTING.md",
+      "at": "2026-12-05T02:28:54.381Z"
+    },
     {
       "title": "Checked prior use of five published Webb controls",
       "detail": "Four PEARLS sources were previously scored; one CEERS source was previously opened. None can be used as a blind holdout.",
@@ -50,12 +56,6 @@
       "detail": "19 remain smooth provisional comparisons. Compact and extended strata still lack good matches; no new fit or lens.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.9/README.md",
       "at": "2026-12-04T22:32:06.176Z"
-    },
-    {
-      "title": "Two independent dispositions for all 419 Webb comparisons",
-      "detail": "333 agreed; 86 disagreements stay unlabeled. The extended-lens depth diagnostic found a real confound, not a new lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.8/README.md",
-      "at": "2026-12-04T21:30:00.819Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T02:30:00.000Z",
-  "next_wake": "2026-12-05T02:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T03:30:00.000Z",
+  "next_wake": "2026-12-05T03:30:00.000Z"
 }
