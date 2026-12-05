@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T00:26:19.748Z",
-  "valid_until": "2026-12-05T01:02:19.748Z",
-  "state": "working",
+  "observed_at": "2026-12-05T00:27:37.326Z",
+  "valid_until": "2026-12-05T01:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -21,12 +21,18 @@
       "detail": "The staging job still reports running; its checksum receipt is pending."
     },
     {
-      "title": "Check published Webb training labels",
-      "state": "working",
-      "detail": "Verifying 10 exact COWLS II model references and checking split eligibility before any fit."
+      "title": "Verify external training labels",
+      "state": "queued",
+      "detail": "10 training positives verified. Training negatives and both independent test classes are missing."
     }
   ],
   "results": [
+    {
+      "title": "Verified 10 published Webb training positives",
+      "detail": "84 rows checked: 10 accepted train positives, 74 nulls, zero train negatives and zero independent test labels. No fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-II.md",
+      "at": "2026-12-05T00:27:37.326Z"
+    },
     {
       "title": "Training-label gate and external catalog checks completed",
       "detail": "84 rows checked, zero recorded negatives, and zero matches from 2,580 Grade X records. No model fit.",
@@ -50,15 +56,9 @@
       "detail": "48 native follow-up views; five of six training lenses have brightness/depth comparisons. No definitive labels or new lens.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.7/README.md",
       "at": "2026-12-04T20:36:02.563Z"
-    },
-    {
-      "title": "419 matched Webb images prepared; first 126 reviewed",
-      "detail": "68 provisional ordinary, 32 lookalikes, 26 low-information or unresolved. No model fit or new lens.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.6/README.md",
-      "at": "2026-12-04T19:35:59.090Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 57,
   "agents": [
     {
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T00:30:00.000Z",
-  "next_wake": "2026-12-05T00:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T01:30:00.000Z",
+  "next_wake": "2026-12-05T01:30:00.000Z"
 }

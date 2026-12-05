@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 4:30 p.m. PST — verify published COWLS II training labels
+- [Evidence registry and gate receipt](docs/webb-external-labels-v1/COWLS-II.md): matched ten exact author cutouts to external model-backed training references. The 84-row manifest has ten accepted train positives, 74 nulls, zero train negatives, and no independent test labels. Seven gate tests passed, but the actual data gate correctly blocked training. No scores, visual judgments, or scientific verdict. The separate archive transfer remained active without a new verified byte count.
+
 ## 2026-12-04, 3:30 p.m. PST — external training-label verification
 - [Provenance gate](docs/webb-external-labels-v1/README.md): 84 rows checked, 10 prior positives, 74 nulls, zero binary negatives; structural gate fails with no pinned label registry. All 2,580 ECLIPSE X objects had zero cutout-center and released parent-footprint matches. The exact Euclid Q1 candidate CSV contained zero X. No model fit, scores, or scientific verdict; archive stage still active.
 
