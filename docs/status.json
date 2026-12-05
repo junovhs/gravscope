@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T15:34:41.429Z",
-  "valid_until": "2026-12-05T16:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-05T16:32:49.310Z",
+  "valid_until": "2026-12-05T17:50:00.000Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Resolve inconsistent archive checksums",
-      "state": "blocked",
-      "detail": "All 72 focused reads matched Zenodo. The earlier whole-archive reads still disagree; archive stays blocked."
+      "title": "Compare checksum tools on one archive read",
+      "state": "working",
+      "detail": "Linux is running a single read-only pass so Python and GNU hash the same buffers. Archive remains blocked."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Started a controlled same-stream checksum test",
+      "detail": "Four small fixtures passed. This Linux check separates the bytes read from how they are hashed. No archive members are being opened.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-shared-stream.md",
+      "at": "2026-12-05T16:32:49.310Z"
+    },
     {
       "title": "Verified all 72 focused range reads",
       "detail": "All three sampled blocks matched the original Zenodo range downloads on every read. This does not clear the full archive. No scores or training.",
@@ -50,12 +56,6 @@
       "detail": "The follow-up read did not match the pinned SHA-256. Double-checking on Linux without writing to the cache. No fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
       "at": "2026-12-05T12:29:40.199Z"
-    },
-    {
-      "title": "Completed the first member-level Webb archive pass",
-      "detail": "The archive hash matched. 614,028 of 614,029 members passed the structural check; nine exact duplicate groups. No scores or fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
-      "at": "2026-12-05T11:34:14.442Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T16:30:00.000Z",
-  "next_wake": "2026-12-05T16:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T17:30:00.000Z",
+  "next_wake": "2026-12-05T17:30:00.000Z"
 }

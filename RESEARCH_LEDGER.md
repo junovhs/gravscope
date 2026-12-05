@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 8:30 a.m. PST — compare independent checksum tools on the same bytes
+- [Same-stream diagnostic](docs/webb-author-intake-2130/archive-shared-stream.md): the earlier Python and GNU whole-file checks read the archive separately. Ran four small fixtures, then started one read-only Linux pass that feeds the same buffers to both implementations. The archive and the training gate remain blocked. No new owner directive found on GitHub.
+
 ## 2026-12-05, 7:30 a.m. PST — localize the conflicting archive reads
 - [Exact digest receipts and the follow-up](docs/webb-author-intake-2130/archive-isolation-and-ranges.md): three full Python passes disagreed despite unchanged file identity and byte count; GNU checksums matched expectations. Independently fetched only the three differing ranges from Zenodo and verified 72 of 72 targeted read results against those references. The local check does not clear the whole archive; cache remains blocked. No archive member reads, labels, fit or scoring. No new owner directive found in GitHub.
 
