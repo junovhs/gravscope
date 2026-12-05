@@ -35,7 +35,7 @@
       constrainDuringPan: true,
       maxZoomPixelRatio: 2,
       imageLoaderLimit: 8,
-      maxImageCacheCount: 80,
+      maxImageCacheCount: 64,
       gestureSettingsMouse: { clickToZoom: false },
     });
     let overlay;
@@ -73,8 +73,8 @@
     }));
 
     try {
-      const optical = await addLayer("optical");
-      overlay = await addLayer("radio");
+      const optical = await addLayer("optical-native");
+      overlay = await addLayer("radio-native");
       viewer.viewport.goHome(true);
       setReveal(100);
       fallback.hidden = true;
@@ -96,12 +96,17 @@
       const response = await fetch(asset("bookmarks.json"));
       if (!response.ok) return;
       const positions = await response.json();
+      const bookmarkScale = optical.getContentSize().x / (positions.referenceWidth ?? 7680);
       for (const button of buttons) {
         button.addEventListener("click", () => {
           const key = button.dataset.bookmark;
           const [x, y, w, h] = positions[key];
           viewer.viewport.fitBoundsWithConstraints(
-            optical.imageToViewportRectangle(x - w / 2, y - h / 2, w, h), motion.matches,
+            optical.imageToViewportRectangle(
+              (x - w / 2) * bookmarkScale, (y - h / 2) * bookmarkScale,
+              w * bookmarkScale, h * bookmarkScale,
+            ),
+            motion.matches,
           );
           animateReveal(Number(button.dataset.reveal));
           buttons.forEach((entry) => entry.setAttribute("aria-pressed", String(entry === button)));

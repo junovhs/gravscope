@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../status.css?v=20261203-8">
 <link rel="stylesheet" href="abell-3376.css">
 <script defer src="vendor/openseadragon-6.1.1.min.js"></script>
-<script defer src="abell-3376.js"></script>
+<script defer src="abell-3376.js?v=native"></script>
 </head>
 <body class="abell">
 <header class="site-header">
@@ -50,7 +50,7 @@
      <button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-reset">Full frame</button>
     </div>
    </div>
-   <figcaption>Blue shows the strength of the MeerKAT radio signal in this rendering. The galaxies and stars come from Euclid and DECam. Drag to pan and scroll or pinch to zoom.</figcaption>
+   <figcaption>Drag to pan and scroll or pinch to explore all 36,000 × 20,250 pixels at Euclid VIS’s 0.10″ sampling. The galaxies and stars come from Euclid and DECam. Blue shows the MeerKAT radio signal.</figcaption>
   </figure>
   <div class="abell-bookmarks" id="bookmarks" role="group" aria-label="Jump to a feature" hidden>
    <button type="button" data-bookmark="east" data-reveal="100" aria-pressed="false">Eastern relic</button>
@@ -121,13 +121,13 @@
    <p>In 2010, Chandra’s image brought together X-rays, radio from the VLA, and light from the Digitized Sky Survey. A later MeerKAT study mapped the relics in finer detail. Here, Euclid’s optical and infrared images let you zoom from the full collision down to individual galaxies in the same view. <a href="https://chandra.si.edu/photo/2010/a3376/more.html">Chandra’s 2010 images</a> · <a href="https://academic.oup.com/pasj/article/75/Supplement_1/S97/6554020">MeerKAT’s view of Abell 3376</a></p>
    <details><summary>Data, processing, and the eight-tile receipt</summary>
     <dl>
-     <dt>Field</dt><dd>60′ × 33.75′. TAN projection centered at ICRS 90.39409148°, −40.01575470°, with position angle 71.6524°. The 8K grid samples 0.46875″ per pixel.</dd>
+     <dt>Field</dt><dd>60′ × 33.75′. TAN projection centered at ICRS 90.39409148°, −40.01575470°, with position angle 71.6524°. The tiled explorer samples Euclid VIS at 0.10″ per pixel. The downloadable 8K grid samples 0.46875″ per pixel.</dd>
      <dt>Optical and infrared</dt><dd>Euclid VIS provides the fine luminance detail. DECam g and r supply blue and green. Red combines DECam z and r with Euclid NISP H and J. The registered Y band provides an additional reference for restoring missing or saturated optical pixels.</dd>
      <dt>Radio</dt><dd>MeerKAT L-band Stokes I continuum at 1.284 GHz. A 15″ beam reveals the diffuse relics and a 7.4″ × 7.3″ beam adds detail around compact sources and jets. Radio brightness is stretched and displayed as a blue tint. Some compact emission was selectively dimmed in the display grade.</dd>
      <dt>Coverage and cleanup</dt><dd>99.74% of pixels on the 8K science grid are finite in all seven optical and IR planes. The export uses the registered alternate bands for gaps and for 80 reviewed display repairs, including the nine marked during review.</dd>
      <dt>Euclid MER tile IDs</dt><dd>102029324, 102029325, 102029876, 102029877, 102029878, 102029879, 102030434, 102030435.</dd>
     </dl>
-    <p><a href="assets/abell-3376/receipt.json">Read the WCS, coverage, source queries, and checksums</a>.</p>
+    <p><a href="assets/abell-3376/receipt.json">Read the original WCS, coverage, source queries, and checksums</a>. <a href="assets/abell-3376/native-receipt.json">See the native mosaic and WebP tile details</a>.</p>
    </details>
    <p class="abell-credit">This work uses Data Release 1 from ESA’s Euclid mission through NASA/IPAC IRSA, DECam observations, and radio data from the SARAO MeerKAT Galaxy Cluster Legacy Survey. Composite and interactive processing by Gravscope. <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid DR1</a> · <a href="https://www.legacysurvey.org/dr10/description/">Legacy Surveys DR10</a> · <a href="https://archive-gw-1.kat.ac.za/public/repository/10.48479/7epd-w356/index.html">MeerKAT archive</a></p>
   </section>

@@ -1,0 +1,30 @@
+{
+  "target": "Abell 3376",
+  "field_arcmin": [
+    60,
+    33.75
+  ],
+  "pyramid_dimensions": [
+    36000,
+    20250
+  ],
+  "vis_arcsec_per_pixel": 0.1,
+  "wcs": "WCSAXES =                    2 / Number of coordinate axes                      \nCRPIX1  =              18000.5 / Pixel coordinate of reference point            \nCRPIX2  =              10125.5 / Pixel coordinate of reference point            \nPC1_1   = -2.6365678519822E-05 / Coordinate transformation matrix element       \nPC1_2   = -8.7439084202087E-06 / Coordinate transformation matrix element       \nPC2_1   = -8.7439084202087E-06 / Coordinate transformation matrix element       \nPC2_2   =  2.6365678519822E-05 / Coordinate transformation matrix element       \nCDELT1  =                  1.0 / [deg] Coordinate increment at reference point  \nCDELT2  =                  1.0 / [deg] Coordinate increment at reference point  \nCUNIT1  = 'deg'                / Units of coordinate increment and value        \nCUNIT2  = 'deg'                / Units of coordinate increment and value        \nCTYPE1  = 'RA---TAN'           / Right ascension, gnomonic projection           \nCTYPE2  = 'DEC--TAN'           / Declination, gnomonic projection               \nCRVAL1  =      90.394091478936 / [deg] Coordinate value at reference point      \nCRVAL2  =     -40.015754699645 / [deg] Coordinate value at reference point      \nLONPOLE =                180.0 / [deg] Native longitude of celestial pole       \nLATPOLE =     -40.015754699645 / [deg] Native latitude of celestial pole        \nMJDREF  =                  0.0 / [d] MJD of fiducial time                       \nRADESYS = 'ICRS'               / Equatorial coordinate system                   \nNAXIS   =                    2                                                  \nNAXIS1  =                36000                                                  \nNAXIS2  =                20250                                                  \nEND                                                                             \n",
+  "tile_size": 512,
+  "tile_overlap": 1,
+  "quality": 87,
+  "tile_format": "WebP",
+  "pyramids": {
+    "optical-native": {
+      "tile_count": 3818,
+      "total_tile_bytes": 120861400
+    },
+    "radio-native": {
+      "tile_count": 3818,
+      "total_tile_bytes": 121478046
+    }
+  },
+  "vis_native_finite_pct": 99.9366976680384,
+  "method": "Reprojected eight cached MER VIS tile strips onto the approved rotated TAN grid at native VIS sampling. Lightfield uses registered lower-resolution chroma and radio and the saved optical repairs. Optical and radio composites share the same VIS luminance and WCS. Lower pyramid levels are area-downsampled.",
+  "grade_sha256": "0ff5c947095ba359a926e913c4a7c382a44612774f86d13fc6171907b81d65f7"
+}
