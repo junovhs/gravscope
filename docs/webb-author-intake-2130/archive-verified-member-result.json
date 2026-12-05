@@ -1,0 +1,122 @@
+{
+  "complete": true,
+  "structurally_verified": false,
+  "members_listed": 614029,
+  "members_attempted": 614029,
+  "structural_passed": 614028,
+  "input_bytes": 40792004415,
+  "uncompressed_bytes_of_passing_members": 40893596321,
+  "filename_prefixes_of_passing_members": {
+    "astrodeep": 314449,
+    "cosmos": 299565,
+    "cowls-jwst-17-11.png": 1,
+    "cowls-jwst-17-16.png": 1,
+    "cowls-jwst-17-18.png": 1,
+    "cowls-jwst-17-19.png": 1,
+    "cowls-jwst-17-10.png": 1,
+    "cowls-jwst-17-17.png": 1,
+    "cowls-jwst-17-2.png": 1,
+    "cowls-jwst-17-20.png": 1,
+    "cowls-jwst-17-4.png": 1,
+    "cowls-jwst-17-6.png": 1,
+    "cowls-jwst-17-5.png": 1,
+    "cowls-jwst-17-24.png": 1,
+    "cowls-jwst-17-23.png": 1,
+    "cowls-jwst-17-9.png": 1
+  },
+  "file_identity_unchanged": true,
+  "archive_blocks": {
+    "unique_blocks_verified": 2432,
+    "read_attempts": 2434,
+    "input_bytes_read": 40815373950,
+    "total_manifest_blocks": 2432
+  },
+  "terminated": null,
+  "member_errors": [
+    {
+      "name": "training_images/cosmos_jw01727-o004_t010_nircam_clear-149.9436178874143-2.557793323350308.png",
+      "header_offset": 665049248,
+      "stored_size": 30,
+      "uncompressed_size": 33,
+      "stage": "png_too_short"
+    }
+  ],
+  "distinct_png_sha256": 614019,
+  "duplicate_groups": [
+    {
+      "sha256": "4c498319885997db9c8d03702407a871ac12e23203e016b15b3f7a2158e31eb3",
+      "members": [
+        "training_images/cosmos_jw01727-o093_t069_nircam_clear-150.0631698073362-2.1876471267137623.png",
+        "training_images/astrodeep_jw01727-o093_t069_nircam_clear-150.06317-2.187647.png"
+      ]
+    },
+    {
+      "sha256": "235f9d4ba2d346bb6ae7e909d993430d82381532b1a9f40e3e529a0823b34ce2",
+      "members": [
+        "training_images/cosmos_jw01727-o097_t085_nircam_clear-150.13940606713376-2.183121315828612.png",
+        "training_images/astrodeep_jw01727-o097_t085_nircam_clear-150.139403-2.183123.png"
+      ]
+    },
+    {
+      "sha256": "ac2fcf923b358b274b9b6614bdefff93c1e82037b4f3055b4125cabba63a08ee",
+      "members": [
+        "training_images/cosmos_jw01727-o097_t085_nircam_clear-150.13699240819008-2.165742653030052.png",
+        "training_images/astrodeep_jw01727-o097_t085_nircam_clear-150.136995-2.165743.png"
+      ]
+    },
+    {
+      "sha256": "4d286cd783958c8252cba464956ae7e59c894c4e98149927b1c4fa711af43e75",
+      "members": [
+        "training_images/cosmos_jw01727-o097_t085_nircam_clear-150.14383722759226-2.162606474195765.png",
+        "training_images/astrodeep_jw01727-o097_t085_nircam_clear-150.14384-2.16261.png"
+      ]
+    },
+    {
+      "sha256": "bd50a0bd914d4d5dfbd3fe3be00da849cb5debd99e3bfecbe4fc3c9b5c6d263f",
+      "members": [
+        "training_images/cosmos_jw01727-o097_t085_nircam_clear-150.14293106748735-2.1651959958519646.png",
+        "training_images/astrodeep_jw01727-o097_t085_nircam_clear-150.142929-2.165192.png"
+      ]
+    },
+    {
+      "sha256": "45daf353a1b856fa5e020c9ca7d60d7dc9cc4bc21fbdd9b819dda654b47b60f1",
+      "members": [
+        "training_images/cosmos_jw01727-o097_t085_nircam_clear-150.12859608953653-2.169075361784404.png",
+        "training_images/astrodeep_jw01727-o097_t085_nircam_clear-150.128594-2.169074.png"
+      ]
+    },
+    {
+      "sha256": "0226839f58270e96ff0d375109ddea574a395ae4ac96b0dc1523633fe161ba09",
+      "members": [
+        "training_images/astrodeep_jw01727-o156_t077_nircam_clear-150.129337-2.185275.png",
+        "training_images/cosmos_jw01727-o156_t077_nircam_clear-150.12933751694885-2.185274978130853.png"
+      ]
+    },
+    {
+      "sha256": "4ee4f4ad310e49b0439474aae3e086ba8bca7377cbef52c043ec03f6ee29331a",
+      "members": [
+        "training_images/astrodeep_jw01727-o156_t077_nircam_clear-150.121547-2.17816.png",
+        "training_images/cosmos_jw01727-o156_t077_nircam_clear-150.121547595847-2.1781601684587835.png"
+      ]
+    },
+    {
+      "sha256": "bcbe5f75f985b8ac50ac05f13efc484578d6b504a8dc938454aff246745818bc",
+      "members": [
+        "training_images/astrodeep_jw01727-o156_t077_nircam_clear-150.113993-2.175477.png",
+        "training_images/cosmos_jw01727-o156_t077_nircam_clear-150.11398937067648-2.1754757758430125.png"
+      ]
+    }
+  ],
+  "elapsed_seconds": 170.34,
+  "cache_writes": 0,
+  "extracted_files": 0,
+  "decoded_pixel_arrays": 0,
+  "labels_created": 0,
+  "model_fits": 0,
+  "new_scores": 0,
+  "archive_released": false,
+  "manifest_sha256": "c7267c5882c25dffbf8860f1ad214d98092ffa731892bdb9f305c1e6426e9447",
+  "manifest_artifact_sha256": "f972e8ba7922ee71465e5bcf6feec52aadd8141185fe1bae7397bf37cbe4621c",
+  "pinned_whole_archive_sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+  "final_block_bytes": 6592319
+}

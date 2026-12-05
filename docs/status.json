@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T17:32:09.877Z",
-  "valid_until": "2026-12-05T18:50:00.000Z",
-  "state": "working",
+  "observed_at": "2026-12-05T18:33:06.459Z",
+  "valid_until": "2026-12-05T19:50:00.000Z",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,17 +16,23 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify the bytes used to read archive members",
-      "state": "working",
-      "detail": "Python and GNU agreed on one full read. Linux is now checking each block before the ZIP parser uses it. Archive remains blocked."
+      "title": "Apply source exclusions and prevent duplicate leakage",
+      "state": "queued",
+      "detail": "Archive audit finished: one malformed publisher file excluded from intake; nine exact duplicate pairs recorded. Future reads still require validated inputs."
     },
     {
       "title": "Verify independent labels and sky separation",
-      "state": "queued",
-      "detail": "10 source-backed training positives, zero verified training negatives, and zero independent labeled test examples. No fit queued."
+      "state": "blocked",
+      "detail": "10 documented training positives, zero verified training negatives, zero independently labeled test examples. No fit or scoring."
     }
   ],
   "results": [
+    {
+      "title": "Verified every ZIP member and isolated one source defect",
+      "detail": "614,028 of 614,029 passed framing checks. Zenodo's original contains the same header-only PNG. Nine exact duplicate pairs must stay together when splitting the dataset.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-verified-members.md",
+      "at": "2026-12-05T18:33:06.459Z"
+    },
     {
       "title": "Verified one whole-file stream with Python and GNU",
       "detail": "Both implementations matched the expected checksums for all 40,792,004,415 streamed bytes. Earlier inconsistent reads are still unexplained. The member audit is underway.",
@@ -50,12 +56,6 @@
       "detail": "The Linux test will report actual digests and block differences without opening PNGs or changing the archive.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
       "at": "2026-12-05T14:30:12.714Z"
-    },
-    {
-      "title": "Verified inconsistent Webb cache read results",
-      "detail": "Two full reads matched both digests. The next verification gate failed again. No archive writes, scores or model fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
-      "at": "2026-12-05T13:33:23.443Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T18:30:00.000Z",
-  "next_wake": "2026-12-05T18:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T19:30:00.000Z",
+  "next_wake": "2026-12-05T19:30:00.000Z"
 }

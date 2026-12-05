@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 10:30 a.m. PST — resolve the member exception at its source
+- [Completed archive audit](docs/webb-author-intake-2130/archive-verified-members.md): 2,432 backing blocks verified, 614,029 file members attempted, 614,028 structural passes. Three public Zenodo ranges independently confirmed the only failed file was published as a 33-byte PNG header with no pixels. Registered one nondestructive intake exclusion and nine exact duplicate pairs for split control. Of 614,015 metadata rows, 614,014 passed framing and correspond to 614,005 distinct file hashes. No archive release, fit, score, or new verified GitHub directive.
+
 ## 2026-12-05, 9:30 a.m. PST — verify archive bytes at the point of use
 - [Whole-stream result and member audit](docs/webb-author-intake-2130/archive-verified-members.md): Python and GNU agreed with both expected hashes over one 40,792,004,415-byte stream; all three independent range anchors also matched. Started one read-only member audit that validates the actual buffers passed to the ZIP parser. Neither the previously unidentified member failure nor the earlier inconsistent reads are resolved. No new owner GitHub directive; no training or scoring.
 
