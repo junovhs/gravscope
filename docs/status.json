@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T07:28:01.611Z",
-  "valid_until": "2026-12-05T08:50:00.000Z",
+  "observed_at": "2026-12-05T08:37:06.709Z",
+  "valid_until": "2026-12-05T09:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -21,12 +21,18 @@
       "detail": "40.79 GB verified against the release checksum at 8:55 p.m. PST. No extraction, training or scoring."
     },
     {
-      "title": "Verify independent labels before training",
+      "title": "Verify independent labels and sky separation",
       "state": "queued",
-      "detail": "Audited 16 published Webb systems against release and prior-use records. No verified train negatives or independent test labels."
+      "detail": "Nine Webb parent identifiers span both catalogues. Next: trace valid footprints and independent labels before freezing a split."
     }
   ],
   "results": [
+    {
+      "title": "Measured split overlap across 614,015 Webb centers",
+      "detail": "Nine parent identifiers span both catalogues. Found 3,173 cross-parent center pairs within 1″, including 2,057 cross-catalogue pairs. No fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-PARENT-PROXIMITY.md",
+      "at": "2026-12-05T08:37:06.709Z"
+    },
     {
       "title": "Checked 16 published Webb systems across two papers",
       "detail": "11 exclusions are not negatives. Two excluded centers match locations graded by another paper, one Grade A. No labels added.",
@@ -50,12 +56,6 @@
       "detail": "614,015 catalogued images in the verified download. No new training or scores.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-staging-verified.md",
       "at": "2026-12-05T04:55:03.3969368Z"
-    },
-    {
-      "title": "Training label gate now rejects conflicting classes",
-      "detail": "Two regression cases reproduced. All ten tests pass after the fix. The 84-image pack remains unchanged and blocked.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CONFLICT-CHECK.md",
-      "at": "2026-12-05T04:30:13.800Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T08:30:00.000Z",
-  "next_wake": "2026-12-05T08:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T09:30:00.000Z",
+  "next_wake": "2026-12-05T09:30:00.000Z"
 }

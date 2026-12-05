@@ -1,0 +1,187 @@
+{
+  "source": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+  "sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "catalog_centers": 614015,
+  "distinct_exact_coordinate_pairs": 614015,
+  "raw_parent_stems": 231,
+  "astrodeep_centers": 314449,
+  "cosmos_centers": 299566,
+  "parents_with_both_catalogues": 9,
+  "all_center_pairs_through_5_arcsec": 3082724,
+  "radii_arcsec": {
+    "0.25": {
+      "cross_parent_center_pairs": 1451,
+      "distinct_centers": 2885,
+      "same_catalog_astrodeep_pairs": 7,
+      "same_catalog_cosmos_pairs": 0,
+      "cross_catalogue_pairs": 1444,
+      "linked_stem_pairs": 16,
+      "parent_graph": {
+        "components": 216,
+        "single_parent_components": 208,
+        "largest_components": [
+          {
+            "parents": 9,
+            "catalog_centers": 29350
+          },
+          {
+            "parents": 2,
+            "catalog_centers": 27911
+          },
+          {
+            "parents": 2,
+            "catalog_centers": 9722
+          },
+          {
+            "parents": 2,
+            "catalog_centers": 7060
+          },
+          {
+            "parents": 2,
+            "catalog_centers": 5604
+          }
+        ]
+      }
+    },
+    "0.5": {
+      "cross_parent_center_pairs": 1685,
+      "distinct_centers": 3186,
+      "same_catalog_astrodeep_pairs": 118,
+      "same_catalog_cosmos_pairs": 14,
+      "cross_catalogue_pairs": 1553,
+      "linked_stem_pairs": 101,
+      "parent_graph": {
+        "components": 143,
+        "single_parent_components": 110,
+        "largest_components": [
+          {
+            "parents": 15,
+            "catalog_centers": 25133
+          },
+          {
+            "parents": 11,
+            "catalog_centers": 33185
+          },
+          {
+            "parents": 8,
+            "catalog_centers": 14237
+          },
+          {
+            "parents": 7,
+            "catalog_centers": 21560
+          },
+          {
+            "parents": 6,
+            "catalog_centers": 35437
+          }
+        ]
+      }
+    },
+    "1.0": {
+      "cross_parent_center_pairs": 3173,
+      "distinct_centers": 5071,
+      "same_catalog_astrodeep_pairs": 980,
+      "same_catalog_cosmos_pairs": 136,
+      "cross_catalogue_pairs": 2057,
+      "linked_stem_pairs": 295,
+      "parent_graph": {
+        "components": 48,
+        "single_parent_components": 30,
+        "largest_components": [
+          {
+            "parents": 66,
+            "catalog_centers": 209287
+          },
+          {
+            "parents": 32,
+            "catalog_centers": 56640
+          },
+          {
+            "parents": 30,
+            "catalog_centers": 93581
+          },
+          {
+            "parents": 14,
+            "catalog_centers": 54520
+          },
+          {
+            "parents": 10,
+            "catalog_centers": 22006
+          }
+        ]
+      }
+    },
+    "2.0": {
+      "cross_parent_center_pairs": 12664,
+      "distinct_centers": 15266,
+      "same_catalog_astrodeep_pairs": 7328,
+      "same_catalog_cosmos_pairs": 1292,
+      "cross_catalogue_pairs": 4044,
+      "linked_stem_pairs": 454,
+      "parent_graph": {
+        "components": 33,
+        "single_parent_components": 23,
+        "largest_components": [
+          {
+            "parents": 103,
+            "catalog_centers": 345962
+          },
+          {
+            "parents": 33,
+            "catalog_centers": 56643
+          },
+          {
+            "parents": 31,
+            "catalog_centers": 93590
+          },
+          {
+            "parents": 10,
+            "catalog_centers": 22006
+          },
+          {
+            "parents": 9,
+            "catalog_centers": 31085
+          }
+        ]
+      }
+    },
+    "5.0": {
+      "cross_parent_center_pairs": 139565,
+      "distinct_centers": 68108,
+      "same_catalog_astrodeep_pairs": 100894,
+      "same_catalog_cosmos_pairs": 21125,
+      "cross_catalogue_pairs": 17546,
+      "linked_stem_pairs": 549,
+      "parent_graph": {
+        "components": 31,
+        "single_parent_components": 20,
+        "largest_components": [
+          {
+            "parents": 103,
+            "catalog_centers": 345962
+          },
+          {
+            "parents": 33,
+            "catalog_centers": 56643
+          },
+          {
+            "parents": 31,
+            "catalog_centers": 93590
+          },
+          {
+            "parents": 10,
+            "catalog_centers": 22006
+          },
+          {
+            "parents": 9,
+            "catalog_centers": 31085
+          }
+        ]
+      }
+    }
+  },
+  "scope": "Center proximity and filename association only. Not image-footprint overlap, duplicate physical sources, split assignment, or test certification.",
+  "labels_added": 0,
+  "images_opened": 0,
+  "model_fits": 0
+}
