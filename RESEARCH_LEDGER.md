@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 1:30 a.m. PST — trace four-band Webb parent footprints
+- [Nominal footprint audit](docs/webb-external-labels-v1/WEBB-FOOTPRINT-OVERLAP.md): 231 parent stems with all four filters, 914 nominal overlap pairs, including all 295 pairs from center matching plus 619 additional. Exhaustive 26,565-pair cross-check passed. Footprint polygons are not valid-pixel masks. No new messages verified on GitHub, no label or split admitted, no model fit. Archive verification still holds.
+
 ## 2026-12-05, 12:30 a.m. PST — measure Webb catalog and parent separation
 - [Full coordinate audit](docs/webb-external-labels-v1/WEBB-PARENT-PROXIMITY.md): 614,015 exact centers, 231 parent stems, nine stems shared by both catalogues. At 1″, 3,173 cross-parent pairs and 2,057 cross-catalogue among them. Separate Haversine checks matched all 96 sampled neighbor sets. No split, labels, fits or scores added. No new verified owner instructions. Archive checksum remains verified.
 
