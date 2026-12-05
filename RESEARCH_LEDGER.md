@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 5:30 p.m. PST — exclude previously used published controls; resume staging
+- [Coordinate matches and regression exclusions](docs/webb-external-labels-v1/FERRAMI-HOLDOUT.md): five published controls checked against four pinned tables. Four PEARLS systems had prior score rows; the remaining CEERS system had prior native QA and partial short-band coverage. No independent test labels added; no fit or new scores.
+- The initial archive transfer reached its time limit after logging 23,890,755,584 of 40,792,004,415 bytes (58.6%). The guarded Linux same-cache continuation reached the staging step; no final checksum or new verified restart offset yet.
+
 ## 2026-12-04, 4:30 p.m. PST — verify published COWLS II training labels
 - [Evidence registry and gate receipt](docs/webb-external-labels-v1/COWLS-II.md): matched ten exact author cutouts to external model-backed training references. The 84-row manifest has ten accepted train positives, 74 nulls, zero train negatives, and no independent test labels. Seven gate tests passed, but the actual data gate correctly blocked training. No scores, visual judgments, or scientific verdict. The separate archive transfer remained active without a new verified byte count.
 

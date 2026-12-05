@@ -1,0 +1,186 @@
+{
+  "scope": "Published Ferrami Table 1 controls, not a scientific verdict or inference from missing scores",
+  "paper": "https://arxiv.org/html/2505.17318",
+  "gravscope_commit": "9f4e874b5c969d82a1082d67d7d117a724b799f0",
+  "max_match_sep_arcsec": 1,
+  "source_table_rows": {
+    "docs/external-anomalymatch-1730/model-inputs.csv": 355,
+    "docs/external-anomalymatch-1730/scored.csv": 129,
+    "docs/external-anomalymatch-1830/paired-scores.csv": 46,
+    "docs/external-anomalymatch-1930/paired-scores.csv": 46
+  },
+  "records": [
+    {
+      "source_id": "PEARLS J172311.9+655014",
+      "table1_ra_deg": 260.79970833,
+      "table1_dec_deg": 65.83731111,
+      "matches": {
+        "1730/model-inputs.csv": [],
+        "1730/scored.csv": [],
+        "1830/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172312",
+            "sep_arcsec": 0.00000633,
+            "ra_deg": 260.7997083333333,
+            "dec_deg": 65.8373111111111,
+            "rank": 20,
+            "input_sha256": "5865fac9c87081d1a293338e109a9e69130b08c7db63829fcda7300edebd8bb0"
+          }
+        ],
+        "1930/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172312",
+            "sep_arcsec": 0.00000633,
+            "ra_deg": 260.7997083333333,
+            "dec_deg": 65.8373111111111,
+            "rank": 30,
+            "input_sha256": "5865fac9c87081d1a293338e109a9e69130b08c7db63829fcda7300edebd8bb0"
+          }
+        ]
+      },
+      "blind_test_eligible": false,
+      "prior_use": "scored_regression_only"
+    },
+    {
+      "source_id": "PEARLS J172238.9+655143",
+      "table1_ra_deg": 260.66241667,
+      "table1_dec_deg": 65.86198889,
+      "matches": {
+        "1730/model-inputs.csv": [
+          {
+            "run_row_id": "PEARLS-J172238.jpg",
+            "sep_arcsec": 0.00000633,
+            "ra_deg": 260.662416666667,
+            "dec_deg": 65.861988888889,
+            "rank": null,
+            "input_sha256": "49d6389dd9613de224fffb89d94ea22ef97bd614d17e229639dcf50c9f76262b"
+          }
+        ],
+        "1730/scored.csv": [
+          {
+            "run_row_id": "PEARLS-J172238.jpg",
+            "sep_arcsec": 0.00000633,
+            "ra_deg": 260.662416666667,
+            "dec_deg": 65.861988888889,
+            "rank": 36,
+            "input_sha256": "49d6389dd9613de224fffb89d94ea22ef97bd614d17e229639dcf50c9f76262b"
+          }
+        ],
+        "1830/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172239",
+            "sep_arcsec": 0.00000633,
+            "ra_deg": 260.6624166666666,
+            "dec_deg": 65.86198888888889,
+            "rank": null,
+            "input_sha256": "49d6389dd9613de224fffb89d94ea22ef97bd614d17e229639dcf50c9f76262b"
+          }
+        ],
+        "1930/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172239",
+            "sep_arcsec": 0.00000633,
+            "ra_deg": 260.6624166666666,
+            "dec_deg": 65.86198888888889,
+            "rank": null,
+            "input_sha256": "49d6389dd9613de224fffb89d94ea22ef97bd614d17e229639dcf50c9f76262b"
+          }
+        ]
+      },
+      "blind_test_eligible": false,
+      "prior_use": "scored_regression_only"
+    },
+    {
+      "source_id": "PEARLS J172243.9+655622",
+      "table1_ra_deg": 260.68291667,
+      "table1_dec_deg": 65.93971389,
+      "matches": {
+        "1730/model-inputs.csv": [],
+        "1730/scored.csv": [],
+        "1830/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172244",
+            "sep_arcsec": 0.00000632,
+            "ra_deg": 260.68291666666664,
+            "dec_deg": 65.93971388888889,
+            "rank": 4,
+            "input_sha256": "02cf08ccf8fbd7bcb32f9f3d75cb1f8b98cc77c7408e44195c61c91082f3bd93"
+          }
+        ],
+        "1930/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172244",
+            "sep_arcsec": 0.00000632,
+            "ra_deg": 260.68291666666664,
+            "dec_deg": 65.93971388888889,
+            "rank": 15,
+            "input_sha256": "02cf08ccf8fbd7bcb32f9f3d75cb1f8b98cc77c7408e44195c61c91082f3bd93"
+          }
+        ]
+      },
+      "blind_test_eligible": false,
+      "prior_use": "scored_regression_only"
+    },
+    {
+      "source_id": "PEARLS J172339.6+654936",
+      "table1_ra_deg": 260.915,
+      "table1_dec_deg": 65.82659722,
+      "matches": {
+        "1730/model-inputs.csv": [],
+        "1730/scored.csv": [],
+        "1830/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172340",
+            "sep_arcsec": 0.000008,
+            "ra_deg": 260.91499999999996,
+            "dec_deg": 65.82659722222222,
+            "rank": 9,
+            "input_sha256": "a07ba2ce541ddd446e92107e8c19818aa9856422c4b9e4927c2b539afbebdb81"
+          }
+        ],
+        "1930/paired-scores.csv": [
+          {
+            "run_row_id": "PEARLS-J172340",
+            "sep_arcsec": 0.000008,
+            "ra_deg": 260.91499999999996,
+            "dec_deg": 65.82659722222222,
+            "rank": 23,
+            "input_sha256": "a07ba2ce541ddd446e92107e8c19818aa9856422c4b9e4927c2b539afbebdb81"
+          }
+        ]
+      },
+      "blind_test_eligible": false,
+      "prior_use": "scored_regression_only"
+    },
+    {
+      "source_id": "CEERS J142031.8+525822",
+      "table1_ra_deg": 215.1325,
+      "table1_dec_deg": 52.97302778,
+      "matches": {
+        "1730/model-inputs.csv": [],
+        "1730/scored.csv": [],
+        "1830/paired-scores.csv": [],
+        "1930/paired-scores.csv": []
+      },
+      "blind_test_eligible": false,
+      "prior_use": "prior_native_qa_not_blind",
+      "native_valid_pixels": {
+        "F115W": 7610,
+        "F150W": 7676,
+        "total_pixels_each": 15876
+      },
+      "author_bundle_md5": "98f7c8c7580355f3d499e57fcbcf2b9a"
+    }
+  ],
+  "alias_exclusion": {
+    "run_row_id": "PEARLS-J172243",
+    "ra_deg": 260.6778333333333,
+    "dec_deg": 65.72722777777778,
+    "sep_from_table1_j172243_9_arcsec": 764.98669,
+    "source_workflow_group": "host_starburst"
+  },
+  "ceers_native_receipt": "https://github.com/junovhs/gravscope/blob/032aae5906e4967f302fac01cfb5fba99efbd4f7/docs/webb-controls-0530/ceers-native.json",
+  "source_archive": "https://zenodo.org/records/15846915",
+  "blind_eligible_count": 0,
+  "scored_regression_systems": 4
+}
