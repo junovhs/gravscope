@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T11:34:14.442Z",
-  "valid_until": "2026-12-05T12:50:00.000Z",
+  "observed_at": "2026-12-05T12:29:40.199Z",
+  "valid_until": "2026-12-05T13:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -16,22 +16,23 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify the complete published Webb archive",
-      "state": "finished",
-      "detail": "40.79 GB verified against the release checksum at 8:55 p.m. PST. No extraction, training or scoring."
+      "title": "Recheck the cached Webb archive",
+      "state": "working",
+      "detail": "The earlier checksum passed, but the follow-up SHA-256 did not match. Two read-only checksum passes are queued before any further use."
     },
     {
       "title": "Verify independent labels and sky separation",
       "state": "queued",
       "detail": "Verified training negatives and independent test labels are still missing. No fit queued."
-    },
-    {
-      "title": "Verify cached PNG members",
-      "state": "working",
-      "detail": "614,028 of 614,029 passed CRC and PNG framing checks. A follow-up will identify the one exception and nine exact duplicate groups."
     }
   ],
   "results": [
+    {
+      "title": "Stopped archive processing on a checksum mismatch",
+      "detail": "The follow-up read did not match the pinned SHA-256. Double-checking on Linux without writing to the cache. No fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/png-integrity-check.md",
+      "at": "2026-12-05T12:29:40.199Z"
+    },
     {
       "title": "Completed the first member-level Webb archive pass",
       "detail": "The archive hash matched. 614,028 of 614,029 members passed the structural check; nine exact duplicate groups. No scores or fit.",
@@ -55,12 +56,6 @@
       "detail": "Nine parent identifiers span both catalogues. Found 3,173 cross-parent center pairs within 1″, including 2,057 cross-catalogue pairs. No fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-PARENT-PROXIMITY.md",
       "at": "2026-12-05T08:37:06.709Z"
-    },
-    {
-      "title": "Checked 16 published Webb systems across two papers",
-      "detail": "11 exclusions are not negatives. Two excluded centers match locations graded by another paper, one Grade A. No labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-APPENDIX-A.md",
-      "at": "2026-12-05T07:28:01.611Z"
     }
   ],
   "coordinator_active": false,
@@ -603,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T12:30:00.000Z",
-  "next_wake": "2026-12-05T12:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T13:30:00.000Z",
+  "next_wake": "2026-12-05T13:30:00.000Z"
 }
