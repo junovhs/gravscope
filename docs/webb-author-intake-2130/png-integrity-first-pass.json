@@ -1,0 +1,35 @@
+{
+  "verified": false,
+  "archive_sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+  "archive_bytes": 40792004415,
+  "members_attempted": 614029,
+  "zip_crc_and_png_structural_ok": 614028,
+  "structural_failures": 1,
+  "png_format_fields": [
+    "width",
+    "height",
+    "depth",
+    "color_type",
+    "compression",
+    "filter",
+    "interlace"
+  ],
+  "png_format_counts": {
+    "224x224x8x2x0x0x0": 614028
+  },
+  "filename_prefix_counts": {
+    "astrodeep": 314449,
+    "cosmos": 299565,
+    "other": 14
+  },
+  "uncompressed_member_bytes": 40893596321,
+  "distinct_png_sha256": 614019,
+  "duplicate_digest_groups": 9,
+  "member_rows_in_duplicate_groups": 18,
+  "elapsed_seconds": 175.78,
+  "decoded_pixel_arrays": 0,
+  "extracted_files": 0,
+  "labels_created": 0,
+  "model_fits": 0,
+  "new_scores": 0
+}

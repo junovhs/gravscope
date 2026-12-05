@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 3:30 a.m. PST — verify full-member result and localize one exception
+- [Archive integrity receipt](docs/webb-author-intake-2130/png-integrity-check.md): pinned SHA-256 matched; 614,028 of 614,029 members passed ZIP CRC/length and PNG structural checks. Nine exact duplicate groups among passing members. One exception prevented a clean pass. Follow-up localization was dispatched with the same archive and criteria. No new verified GitHub instructions, labels, scores or fit.
+
 ## 2026-12-05, 2:30 a.m. PST — start a full-member check of the cached Webb archive
 - [Read-only integrity check](docs/webb-author-intake-2130/png-integrity-check.md): synthetic tests passed; Linux job reached archive verification. Target is all 614,029 PNG members. Final counts pending. No downloads, extraction, training or scoring. No new verified repo instructions.
 
