@@ -1,0 +1,47 @@
+{
+  "source_url": "https://zenodo.org/records/19147582",
+  "checksum_source": "https://github.com/junovhs/gravscope/blob/8a3d00b25a90a20da754e1a576bb86acfcdf9928/docs/webb-author-intake-2130/official-release-receipt.json",
+  "archive_verified_at_utc": "2026-12-05T04:55:03.3969368Z",
+  "archive_verified_at_pacific": "2026-12-04T20:55:03-08:00",
+  "official_file_lengths_and_md5_matches": 4,
+  "catalogue_images": 614015,
+  "zip_only_images": 14,
+  "doi": "10.5281/zenodo.19147582",
+  "stage": "reproduction inputs only; no scores or assignments",
+  "files": {
+    "all_cutouts_df.parquet": {
+      "bytes": 18399702,
+      "official_md5": "d2af34ae4117351ac0cca23a215f1492",
+      "sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+      "cache_hit": true
+    },
+    "lenses_confirmed.csv": {
+      "bytes": 25464,
+      "official_md5": "d140bcb70861f1f3f6780de8cfa2e162",
+      "sha256": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+      "cache_hit": true
+    },
+    "galaxy-lens-class-voting-classifications.csv": {
+      "bytes": 262560,
+      "official_md5": "ef36332aa8633965dac8da8040e1a39a",
+      "sha256": "502e338a3b301d7a50f960e59a4d0f9853c4c035caacb3d36caefd648ed1dc69",
+      "cache_hit": true
+    },
+    "training_images.zip": {
+      "bytes": 40792004415,
+      "official_md5": "4c43d1b50c308eb9ff18a00882977ffa",
+      "sha256": "1433fc5ce2c9c6a30a3fa728fb4f9e93aea3b44c30b0b8799741be3a6a61eb4d",
+      "cache_hit": false
+    }
+  },
+  "archive": {
+    "members": 614030,
+    "non_directory_members": 614029,
+    "suffix_counts": {
+      ".png": 614029
+    },
+    "uncompressed_bytes": 40893596354,
+    "extracted_files": 0
+  },
+  "verified": true
+}

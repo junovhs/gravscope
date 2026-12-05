@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 8:55 p.m. PST — complete archive verification
+- [Linux archive staging receipt](docs/webb-author-intake-2130/archive-staging-verified.md): all four public release lengths and official MD5s verified. ZIP totals 40,792,004,415 bytes, 614,029 PNGs including 614,015 catalogue members and 14 ZIP-only images, plus one directory. Zero extraction, no model fit or scores; training-label and split blockers are unchanged.
+
 ## 2026-12-04, 8:30 p.m. PST — quarantine conflicting training labels
 - [Gate regression and exact pack receipt](docs/webb-external-labels-v1/CONFLICT-CHECK.md): both contradictory-label synthetic tests failed on the original gate; all ten tests pass after the fix. The 84-image pack has zero current conflicts, ten admitted train positives, zero train negatives and no independent test labels. No fit. The archive continuation remains active without a new verified byte count.
 
