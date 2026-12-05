@@ -1,0 +1,120 @@
+{
+  "hsc_table_source": "https://doi.org/10.26093/cds/vizier.36990350",
+  "hsc_table_raw_sha256": "52b6adad6c2247f0a7bd2a692e8ee015815ec28607aaf2bee22a25e17480d69e",
+  "hsc_table_data_sha256": "dbccdee6cc0f6203dd441fac9caeb8ef5739b05973fe06163c3adadde224fd8c",
+  "webb_metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "webb_rows": 614015,
+  "hsc_rows": 14152,
+  "grade_zero_by_number_of_graders": {
+    "1": 652,
+    "2": 8277,
+    "4": 713,
+    "5": 273,
+    "8": 6
+  },
+  "result": {
+    "all_grade_0": {
+      "source_rows": 9921,
+      "matches_at_radius_arcsec": {
+        "0.25": {
+          "hsc_centers_with_match": 2,
+          "hsc_centers_with_multiple_webb_matches": 0,
+          "distinct_webb_rows": 2,
+          "webb_rows_by_catalogue": {
+            "cosmos": 2
+          }
+        },
+        "0.5": {
+          "hsc_centers_with_match": 2,
+          "hsc_centers_with_multiple_webb_matches": 0,
+          "distinct_webb_rows": 2,
+          "webb_rows_by_catalogue": {
+            "cosmos": 2
+          }
+        },
+        "1.0": {
+          "hsc_centers_with_match": 2,
+          "hsc_centers_with_multiple_webb_matches": 1,
+          "distinct_webb_rows": 3,
+          "webb_rows_by_catalogue": {
+            "cosmos": 3
+          }
+        },
+        "2.0": {
+          "hsc_centers_with_match": 2,
+          "hsc_centers_with_multiple_webb_matches": 2,
+          "distinct_webb_rows": 5,
+          "webb_rows_by_catalogue": {
+            "cosmos": 5
+          }
+        },
+        "5.0": {
+          "hsc_centers_with_match": 2,
+          "hsc_centers_with_multiple_webb_matches": 2,
+          "distinct_webb_rows": 18,
+          "webb_rows_by_catalogue": {
+            "cosmos": 18
+          }
+        }
+      }
+    },
+    "grade_0_and_at_least_4_graders": {
+      "source_rows": 992,
+      "matches_at_radius_arcsec": {
+        "0.25": {
+          "hsc_centers_with_match": 0,
+          "hsc_centers_with_multiple_webb_matches": 0,
+          "distinct_webb_rows": 0,
+          "webb_rows_by_catalogue": {}
+        },
+        "0.5": {
+          "hsc_centers_with_match": 0,
+          "hsc_centers_with_multiple_webb_matches": 0,
+          "distinct_webb_rows": 0,
+          "webb_rows_by_catalogue": {}
+        },
+        "1.0": {
+          "hsc_centers_with_match": 0,
+          "hsc_centers_with_multiple_webb_matches": 0,
+          "distinct_webb_rows": 0,
+          "webb_rows_by_catalogue": {}
+        },
+        "2.0": {
+          "hsc_centers_with_match": 0,
+          "hsc_centers_with_multiple_webb_matches": 0,
+          "distinct_webb_rows": 0,
+          "webb_rows_by_catalogue": {}
+        },
+        "5.0": {
+          "hsc_centers_with_match": 0,
+          "hsc_centers_with_multiple_webb_matches": 0,
+          "distinct_webb_rows": 0,
+          "webb_rows_by_catalogue": {}
+        }
+      }
+    }
+  },
+  "labels_created": 0,
+  "caveat": "HSC grade zero is an optical inspection judgment, not Webb truth. Center matches do not establish equal rendering, valid image footprint, or detector evaluation.",
+  "hsc_table_query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F699%2FA350%2Ftable2&-out.max=unlimited",
+  "hsc_grade_definition": "https://arxiv.org/html/2503.07733#S4.SS2",
+  "nearest_plus4_arcsec": 3034.177882509578,
+  "closest_rows": [
+    {
+      "ra_deg": 149.92967224121,
+      "dec_deg": 2.5327296257,
+      "hsc_grade": 0,
+      "graders": 2,
+      "separation_arcsec": 0.045738854924263175,
+      "webb_basename": "cosmos_jw01727-o004_t010_nircam_clear-149.92968448848848-2.532733049168399.png"
+    },
+    {
+      "ra_deg": 149.68495178223,
+      "dec_deg": 2.01771020889,
+      "hsc_grade": 0,
+      "graders": 2,
+      "separation_arcsec": 0.12005472350912917,
+      "webb_basename": "cosmos_jw01727-o116_t008_nircam_clear-149.68495073169623-2.01767687688605.png"
+    }
+  ]
+}

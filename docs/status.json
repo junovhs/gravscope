@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T05:28:18.926Z",
-  "valid_until": "2026-12-05T06:50:00.000Z",
+  "observed_at": "2026-12-05T06:28:50.052Z",
+  "valid_until": "2026-12-05T07:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -23,10 +23,16 @@
     {
       "title": "Verify independent labels before training",
       "state": "queued",
-      "detail": "The available voting transcript does not reproduce the published grades. Zero verified train negatives or independent test labels in the current pack."
+      "detail": "The HSC optical catalog supplied no admissible Webb negatives. Next: check released Webb-native label sources for exact cutout IDs and field separation."
     }
   ],
   "results": [
+    {
+      "title": "Crossmatched HSC grades against 614,015 Webb cutout centers",
+      "detail": "Two close optical matches, each with two inspectors. None of 992 grade-zero entries with at least four inspectors matched within 5″. No labels or model fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/HSC-WEBB-OVERLAP.md",
+      "at": "2026-12-05T06:28:50.052Z"
+    },
     {
       "title": "Checked 58 released grades against the vote export",
       "detail": "Replays reproduced only 43/58 with four options or 48/58 using A/B/C. No labels added or model fit.",
@@ -50,12 +56,6 @@
       "detail": "5 correct pairs beat all 20 wrong pairs. Two share the training field. No binary labels admitted or model fit.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-REGISTRATION.md",
       "at": "2026-12-05T03:34:58.467Z"
-    },
-    {
-      "title": "Verified the original vote images for five filename matches",
-      "detail": "58 released label names recovered by removing a duplicate suffix. Five unanimous subjects have separate 400-pixel vote renders; none is identical to the archive input. No fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-VOTING.md",
-      "at": "2026-12-05T02:28:54.381Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-05T06:30:00.000Z",
-  "next_wake": "2026-12-05T06:30:00.000Z"
+  "next_checkpoint_at": "2026-12-05T07:30:00.000Z",
+  "next_wake": "2026-12-05T07:30:00.000Z"
 }
