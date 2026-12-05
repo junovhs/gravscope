@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T04:30:13.800Z",
+  "observed_at": "2026-12-05T05:15:21.856Z",
   "valid_until": "2026-12-05T05:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -16,17 +16,23 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Resume the published Webb archive transfer",
-      "state": "working",
-      "detail": "The same-cache continuation is running. Last logged before timeout: 23.89 of 40.79 GB (58.6%). Final checksum pending."
+      "title": "Verify the complete published Webb archive",
+      "state": "finished",
+      "detail": "40.79 GB verified against the release checksum at 8:55 p.m. PST. No extraction, training or scoring."
     },
     {
       "title": "Verify training labels and split integrity",
       "state": "queued",
-      "detail": "Conflicting labels cannot fill both classes. The pack still lacks verified train negatives and independently labeled test examples."
+      "detail": "10 train positives, zero verified train negatives and zero eligible test examples. No fit."
     }
   ],
   "results": [
+    {
+      "title": "Full Webb image archive verified",
+      "detail": "614,015 catalogued images in the verified download. No new training or scores.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-author-intake-2130/archive-staging-verified.md",
+      "at": "2026-12-05T04:55:03.3969368Z"
+    },
     {
       "title": "Training label gate now rejects conflicting classes",
       "detail": "Two regression cases reproduced. All ten tests pass after the fix. The 84-image pack remains unchanged and blocked.",
@@ -50,12 +56,6 @@
       "detail": "Four PEARLS sources were previously scored; one CEERS source was previously opened. None can be used as a blind holdout.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-HOLDOUT.md",
       "at": "2026-12-05T01:33:34.886Z"
-    },
-    {
-      "title": "Verified 10 published Webb training positives",
-      "detail": "84 rows checked: 10 accepted train positives, 74 nulls, zero train negatives and zero independent test labels. No fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-II.md",
-      "at": "2026-12-05T00:27:37.326Z"
     }
   ],
   "coordinator_active": false,
