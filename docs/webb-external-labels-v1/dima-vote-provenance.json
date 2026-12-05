@@ -1,0 +1,338 @@
+{
+  "source_url": "https://zenodo.org/records/19147582/files/galaxy-lens-class-voting-classifications.csv?download=1",
+  "source_bytes": 262560,
+  "source_md5": "ef36332aa8633965dac8da8040e1a39a",
+  "source_sha256": "502e338a3b301d7a50f960e59a4d0f9853c4c035caacb3d36caefd648ed1dc69",
+  "metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "label_crossmatch_sha256": "f2506f26263a703b3f0521b1045fb66b3e90960e1e693996d2aafc3363b18466",
+  "staged_manifest_sha256": "c47e0892d6166b8f2316d0e6b01e4eefc1bdf92ef693f6f1e068a564a765d9c6",
+  "vote_records": 208,
+  "distinct_vote_subjects": 82,
+  "explicit_vote_counts": {
+    "Class B.": 57,
+    "Class C.": 53,
+    "Not a lens.": 52,
+    "Class A.": 46
+  },
+  "ballots_per_subject": {
+    "2": 40,
+    "3": 40,
+    "4": 2
+  },
+  "distinct_voting_accounts_per_subject": {
+    "2": 79,
+    "3": 3
+  },
+  "rows_flagged_expert_values": {
+    "": 208
+  },
+  "by_workflow_version": {
+    "7.17": 1,
+    "9.21": 207
+  },
+  "cohorts": {
+    "all": {
+      "subjects": 82,
+      "exact_filename_overlap": {
+        "614015_public_metadata": 0,
+        "69_release_labels": 0,
+        "84_staged": 0
+      }
+    },
+    "any_negative": {
+      "subjects": 32,
+      "exact_filename_overlap": {
+        "614015_public_metadata": 0,
+        "69_release_labels": 0,
+        "84_staged": 0
+      }
+    },
+    "majority_negative": {
+      "subjects": 16,
+      "exact_filename_overlap": {
+        "614015_public_metadata": 0,
+        "69_release_labels": 0,
+        "84_staged": 0
+      }
+    },
+    "unanimous_negative": {
+      "subjects": 10,
+      "exact_filename_overlap": {
+        "614015_public_metadata": 0,
+        "69_release_labels": 0,
+        "84_staged": 0
+      }
+    }
+  },
+  "unanimous_negative_by_ballot_count": {
+    "2": 7,
+    "3": 3
+  },
+  "notes": [
+    "Raw basename and exact single-suffix normalization results are separated. All source filenames end in .png.png; only the final .png is stripped in the derived join.",
+    "Majority and unanimous counts count exported ballots, not certified expert consensus, scientific truth or the paper's separate initial training sample.",
+    "No voter metadata is included. No label admitted to the training pack."
+  ],
+  "filename_join": {
+    "cohorts": {
+      "all": {
+        "subjects": 82,
+        "raw": {
+          "metadata": 0,
+          "archive_only": 0,
+          "archive_total": 0,
+          "release_labels": 0,
+          "release_label_grades": {},
+          "staged": 0,
+          "staged_label_values": {}
+        },
+        "remove_final_.png": {
+          "metadata": 66,
+          "archive_only": 0,
+          "archive_total": 66,
+          "release_labels": 58,
+          "release_label_grades": {
+            "Class C.": 26,
+            "Class B.": 16,
+            "Class A.": 16
+          },
+          "staged": 1,
+          "staged_label_values": {
+            "1": 1
+          }
+        }
+      },
+      "any_negative": {
+        "subjects": 32,
+        "raw": {
+          "metadata": 0,
+          "archive_only": 0,
+          "archive_total": 0,
+          "release_labels": 0,
+          "release_label_grades": {},
+          "staged": 0,
+          "staged_label_values": {}
+        },
+        "remove_final_.png": {
+          "metadata": 22,
+          "archive_only": 0,
+          "archive_total": 22,
+          "release_labels": 8,
+          "release_label_grades": {
+            "Class C.": 5,
+            "Class B.": 2,
+            "Class A.": 1
+          },
+          "staged": 0,
+          "staged_label_values": {}
+        }
+      },
+      "majority_negative": {
+        "subjects": 16,
+        "raw": {
+          "metadata": 0,
+          "archive_only": 0,
+          "archive_total": 0,
+          "release_labels": 0,
+          "release_label_grades": {},
+          "staged": 0,
+          "staged_label_values": {}
+        },
+        "remove_final_.png": {
+          "metadata": 9,
+          "archive_only": 0,
+          "archive_total": 9,
+          "release_labels": 0,
+          "release_label_grades": {},
+          "staged": 0,
+          "staged_label_values": {}
+        }
+      },
+      "unanimous_negative": {
+        "subjects": 10,
+        "raw": {
+          "metadata": 0,
+          "archive_only": 0,
+          "archive_total": 0,
+          "release_labels": 0,
+          "release_label_grades": {},
+          "staged": 0,
+          "staged_label_values": {}
+        },
+        "remove_final_.png": {
+          "metadata": 5,
+          "archive_only": 0,
+          "archive_total": 5,
+          "release_labels": 0,
+          "release_label_grades": {},
+          "staged": 0,
+          "staged_label_values": {}
+        }
+      }
+    },
+    "duplicate_account_rows": 0,
+    "subjects_with_conflicting_ballots_from_one_account": 0,
+    "archive_index_basenames": 614029,
+    "raw_suffix_png_png": 82,
+    "checked_git": "fbe0864c889a58088a520fa40a49cf8b05515b14"
+  },
+  "public_subject_image_checks": {
+    "archive_range_bytes": 399548,
+    "verified_pairs": 5,
+    "same_png_bytes": 0,
+    "same_pixel_grid": 0,
+    "pairs": [
+      {
+        "filename": "astrodeep_jw01176-o221_t010_nircam_clear-3.559228--30.349188.png",
+        "subject_id": "113162860",
+        "explicit_negative_ballots": 3,
+        "vote_render": {
+          "dimensions": [
+            400,
+            400
+          ],
+          "mode": "RGBA",
+          "bytes": 246788,
+          "sha256": "1000b7ecfdde3f8c8bd8523832d70e23d48f2f048c6ca32ce4a9470406a24e74",
+          "rgb_sha256": "59e24d8bd31854066858c5d5333ab7dd87f16da61a1c4c54ccf03f1ebe2ffd29"
+        },
+        "archive_render": {
+          "dimensions": [
+            224,
+            224
+          ],
+          "mode": "RGB",
+          "bytes": 88017,
+          "sha256": "03b3ad4f8926dc06941dd1542e18025c6e055b32ab834fb36e0234271d774298",
+          "rgb_sha256": "4758007bbc984a928f0ae16797515b7b1cf52ab74919e2b57d8f4b3d3f3202f0",
+          "crc32": "13568392",
+          "archive_member": "training_images/astrodeep_jw01176-o221_t010_nircam_clear-3.559228--30.349188.png"
+        },
+        "exact_png_byte_identity": false,
+        "pixel_grids_equal": false
+      },
+      {
+        "filename": "astrodeep_jw01176-o221_t010_nircam_clear-3.561898--30.331056.png",
+        "subject_id": "113162861",
+        "explicit_negative_ballots": 2,
+        "vote_render": {
+          "dimensions": [
+            400,
+            400
+          ],
+          "mode": "RGBA",
+          "bytes": 185618,
+          "sha256": "c90bfb1d1f7a44d1c4269f3f4d9b3efe64c4951d8bd4a5aa4801ca49baab876f",
+          "rgb_sha256": "4a91c1a84b4542dc7ed1a6d2dfdfc04e275d033782a27f79197c2611a6688ca3"
+        },
+        "archive_render": {
+          "dimensions": [
+            224,
+            224
+          ],
+          "mode": "RGB",
+          "bytes": 70679,
+          "sha256": "e3671e79d6fc664a906ad9349d973ceeea9a655759b09fc7573baaa73f751c40",
+          "rgb_sha256": "9d125b255ef805cb14d90edaedb3782d8457989ea9b6d5c00a4c652fcddf4e57",
+          "crc32": "bdf157b5",
+          "archive_member": "training_images/astrodeep_jw01176-o221_t010_nircam_clear-3.561898--30.331056.png"
+        },
+        "exact_png_byte_identity": false,
+        "pixel_grids_equal": false
+      },
+      {
+        "filename": "astrodeep_jw02561-o001_t003_nircam_clear-3.576947--30.413419.png",
+        "subject_id": "113162895",
+        "explicit_negative_ballots": 2,
+        "vote_render": {
+          "dimensions": [
+            400,
+            400
+          ],
+          "mode": "RGBA",
+          "bytes": 236874,
+          "sha256": "8c2f4a75988e48162afeda04112506b643d04e92879e1690d0eef6ced0dcc425",
+          "rgb_sha256": "da46b5f7df6df4e3e74bd14c95316d7fd2e9fe6ae51399ed126a45e22f47b074"
+        },
+        "archive_render": {
+          "dimensions": [
+            224,
+            224
+          ],
+          "mode": "RGB",
+          "bytes": 85656,
+          "sha256": "8fc3dfeef063842e005073a215d0e6f470016b1c17a80a930eafb33967a27232",
+          "rgb_sha256": "62f7ef06ce42f38d141e0ce1069be79d2d1de18962bc81ed4217f485cc13c3a1",
+          "crc32": "5b2c63f0",
+          "archive_member": "training_images/astrodeep_jw02561-o001_t003_nircam_clear-3.576947--30.413419.png"
+        },
+        "exact_png_byte_identity": false,
+        "pixel_grids_equal": false
+      },
+      {
+        "filename": "cosmos_jw01727-o091_t061_nircam_clear-150.04830349054535-2.2140987349522723.png",
+        "subject_id": "113162914",
+        "explicit_negative_ballots": 2,
+        "vote_render": {
+          "dimensions": [
+            400,
+            400
+          ],
+          "mode": "RGBA",
+          "bytes": 192477,
+          "sha256": "d0dfd4630b4e033bf392e18a268e41a14f8859a119054fcb1a47cd72642d0527",
+          "rgb_sha256": "0b0477190bccc3416961dd6412197e46c3f182df63635b5745e204b48dd84651"
+        },
+        "archive_render": {
+          "dimensions": [
+            224,
+            224
+          ],
+          "mode": "RGB",
+          "bytes": 71293,
+          "sha256": "3ca59a00d73700df612cea776df9b6146c7891aeb8edbe9956d107985d0850a0",
+          "rgb_sha256": "795f6e7cfbce7b9b9042e12479e252644aff42e45682e152f7bd61ee3ddd82de",
+          "crc32": "48ce2f3e",
+          "archive_member": "training_images/cosmos_jw01727-o091_t061_nircam_clear-150.04830349054535-2.2140987349522723.png"
+        },
+        "exact_png_byte_identity": false,
+        "pixel_grids_equal": false
+      },
+      {
+        "filename": "cosmos_jw01727-o153_t005_nircam_clear-149.77040659616918-2.2571665990795395.png",
+        "subject_id": "113162922",
+        "explicit_negative_ballots": 2,
+        "vote_render": {
+          "dimensions": [
+            400,
+            399
+          ],
+          "mode": "RGBA",
+          "bytes": 230635,
+          "sha256": "1a61a9e7c944aa1b47186721752c8ec6310e5db9721f19e16e6bf2981bfc0045",
+          "rgb_sha256": "c6aff9ce98f43bf8719d48a46c6c2b2b843d9d5815febdb013306025d3cc1170"
+        },
+        "archive_render": {
+          "dimensions": [
+            224,
+            224
+          ],
+          "mode": "RGB",
+          "bytes": 83247,
+          "sha256": "9bc3df43437c69f495a447393b4ff14f4cc6c35709a6501b6d88d6d4724d8833",
+          "rgb_sha256": "39701b73f8a57ed37e20674325d7ed8afad6ee120b085bcb18b213ad0aa56455",
+          "crc32": "66188a1f",
+          "archive_member": "training_images/cosmos_jw01727-o153_t005_nircam_clear-149.77040659616918-2.2571665990795395.png"
+        },
+        "exact_png_byte_identity": false,
+        "pixel_grids_equal": false
+      }
+    ]
+  },
+  "public_workflow": {
+    "url": "https://panoptes.zooniverse.org/api/workflows/29979",
+    "version": "9.21",
+    "explicit_negative_option": "Not a lens.",
+    "retirement_classification_count": 10
+  }
+}

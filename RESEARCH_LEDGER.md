@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-04 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-04, 6:30 p.m. PST — verify the published voting export and image identities
+- [Vote/PNG provenance](docs/webb-external-labels-v1/DIMA-VOTING.md): 208 ballots on 82 subjects. Removing an extra filename extension yielded 66 archive matches, including 5 unanimous-negative subjects. Fetched both renderings for all 5: zero byte or grid identities. Zero negatives admitted to the staged pack. Verified the 37/21 split in Dima Table 2 and its actual literature-reference flag semantics. No fit, scoring or scientific verdict. The separate image-archive continuation remained active without a new verified byte count.
+
 ## 2026-12-04, 5:30 p.m. PST — exclude previously used published controls; resume staging
 - [Coordinate matches and regression exclusions](docs/webb-external-labels-v1/FERRAMI-HOLDOUT.md): five published controls checked against four pinned tables. Four PEARLS systems had prior score rows; the remaining CEERS system had prior native QA and partial short-band coverage. No independent test labels added; no fit or new scores.
 - The initial archive transfer reached its time limit after logging 23,890,755,584 of 40,792,004,415 bytes (58.6%). The guarded Linux same-cache continuation reached the staging step; no final checksum or new verified restart offset yet.
