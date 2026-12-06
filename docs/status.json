@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T10:32:15.952Z",
-  "valid_until": "2026-12-06T11:50:00.000Z",
+  "observed_at": "2026-12-06T11:30:57.516Z",
+  "valid_until": "2026-12-06T12:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "Ran the held-out Webb coordinate checks. The first alignment method did not recover consistent geometry across four filters."
+      "detail": "Checked eight known Webb coordinate transforms. Neither alignment solver passed reliably; no transfer of comparison labels."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Tested alignment against eight known transforms",
+      "detail": "The old search recovered none; the revised search recovered two. All eight exact transforms scored strongly when supplied directly. No labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-OFFSET-RECOVERY-BENCHMARK.md",
+      "at": "2026-12-06T11:30:57.516Z"
+    },
     {
       "title": "Tested 20 Webb coordinate pairings",
       "detail": "9 of 12 matches beat the fixed shifts, but none of the three systems had consistent four-band alignment. No labels added.",
@@ -50,12 +56,6 @@
       "detail": "435 object folders match the catalog. Among 44 lowest-tier objects, only the six previously checked had unanimous non-lens votes. No new labels were admitted.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-PRIOR-CONTROL-INVENTORY.md",
       "at": "2026-12-06T07:33:02.225Z"
-    },
-    {
-      "title": "Verified four-band support for SGAS1226",
-      "detail": "All 50,176 grid points pass in every band. The extended reserve was not rendered, scored, or admitted as a blind test.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SGAS1226-NATIVE-RESERVE.md",
-      "at": "2026-12-06T06:31:24.342Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T11:30:00.000Z",
-  "next_wake": "2026-12-06T11:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T12:30:00.000Z",
+  "next_wake": "2026-12-06T12:30:00.000Z"
 }

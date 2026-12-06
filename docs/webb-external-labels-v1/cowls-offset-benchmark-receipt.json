@@ -1,0 +1,533 @@
+{
+  "fixture_receipt_sha256": "1e85b427ec33e6ee7ecf725c9c6fa4808ebd69ea30818fbcfb197d59398b15e8",
+  "bench_original_output_sha256": "83ec18ce437a250da46d99c38997392421d13b0f0e77fcd262dd1e92fec045d3",
+  "truth_original_output_sha256": "e0b7fb2d297b34af26bf55bc24942b293ac2a95c540c46f445c68b2448ca8f19",
+  "tolerances": {
+    "angle_deg": 1.5,
+    "scale_ratio": 0.02,
+    "center_arcsec": 0.06,
+    "parity_required": true
+  },
+  "recovery_counts": {
+    "baseline": 0,
+    "refinement": 2,
+    "total": 8
+  },
+  "benchmark": [
+    {
+      "case": 0,
+      "band": "F115W",
+      "truth_angle_scale_dx_dy_parity": [
+        -12.8,
+        1.037,
+        0.19,
+        -0.23,
+        -1
+      ],
+      "baseline_params": [
+        -45,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "baseline_heldout_hp": 0.035581179986465,
+      "baseline": {
+        "angle_error_deg": 32.19999999999999,
+        "scale_error": 0.03699999999999992,
+        "center_error_arcsec": 0.29832867780352595,
+        "correct_parity": true,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.6247024895936377,
+        "heldout_hp": 0.0497197802904001,
+        "heldout_n": 1134,
+        "params": [
+          -15,
+          1.021875,
+          0.28125,
+          -0.28125,
+          -1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 2.1999999999999886,
+        "scale_error": 0.015124999999999833,
+        "center_error_arcsec": 0.10465717844467239,
+        "correct_parity": true,
+        "passed": false
+      },
+      "native_sampling_valid": 175561,
+      "native_sampling_total": 175561
+    },
+    {
+      "case": 1,
+      "band": "F115W",
+      "truth_angle_scale_dx_dy_parity": [
+        31.3,
+        0.967,
+        -0.31,
+        0.16,
+        1
+      ],
+      "baseline_params": [
+        41.371429658248374,
+        1.0011005550477037,
+        0.19295343554594108,
+        0.31381828710381554,
+        1
+      ],
+      "baseline_heldout_hp": 0.03906924723254427,
+      "baseline": {
+        "angle_error_deg": 10.071429658248377,
+        "scale_error": 0.03410055504770371,
+        "center_error_arcsec": 0.5259488794312779,
+        "correct_parity": true,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.5889894983901074,
+        "heldout_hp": 0.019229129935286447,
+        "heldout_n": 1134,
+        "params": [
+          45,
+          1.028125,
+          0.215625,
+          0.39375,
+          -1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 13.699999999999989,
+        "scale_error": 0.061124999999999985,
+        "center_error_arcsec": 0.5752570756844282,
+        "correct_parity": false,
+        "passed": false
+      },
+      "native_sampling_valid": 175561,
+      "native_sampling_total": 175561
+    },
+    {
+      "case": 2,
+      "band": "F150W",
+      "truth_angle_scale_dx_dy_parity": [
+        -47.7,
+        0.943,
+        -0.44,
+        0.2,
+        1
+      ],
+      "baseline_params": [
+        -46.119308647062596,
+        0.9748280427150053,
+        -0.37926551209084536,
+        0.30643376271844774,
+        1
+      ],
+      "baseline_heldout_hp": 0.1055032515425061,
+      "baseline": {
+        "angle_error_deg": 1.5806913529374071,
+        "scale_error": 0.03182804271500539,
+        "center_error_arcsec": 0.12254315104482211,
+        "correct_parity": true,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.7706513189229021,
+        "heldout_hp": 0.11020073735837717,
+        "heldout_n": 1134,
+        "params": [
+          -45.46875,
+          0.96875,
+          -0.346875,
+          0.290625,
+          1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 2.2312499999999886,
+        "scale_error": 0.02575000000000005,
+        "center_error_arcsec": 0.12994289611209997,
+        "correct_parity": true,
+        "passed": false
+      },
+      "native_sampling_valid": 175561,
+      "native_sampling_total": 175561
+    },
+    {
+      "case": 3,
+      "band": "F150W",
+      "truth_angle_scale_dx_dy_parity": [
+        78.9,
+        1.057,
+        0.12,
+        -0.41,
+        -1
+      ],
+      "baseline_params": [
+        40.19021735348261,
+        0.9544527228044447,
+        -0.18478245186049172,
+        -0.17378905492361696,
+        -1
+      ],
+      "baseline_heldout_hp": -0.01692934688566492,
+      "baseline": {
+        "angle_error_deg": 38.7097826465174,
+        "scale_error": 0.10254727719555523,
+        "center_error_arcsec": 0.3856007696257503,
+        "correct_parity": true,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.7616567756312396,
+        "heldout_hp": 0.047796731945842844,
+        "heldout_n": 1134,
+        "params": [
+          68.90625,
+          1.090625,
+          0.534375,
+          -0.365625,
+          -1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 9.993750000000006,
+        "scale_error": 0.033625000000000016,
+        "center_error_arcsec": 0.41674426360779104,
+        "correct_parity": true,
+        "passed": false
+      },
+      "native_sampling_valid": 175561,
+      "native_sampling_total": 175561
+    },
+    {
+      "case": 4,
+      "band": "F277W",
+      "truth_angle_scale_dx_dy_parity": [
+        116.4,
+        1.073,
+        -0.18,
+        -0.36,
+        -1
+      ],
+      "baseline_params": [
+        47.46450625135095,
+        1.023606797749979,
+        -0.14306730939420512,
+        0.40064587769689103,
+        1
+      ],
+      "baseline_heldout_hp": 0.0032009170813513035,
+      "baseline": {
+        "angle_error_deg": 68.93549374864907,
+        "scale_error": 0.04939320225002097,
+        "center_error_arcsec": 0.7615419718522788,
+        "correct_parity": false,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.9940621516744588,
+        "heldout_hp": 0.9196304070336935,
+        "heldout_n": 1134,
+        "params": [
+          116.71875,
+          1.078125,
+          -0.178125,
+          -0.3375,
+          -1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 0.3187499999999943,
+        "scale_error": 0.005125000000000046,
+        "center_error_arcsec": 0.02257798983523552,
+        "correct_parity": true,
+        "passed": true
+      },
+      "native_sampling_valid": 43681,
+      "native_sampling_total": 43681
+    },
+    {
+      "case": 5,
+      "band": "F277W",
+      "truth_angle_scale_dx_dy_parity": [
+        -132.6,
+        0.927,
+        0.37,
+        0.29,
+        1
+      ],
+      "baseline_params": [
+        -42.54628431964987,
+        0.9876305702791769,
+        -0.4121828919094977,
+        -0.028413698939496024,
+        -1
+      ],
+      "baseline_heldout_hp": -0.02542051464165212,
+      "baseline": {
+        "angle_error_deg": 90.05371568035014,
+        "scale_error": 0.06063057027917684,
+        "center_error_arcsec": 0.8445101302342305,
+        "correct_parity": false,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.9713227963880998,
+        "heldout_hp": 0.12173950807004252,
+        "heldout_n": 1134,
+        "params": [
+          -134.53125,
+          0.978125,
+          0.271875,
+          0.459375,
+          1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 1.9312500000000057,
+        "scale_error": 0.051124999999999976,
+        "center_error_arcsec": 0.1957457694306572,
+        "correct_parity": true,
+        "passed": false
+      },
+      "native_sampling_valid": 43681,
+      "native_sampling_total": 43681
+    },
+    {
+      "case": 6,
+      "band": "F444W",
+      "truth_angle_scale_dx_dy_parity": [
+        164.2,
+        0.984,
+        0.41,
+        -0.22,
+        1
+      ],
+      "baseline_params": [
+        135,
+        1,
+        0,
+        0,
+        1
+      ],
+      "baseline_heldout_hp": -0.03252752922582099,
+      "baseline": {
+        "angle_error_deg": 29.19999999999999,
+        "scale_error": 0.016000000000000014,
+        "center_error_arcsec": 0.46529560496527367,
+        "correct_parity": true,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.9457484491122399,
+        "heldout_hp": -0.05613956411101663,
+        "heldout_n": 1134,
+        "params": [
+          -177.1875,
+          0.93125,
+          -0.553125,
+          -0.50625,
+          -1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 18.61250000000001,
+        "scale_error": 0.052749999999999964,
+        "center_error_arcsec": 1.0047630706415318,
+        "correct_parity": false,
+        "passed": false
+      },
+      "native_sampling_valid": 43681,
+      "native_sampling_total": 43681
+    },
+    {
+      "case": 7,
+      "band": "F444W",
+      "truth_angle_scale_dx_dy_parity": [
+        -171.7,
+        1.022,
+        -0.27,
+        0.35,
+        -1
+      ],
+      "baseline_params": [
+        -94.60890380969833,
+        0.9789266241353025,
+        -0.07602413968127257,
+        -0.1999985901742109,
+        1
+      ],
+      "baseline_heldout_hp": 0.22937083232646344,
+      "baseline": {
+        "angle_error_deg": 77.09109619030164,
+        "scale_error": 0.043073375864697505,
+        "center_error_arcsec": 0.5832024379064357,
+        "correct_parity": false,
+        "passed": false
+      },
+      "refinement": {
+        "fit_objective": 0.997417170917685,
+        "heldout_hp": 0.9858240788973076,
+        "heldout_n": 1134,
+        "params": [
+          -171.5625,
+          1.021875,
+          -0.271875,
+          0.35625,
+          -1
+        ]
+      },
+      "refined": {
+        "angle_error_deg": 0.13749999999998863,
+        "scale_error": 0.00012499999999993072,
+        "center_error_arcsec": 0.006525191568069114,
+        "correct_parity": true,
+        "passed": true
+      },
+      "native_sampling_valid": 43681,
+      "native_sampling_total": 43681
+    }
+  ],
+  "at_exact_geometry": [
+    {
+      "case": 0,
+      "band": "F115W",
+      "truth": [
+        -12.8,
+        1.037,
+        0.19,
+        -0.23,
+        -1
+      ],
+      "truth_fit_hp": 0.9782805271180486,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.9707317688409107,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    },
+    {
+      "case": 1,
+      "band": "F115W",
+      "truth": [
+        31.3,
+        0.967,
+        -0.31,
+        0.16,
+        1
+      ],
+      "truth_fit_hp": 0.9822489523609065,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.9761419905153446,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    },
+    {
+      "case": 2,
+      "band": "F150W",
+      "truth": [
+        -47.7,
+        0.943,
+        -0.44,
+        0.2,
+        1
+      ],
+      "truth_fit_hp": 0.9911424178795291,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.9870761695678096,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    },
+    {
+      "case": 3,
+      "band": "F150W",
+      "truth": [
+        78.9,
+        1.057,
+        0.12,
+        -0.41,
+        -1
+      ],
+      "truth_fit_hp": 0.9851882758261866,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.9794904366242068,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    },
+    {
+      "case": 4,
+      "band": "F277W",
+      "truth": [
+        116.4,
+        1.073,
+        -0.18,
+        -0.36,
+        -1
+      ],
+      "truth_fit_hp": 0.9915225946323734,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.9868514139225236,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    },
+    {
+      "case": 5,
+      "band": "F277W",
+      "truth": [
+        -132.6,
+        0.927,
+        0.37,
+        0.29,
+        1
+      ],
+      "truth_fit_hp": 0.9983678616403074,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.9938689074145641,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    },
+    {
+      "case": 6,
+      "band": "F444W",
+      "truth": [
+        164.2,
+        0.984,
+        0.41,
+        -0.22,
+        1
+      ],
+      "truth_fit_hp": 0.9976780717674244,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.990479357724024,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    },
+    {
+      "case": 7,
+      "band": "F444W",
+      "truth": [
+        -171.7,
+        1.022,
+        -0.27,
+        0.35,
+        -1
+      ],
+      "truth_fit_hp": 0.9968770641675928,
+      "truth_fit_n": 1137,
+      "truth_heldout_hp": 0.9892429950744327,
+      "truth_heldout_n": 1134,
+      "reference_fit_n": 1137,
+      "reference_heldout_n": 1134
+    }
+  ],
+  "labels_added": 0
+}

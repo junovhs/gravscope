@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 3:30 a.m. PST — benchmark Webb alignment on eight known transforms
+- [Coordinate benchmark and exact-geometry controls](docs/webb-external-labels-v1/COWLS-OFFSET-RECOVERY-BENCHMARK.md): previous optimizer recovered 0/8 controls; multilevel search recovered 2/8 at the frozen angle, scale and shift tolerances. The correct injected geometry had strong held-out signal in every case, so neither optimizer is cleared for reuse. No COWLS re-fit, labels, lens-model training or scoring. No new verified owner instructions.
+
 ## 2026-12-06, 2:30 a.m. PST — test Webb coordinate registration against held-out shifts and swaps
 - [Same-band registration diagnostic](docs/webb-external-labels-v1/COWLS-TRIAD-REGISTRATION.md): 12 matched and eight same-parent swap fits. Nine of 12 matched fits beat all four fixed shifts; six of eight beat their paired swap. All winning matches stayed at their coarse initialization, so a reusable four-band alignment was not established. No Dima rendering, labels, detector fit or scoring. No new verified GitHub instructions.
 
