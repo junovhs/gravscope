@@ -1,5 +1,8 @@
 # Gravscope research ledger
-Updated 2026-12-05 UTC · public astronomical data only · evidence is not discovery.
+Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
+
+## 2026-12-05, 4:30 p.m. PST — recover six exact publisher PNGs for input comparison
+- [Exact PNG acquisition and checksums](docs/webb-external-labels-v1/COWLS-EXACT-DIMA-PNGS.md): Homebox recovered 6/6 unchanged PNGs (488,863 bytes) with ZIP, PNG and source-block checks. All six are from training-side COSMOS. Same reviewed coverage not established; no label admission, fit, scores or new verified GitHub directive.
 
 ## 2026-12-05, 3:30 p.m. PST — verify current COSMOS2025 source IDs instead of reusing catalogue numbers
 - [Exact catalog ID queries and conditional footprint checks](docs/webb-external-labels-v1/COWLS-COSMOS2025-ID-CHECK.md): all six COWLS catalogue numbers resolve to different positions when looked up by number in the current CDS table. Six 0.25″ cones each found one current source agreeing with the Webb center, tile and segmentation area. Image coverage has not been measured and no labels transferred. No new verified GitHub directive, fit or scores.

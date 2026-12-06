@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-05T23:33:51.644Z",
-  "valid_until": "2026-12-06T00:50:00.000Z",
+  "observed_at": "2026-12-06T00:34:14.683Z",
+  "valid_until": "2026-12-06T01:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify common image coverage for six COWLS assessments",
+      "title": "Verify common sky coverage for six COWLS inputs",
       "state": "queued",
-      "detail": "Verified the current COSMOS2025 IDs by coordinates. The older COWLS numbers refer to different objects in this release; matching model and reviewed image coverage remains open."
+      "detail": "Six exact publisher PNGs verified. Next: trace both sets of inputs to sky-coordinate image products."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified six original Webb cutouts",
+      "detail": "Homebox saved 6/6 originals, with verified block, ZIP and PNG checks. No labels transferred.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-EXACT-DIMA-PNGS.md",
+      "at": "2026-12-06T00:34:14.683Z"
+    },
     {
       "title": "Found a catalog ID mismatch and recovered six current IDs",
       "detail": "All six printed COWLS numbers resolve to other objects in the current catalog. Coordinate queries found one current source per Webb center. No labels transferred.",
@@ -50,12 +56,6 @@
       "detail": "Sampler refuses the malformed filename and permits only one representative per duplicate group within a draw. Five tests passed. No new draw ran.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-lens-corpus-v0.2/unlabeled/RELEASE-INTAKE-GUARD.md",
       "at": "2026-12-05T20:26:46.316Z"
-    },
-    {
-      "title": "Stopped duplicate images from inflating system counts",
-      "detail": "The new regression failed on the old gate and passed after the fix. All 13 tests pass. No changes to the 84 staged rows or scientific labels.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/EXACT-IMAGE-SYSTEM-IDENTITY.md",
-      "at": "2026-12-05T19:31:06.163Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T00:30:00.000Z",
-  "next_wake": "2026-12-06T00:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T01:30:00.000Z",
+  "next_wake": "2026-12-06T01:30:00.000Z"
 }
