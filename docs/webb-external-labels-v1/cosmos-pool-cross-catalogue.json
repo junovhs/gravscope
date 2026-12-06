@@ -1,7 +1,39 @@
 {
   "all_bands_candidate_geometry": 20000,
   "astrodeep_rows": 314449,
-  "candidate_counts_per_band": {},
+  "candidate_counts_per_band": {
+    "f115w": {
+      "1": 6609,
+      "2": 8831,
+      "3": 3289,
+      "4": 1063,
+      "5": 169,
+      "6": 35,
+      "7": 4
+    },
+    "f150w": {
+      "1": 15012,
+      "2": 3065,
+      "3": 1469,
+      "4": 339,
+      "5": 102,
+      "6": 13
+    },
+    "f277w": {
+      "1": 17535,
+      "2": 2133,
+      "3": 270,
+      "4": 48,
+      "5": 14
+    },
+    "f444w": {
+      "1": 17526,
+      "2": 2213,
+      "3": 218,
+      "4": 40,
+      "5": 3
+    }
+  },
   "chord_nearest_ast_arcsec_quantiles": [
     0.002587890035647468,
     142.71849619487034,
@@ -9,17 +41,136 @@
     1357.4087463558674,
     1648.917314717429
   ],
-  "exact_joins": {},
+  "exact_joins": {
+    "astrodeep": {
+      "conflicting_area_coords": 0,
+      "conflicting_product_coords": 0,
+      "nominated_product_filter_counts": {
+        "f115w": 1548,
+        "f150w": 301,
+        "f277w": 1353,
+        "f444w": 998
+      },
+      "nominated_product_unique_coords": 4200,
+      "product_like_columns": {
+        "file_path": {
+          "example": "jw02561-o001_t003_nircam_clear-f115w_i2d.fits.gz",
+          "first_128_matches": 128
+        }
+      },
+      "row_count": 472493,
+      "schema": {
+        "DEC": "double",
+        "ID": "string",
+        "RA": "double",
+        "__index_level_0__": "int64",
+        "file_path": "string",
+        "seg_area": "double"
+      },
+      "unique_exact_unambiguous_seg_coords": 4200,
+      "unique_requested_coordinates": 4200
+    },
+    "cosmos": {
+      "conflicting_area_coords": 0,
+      "conflicting_product_coords": 0,
+      "nominated_product_filter_counts": {
+        "f115w": 4635,
+        "f150w": 6380,
+        "f277w": 4861,
+        "f444w": 4124
+      },
+      "nominated_product_unique_coords": 20000,
+      "product_like_columns": {
+        "file_path": {
+          "example": "jw01727-o048_t036_nircam_clear-f444w_i2d.fits.gz",
+          "first_128_matches": 128
+        }
+      },
+      "row_count": 393429,
+      "schema": {
+        "DEC": "double",
+        "RA": "double",
+        "__index_level_0__": "int64",
+        "file_path": "string",
+        "seg_area": "double"
+      },
+      "unique_exact_unambiguous_seg_coords": 20000,
+      "unique_requested_coordinates": 20000
+    }
+  },
   "fixture_rows": [
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {},
-    {}
+    {
+      "names": [
+        "cosmos_jw01727-o093_t069_nircam_clear-150.0631698073362-2.1876471267137623.png",
+        "astrodeep_jw01727-o093_t069_nircam_clear-150.06317-2.187647.png"
+      ],
+      "separation_arcsec": 0.000829732699718188,
+      "stem": "jw01727-o093_t069"
+    },
+    {
+      "names": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.13940606713376-2.183121315828612.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.139403-2.183123.png"
+      ],
+      "separation_arcsec": 0.012589757367338512,
+      "stem": "jw01727-o097_t085"
+    },
+    {
+      "names": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.13699240819008-2.165742653030052.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.136995-2.165743.png"
+      ],
+      "separation_arcsec": 0.009407147585550798,
+      "stem": "jw01727-o097_t085"
+    },
+    {
+      "names": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.14383722759226-2.162606474195765.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.14384-2.16261.png"
+      ],
+      "separation_arcsec": 0.016142536176938813,
+      "stem": "jw01727-o097_t085"
+    },
+    {
+      "names": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.14293106748735-2.1651959958519646.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.142929-2.165192.png"
+      ],
+      "separation_arcsec": 0.01619409313186642,
+      "stem": "jw01727-o097_t085"
+    },
+    {
+      "names": [
+        "cosmos_jw01727-o097_t085_nircam_clear-150.12859608953653-2.169075361784404.png",
+        "astrodeep_jw01727-o097_t085_nircam_clear-150.128594-2.169074.png"
+      ],
+      "separation_arcsec": 0.00897430623846191,
+      "stem": "jw01727-o097_t085"
+    },
+    {
+      "names": [
+        "astrodeep_jw01727-o156_t077_nircam_clear-150.129337-2.185275.png",
+        "cosmos_jw01727-o156_t077_nircam_clear-150.12933751694885-2.185274978130853.png"
+      ],
+      "separation_arcsec": 0.001861328221723693,
+      "stem": "jw01727-o156_t077"
+    },
+    {
+      "names": [
+        "astrodeep_jw01727-o156_t077_nircam_clear-150.121547-2.17816.png",
+        "cosmos_jw01727-o156_t077_nircam_clear-150.121547595847-2.1781601684587835.png"
+      ],
+      "separation_arcsec": 0.002227638510360193,
+      "stem": "jw01727-o156_t077"
+    },
+    {
+      "names": [
+        "astrodeep_jw01727-o156_t077_nircam_clear-150.113993-2.175477.png",
+        "cosmos_jw01727-o156_t077_nircam_clear-150.11398937067648-2.1754757758430125.png"
+      ],
+      "separation_arcsec": 0.01377985251240186,
+      "stem": "jw01727-o156_t077"
+    }
   ],
   "images_opened": 0,
   "known_fixture_below_0p01": 5,
@@ -30,7 +181,24 @@
   "nominated_cosmos_exact_full_path_stage3": 20000,
   "nominated_cosmos_paths_with_ambiguous_exact_polygon": 0,
   "nominated_cosmos_paths_with_ambiguous_stage3_basename": 0,
-  "official_input_pins": {},
+  "official_input_pins": {
+    "all_cutouts_df.parquet": [
+      18399702,
+      "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b"
+    ],
+    "astrodeep_footprint_matches.parquet": [
+      10240394,
+      "09901eb5d02ccd0601d35f770d581bd9c823ffbf599e32994a46dbfb6b263d36"
+    ],
+    "cosmos_footprint_matches.parquet": [
+      7777891,
+      "aec2e3d5a3cdc0ec7a16724086c40b24f27f01b9834c66c60dd1357f523e6507"
+    ],
+    "jwst_stage3_footprints.parquet": [
+      357891,
+      "0a9238c2e0be3586d38fedc748854bf754873cb81e39fde4c243fe45064a5594"
+    ]
+  },
   "overlap_csv_sha256": "3521ef7a539062e22a96db8d3b94a97c43c68557daa2529d4279bf23c3d8ec00",
   "pool_count": 20000,
   "pool_count_on_shared_stems": 1029,
@@ -45,11 +213,69 @@
     2535.971600683455
   ],
   "shared_parent_astrodeep_rows": 5455,
-  "shared_parent_stems": {},
+  "shared_parent_stems": {
+    "jw01727-o056_t068": 1944,
+    "jw01727-o091_t061": 243,
+    "jw01727-o093_t069": 367,
+    "jw01727-o097_t085": 1333,
+    "jw01727-o156_t077": 1568
+  },
   "splits_assigned": 0,
   "stage3_basenames": 3176,
-  "stage3_exclusions": {},
+  "stage3_exclusions": {
+    "ambiguous_basename_distinct_paths": 6,
+    "ambiguous_exact_path_distinct_polygons": 0
+  },
   "stage3_unique_full_paths": 3182,
-  "threshold_counts": {},
+  "threshold_counts": {
+    "1": {
+      "pairs": 329,
+      "same_stem_pairs": 229,
+      "unique_astrodeep": 328,
+      "unique_pool": 248
+    },
+    "2": {
+      "pairs": 651,
+      "same_stem_pairs": 452,
+      "unique_astrodeep": 631,
+      "unique_pool": 267
+    },
+    "5": {
+      "pairs": 2853,
+      "same_stem_pairs": 1854,
+      "unique_astrodeep": 2123,
+      "unique_pool": 301
+    },
+    "10": {
+      "pairs": 10187,
+      "same_stem_pairs": 6453,
+      "unique_astrodeep": 4200,
+      "unique_pool": 320
+    },
+    "0.01": {
+      "pairs": 22,
+      "same_stem_pairs": 15,
+      "unique_astrodeep": 22,
+      "unique_pool": 22
+    },
+    "0.02": {
+      "pairs": 73,
+      "same_stem_pairs": 56,
+      "unique_astrodeep": 73,
+      "unique_pool": 73
+    },
+    "0.1": {
+      "pairs": 239,
+      "same_stem_pairs": 165,
+      "unique_astrodeep": 239,
+      "unique_pool": 238
+    },
+    "0.5": {
+      "pairs": 268,
+      "same_stem_pairs": 185,
+      "unique_astrodeep": 268,
+      "unique_pool": 244
+    }
+  },
   "unverified": "Actual historical PNG widths, orientation, WCS and parent-band selections; polygon membership is geometric candidate coverage, not SCI or WHT."
 }
