@@ -1,0 +1,291 @@
+{
+  "checked_at": "2026-12-06T05:27:44Z",
+  "publisher": {
+    "bytes": 6909635,
+    "content_type": "application/octet-stream",
+    "files": [
+      {
+        "bytes": 881280,
+        "local_name": "publisher-cl8-f115w.fits",
+        "member": "CEERS141933+525301/CL8_f115w_v2.fits",
+        "sha256": "6af286aa5fe422768184bfa8a1d6cf125067308b5f830007599823cae7fe514b"
+      },
+      {
+        "bytes": 881280,
+        "local_name": "publisher-cl8-f277w.fits",
+        "member": "CEERS141933+525301/CL8_f277w_v2.fits",
+        "sha256": "af33931621c0e27565691b564e9e96e3ad569dd9c5fe614877a3a5b5049c7c51"
+      }
+    ],
+    "final_url": "https://zenodo.org/records/15846915/files/CEERS141933+525301.tar.gz?download=1",
+    "http": 200,
+    "sha256": "32f9d8135cb5bb32f15c2599d6f3f355f13a237d6196c281cf86b8d0d201f0ff",
+    "url": "https://zenodo.org/records/15846915/files/CEERS141933+525301.tar.gz?download=1"
+  },
+  "references": [
+    {
+      "band": "f115w",
+      "bytes": 1872000,
+      "content_type": "image/fits",
+      "final_url": "https://grizli-cutout.herokuapp.com/thumb?ra=214.888875&dec=52.88358333333333&size=12&filters=f115w-clear&output=fits_weight",
+      "geometry_pairs": [],
+      "hdus": [
+        {
+          "filter": "F115W-CLEAR",
+          "finite_pixels": 230400,
+          "hdu": 0,
+          "name": "F115W-CLEAR",
+          "positions_xy0": {
+            "5019/21909": [
+              239.8415264742216,
+              237.86878663930656,
+              true
+            ],
+            "6368/10240": [
+              204.9607228427485,
+              249.82115187452382,
+              true
+            ],
+            "paper_center": [
+              240.1103385962051,
+              240.0506076653637,
+              true
+            ]
+          },
+          "positive_finite_pixels": 114690,
+          "provenance": {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F115W-CLEAR",
+            "FILTER": "F115W-CLEAR",
+            "INSTRUME": "NIRCAM",
+            "PHOTMJSR": "3.232427000000001",
+            "TELESCOP": "JWST"
+          },
+          "ra_dec_at_corners": [
+            [
+              214.8941866754986,
+              52.88012862462041
+            ],
+            [
+              214.88317913698643,
+              52.88037639425625
+            ],
+            [
+              214.89459879592542,
+              52.88677407931922
+            ],
+            [
+              214.88358957194203,
+              52.8870219087714
+            ]
+          ],
+          "scale_arcsec": [
+            0.049999999999996804,
+            0.0500000000000004
+          ],
+          "shape": [
+            480,
+            480
+          ],
+          "weight": false
+        },
+        {
+          "filter": "F115W-CLEAR",
+          "finite_pixels": 230400,
+          "hdu": 1,
+          "name": "F115W-CLEAR",
+          "positions_xy0": {
+            "5019/21909": [
+              239.8415264742216,
+              237.86878663930656,
+              true
+            ],
+            "6368/10240": [
+              204.9607228427485,
+              249.82115187452382,
+              true
+            ],
+            "paper_center": [
+              240.1103385962051,
+              240.0506076653637,
+              true
+            ]
+          },
+          "positive_finite_pixels": 230400,
+          "provenance": {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F115W-CLEAR",
+            "FILTER": "F115W-CLEAR",
+            "INSTRUME": "NIRCAM",
+            "PHOTMJSR": "3.232427000000001",
+            "TELESCOP": "JWST"
+          },
+          "ra_dec_at_corners": [
+            [
+              214.8941866754986,
+              52.88012862462041
+            ],
+            [
+              214.88317913698643,
+              52.88037639425625
+            ],
+            [
+              214.89459879592542,
+              52.88677407931922
+            ],
+            [
+              214.88358957194203,
+              52.8870219087714
+            ]
+          ],
+          "scale_arcsec": [
+            0.049999999999996804,
+            0.0500000000000004
+          ],
+          "shape": [
+            480,
+            480
+          ],
+          "weight": false
+        }
+      ],
+      "http": 200,
+      "local_name": "reference-cl8-f115w.fits",
+      "sha256": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=214.888875&dec=52.88358333333333&size=12&filters=f115w-clear&output=fits_weight"
+    },
+    {
+      "band": "f277w",
+      "bytes": 1860480,
+      "content_type": "image/fits",
+      "final_url": "https://grizli-cutout.herokuapp.com/thumb?ra=214.888875&dec=52.88358333333333&size=12&filters=f277w-clear&output=fits_weight",
+      "geometry_pairs": [],
+      "hdus": [
+        {
+          "filter": "F277W-CLEAR",
+          "finite_pixels": 230400,
+          "hdu": 0,
+          "name": "F277W-CLEAR",
+          "positions_xy0": {
+            "5019/21909": [
+              239.8415264742216,
+              237.86878663930656,
+              true
+            ],
+            "6368/10240": [
+              204.9607228427485,
+              249.82115187452382,
+              true
+            ],
+            "paper_center": [
+              240.1103385962051,
+              240.0506076653637,
+              true
+            ]
+          },
+          "positive_finite_pixels": 131174,
+          "provenance": {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F277W-CLEAR",
+            "FILTER": "F277W-CLEAR",
+            "INSTRUME": "NIRCAM",
+            "PHOTMJSR": "0.4803453",
+            "TELESCOP": "JWST"
+          },
+          "ra_dec_at_corners": [
+            [
+              214.8941866754986,
+              52.88012862462041
+            ],
+            [
+              214.88317913698643,
+              52.88037639425625
+            ],
+            [
+              214.89459879592542,
+              52.88677407931922
+            ],
+            [
+              214.88358957194203,
+              52.8870219087714
+            ]
+          ],
+          "scale_arcsec": [
+            0.049999999999996804,
+            0.0500000000000004
+          ],
+          "shape": [
+            480,
+            480
+          ],
+          "weight": false
+        },
+        {
+          "filter": "F277W-CLEAR",
+          "finite_pixels": 230400,
+          "hdu": 1,
+          "name": "F277W-CLEAR",
+          "positions_xy0": {
+            "5019/21909": [
+              239.8415264742216,
+              237.86878663930656,
+              true
+            ],
+            "6368/10240": [
+              204.9607228427485,
+              249.82115187452382,
+              true
+            ],
+            "paper_center": [
+              240.1103385962051,
+              240.0506076653637,
+              true
+            ]
+          },
+          "positive_finite_pixels": 230400,
+          "provenance": {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F277W-CLEAR",
+            "FILTER": "F277W-CLEAR",
+            "INSTRUME": "NIRCAM",
+            "PHOTMJSR": "0.4803453",
+            "TELESCOP": "JWST"
+          },
+          "ra_dec_at_corners": [
+            [
+              214.8941866754986,
+              52.88012862462041
+            ],
+            [
+              214.88317913698643,
+              52.88037639425625
+            ],
+            [
+              214.89459879592542,
+              52.88677407931922
+            ],
+            [
+              214.88358957194203,
+              52.8870219087714
+            ]
+          ],
+          "scale_arcsec": [
+            0.049999999999996804,
+            0.0500000000000004
+          ],
+          "shape": [
+            480,
+            480
+          ],
+          "weight": false
+        }
+      ],
+      "http": 200,
+      "local_name": "reference-cl8-f277w.fits",
+      "sha256": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f",
+      "url": "https://grizli-cutout.herokuapp.com/thumb?ra=214.888875&dec=52.88358333333333&size=12&filters=f277w-clear&output=fits_weight"
+    }
+  ],
+  "version_interpretation": "Initial inventory used EXTNAME only; registration receipt verifies EXTVER SCI and WHT.",
+  "labels_admitted": 0
+}

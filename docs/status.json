@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T05:23:58.273Z",
+  "observed_at": "2026-12-06T05:32:59.287Z",
   "valid_until": "2026-12-06T06:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -18,7 +18,7 @@
     {
       "title": "Match published CEERS components to spectra",
       "state": "queued",
-      "detail": "DAWN shows two distinct sources. The four author cutouts lack sky coordinates, so the arc is not yet identified."
+      "detail": "Two-filter coordinate registration passed. Next: verify whether the publisher's arc region is available; no arc association yet."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Aligned two Webb filters to the original CEERS cutouts",
+      "detail": "Both independent fits agree within 0.063″ at three positions. The published arc still needs a component match; no labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CL8-REFERENCE-REGISTRATION.md",
+      "at": "2026-12-06T05:32:59.287Z"
+    },
     {
       "title": "Verified two distinct DAWN sources",
       "detail": "Three shutters target the paper center; six target a nearby source. None of the four author cutouts has a sky-coordinate solution. No labels added.",
@@ -50,12 +56,6 @@
       "detail": "All four were processed in September; the May paper used earlier files. Public version lists expose no older entries for these keys.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-CURRENT-MOSAIC-HEADERS.md",
       "at": "2026-12-06T03:27:26.793Z"
-    },
-    {
-      "title": "Matched all six centers in the original publisher tables",
-      "detail": "24 same-association filter slots and four alternative overlaps. The current archive verified 12 of 20 names; eight timed out.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-HISTORICAL-FOOTPRINTS.md",
-      "at": "2026-12-06T02:26:01.058Z"
     }
   ],
   "coordinator_active": false,

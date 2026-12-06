@@ -1,0 +1,188 @@
+{
+  "first_attempt": {
+    "check_at": "2026-12-06T05:29:40.706971+00:00",
+    "failure": "FileNotFoundError: [Errno 2] No such file or directory: 'cl8-reference/publisher-cl8-f115w.fits'",
+    "label_admissions": 0,
+    "no_component_identification": true,
+    "original_input_sha256": {
+      "f115w": "6af286aa5fe422768184bfa8a1d6cf125067308b5f830007599823cae7fe514b",
+      "f277w": "af33931621c0e27565691b564e9e96e3ad569dd9c5fe614877a3a5b5049c7c51"
+    },
+    "reference_input_sha256": {
+      "f115w": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8",
+      "f277w": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    },
+    "reference_role": "independent comparison, not assumed historical parent",
+    "registration_gate_pass": false
+  },
+  "verified_attempt": {
+    "check_at": "2026-12-06T05:31:48.245115+00:00",
+    "cross_band_position_disagreement_arcsec": [
+      0.03921750605105877,
+      0.03747839135911924,
+      0.06250707801632803
+    ],
+    "fits": {
+      "f115w": {
+        "angle_deg": 308,
+        "fixed_translated_controls": [
+          {
+            "dx": -130,
+            "dy": 0,
+            "ncc": -0.08823004717203636,
+            "samples": 1209
+          },
+          {
+            "dx": 130,
+            "dy": 0,
+            "ncc": -0.04152501208006123,
+            "samples": 1209
+          },
+          {
+            "dx": 0,
+            "dy": -130,
+            "ncc": 0.11012035902722256,
+            "samples": 1209
+          },
+          {
+            "dx": 0,
+            "dy": 130,
+            "ncc": 0.03844502253470465,
+            "samples": 1209
+          }
+        ],
+        "locked_other_band_ncc": 0.9649564860112367,
+        "locked_other_band_samples": 1209,
+        "ncc": 0.9695353861723826,
+        "opposite_parity_best_coarse_ncc": 0.8946443128817068,
+        "parity": 1,
+        "samples": 1209,
+        "translation_xy": [
+          -15,
+          -14
+        ],
+        "world_positions_in_publisher_xy0": [
+          [
+            146.50461929898464,
+            150.0657032644334
+          ],
+          [
+            149.09428790460547,
+            147.47388660673053
+          ],
+          [
+            97.60535563679937,
+            113.92749070389682
+          ]
+        ]
+      },
+      "f277w": {
+        "angle_deg": 309,
+        "fixed_translated_controls": [
+          {
+            "dx": -130,
+            "dy": 0,
+            "ncc": -0.1139486877413881,
+            "samples": 1179
+          },
+          {
+            "dx": 130,
+            "dy": 0,
+            "ncc": -0.2043626213255306,
+            "samples": 1179
+          },
+          {
+            "dx": 0,
+            "dy": -130,
+            "ncc": 0.15109788331585314,
+            "samples": 1179
+          },
+          {
+            "dx": 0,
+            "dy": 130,
+            "ncc": -0.21726926426620588,
+            "samples": 1179
+          }
+        ],
+        "locked_other_band_ncc": 0.9688856559581377,
+        "locked_other_band_samples": 1179,
+        "ncc": 0.9703539948684476,
+        "opposite_parity_best_coarse_ncc": 0.9204037109639805,
+        "parity": 1,
+        "samples": 1179,
+        "translation_xy": [
+          -15.5,
+          -14.5
+        ],
+        "world_positions_in_publisher_xy0": [
+          [
+            146.97641603357735,
+            151.28484678800947
+          ],
+          [
+            149.52045678240503,
+            148.64822892749416
+          ],
+          [
+            97.45390119257331,
+            116.00554807620156
+          ]
+        ]
+      }
+    },
+    "inputs": [
+      {
+        "band": "f115w",
+        "headers": [
+          {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F115W-CLEAR",
+            "EXTVER": "SCI",
+            "hdu": 0
+          },
+          {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F115W-CLEAR",
+            "EXTVER": "WHT",
+            "hdu": 1
+          }
+        ],
+        "reference_good": 230400,
+        "reference_total": 230400,
+        "source_sample_count": 1209
+      },
+      {
+        "band": "f277w",
+        "headers": [
+          {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F277W-CLEAR",
+            "EXTVER": "SCI",
+            "hdu": 0
+          },
+          {
+            "BUNIT": "10.0*nanoJansky",
+            "EXTNAME": "F277W-CLEAR",
+            "EXTVER": "WHT",
+            "hdu": 1
+          }
+        ],
+        "reference_good": 230400,
+        "reference_total": 230400,
+        "source_sample_count": 1179
+      }
+    ],
+    "label_admissions": 0,
+    "no_component_identification": true,
+    "original_input_sha256": {
+      "f115w": "6af286aa5fe422768184bfa8a1d6cf125067308b5f830007599823cae7fe514b",
+      "f277w": "af33931621c0e27565691b564e9e96e3ad569dd9c5fe614877a3a5b5049c7c51"
+    },
+    "reference_input_sha256": {
+      "f115w": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8",
+      "f277w": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    },
+    "reference_role": "independent comparison, not assumed historical parent",
+    "registration_gate_pass": true
+  }
+}
