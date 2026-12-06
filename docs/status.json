@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T19:38:07.702Z",
-  "valid_until": "2026-12-06T20:50:00.000Z",
+  "observed_at": "2026-12-06T20:28:08.486Z",
+  "valid_until": "2026-12-06T21:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Prepare reproducible Webb training inputs",
+      "title": "Isolate Webb training and evaluation sky",
       "state": "queued",
-      "detail": "20,000 exact COSMOS images verified and indexed without labels or split assignments. Next: check where these cutouts overlap and which data can stay isolated for testing."
+      "detail": "20,000 COSMOS positions checked against ASTRODEEP. Next: keep shared Webb sky out of independent testing and verify any external labels against their exact inputs."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Measured COSMOS–ASTRODEEP overlap",
+      "detail": "320 of 20,000 COSMOS cutouts have an ASTRODEEP center within 10″. All 20,000 match one exact published mosaic path; full cutout footprints and split eligibility are unverified.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-POOL-CROSS-CATALOGUE.md",
+      "at": "2026-12-06T20:28:08.486Z"
+    },
     {
       "title": "Verified 20,000 original Webb cutouts",
       "detail": "Each exact COSMOS PNG was decoded and hashed. The reproducible pool has no labels or split assignments; no model was fit.",
@@ -49,12 +55,6 @@
       "title": "Verified the split check catches two views of the same galaxy",
       "detail": "A deliberate train/test crossing passed filename and parent checks but failed the source-family test. All 18 tests passed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SOURCE-SPLIT-ISOLATION.md",
-      "at": "2026-12-06T17:27:26.907Z"
-    },
-    {
-      "title": "Pinned the published Webb training figure and source coordinates",
-      "detail": "17 COWLS positions yielded 63 nearby release files. Another 14 COWLS files sit outside that catalogue. No panel identity assumed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-TRAINING-FIGURE-INTAKE.md",
       "at": "2026-12-06T17:27:26.907Z"
     }
   ],
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T20:30:00.000Z",
-  "next_wake": "2026-12-06T20:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T21:30:00.000Z",
+  "next_wake": "2026-12-06T21:30:00.000Z"
 }
