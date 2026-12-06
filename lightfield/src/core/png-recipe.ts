@@ -171,10 +171,16 @@ export function extractRecipeFromPng(pngBytes: Uint8Array): StudioRecipe | null 
 export function parseRecipeJson(jsonText: string): StudioRecipe | null {
   try {
     const raw = JSON.parse(jsonText) as Partial<StudioRecipe>;
-    if (!raw || raw.version !== 1 || !raw.grade || !raw.credit || !Array.isArray(raw.layers)) {
+    const validVersion = raw && (raw.version === 1 || raw.schema === "lightfield.grade.v1");
+    if (!validVersion || !raw.grade || !Array.isArray(raw.layers)) {
       return null;
     }
-    return raw as StudioRecipe;
+    return {
+      ...raw,
+      version: 1,
+      savedAt: raw.savedAt ?? new Date().toISOString(),
+      credit: raw.credit ?? { enabled: true, title: "", subtitle: "", dataCredit: "", processor: "Processed in Lightfield" },
+    } as StudioRecipe;
   } catch {
     return null;
   }

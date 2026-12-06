@@ -157,20 +157,35 @@ export interface CreditConfig {
 }
 
 export interface StudioRecipe {
+  schema?: "lightfield.grade.v1";
   version: 1;
   savedAt: string;
   demoId?: string;
+  project?: {
+    name: string;
+    subtitle: string;
+    width: number;
+    height: number;
+  };
+  controls?: Record<string, { min: number; max: number; step: number }>;
   grade: GradeParams;
   credit: CreditConfig;
   layers: Array<{
+    id?: string;
     fileName?: string;
     label: string;
     role: BandRole;
+    overlayKind?: "radio" | "xray" | "thermal" | "detail" | "other";
+    colormap?: string;
     visible: boolean;
+    solo?: boolean;
     opacity: number;
     gain: number;
     blackOffset: number;
     blendMode: BlendMode;
     color: [number, number, number];
+    maskOpacity?: number;
+    maskInverted?: boolean;
+    stats?: { median: number; madSigma: number; p99: number; p999: number };
   }>;
 }

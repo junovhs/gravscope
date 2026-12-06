@@ -22,6 +22,8 @@ import { pixelToSky, reprojectPlaneToReference } from "./core/wcs";
 
 interface Snapshot {
   grade: GradeParams;
+  credit: CreditConfig;
+  layerOrder: string[];
   layers: Array<{
     id: string;
     visible: boolean;
@@ -30,7 +32,11 @@ interface Snapshot {
     gain: number;
     blackOffset: number;
     blendMode: BlendMode;
+    colormap?: string;
     color: [number, number, number];
+    maskOpacity?: number;
+    maskInverted?: boolean;
+    mask?: Float32Array;
   }>;
 }
 
@@ -125,6 +131,8 @@ function hexToRgb(hex: string): [number, number, number] {
 function takeSnapshot(): Snapshot {
   return {
     grade: { ...grade },
+    credit: { ...credit },
+    layerOrder: layers.map((l) => l.id),
     layers: layers.map((l) => ({
       id: l.id,
       visible: l.visible,
@@ -133,20 +141,39 @@ function takeSnapshot(): Snapshot {
       gain: l.gain,
       blackOffset: l.blackOffset,
       blendMode: l.blendMode,
+      colormap: l.colormap,
       color: [...l.color] as [number, number, number],
+      maskOpacity: l.maskOpacity,
+      maskInverted: l.maskInverted,
+      mask: l.mask ? new Float32Array(l.mask) : undefined,
     })),
   };
 }
 
 function pushUndo(): void {
   undoStack.push(takeSnapshot());
-  if (undoStack.length > 40) undoStack.shift();
+  if (undoStack.length > 50) undoStack.shift();
   redoStack.length = 0;
   syncUndoButtons();
 }
 
 function applySnapshot(snap: Snapshot): void {
   grade = { ...snap.grade };
+  credit = { ...snap.credit };
+
+  // Restore exact layer order
+  const byId = new Map(layers.map((l) => [l.id, l]));
+  const reordered: LayerState[] = [];
+  for (const id of snap.layerOrder) {
+    const found = byId.get(id);
+    if (found) {
+      reordered.push(found);
+      byId.delete(id);
+    }
+  }
+  for (const leftover of byId.values()) reordered.push(leftover);
+  layers = reordered;
+
   for (const s of snap.layers) {
     const target = layers.find((l) => l.id === s.id);
     if (target) {
@@ -156,11 +183,15 @@ function applySnapshot(snap: Snapshot): void {
       target.gain = s.gain;
       target.blackOffset = s.blackOffset;
       target.blendMode = s.blendMode;
+      target.colormap = s.colormap;
       target.color = [...s.color] as [number, number, number];
+      target.maskOpacity = s.maskOpacity;
+      target.maskInverted = s.maskInverted;
+      target.mask = s.mask ? new Float32Array(s.mask) : undefined;
     }
   }
   syncUI();
-  renderFrame();
+  scheduleRender();
 }
 
 function syncUndoButtons(): void {
@@ -481,7 +512,9 @@ function syncUI(): void {
       layer.visible = (e.target as HTMLInputElement).checked;
       scheduleRender();
     });
-    item.querySelector<HTMLInputElement>(".layer-swatch")!.addEventListener("input", (e) => {
+    const swatchEl = item.querySelector<HTMLInputElement>(".layer-swatch")!;
+    swatchEl.addEventListener("pointerdown", () => pushUndo());
+    swatchEl.addEventListener("input", (e) => {
       layer.color = hexToRgb((e.target as HTMLInputElement).value);
       scheduleRender();
     });
@@ -492,12 +525,15 @@ function syncUI(): void {
         layer.blendMode = (e.target as HTMLSelectElement).value as BlendMode;
         scheduleRender();
       });
-      item.querySelector<HTMLInputElement>(".l-op")!.addEventListener("input", (e) => {
+      const opEl = item.querySelector<HTMLInputElement>(".l-op")!;
+      opEl.addEventListener("pointerdown", () => pushUndo());
+      opEl.addEventListener("input", (e) => {
         layer.opacity = Number((e.target as HTMLInputElement).value);
         scheduleRender();
       });
       const floorInput = item.querySelector<HTMLInputElement>(".l-floor");
       if (floorInput) {
+        floorInput.addEventListener("pointerdown", () => pushUndo());
         floorInput.addEventListener("input", (e) => {
           layer.blackOffset = Number((e.target as HTMLInputElement).value);
           scheduleRender();
@@ -514,7 +550,9 @@ function syncUI(): void {
           scheduleRender();
         });
       }
-      item.querySelector<HTMLInputElement>(".l-mask-op")!.addEventListener("input", (e) => {
+      const maskOpEl = item.querySelector<HTMLInputElement>(".l-mask-op")!;
+      maskOpEl.addEventListener("pointerdown", () => pushUndo());
+      maskOpEl.addEventListener("input", (e) => {
         layer.maskOpacity = Number((e.target as HTMLInputElement).value);
         scheduleRender();
       });
@@ -527,6 +565,7 @@ function syncUI(): void {
         syncUI();
       });
       item.querySelector<HTMLButtonElement>(".l-mask-inv")!.addEventListener("click", () => {
+        pushUndo();
         if (!layer.mask) {
           layer.mask = new Float32Array(layer.previewWidth * layer.previewHeight).fill(1);
         }
@@ -535,6 +574,7 @@ function syncUI(): void {
         scheduleRender();
       });
       item.querySelector<HTMLButtonElement>(".l-mask-clr")!.addEventListener("click", () => {
+        pushUndo();
         layer.mask = undefined;
         layer.maskInverted = false;
         syncUI();
@@ -567,23 +607,57 @@ function syncUI(): void {
   $<HTMLInputElement>("credit-processor").value = credit.processor;
 }
 
-function buildCurrentRecipe(): StudioRecipe {
+function buildCurrentRecipe(includeAiContext = false): StudioRecipe {
+  const ref = planes[referenceIndex];
+  const allSpecs = [...TONE_SLIDERS, ...COLOR_SLIDERS, ...THERMAL_SLIDERS, ...RADIO_SLIDERS, ...XRAY_SLIDERS];
+  const controls = includeAiContext
+    ? Object.fromEntries(allSpecs.map((s) => [s.key, { min: s.min, max: s.max, step: s.step }]))
+    : undefined;
+
   return {
+    schema: "lightfield.grade.v1",
     version: 1,
     savedAt: new Date().toISOString(),
     ...(activeDemoId ? { demoId: activeDemoId } : {}),
+    ...(includeAiContext && ref
+      ? {
+          project: {
+            name: $("stage-title").textContent || credit.title || "Untitled",
+            subtitle: $("stage-subtitle").textContent || credit.subtitle || "",
+            width: ref.width,
+            height: ref.height,
+          },
+          controls,
+        }
+      : {}),
     grade: { ...grade },
     credit: { ...credit },
     layers: layers.map((l) => ({
+      id: l.id,
       fileName: l.plane.fileName,
       label: l.plane.label,
       role: l.role,
+      ...(l.overlayKind ? { overlayKind: l.overlayKind } : {}),
+      ...(l.colormap ? { colormap: l.colormap } : {}),
       visible: l.visible,
+      solo: l.solo,
       opacity: l.opacity,
       gain: l.gain,
       blackOffset: l.blackOffset,
       blendMode: l.blendMode,
       color: [...l.color] as [number, number, number],
+      ...(l.maskOpacity !== undefined ? { maskOpacity: l.maskOpacity } : {}),
+      ...(l.maskInverted ? { maskInverted: l.maskInverted } : {}),
+      ...(includeAiContext
+        ? {
+            stats: {
+              median: Number(l.stats.median.toPrecision(4)),
+              madSigma: Number(l.stats.madSigma.toPrecision(4)),
+              p99: Number(l.stats.p99.toPrecision(4)),
+              p999: Number(l.stats.p999.toPrecision(4)),
+            },
+          }
+        : {}),
     })),
   };
 }
@@ -593,25 +667,33 @@ function applyRecipe(recipe: StudioRecipe, sourceLabel: string): void {
   grade = { ...DEFAULT_GRADE, ...recipe.grade };
   credit = { ...credit, ...recipe.credit };
 
-  const used = new Set<number>();
-  for (const layer of layers) {
-    let idx = recipe.layers.findIndex((r, i) => !used.has(i) && r.fileName && r.fileName === layer.plane.fileName);
-    if (idx < 0) idx = recipe.layers.findIndex((r, i) => !used.has(i) && r.label === layer.plane.label);
-    if (idx < 0) idx = recipe.layers.findIndex((r, i) => !used.has(i) && r.role === layer.role);
+  // Match layers in recipe's top-to-bottom order so AI/user reordering is honored!
+  const remaining = [...layers];
+  const ordered: LayerState[] = [];
+  for (const r of recipe.layers) {
+    let idx = remaining.findIndex((l) => r.id && l.id === r.id);
+    if (idx < 0) idx = remaining.findIndex((l) => r.fileName && l.plane.fileName === r.fileName);
+    if (idx < 0) idx = remaining.findIndex((l) => l.plane.label === r.label);
+    if (idx < 0) idx = remaining.findIndex((l) => l.role === r.role);
     if (idx >= 0) {
-      used.add(idx);
-      const r = recipe.layers[idx];
+      const [layer] = remaining.splice(idx, 1);
       layer.visible = r.visible;
+      if (typeof r.solo === "boolean") layer.solo = r.solo;
       layer.opacity = r.opacity;
       layer.gain = r.gain;
       layer.blackOffset = r.blackOffset;
       layer.blendMode = r.blendMode;
+      if (r.colormap) layer.colormap = r.colormap;
       layer.color = [...r.color] as [number, number, number];
+      if (typeof r.maskOpacity === "number") layer.maskOpacity = r.maskOpacity;
+      if (typeof r.maskInverted === "boolean") layer.maskInverted = r.maskInverted;
+      ordered.push(layer);
     }
   }
+  layers = [...ordered, ...remaining];
 
   syncUI();
-  renderFrame();
+  scheduleRender();
   const sourceFiles = recipe.layers.map((l) => l.fileName || l.label).filter(Boolean).join(", ");
   $("status-readout").textContent = `Loaded grade from ${sourceLabel}${sourceFiles ? ` (${sourceFiles})` : ""}`;
 }
@@ -1037,13 +1119,15 @@ async function exportPng(): Promise<void> {
 }
 
 function exportRecipe(): void {
-  const recipe = buildCurrentRecipe();
+  const recipe = buildCurrentRecipe(true);
   const blob = new Blob([JSON.stringify(recipe, null, 2)], { type: "application/json" });
   const link = document.createElement("a");
-  link.download = "lightfield-recipe.json";
+  const slug = (credit.title || "lightfield").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  link.download = `${slug || "lightfield"}-grade.json`;
   link.href = URL.createObjectURL(blob);
   link.click();
   URL.revokeObjectURL(link.href);
+  $("status-readout").textContent = `Exported ${link.download} (includes layer labels, stats, control bounds & settings).`;
 }
 
 // Wire controls
@@ -1146,28 +1230,27 @@ document.querySelectorAll<HTMLButtonElement>(".inst-tab").forEach((btn) => {
 });
 
 $<HTMLInputElement>("credit-preview").addEventListener("change", (e) => {
+  pushUndo();
   credit.showPreview = (e.target as HTMLInputElement).checked;
   scheduleRender();
 });
 $<HTMLInputElement>("credit-enabled").addEventListener("change", (e) => {
+  pushUndo();
   credit.enabled = (e.target as HTMLInputElement).checked;
 });
-$<HTMLInputElement>("credit-title").addEventListener("input", (e) => {
-  credit.title = (e.target as HTMLInputElement).value;
-  scheduleRender();
-});
-$<HTMLInputElement>("credit-subtitle").addEventListener("input", (e) => {
-  credit.subtitle = (e.target as HTMLInputElement).value;
-  scheduleRender();
-});
-$<HTMLInputElement>("credit-data").addEventListener("input", (e) => {
-  credit.dataCredit = (e.target as HTMLInputElement).value;
-  scheduleRender();
-});
-$<HTMLInputElement>("credit-processor").addEventListener("input", (e) => {
-  credit.processor = (e.target as HTMLInputElement).value;
-  scheduleRender();
-});
+for (const [id, key] of [
+  ["credit-title", "title"],
+  ["credit-subtitle", "subtitle"],
+  ["credit-data", "dataCredit"],
+  ["credit-processor", "processor"],
+] as const) {
+  const el = $<HTMLInputElement>(id);
+  el.addEventListener("focus", () => pushUndo());
+  el.addEventListener("input", () => {
+    credit[key] = el.value;
+    scheduleRender();
+  });
+}
 
 // Per-layer interactive mask brush painting on canvas (drag to hide, Shift+drag to reveal)
 function dabMask(e: PointerEvent): void {
@@ -1204,6 +1287,7 @@ function dabMask(e: PointerEvent): void {
 
 canvas.addEventListener("pointerdown", (e) => {
   if (!maskBrushLayerId) return;
+  pushUndo();
   paintingMask = true;
   canvas.setPointerCapture(e.pointerId);
   dabMask(e);

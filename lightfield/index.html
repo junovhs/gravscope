@@ -39,7 +39,7 @@
       </label>
       <button id="btn-undo" class="btn" type="button" disabled title="Undo (Ctrl/Cmd+Z)">Undo</button>
       <button id="btn-redo" class="btn" type="button" disabled title="Redo (Ctrl/Cmd+Shift+Z)">Redo</button>
-      <button id="btn-recipe" class="btn" type="button" title="Save standalone tile/grade recipe JSON">Save Grade JSON</button>
+      <button id="btn-recipe" class="btn" type="button" title="Export all layer labels, stats, ranges & settings as JSON (for AI grading or backup)">Export Grade JSON</button>
       <button id="btn-export" class="btn primary" type="button" title="Export PNG with embedded Lightfield recipe metadata">Export PNG</button>
     </div>
   </header>
@@ -98,7 +98,7 @@
           <h2>Histogram</h2>
           <label class="inline-check"><input id="hist-log" type="checkbox" checked /> Log</label>
         </div>
-        <canvas id="hist-canvas" width="256" height="72" aria-label="Luminance histogram"></canvas>
+        <canvas id="hist-canvas" width="256" height="44" aria-label="Luminance histogram"></canvas>
         <div class="hist-axis" aria-hidden="true"><span>0</span><span>64</span><span>128</span><span>192</span><span>255</span></div>
       </div>
 
