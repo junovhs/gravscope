@@ -1,0 +1,49 @@
+name: Lightfield Studio CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lightfield/**"
+      - ".github/workflows/lightfield.yml"
+  pull_request:
+    paths:
+      - "lightfield/**"
+      - ".github/workflows/lightfield.yml"
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lightfield
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: lightfield/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck (TypeScript strict)
+        run: npm run typecheck
+
+      - name: Run unit & WCS alignment tests
+        run: npm test
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Upload Lightfield build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lightfield-dist
+          path: lightfield/dist
+          retention-days: 14

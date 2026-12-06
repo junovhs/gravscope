@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Lightfield — Astrophotography Studio</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script type="module" src="./src/main.ts"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="aperture" aria-hidden="true">✧</span>
+      <span>Lightfield<small>ASTROPHOTOGRAPHY STUDIO</small></span>
+    </div>
+    <div class="top-actions">
+      <select id="demo-select" aria-label="Load demo observation"></select>
+      <label class="btn file-btn">
+        Open FITS
+        <input id="fits-input" type="file" accept=".fits,.fit,.fts,.gz" multiple hidden />
+      </label>
+      <button id="btn-undo" class="btn" type="button" disabled title="Undo (Ctrl/Cmd+Z)">Undo</button>
+      <button id="btn-redo" class="btn" type="button" disabled title="Redo (Ctrl/Cmd+Shift+Z)">Redo</button>
+      <button id="btn-recipe" class="btn" type="button">Export Recipe</button>
+      <button id="btn-export" class="btn primary" type="button">Export PNG</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="workspace" aria-label="Image canvas">
+      <div class="stage-head">
+        <div>
+          <h1 id="stage-title">Lightfield</h1>
+          <p id="stage-subtitle">Drop .fits or .fits.gz files anywhere — multi-telescope TAN WCS aligns automatically.</p>
+        </div>
+        <div class="view-tabs" role="group" aria-label="Preview mode">
+          <button id="btn-compare" class="tab-btn" type="button" aria-pressed="false">Compare Linear</button>
+          <button id="btn-fit" class="tab-btn" type="button" aria-pressed="true">Fit</button>
+          <button id="btn-actual" class="tab-btn" type="button" aria-pressed="false">100%</button>
+        </div>
+      </div>
+
+      <div id="drop-stage" class="stage">
+        <div id="canvas-wrap" class="canvas-wrap fit">
+          <canvas id="render-canvas" aria-label="Rendered astronomical composite"></canvas>
+        </div>
+        <div id="drop-overlay" class="drop-overlay" hidden>
+          <span>Drop FITS / FITS.GZ files to load &amp; auto-align via WCS</span>
+        </div>
+      </div>
+
+      <div class="stage-foot">
+        <span id="status-readout" role="status">Ready</span>
+        <span id="sky-readout" class="mono"></span>
+      </div>
+    </section>
+
+    <aside class="inspector" aria-label="Grading controls">
+      <div class="panel-block">
+        <div class="block-head">
+          <h2>Histogram</h2>
+          <label class="inline-check"><input id="hist-log" type="checkbox" checked /> Log</label>
+        </div>
+        <canvas id="hist-canvas" width="256" height="72" aria-label="Luminance histogram"></canvas>
+        <div class="hist-axis" aria-hidden="true"><span>0</span><span>64</span><span>128</span><span>192</span><span>255</span></div>
+      </div>
+
+      <div class="panel-block">
+        <div class="block-head">
+          <h2>Palette &amp; Auto</h2>
+          <button id="btn-autobalance" class="quiet-btn" type="button">Auto-Balance</button>
+        </div>
+        <div id="palette-grid" class="palette-grid" role="group" aria-label="Color palette"></div>
+      </div>
+
+      <div class="panel-block">
+        <div class="block-head">
+          <h2>Observation Layers</h2>
+          <span id="wcs-summary" class="mono-pill">WCS Ready</span>
+        </div>
+        <div id="layer-list" class="layer-list"></div>
+      </div>
+
+      <div class="panel-block">
+        <div class="block-head">
+          <h2>Tone &amp; Color</h2>
+          <button id="btn-reset" class="quiet-btn" type="button">Reset</button>
+        </div>
+        <div id="sliders" class="sliders"></div>
+      </div>
+
+      <div class="panel-block">
+        <div class="block-head">
+          <h2>Credit &amp; Provenance</h2>
+          <label class="inline-check"><input id="credit-enabled" type="checkbox" checked /> Burn on PNG</label>
+        </div>
+        <div class="credit-fields">
+          <label>Title <input id="credit-title" type="text" /></label>
+          <label>Subtitle <input id="credit-subtitle" type="text" /></label>
+          <label>Data Credit <input id="credit-data" type="text" /></label>
+          <label>Processor <input id="credit-processor" type="text" /></label>
+          <button id="btn-copy-credit" class="btn full" type="button">Copy Attribution Text</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "lightfield-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser-native TypeScript astrophotography studio with client-side FITS parsing, TAN WCS auto-alignment, hyperbolic stretch, and multi-wavelength/narrowband palettes.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}
