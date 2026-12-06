@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 7:30 p.m. PST — verify current Webb processing differs from the study inputs
+- [Header and version evidence](docs/webb-external-labels-v1/DIMA-CURRENT-MOSAIC-HEADERS.md): four mosaics from o146_t128, 161,280 header bytes only. Each September 2026 revision postdates the May paper; each exact key returned only its current version in a complete public listing. Computed a separate optional current-sky range plan, not executed. No image pixels, novel label, fit, score or new verified GitHub directive.
+
 ## 2026-12-05, 6:30 p.m. PST — match six cutouts to original publisher mosaic records
 - [Historical exact-coordinate joins and geometric alternatives](docs/webb-external-labels-v1/DIMA-HISTORICAL-FOOTPRINTS.md): six unique historical publisher rows, 24 same-association per-filter footprints, four alternative F115W overlaps. Separately 12/20 current MAST product names verified, eight timed out. Neither establishes valid pixel coverage or historical processing identity. No new verified GitHub directive, labels, fit or scores.
 

@@ -1,0 +1,160 @@
+{
+  "position_icrs_deg": [
+    150.18916031153847,
+    1.786761045468943
+  ],
+  "half_side_arcsec": 4.5,
+  "native_padding_pixels": 2,
+  "corner_positions_icrs_deg": [
+    [
+      150.1879097043336,
+      1.7855110450440836
+    ],
+    [
+      150.18790970263134,
+      1.788011045043092
+    ],
+    [
+      150.19041091874334,
+      1.7855110450440836
+    ],
+    [
+      150.1904109204456,
+      1.788011045043092
+    ]
+  ],
+  "rows": [
+    {
+      "filter": "f115w",
+      "basename": "jw01727-o146_t128_nircam_clear-f115w_i2d.fits",
+      "version_id": "R1DAIL_t_rPwo2dsDuFucK7Vu.Jufg1I",
+      "etag": "\"54f4eaac4689907de82a72c71d3600de-29\"",
+      "center_pixels_0_based": [
+        1764.1816703094514,
+        997.7698843799103
+      ],
+      "x_inclusive": [
+        1586,
+        1942
+      ],
+      "y_inclusive": [
+        820,
+        1176
+      ],
+      "ranges": [
+        {
+          "extension": "SCI",
+          "start": 37636664,
+          "end": 53961403,
+          "bytes": 16324740
+        },
+        {
+          "extension": "WHT",
+          "start": 668209784,
+          "end": 684534523,
+          "bytes": 16324740
+        }
+      ]
+    },
+    {
+      "filter": "f150w",
+      "basename": "jw01727-o146_t128_nircam_clear-f150w_i2d.fits",
+      "version_id": "EplMgcjefhyL2pjCU0pIWO3dgLTJRghD",
+      "etag": "\"e2a2cec14ec3974cf7ee9b47a82af1d2-29\"",
+      "center_pixels_0_based": [
+        1764.1974414958736,
+        997.5350211553989
+      ],
+      "x_inclusive": [
+        1586,
+        1942
+      ],
+      "y_inclusive": [
+        819,
+        1176
+      ],
+      "ranges": [
+        {
+          "extension": "SCI",
+          "start": 37594088,
+          "end": 53966107,
+          "bytes": 16372020
+        },
+        {
+          "extension": "WHT",
+          "start": 668219048,
+          "end": 684591067,
+          "bytes": 16372020
+        }
+      ]
+    },
+    {
+      "filter": "f277w",
+      "basename": "jw01727-o146_t128_nircam_clear-f277w_i2d.fits",
+      "version_id": "yngJU8wY6bq8iiCSEjUTAWO7x9a6pelF",
+      "etag": "\"8224a02d87891e7acb6b4d183cfa0789-7\"",
+      "center_pixels_0_based": [
+        849.9242689668818,
+        474.5785340969851
+      ],
+      "x_inclusive": [
+        760,
+        940
+      ],
+      "y_inclusive": [
+        384,
+        565
+      ],
+      "ranges": [
+        {
+          "extension": "SCI",
+          "start": 8717728,
+          "end": 12811223,
+          "bytes": 4093496
+        },
+        {
+          "extension": "WHT",
+          "start": 158241568,
+          "end": 162335063,
+          "bytes": 4093496
+        }
+      ]
+    },
+    {
+      "filter": "f444w",
+      "basename": "jw01727-o146_t128_nircam_clear-f444w_i2d.fits",
+      "version_id": "G_GlLcUKRq5pYTWc8om3urzSHAZD4HSV",
+      "etag": "\"b7af7fb4014b4444de9b795c1da499e5-7\"",
+      "center_pixels_0_based": [
+        850.1642690910021,
+        475.07307351825796
+      ],
+      "x_inclusive": [
+        760,
+        940
+      ],
+      "y_inclusive": [
+        385,
+        565
+      ],
+      "ranges": [
+        {
+          "extension": "SCI",
+          "start": 8740340,
+          "end": 12811223,
+          "bytes": 4070884
+        },
+        {
+          "extension": "WHT",
+          "start": 158264180,
+          "end": 162335063,
+          "bytes": 4070884
+        }
+      ]
+    }
+  ],
+  "requested_image_bytes_if_run": 81722280,
+  "science_pixels_read": 0,
+  "weight_pixels_read": 0,
+  "historical_coverage_verified": false
+}

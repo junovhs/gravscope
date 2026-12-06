@@ -1,0 +1,83 @@
+{
+  "version_metadata_requests": 4,
+  "image_requests": 0,
+  "label_admissions": 0,
+  "results": [
+    {
+      "key": "jwst/public/jw01727/L3/t/o146/jw01727-o146_t128_nircam_clear-f115w_i2d.fits",
+      "current_version": "R1DAIL_t_rPwo2dsDuFucK7Vu.Jufg1I",
+      "current_etag": "\"54f4eaac4689907de82a72c71d3600de-29\"",
+      "http_status": 200,
+      "response_bytes": 887,
+      "versions": [
+        {
+          "kind": "Version",
+          "version_id": "R1DAIL_t_rPwo2dsDuFucK7Vu.Jufg1I",
+          "last_modified": "2026-09-14T18:15:01.000Z",
+          "is_latest": "true",
+          "etag": "\"54f4eaac4689907de82a72c71d3600de-29\"",
+          "size": "1471642560"
+        }
+      ],
+      "pagination_truncated": false,
+      "response_sha256": "909e0aa6b3cccc2e32ddbd87ce08c2d699bfbef0918ca3b977cf503e5a239da8"
+    },
+    {
+      "key": "jwst/public/jw01727/L3/t/o146/jw01727-o146_t128_nircam_clear-f150w_i2d.fits",
+      "current_version": "EplMgcjefhyL2pjCU0pIWO3dgLTJRghD",
+      "current_etag": "\"e2a2cec14ec3974cf7ee9b47a82af1d2-29\"",
+      "http_status": 200,
+      "response_bytes": 887,
+      "versions": [
+        {
+          "kind": "Version",
+          "version_id": "EplMgcjefhyL2pjCU0pIWO3dgLTJRghD",
+          "last_modified": "2026-09-14T18:17:41.000Z",
+          "is_latest": "true",
+          "etag": "\"e2a2cec14ec3974cf7ee9b47a82af1d2-29\"",
+          "size": "1471763520"
+        }
+      ],
+      "pagination_truncated": false,
+      "response_sha256": "07ef654e502d4406ebd96c6288958a96c06863584c2843505f329dc0961e7cb9"
+    },
+    {
+      "key": "jwst/public/jw01727/L3/t/o146/jw01727-o146_t128_nircam_clear-f277w_i2d.fits",
+      "current_version": "yngJU8wY6bq8iiCSEjUTAWO7x9a6pelF",
+      "current_etag": "\"8224a02d87891e7acb6b4d183cfa0789-7\"",
+      "http_status": 200,
+      "response_bytes": 885,
+      "versions": [
+        {
+          "kind": "Version",
+          "version_id": "yngJU8wY6bq8iiCSEjUTAWO7x9a6pelF",
+          "last_modified": "2026-09-14T18:17:41.000Z",
+          "is_latest": "true",
+          "etag": "\"8224a02d87891e7acb6b4d183cfa0789-7\"",
+          "size": "349090560"
+        }
+      ],
+      "pagination_truncated": false,
+      "response_sha256": "f6bfe3a37853bb438a9b20fb2fff9181d302b7fe27f375d5aac13ff4627483bf"
+    },
+    {
+      "key": "jwst/public/jw01727/L3/t/o146/jw01727-o146_t128_nircam_clear-f444w_i2d.fits",
+      "current_version": "G_GlLcUKRq5pYTWc8om3urzSHAZD4HSV",
+      "current_etag": "\"b7af7fb4014b4444de9b795c1da499e5-7\"",
+      "http_status": 200,
+      "response_bytes": 885,
+      "versions": [
+        {
+          "kind": "Version",
+          "version_id": "G_GlLcUKRq5pYTWc8om3urzSHAZD4HSV",
+          "last_modified": "2026-09-14T18:15:00.000Z",
+          "is_latest": "true",
+          "etag": "\"b7af7fb4014b4444de9b795c1da499e5-7\"",
+          "size": "349090560"
+        }
+      ],
+      "pagination_truncated": false,
+      "response_sha256": "91244e6bfba7b50f25e017c54841a9161e12fda9a11cd09d93c4bb41d3f0ce97"
+    }
+  ]
+}
