@@ -19,6 +19,7 @@ class PageInspector(HTMLParser):
         self.srcs: list[str] = []
         self.meta: dict[str, str] = {}
         self.stylesheets: list[str] = []
+        self.canonical: str = ""
         self.nav_hrefs: list[str] = []
         self._in_nav = False
 
@@ -34,6 +35,8 @@ class PageInspector(HTMLParser):
             self.links.append(d["href"])
             if d.get("rel") == "stylesheet":
                 self.stylesheets.append(d["href"])
+            if d.get("rel") == "canonical":
+                self.canonical = d["href"]
         if tag in ("img", "script", "source") and "src" in d:
             self.srcs.append(d["src"])
         if tag == "meta":
@@ -97,6 +100,8 @@ def main() -> int:
             for req_meta in ("og:title", "og:description", "og:image", "og:url", "twitter:card"):
                 if not insp.meta.get(req_meta):
                     errors.append(f"{rel}: missing meta {req_meta}")
+            if not insp.canonical or not insp.canonical.startswith(SITE_ORIGIN):
+                errors.append(f"{rel}: missing or invalid rel=canonical link")
             og_img = insp.meta.get("og:image", "")
             if og_img.startswith(SITE_ORIGIN):
                 img_rel = og_img[len(SITE_ORIGIN):]
