@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T08:31:21.122Z",
-  "valid_until": "2026-12-06T09:50:00.000Z",
+  "observed_at": "2026-12-06T09:31:18.242Z",
+  "valid_until": "2026-12-06T10:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "Verified the science and noise arrays for six COWLS vote records. Exact common sky and grader coverage still need a coordinate registration."
+      "detail": "Verified four-band Webb reference pixels for three COWLS targets. Next, measure whether the original cutouts cover the same sky."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified four-band Webb references for three COWLS targets",
+      "detail": "All 12 target/filter combinations pass. The current mosaics are coordinate references, not the historical inputs. No labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-CURRENT-REFERENCE-TRIAD.md",
+      "at": "2026-12-06T09:31:18.242Z"
+    },
     {
       "title": "Verified 52 original COWLS FITS files",
       "detail": "17 of 24 pairs pass full-array checks. One source has missing science in all four bands even though every noise value is positive. No labels added.",
@@ -50,12 +56,6 @@
       "detail": "Full directory and 12 JSON files checked. The sampled NEG names encode sky position; no vetted Webb labels were added.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/Q1-UNSUCCESS-AND-CL8.md",
       "at": "2026-12-06T06:24:49.277Z"
-    },
-    {
-      "title": "Aligned two Webb filters to the original CEERS cutouts",
-      "detail": "Both independent fits agree within 0.063″ at three positions. The published arc still needs a component match; no labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CL8-REFERENCE-REGISTRATION.md",
-      "at": "2026-12-06T05:32:59.287Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T09:30:00.000Z",
-  "next_wake": "2026-12-06T09:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T10:30:00.000Z",
+  "next_wake": "2026-12-06T10:30:00.000Z"
 }
