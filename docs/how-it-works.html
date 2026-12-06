@@ -4,79 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="How gravitational lenses bend light and how Gravscope evaluates candidates.">
-<title>How It Works · Gravscope</title>
-<link rel="stylesheet" href="status.css?v=20261203-8">
+<meta http-equiv="refresh" content="0; url=live-search.html#how-it-works">
+<link rel="canonical" href="https://junovhs.github.io/gravscope/live-search.html#how-it-works">
+<title>Redirecting to Lens Search · Gravscope</title>
+<style>
+body { margin: 0; padding: 2rem; background: #080b10; color: #f3f1ed; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+a { color: #84bcff; }
+</style>
+<script>location.replace('live-search.html#how-it-works');</script>
 </head>
 <body>
-<!-- Inline stroke icons adapted from Lucide (ISC; portions Feather, MIT). -->
-<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs><symbol id="icon-external" viewBox="0 0 24 24"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></symbol></defs></svg>
-<header class="site-header">
- <div class="topbar">
-  <a class="brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">JWST &amp; Euclid Open Search</span></a>
-  <nav class="links" aria-label="Primary navigation">
-   <a href="case-studies.html">Cosmic 100</a>
-   <a href="gallery.html">Gallery</a>
-   <a href="live-search.html">Live Search</a>
-   <a href="how-it-works.html" aria-current="page">How It Works</a>
-   <a href="https://github.com/junovhs/gravscope">GitHub<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
-  </nav>
- </div>
-</header>
-
-<main>
-<section class="band alt" aria-labelledby="how-title">
- <div class="wrap">
-  <div class="band-head"><h1 id="how-title">How It Works</h1></div>
-  <div id="tab-how">
-   <div class="science-layout">
-    <div>
-     <p class="kicker blue">THE PHYSICS</p>
-     <h2>Gravity bends light. Sometimes it builds a telescope.</h2>
-     <p class="lede" style="margin-top:.85rem">When a massive galaxy lies directly in front of a far more distant galaxy, its gravity curves spacetime—stretching faint early-universe light into arcs, multiple images, or Einstein rings.</p>
-     <p style="margin-top:.85rem;color:var(--sub);font-size:.95rem;line-height:1.68">Gravscope screens public <strong>JWST</strong> and <strong>Euclid</strong> archives for previously undocumented lenses that unlock genuinely new observations. Every candidate must survive withheld-image modeling, redshift ordering, and realistic non-lens competitors before advancing.</p>
-    </div>
-    <figure class="lensing-figure">
-     <svg viewBox="0 0 440 254" role="img" aria-labelledby="lens-diagram-title" xmlns="http://www.w3.org/2000/svg">
-      <title id="lens-diagram-title">How a foreground galaxy bends light</title>
-      <defs>
-       <radialGradient id="intro-source-glow"><stop stop-color="#4ea1ff" stop-opacity=".45"/><stop offset="1" stop-color="#4ea1ff" stop-opacity="0"/></radialGradient>
-       <radialGradient id="intro-lens-glow"><stop stop-color="#f0c36d" stop-opacity=".35"/><stop offset="1" stop-color="#f0c36d" stop-opacity="0"/></radialGradient>
-      </defs>
-      <path d="M38 124H402" stroke="rgba(255,255,255,.22)" stroke-dasharray="3 7"/>
-      <circle cx="48" cy="124" r="28" fill="url(#intro-source-glow)"/>
-      <ellipse cx="48" cy="124" rx="12" ry="5" transform="rotate(-28 48 124)" fill="#4ea1ff"/>
-      <circle cx="220" cy="124" r="54" fill="url(#intro-lens-glow)"/>
-      <g fill="none" stroke="#f0c36d" stroke-opacity=".85"><ellipse cx="220" cy="124" rx="30" ry="13" transform="rotate(-30 220 124)"/><ellipse cx="220" cy="124" rx="19" ry="8" transform="rotate(25 220 124)"/><circle cx="220" cy="124" r="5" fill="#f0c36d"/></g>
-      <g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"><path d="M48 124Q132 40 220 65Q300 83 392 124"/><path d="M48 124Q132 208 220 183Q300 165 392 124"/></g>
-      <g fill="none" stroke="#4ea1ff" stroke-opacity=".5" stroke-dasharray="5 5"><path d="M392 124 48 3"/><path d="M392 124 48 245"/></g>
-      <g fill="#ffffff"><path d="m315 88 11 7-13-1Z"/><path d="m315 160 11-7-13 1Z"/></g>
-      <g stroke="#ffffff" stroke-width="1.8" fill="#000" stroke-linecap="round" stroke-linejoin="round"><path d="m388 113 15-9 9 15-15 9Z"/><path d="m400 127-4 15m4-15 10 12"/></g>
-      <g font-family="system-ui,sans-serif" font-size="11" fill="#c6ced8" text-anchor="middle"><text x="48" y="153">Distant</text><text x="48" y="167">galaxy</text><text x="220" y="143" fill="#f0c36d">Foreground</text><text x="220" y="157" fill="#f0c36d">galaxy</text><text x="397" y="161">Our telescope</text><text x="220" y="42" fill="#ffffff">Bent light paths</text></g>
-     </svg>
-     <figcaption>Simplified light-bending geometry (not to scale).</figcaption>
-    </figure>
-   </div>
-
-   <ol class="steps-strip" aria-label="Research pipeline">
-    <li><span>01</span><strong>Preselect</strong><p>Public catalogs, ECLIPSE rankings, footprint joins, and high-z dropouts.</p></li>
-    <li><span>02</span><strong>Screen</strong><p>Native multiband cutouts, PSF-aware residuals, and artifact rejection.</p></li>
-    <li><span>03</span><strong>Validate</strong><p>PSF-convolved lens vs. non-lens models, withheld-image tests, and novelty checks.</p></li>
-    <li><span>04</span><strong>Rank utility</strong><p>Finite-source magnification, directional resolution, and follow-up SNR.</p></li>
-   </ol>
-
-   <details>
-    <summary><span>Technical documentation &amp; open repository links</span><svg class="icon disclosure-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg></summary>
-    <p class="meta" style="padding:.25rem 0 .75rem"><a href="https://github.com/junovhs/gravscope/blob/main/docs/natural-telescope-strategy.md">Discovery strategy ↗</a> · <a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger ↗</a> · <a href="https://github.com/junovhs/gravscope/blob/main/docs/reproduce.md">Reproduction guide ↗</a> · <a href="https://archive.stsci.edu/hlsp/beacon">MAST BEACON DR2 ↗</a></p>
-   </details>
-  </div>
- </div>
-</section>
-</main>
-
-<footer class="site-footer">
- <svg class="icon" aria-hidden="true" style="margin-top:.15rem"><use href="#icon-info"></use></svg>
- <p>Built on public JWST/BEACON DR2 and ESA Euclid DR1 observations. Research checkpoints post hourly on <code>main</code> (Pacific time). Display composites are for viewing; candidates are never presented as confirmed lenses.</p>
-</footer>
+<p>This page has moved to <a href="live-search.html#how-it-works">Lens Search · Gravscope</a>.</p>
 </body>
 </html>
