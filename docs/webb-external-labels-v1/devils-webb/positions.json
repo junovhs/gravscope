@@ -1,0 +1,123 @@
+[
+  {
+    "devils_id": "102187389",
+    "occulting_pair": false,
+    "ra_deg": 150.37729167,
+    "dec_deg": 1.93966389,
+    "source_class": "e",
+    "index": 454435,
+    "name": "cosmos_jw01727-o114_t150_nircam_clear-150.37725295675511-1.939676420178892.png",
+    "distance_arcsec": 0.1464100012817358,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102233747",
+    "occulting_pair": false,
+    "ra_deg": 150.42983333,
+    "dec_deg": 2.05285833,
+    "source_class": "s-e",
+    "index": 450930,
+    "name": "cosmos_jw01727-o113_t149_nircam_clear-150.42982913213396-2.0528319440464067.png",
+    "distance_arcsec": 0.09618254241679854,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102465873",
+    "occulting_pair": false,
+    "ra_deg": 150.19379167,
+    "dec_deg": 1.82101944,
+    "source_class": "e-s",
+    "index": 574250,
+    "name": "cosmos_jw01727-o146_t128_nircam_clear-150.19380402623244-1.8209930009428423.png",
+    "distance_arcsec": 0.10505254322963883,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102753919",
+    "occulting_pair": false,
+    "ra_deg": 150.0855,
+    "dec_deg": 1.9486,
+    "source_class": "s-?",
+    "index": 542577,
+    "name": "cosmos_jw01727-o137_t095_nircam_clear-150.08548609004347-1.9485410500800224.png",
+    "distance_arcsec": 0.21804104438998567,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102754572",
+    "occulting_pair": false,
+    "ra_deg": 149.910625,
+    "dec_deg": 1.99146111,
+    "source_class": "lens",
+    "index": 505365,
+    "name": "cosmos_jw01727-o127_t055_nircam_clear-149.9106540900667-1.9914674944008204.png",
+    "distance_arcsec": 0.1071549322609375,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102755602",
+    "occulting_pair": false,
+    "ra_deg": 150.02570833,
+    "dec_deg": 1.87035,
+    "source_class": "s",
+    "index": 539392,
+    "name": "cosmos_jw01727-o136_t088_nircam_clear-150.0256791847541-1.87031832345207.png",
+    "distance_arcsec": 0.15492319662812293,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102801921",
+    "occulting_pair": true,
+    "ra_deg": 149.992625,
+    "dec_deg": 2.20221667,
+    "source_class": "s-e",
+    "index": 362394,
+    "name": "cosmos_jw01727-o089_t053_nircam_clear-149.99262323491516-2.202250190768884.png",
+    "distance_arcsec": 0.12084170308353848,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102801921",
+    "occulting_pair": true,
+    "ra_deg": 149.992625,
+    "dec_deg": 2.20221667,
+    "source_class": "s-e",
+    "index": 362838,
+    "name": "cosmos_jw01727-o089_t053_nircam_clear-149.99249289707046-2.202021837414136.png",
+    "distance_arcsec": 0.847225827070136,
+    "namespace": "cosmos"
+  },
+  {
+    "devils_id": "102849622",
+    "occulting_pair": false,
+    "ra_deg": 150.056125,
+    "dec_deg": 2.30426389,
+    "source_class": "e/lens",
+    "index": 161799,
+    "name": "astrodeep_jw01727-o162_t052_nircam_clear-150.056075-2.304298.png",
+    "distance_arcsec": 0.21777621797478136,
+    "namespace": "astrodeep"
+  },
+  {
+    "devils_id": "102849770",
+    "occulting_pair": false,
+    "ra_deg": 150.05479167,
+    "dec_deg": 2.31726389,
+    "source_class": "s",
+    "index": 161814,
+    "name": "astrodeep_jw01727-o162_t052_nircam_clear-150.05485-2.317253.png",
+    "distance_arcsec": 0.21344748054650267,
+    "namespace": "astrodeep"
+  },
+  {
+    "devils_id": "103087126",
+    "occulting_pair": true,
+    "ra_deg": 149.88595833,
+    "dec_deg": 2.17616389,
+    "source_class": "s-e",
+    "index": 343016,
+    "name": "cosmos_jw01727-o084_t030_nircam_clear-149.88604027029646-2.1761961391409934.png",
+    "distance_arcsec": 0.31681100537840506,
+    "namespace": "cosmos"
+  }
+]

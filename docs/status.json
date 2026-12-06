@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T22:35:49.744Z",
+  "observed_at": "2026-12-06T22:37:38.815Z",
   "valid_until": "2026-12-06T23:50:00.000Z",
-  "state": "working",
+  "state": "queued",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Check published comparison labels on exact Webb inputs",
-      "state": "working",
-      "detail": "Homebox is joining the DEVILS COSMOS blended-spectrum table to public Webb cutout positions and footprints."
+      "title": "Verify identity of published COSMOS comparison pairs",
+      "state": "queued",
+      "detail": "Two DEVILS overlapping pairs have verified nearby release PNGs. Next: verify which components and spectra the exact inputs contain before assigning any label."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified 11 original Webb cutouts against DEVILS coordinates",
+      "detail": "Ten published positions match nearby release entries, including two catalogued overlapping galaxy pairs. Pixel provenance checked; physical labels not transferred.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DEVILS-WEBB-PROVENANCE.md",
+      "at": "2026-12-06T22:37:38.815Z"
+    },
     {
       "title": "Checked 11 published BELLS exclusions against the Webb release",
       "detail": "None match a released cutout or observation footprint. The separate current-archive query did not pass its control.",
@@ -50,15 +56,9 @@
       "detail": "Published fits and 14 archived PNGs verified. Two Grade A centers lie within 4″ of separate entries; physical identity and new labels remain unverified.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-HIGH-TIER-RELEASE-EVIDENCE.md",
       "at": "2026-12-06T21:24:17.104Z"
-    },
-    {
-      "title": "Checked the full Webb mosaics for two test reservations",
-      "detail": "No overlap in 3,360 comparisons with possible COSMOS parent mosaics. Both fields remain reservations, not admitted test sets.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-POOL-PARENT-ENVELOPE.md",
-      "at": "2026-12-06T20:32:00.284Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 57,
   "agents": [
     {

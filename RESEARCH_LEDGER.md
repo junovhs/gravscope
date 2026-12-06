@@ -4,6 +4,9 @@ Updated 2026-12-06 UTC · public astronomical data only · evidence is not disco
 ## 2026-12-06, 2:30 p.m. PST checkpoint — verify externally documented comparison systems
 - [BELLS published exclusions](docs/webb-external-labels-v1/BELLS-WEBB-OVERLAP.md): verified the exact positions and source scope of eight BELLS and three BELLS GALLERY Grade X entries. All 614,015 cutout centers and 3,663 release footprints checked; zero hits for these 11 systems. The current MAST query failed its known-coverage control and remains unverified. An in-field DEVILS COSMOS metadata join is running on Homebox. No new owner research messages, labels, splits, fit, or scoring.
 
+### In-field DEVILS COSMOS follow-through
+- [DEVILS input provenance](docs/webb-external-labels-v1/DEVILS-WEBB-PROVENANCE.md): joined all 57 published blended-spectrum positions to the Webb release. Ten positions have a center within 2″, including two author-identified occulting pairs. Eleven selected original PNGs verified by SHA-256, CRC and full RGB decode. Exact component correspondence and physical labels are unverified. Zero labels, splits, fit or scores.
+
 ## 2026-12-06, 1:30 p.m. PST checkpoint — cross-check published model evidence
 - [COWLS I model and release bytes](docs/webb-external-labels-v1/COWLS-HIGH-TIER-RELEASE-EVIDENCE.md): 22 published positions, 17 model text packages verified, 14 nearby original author PNGs decoded and hashed, including 10 with COWLS fits. Two S10 entries lie 2.305″ and 3.604″ from Dima Grade A centers, unresolved as physical associations. No scientific labels, splits, fit or scores. Verified owner Lightfield edits preserved; no new owner research instructions.
 
