@@ -1,0 +1,80 @@
+{
+  "assigned_splits": 0,
+  "candidate_parent_polygons": 420,
+  "cautions": [
+    "Cap calculation applies to the released stored polygons as small geodesic patches, not all historic exposures or unstated/prospective data.",
+    "Half-diagonal tests are conditional on hypothesized detection pixel scale, center, width, and local projection. They do not validate WCS-derived cutouts or SCI/WHT.",
+    "These are only two existing reserve fields, not a representative evaluation data set."
+  ],
+  "conditional_half_diagonal_arcsec_quantiles": {
+    "0.03": [
+      0.2548004712726438,
+      0.26822008342239023,
+      0.5078763997228631,
+      2.0362721427640906,
+      53.79608147219323
+    ],
+    "0.06": [
+      0.5096009425452876,
+      0.5364401668447805,
+      1.0157527994457263,
+      4.072544285528181,
+      107.59216294438646
+    ]
+  },
+  "conditional_margin_counts": {
+    "0.03": {
+      "all_four_any_parent": 19983,
+      "all_four_filename_stem": 19932,
+      "conditional_half_diagonal_gt_10arcsec": 8,
+      "conditional_half_diagonal_gt_30arcsec": 1,
+      "single_option_every_band": 6684
+    },
+    "0.06": {
+      "all_four_any_parent": 19921,
+      "all_four_filename_stem": 19803,
+      "conditional_half_diagonal_gt_10arcsec": 108,
+      "conditional_half_diagonal_gt_30arcsec": 1,
+      "single_option_every_band": 6760
+    }
+  },
+  "decoded_images": 0,
+  "input_rows_sha256": "e797c2e8a9d98cf286e92c029944cc691eb49e8d740bd41b8ebd84a060104266",
+  "labels_added": 0,
+  "parent_filename_stems": 89,
+  "polygon_table_sha256": "0a9238c2e0be3586d38fedc748854bf754873cb81e39fde4c243fe45064a5594",
+  "pool_rows": 20000,
+  "reserve_caps": {
+    "SGAS1226": {
+      "comparisons": 1680,
+      "conservative_radius_deg_pool": 0.38399894357595726,
+      "conservative_radius_deg_reserve": 0.13702579380871455,
+      "four_mosaics": [
+        "jw01355-o003_t012_nircam_clear-f115w_i2d.fits.gz",
+        "jw01355-o003_t012_nircam_clear-f150w_i2d.fits.gz",
+        "jw01355-o003_t012_nircam_clear-f277w_i2d.fits.gz",
+        "jw01355-o003_t012_nircam_clear-f444w_i2d.fits.gz"
+      ],
+      "min_cap_gap_deg": 40.071562256152816,
+      "nearest_pool_mosaic": "jw01837-o003_t003_nircam_clear-f150w_i2d.fits.gz",
+      "nearest_reserve_mosaic": "jw01355-o003_t012_nircam_clear-f150w_i2d.fits.gz",
+      "nonpositive_cap_gaps": 0
+    },
+    "SGAS1723": {
+      "comparisons": 1680,
+      "conservative_radius_deg_pool": 0.38399894357595726,
+      "conservative_radius_deg_reserve": 0.0702492076678672,
+      "four_mosaics": [
+        "jw01355-o009_t009_nircam_clear-f115w_i2d.fits.gz",
+        "jw01355-o009_t009_nircam_clear-f150w_i2d.fits.gz",
+        "jw01355-o009_t009_nircam_clear-f277w_i2d.fits.gz",
+        "jw01355-o009_t009_nircam_clear-f444w_i2d.fits.gz"
+      ],
+      "min_cap_gap_deg": 105.27464746257682,
+      "nearest_pool_mosaic": "jw01837-o003_t003_nircam_clear-f150w_i2d.fits.gz",
+      "nearest_reserve_mosaic": "jw01355-o009_t009_nircam_clear-f150w_i2d.fits.gz",
+      "nonpositive_cap_gaps": 0
+    }
+  },
+  "unresolved_csv_sha256": "eb7cd128380497fddd0ca73481d74a29988caed349d2d127e2caaea997d75007"
+}

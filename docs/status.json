@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T20:28:08.486Z",
+  "observed_at": "2026-12-06T20:32:00.284Z",
   "valid_until": "2026-12-06T21:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Isolate Webb training and evaluation sky",
+      "title": "Build verifiable Webb training and test sets",
       "state": "queued",
-      "detail": "20,000 COSMOS positions checked against ASTRODEEP. Next: keep shared Webb sky out of independent testing and verify any external labels against their exact inputs."
+      "detail": "The two reserved Webb fields are geometrically separate from the COSMOS pool. Next: verify exact data and independent labels for the benchmark before fitting."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked the full Webb mosaics for two test reservations",
+      "detail": "No overlap in 3,360 comparisons with possible COSMOS parent mosaics. Both fields remain reservations, not admitted test sets.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-POOL-PARENT-ENVELOPE.md",
+      "at": "2026-12-06T20:32:00.284Z"
+    },
     {
       "title": "Measured COSMOS–ASTRODEEP overlap",
       "detail": "320 of 20,000 COSMOS cutouts have an ASTRODEEP center within 10″. All 20,000 match one exact published mosaic path; full cutout footprints and split eligibility are unverified.",
@@ -50,12 +56,6 @@
       "detail": "Each archive match ranked first on the outer image area and agrees with an author source ID. Keep these systems out of blind tests; exact training bytes remain unverified.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-SEED-PROVENANCE.md",
       "at": "2026-12-06T18:25:49.265Z"
-    },
-    {
-      "title": "Verified the split check catches two views of the same galaxy",
-      "detail": "A deliberate train/test crossing passed filename and parent checks but failed the source-family test. All 18 tests passed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SOURCE-SPLIT-ISOLATION.md",
-      "at": "2026-12-06T17:27:26.907Z"
     }
   ],
   "coordinator_active": false,

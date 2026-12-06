@@ -4,6 +4,9 @@ Updated 2026-12-06 UTC · public astronomical data only · evidence is not disco
 ## 2026-12-06, 12:30 p.m. PST checkpoint — audit cross-catalogue isolation
 - [COSMOS–ASTRODEEP isolation measurements](docs/webb-external-labels-v1/COSMOS-POOL-CROSS-CATALOGUE.md): joined all 20,000 unassigned COSMOS positions to 314,449 ASTRODEEP positions. At 10″, 10,187 pairs involve 320 pool rows and 4,200 ASTRODEEP rows; five filename stems occur in both catalogues. All 20,000 have one exact nominated mosaic path, and four-band center coverage is possible but does not prove historical pixel lineage or cutout footprints. No images opened, labels added, splits assigned, fit or scoring. No new verified owner instructions.
 
+### Whole-mosaic follow-through
+- [Conditional cutout margins and SGAS reservations](docs/webb-external-labels-v1/COSMOS-POOL-PARENT-ENVELOPE.md): 420 COSMOS candidate polygons compared to eight proposed reserve mosaics, 3,360 cap comparisons and zero possible overlaps. Nominal width assumptions give 19,983 or 19,921 pool rows with four-band polygon margins, not measured SCI/WHT coverage. No reserved system admitted; no labels, splits, fit or scores.
+
 ## 2026-12-06, 11:30 a.m. PST checkpoint — inventory the official training release
 - [Public artifact inventory](docs/webb-external-labels-v1/DIMA-PUBLIC-ARTIFACT-INVENTORY.md): 14 pinned arXiv source members, one Zenodo release version with 11 files, 69 CSV labels (all anomaly, zero nominal). Neither bundle supplied the original 411-row input manifest or lens-trained weights. Checked why a final ESA session table cannot by itself prove which labels were initial. No new verified owner instructions; no label or split changes, fit or full scoring.
 
