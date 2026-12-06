@@ -128,9 +128,11 @@ export interface CreditConfig {
 export interface StudioRecipe {
   version: 1;
   savedAt: string;
+  demoId?: string;
   grade: GradeParams;
   credit: CreditConfig;
   layers: Array<{
+    fileName?: string;
     label: string;
     role: BandRole;
     visible: boolean;

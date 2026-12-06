@@ -2,6 +2,7 @@ import { buildAttributionText, buildAutoCredit, drawCreditBar } from "./core/cre
 import { DEMO_DATASETS } from "./core/demos";
 import { parseFitsFile } from "./core/fits";
 import { applyPaletteToLayers, PALETTES, renderComposite } from "./core/palettes";
+import { embedRecipeInPng, extractRecipeFromPng, parseRecipeJson } from "./core/png-recipe";
 import { autoBalanceLayers, computeLayerStats, DEFAULT_GRADE } from "./core/stretch";
 import type { BlendMode, CreditConfig, FitsPlane, GradeParams, LayerState, PaletteId, StudioRecipe } from "./core/types";
 import { pixelToSky, reprojectPlaneToReference } from "./core/wcs";
@@ -41,6 +42,7 @@ const histCanvas = $<HTMLCanvasElement>("hist-canvas");
 const histCtx = histCanvas.getContext("2d")!;
 
 let planes: FitsPlane[] = [];
+let activeDemoId: string | undefined = DEMO_DATASETS[0].id;
 let referenceIndex = 0;
 let layers: LayerState[] = [];
 let grade: GradeParams = { ...DEFAULT_GRADE };
@@ -329,8 +331,59 @@ function syncUI(): void {
   $<HTMLInputElement>("credit-processor").value = credit.processor;
 }
 
+function buildCurrentRecipe(): StudioRecipe {
+  return {
+    version: 1,
+    savedAt: new Date().toISOString(),
+    ...(activeDemoId ? { demoId: activeDemoId } : {}),
+    grade: { ...grade },
+    credit: { ...credit },
+    layers: layers.map((l) => ({
+      fileName: l.plane.fileName,
+      label: l.plane.label,
+      role: l.role,
+      visible: l.visible,
+      opacity: l.opacity,
+      gain: l.gain,
+      blackOffset: l.blackOffset,
+      blendMode: l.blendMode,
+      color: [...l.color] as [number, number, number],
+    })),
+  };
+}
+
+function applyRecipe(recipe: StudioRecipe, sourceLabel: string): void {
+  pushUndo();
+  grade = { ...DEFAULT_GRADE, ...recipe.grade };
+  credit = { ...credit, ...recipe.credit };
+
+  const used = new Set<number>();
+  for (const layer of layers) {
+    let idx = recipe.layers.findIndex((r, i) => !used.has(i) && r.fileName && r.fileName === layer.plane.fileName);
+    if (idx < 0) idx = recipe.layers.findIndex((r, i) => !used.has(i) && r.label === layer.plane.label);
+    if (idx < 0) idx = recipe.layers.findIndex((r, i) => !used.has(i) && r.role === layer.role);
+    if (idx >= 0) {
+      used.add(idx);
+      const r = recipe.layers[idx];
+      layer.visible = r.visible;
+      layer.opacity = r.opacity;
+      layer.gain = r.gain;
+      layer.blackOffset = r.blackOffset;
+      layer.blendMode = r.blendMode;
+      layer.color = [...r.color] as [number, number, number];
+    }
+  }
+
+  syncUI();
+  renderFrame();
+  const sourceFiles = recipe.layers.map((l) => l.fileName || l.label).filter(Boolean).join(", ");
+  $("status-readout").textContent = `Loaded grade from ${sourceLabel}${sourceFiles ? ` (${sourceFiles})` : ""}`;
+}
+
 function loadDemo(id: string): void {
   const demo = DEMO_DATASETS.find((d) => d.id === id) ?? DEMO_DATASETS[0];
+  activeDemoId = demo.id;
+  demoSelect.value = demo.id;
   $("stage-title").textContent = demo.name;
   $("stage-subtitle").textContent = demo.subtitle;
   const demoPlanes = demo.buildPlanes();
@@ -343,24 +396,61 @@ function loadDemo(id: string): void {
 async function handleFiles(fileList: FileList | File[]): Promise<void> {
   const files = [...fileList];
   if (files.length === 0) return;
-  $("status-readout").textContent = `Parsing ${files.length} FITS file${files.length === 1 ? "" : "s"} & solving WCS…`;
+
+  const fitsFiles: File[] = [];
+  let loadedRecipe: { recipe: StudioRecipe; from: string } | null = null;
+
   try {
-    const parsed: FitsPlane[] = [];
     for (const f of files) {
-      parsed.push(await parseFitsFile(f));
+      const lower = f.name.toLowerCase();
+      if (lower.endsWith(".png")) {
+        const bytes = new Uint8Array(await f.arrayBuffer());
+        const recipe = extractRecipeFromPng(bytes);
+        if (recipe) {
+          loadedRecipe = { recipe, from: f.name };
+        } else if (files.length === 1) {
+          $("status-readout").textContent = `${f.name} has no embedded Lightfield recipe metadata.`;
+          return;
+        }
+      } else if (lower.endsWith(".json")) {
+        const recipe = parseRecipeJson(await f.text());
+        if (recipe) {
+          loadedRecipe = { recipe, from: f.name };
+        } else if (files.length === 1) {
+          $("status-readout").textContent = `${f.name} is not a valid Lightfield recipe JSON.`;
+          return;
+        }
+      } else {
+        fitsFiles.push(f);
+      }
     }
-    const hasNb = parsed.some((p) => p.role === "ha" || p.role === "oiii" || p.role === "sii");
-    const hasMulti = parsed.some((p) => p.role === "radio" || p.role === "xray");
-    const chosenPalette: PaletteId = hasMulti ? "observatory" : hasNb ? "sho" : "natural";
-    $("stage-title").textContent = parsed[0].metadata.object || "Imported FITS Stack";
-    $("stage-subtitle").textContent = `${parsed.length} FITS file${parsed.length === 1 ? "" : "s"} loaded in-browser`;
-    alignAndBuildLayers(parsed, 0, chosenPalette);
+
+    if (fitsFiles.length > 0) {
+      $("status-readout").textContent = `Parsing ${fitsFiles.length} FITS file${fitsFiles.length === 1 ? "" : "s"} & solving WCS…`;
+      const parsed: FitsPlane[] = [];
+      for (const f of fitsFiles) {
+        parsed.push(await parseFitsFile(f));
+      }
+      activeDemoId = undefined;
+      const hasNb = parsed.some((p) => p.role === "ha" || p.role === "oiii" || p.role === "sii");
+      const hasMulti = parsed.some((p) => p.role === "radio" || p.role === "xray");
+      const chosenPalette: PaletteId = loadedRecipe?.recipe.grade.palette ?? (hasMulti ? "observatory" : hasNb ? "sho" : "natural");
+      $("stage-title").textContent = parsed[0].metadata.object || "Imported FITS Stack";
+      $("stage-subtitle").textContent = `${parsed.length} FITS file${parsed.length === 1 ? "" : "s"} loaded in-browser`;
+      alignAndBuildLayers(parsed, 0, chosenPalette);
+    } else if (loadedRecipe?.recipe.demoId && loadedRecipe.recipe.demoId !== activeDemoId) {
+      loadDemo(loadedRecipe.recipe.demoId);
+    }
+
+    if (loadedRecipe) {
+      applyRecipe(loadedRecipe.recipe, loadedRecipe.from);
+    }
   } catch (err) {
-    $("status-readout").textContent = `FITS import error: ${err instanceof Error ? err.message : String(err)}`;
+    $("status-readout").textContent = `Import error: ${err instanceof Error ? err.message : String(err)}`;
   }
 }
 
-function exportPng(): void {
+async function exportPng(): Promise<void> {
   const ref = planes[referenceIndex];
   if (!ref) return;
   const outCanvas = document.createElement("canvas");
@@ -369,30 +459,24 @@ function exportPng(): void {
   const outCtx = outCanvas.getContext("2d")!;
   outCtx.drawImage(canvas, 0, 0);
   drawCreditBar(outCtx, outCanvas.width, outCanvas.height, credit);
+
+  const blob = await new Promise<Blob | null>((resolve) => outCanvas.toBlob(resolve, "image/png"));
+  if (!blob) return;
+  const rawBytes = new Uint8Array(await blob.arrayBuffer());
+  const embeddedBytes = embedRecipeInPng(rawBytes, buildCurrentRecipe());
+  const outBlob = new Blob([new Uint8Array(embeddedBytes)], { type: "image/png" });
+
   const link = document.createElement("a");
   const slug = (credit.title || "lightfield").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   link.download = `${slug || "lightfield"}.png`;
-  link.href = outCanvas.toDataURL("image/png");
+  link.href = URL.createObjectURL(outBlob);
   link.click();
+  URL.revokeObjectURL(link.href);
+  $("status-readout").textContent = `Exported ${link.download} with embedded Lightfield recipe metadata.`;
 }
 
 function exportRecipe(): void {
-  const recipe: StudioRecipe = {
-    version: 1,
-    savedAt: new Date().toISOString(),
-    grade: { ...grade },
-    credit: { ...credit },
-    layers: layers.map((l) => ({
-      label: l.plane.label,
-      role: l.role,
-      visible: l.visible,
-      opacity: l.opacity,
-      gain: l.gain,
-      blackOffset: l.blackOffset,
-      blendMode: l.blendMode,
-      color: [...l.color] as [number, number, number],
-    })),
-  };
+  const recipe = buildCurrentRecipe();
   const blob = new Blob([JSON.stringify(recipe, null, 2)], { type: "application/json" });
   const link = document.createElement("a");
   link.download = "lightfield-recipe.json";
@@ -468,7 +552,7 @@ $<HTMLInputElement>("hist-log").addEventListener("change", (e) => {
   drawHistogram(lastHistogram);
 });
 
-$("btn-export").addEventListener("click", exportPng);
+$("btn-export").addEventListener("click", () => { void exportPng(); });
 $("btn-recipe").addEventListener("click", exportRecipe);
 
 $<HTMLInputElement>("credit-enabled").addEventListener("change", (e) => {

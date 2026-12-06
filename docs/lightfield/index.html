@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://junovhs.github.io/gravscope/lightfield/" />
   <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp" />
   <meta name="twitter:card" content="summary_large_image" />
-  <script type="module" crossorigin src="./assets/index-B1TisZwE.js"></script>
+  <script type="module" crossorigin src="./assets/index-BVO-VdAr.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BUQC83uV.css">
 </head>
 <body>
@@ -29,13 +29,13 @@
     <div class="top-actions">
       <select id="demo-select" aria-label="Load demo observation"></select>
       <label class="btn file-btn">
-        Open FITS
-        <input id="fits-input" type="file" accept=".fits,.fit,.fts,.gz" multiple hidden />
+        Open FITS / PNG
+        <input id="fits-input" type="file" accept=".fits,.fit,.fts,.gz,.png,.json" multiple hidden />
       </label>
       <button id="btn-undo" class="btn" type="button" disabled title="Undo (Ctrl/Cmd+Z)">Undo</button>
       <button id="btn-redo" class="btn" type="button" disabled title="Redo (Ctrl/Cmd+Shift+Z)">Redo</button>
-      <button id="btn-recipe" class="btn" type="button">Export Recipe</button>
-      <button id="btn-export" class="btn primary" type="button">Export PNG</button>
+      <button id="btn-recipe" class="btn" type="button" title="Save standalone tile/grade recipe JSON">Save Grade JSON</button>
+      <button id="btn-export" class="btn primary" type="button" title="Export PNG with embedded Lightfield recipe metadata">Export PNG</button>
     </div>
   </header>
 
@@ -58,7 +58,7 @@
           <canvas id="render-canvas" aria-label="Rendered astronomical composite"></canvas>
         </div>
         <div id="drop-overlay" class="drop-overlay" hidden>
-          <span>Drop FITS / FITS.GZ files to load &amp; auto-align via WCS</span>
+          <span>Drop FITS / FITS.GZ files, exported Lightfield PNGs, or grade JSON</span>
         </div>
       </div>
 

@@ -3,8 +3,9 @@ import { buildAttributionText, buildAutoCredit } from "../src/core/credit";
 import { DEMO_DATASETS } from "../src/core/demos";
 import { encodeFits2D, parseFitsBuffer } from "../src/core/fits";
 import { applyPaletteToLayers, renderComposite } from "../src/core/palettes";
+import { embedRecipeInPng, extractRecipeFromPng, isPng } from "../src/core/png-recipe";
 import { autoBalanceLayers, computeLayerStats, DEFAULT_GRADE, stretchPixel } from "../src/core/stretch";
-import type { LayerState } from "../src/core/types";
+import type { LayerState, StudioRecipe } from "../src/core/types";
 import { pixelToSky, reprojectPlaneToReference, skyToPixel } from "../src/core/wcs";
 
 function makeGaussianStarFrame(
@@ -168,5 +169,59 @@ describe("Lightfield Stretch, Palettes & Credit Provenance", () => {
     expect(attribution).toContain("MeerKAT");
     expect(attribution).toContain("Chandra");
     expect(attribution).toContain("WCS-aligned layers: 2");
+  });
+});
+
+describe("PNG Embedded Recipe Metadata (iTXt)", () => {
+  // Minimal valid 1x1 transparent PNG
+  const TINY_PNG = new Uint8Array([
+    137, 80, 78, 71, 13, 10, 26, 10,
+    0, 0, 0, 13, 73, 72, 68, 82, 0, 0, 0, 1, 0, 0, 0, 1, 8, 6, 0, 0, 0, 31, 21, 196, 137,
+    0, 0, 0, 11, 73, 68, 65, 84, 120, 156, 99, 248, 15, 4, 0, 9, 251, 3, 253, 167, 159, 132, 181,
+    0, 0, 0, 0, 73, 69, 78, 68, 174, 66, 96, 130,
+  ]);
+
+  it("embeds a StudioRecipe into a PNG iTXt chunk, extracts it intact, and replaces without duplicating on re-export", () => {
+    expect(extractRecipeFromPng(TINY_PNG)).toBeNull();
+
+    const recipe: StudioRecipe = {
+      version: 1,
+      savedAt: "2026-12-06T21:22:00.000Z",
+      demoId: "cluster-jets",
+      grade: { ...DEFAULT_GRADE, palette: "observatory", exposure: 0.45, faintDetail: 78 },
+      credit: {
+        enabled: true,
+        title: "MRC 0600-399",
+        subtitle: "TAN WCS · 0.65″/px",
+        dataCredit: "Euclid, MeerKAT, Chandra",
+        processor: "Spencer Nunamaker",
+      },
+      layers: [
+        {
+          fileName: "meerkat_radio_rot24.fits",
+          label: "MeerKAT · Radio",
+          role: "radio",
+          visible: true,
+          opacity: 0.9,
+          gain: 1.2,
+          blackOffset: 1.1,
+          blendMode: "screen",
+          color: [0.22, 0.76, 1],
+        },
+      ],
+    };
+
+    const withRecipe = embedRecipeInPng(TINY_PNG, recipe);
+    expect(isPng(withRecipe)).toBe(true);
+    expect(withRecipe.length).toBeGreaterThan(TINY_PNG.length);
+
+    const extracted = extractRecipeFromPng(withRecipe);
+    expect(extracted).toEqual(recipe);
+
+    // Re-embedding updated settings must replace the existing chunk cleanly
+    const updated: StudioRecipe = { ...recipe, grade: { ...recipe.grade, exposure: -0.3 } };
+    const reEmbedded = embedRecipeInPng(withRecipe, updated);
+    expect(extractRecipeFromPng(reEmbedded)).toEqual(updated);
+    expect(Math.abs(reEmbedded.length - withRecipe.length)).toBeLessThan(10);
   });
 });
