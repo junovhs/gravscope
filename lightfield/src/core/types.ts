@@ -102,6 +102,7 @@ export interface LayerState {
   previewWidth: number;
   previewHeight: number;
   mask?: Float32Array;             // previewWidth * previewHeight, 1 = show, 0 = hide
+  maskOpacity?: number;            // 0..1 strength of painted mask
   maskInverted?: boolean;
   stats: LayerStats;
   alignment: AlignmentReport;

@@ -27,6 +27,72 @@ export const DEFAULT_GRADE: GradeParams = {
   xrayContrast: 0,
 };
 
+export const STRETCH_LUT_SIZE = 2048;
+
+/**
+ * Precompute a 2049-entry transfer LUT mapping linear x in [0, 1] -> stretched y in [0, 1].
+ * Eliminates all per-pixel Math.asinh / Math.pow calls for instant 60-120fps grading.
+ */
+export function buildStretchLut(
+  layerGain: number,
+  grade: GradeParams,
+  compareLinear = false,
+  kindGamma = 100,
+  kindContrast = 0
+): Float32Array {
+  const lut = new Float32Array(STRETCH_LUT_SIZE + 1);
+  const evMul = Math.pow(2, grade.exposure * 0.85) * layerGain;
+  const q = 0.5 + (grade.faintDetail / 100) * 28;
+  const denom = Math.asinh(q);
+  const h = (grade.highlights / 100) * 1.4;
+  const gamma = grade.midtones !== 0 ? Math.pow(2, -grade.midtones / 60) : 1;
+  const c = 1 + grade.contrast / 75;
+  const kGammaExp = kindGamma !== 100 ? 100 / kindGamma : 1;
+  const kContrastMul = 1 + kindContrast / 70;
+
+  for (let i = 1; i <= STRETCH_LUT_SIZE; i++) {
+    const xRaw = i / STRETCH_LUT_SIZE;
+    if (compareLinear) {
+      lut[i] = xRaw;
+      continue;
+    }
+    const x = xRaw * evMul;
+    let y = !grade.autoStretch && grade.faintDetail === 0 ? Math.min(1, x) : Math.asinh(q * x) / denom;
+    if (grade.highlights > 0 && y > 0.5) {
+      y = y / (1 + h * (y - 0.5));
+    }
+    if (gamma !== 1) {
+      y = Math.pow(Math.max(0, Math.min(1, y)), gamma);
+    }
+    if (grade.contrast !== 0) {
+      y = 0.5 + (y - 0.5) * c;
+    }
+    y = Math.max(0, Math.min(1, y));
+    if (kGammaExp !== 1 && y > 0) {
+      y = Math.pow(y, kGammaExp);
+    }
+    if (kindContrast !== 0) {
+      y = Math.max(0, Math.min(1, 0.5 + (y - 0.5) * kContrastMul));
+    }
+    lut[i] = y;
+  }
+  return lut;
+}
+
+export function computeBlackAndSpan(
+  stats: LayerStats,
+  blackOffsetSigma: number,
+  grade: GradeParams
+): { blackPoint: number; invSpan: number } {
+  if (!grade.autoStretch) {
+    const floorShift = (grade.sky + blackOffsetSigma) * 0.05;
+    return { blackPoint: floorShift, invSpan: 1 / Math.max(0.05, 1 - floorShift) };
+  }
+  const blackPoint = stats.median + (grade.sky + blackOffsetSigma) * stats.madSigma;
+  const span = Math.max(stats.p999 - blackPoint, stats.madSigma * 12, 1e-6);
+  return { blackPoint, invSpan: 1 / span };
+}
+
 /**
  * Downsample a Float32Array plane to <= maxEdge pixels on the long side for instant 60fps preview.
  * Export PNG always uses the full-resolution alignedValues buffer.
@@ -35,7 +101,7 @@ export function buildPreviewPlane(
   values: Float32Array,
   width: number,
   height: number,
-  maxEdge = 860
+  maxEdge = 600
 ): { values: Float32Array; width: number; height: number } {
   const maxDim = Math.max(width, height);
   if (maxDim <= maxEdge) {
