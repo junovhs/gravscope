@@ -1,6 +1,8 @@
 .mrc #sky-viewer[aria-busy=true] { opacity: 0; }
 .mrc #view-instructions { display: block; }
 .mrc-credit { display: block; margin-top: .4rem; color: #9fafc2; font-size: .78rem; }
+.mrc-downloads { margin-top: 20px; }
+.mrc-downloads p { margin: 0 0 8px; color: #b3c0d1; font-size: .88rem; }
 .mrc-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: 24px 0 0; border: 1px solid #333c4b; border-radius: 10px; overflow: hidden; background: #333c4b; }
 .mrc-facts div { padding: clamp(12px, 2vw, 22px); background: #131a25; }
 .mrc-facts dt { margin-bottom: .4em; color: #a8c8ed; font-size: .78rem; }
