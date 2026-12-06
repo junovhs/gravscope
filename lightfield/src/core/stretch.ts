@@ -1,6 +1,7 @@
 import type { GradeParams, LayerState, LayerStats } from "./types";
 
 export const DEFAULT_GRADE: GradeParams = {
+  autoStretch: true,
   palette: "natural",
   exposure: 0,
   sky: 0.25,
@@ -92,11 +93,17 @@ export function stretchPixel(
 ): number {
   if (!Number.isFinite(value)) return 0;
 
-  // Pedestal subtraction anchored to robust background median + sigma shift
-  const blackPoint = stats.median + (grade.sky + blackOffsetSigma) * stats.madSigma;
-  const whiteSpan = Math.max(stats.p999 - blackPoint, stats.madSigma * 12, 1e-6);
-
-  let x = (value - blackPoint) / whiteSpan;
+  let x: number;
+  if (!grade.autoStretch) {
+    // Pre-balanced FITS mode: preserve calibrated [0, 1] scale without per-channel MAD cast
+    const floorShift = (grade.sky + blackOffsetSigma) * 0.05;
+    x = (value - floorShift) / Math.max(0.05, 1 - floorShift);
+  } else {
+    // Pedestal subtraction anchored to robust background median + sigma shift
+    const blackPoint = stats.median + (grade.sky + blackOffsetSigma) * stats.madSigma;
+    const whiteSpan = Math.max(stats.p999 - blackPoint, stats.madSigma * 12, 1e-6);
+    x = (value - blackPoint) / whiteSpan;
+  }
   if (x <= 0) return 0;
 
   if (compareLinear) {
@@ -107,10 +114,15 @@ export function stretchPixel(
   const evMul = Math.pow(2, grade.exposure * 0.85) * layerGain;
   x *= evMul;
 
-  // Generalized asinh stretch (lifts faint nebulae/dust without blowing out cores)
-  const q = 0.5 + (grade.faintDetail / 100) * 28;
-  const denom = Math.asinh(q);
-  let y = Math.asinh(q * x) / denom;
+  let y: number;
+  if (!grade.autoStretch && grade.faintDetail === 0) {
+    y = Math.min(1, x);
+  } else {
+    // Generalized asinh stretch (lifts faint nebulae/dust without blowing out cores)
+    const q = 0.5 + (grade.faintDetail / 100) * 28;
+    const denom = Math.asinh(q);
+    y = Math.asinh(q * x) / denom;
+  }
 
   // Soft highlight compression
   if (grade.highlights > 0 && y > 0.5) {

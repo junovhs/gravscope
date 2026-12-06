@@ -27,7 +27,12 @@
       <a class="back-link" href="../">← Project Lookback</a>
     </div>
     <div class="top-actions">
-      <select id="demo-select" aria-label="Load demo observation"></select>
+      <select id="demo-select" aria-label="Select observation or imported project"></select>
+      <button id="btn-delete-project" class="btn danger" type="button" hidden title="Remove imported project from this browser">Delete Project</button>
+      <label class="btn file-btn" title="Import a lightfield.project.v1 folder">
+        Import Project Folder
+        <input id="folder-input" type="file" webkitdirectory directory multiple hidden />
+      </label>
       <label class="btn file-btn">
         Open FITS / PNG
         <input id="fits-input" type="file" accept=".fits,.fit,.fts,.gz,.png,.json" multiple hidden />
@@ -53,6 +58,14 @@
         </div>
       </div>
 
+      <div id="import-error-banner" class="error-banner" hidden role="alert">
+        <div class="error-copy">
+          <strong>Project bundle import failed</strong>
+          <ul id="import-error-list"></ul>
+        </div>
+        <button id="btn-error-dismiss" class="quiet-btn" type="button" aria-label="Dismiss error">✕</button>
+      </div>
+
       <div id="reconnect-banner" class="reconnect-banner" hidden role="alert">
         <div class="reconnect-copy">
           <strong id="reconnect-title">Preset disconnected</strong>
@@ -69,7 +82,7 @@
           <canvas id="render-canvas" aria-label="Rendered astronomical composite"></canvas>
         </div>
         <div id="drop-overlay" class="drop-overlay" hidden>
-          <span>Drop FITS / FITS.GZ files, exported Lightfield PNGs, or grade JSON</span>
+          <span>Drop a Project Folder (lightfield.project.v1), FITS files, exported PNG, or grade JSON</span>
         </div>
       </div>
 

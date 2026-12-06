@@ -63,6 +63,8 @@ select, input[type="text"] {
 .btn:disabled { opacity: 0.4; cursor: default; }
 .btn.primary { background: var(--accent); color: #12100c; border-color: var(--accent); font-weight: 650; }
 .btn.primary:hover { background: #efba71; }
+.btn.danger { border-color: rgba(239, 75, 53, 0.45); color: #ff9c90; }
+.btn.danger:hover { background: rgba(239, 75, 53, 0.16); border-color: rgba(239, 75, 53, 0.8); }
 .btn.full { width: 100%; margin-top: 6px; }
 
 .shell {
@@ -127,6 +129,20 @@ select, input[type="text"] {
 .reconnect-copy strong { display: block; font-size: 12px; color: var(--accent); }
 .reconnect-copy p { margin: 2px 0 0; font-size: 11.5px; color: var(--sub); }
 .reconnect-actions { display: flex; align-items: center; gap: 6px; }
+
+.error-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 7px;
+  border: 1px solid rgba(239, 75, 53, 0.55);
+  background: rgba(239, 75, 53, 0.12);
+}
+.error-copy strong { display: block; font-size: 12px; color: #ff9c90; }
+.error-copy ul { margin: 4px 0 0; padding-left: 18px; font-size: 11.5px; color: var(--ink); }
+.error-copy li { margin: 2px 0; }
 
 .canvas-wrap.fit { width: 100%; height: 100%; display: grid; place-items: center; padding: 12px; }
 .canvas-wrap.fit canvas { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }

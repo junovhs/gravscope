@@ -96,6 +96,9 @@ export interface LayerState {
   visible: boolean;
   solo: boolean;
   role: BandRole;
+  isOverlay?: boolean;
+  overlayKind?: "radio" | "xray" | "thermal" | "detail" | "other";
+  colormap?: string;
   color: [number, number, number]; // 0..1 RGB tint
   opacity: number;                 // 0..1
   gain: number;                    // 0.1..4.0
@@ -104,6 +107,7 @@ export interface LayerState {
 }
 
 export interface GradeParams {
+  autoStretch: boolean;   // false preserves pre-balanced FITS without color cast
   palette: PaletteId;
   exposure: number;       // -2.0 .. +2.0 EV
   sky: number;            // -1.0 .. +2.0 (black point shift in sigma)

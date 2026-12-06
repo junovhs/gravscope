@@ -1,9 +1,21 @@
 import { buildAttributionText, buildAutoCredit, drawCreditBar } from "./core/credit";
 import { DEMO_DATASETS } from "./core/demos";
-import { parseFitsFile } from "./core/fits";
+import { parseFitsFile, parseStoredFits } from "./core/fits";
 import { applyPaletteToLayers, PALETTES, renderComposite } from "./core/palettes";
 import { embedRecipeInPng, extractRecipeFromPng, parseRecipeJson } from "./core/png-recipe";
 import { isPresetConnected, loadSavedPresets, savePresetFromRecipe, type SavedPreset } from "./core/preset-store";
+import {
+  asBlendMode,
+  buildBundleFromFileMap,
+  collectFolderFilesFromDrop,
+  collectFolderFilesFromInput,
+  COLORMAP_CHOICES,
+  colormapToRgb,
+  manifestCreditToConfig,
+  overlayKindToBandRole,
+  type StoredProjectBundle,
+} from "./core/project-bundle";
+import { createProjectStore } from "./core/project-store";
 import { autoBalanceLayers, computeLayerStats, DEFAULT_GRADE } from "./core/stretch";
 import type { BlendMode, CreditConfig, FitsPlane, GradeParams, LayerState, PaletteId, StudioRecipe } from "./core/types";
 import { pixelToSky, reprojectPlaneToReference } from "./core/wcs";
@@ -42,12 +54,17 @@ const ctx = canvas.getContext("2d")!;
 const histCanvas = $<HTMLCanvasElement>("hist-canvas");
 const histCtx = histCanvas.getContext("2d")!;
 
+const projectStore = createProjectStore();
+
 let planes: FitsPlane[] = [];
 let activeDemoId: string | undefined = DEMO_DATASETS[0].id;
+let activeProjectId: string | undefined;
 let activePresetId: string | undefined;
 let pendingReconnectPreset: SavedPreset | null = null;
+let storedProjects: StoredProjectBundle[] = [];
 let savedPresets: SavedPreset[] = loadSavedPresets();
 let referenceIndex = 0;
+let projectSaveTimer: number | null = null;
 let layers: LayerState[] = [];
 let grade: GradeParams = { ...DEFAULT_GRADE };
 let credit: CreditConfig = { enabled: true, title: "", subtitle: "", dataCredit: "", processor: "Processed in Lightfield" };
@@ -197,6 +214,21 @@ function renderFrame(): void {
 
   const wcsCount = layers.filter((l) => l.alignment.status === "wcs-aligned").length;
   $("status-readout").textContent = `${ref.width} × ${ref.height} px · ${layers.length} layer${layers.length === 1 ? "" : "s"}${wcsCount > 0 ? ` · ${wcsCount} auto-aligned via TAN WCS` : ""}`;
+  scheduleProjectGradeSave();
+}
+
+function scheduleProjectGradeSave(): void {
+  if (!activeProjectId) return;
+  const projectId = activeProjectId;
+  if (projectSaveTimer !== null) window.clearTimeout(projectSaveTimer);
+  projectSaveTimer = window.setTimeout(() => {
+    projectSaveTimer = null;
+    const recipe = buildCurrentRecipe();
+    void projectStore.updateRecipe(projectId, recipe).then(() => {
+      const item = storedProjects.find((p) => p.id === projectId);
+      if (item) item.savedRecipe = recipe;
+    });
+  }, 350);
 }
 
 function syncUI(): void {
@@ -264,6 +296,16 @@ function syncUI(): void {
               .join("")}
           </select>
         </label>
+        ${layer.isOverlay ? `
+          <label>Floor (${layer.blackOffset.toFixed(1)} σ)
+            <input type="range" class="l-floor" min="-2" max="5" step="0.1" value="${layer.blackOffset}" />
+          </label>
+          <label>Ramp
+            <select class="l-ramp">
+              ${COLORMAP_CHOICES.map((c) => `<option value="${c.id}" ${layer.colormap === c.id ? "selected" : ""}>${c.label}</option>`).join("")}
+            </select>
+          </label>
+        ` : ""}
       </div>
     `;
 
@@ -297,6 +339,24 @@ function syncUI(): void {
       layer.blendMode = (e.target as HTMLSelectElement).value as BlendMode;
       renderFrame();
     });
+    const floorInput = item.querySelector<HTMLInputElement>(".l-floor");
+    if (floorInput) {
+      floorInput.addEventListener("input", (e) => {
+        layer.blackOffset = Number((e.target as HTMLInputElement).value);
+        renderFrame();
+      });
+    }
+    const rampSelect = item.querySelector<HTMLSelectElement>(".l-ramp");
+    if (rampSelect) {
+      rampSelect.addEventListener("change", (e) => {
+        pushUndo();
+        const ramp = (e.target as HTMLSelectElement).value;
+        layer.colormap = ramp;
+        layer.color = colormapToRgb(ramp, layer.overlayKind ?? "other");
+        syncUI();
+        renderFrame();
+      });
+    }
 
     list.appendChild(item);
   });
@@ -402,8 +462,36 @@ function hideReconnectPrompt(): void {
   $("reconnect-banner").hidden = true;
 }
 
+function showImportErrors(errors: string[]): void {
+  const ul = $("import-error-list");
+  ul.innerHTML = "";
+  for (const err of errors) {
+    const li = document.createElement("li");
+    li.textContent = err;
+    ul.appendChild(li);
+  }
+  $("import-error-banner").hidden = false;
+}
+
+function hideImportErrors(): void {
+  $("import-error-banner").hidden = true;
+}
+
 function refreshObservationDropdown(): void {
   demoSelect.innerHTML = "";
+
+  if (storedProjects.length > 0) {
+    const projGroup = document.createElement("optgroup");
+    projGroup.label = "Imported Projects";
+    for (const proj of storedProjects) {
+      const opt = document.createElement("option");
+      opt.value = `project:${proj.id}`;
+      opt.textContent = `◆ ${proj.manifest.name}`;
+      projGroup.appendChild(opt);
+    }
+    demoSelect.appendChild(projGroup);
+  }
+
   const demoGroup = document.createElement("optgroup");
   demoGroup.label = "Demo Observations";
   for (const d of DEMO_DATASETS) {
@@ -426,11 +514,184 @@ function refreshObservationDropdown(): void {
     demoSelect.appendChild(savedGroup);
   }
 
-  if (activePresetId && savedPresets.some((p) => p.id === activePresetId)) {
+  if (activeProjectId && storedProjects.some((p) => p.id === activeProjectId)) {
+    demoSelect.value = `project:${activeProjectId}`;
+  } else if (activePresetId && savedPresets.some((p) => p.id === activePresetId)) {
     demoSelect.value = activePresetId;
   } else if (activeDemoId) {
     demoSelect.value = activeDemoId;
   }
+
+  $<HTMLButtonElement>("btn-delete-project").hidden = !activeProjectId;
+}
+
+async function loadStoredProject(bundle: StoredProjectBundle): Promise<void> {
+  hideImportErrors();
+  hideReconnectPrompt();
+  const { manifest, files } = bundle;
+  $("status-readout").textContent = `Loading project "${manifest.name}"…`;
+
+  const rPlane = await parseStoredFits(files[manifest.base.r], manifest.base.r);
+  const gPlane = await parseStoredFits(files[manifest.base.g], manifest.base.g);
+  const bPlane = await parseStoredFits(files[manifest.base.b], manifest.base.b);
+  rPlane.role = "red";
+  rPlane.label = `Base Red (${manifest.base.r})`;
+  gPlane.role = "green";
+  gPlane.label = `Base Green (${manifest.base.g})`;
+  bPlane.role = "blue";
+  bPlane.label = `Base Blue (${manifest.base.b})`;
+
+  const loadedPlanes: FitsPlane[] = [rPlane, gPlane, bPlane];
+  let detailPlane: FitsPlane | null = null;
+  if (manifest.base.detail && files[manifest.base.detail]) {
+    detailPlane = await parseStoredFits(files[manifest.base.detail], manifest.base.detail);
+    detailPlane.role = "luminance";
+    detailPlane.label = `Detail (${manifest.base.detail})`;
+    loadedPlanes.push(detailPlane);
+  }
+
+  const overlayPlanes: Array<{ plane: FitsPlane; cfg: (typeof manifest.overlays)[number] }> = [];
+  for (const cfg of manifest.overlays) {
+    const op = await parseStoredFits(files[cfg.file], cfg.file);
+    op.role = overlayKindToBandRole(cfg.kind);
+    op.label = cfg.label;
+    loadedPlanes.push(op);
+    overlayPlanes.push({ plane: op, cfg });
+  }
+
+  planes = loadedPlanes;
+  referenceIndex = 0;
+  activeProjectId = bundle.id;
+  activeDemoId = undefined;
+  activePresetId = undefined;
+
+  const ref = planes[0];
+  const baseLayers: LayerState[] = [
+    { plane: rPlane, color: [1, 0, 0] as [number, number, number], opacity: 1 },
+    { plane: gPlane, color: [0, 1, 0] as [number, number, number], opacity: 1 },
+    { plane: bPlane, color: [0, 0, 1] as [number, number, number], opacity: 1 },
+  ].map(({ plane, color, opacity }) => {
+    const { values, report } = reprojectPlaneToReference(plane, ref);
+    return {
+      id: plane.id,
+      plane,
+      alignedValues: values,
+      stats: computeLayerStats(values),
+      alignment: report,
+      visible: true,
+      solo: false,
+      role: plane.role,
+      color,
+      opacity,
+      gain: 1,
+      blackOffset: 0,
+      blendMode: "add" as BlendMode,
+    };
+  });
+
+  if (detailPlane) {
+    const { values, report } = reprojectPlaneToReference(detailPlane, ref);
+    baseLayers.push({
+      id: detailPlane.id,
+      plane: detailPlane,
+      alignedValues: values,
+      stats: computeLayerStats(values),
+      alignment: report,
+      visible: true,
+      solo: false,
+      role: "luminance",
+      isOverlay: true,
+      overlayKind: "detail",
+      colormap: "neutral",
+      color: [0.96, 0.95, 0.92],
+      opacity: 0.35,
+      gain: 1,
+      blackOffset: 0,
+      blendMode: "screen",
+    });
+  }
+
+  for (const { plane, cfg } of overlayPlanes) {
+    const { values, report } = reprojectPlaneToReference(plane, ref);
+    baseLayers.push({
+      id: cfg.id,
+      plane,
+      alignedValues: values,
+      stats: computeLayerStats(values),
+      alignment: report,
+      visible: cfg.enabled ?? true,
+      solo: false,
+      role: overlayKindToBandRole(cfg.kind),
+      isOverlay: true,
+      overlayKind: cfg.kind,
+      colormap: cfg.colormap ?? (cfg.kind === "radio" ? "cyan-ice" : cfg.kind === "xray" ? "crimson-xray" : "neutral"),
+      color: colormapToRgb(cfg.colormap, cfg.kind),
+      opacity: cfg.opacity ?? 0.85,
+      gain: 1,
+      blackOffset: cfg.floor ?? 1.0,
+      blendMode: asBlendMode(cfg.blend),
+    });
+  }
+
+  layers = baseLayers;
+  const autoStretch = manifest.defaultGrade?.autoStretch ?? true;
+  grade = {
+    ...DEFAULT_GRADE,
+    ...(autoStretch ? {} : { sky: 0, faintDetail: 0, contrast: 0, highlights: 0, saturation: 100 }),
+    ...manifest.defaultGrade,
+    autoStretch,
+  };
+  credit = manifestCreditToConfig(manifest);
+  undoStack.length = 0;
+  redoStack.length = 0;
+
+  $("stage-title").textContent = manifest.name;
+  $("stage-subtitle").textContent = manifest.subtitle;
+  const alignedWcs = layers.filter((l) => l.alignment.status === "wcs-aligned").length;
+  $("wcs-summary").textContent = ref.wcs
+    ? alignedWcs > 0
+      ? `WCS · ${alignedWcs + 1}/${layers.length} aligned`
+      : "WCS Ref"
+    : "Project Bundle";
+
+  if (bundle.savedRecipe) {
+    applyRecipe(bundle.savedRecipe, `saved state for "${manifest.name}"`);
+  } else {
+    syncUI();
+    renderFrame();
+  }
+  refreshObservationDropdown();
+}
+
+async function importProjectFolder(fileMap: Map<string, File>): Promise<void> {
+  hideImportErrors();
+  $("status-readout").textContent = "Validating lightfield-project.json bundle…";
+  const result = await buildBundleFromFileMap(fileMap);
+  if (!result.ok) {
+    showImportErrors(result.errors);
+    $("status-readout").textContent = `Project import failed (${result.errors.length} issue${result.errors.length === 1 ? "" : "s"}).`;
+    return;
+  }
+
+  await projectStore.put(result.bundle);
+  storedProjects = await projectStore.list();
+  await loadStoredProject(result.bundle);
+  $("status-readout").textContent = `Imported project "${result.bundle.manifest.name}" and saved to browser storage.`;
+}
+
+async function deleteActiveProject(): Promise<void> {
+  if (!activeProjectId) return;
+  const target = storedProjects.find((p) => p.id === activeProjectId);
+  await projectStore.delete(activeProjectId);
+  storedProjects = await projectStore.list();
+  activeProjectId = undefined;
+
+  if (storedProjects.length > 0) {
+    await loadStoredProject(storedProjects[0]);
+  } else {
+    loadDemo(DEMO_DATASETS[0].id);
+  }
+  $("status-readout").textContent = `Removed imported project "${target?.manifest.name ?? "project"}" from browser storage.`;
 }
 
 function selectSavedPreset(presetId: string): void {
@@ -462,6 +723,7 @@ function selectSavedPreset(presetId: string): void {
 function loadDemo(id: string, clearPreset = true): void {
   const demo = DEMO_DATASETS.find((d) => d.id === id) ?? DEMO_DATASETS[0];
   activeDemoId = demo.id;
+  activeProjectId = undefined;
   if (clearPreset) {
     activePresetId = undefined;
     hideReconnectPrompt();
@@ -591,11 +853,28 @@ function exportRecipe(): void {
 const demoSelect = $<HTMLSelectElement>("demo-select");
 refreshObservationDropdown();
 demoSelect.addEventListener("change", () => {
-  if (demoSelect.value.startsWith("preset:")) {
+  if (demoSelect.value.startsWith("project:")) {
+    const id = demoSelect.value.slice("project:".length);
+    const found = storedProjects.find((p) => p.id === id);
+    if (found) void loadStoredProject(found);
+  } else if (demoSelect.value.startsWith("preset:")) {
     selectSavedPreset(demoSelect.value);
   } else {
     loadDemo(demoSelect.value);
   }
+});
+
+$("btn-delete-project").addEventListener("click", () => {
+  void deleteActiveProject();
+});
+$("btn-error-dismiss").addEventListener("click", hideImportErrors);
+
+$<HTMLInputElement>("folder-input").addEventListener("change", (e) => {
+  const files = (e.target as HTMLInputElement).files;
+  if (files && files.length > 0) {
+    void importProjectFolder(collectFolderFilesFromInput(files));
+  }
+  (e.target as HTMLInputElement).value = "";
 });
 
 $("btn-reconnect").addEventListener("click", () => {
@@ -718,7 +997,15 @@ dropStage.addEventListener("dragleave", () => {
 dropStage.addEventListener("drop", (e) => {
   e.preventDefault();
   dropOverlay.hidden = true;
-  if (e.dataTransfer?.files.length) void handleFiles(e.dataTransfer.files);
+  if (!e.dataTransfer) return;
+  const dt = e.dataTransfer;
+  void collectFolderFilesFromDrop(dt).then((folderMap) => {
+    if (folderMap) {
+      void importProjectFolder(folderMap);
+    } else if (dt.files.length) {
+      void handleFiles(dt.files);
+    }
+  });
 });
 
 // Keyboard undo/redo
@@ -730,5 +1017,9 @@ window.addEventListener("keydown", (e) => {
   }
 });
 
-// Boot with first multi-telescope WCS demo
+// Boot: restore persisted IndexedDB project bundles, then load default demo
 loadDemo(DEMO_DATASETS[0].id);
+void projectStore.list().then((items) => {
+  storedProjects = items;
+  refreshObservationDropdown();
+});

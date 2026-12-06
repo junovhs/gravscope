@@ -227,6 +227,15 @@ export function parseFitsBuffer(buffer: ArrayBuffer, fileName: string, maxDim = 
   };
 }
 
+export async function parseStoredFits(buffer: ArrayBuffer, fileName: string, maxDim = 1800): Promise<FitsPlane> {
+  if (fileName.toLowerCase().endsWith(".gz") && typeof DecompressionStream !== "undefined") {
+    const stream = new Blob([buffer]).stream().pipeThrough(new DecompressionStream("gzip"));
+    const decompressed = await new Response(stream).arrayBuffer();
+    return parseFitsBuffer(decompressed, fileName, maxDim);
+  }
+  return parseFitsBuffer(buffer, fileName, maxDim);
+}
+
 export async function parseFitsFile(file: File, maxDim = 1800): Promise<FitsPlane> {
   if (file.size > MAX_FILE_BYTES) {
     throw new Error(`${file.name} exceeds the 160 MiB browser limit.`);
