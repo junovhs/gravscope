@@ -98,7 +98,9 @@ let compareLinear = false;
 let histLog = true;
 let lastHistogram: Uint32Array = new Uint32Array(256);
 let activePanel = "tone";
+let openLayerId: string | null = null;
 let maskBrushLayerId: string | null = null;
+let maskBrushSize = 28;
 let paintingMask = false;
 let draggedLayerId: string | null = null;
 let rafPending = false;
@@ -173,7 +175,7 @@ function alignAndBuildLayers(newPlanes: FitsPlane[], refIdx: number, palette: Pa
 
   layers = planes.map((plane) => {
     const { values, report } = reprojectPlaneToReference(plane, ref);
-    const prev = buildPreviewPlane(values, ref.width, ref.height, 860);
+    const prev = buildPreviewPlane(values, ref.width, ref.height, 600);
     const stats = computeLayerStats(values);
     return {
       id: plane.id,
@@ -373,69 +375,75 @@ function syncUI(): void {
     pGrid.appendChild(btn);
   }
 
-  // Layers (index 0 = TOP layer, drag or ↑/↓ to reorder)
+  // Layers (index 0 = TOP layer, compact 1-line collapsed rows — click to expand properties)
   const list = $("layer-list");
   list.innerHTML = "";
   layers.forEach((layer, idx) => {
     const item = document.createElement("div");
-    item.className = "layer-item";
+    const isOpen = openLayerId === layer.id;
+    item.className = isOpen ? "layer-item open" : "layer-item";
     item.draggable = true;
 
-    const badgeClass = layer.alignment.status === "no-overlap" || layer.alignment.status === "pixel-grid" ? "layer-badge warn" : "layer-badge";
-    const badgeLabel =
-      layer.alignment.status === "reference"
-        ? "REF"
-        : layer.alignment.status === "wcs-aligned"
-        ? `WCS ${Math.round(layer.alignment.overlapFraction * 100)}%`
-        : layer.alignment.status === "no-overlap"
-        ? "NO OVERLAP"
-        : "PIXEL";
-
     const isMaskActive = maskBrushLayerId === layer.id;
+    const defaultRamp =
+      layer.overlayKind === "thermal"
+        ? "thermal-fire"
+        : layer.overlayKind === "xray"
+        ? "crimson-xray"
+        : layer.overlayKind === "radio"
+        ? "cyan-ice"
+        : "neutral";
+    const selectedRamp = COLORMAP_CHOICES.some((c) => c.id === layer.colormap) ? layer.colormap! : defaultRamp;
+    const maskOpacityPct = Math.round((layer.maskOpacity ?? 1) * 100);
 
     item.innerHTML = `
       <div class="layer-top">
         <input type="checkbox" class="l-vis" ${layer.visible ? "checked" : ""} title="Toggle layer visibility" />
-        <input type="color" class="layer-swatch" value="${rgbToHex(layer.color)}" title="Layer tint color" />
-        <span class="layer-name" title="${layer.plane.fileName}">${layer.plane.label}</span>
+        <input type="color" class="layer-swatch" value="${rgbToHex(layer.color)}" title="Layer color" />
+        <button type="button" class="layer-name-btn" aria-expanded="${isOpen}" title="Click to edit layer properties">${layer.plane.label}</button>
         <span class="layer-order-btns">
-          <button type="button" class="quiet-btn l-up" ${idx === 0 ? "disabled" : ""} title="Move layer up (toward top)">↑</button>
+          <button type="button" class="quiet-btn l-up" ${idx === 0 ? "disabled" : ""} title="Move layer up">↑</button>
           <button type="button" class="quiet-btn l-down" ${idx === layers.length - 1 ? "disabled" : ""} title="Move layer down">↓</button>
         </span>
       </div>
-      <div class="layer-meta">
-        <span>${layer.role.toUpperCase()} · ${layer.plane.nativeWidth}×${layer.plane.nativeHeight} <span class="${badgeClass}" title="${layer.alignment.detail}">${badgeLabel}</span></span>
-        <span>
-          <button type="button" class="quiet-btn l-solo" aria-pressed="${layer.solo}">${layer.solo ? "Unsolo" : "Solo"}</button>
-          ${layer.plane.id !== planes[referenceIndex]?.id ? `<button type="button" class="quiet-btn l-ref">Set Ref</button>` : ""}
-        </span>
-      </div>
-      <div class="layer-controls">
-        <label>Opacity (${Math.round(layer.opacity * 100)}%)
-          <input type="range" class="l-op" min="0" max="1" step="0.02" value="${layer.opacity}" />
-        </label>
-        <label>Blend
-          <select class="l-blend">
-            ${BLEND_MODE_CHOICES
-              .map((m) => `<option value="${m.id}" ${layer.blendMode === m.id ? "selected" : ""}>${m.label}</option>`)
-              .join("")}
-          </select>
-        </label>
-        ${layer.isOverlay ? `
-          <label>Floor (${layer.blackOffset.toFixed(1)} σ)
-            <input type="range" class="l-floor" min="-2" max="5" step="0.1" value="${layer.blackOffset}" />
-          </label>
-          <label>Ramp
-            <select class="l-ramp">
-              ${COLORMAP_CHOICES.map((c) => `<option value="${c.id}" ${layer.colormap === c.id ? "selected" : ""}>${c.label}</option>`).join("")}
-            </select>
-          </label>
-        ` : ""}
-      </div>
-      <div class="mask-bar">
-        <button type="button" class="quiet-btn l-mask" aria-pressed="${isMaskActive}" title="Drag on canvas to hide areas (Shift+drag to reveal)">${isMaskActive ? "Done masking" : "Mask brush"}</button>
-        ${layer.mask ? `<button type="button" class="quiet-btn l-mask-inv">Invert mask</button><button type="button" class="quiet-btn l-mask-clr">Clear mask</button>` : ""}
-      </div>
+      ${isOpen ? `
+        <div class="layer-drawer">
+          <div class="layer-controls">
+            <label>Blend mode
+              <select class="l-blend">
+                ${BLEND_MODE_CHOICES
+                  .map((m) => `<option value="${m.id}" ${layer.blendMode === m.id ? "selected" : ""}>${m.label}</option>`)
+                  .join("")}
+              </select>
+            </label>
+            <label>Layer opacity (${Math.round(layer.opacity * 100)}%)
+              <input type="range" class="l-op" min="0" max="1" step="0.02" value="${layer.opacity}" />
+            </label>
+            ${layer.isOverlay ? `
+              <label>Floor (${layer.blackOffset.toFixed(1)} σ)
+                <input type="range" class="l-floor" min="-2" max="5" step="0.1" value="${layer.blackOffset}" />
+              </label>
+              <label>Ramp
+                <select class="l-ramp">
+                  ${COLORMAP_CHOICES.map((c) => `<option value="${c.id}" ${selectedRamp === c.id ? "selected" : ""}>${c.label}</option>`).join("")}
+                </select>
+              </label>
+            ` : ""}
+            <label>Mask opacity (${maskOpacityPct}%)
+              <input type="range" class="l-mask-op" min="0" max="1" step="0.02" value="${layer.maskOpacity ?? 1}" />
+            </label>
+            <label>Brush size (${maskBrushSize} px)
+              <input type="range" class="l-brush-sz" min="4" max="120" step="2" value="${maskBrushSize}" />
+            </label>
+          </div>
+          <div class="mask-bar">
+            <button type="button" class="quiet-btn l-mask" aria-pressed="${isMaskActive}" title="Drag on canvas to mask (Shift+drag to reveal)">${isMaskActive ? "Done masking" : "Mask brush"}</button>
+            <button type="button" class="quiet-btn l-mask-inv" aria-pressed="${Boolean(layer.maskInverted)}">Invert mask</button>
+            <button type="button" class="quiet-btn l-mask-clr">Clear mask</button>
+            <button type="button" class="quiet-btn l-solo" aria-pressed="${layer.solo}">${layer.solo ? "Unsolo" : "Solo"}</button>
+          </div>
+        </div>
+      ` : ""}
     `;
 
     // Drag & drop reorder
@@ -461,6 +469,10 @@ function syncUI(): void {
       if (fromIdx >= 0 && toIdx >= 0) moveLayer(fromIdx, toIdx);
     });
 
+    item.querySelector<HTMLButtonElement>(".layer-name-btn")!.addEventListener("click", () => {
+      openLayerId = isOpen ? null : layer.id;
+      syncUI();
+    });
     item.querySelector<HTMLButtonElement>(".l-up")!.addEventListener("click", () => moveLayer(idx, idx - 1));
     item.querySelector<HTMLButtonElement>(".l-down")!.addEventListener("click", () => moveLayer(idx, idx + 1));
 
@@ -473,64 +485,64 @@ function syncUI(): void {
       layer.color = hexToRgb((e.target as HTMLInputElement).value);
       scheduleRender();
     });
-    item.querySelector<HTMLButtonElement>(".l-solo")!.addEventListener("click", () => {
-      pushUndo();
-      layer.solo = !layer.solo;
-      syncUI();
-      scheduleRender();
-    });
-    const refBtn = item.querySelector<HTMLButtonElement>(".l-ref");
-    if (refBtn) {
-      refBtn.addEventListener("click", () => {
-        const pIdx = planes.findIndex((p) => p.id === layer.plane.id);
-        if (pIdx >= 0) alignAndBuildLayers(planes, pIdx, grade.palette);
-      });
-    }
-    item.querySelector<HTMLInputElement>(".l-op")!.addEventListener("input", (e) => {
-      layer.opacity = Number((e.target as HTMLInputElement).value);
-      scheduleRender();
-    });
-    item.querySelector<HTMLSelectElement>(".l-blend")!.addEventListener("change", (e) => {
-      pushUndo();
-      layer.blendMode = (e.target as HTMLSelectElement).value as BlendMode;
-      scheduleRender();
-    });
-    const floorInput = item.querySelector<HTMLInputElement>(".l-floor");
-    if (floorInput) {
-      floorInput.addEventListener("input", (e) => {
-        layer.blackOffset = Number((e.target as HTMLInputElement).value);
+
+    if (isOpen) {
+      item.querySelector<HTMLSelectElement>(".l-blend")!.addEventListener("change", (e) => {
+        pushUndo();
+        layer.blendMode = (e.target as HTMLSelectElement).value as BlendMode;
         scheduleRender();
       });
-    }
-    const rampSelect = item.querySelector<HTMLSelectElement>(".l-ramp");
-    if (rampSelect) {
-      rampSelect.addEventListener("change", (e) => {
-        pushUndo();
-        const ramp = (e.target as HTMLSelectElement).value;
-        layer.colormap = ramp;
-        layer.color = colormapToRgb(ramp, layer.overlayKind ?? "other");
+      item.querySelector<HTMLInputElement>(".l-op")!.addEventListener("input", (e) => {
+        layer.opacity = Number((e.target as HTMLInputElement).value);
+        scheduleRender();
+      });
+      const floorInput = item.querySelector<HTMLInputElement>(".l-floor");
+      if (floorInput) {
+        floorInput.addEventListener("input", (e) => {
+          layer.blackOffset = Number((e.target as HTMLInputElement).value);
+          scheduleRender();
+        });
+      }
+      const rampSelect = item.querySelector<HTMLSelectElement>(".l-ramp");
+      if (rampSelect) {
+        rampSelect.addEventListener("change", (e) => {
+          pushUndo();
+          const ramp = (e.target as HTMLSelectElement).value;
+          layer.colormap = ramp;
+          layer.color = colormapToRgb(ramp, layer.overlayKind ?? "other");
+          syncUI();
+          scheduleRender();
+        });
+      }
+      item.querySelector<HTMLInputElement>(".l-mask-op")!.addEventListener("input", (e) => {
+        layer.maskOpacity = Number((e.target as HTMLInputElement).value);
+        scheduleRender();
+      });
+      item.querySelector<HTMLInputElement>(".l-brush-sz")!.addEventListener("input", (e) => {
+        maskBrushSize = Number((e.target as HTMLInputElement).value);
+      });
+      item.querySelector<HTMLButtonElement>(".l-mask")!.addEventListener("click", () => {
+        maskBrushLayerId = maskBrushLayerId === layer.id ? null : layer.id;
+        canvas.classList.toggle("mask-cursor", Boolean(maskBrushLayerId));
+        syncUI();
+      });
+      item.querySelector<HTMLButtonElement>(".l-mask-inv")!.addEventListener("click", () => {
+        if (!layer.mask) {
+          layer.mask = new Float32Array(layer.previewWidth * layer.previewHeight).fill(1);
+        }
+        layer.maskInverted = !layer.maskInverted;
         syncUI();
         scheduleRender();
       });
-    }
-
-    item.querySelector<HTMLButtonElement>(".l-mask")!.addEventListener("click", () => {
-      maskBrushLayerId = maskBrushLayerId === layer.id ? null : layer.id;
-      canvas.classList.toggle("mask-cursor", Boolean(maskBrushLayerId));
-      syncUI();
-    });
-    const invBtn = item.querySelector<HTMLButtonElement>(".l-mask-inv");
-    if (invBtn) {
-      invBtn.addEventListener("click", () => {
-        layer.maskInverted = !layer.maskInverted;
-        scheduleRender();
-      });
-    }
-    const clrBtn = item.querySelector<HTMLButtonElement>(".l-mask-clr");
-    if (clrBtn) {
-      clrBtn.addEventListener("click", () => {
+      item.querySelector<HTMLButtonElement>(".l-mask-clr")!.addEventListener("click", () => {
         layer.mask = undefined;
         layer.maskInverted = false;
+        syncUI();
+        scheduleRender();
+      });
+      item.querySelector<HTMLButtonElement>(".l-solo")!.addEventListener("click", () => {
+        pushUndo();
+        layer.solo = !layer.solo;
         syncUI();
         scheduleRender();
       });
@@ -695,11 +707,11 @@ async function loadStoredProject(bundle: StoredProjectBundle): Promise<void> {
   const gPlane = await parseStoredFits(files[manifest.base.g], manifest.base.g);
   const bPlane = await parseStoredFits(files[manifest.base.b], manifest.base.b);
   rPlane.role = "red";
-  rPlane.label = `Base Red (${manifest.base.r})`;
+  rPlane.label = "Base Red";
   gPlane.role = "green";
-  gPlane.label = `Base Green (${manifest.base.g})`;
+  gPlane.label = "Base Green";
   bPlane.role = "blue";
-  bPlane.label = `Base Blue (${manifest.base.b})`;
+  bPlane.label = "Base Blue";
 
   const loadedPlanes: FitsPlane[] = [rPlane, gPlane, bPlane];
   let detailPlane: FitsPlane | null = null;
@@ -731,7 +743,7 @@ async function loadStoredProject(bundle: StoredProjectBundle): Promise<void> {
     opts: Omit<LayerState, "id" | "plane" | "alignedValues" | "previewValues" | "previewWidth" | "previewHeight" | "stats" | "alignment"> & { id?: string }
   ): LayerState => {
     const { values, report } = reprojectPlaneToReference(plane, ref);
-    const prev = buildPreviewPlane(values, ref.width, ref.height, 860);
+    const prev = buildPreviewPlane(values, ref.width, ref.height, 600);
     return {
       id: opts.id ?? plane.id,
       plane,
@@ -1170,7 +1182,7 @@ function dabMask(e: PointerEvent): void {
     layer.mask = new Float32Array(layer.previewWidth * layer.previewHeight).fill(1);
     syncUI();
   }
-  const radius = Math.max(10, Math.round(Math.min(layer.previewWidth, layer.previewHeight) * 0.045));
+  const radius = Math.max(4, maskBrushSize);
   const reveal = e.shiftKey;
   const x0 = Math.max(0, Math.floor(cx - radius));
   const x1 = Math.min(layer.previewWidth - 1, Math.ceil(cx + radius));
