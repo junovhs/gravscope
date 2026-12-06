@@ -8,9 +8,9 @@
 <title>MRC 0600-399 · Where two jets turn sideways · Gravscope</title>
 <link rel="stylesheet" href="../status.css?v=20261203-8">
 <link rel="stylesheet" href="abell-3376.css">
-<link rel="stylesheet" href="mrc-0600-399.css">
+<link rel="stylesheet" href="mrc-0600-399.css?v=field-guide">
 <script defer src="vendor/openseadragon-6.1.1.min.js"></script>
-<script defer src="mrc-0600-399.js?v=optical-first"></script>
+<script defer src="mrc-0600-399.js?v=field-guide"></script>
 </head>
 <body class="abell mrc">
 <header class="site-header">
@@ -28,7 +28,7 @@
  <header class="abell-intro">
   <p class="abell-eyebrow">MRC 0600-399 <span aria-hidden="true">/</span> Abell 3376 <span aria-hidden="true">/</span> Columba</p>
   <h1>Where two jets<br> turn sideways</h1>
-  <p>Two jets shoot out of a giant galaxy in opposite directions. Then both turn nearly 90° and head east. Start with Euclid’s sharp portrait of the host galaxy, then reveal the radio jets and the hot gas that holds the clue to their sudden turn.</p>
+  <p>Two jets shoot out of a giant galaxy in opposite directions. Then both turn nearly 90° and head east. Explore the radio jets and the hot gas that holds the clue to their sudden turn, then peel back both layers to see the galaxy in Euclid’s sharp portrait.</p>
  </header>
 
  <section class="abell-wide" aria-labelledby="explorer-title">
@@ -40,10 +40,15 @@
    </div>
    <div class="abell-controls" id="sky-controls" hidden>
     <div class="abell-radio" role="group" aria-label="Image layers">
-     <button id="optical-only" type="button" aria-pressed="true">Optical + IR only</button>
-     <button id="radio-toggle" type="button" aria-pressed="false">+ MeerKAT radio</button>
-     <button id="xray-toggle" type="button" aria-pressed="false">+ Chandra X-ray</button>
+     <button id="optical-only" type="button" aria-pressed="false">Optical + IR only</button>
+     <button id="radio-toggle" type="button" aria-pressed="true">MeerKAT radio</button>
+     <button id="xray-toggle" type="button" aria-pressed="true">Chandra X-ray</button>
     </div>
+    <label class="abell-range mrc-reveal">
+     <span>Optical + IR</span>
+     <input id="layer-reveal" type="range" min="0" max="100" value="100" aria-label="Reveal selected radio and X-ray views" aria-valuetext="100% radio and X-ray reveal">
+     <span>Selected layers</span>
+    </label>
     <div class="abell-zoom" role="group" aria-label="Zoom controls">
      <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
      <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
@@ -52,10 +57,19 @@
    </div>
    <figcaption>
     <span id="view-caption" aria-live="polite">Blue traces the radio jets as they turn toward the left of the frame. Crimson shows hot gas trailing toward the right.</span>
-    <span id="view-instructions" hidden>Add MeerKAT radio to see the jets, then Chandra X-rays to see the gas. Drag to pan and scroll or pinch to zoom.</span>
+    <span id="view-instructions" hidden>Use the slider to reveal the selected layers. Drag to pan and scroll or pinch to zoom.</span>
     <small class="mrc-credit">MRC 0600-399 · Abell 3376 · Data: ESA/Euclid, NOIRLab/DECam, SARAO/MeerKAT, NASA/Chandra · Processing: Spencer Nunamaker / Gravscope</small>
    </figcaption>
   </figure>
+  <div class="abell-bookmarks" id="mrc-bookmarks" role="group" aria-label="Zoom to a galaxy" hidden>
+   <button type="button" data-target="MRC host" data-view="complete" data-width="2400" aria-pressed="false">MRC 0600-399</button>
+   <button type="button" data-target="Galaxy B candidate" data-guide="galaxy-b" data-view="radio" data-width="1600" aria-pressed="false">Galaxy B</button>
+   <button type="button" data-target="1 spiral" data-guide="western-spiral" data-view="xray" data-width="1050" aria-pressed="false">Western spiral</button>
+   <button type="button" data-target="2 upper left" data-guide="upper-elliptical" data-view="radio" data-width="1450" aria-pressed="false">Upper-left elliptical</button>
+   <button type="button" data-target="3 lower left" data-guide="lower-elliptical" data-view="radio" data-width="1450" aria-pressed="false">Lower-left elliptical</button>
+   <button type="button" data-target="4 compact radio" data-guide="background-source" data-view="radio" data-width="1050" aria-pressed="false">Source above the arc</button>
+  </div>
+  <div class="mrc-feature" id="mrc-feature" aria-live="polite" hidden></div>
   <div class="mrc-downloads">
    <p id="download-title">Full-resolution downloads · 6,000 × 3,375 PNG</p>
    <div class="abell-downloads" role="group" aria-labelledby="download-title">
@@ -87,7 +101,60 @@
   <section aria-labelledby="jets-title">
    <h2 id="jets-title">A right-angle turn into the wind</h2>
    <p>Switch on MeerKAT and follow the blue jets above and below the galaxy. Both turn east, to the left in this rotated view, in the direction the subcluster is moving. Gas drag usually sweeps radio tails backward. Here the northern jet stays narrow for about 100 kiloparsecs beyond the bend, roughly 326,000 light-years in projection. The southern jet continues for about 50 kiloparsecs, or 163,000 light-years. Fainter strands curl westward at the bends, giving the two structures their “double scythe” shape. <a href="https://www.nature.com/articles/s41586-021-03434-1">Chibueze and colleagues, 2021</a></p>
-   <p>The cluster supplies a comparison right next door. Galaxy B’s jets bend gently and the southern jet fans into a broad plume. Its Faraday measurements also show a smoother spread of values. Galaxy B is a D-type elliptical at <i>z</i> = 0.0480, about 690 km/s away in line-of-sight velocity from MRC 0600-399. <a href="https://arxiv.org/html/2106.13049v1">Radio morphology and redshifts</a> · <a href="https://arxiv.org/html/2508.13454v2">Polarization comparison</a></p>
+   <p><a href="#field-guide">Meet the galaxies around the jets</a>.</p>
+  </section>
+
+  <section id="field-guide" aria-labelledby="field-guide-title">
+   <h2 id="field-guide-title">Field Guide to the Neighbors</h2>
+   <p>Match the optical nuclei to the radio and X-ray views, then use the catalog redshifts to see which galaxies share the cluster. Directions are on the sky. East is toward the left of the portrait.</p>
+   <ul class="mrc-neighbors">
+    <li id="galaxy-b">
+     <div><h3>Galaxy B</h3><p class="mrc-neighbor-id">2MASX J06021728−3956347<br>PGC 18303</p></div>
+     <div>
+      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.048003 · Abell 3376 member</p>
+      <p class="mrc-neighbor-note">This D-type elliptical powers the gently curved blue plume at lower left, a side-by-side comparison with the host’s abrupt 90° bends. It sits 16.6″ east of PGC 18301 and recedes about 691 km/s faster than MRC 0600-399 along our line of sight. Its VIS center is RA 90.57200°, Dec −39.94287°.</p>
+      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06021728-3956347">Galaxy B in NED</a> · <a href="https://arxiv.org/html/2106.13049v1">Published MeerKAT identification</a> · <a href="https://arxiv.org/html/2508.13454v2">Polarization comparison</a></p>
+     </div>
+    </li>
+    <li id="western-spiral">
+     <div><h3>Western face-on spiral</h3><p class="mrc-neighbor-id">PGC 75493<br>2MASX J06020094−3957277</p></div>
+     <div>
+      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.04923 ± 0.00033 (OmegaWINGS) · Abell 3376 member</p>
+      <p class="mrc-neighbor-note">Euclid shows clumpy, mildly asymmetric spiral arms against the projected X-ray wake, 104.8″ west-southwest of the host. The spiral recedes about 1,040 km/s faster along our line of sight. Ram-pressure stripping remains unconfirmed. Spatially resolved Hα spectroscopy could test for displaced gas. JW108 is a separate galaxy roughly 16′ west of MRC 0600-399 near BCG1.</p>
+      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06020094-3957277">Western spiral in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FA%2BA%2F599%2FA81%2Ftable4&amp;-c=90.50394%20-39.95772&amp;-c.rs=3">OmegaWINGS in VizieR</a> · <a href="https://doi.org/10.1051/0004-6361/202450302">JW108 in the UV survey</a></p>
+     </div>
+    </li>
+    <li id="upper-elliptical">
+     <div><h3>Upper-left elliptical</h3><p class="mrc-neighbor-id">PGC 18302<br>2MASX J06021711−3955507</p></div>
+     <div>
+      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.04351 ± 0.00010 (NFPS) · Abell 3376 member</p>
+      <p class="mrc-neighbor-note">This galaxy is 109.5″ northeast of the host and recedes about 600 km/s more slowly along our line of sight. It appears near the tip of the northern jet’s 100-kiloparsec run. The proximity is in projection, with no established physical interaction.</p>
+      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06021711-3955507">Upper-left elliptical in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FAJ%2F128%2F1558%2Ftable5&amp;-c=90.57130%20-39.93073&amp;-c.rs=3">NFPS in VizieR</a></p>
+     </div>
+    </li>
+    <li id="lower-elliptical">
+     <div><h3>Lower-left elliptical</h3><p class="mrc-neighbor-id">PGC 18301<br>6dFGS gJ060215.9−395637</p></div>
+     <div>
+      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.04696 ± 0.00010 (NFPS) · Abell 3376 member</p>
+      <p class="mrc-neighbor-note">At 73.9″ east-northeast of the host, this galaxy sits beside Galaxy B in the lower-left bend region. In the rotated frame, look just to the right of Galaxy B for its separate optical nucleus.</p>
+      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=WISEA%20J060215.84-395636.5">Lower-left elliptical in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FAJ%2F128%2F1558%2Ftable5&amp;-c=90.56599%20-39.94350&amp;-c.rs=3">NFPS in VizieR</a></p>
+     </div>
+    </li>
+    <li id="background-source">
+     <div><h3>Radio source above the arc</h3><p class="mrc-neighbor-id">WISEA J060206.69−395514.1</p></div>
+     <div>
+      <p class="mrc-neighbor-redshift"><strong>Photometric</strong> <i>z</i> = 0.578 (68% interval 0.568–0.601, Legacy Survey DR10) · Likely background. No published spectroscopic redshift was found.</p>
+      <p class="mrc-neighbor-note">The compact optical nucleus is 0.44″ from a MeerKAT peak and 111.3″ north-northwest of the host. The estimated redshift favors a background radio galaxy. Its light would have traveled about 5.6 billion years, roughly nine times as long as light from Abell 3376.</p>
+      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=WISEA%20J060206.69-395514.1">Compact source in NED</a> · <a href="https://datalab.noirlab.edu/data/legacy-surveys">Legacy Survey photo-z documentation</a></p>
+     </div>
+    </li>
+   </ul>
+   <details><summary>Inspect the western spiral up close</summary>
+    <figure class="mrc-spiral-detail">
+     <a href="assets/mrc-0600-399/western-spiral-inspection.png"><img src="assets/mrc-0600-399/western-spiral-inspection.png" alt="Three views of the spiral show bright knots along mildly asymmetric arms, with no clear one-sided tail." width="1496" height="563" loading="lazy"></a>
+     <figcaption>Euclid VIS, sharpened VIS, and stretched optical + IR show the same 32″ field. The strongest knots follow the arms. The display provides a close look at the stellar morphology.</figcaption>
+    </figure>
+   </details>
   </section>
 
   <section aria-labelledby="front-title">
@@ -121,6 +188,7 @@
      <dt>Optical and infrared</dt><dd>Euclid VIS and NISP J/H with DES/DECam g/r/z from DR1 MER tile 102029878. The 6,000 × 3,375 grid uses a common ICRS TAN solution at position angle 71.6524° and 0.10″ per pixel. NISP samples natively at about 0.30″ per pixel and is resampled onto the 0.10″ MER grid. <a href="assets/mrc-0600-399/display-receipt.json">Exact archive filenames and display receipt</a> · <a href="https://irsa.ipac.caltech.edu/euclid-archive-documentation/data-products/">Euclid archive documentation</a></dd>
      <dt>MeerKAT</dt><dd>MGCLS Stokes I at 1.284 GHz, with a 7.44″ × 7.31″ beam. The beam spans about 74 Euclid display pixels across its major axis. At 100 μJy/beam the bright connected structure spans about 2.9′ × 2.7′ on the rotated frame. <a href="https://doi.org/10.48479/7epd-w356">MGCLS DR1</a></dd>
      <dt>Chandra</dt><dd>Co-added ACIS-I ObsIDs 3202 and 3450 provide 64.1 ks of event-file live time, with estimated geometric coverage above 32 ks across 97.2% of the frame. The exposure-corrected 0.5–2.0 keV data were adaptively smoothed to show soft X-ray surface brightness. The cataloged compact Chandra source lies 0.24″ from the Euclid VIS peak. <a href="https://cxc.cfa.harvard.edu/csc2.2/data_products/full-field/index.html">Chandra data products</a></dd>
+     <dt>Neighbor cross-matches</dt><dd>We fitted the nuclei in native Euclid VIS and checked their positions against SIMBAD, NED and VizieR catalogs. Offsets use the catalog position of MRC 0600-399. The background-source light-travel estimate uses its photometric redshift and the same flat ΛCDM parameters above. <a href="assets/mrc-0600-399/mrc-0600-399-crossmatch-receipt.json">Cross-match receipt and query URLs</a></dd>
      <dt>Display</dt><dd>A global luminance-weighted Optical core lift affects 0.36% of pixels, keeping bright starlight visible through the radio and X-ray peaks. The rule is applied across the frame. In a small VIS coverage gap, other observed bands supply a coarser optical estimate.</dd>
     </dl>
    </details>

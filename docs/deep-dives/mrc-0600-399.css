@@ -11,3 +11,24 @@
 @media (max-width: 680px) {
  .mrc-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.mrc-reveal { flex-wrap: wrap; }
+.mrc-reveal input { width: clamp(90px, 13vw, 190px); }
+.mrc-feature { margin-top: 12px; padding: 12px 16px; border: 1px solid #333c4b; border-radius: 8px; background: #131a25; }
+.mrc-feature :is(p,a) { font-size: .88rem; }
+.mrc-feature p { margin: .45em 0; color: #c5cdda; }
+.mrc-feature a { color: #a9ccfa; }
+.mrc #field-guide, .mrc-neighbors li { scroll-margin-top: 90px; }
+.mrc-neighbors { list-style: none; margin: 22px 0; padding: 0; border-top: 1px solid #333c4b; }
+.mrc-neighbors li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.3fr); gap: 6px 20px; padding: 16px 0; border-bottom: 1px solid #333c4b; }
+.mrc-neighbors h3 { margin: 0; font-size: 1.02rem; }
+.mrc-neighbors :is(.mrc-neighbor-id,.mrc-neighbor-sources) { margin: .28em 0; font-size: .8rem; overflow-wrap: anywhere; }
+.mrc-neighbors :is(.mrc-neighbor-redshift,.mrc-neighbor-note) { margin: 0 0 .4em; font-size: .9rem; }
+.mrc-neighbor-redshift strong { color: #c6ddff; }
+.mrc-spiral-detail { margin: 14px 0 0; }
+.mrc-spiral-detail img { display: block; width: 100%; height: auto; border-radius: 6px; }
+@media (max-width: 560px) {
+ .mrc-neighbors li { grid-template-columns: 1fr; }
+}
+
+.mrc .abell-sky { scroll-margin-top: 78px; }

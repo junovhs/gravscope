@@ -1,0 +1,998 @@
+{
+  "frame": {
+    "previewFits": "sidequest/.work/mrc-0600-399/review-planes.fits",
+    "previewSize": [
+      960,
+      540
+    ],
+    "nativeFits": "sidequest/.work/mrc-0600-399/native/mrc-0600-399-native-layers.fits",
+    "nativeSize": [
+      6000,
+      3375
+    ],
+    "extension": "VIS_RELATIVE",
+    "nativeSamplingArcsec": 0.1,
+    "registration": "Preview and native WCS agree at the four corners and center after the 6.25× pixel-center scaling.",
+    "centroid": "Elliptical Gaussian plus a planar background fit to the nucleus inside 6 native samples of the local maximum. Fit radii 4, 9, and 12 samples used as a sensitivity check.",
+    "pixelConvention": "Zero-based, x right and y down. ICRS coordinates computed after reversing image row order for FITS.",
+    "offsetReference": "2MASX J06020973-3956597 catalog name coordinates 06:02:09.73 -39:56:59.7; alternative offsets from the measured VIS nucleus included."
+  },
+  "queryUrls": {
+    "durret": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F560%2FA78&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "cava": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F495%2F707&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "omegawings": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F599%2FA81&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "wingsphoto": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F497%2F667&-c=90.54+-39.94&-c.rd=0.051&-out.max=3500&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "omegaphoto": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F581%2FA41&-c=90.54+-39.94&-c.rd=0.051&-out.max=3500&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "sixdf": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F259&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "nfps": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F128%2F1558&-c=90.54+-39.94&-c.rd=0.051&-out.max=3500&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "bellhouse": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F714%2FA141&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "pogg": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F151%2F78&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "2masx": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F233&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "allwise": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F328%2Fallwise&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "desdr2": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F371%2Fdes_dr2&-c=90.54+-39.94&-c.rd=0.051&-out.max=3000&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "legacy": "https://datalab.noirlab.edu/tap/sync?request=doQuery&LANG=ADQL&format=csv&query=SELECT+TOP+3000+t.ls_id%2Ct.ra%2Ct.dec%2Ct.brickname%2Ct.objid%2Ct.release%2Ct.type%2Cp.z_phot_median%2Cp.z_phot_l68%2Cp.z_phot_u68%2Cp.z_spec%2Cp.survey+FROM+ls_dr10.tractor+AS+t+LEFT+JOIN+ls_dr10.photo_z+AS+p+ON+t.ls_id%3Dp.ls_id+WHERE+t.ra+between+90.499+and+90.577+and+t.dec+between+-39.961+and+-39.917",
+    "desi_final": "https://datalab.noirlab.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+50+targetid%2Cmean_fiber_ra%2Cmean_fiber_dec%2Cz%2Czerr%2Czwarn%2Cspectype%2Cprogram+FROM+desi_dr1.zpix+WHERE+mean_fiber_ra+between+90.499+and+90.577+AND+mean_fiber_dec+between+-39.961+and+-39.917",
+    "mgcls": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F657%2FA56&-c=90.54+-39.94&-c.rd=0.051&-out.max=1500&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "sga": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F269%2F3&-c=90.54+-39.94&-c.rd=0.051&-out.max=1500&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "pgle": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F237&-c=90.54+-39.94&-c.rd=0.051&-out.max=1500&-out.add=_RAJ%2C_DEJ&-out.all=1",
+    "nednew1": "https://ned.ipac.caltech.edu/NED::API/ConeSearchByPosition?LON=90.50394177380663d&LAT=-39.95771762643293d&RADIUS=0.15&CSYS=Equatorial",
+    "nednew2": "https://ned.ipac.caltech.edu/NED::API/ConeSearchByPosition?LON=90.57129893167655d&LAT=-39.930727642704454d&RADIUS=0.15&CSYS=Equatorial",
+    "nednew3": "https://ned.ipac.caltech.edu/NED::API/ConeSearchByPosition?LON=90.56599189938427d&LAT=-39.94349908405126d&RADIUS=0.15&CSYS=Equatorial",
+    "nednew4": "https://ned.ipac.caltech.edu/NED::API/ConeSearchByPosition?LON=90.5278868557732d&LAT=-39.92056444440198d&RADIUS=0.15&CSYS=Equatorial",
+    "nednew5": "https://ned.ipac.caltech.edu/NED::API/ConeSearchByPosition?LON=90.54050725405483d&LAT=-39.949813078803864d&RADIUS=0.15&CSYS=Equatorial",
+    "nednew6": "https://ned.ipac.caltech.edu/NED::API/ConeSearchByPosition?LON=90.57199537571486d&LAT=-39.94287392880215d&RADIUS=0.15&CSYS=Equatorial",
+    "sbcoo1": "https://simbad.idia.ac.za/simbad/sim-coo?Coord=90.50394177380663+-39.95771762643293&Radius=6&Radius.unit=arcsec&CooFrame=ICRS&output.format=ASCII",
+    "sbcoo2": "https://simbad.idia.ac.za/simbad/sim-coo?Coord=90.57129893167655+-39.930727642704454&Radius=6&Radius.unit=arcsec&CooFrame=ICRS&output.format=ASCII",
+    "sbcoo3": "https://simbad.idia.ac.za/simbad/sim-coo?Coord=90.56599189938427+-39.94349908405126&Radius=6&Radius.unit=arcsec&CooFrame=ICRS&output.format=ASCII",
+    "sbcoo4": "https://simbad.idia.ac.za/simbad/sim-coo?Coord=90.5278868557732+-39.92056444440198&Radius=6&Radius.unit=arcsec&CooFrame=ICRS&output.format=ASCII",
+    "sbcoo5": "https://simbad.idia.ac.za/simbad/sim-coo?Coord=90.54050725405483+-39.949813078803864&Radius=6&Radius.unit=arcsec&CooFrame=ICRS&output.format=ASCII",
+    "sbcoo6": "https://simbad.idia.ac.za/simbad/sim-coo?Coord=90.57199537571486+-39.94287392880215&Radius=6&Radius.unit=arcsec&CooFrame=ICRS&output.format=ASCII",
+    "george_publisher_table_b1": "https://doi.org/10.1051/0004-6361/202450302"
+  },
+  "checks": {
+    "membershipWindow": [
+      0.04,
+      0.052
+    ],
+    "desiDr1ZpixRowsInSearchBox": 0,
+    "bellhouseConfirmedPositionalMatches": 0,
+    "george2024Abell3376TableB1PositionalMatches": 0,
+    "radioPeakNearTarget4": {
+      "distanceArcsec": 0.43975831238568275,
+      "peakMicroJyPerBeam": 2413.8835,
+      "beamArcsec": [
+        7.44,
+        7.31
+      ]
+    }
+  },
+  "targets": {
+    "1 spiral": {
+      "centroid": {
+        "x": 4532.274248767736,
+        "y": 1682.5940088726054,
+        "ra": 90.50394177380663,
+        "dec": -39.95771762643293,
+        "sexagesimal": "06:02:00.946 -39:57:27.783",
+        "sep": 104.8335585386271,
+        "fit_spread_arcsec": 0.014968906394742219,
+        "origin": 0,
+        "dxdy_by_fit_radius": [
+          [
+            0.29187664261368984,
+            -0.3678773791790248
+          ],
+          [
+            0.2742487677361004,
+            -0.40599112739460347
+          ],
+          [
+            0.20877301029874723,
+            -0.42261384112616607
+          ],
+          [
+            0.12785963815190293,
+            -0.4372487441469486
+          ]
+        ],
+        "measured_host_sep": 104.84274214139445
+      },
+      "adopted": {
+        "status": "Abell 3376 spectroscopic member",
+        "spec": [
+          {
+            "survey": "OmegaWINGS",
+            "z": 0.04923,
+            "z_error": 0.00033,
+            "member_flag": 1
+          },
+          {
+            "survey": "WINGS",
+            "cz_km_s": 14760,
+            "cz_error_km_s": 8,
+            "member_flag": 1
+          }
+        ],
+        "photo": {
+          "ls_id": 10995240385119182,
+          "median": 0.05991053,
+          "l68": 0.051141396,
+          "u68": 0.069517195
+        }
+      },
+      "positionalCatalogMatchesWithin2Arcsec": [
+        {
+          "name": "J_A_A_560_A78_catalog",
+          "sep_arcsec": 0.3206009576977908,
+          "ra": 90.5040355,
+          "dec": -39.957665,
+          "row": {
+            "Seq": "16686"
+          }
+        },
+        {
+          "name": "J_A_A_495_707_table4",
+          "sep_arcsec": 0.048031207578862985,
+          "ra": 90.5039375,
+          "dec": -39.95773056,
+          "row": {
+            "WINGS": "J060200.93-395727.6",
+            "cz": "14760",
+            "e_cz": "8",
+            "Mm": "1",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "J_A_A_599_A81_table4",
+          "sep_arcsec": 0.274687809383939,
+          "ra": 90.50404,
+          "dec": -39.95773,
+          "row": {
+            "Cluster": "A3376",
+            "WINGS": "J060200.93-395727.6",
+            "z": "0.04923",
+            "e_z": "0.00033",
+            "Memb": "1",
+            "SimbadName": "WINGS J060200.93-395727.6"
+          }
+        },
+        {
+          "name": "J_A_A_497_667_wings",
+          "sep_arcsec": 0.13335263117733437,
+          "ra": 90.50399,
+          "dec": -39.95772,
+          "row": {
+            "WINGS": "J060200.94-395727.6",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "J_A_A_581_A41_tablea2",
+          "sep_arcsec": 0.24028511630510874,
+          "ra": 90.50402778,
+          "dec": -39.95772806,
+          "row": {
+            "WINGS": "J060200.93-395727.6",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "VII_233_xsc",
+          "sep_arcsec": 0.05005844613956784,
+          "ra": 90.50395194,
+          "dec": -39.95770611,
+          "row": {
+            "2MASX": "06020094-3957277"
+          }
+        },
+        {
+          "name": "II_328_allwise",
+          "sep_arcsec": 0.27077532441054375,
+          "ra": 90.504035234,
+          "dec": -39.957694709,
+          "row": {
+            "AllWISE": "J060200.96-395727.7"
+          }
+        },
+        {
+          "name": "II_371_des_dr2",
+          "sep_arcsec": 0.2410011567105648,
+          "ra": 90.50401863,
+          "dec": -39.95768583,
+          "row": {
+            "DES": "DES J060200.96-395727.6"
+          }
+        },
+        {
+          "name": "legacy",
+          "sep_arcsec": 0.018197918757706728,
+          "ra": 90.50393751827954,
+          "dec": -39.95772148810876,
+          "row": {
+            "ls_id": "10995240385133408",
+            "type": "DUP",
+            "z_phot_median": "-99",
+            "z_phot_l68": "-99",
+            "z_phot_u68": "-99",
+            "z_spec": "-99",
+            "survey": ""
+          }
+        },
+        {
+          "name": "J_ApJS_269_3_sga2020",
+          "sep_arcsec": 0.33194204119640514,
+          "ra": 90.50404,
+          "dec": -39.9576644,
+          "row": {
+            "Name": "PGC075493",
+            "PGC": "75493"
+          }
+        },
+        {
+          "name": "VII_237_pgc",
+          "sep_arcsec": 0.5720878565994989,
+          "ra": 90.50375,
+          "dec": -39.957778,
+          "row": {
+            "PGC": "75493"
+          }
+        },
+        {
+          "name": "nednew1",
+          "sep_arcsec": 0.27069584216861153,
+          "ra": 90.5040352,
+          "dec": -39.9576947,
+          "row": {
+            "Object Name": "WISEA J060200.96-395727.7",
+            "Redshift (z)": "0.049234",
+            "cz": "14759.981877172",
+            "z flag": "SLS"
+          }
+        }
+      ]
+    },
+    "2 upper left": {
+      "centroid": {
+        "x": 2461.9341250066477,
+        "y": 1345.1041927638635,
+        "ra": 90.57129893167655,
+        "dec": -39.930727642704454,
+        "sexagesimal": "06:02:17.112 -39:55:50.620",
+        "sep": 109.45005854745708,
+        "fit_spread_arcsec": 0.0032656431640987397,
+        "origin": 0,
+        "dxdy_by_fit_radius": [
+          [
+            -0.04022139492618386,
+            0.09609075469647631
+          ],
+          [
+            -0.06587499335233653,
+            0.104192763863553
+          ],
+          [
+            -0.08687275763106558,
+            0.11862025706653483
+          ],
+          [
+            -0.08274260710432467,
+            0.13215570601627047
+          ]
+        ],
+        "measured_host_sep": 109.28897174623259
+      },
+      "adopted": {
+        "status": "Abell 3376 spectroscopic member",
+        "spec": [
+          {
+            "survey": "NFPS",
+            "cz_km_s": 13045,
+            "cz_error_km_s": 29,
+            "nfps_id": "J060217.1-395551"
+          },
+          {
+            "survey": "6dFGS",
+            "z": 0.04355,
+            "spectrum_quality": 3
+          }
+        ],
+        "photo": {
+          "ls_id": 10995240385122611,
+          "median": 0.06372184,
+          "l68": 0.055791046,
+          "u68": 0.069755025
+        }
+      },
+      "positionalCatalogMatchesWithin2Arcsec": [
+        {
+          "name": "J_A_A_560_A78_catalog",
+          "sep_arcsec": 0.05016913580904931,
+          "ra": 90.5712884,
+          "dec": -39.930739,
+          "row": {
+            "Seq": "18736"
+          }
+        },
+        {
+          "name": "J_A_A_581_A41_tablea2",
+          "sep_arcsec": 0.004753023917093063,
+          "ra": 90.57129722,
+          "dec": -39.9307275,
+          "row": {
+            "WINGS": "J060217.11-395550.6",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "VII_259_6dfgs",
+          "sep_arcsec": 0.12441636467821916,
+          "ra": 90.5713333,
+          "dec": -39.93075,
+          "row": {
+            "6dFGS": "g0602171-395551",
+            "cz": "13054",
+            "e_cz": "55",
+            "r_cz": "126",
+            "q_cz": "3"
+          }
+        },
+        {
+          "name": "VII_259_spectra",
+          "sep_arcsec": 0.12441636467821916,
+          "ra": 90.5713333,
+          "dec": -39.93075,
+          "row": {
+            "6dFGS": "g0602171-395551",
+            "z": "0.04355",
+            "q_z": "3"
+          }
+        },
+        {
+          "name": "VII_233_xsc",
+          "sep_arcsec": 0.09455469138984322,
+          "ra": 90.57131194,
+          "dec": -39.93075194,
+          "row": {
+            "2MASX": "06021711-3955507"
+          }
+        },
+        {
+          "name": "II_328_allwise",
+          "sep_arcsec": 0.2155826564581444,
+          "ra": 90.571259379,
+          "dec": -39.930779278,
+          "row": {
+            "AllWISE": "J060217.10-395550.8"
+          }
+        },
+        {
+          "name": "II_371_des_dr2",
+          "sep_arcsec": 0.007417272468342602,
+          "ra": 90.57130146,
+          "dec": -39.93072834,
+          "row": {
+            "DES": "DES J060217.11-395550.6"
+          }
+        },
+        {
+          "name": "legacy",
+          "sep_arcsec": 0.001970222579664252,
+          "ra": 90.57129948299564,
+          "dec": -39.93072729515415,
+          "row": {
+            "ls_id": "10995240385133412",
+            "type": "DUP",
+            "z_phot_median": "-99",
+            "z_phot_l68": "-99",
+            "z_phot_u68": "-99",
+            "z_spec": "-99",
+            "survey": ""
+          }
+        },
+        {
+          "name": "J_ApJS_269_3_sga2020",
+          "sep_arcsec": 0.012991708563855361,
+          "ra": 90.5713033,
+          "dec": -39.9307263,
+          "row": {
+            "Name": "PGC018302",
+            "PGC": "18302"
+          }
+        },
+        {
+          "name": "nednew2",
+          "sep_arcsec": 0.21562160455641916,
+          "ra": 90.5712594,
+          "dec": -39.9307793,
+          "row": {
+            "Object Name": "WISEA J060217.10-395550.8",
+            "Redshift (z)": "0.043513",
+            "cz": "13044.869224954",
+            "z flag": "UUN"
+          }
+        },
+        {
+          "name": "ned2",
+          "sep_arcsec": 0.21697357174291543,
+          "ra": 90.57126,
+          "dec": -39.93078,
+          "row": {
+            "Object Name": "WISEA J060217.10-395550.8"
+          }
+        }
+      ]
+    },
+    "3 lower left": {
+      "centroid": {
+        "x": 2745.7568145133887,
+        "y": 1735.3530671723952,
+        "ra": 90.56599189938427,
+        "dec": -39.94349908405126,
+        "sexagesimal": "06:02:15.838 -39:56:36.597",
+        "sep": 73.94236535769168,
+        "fit_spread_arcsec": 0.002579182237059119,
+        "origin": 0,
+        "dxdy_by_fit_radius": [
+          [
+            -0.22735771393522516,
+            0.3333926765612907
+          ],
+          [
+            -0.24318548661110512,
+            0.35306717239513163
+          ],
+          [
+            -0.25440146174457756,
+            0.3658293346748662
+          ],
+          [
+            -0.2602889771304814,
+            0.3723723197203849
+          ]
+        ],
+        "measured_host_sep": 73.91711605468988
+      },
+      "adopted": {
+        "status": "Abell 3376 spectroscopic member",
+        "spec": [
+          {
+            "survey": "NFPS",
+            "cz_km_s": 14079,
+            "cz_error_km_s": 31,
+            "nfps_id": "J060215.8-395637"
+          }
+        ],
+        "photo": {
+          "ls_id": 10995240385122394,
+          "median": 0.04048429,
+          "l68": 0.026523476,
+          "u68": 0.07136933
+        }
+      },
+      "positionalCatalogMatchesWithin2Arcsec": [
+        {
+          "name": "J_A_A_560_A78_catalog",
+          "sep_arcsec": 0.048720867828308985,
+          "ra": 90.5659928,
+          "dec": -39.9435126,
+          "row": {
+            "Seq": "18593"
+          }
+        },
+        {
+          "name": "J_A_A_581_A41_tablea2",
+          "sep_arcsec": 0.14857080554552685,
+          "ra": 90.56604444,
+          "dec": -39.94350806,
+          "row": {
+            "WINGS": "J060215.85-395636.6",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "VII_259_6dfgs",
+          "sep_arcsec": 1.0573783896911018,
+          "ra": 90.566375,
+          "dec": -39.9435,
+          "row": {
+            "6dFGS": "g0602159-395637",
+            "cz": "14045",
+            "e_cz": "50",
+            "r_cz": "36",
+            "q_cz": "9"
+          }
+        },
+        {
+          "name": "II_328_allwise",
+          "sep_arcsec": 0.12338117842234751,
+          "ra": 90.56603086,
+          "dec": -39.94348228,
+          "row": {
+            "AllWISE": "J060215.84-395636.5"
+          }
+        },
+        {
+          "name": "II_371_des_dr2",
+          "sep_arcsec": 0.03158763616405882,
+          "ra": 90.56600333,
+          "dec": -39.94349865,
+          "row": {
+            "DES": "DES J060215.84-395636.5"
+          }
+        },
+        {
+          "name": "legacy",
+          "sep_arcsec": 0.0020719011312798604,
+          "ra": 90.56599258618795,
+          "dec": -39.94349885173666,
+          "row": {
+            "ls_id": "10995240385122394",
+            "type": "PSF",
+            "z_phot_median": "0.04048429",
+            "z_phot_l68": "0.026523476",
+            "z_phot_u68": "0.07136933",
+            "z_spec": "-99",
+            "survey": ""
+          }
+        },
+        {
+          "name": "VII_237_pgc",
+          "sep_arcsec": 0.5955408262143949,
+          "ra": 90.565833,
+          "dec": -39.943611,
+          "row": {
+            "PGC": "18301"
+          }
+        },
+        {
+          "name": "nednew3",
+          "sep_arcsec": 0.12344215224827601,
+          "ra": 90.5660309,
+          "dec": -39.9434823,
+          "row": {
+            "Object Name": "WISEA J060215.84-395636.5",
+            "Redshift (z)": "0.046962",
+            "cz": "14078.853412596",
+            "z flag": "UUN"
+          }
+        }
+      ]
+    },
+    "4 compact radio": {
+      "centroid": {
+        "x": 3484.3981584673456,
+        "y": 620.6437947591048,
+        "ra": 90.5278868557732,
+        "dec": -39.92056444440198,
+        "sexagesimal": "06:02:06.693 -39:55:14.032",
+        "sep": 111.29227872143143,
+        "fit_spread_arcsec": 0.0015097897558237934,
+        "origin": 0,
+        "dxdy_by_fit_radius": [
+          [
+            0.3832455160702314,
+            -0.3585611685126509
+          ],
+          [
+            0.39815846734556487,
+            -0.35620524089521943
+          ],
+          [
+            0.40711199503372514,
+            -0.3571952388881423
+          ],
+          [
+            0.4116112033416207,
+            -0.3588738481095566
+          ]
+        ],
+        "measured_host_sep": 110.90840405955561
+      },
+      "adopted": {
+        "status": "Unmeasured spectroscopically; photo-z favors background",
+        "spec": [],
+        "photo": {
+          "ls_id": 10995240385120416,
+          "median": 0.57845616,
+          "l68": 0.56831753,
+          "u68": 0.6005569
+        }
+      },
+      "positionalCatalogMatchesWithin2Arcsec": [
+        {
+          "name": "J_A_A_560_A78_catalog",
+          "sep_arcsec": 0.027169049554049297,
+          "ra": 90.5278781,
+          "dec": -39.920561,
+          "row": {
+            "Seq": "17449"
+          }
+        },
+        {
+          "name": "J_A_A_581_A41_tablea2",
+          "sep_arcsec": 0.09635305331947348,
+          "ra": 90.52787111,
+          "dec": -39.92058833,
+          "row": {
+            "WINGS": "J060206.69-395514.1",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "II_328_allwise",
+          "sep_arcsec": 0.09651158625307146,
+          "ra": 90.527904868,
+          "dec": -39.92058742,
+          "row": {
+            "AllWISE": "J060206.69-395514.1"
+          }
+        },
+        {
+          "name": "II_371_des_dr2",
+          "sep_arcsec": 0.013404931258690396,
+          "ra": 90.52788745,
+          "dec": -39.92056814,
+          "row": {
+            "DES": "DES J060206.69-395514.0"
+          }
+        },
+        {
+          "name": "legacy",
+          "sep_arcsec": 0.01733943779647793,
+          "ra": 90.52788254948271,
+          "dec": -39.92056795029896,
+          "row": {
+            "ls_id": "10995240385120416",
+            "type": "SER",
+            "z_phot_median": "0.57845616",
+            "z_phot_l68": "0.56831753",
+            "z_phot_u68": "0.6005569",
+            "z_spec": "-99",
+            "survey": ""
+          }
+        },
+        {
+          "name": "nednew4",
+          "sep_arcsec": 0.09649547298307029,
+          "ra": 90.5279049,
+          "dec": -39.9205874,
+          "row": {
+            "Object Name": "WISEA J060206.69-395514.1",
+            "Redshift (z)": "",
+            "cz": "",
+            "z flag": ""
+          }
+        }
+      ]
+    },
+    "MRC host": {
+      "centroid": {
+        "x": 3484.9065806972703,
+        "y": 1729.72784447776,
+        "ra": 90.54050725405483,
+        "dec": -39.949813078803864,
+        "sexagesimal": "06:02:09.722 -39:56:59.327",
+        "sep": 0.38481960970877666,
+        "fit_spread_arcsec": 0.004773291420476637,
+        "origin": 0,
+        "dxdy_by_fit_radius": [
+          [
+            -0.13547033888852325,
+            -0.2495692109776551
+          ],
+          [
+            -0.09341930272957352,
+            -0.2721555222399726
+          ],
+          [
+            -0.10351952339171798,
+            -0.23948913182400947
+          ],
+          [
+            -0.10193588905285846,
+            -0.23757191463725533
+          ]
+        ],
+        "measured_host_sep": 0.0
+      },
+      "adopted": null,
+      "positionalCatalogMatchesWithin2Arcsec": [
+        {
+          "name": "J_A_A_560_A78_catalog",
+          "sep_arcsec": 0.06920640755083625,
+          "ra": 90.5404932,
+          "dec": -39.949829,
+          "row": {
+            "Seq": "17830"
+          }
+        },
+        {
+          "name": "J_A_A_599_A81_table4",
+          "sep_arcsec": 0.3604298132393576,
+          "ra": 90.54054,
+          "dec": -39.94991,
+          "row": {
+            "Cluster": "A3376",
+            "WINGS": "J060209.73-395659.7",
+            "z": "0.04591",
+            "e_z": "0.00016",
+            "Memb": "1",
+            "SimbadName": "WINGS J060209.73-395659.7"
+          }
+        },
+        {
+          "name": "J_A_A_581_A41_tablea2",
+          "sep_arcsec": 0.3455347755692339,
+          "ra": 90.54053806,
+          "dec": -39.94990611,
+          "row": {
+            "WINGS": "J060209.73-395659.7",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "VII_259_6dfgs",
+          "sep_arcsec": 0.17403161526662095,
+          "ra": 90.5405,
+          "dec": -39.9498611,
+          "row": {
+            "6dFGS": "g0602097-395660",
+            "cz": "13647",
+            "e_cz": "50",
+            "r_cz": "36",
+            "q_cz": "9"
+          }
+        },
+        {
+          "name": "VII_233_xsc",
+          "sep_arcsec": 0.40641065606852805,
+          "ra": 90.54055,
+          "dec": -39.94992111,
+          "row": {
+            "2MASX": "06020973-3956597"
+          }
+        },
+        {
+          "name": "II_328_allwise",
+          "sep_arcsec": 0.21337159710009976,
+          "ra": 90.540584087,
+          "dec": -39.949819684,
+          "row": {
+            "AllWISE": "J060209.74-395659.3"
+          }
+        },
+        {
+          "name": "II_371_des_dr2",
+          "sep_arcsec": 0.15962321164666302,
+          "ra": 90.54052231,
+          "dec": -39.94985589,
+          "row": {
+            "DES": "DES J060209.72-395659.4"
+          }
+        },
+        {
+          "name": "legacy",
+          "sep_arcsec": 0.01526945758135167,
+          "ra": 90.54050647092818,
+          "dec": -39.94981727761765,
+          "row": {
+            "ls_id": "10995240385121051",
+            "type": "SER",
+            "z_phot_median": "0.047160204",
+            "z_phot_l68": "0.040221706",
+            "z_phot_u68": "0.058527187",
+            "z_spec": "-99",
+            "survey": ""
+          }
+        },
+        {
+          "name": "J_ApJS_269_3_sga2020",
+          "sep_arcsec": 0.015338135608629712,
+          "ra": 90.5405065,
+          "dec": -39.9498173,
+          "row": {
+            "Name": "PGC018297",
+            "PGC": "18297"
+          }
+        },
+        {
+          "name": "nednew5",
+          "sep_arcsec": 0.2134136765862945,
+          "ra": 90.5405841,
+          "dec": -39.9498197,
+          "row": {
+            "Object Name": "WISEA J060209.74-395659.3",
+            "Redshift (z)": "0.045592",
+            "cz": "13668.137745136",
+            "z flag": "UUN"
+          }
+        }
+      ]
+    },
+    "Galaxy B candidate": {
+      "centroid": {
+        "x": 2581.4010076215573,
+        "y": 1766.1731408605524,
+        "ra": 90.57199537571486,
+        "dec": -39.94287392880215,
+        "sexagesimal": "06:02:17.279 -39:56:34.346",
+        "sep": 90.43653025278408,
+        "fit_spread_arcsec": 0.034406540102635545,
+        "origin": 0,
+        "dxdy_by_fit_radius": [
+          [
+            -0.5139310006059032,
+            0.19954884314650925
+          ],
+          [
+            -0.5989923784426805,
+            0.1731408605523824
+          ],
+          [
+            -0.49731212467624447,
+            0.29909287258812706
+          ],
+          [
+            -0.34029288947474284,
+            0.39997907292224455
+          ]
+        ],
+        "measured_host_sep": 90.42403181118833
+      },
+      "adopted": {
+        "status": "Galaxy B, identified by the Figure 1b optical marker and catalog position",
+        "spec": [
+          {
+            "survey": "NFPS",
+            "cz_km_s": 14391,
+            "cz_error_km_s": 40,
+            "nfps_id": "J060217.3-395634"
+          },
+          {
+            "survey": "OmegaWINGS",
+            "z": 0.04813,
+            "z_error": 0.00025
+          },
+          {
+            "survey": "6dFGS",
+            "z": 0.04762,
+            "spectrum_quality": 4
+          }
+        ]
+      },
+      "positionalCatalogMatchesWithin2Arcsec": [
+        {
+          "name": "J_A_A_560_A78_catalog",
+          "sep_arcsec": 0.14322436568705071,
+          "ra": 90.5719614,
+          "dec": -39.942904,
+          "row": {
+            "Seq": "18748"
+          }
+        },
+        {
+          "name": "J_A_A_599_A81_table4",
+          "sep_arcsec": 0.219931080549703,
+          "ra": 90.57194,
+          "dec": -39.94283,
+          "row": {
+            "Cluster": "A3376",
+            "WINGS": "J060217.27-395634.2",
+            "z": "0.04813",
+            "e_z": "0.00025",
+            "Memb": "1",
+            "SimbadName": "WINGS J060217.27-395634.2"
+          }
+        },
+        {
+          "name": "J_A_A_581_A41_tablea2",
+          "sep_arcsec": 0.2206234546242515,
+          "ra": 90.57194278,
+          "dec": -39.94282778,
+          "row": {
+            "WINGS": "J060217.27-395634.2",
+            "Cluster": "A3376"
+          }
+        },
+        {
+          "name": "VII_259_6dfgs",
+          "sep_arcsec": 0.25401716769245364,
+          "ra": 90.572,
+          "dec": -39.9429444,
+          "row": {
+            "6dFGS": "g0602173-395635",
+            "cz": "14277",
+            "e_cz": "45",
+            "r_cz": "126",
+            "q_cz": "4"
+          }
+        },
+        {
+          "name": "VII_259_spectra",
+          "sep_arcsec": 0.25401716769245364,
+          "ra": 90.572,
+          "dec": -39.9429444,
+          "row": {
+            "6dFGS": "g0602173-395635",
+            "z": "0.04762",
+            "q_z": "4"
+          }
+        },
+        {
+          "name": "VII_233_xsc",
+          "sep_arcsec": 0.36680303520266405,
+          "ra": 90.57202111,
+          "dec": -39.94297389,
+          "row": {
+            "2MASX": "06021728-3956347"
+          }
+        },
+        {
+          "name": "II_328_allwise",
+          "sep_arcsec": 0.06420103565166586,
+          "ra": 90.571972132,
+          "dec": -39.94287461,
+          "row": {
+            "AllWISE": "J060217.27-395634.3"
+          }
+        },
+        {
+          "name": "II_371_des_dr2",
+          "sep_arcsec": 0.09548658411109928,
+          "ra": 90.57197322,
+          "dec": -39.9428943,
+          "row": {
+            "DES": "DES J060217.27-395634.4"
+          }
+        },
+        {
+          "name": "legacy",
+          "sep_arcsec": 0.025672857691983637,
+          "ra": 90.57198761261246,
+          "dec": -39.94287785710721,
+          "row": {
+            "ls_id": "10995240385133413",
+            "type": "DUP",
+            "z_phot_median": "-99",
+            "z_phot_l68": "-99",
+            "z_phot_u68": "-99",
+            "z_spec": "-99",
+            "survey": ""
+          }
+        },
+        {
+          "name": "J_ApJS_269_3_sga2020",
+          "sep_arcsec": 0.08814789664162259,
+          "ra": 90.571973,
+          "dec": -39.9428914,
+          "row": {
+            "Name": "PGC018303",
+            "PGC": "18303"
+          }
+        },
+        {
+          "name": "VII_237_pgc",
+          "sep_arcsec": 0.42160775777662185,
+          "ra": 90.572083,
+          "dec": -39.942778,
+          "row": {
+            "PGC": "18303"
+          }
+        },
+        {
+          "name": "nednew6",
+          "sep_arcsec": 0.06428793024439072,
+          "ra": 90.5719721,
+          "dec": -39.9428746,
+          "row": {
+            "Object Name": "2MFGC 04866",
+            "Redshift (z)": "0.048003",
+            "cz": "14390.937361374",
+            "z flag": "UUN"
+          }
+        }
+      ]
+    }
+  }
+}
