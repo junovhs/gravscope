@@ -1,0 +1,2156 @@
+{
+  "workspace": "Homebox",
+  "source_intake_sha256": "efdbc488d14c5a97d3e7ccc270c64dead203c0287c2b2ea774132910879e2207",
+  "figure": {
+    "sha256": "0757a6fc7fc3645d96df06d4923107215c54d57f814e4b6c3c5e6948b78f2d1c",
+    "png_chunks_verified": 4,
+    "geometry_axes": {
+      "0": {
+        "suspected_seams": [
+          {
+            "index": 240,
+            "mean_RGB_step": 13.616666666666667,
+            "position_fraction_leq": 0.9551616266944735
+          },
+          {
+            "index": 480,
+            "mean_RGB_step": 11.702777777777778,
+            "position_fraction_leq": 0.9457768508863399
+          },
+          {
+            "index": 720,
+            "mean_RGB_step": 79.58009259259259,
+            "position_fraction_leq": 1
+          }
+        ],
+        "strongest_indices": [
+          720,
+          501,
+          500,
+          21,
+          261,
+          260,
+          20,
+          741,
+          740,
+          494,
+          252,
+          492,
+          254,
+          14
+        ]
+      },
+      "1": {
+        "suspected_seams": [
+          {
+            "index": 240,
+            "mean_RGB_step": 9.910416666666666,
+            "position_fraction_leq": 0.9986091794158554
+          },
+          {
+            "index": 480,
+            "mean_RGB_step": 61.06597222222222,
+            "position_fraction_leq": 1
+          }
+        ],
+        "strongest_indices": [
+          480,
+          240,
+          18,
+          265,
+          25,
+          50,
+          248,
+          249,
+          8,
+          498,
+          9,
+          26,
+          354,
+          288
+        ]
+      }
+    },
+    "provisional_grid_tiles": [
+      {
+        "row": 0,
+        "col": 0,
+        "box_xyxy": [
+          0,
+          0,
+          240,
+          240
+        ],
+        "mean": 53.78767939814815,
+        "sigma": 36.28910511828727,
+        "p1": 0,
+        "p99": 212,
+        "rgb_equal_fraction": 0.00125
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "box_xyxy": [
+          240,
+          0,
+          480,
+          240
+        ],
+        "mean": 58.69773148148148,
+        "sigma": 24.386156030931456,
+        "p1": 38,
+        "p99": 194,
+        "rgb_equal_fraction": 0.0026215277777777777
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "box_xyxy": [
+          480,
+          0,
+          720,
+          240
+        ],
+        "mean": 59.41393518518519,
+        "sigma": 23.633991533607137,
+        "p1": 41,
+        "p99": 193,
+        "rgb_equal_fraction": 0.0030208333333333333
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "box_xyxy": [
+          0,
+          240,
+          240,
+          480
+        ],
+        "mean": 56.94392939814815,
+        "sigma": 29.38076969853494,
+        "p1": 31,
+        "p99": 199,
+        "rgb_equal_fraction": 0.0024305555555555556
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "box_xyxy": [
+          240,
+          240,
+          480,
+          480
+        ],
+        "mean": 58.32226273148148,
+        "sigma": 25.47441585526709,
+        "p1": 34,
+        "p99": 193,
+        "rgb_equal_fraction": 0.0017013888888888888
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "box_xyxy": [
+          480,
+          240,
+          720,
+          480
+        ],
+        "mean": 51.227407407407405,
+        "sigma": 33.355761534369485,
+        "p1": 20,
+        "p99": 214,
+        "rgb_equal_fraction": 0.0013020833333333333
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "box_xyxy": [
+          0,
+          480,
+          240,
+          720
+        ],
+        "mean": 56.09143518518518,
+        "sigma": 31.817880131906833,
+        "p1": 18,
+        "p99": 196,
+        "rgb_equal_fraction": 0.0014930555555555556
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "box_xyxy": [
+          240,
+          480,
+          480,
+          720
+        ],
+        "mean": 57.246695601851854,
+        "sigma": 30.51017937042016,
+        "p1": 28,
+        "p99": 217,
+        "rgb_equal_fraction": 0.0011979166666666666
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "box_xyxy": [
+          480,
+          480,
+          720,
+          720
+        ],
+        "mean": 48.61649884259259,
+        "sigma": 35.10778944064356,
+        "p1": 17,
+        "p99": 219,
+        "rgb_equal_fraction": 0.0019444444444444444
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "box_xyxy": [
+          0,
+          720,
+          240,
+          960
+        ],
+        "mean": 56.35650462962963,
+        "sigma": 29.628886474322858,
+        "p1": 29,
+        "p99": 204,
+        "rgb_equal_fraction": 0.00203125
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "box_xyxy": [
+          240,
+          720,
+          480,
+          960
+        ],
+        "mean": 56.88123263888889,
+        "sigma": 28.364403464505788,
+        "p1": 27,
+        "p99": 202,
+        "rgb_equal_fraction": 0.0009722222222222222
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "box_xyxy": [
+          480,
+          720,
+          720,
+          960
+        ],
+        "mean": 255,
+        "sigma": 0,
+        "p1": 255,
+        "p99": 255,
+        "rgb_equal_fraction": 1
+      }
+    ]
+  },
+  "archive_known_block_manifest_sha256": "c7267c5882c25dffbf8860f1ad214d98092ffa731892bdb9f305c1e6426e9447",
+  "archive_read": {
+    "complete": true,
+    "failure": null,
+    "archive_writes": 0,
+    "model_fits": 0,
+    "labels_admitted": 0,
+    "new_scores": 0,
+    "distinct_blocks": 62,
+    "block_indices": [
+      61,
+      62,
+      63,
+      64,
+      222,
+      231,
+      298,
+      315,
+      966,
+      967,
+      973,
+      983,
+      1010,
+      1051,
+      1390,
+      1391,
+      1394,
+      1395,
+      1398,
+      1399,
+      1401,
+      1408,
+      1414,
+      1419,
+      1837,
+      1838,
+      1839,
+      1843,
+      1849,
+      1861,
+      1986,
+      1988,
+      1989,
+      1990,
+      1991,
+      1994,
+      1997,
+      1998,
+      2000,
+      2002,
+      2005,
+      2164,
+      2168,
+      2170,
+      2172,
+      2174,
+      2175,
+      2178,
+      2412,
+      2414,
+      2415,
+      2416,
+      2417,
+      2418,
+      2419,
+      2425,
+      2426,
+      2427,
+      2428,
+      2429,
+      2430,
+      2431
+    ],
+    "distinct_backing_bytes": 1030002495,
+    "actual_block_reads": 63,
+    "actual_backing_bytes": 1036594814,
+    "distinct_blocks_upper_bound": 161,
+    "block_read_cap": 512
+  },
+  "release_selected_bytes": 5631011,
+  "release_images_by_pool": {
+    "release_coordinate": 63,
+    "release_zip_only": 14
+  },
+  "release_rows": [
+    {
+      "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97466091383416-2.555467548538879.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095953+023319",
+      "center_offset_arcsec": 0.10026864455337557,
+      "archive_member": "training_images/cosmos_jw01727-o006_t018_nircam_clear-149.97466091383416-2.555467548538879.png",
+      "header_offset": 1029985826,
+      "payload_offset": 1029985978,
+      "compressed_bytes": 89001,
+      "image_bytes": 88986,
+      "zip_crc32": "75598f4a",
+      "png_sha256": "4dec3041463a458246d057a86a716c30f6410107574ced183bb3026b4872b17f",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 11
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97448337474503-2.555961563535951.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095953+023319",
+      "center_offset_arcsec": 1.9849807729737707,
+      "archive_member": "training_images/cosmos_jw01727-o006_t018_nircam_clear-149.97448337474503-2.555961563535951.png",
+      "header_offset": 1052519939,
+      "payload_offset": 1052520091,
+      "compressed_bytes": 67565,
+      "image_bytes": 67550,
+      "zip_crc32": "dba8ab6c",
+      "png_sha256": "772168f644b41ee89918e22125ee652ee4dce4de0384255de9efd554858c8d20",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97399259870207-2.555529205376758.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095953+023319",
+      "center_offset_arcsec": 2.48379512229611,
+      "archive_member": "training_images/cosmos_jw01727-o006_t018_nircam_clear-149.97399259870207-2.555529205376758.png",
+      "header_offset": 1066104006,
+      "payload_offset": 1066104158,
+      "compressed_bytes": 71393,
+      "image_bytes": 71388,
+      "zip_crc32": "b77f9f30",
+      "png_sha256": "1955489d7bc70ce2639d7163cac4eed125fe6dd716aae94a4984db8f07242922",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97421087048653-2.555385622999822.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095953+023319",
+      "center_offset_arcsec": 1.6943566760357507,
+      "archive_member": "training_images/cosmos_jw01727-o006_t018_nircam_clear-149.97421087048653-2.555385622999822.png",
+      "header_offset": 1078983013,
+      "payload_offset": 1078983165,
+      "compressed_bytes": 52745,
+      "image_bytes": 53133,
+      "zip_crc32": "dd6d1297",
+      "png_sha256": "5af95eada51bc6aa4657ebb44ab60ee1c5ee98ceb6e89e1fea7f3188bd2794b7",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o080_t014_nircam_clear-149.81140746038685-2.2054253447495427.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095914+021219",
+      "center_offset_arcsec": 0.07337359022089705,
+      "archive_member": "training_images/cosmos_jw01727-o080_t014_nircam_clear-149.81140746038685-2.2054253447495427.png",
+      "header_offset": 3726420227,
+      "payload_offset": 3726420380,
+      "compressed_bytes": 83864,
+      "image_bytes": 83849,
+      "zip_crc32": "4c5cad58",
+      "png_sha256": "53fb4a6d2355f8bc3561cc21e83bdf6a0fad33cc5970b9f24cbbaca15a189cc5",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o080_t014_nircam_clear-149.81074547426178-2.204921667667295.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095914+021219",
+      "center_offset_arcsec": 3.0655971545239296,
+      "archive_member": "training_images/cosmos_jw01727-o080_t014_nircam_clear-149.81074547426178-2.204921667667295.png",
+      "header_offset": 3738018799,
+      "payload_offset": 3738018951,
+      "compressed_bytes": 80928,
+      "image_bytes": 80913,
+      "zip_crc32": "fc2b6b00",
+      "png_sha256": "cb241afa3202268bc14064993faa719c336ded9e7cdad635be9588b1df6ba4d0",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o080_t014_nircam_clear-149.8113718578385-2.2051885366897834.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095914+021219",
+      "center_offset_arcsec": 0.9231079266273229,
+      "archive_member": "training_images/cosmos_jw01727-o080_t014_nircam_clear-149.8113718578385-2.2051885366897834.png",
+      "header_offset": 3878978161,
+      "payload_offset": 3878978313,
+      "compressed_bytes": 52064,
+      "image_bytes": 52663,
+      "zip_crc32": "a1cc4104",
+      "png_sha256": "31344ca1b72bcecba2fb9dc6b1dfe6b0f1c1b528913f159ef3421a130eb59f73",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095921+020638",
+      "center_offset_arcsec": 0.00816372168552354,
+      "archive_member": "training_images/cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png",
+      "header_offset": 5002953436,
+      "payload_offset": 5002953588,
+      "compressed_bytes": 90685,
+      "image_bytes": 90670,
+      "zip_crc32": "e841e3ee",
+      "png_sha256": "e3baf6340d15594f2da7e8a861b91ca77f87f7f46d16b844dee2a48e15e4b368",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 12
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.84175004856598-2.110501118456757.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095921+020638",
+      "center_offset_arcsec": 3.8544377470987388,
+      "archive_member": "training_images/cosmos_jw01727-o084_t030_nircam_clear-149.84175004856598-2.110501118456757.png",
+      "header_offset": 5011252746,
+      "payload_offset": 5011252898,
+      "compressed_bytes": 85720,
+      "image_bytes": 85705,
+      "zip_crc32": "559c5a6b",
+      "png_sha256": "008c6b66d5564fdcd6f014a4e243426003e9040ac87f30c88525ce44fae28ce6",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 11
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.83973922187937-2.111194073066386.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095921+020638",
+      "center_offset_arcsec": 3.9352539221281657,
+      "archive_member": "training_images/cosmos_jw01727-o084_t030_nircam_clear-149.83973922187937-2.111194073066386.png",
+      "header_offset": 5288460165,
+      "payload_offset": 5288460317,
+      "compressed_bytes": 50081,
+      "image_bytes": 51030,
+      "zip_crc32": "4d26289b",
+      "png_sha256": "da610cc3ea80a900919419af1723689a5c055f147cd1ead68911621563258239",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.076927-2.36076.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100018+022138",
+      "center_offset_arcsec": 0.028965310981469202,
+      "archive_member": "training_images/astrodeep_jw01727-o051_t051_nircam_clear-150.076927-2.36076.png",
+      "header_offset": 16207120102,
+      "payload_offset": 16207120239,
+      "compressed_bytes": 76178,
+      "image_bytes": 76250,
+      "zip_crc32": "12220302",
+      "png_sha256": "589f01572880303f6cec456b52cdf417b0ffbb59dbe63cba1efeb50dbc4cce63",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.076249-2.360375.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100018+022138",
+      "center_offset_arcsec": 2.823569194711927,
+      "archive_member": "training_images/astrodeep_jw01727-o051_t051_nircam_clear-150.076249-2.360375.png",
+      "header_offset": 16228711339,
+      "payload_offset": 16228711477,
+      "compressed_bytes": 83266,
+      "image_bytes": 83251,
+      "zip_crc32": "4005c17d",
+      "png_sha256": "0690b903d10fafa52a89320af8c25ff627d2b0685004625f157f4c3b82364353",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 11
+      }
+    },
+    {
+      "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.075917-2.360447.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100018+022138",
+      "center_offset_arcsec": 3.826470568526505,
+      "archive_member": "training_images/astrodeep_jw01727-o051_t051_nircam_clear-150.075917-2.360447.png",
+      "header_offset": 16331582369,
+      "payload_offset": 16331582507,
+      "compressed_bytes": 78760,
+      "image_bytes": 78752,
+      "zip_crc32": "4b6fe786",
+      "png_sha256": "681de4e16ac218c238b3fb463e0cea27c0b68f9669e1890104d4cc5c5dcfa9d9",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.076907-2.359861.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100018+022138",
+      "center_offset_arcsec": 3.227579369129596,
+      "archive_member": "training_images/astrodeep_jw01727-o051_t051_nircam_clear-150.076907-2.359861.png",
+      "header_offset": 16495144202,
+      "payload_offset": 16495144340,
+      "compressed_bytes": 59661,
+      "image_bytes": 61732,
+      "zip_crc32": "1ebbd309",
+      "png_sha256": "ecbacbd0809368f58ae91a48b069cce9f346f00d786cb7ac4fa2b631abab8623",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "astrodeep_jw01727-o053_t059_nircam_clear-150.077581-2.360358.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100018+022138",
+      "center_offset_arcsec": 2.733458988183386,
+      "archive_member": "training_images/astrodeep_jw01727-o053_t059_nircam_clear-150.077581-2.360358.png",
+      "header_offset": 16956514714,
+      "payload_offset": 16956514852,
+      "compressed_bytes": 65471,
+      "image_bytes": 65931,
+      "zip_crc32": "334a9003",
+      "png_sha256": "fe69eba417243d6949cc25ad31fb4b0aa2dfedc5469d93d0e05e78ac85c837b1",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "astrodeep_jw01727-o055_t067_nircam_clear-150.119191-2.325494.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100028+021928",
+      "center_offset_arcsec": 3.594463201123461,
+      "archive_member": "training_images/astrodeep_jw01727-o055_t067_nircam_clear-150.119191-2.325494.png",
+      "header_offset": 17644502074,
+      "payload_offset": 17644502212,
+      "compressed_bytes": 74871,
+      "image_bytes": 74856,
+      "zip_crc32": "65319695",
+      "png_sha256": "91bb48fc3be05b9ce90cfbd5862b4a5abaefd707c0149456ddd91b9b26d2ef85",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.83391964689258-1.981015189818376.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095920+015851",
+      "center_offset_arcsec": 0.3378872051916526,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.83391964689258-1.981015189818376.png",
+      "header_offset": 23326058685,
+      "payload_offset": 23326058837,
+      "compressed_bytes": 95113,
+      "image_bytes": 95098,
+      "zip_crc32": "cf4864c8",
+      "png_sha256": "025c7c508268654792930b209dba2bf18ac53d3f122f7ff2f92eedc5ee925608",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 12
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82200829980215-1.907794186660448.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 3.854562564003652,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82200829980215-1.907794186660448.png",
+      "header_offset": 23333462369,
+      "payload_offset": 23333462521,
+      "compressed_bytes": 86500,
+      "image_bytes": 86485,
+      "zip_crc32": "fd741f9f",
+      "png_sha256": "ffe21a8efc0e8dd49810dd4481f268d9c104620d3ff3abe586ea9d1d4395ea1a",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 11
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82089525298903-1.9067722855928229.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 2.0718529853258745,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82089525298903-1.9067722855928229.png",
+      "header_offset": 23335140884,
+      "payload_offset": 23335141037,
+      "compressed_bytes": 81850,
+      "image_bytes": 81859,
+      "zip_crc32": "73b2fe59",
+      "png_sha256": "fb88803a540d589944d0056ac0461380737accdbb4b82f17f8b4e3045410da65",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82149946199957-1.9069663898187883.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 0.36184464792844695,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82149946199957-1.9069663898187883.png",
+      "header_offset": 23341629423,
+      "payload_offset": 23341629576,
+      "compressed_bytes": 76955,
+      "image_bytes": 76940,
+      "zip_crc32": "667670f7",
+      "png_sha256": "84be0e8f078f6b89a255f4a120a442c4c056ab39e988729689647e374ec73cc4",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82167673614768-1.907067895611607.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 1.0430583049039879,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82167673614768-1.907067895611607.png",
+      "header_offset": 23400738409,
+      "payload_offset": 23400738561,
+      "compressed_bytes": 58522,
+      "image_bytes": 58731,
+      "zip_crc32": "0da50256",
+      "png_sha256": "674b9fbb805f9212811ee7e48d57af7d861691016f050fea801c7079f06508f7",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.8213449321102-1.907348999057742.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 1.7646561895454893,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.8213449321102-1.907348999057742.png",
+      "header_offset": 23408442999,
+      "payload_offset": 23408443150,
+      "compressed_bytes": 58596,
+      "image_bytes": 58743,
+      "zip_crc32": "945ee40e",
+      "png_sha256": "c7859fe970eaae1ce2f16c7bc8f40d4ce860ff178e3f677734534638f32262c7",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82129255634555-1.9075121576660632.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 2.3804282886729746,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82129255634555-1.9075121576660632.png",
+      "header_offset": 23455923880,
+      "payload_offset": 23455924033,
+      "compressed_bytes": 68856,
+      "image_bytes": 68864,
+      "zip_crc32": "990092dc",
+      "png_sha256": "8620f5de4c20e416e9cc9db783a69c5fa2a5b0d372dec4af82779a653204aed8",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.8208823767693-1.9073522443983724.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 2.707094179638025,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.8208823767693-1.9073522443983724.png",
+      "header_offset": 23471485394,
+      "payload_offset": 23471485546,
+      "compressed_bytes": 71707,
+      "image_bytes": 71744,
+      "zip_crc32": "e4dab38a",
+      "png_sha256": "a0646131902efc0d83205b79b56150a28e4a8233bcace6ab5ddec67d297638ac",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82087539248295-1.907689465180412.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 3.618880052958701,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82087539248295-1.907689465180412.png",
+      "header_offset": 23518975203,
+      "payload_offset": 23518975355,
+      "compressed_bytes": 60147,
+      "image_bytes": 60380,
+      "zip_crc32": "b8d835b2",
+      "png_sha256": "113e8a3c796be01f4d1f48e689a7d8e52bd7474001376b903e8c0a3b54062fac",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.83299169982214-1.9809598963855053.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095920+015851",
+      "center_offset_arcsec": 3.2250781149904446,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.83299169982214-1.9809598963855053.png",
+      "header_offset": 23624357097,
+      "payload_offset": 23624357250,
+      "compressed_bytes": 69779,
+      "image_bytes": 70073,
+      "zip_crc32": "e72d72a9",
+      "png_sha256": "106b9ce2a02e25aa57c46c1936672629cfa926f80e18195c79d6fdd6944e3972",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82095043179373-1.9063713890748528.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 2.5791139057541588,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82095043179373-1.9063713890748528.png",
+      "header_offset": 23734544221,
+      "payload_offset": 23734544374,
+      "compressed_bytes": 54478,
+      "image_bytes": 56885,
+      "zip_crc32": "4dad153f",
+      "png_sha256": "772a3e9acbced2fe8e34f8ace55df90104b2611902ff184916b4869b68064ff8",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82114210932642-1.907701508956976.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ095917+015424",
+      "center_offset_arcsec": 3.1971426202652826,
+      "archive_member": "training_images/cosmos_jw01727-o124_t040_nircam_clear-149.82114210932642-1.907701508956976.png",
+      "header_offset": 23822972244,
+      "payload_offset": 23822972396,
+      "compressed_bytes": 55461,
+      "image_bytes": 56641,
+      "zip_crc32": "90cd5ab2",
+      "png_sha256": "7498b6805712a471a7692c11cdb6f011053c9e2cb1675e46ae5fb586cb38a521",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10670721619695-1.8792895241355392.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100025+015245",
+      "center_offset_arcsec": 0.009057786240142942,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10670721619695-1.8792895241355392.png",
+      "header_offset": 30822248376,
+      "payload_offset": 30822248529,
+      "compressed_bytes": 93414,
+      "image_bytes": 93399,
+      "zip_crc32": "91326f5d",
+      "png_sha256": "a6880454d8b0b4402185bcbbf6ba9615121affc776982b4f2dc89da68a644680",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 12
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+015334",
+      "center_offset_arcsec": 0.061376955161052876,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png",
+      "header_offset": 30832818895,
+      "payload_offset": 30832819047,
+      "compressed_bytes": 77173,
+      "image_bytes": 77158,
+      "zip_crc32": "66ae7ca4",
+      "png_sha256": "f3c09b7ec9aafa01c9abcb1edde516a1ced8ae2a26ea010bdd645c7440b2780b",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10070232764485-1.893018414898449.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+015334",
+      "center_offset_arcsec": 0.8468548530250762,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10070232764485-1.893018414898449.png",
+      "header_offset": 30838501873,
+      "payload_offset": 30838502025,
+      "compressed_bytes": 76086,
+      "image_bytes": 76071,
+      "zip_crc32": "6ebe5781",
+      "png_sha256": "77b008f667af5b13fcd7e1fdf820a0d8c0301b643a87e3ab216f7d35506bebd2",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.105775781472-1.8795364721105168.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100025+015245",
+      "center_offset_arcsec": 3.4718931728298705,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.105775781472-1.8795364721105168.png",
+      "header_offset": 30851256461,
+      "payload_offset": 30851256612,
+      "compressed_bytes": 73619,
+      "image_bytes": 73604,
+      "zip_crc32": "8c7698f7",
+      "png_sha256": "bf9509e992d3b947f6b625d49529c34ce597048a35905504472733f5c79b8f5e",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10572429034204-1.8797412714609265.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100025+015245",
+      "center_offset_arcsec": 3.8985138035990077,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10572429034204-1.8797412714609265.png",
+      "header_offset": 30857877569,
+      "payload_offset": 30857877722,
+      "compressed_bytes": 72831,
+      "image_bytes": 72836,
+      "zip_crc32": "77711ba5",
+      "png_sha256": "189dfd1edd034590e7f9530b49c9f8d23e43377d6c7e9d4c66c338c8b5c9129d",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10023231716065-1.892760578343616.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+015334",
+      "center_offset_arcsec": 1.2846375608334735,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10023231716065-1.892760578343616.png",
+      "header_offset": 30860213283,
+      "payload_offset": 30860213435,
+      "compressed_bytes": 65179,
+      "image_bytes": 65205,
+      "zip_crc32": "6f19ae47",
+      "png_sha256": "fb40e5bb4efe43e7d84b144efb0308e7257f245b51ba044a075f04e4a32717b8",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.1005042398492-1.893253446177972.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+015334",
+      "center_offset_arcsec": 0.8177861558206609,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.1005042398492-1.893253446177972.png",
+      "header_offset": 30868589168,
+      "payload_offset": 30868589319,
+      "compressed_bytes": 67024,
+      "image_bytes": 67022,
+      "zip_crc32": "ae7e1f73",
+      "png_sha256": "7ee09f82e98dd1e6fc96a199ca71bb9a21a1ca318e550a1b420107c5e752e6ba",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.1003011818942-1.892973621631563.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+015334",
+      "center_offset_arcsec": 0.6301424673473444,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.1003011818942-1.892973621631563.png",
+      "header_offset": 30929272757,
+      "payload_offset": 30929272908,
+      "compressed_bytes": 55696,
+      "image_bytes": 56172,
+      "zip_crc32": "913afb1f",
+      "png_sha256": "d27acb476d0d5248b45665a6546548f7b31654a3782de64a91d15453f7aaf0f4",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10688065880132-1.8797217761308664.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100025+015245",
+      "center_offset_arcsec": 1.6837627667110757,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10688065880132-1.8797217761308664.png",
+      "header_offset": 31030839023,
+      "payload_offset": 31030839176,
+      "compressed_bytes": 66699,
+      "image_bytes": 67028,
+      "zip_crc32": "5800f10a",
+      "png_sha256": "63707bc0b02130f2183a9892fdbc62deb1967dc75a23586ae015f1a485267183",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10746592059172-1.8798322529438367.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100025+015245",
+      "center_offset_arcsec": 3.360105057765306,
+      "archive_member": "training_images/cosmos_jw01727-o140_t104_nircam_clear-150.10746592059172-1.8798322529438367.png",
+      "header_offset": 31226338318,
+      "payload_offset": 31226338471,
+      "compressed_bytes": 57484,
+      "image_bytes": 58677,
+      "zip_crc32": "06da2e18",
+      "png_sha256": "7a8de88f75d01b250d74738ec7724826e091749cce6472e6a0ca91a07e03f490",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.119053-2.324507.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100028+021928",
+      "center_offset_arcsec": 0.05274541367614142,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.119053-2.324507.png",
+      "header_offset": 33320485496,
+      "payload_offset": 33320485634,
+      "compressed_bytes": 79471,
+      "image_bytes": 79456,
+      "zip_crc32": "8be3801f",
+      "png_sha256": "6325da84913727d16ca5ddd5edfb2815a523b88b89bbdff5e60ec7f226f2e252",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 0.025233567170804064,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+      "header_offset": 33321147134,
+      "payload_offset": 33321147272,
+      "compressed_bytes": 80989,
+      "image_bytes": 80974,
+      "zip_crc32": "10e2f20f",
+      "png_sha256": "3970a2204f5c376296b0d91f2959c59d72f376ea62fc849da1afdc6f429b78bf",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.118817-2.324347.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100028+021928",
+      "center_offset_arcsec": 1.0611847413209818,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.118817-2.324347.png",
+      "header_offset": 33326513897,
+      "payload_offset": 33326514035,
+      "compressed_bytes": 78115,
+      "image_bytes": 78106,
+      "zip_crc32": "3319df7d",
+      "png_sha256": "3c261099770b581b875c208a37f0b026e95e8a6267a08cc3196dcaa58a649e72",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099946-2.297314.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 0.8305144480948459,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.099946-2.297314.png",
+      "header_offset": 33327751697,
+      "payload_offset": 33327751835,
+      "compressed_bytes": 75026,
+      "image_bytes": 75011,
+      "zip_crc32": "b2d60a42",
+      "png_sha256": "63bfe299aa4920c1f848f4f64b61140c5f6ea5424acb9d6929d58d8262731173",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100463-2.296523.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 2.5748645099014085,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.100463-2.296523.png",
+      "header_offset": 33369120630,
+      "payload_offset": 33369120768,
+      "compressed_bytes": 72329,
+      "image_bytes": 72314,
+      "zip_crc32": "2a1450da",
+      "png_sha256": "880002bf0b5a42dc2f4063c0b356b64b5c5b17cb73db9daa0f1ed95df7e5a084",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099405-2.297572.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 2.92427899659736,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.099405-2.297572.png",
+      "header_offset": 33373490287,
+      "payload_offset": 33373490425,
+      "compressed_bytes": 72385,
+      "image_bytes": 72370,
+      "zip_crc32": "8b7d2419",
+      "png_sha256": "601cc8e17e50191b2df57ffb19cedc21c0925b2043150fa032f0ac80fed7fff7",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099362-2.297232.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 2.63884672733702,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.099362-2.297232.png",
+      "header_offset": 33380878899,
+      "payload_offset": 33380879037,
+      "compressed_bytes": 69515,
+      "image_bytes": 69532,
+      "zip_crc32": "4c4fe607",
+      "png_sha256": "d5af026aebdde2678bc75843ed4df924bd943888ca38d9eb5d75d95dde2a07b0",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100644-2.296229.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 3.8174864071596613,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.100644-2.296229.png",
+      "header_offset": 33392616909,
+      "payload_offset": 33392617047,
+      "compressed_bytes": 70964,
+      "image_bytes": 70993,
+      "zip_crc32": "628f83ba",
+      "png_sha256": "290c3d579d8c9298ae47a37c729bb7819be29f4c3023c82228c255a1ab0c3086",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100479-2.298156.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 3.941960157671946,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.100479-2.298156.png",
+      "header_offset": 33411031709,
+      "payload_offset": 33411031847,
+      "compressed_bytes": 59481,
+      "image_bytes": 59605,
+      "zip_crc32": "7eae4def",
+      "png_sha256": "516c6e0a5f3d8e815b47260f9e18c38c02abc13eac5ff771b3e3b0d2c5c91ca3",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099364-2.297318.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 2.691286175669192,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.099364-2.297318.png",
+      "header_offset": 33469240378,
+      "payload_offset": 33469240516,
+      "compressed_bytes": 54979,
+      "image_bytes": 55824,
+      "zip_crc32": "d55dc071",
+      "png_sha256": "4bd5b51d33250b19fb0be798f9c5609bafe9289d6c6211a4d789992ab07d9fd2",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.19857069491073-1.8397944520315423.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100047+015023",
+      "center_offset_arcsec": 0.05993290009326777,
+      "archive_member": "training_images/cosmos_jw01727-o146_t128_nircam_clear-150.19857069491073-1.8397944520315423.png",
+      "header_offset": 33505886191,
+      "payload_offset": 33505886344,
+      "compressed_bytes": 87100,
+      "image_bytes": 87085,
+      "zip_crc32": "b4596d6c",
+      "png_sha256": "9d22df5e680711086de0b631817cd692e9f1f763ef699769bafb93bfc0a46ca1",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 11
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.19923421406676-1.8393956524370016.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100047+015023",
+      "center_offset_arcsec": 2.726205727081938,
+      "archive_member": "training_images/cosmos_jw01727-o146_t128_nircam_clear-150.19923421406676-1.8393956524370016.png",
+      "header_offset": 33531443163,
+      "payload_offset": 33531443316,
+      "compressed_bytes": 76192,
+      "image_bytes": 76177,
+      "zip_crc32": "cd3035a6",
+      "png_sha256": "c44240fc34e980655a1f884b86f823a08428470c8460af8cd1fab1eb6f676113",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.19898677191787-1.8387892925577325.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100047+015023",
+      "center_offset_arcsec": 3.864830767378861,
+      "archive_member": "training_images/cosmos_jw01727-o146_t128_nircam_clear-150.19898677191787-1.8387892925577325.png",
+      "header_offset": 33532785732,
+      "payload_offset": 33532785885,
+      "compressed_bytes": 69695,
+      "image_bytes": 69680,
+      "zip_crc32": "29f40f61",
+      "png_sha256": "630013f60600228d99518e218ab35166c18751e6b312d6b92bc4f9de68042e6b",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100929-2.29666.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 3.468392344424467,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.100929-2.29666.png",
+      "header_offset": 33562713647,
+      "payload_offset": 33562713784,
+      "compressed_bytes": 61483,
+      "image_bytes": 62239,
+      "zip_crc32": "fb2bdcf6",
+      "png_sha256": "23388a3856c33a16a6f7d778b95f860d913f731388de148852c2ab5a6167b59e",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.1981784090055-1.8394832545604725.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100047+015023",
+      "center_offset_arcsec": 1.8185994504769776,
+      "archive_member": "training_images/cosmos_jw01727-o146_t128_nircam_clear-150.1981784090055-1.8394832545604725.png",
+      "header_offset": 33588910493,
+      "payload_offset": 33588910645,
+      "compressed_bytes": 56171,
+      "image_bytes": 56295,
+      "zip_crc32": "79f2ac67",
+      "png_sha256": "dced385149b7f6c03690d77251de756463897f0ad4c827e6258936e6ba2fdc50",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100435-2.298014.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100024+021749",
+      "center_offset_arcsec": 3.4080772013782967,
+      "archive_member": "training_images/astrodeep_jw01837-o003_t003_nircam_clear-150.100435-2.298014.png",
+      "header_offset": 33648363598,
+      "payload_offset": 33648363736,
+      "compressed_bytes": 53907,
+      "image_bytes": 54954,
+      "zip_crc32": "7c30d3ff",
+      "png_sha256": "aab088616c9a54eb29d22600378bc6ba837b02a53234434b4a414c197265b249",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.3305261317461-1.813614220957787.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 0.007175475440233532,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.3305261317461-1.813614220957787.png",
+      "header_offset": 36313441039,
+      "payload_offset": 36313441190,
+      "compressed_bytes": 94248,
+      "image_bytes": 94233,
+      "zip_crc32": "f58e5f5c",
+      "png_sha256": "f4b508d721d2d062240cba54d70d4e56513e9e5aff6e005dc5aeb6f7acba0d3d",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 12
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33083218175227-1.813261567167655.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 1.6867271950417382,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.33083218175227-1.813261567167655.png",
+      "header_offset": 36321131170,
+      "payload_offset": 36321131322,
+      "compressed_bytes": 76332,
+      "image_bytes": 76317,
+      "zip_crc32": "4a466cda",
+      "png_sha256": "17eb92743808dbeea87493fce11e47c518708dcdee37cdb58e1d5fc902559a0d",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33050002307868-1.8140380872867168.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 1.521668670603666,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.33050002307868-1.8140380872867168.png",
+      "header_offset": 36388870432,
+      "payload_offset": 36388870585,
+      "compressed_bytes": 68653,
+      "image_bytes": 68710,
+      "zip_crc32": "7a953812",
+      "png_sha256": "0b13361c9d091ac29e8ae98c5b2f6434b9f1ea34a76c4ccdb97fde0aa196738e",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.3311865512735-1.814463346936044.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 3.8669747090154933,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.3311865512735-1.814463346936044.png",
+      "header_offset": 36418180360,
+      "payload_offset": 36418180511,
+      "compressed_bytes": 70370,
+      "image_bytes": 70457,
+      "zip_crc32": "2a126e71",
+      "png_sha256": "77ca7e93a859b13e67b94061d8d1a476a088e65d67bf384e758d2002931e3713",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.3302219310664-1.8141681384110315.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 2.2679980746843253,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.3302219310664-1.8141681384110315.png",
+      "header_offset": 36441644591,
+      "payload_offset": 36441644743,
+      "compressed_bytes": 73151,
+      "image_bytes": 73188,
+      "zip_crc32": "4ae7e9fc",
+      "png_sha256": "1d24f5a38319631f208f46e85996409a51d99db25f807dd60c2a07113d8e51d0",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 9
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33019029159345-1.813157241507408.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 2.0462832164850675,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.33019029159345-1.813157241507408.png",
+      "header_offset": 36477877303,
+      "payload_offset": 36477877455,
+      "compressed_bytes": 64733,
+      "image_bytes": 64934,
+      "zip_crc32": "85f58cdc",
+      "png_sha256": "51250dd0fe639ea85b24f7438810f9e48a181b8845c6f7693ff9349e8ebb30a6",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33079318494316-1.8143037955332435.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 2.655769108465617,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.33079318494316-1.8143037955332435.png",
+      "header_offset": 36486037920,
+      "payload_offset": 36486038073,
+      "compressed_bytes": 64438,
+      "image_bytes": 64651,
+      "zip_crc32": "d4e45ac9",
+      "png_sha256": "4ba52033d4ac2c3f339d9d36dbcbf590acdf46859bf3bc6072da8f5b24a0a0af",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.32985647679743-1.814362780188522.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 3.6089141357428476,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.32985647679743-1.814362780188522.png",
+      "header_offset": 36497365903,
+      "payload_offset": 36497366055,
+      "compressed_bytes": 53457,
+      "image_bytes": 53875,
+      "zip_crc32": "5ffb91b5",
+      "png_sha256": "1c79dbe38db04fbf486de37f4c779273bcf57fd78704f8eb3f7767e1cabdfa29",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 7
+      }
+    },
+    {
+      "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33003323400865-1.8131262754874968.png",
+      "pool": "release_coordinate",
+      "named_position_only": "COSJ100119+014849",
+      "center_offset_arcsec": 2.500388639500922,
+      "archive_member": "training_images/cosmos_jw01727-o152_t152_nircam_clear-150.33003323400865-1.8131262754874968.png",
+      "header_offset": 36542264009,
+      "payload_offset": 36542264162,
+      "compressed_bytes": 63196,
+      "image_bytes": 63601,
+      "zip_crc32": "8cbcbb44",
+      "png_sha256": "85e425bbc8983ad53ce1801fbc920c37a1de2ff829dc0b491875d6333b576987",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 8
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-11.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-11.png",
+      "header_offset": 40472176181,
+      "payload_offset": 40472176275,
+      "compressed_bytes": 78696,
+      "image_bytes": 78681,
+      "zip_crc32": "c2dc1386",
+      "png_sha256": "9033533c8638de25eea47c44be10fb77126eca2751b63fc4f6a60232419777b3",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-16.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-16.png",
+      "header_offset": 40474292747,
+      "payload_offset": 40474292841,
+      "compressed_bytes": 68643,
+      "image_bytes": 68628,
+      "zip_crc32": "b49feba3",
+      "png_sha256": "423cfdb7231810f9a4b7b0920766c5f5bffdeb2978d64e8975e3ac5c4f300b09",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-18.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-18.png",
+      "header_offset": 40480482525,
+      "payload_offset": 40480482619,
+      "compressed_bytes": 89771,
+      "image_bytes": 89756,
+      "zip_crc32": "42251b88",
+      "png_sha256": "6c54b4688096920f9868d5da6509c8bb053dcd1256e02a491e3df06e76a8dac2",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 11
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-19.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-19.png",
+      "header_offset": 40514540644,
+      "payload_offset": 40514540738,
+      "compressed_bytes": 82987,
+      "image_bytes": 82972,
+      "zip_crc32": "de46100b",
+      "png_sha256": "43dad8795cd951d64af735c983115886f6d6dd1ef0d9c9973e91f1ee0051ea78",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-10.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-10.png",
+      "header_offset": 40516552280,
+      "payload_offset": 40516552374,
+      "compressed_bytes": 81731,
+      "image_bytes": 81716,
+      "zip_crc32": "d599cc90",
+      "png_sha256": "c0c0388911d817868b0922788613ca4deda99aa8534a0ddd289345cff0e4cd70",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 10
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-17.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-17.png",
+      "header_offset": 40518507276,
+      "payload_offset": 40518507370,
+      "compressed_bytes": 86940,
+      "image_bytes": 86925,
+      "zip_crc32": "5da8c4c5",
+      "png_sha256": "0389cda1ac48dd7f933a5eb10b65f33aea7a619037ffb44e8d65962ce2275cfc",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-2.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-2.png",
+      "header_offset": 40531654178,
+      "payload_offset": 40531654271,
+      "compressed_bytes": 68954,
+      "image_bytes": 68939,
+      "zip_crc32": "8befffab",
+      "png_sha256": "386fd5cc7893123e905b7330bcea5ef1af6b703f6db896dfe0b7f96e3ec6bb8e",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-20.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-20.png",
+      "header_offset": 40544611481,
+      "payload_offset": 40544611575,
+      "compressed_bytes": 86934,
+      "image_bytes": 86919,
+      "zip_crc32": "7d9a3704",
+      "png_sha256": "3d4537672ba2d90cd334de57a52385bdf9ca1d7c3252c3060bf55756340abbeb",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 11
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-4.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-4.png",
+      "header_offset": 40551740518,
+      "payload_offset": 40551740611,
+      "compressed_bytes": 88125,
+      "image_bytes": 88110,
+      "zip_crc32": "2bf602ed",
+      "png_sha256": "579a9212ab1861a1250ee48fe9e52b03b9d66eadfbdb6ada0ece720d1655891b",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-6.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-6.png",
+      "header_offset": 40555352722,
+      "payload_offset": 40555352815,
+      "compressed_bytes": 85640,
+      "image_bytes": 85625,
+      "zip_crc32": "805aa40b",
+      "png_sha256": "c2d6d2aa41105073b0b4b17a8c87f915edb9ca482874b4fae88ecc982292953f",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-5.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-5.png",
+      "header_offset": 40558805349,
+      "payload_offset": 40558805442,
+      "compressed_bytes": 87008,
+      "image_bytes": 86993,
+      "zip_crc32": "d715383c",
+      "png_sha256": "4fe6c4c7700fb8785d462455b2c7625a64b9e16ddbd49d900824efc00525042f",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-24.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-24.png",
+      "header_offset": 40562287837,
+      "payload_offset": 40562287931,
+      "compressed_bytes": 88451,
+      "image_bytes": 88436,
+      "zip_crc32": "dd54f75e",
+      "png_sha256": "18c7000ae543439e8d7180669a07c76b79d0d20bb887d968f55b6df2e4d8676e",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-23.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-23.png",
+      "header_offset": 40570829311,
+      "payload_offset": 40570829405,
+      "compressed_bytes": 84933,
+      "image_bytes": 84918,
+      "zip_crc32": "3808fa8a",
+      "png_sha256": "6e7a36203ed0ef00f3ee238ce424f7c900097ff0eb95363a9458f7841293e4ad",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    },
+    {
+      "filename": "COWLS-jwst-17-9.png",
+      "pool": "release_zip_only",
+      "named_position_only": null,
+      "archive_member": "training_images/COWLS-jwst-17-9.png",
+      "header_offset": 40587143924,
+      "payload_offset": 40587144017,
+      "compressed_bytes": 85553,
+      "image_bytes": 85538,
+      "zip_crc32": "386fb740",
+      "png_sha256": "79e81703608c2982458498cc534734c634ad01bfd8ef577fd5d8aaff6aa329d0",
+      "png_structure": {
+        "width": 224,
+        "height": 224,
+        "bit_depth": 8,
+        "channels": 3,
+        "filtered_scanline_bytes": 150752,
+        "idat_chunks": 2
+      }
+    }
+  ],
+  "named_selected_bytes": 924012,
+  "named_rows": [
+    {
+      "system": "COSJ095914+021219",
+      "bytes": 51252,
+      "sha256": "e702589929d944d4c22d143037b7da3a25612167e95771890fbd9863d6f091db",
+      "git_blob_sha1": "67da0d88241c339c7625b926c0c22211eb60d316",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095914%2B021219/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ095917+015424",
+      "bytes": 46890,
+      "sha256": "8906d1630558593c9397cf9ca17863e518ab35554aa86c7d044f31cbe0224ec9",
+      "git_blob_sha1": "bc713aec29b3b99de22cd26a3997c52b7e02654e",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095917%2B015424/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ095920+015851",
+      "bytes": 56172,
+      "sha256": "f21026f9c75c9aa6500748068f9ec95734f8dc444a6e4046d473649bebc6aea8",
+      "git_blob_sha1": "147c956c308b74a2be435051ac5ce24ad9462ab9",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095920%2B015851/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ095921+020638",
+      "bytes": 60331,
+      "sha256": "990cef12815dbaac473dce4f8312f57c404df7efb630caf6c535c0c71827b681",
+      "git_blob_sha1": "5c74eabf24256a268d83d92a2dbe36d054f3fe6a",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095921%2B020638/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ095950+022057",
+      "bytes": 59017,
+      "sha256": "a31511c62df97b1ca8807d87ec8a8abc9466f0cac0999732126421989cd53fdf",
+      "git_blob_sha1": "9055d0174e5bf8facdbf442cb6f072e0359a7038",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095950%2B022057/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ095953+023319",
+      "bytes": 51356,
+      "sha256": "839f3241be9095837dd36f0dcf07215ba08ce904767042ed5c15cb1fa7be6b5f",
+      "git_blob_sha1": "d30022d7a9d42d12e81f42a8da916e5cd024f413",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095953%2B023319/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ095955+021900",
+      "bytes": 52456,
+      "sha256": "450944394da62d1c59e5e838b6dcad058c749b88be3b17dfc2c0875285627d47",
+      "git_blob_sha1": "c2d89308734756a05ac0dc97ed9d231218a8d332",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095955%2B021900/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100012+022015",
+      "bytes": 60569,
+      "sha256": "cd6ede534298a78617742e31a95b59101df6e694eef2ead704efee48dbb3a679",
+      "git_blob_sha1": "11a87dea0763abd9c73ce0f513f0997b8927fdf1",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100012%2B022015/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100013+023424",
+      "bytes": 54640,
+      "sha256": "80271a5a51342f1eac63c701d1cde544e53c0e5eb1994731e6ff0b995a2a1e43",
+      "git_blob_sha1": "d8b48f4eec41b3db8eb9feb38fd58ac8386e3a2f",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100013%2B023424/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100018+022138",
+      "bytes": 46186,
+      "sha256": "7d0e8bd278d64982233ed3cb86f0930c0e40dc9b1fd1119f2aef57be1329a39f",
+      "git_blob_sha1": "b4bbe7f0c6a5f990db46cf18ec346bf96a0edfb8",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100018%2B022138/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100024+015334",
+      "bytes": 49072,
+      "sha256": "e5d36424a636c4073aa1f6278a8dc707b13fd93f292337698ef930fa87a5fc1a",
+      "git_blob_sha1": "44056119015b18a47419f1c41a59f686c99cb9b3",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100024%2B015334/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100024+021749",
+      "bytes": 61616,
+      "sha256": "e9644b233f8c8556181130177d2de05fdb6c9aa8bb5bdec1decb0d427d6f3339",
+      "git_blob_sha1": "9fdce8660ecf1ccfbf478881a9c1e2f2283ed153",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100024%2B021749/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100025+015245",
+      "bytes": 49079,
+      "sha256": "a3d7413370792fd5bafb65518baee2d4ce3ab67157a7926a169f393239e18839",
+      "git_blob_sha1": "9f686284ede8d62ee888466f08235471e75f5d0c",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100025%2B015245/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100028+021928",
+      "bytes": 58971,
+      "sha256": "c7e2cc62111971d8ac5081d95a3fa662c9828896e7094f59736145aa884e9672",
+      "git_blob_sha1": "c66c50e462d241164f6f397f6a75ec6ab17c3113",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100028%2B021928/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100047+015023",
+      "bytes": 52331,
+      "sha256": "ce685d954df8e2aa6b8778c03c0a46428827496b49197bf3fad0c5a16d7d5c5f",
+      "git_blob_sha1": "1b8adc77f4c2cf6beddfff496a0ca1947b4a36d3",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100047%2B015023/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100119+014849",
+      "bytes": 49321,
+      "sha256": "edd2f00137d724fba03564d74bfc7010b46153211a16bf8ea8eab63388fd5a99",
+      "git_blob_sha1": "1771a68c6a2214f1d624ed8c18a6b8892c9eb6b6",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100119%2B014849/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    },
+    {
+      "system": "COSJ100121+022740",
+      "bytes": 64753,
+      "sha256": "0cdbf357b63a18ca59a808df06ef7dcb385aa6bf84c4c644fd598549825fdfa4",
+      "git_blob_sha1": "a9d1cb39ce17a79bc0d893eed1e69c33268c7810",
+      "png_chunks_verified": 5,
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100121%2B022740/6_rgb.png",
+      "width": 167,
+      "height": 167,
+      "mode": "RGBA",
+      "alpha_lt_255": 0
+    }
+  ],
+  "source_workflow_receipt_sha256": "849e77e0a294d8b2d221e64234595192803abb2cecda6143cfc2eb2e97d3a7e0",
+  "verified_archive_sha256": "ee907ca7d7cd6b463449099cc0198986d196a1921426735667f2035829240186",
+  "labels_added": 0
+}

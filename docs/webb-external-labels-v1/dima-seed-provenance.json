@@ -1,0 +1,3270 @@
+{
+  "main_comparison": {
+    "panels": [
+      {
+        "panel": 1,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-2.png",
+            "fit_hp": 0.9997735023498535,
+            "heldout_hp": 0.9997820854187012,
+            "heldout_channel_hp": [
+              0.9996609687805176,
+              0.9994848966598511,
+              0.9995589256286621
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o124_t040_nircam_clear-149.82149946199957-1.9069663898187883.png",
+            "fit_hp": 0.9528495073318481,
+            "heldout_hp": 0.9756713509559631,
+            "heldout_channel_hp": [
+              0.47061339020729065,
+              0.9604539275169373,
+              0.4171799421310425
+            ],
+            "params": [
+              0,
+              0.98,
+              -6,
+              0,
+              1
+            ]
+          },
+          "margin": 0.024110734462738037,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ095917+015424",
+            "fit_hp": 0.8146440386772156,
+            "heldout_hp": 0.8708137273788452,
+            "heldout_channel_hp": [
+              0.7349377274513245,
+              0.8689579963684082,
+              0.8840173482894897
+            ],
+            "params": [
+              105,
+              0.55,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095950+022057",
+            "fit_hp": 0.784718930721283,
+            "heldout_hp": 0.8914977312088013,
+            "heldout_channel_hp": [
+              0.6375574469566345,
+              0.91222083568573,
+              0.8282129168510437
+            ],
+            "params": [
+              -60,
+              0.74,
+              -3,
+              3,
+              1
+            ]
+          },
+          "margin": -0.020684003829956055,
+          "passes": false
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 2,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-4.png",
+            "fit_hp": 0.9996527433395386,
+            "heldout_hp": 0.9986869096755981,
+            "heldout_channel_hp": [
+              0.9967426061630249,
+              0.9977837800979614,
+              0.9972095489501953
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png",
+            "fit_hp": 0.9978808164596558,
+            "heldout_hp": 0.9943087697029114,
+            "heldout_channel_hp": [
+              0.5859530568122864,
+              0.9929491281509399,
+              0.5935462713241577
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.004378139972686768,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100024+015334",
+            "fit_hp": 0.7519466876983643,
+            "heldout_hp": 0.21441121399402618,
+            "heldout_channel_hp": [
+              0.201811745762825,
+              0.16506481170654297,
+              0.15347635746002197
+            ],
+            "params": [
+              150,
+              1.6,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095914+021219",
+            "fit_hp": 0.7385126352310181,
+            "heldout_hp": 0.36525028944015503,
+            "heldout_channel_hp": [
+              0.3496321439743042,
+              0.45434868335723877,
+              0.23009845614433289
+            ],
+            "params": [
+              -30,
+              1.04,
+              0,
+              3,
+              1
+            ]
+          },
+          "margin": -0.15083907544612885,
+          "passes": false
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 3,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-5.png",
+            "fit_hp": 0.9990581274032593,
+            "heldout_hp": 0.998389482498169,
+            "heldout_channel_hp": [
+              0.9961901903152466,
+              0.9966980218887329,
+              0.9972889423370361
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o006_t018_nircam_clear-149.97399259870207-2.555529205376758.png",
+            "fit_hp": 0.8112049102783203,
+            "heldout_hp": 0.6167833209037781,
+            "heldout_channel_hp": [
+              0.5582822561264038,
+              0.5570733547210693,
+              0.15877535939216614
+            ],
+            "params": [
+              0,
+              0.72,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.38160616159439087,
+          "passes": true
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100018+022138",
+            "fit_hp": 0.8589391112327576,
+            "heldout_hp": 0.6092008352279663,
+            "heldout_channel_hp": [
+              0.6273698806762695,
+              0.6622393131256104,
+              0.3414393663406372
+            ],
+            "params": [
+              60,
+              0.84,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.7772051095962524,
+            "heldout_hp": 0.4629000425338745,
+            "heldout_channel_hp": [
+              0.5698059797286987,
+              0.47837287187576294,
+              0.23477855324745178
+            ],
+            "params": [
+              -120,
+              0.94,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.1463007926940918,
+          "passes": false
+        },
+        "control_backed_same_file_system": "COSJ095950+022057",
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 4,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-6.png",
+            "fit_hp": 0.999276340007782,
+            "heldout_hp": 0.9997282028198242,
+            "heldout_channel_hp": [
+              0.9996649622917175,
+              0.9995545148849487,
+              0.9989432096481323
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o006_t018_nircam_clear-149.97466091383416-2.555467548538879.png",
+            "fit_hp": 0.9461908340454102,
+            "heldout_hp": 0.9561776518821716,
+            "heldout_channel_hp": [
+              0.787933349609375,
+              0.9491621255874634,
+              0.8248831033706665
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.04355055093765259,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100012+022015",
+            "fit_hp": 0.5224733352661133,
+            "heldout_hp": 0.5148962140083313,
+            "heldout_channel_hp": [
+              0.4661947786808014,
+              0.5117148160934448,
+              0.45589369535446167
+            ],
+            "params": [
+              -90,
+              1.14,
+              3,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095921+020638",
+            "fit_hp": 0.4955426752567291,
+            "heldout_hp": 0.5171693563461304,
+            "heldout_channel_hp": [
+              0.5180228352546692,
+              0.5257542729377747,
+              0.3913176953792572
+            ],
+            "params": [
+              -15,
+              1.14,
+              -6,
+              -6,
+              -1
+            ]
+          },
+          "margin": -0.0022731423377990723,
+          "passes": false
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 5,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-9.png",
+            "fit_hp": 0.9995557069778442,
+            "heldout_hp": 0.9997068047523499,
+            "heldout_channel_hp": [
+              0.9995958209037781,
+              0.999178946018219,
+              0.9988939166069031
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o084_t030_nircam_clear-149.84175004856598-2.110501118456757.png",
+            "fit_hp": 0.4024742841720581,
+            "heldout_hp": 0.74961918592453,
+            "heldout_channel_hp": [
+              0.5862941741943359,
+              0.7399428486824036,
+              0.7139259576797485
+            ],
+            "params": [
+              270,
+              1.02,
+              -3,
+              -3,
+              1
+            ]
+          },
+          "margin": 0.2500876188278198,
+          "passes": true
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100013+023424",
+            "fit_hp": 0.7868215441703796,
+            "heldout_hp": 0.837583601474762,
+            "heldout_channel_hp": [
+              0.7858865261077881,
+              0.7949103713035583,
+              0.7209520936012268
+            ],
+            "params": [
+              75,
+              1.28,
+              0,
+              -3,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095953+023319",
+            "fit_hp": 0.5053805112838745,
+            "heldout_hp": 0.7673842906951904,
+            "heldout_channel_hp": [
+              0.6934446096420288,
+              0.7848863005638123,
+              0.687471866607666
+            ],
+            "params": [
+              -60,
+              1.04,
+              0,
+              -6,
+              1
+            ]
+          },
+          "margin": 0.07019931077957153,
+          "passes": false
+        },
+        "control_backed_same_file_system": "COSJ100013+023424",
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 6,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-11.png",
+            "fit_hp": 0.9996318221092224,
+            "heldout_hp": 0.9997315406799316,
+            "heldout_channel_hp": [
+              0.999538242816925,
+              0.9995166063308716,
+              0.9993892908096313
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COWLS-jwst-17-10.png",
+            "fit_hp": 0.8359798789024353,
+            "heldout_hp": 0.8690012693405151,
+            "heldout_channel_hp": [
+              0.4558454155921936,
+              0.8259814381599426,
+              0.6738666892051697
+            ],
+            "params": [
+              180,
+              0.98,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.1307302713394165,
+          "passes": true
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100018+022138",
+            "fit_hp": 0.8438186645507812,
+            "heldout_hp": 0.8688623309135437,
+            "heldout_channel_hp": [
+              0.8733410835266113,
+              0.861371636390686,
+              0.787185788154602
+            ],
+            "params": [
+              90,
+              0.55,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.7372948527336121,
+            "heldout_hp": 0.6454266905784607,
+            "heldout_channel_hp": [
+              0.7304311990737915,
+              0.6334430575370789,
+              0.3967306315898895
+            ],
+            "params": [
+              -150,
+              0.74,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.223435640335083,
+          "passes": true
+        },
+        "control_backed_same_file_system": "COSJ100018+022138",
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 7,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-16.png",
+            "fit_hp": 0.9997403621673584,
+            "heldout_hp": 0.9997273683547974,
+            "heldout_channel_hp": [
+              0.9996886253356934,
+              0.9994698166847229,
+              0.9989290237426758
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png",
+            "fit_hp": 0.8888839483261108,
+            "heldout_hp": 0.8908959627151489,
+            "heldout_channel_hp": [
+              0.34122347831726074,
+              0.8618630766868591,
+              0.4463885426521301
+            ],
+            "params": [
+              0,
+              0.94,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.10883140563964844,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100013+023424",
+            "fit_hp": 0.4415493309497833,
+            "heldout_hp": 0.25476980209350586,
+            "heldout_channel_hp": [
+              0.369710773229599,
+              0.15964744985103607,
+              0.038934074342250824
+            ],
+            "params": [
+              -60,
+              1.04,
+              -3,
+              -3,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095953+023319",
+            "fit_hp": 0.4311191439628601,
+            "heldout_hp": 0.4619876742362976,
+            "heldout_channel_hp": [
+              0.5380222797393799,
+              0.45127150416374207,
+              0.16400721669197083
+            ],
+            "params": [
+              -120,
+              0.94,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": -0.20721787214279175,
+          "passes": false
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 8,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-17.png",
+            "fit_hp": 0.9998273253440857,
+            "heldout_hp": 0.9998431205749512,
+            "heldout_channel_hp": [
+              0.9997800588607788,
+              0.9997016787528992,
+              0.9994843006134033
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o140_t104_nircam_clear-150.10670721619695-1.8792895241355392.png",
+            "fit_hp": 0.9496103525161743,
+            "heldout_hp": 0.9626673460006714,
+            "heldout_channel_hp": [
+              0.7471126317977905,
+              0.9479539394378662,
+              0.6619184017181396
+            ],
+            "params": [
+              0,
+              0.98,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.037175774574279785,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.8004226684570312,
+            "heldout_hp": 0.8717224597930908,
+            "heldout_channel_hp": [
+              0.8963708281517029,
+              0.8650857210159302,
+              0.7734345197677612
+            ],
+            "params": [
+              90,
+              0.64,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100018+022138",
+            "fit_hp": 0.5806519985198975,
+            "heldout_hp": 0.6300995945930481,
+            "heldout_channel_hp": [
+              0.6988396048545837,
+              0.5862646102905273,
+              0.4842876195907593
+            ],
+            "params": [
+              -25,
+              0.55,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.24162286520004272,
+          "passes": true
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 9,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-19.png",
+            "fit_hp": 0.9997270107269287,
+            "heldout_hp": 0.9998173713684082,
+            "heldout_channel_hp": [
+              0.9243943095207214,
+              0.9996886253356934,
+              0.9280997514724731
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COWLS-jwst-17-20.png",
+            "fit_hp": 0.9082564115524292,
+            "heldout_hp": 0.9160702228546143,
+            "heldout_channel_hp": [
+              0.8647038340568542,
+              0.9130523204803467,
+              0.8311367630958557
+            ],
+            "params": [
+              180,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.08374714851379395,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100028+021928",
+            "fit_hp": 0.7685269117355347,
+            "heldout_hp": 0.8518813848495483,
+            "heldout_channel_hp": [
+              0.8552467226982117,
+              0.8512898683547974,
+              0.7100392580032349
+            ],
+            "params": [
+              90,
+              1.28,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.48820504546165466,
+            "heldout_hp": 0.6017433404922485,
+            "heldout_channel_hp": [
+              0.6194997429847717,
+              0.6062984466552734,
+              0.44065675139427185
+            ],
+            "params": [
+              120,
+              0.64,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.2501380443572998,
+          "passes": true
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 10,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-23.png",
+            "fit_hp": 0.9996993541717529,
+            "heldout_hp": 0.9997236132621765,
+            "heldout_channel_hp": [
+              0.9995510578155518,
+              0.9995052814483643,
+              0.9994325041770935
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o146_t128_nircam_clear-150.19857069491073-1.8397944520315423.png",
+            "fit_hp": 0.9924545884132385,
+            "heldout_hp": 0.9919915199279785,
+            "heldout_channel_hp": [
+              0.873044490814209,
+              0.9904681444168091,
+              0.8443666100502014
+            ],
+            "params": [
+              0,
+              1.02,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.007732093334197998,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ095921+020638",
+            "fit_hp": 0.6198993921279907,
+            "heldout_hp": 0.5710625052452087,
+            "heldout_channel_hp": [
+              0.48320600390434265,
+              0.5597663521766663,
+              0.5219314098358154
+            ],
+            "params": [
+              60,
+              1.44,
+              -3,
+              -3,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100012+022015",
+            "fit_hp": 0.6003372073173523,
+            "heldout_hp": 0.5210546851158142,
+            "heldout_channel_hp": [
+              0.45682990550994873,
+              0.5206133127212524,
+              0.49510708451271057
+            ],
+            "params": [
+              -30,
+              1.14,
+              0,
+              3,
+              1
+            ]
+          },
+          "margin": 0.05000782012939453,
+          "passes": false
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      },
+      {
+        "panel": 11,
+        "release": {
+          "fit_rank_1": {
+            "reference": "COWLS-jwst-17-24.png",
+            "fit_hp": 0.9998384714126587,
+            "heldout_hp": 0.9999005198478699,
+            "heldout_channel_hp": [
+              0.7535134553909302,
+              0.9998424053192139,
+              0.760248064994812
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "cosmos_jw01727-o152_t152_nircam_clear-150.3305261317461-1.813614220957787.png",
+            "fit_hp": 0.9982911348342896,
+            "heldout_hp": 0.9987004399299622,
+            "heldout_channel_hp": [
+              0.7635912895202637,
+              0.9961487650871277,
+              0.760248064994812
+            ],
+            "params": [
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.0012000799179077148,
+          "passes": false
+        },
+        "named": {
+          "fit_rank_1": {
+            "reference": "COSJ100119+014849",
+            "fit_hp": 0.8174437284469604,
+            "heldout_hp": 0.8877925872802734,
+            "heldout_channel_hp": [
+              0.9220289587974548,
+              0.8805935382843018,
+              0.7510701417922974
+            ],
+            "params": [
+              90,
+              0.84,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095917+015424",
+            "fit_hp": 0.49143359065055847,
+            "heldout_hp": 0.5825384855270386,
+            "heldout_channel_hp": [
+              0.4592023193836212,
+              0.6019787192344666,
+              0.5059879422187805
+            ],
+            "params": [
+              -105,
+              1.14,
+              -6,
+              3,
+              1
+            ]
+          },
+          "margin": 0.30525410175323486,
+          "passes": true
+        },
+        "control_backed_same_file_system": null,
+        "named_pool_thresholds_validated": false,
+        "release_alignment_only": true
+      }
+    ],
+    "known_controls": [
+      {
+        "source_row": "38",
+        "release_file": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+        "expected_named_system": "COSJ100024+021749",
+        "expected_result": {
+          "reference": "COSJ100024+021749",
+          "fit_hp": 0.8702414035797119,
+          "heldout_hp": 0.8610767126083374,
+          "heldout_channel_hp": [
+            0.8848628997802734,
+            0.8139556646347046,
+            0.6906287670135498
+          ],
+          "params": [
+            90,
+            0.94,
+            0,
+            0,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100024+021749",
+            "fit_hp": 0.8702414035797119,
+            "heldout_hp": 0.8610767126083374,
+            "heldout_channel_hp": [
+              0.8848628997802734,
+              0.8139556646347046,
+              0.6906287670135498
+            ],
+            "params": [
+              90,
+              0.94,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095950+022057",
+            "fit_hp": 0.4800039827823639,
+            "heldout_hp": 0.6787890195846558,
+            "heldout_channel_hp": [
+              0.461199551820755,
+              0.7174796462059021,
+              0.7221548557281494
+            ],
+            "params": [
+              -105,
+              0.55,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.18228769302368164,
+          "passes": true
+        },
+        "fit_top1_is_expected": true,
+        "verified_under_thresholds": true
+      },
+      {
+        "source_row": "59",
+        "release_file": "COWLS-jwst-17-5.png",
+        "expected_named_system": "COSJ095950+022057",
+        "expected_result": {
+          "reference": "COSJ095950+022057",
+          "fit_hp": 0.6550014019012451,
+          "heldout_hp": 0.5868978500366211,
+          "heldout_channel_hp": [
+            0.435352087020874,
+            0.5256096124649048,
+            0.4971904158592224
+          ],
+          "params": [
+            -90,
+            1.44,
+            0,
+            0,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100018+022138",
+            "fit_hp": 0.853053092956543,
+            "heldout_hp": 0.6009196639060974,
+            "heldout_channel_hp": [
+              0.6183863282203674,
+              0.6536636352539062,
+              0.3342524766921997
+            ],
+            "params": [
+              60,
+              0.84,
+              0,
+              0,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095950+022057",
+            "fit_hp": 0.6550014019012451,
+            "heldout_hp": 0.5868978500366211,
+            "heldout_channel_hp": [
+              0.435352087020874,
+              0.5256096124649048,
+              0.4971904158592224
+            ],
+            "params": [
+              -90,
+              1.44,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.014021813869476318,
+          "passes": false
+        },
+        "fit_top1_is_expected": false,
+        "verified_under_thresholds": false
+      },
+      {
+        "source_row": "60",
+        "release_file": "COWLS-jwst-17-17.png",
+        "expected_named_system": "COSJ100025+015245",
+        "expected_result": {
+          "reference": "COSJ100025+015245",
+          "fit_hp": 0.7966368198394775,
+          "heldout_hp": 0.8686925768852234,
+          "heldout_channel_hp": [
+            0.8946865797042847,
+            0.8612523078918457,
+            0.7675377130508423
+          ],
+          "params": [
+            90,
+            0.64,
+            0,
+            0,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.7966368198394775,
+            "heldout_hp": 0.8686925768852234,
+            "heldout_channel_hp": [
+              0.8946865797042847,
+              0.8612523078918457,
+              0.7675377130508423
+            ],
+            "params": [
+              90,
+              0.64,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100018+022138",
+            "fit_hp": 0.5765396356582642,
+            "heldout_hp": 0.6273808479309082,
+            "heldout_channel_hp": [
+              0.6970810294151306,
+              0.5824640393257141,
+              0.4804729223251343
+            ],
+            "params": [
+              -25,
+              0.55,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.24131172895431519,
+          "passes": true
+        },
+        "fit_top1_is_expected": true,
+        "verified_under_thresholds": true
+      },
+      {
+        "source_row": "61",
+        "release_file": "COWLS-jwst-17-9.png",
+        "expected_named_system": "COSJ100013+023424",
+        "expected_result": {
+          "reference": "COSJ100013+023424",
+          "fit_hp": 0.7842758893966675,
+          "heldout_hp": 0.8370749354362488,
+          "heldout_channel_hp": [
+            0.7844557166099548,
+            0.7942250370979309,
+            0.7178701162338257
+          ],
+          "params": [
+            75,
+            1.28,
+            0,
+            -3,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100013+023424",
+            "fit_hp": 0.7842758893966675,
+            "heldout_hp": 0.8370749354362488,
+            "heldout_channel_hp": [
+              0.7844557166099548,
+              0.7942250370979309,
+              0.7178701162338257
+            ],
+            "params": [
+              75,
+              1.28,
+              0,
+              -3,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100018+022138",
+            "fit_hp": 0.4657819867134094,
+            "heldout_hp": 0.6957240700721741,
+            "heldout_channel_hp": [
+              0.5537606477737427,
+              0.7106329798698425,
+              0.6673162579536438
+            ],
+            "params": [
+              -45,
+              0.94,
+              0,
+              -3,
+              1
+            ]
+          },
+          "margin": 0.1413508653640747,
+          "passes": true
+        },
+        "fit_top1_is_expected": true,
+        "verified_under_thresholds": true
+      },
+      {
+        "source_row": "62",
+        "release_file": "COWLS-jwst-17-16.png",
+        "expected_named_system": "COSJ100024+015334",
+        "expected_result": {
+          "reference": "COSJ100024+015334",
+          "fit_hp": 0.37684911489486694,
+          "heldout_hp": -0.03286678344011307,
+          "heldout_channel_hp": [
+            -0.0040094368159770966,
+            -0.03884407505393028,
+            -0.06218196451663971
+          ],
+          "params": [
+            -75,
+            0.55,
+            6,
+            -3,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100013+023424",
+            "fit_hp": 0.4394024908542633,
+            "heldout_hp": 0.2551071345806122,
+            "heldout_channel_hp": [
+              0.36858025193214417,
+              0.16112884879112244,
+              0.04260248318314552
+            ],
+            "params": [
+              -60,
+              1.04,
+              -3,
+              -3,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095953+023319",
+            "fit_hp": 0.4298298954963684,
+            "heldout_hp": 0.4592817425727844,
+            "heldout_channel_hp": [
+              0.5360003709793091,
+              0.4483920931816101,
+              0.16266867518424988
+            ],
+            "params": [
+              -120,
+              0.94,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": -0.20417460799217224,
+          "passes": false
+        },
+        "fit_top1_is_expected": false,
+        "verified_under_thresholds": false
+      },
+      {
+        "source_row": "63",
+        "release_file": "COWLS-jwst-17-4.png",
+        "expected_named_system": "COSJ095921+020638",
+        "expected_result": {
+          "reference": "COSJ095921+020638",
+          "fit_hp": 0.7217581272125244,
+          "heldout_hp": 0.27659863233566284,
+          "heldout_channel_hp": [
+            0.2951468825340271,
+            0.29771286249160767,
+            0.14208538830280304
+          ],
+          "params": [
+            105,
+            1.28,
+            -3,
+            -3,
+            1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100024+015334",
+            "fit_hp": 0.7522297501564026,
+            "heldout_hp": 0.21268139779567719,
+            "heldout_channel_hp": [
+              0.1967105120420456,
+              0.16669312119483948,
+              0.15222162008285522
+            ],
+            "params": [
+              150,
+              1.6,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095914+021219",
+            "fit_hp": 0.7329250574111938,
+            "heldout_hp": 0.3621811270713806,
+            "heldout_channel_hp": [
+              0.3445718288421631,
+              0.44963663816452026,
+              0.2276274412870407
+            ],
+            "params": [
+              -30,
+              1.04,
+              0,
+              3,
+              1
+            ]
+          },
+          "margin": -0.14949972927570343,
+          "passes": false
+        },
+        "fit_top1_is_expected": false,
+        "verified_under_thresholds": false
+      },
+      {
+        "source_row": "64",
+        "release_file": "COWLS-jwst-17-11.png",
+        "expected_named_system": "COSJ100018+022138",
+        "expected_result": {
+          "reference": "COSJ100018+022138",
+          "fit_hp": 0.8377596735954285,
+          "heldout_hp": 0.8637516498565674,
+          "heldout_channel_hp": [
+            0.8696233034133911,
+            0.8551511764526367,
+            0.7796733379364014
+          ],
+          "params": [
+            90,
+            0.55,
+            0,
+            0,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100018+022138",
+            "fit_hp": 0.8377596735954285,
+            "heldout_hp": 0.8637516498565674,
+            "heldout_channel_hp": [
+              0.8696233034133911,
+              0.8551511764526367,
+              0.7796733379364014
+            ],
+            "params": [
+              90,
+              0.55,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.7331603169441223,
+            "heldout_hp": 0.6403084993362427,
+            "heldout_channel_hp": [
+              0.7293097972869873,
+              0.6288056969642639,
+              0.389674574136734
+            ],
+            "params": [
+              -150,
+              0.74,
+              0,
+              0,
+              1
+            ]
+          },
+          "margin": 0.2234431505203247,
+          "passes": true
+        },
+        "fit_top1_is_expected": true,
+        "verified_under_thresholds": true
+      },
+      {
+        "source_row": "65",
+        "release_file": "COWLS-jwst-17-23.png",
+        "expected_named_system": "COSJ100047+015023",
+        "expected_result": {
+          "reference": "COSJ100047+015023",
+          "fit_hp": 0.4588027894496918,
+          "heldout_hp": 0.09509245306253433,
+          "heldout_channel_hp": [
+            0.11094710975885391,
+            0.09002763032913208,
+            0.09260785579681396
+          ],
+          "params": [
+            45,
+            1.44,
+            6,
+            0,
+            1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ095921+020638",
+            "fit_hp": 0.6163070201873779,
+            "heldout_hp": 0.5683078169822693,
+            "heldout_channel_hp": [
+              0.47978830337524414,
+              0.5562021136283875,
+              0.5198391079902649
+            ],
+            "params": [
+              60,
+              1.44,
+              -3,
+              -3,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100012+022015",
+            "fit_hp": 0.5967682600021362,
+            "heldout_hp": 0.5185540914535522,
+            "heldout_channel_hp": [
+              0.45463091135025024,
+              0.5166805386543274,
+              0.49381715059280396
+            ],
+            "params": [
+              -30,
+              1.14,
+              0,
+              3,
+              1
+            ]
+          },
+          "margin": 0.04975372552871704,
+          "passes": false
+        },
+        "fit_top1_is_expected": false,
+        "verified_under_thresholds": false
+      },
+      {
+        "source_row": "66",
+        "release_file": "COWLS-jwst-17-6.png",
+        "expected_named_system": "COSJ095953+023319",
+        "expected_result": {
+          "reference": "COSJ095953+023319",
+          "fit_hp": 0.423122763633728,
+          "heldout_hp": 0.3676603436470032,
+          "heldout_channel_hp": [
+            0.43683767318725586,
+            0.3166264295578003,
+            0.23230542242527008
+          ],
+          "params": [
+            -90,
+            1.6,
+            3,
+            0,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.5180734395980835,
+            "heldout_hp": 0.1257137805223465,
+            "heldout_channel_hp": [
+              0.18480579555034637,
+              0.12305936217308044,
+              -0.032334957271814346
+            ],
+            "params": [
+              10,
+              1.44,
+              -3,
+              6,
+              1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ095921+020638",
+            "fit_hp": 0.4921298921108246,
+            "heldout_hp": 0.5145812630653381,
+            "heldout_channel_hp": [
+              0.5154311060905457,
+              0.5220681428909302,
+              0.38936376571655273
+            ],
+            "params": [
+              -15,
+              1.14,
+              -6,
+              -6,
+              -1
+            ]
+          },
+          "margin": -0.38886748254299164,
+          "passes": false
+        },
+        "fit_top1_is_expected": false,
+        "verified_under_thresholds": false
+      },
+      {
+        "source_row": "68",
+        "release_file": "COWLS-jwst-17-19.png",
+        "expected_named_system": "COSJ100028+021928",
+        "expected_result": {
+          "reference": "COSJ100028+021928",
+          "fit_hp": 0.7722010016441345,
+          "heldout_hp": 0.8512889742851257,
+          "heldout_channel_hp": [
+            0.8184452652931213,
+            0.8505423069000244,
+            0.6418903470039368
+          ],
+          "params": [
+            90,
+            1.28,
+            0,
+            0,
+            -1
+          ]
+        },
+        "best": {
+          "fit_rank_1": {
+            "reference": "COSJ100028+021928",
+            "fit_hp": 0.7722010016441345,
+            "heldout_hp": 0.8512889742851257,
+            "heldout_channel_hp": [
+              0.8184452652931213,
+              0.8505423069000244,
+              0.6418903470039368
+            ],
+            "params": [
+              90,
+              1.28,
+              0,
+              0,
+              -1
+            ]
+          },
+          "heldout_best_rival": {
+            "reference": "COSJ100025+015245",
+            "fit_hp": 0.4833519458770752,
+            "heldout_hp": 0.5979807376861572,
+            "heldout_channel_hp": [
+              0.5696606636047363,
+              0.6021108031272888,
+              0.4598463475704193
+            ],
+            "params": [
+              120,
+              0.64,
+              0,
+              0,
+              -1
+            ]
+          },
+          "margin": 0.2533082365989685,
+          "passes": true
+        },
+        "fit_top1_is_expected": true,
+        "verified_under_thresholds": true
+      }
+    ],
+    "meta": {
+      "grid_80_components": 11,
+      "released_candidates": 77,
+      "named_candidates": 17,
+      "blank_white_tile": [
+        [
+          12,
+          480,
+          720,
+          720,
+          960
+        ]
+      ],
+      "release_geometry_grid": 2000,
+      "named_geometry_grid": 14040,
+      "released_alignments_above_fixed_threshold": 3,
+      "named_panel_scores_above_fixed_threshold": 4,
+      "same_system_controls_fit_rank1": 5,
+      "same_system_controls_pass": 5,
+      "scope": "geometry registration only; no model labels or training",
+      "labels_added": 0
+    },
+    "synthetic": {
+      "tests_passed": 3,
+      "fit_samples": 738,
+      "holdout_samples": 738
+    },
+    "archive_sha256": "473ffd757241819e535ac2899a3ebca7682612aaec326cd818a2dc8eeb8cafad",
+    "receipt_sha256": "464b60b05f2c3cf1e637b0958010ef2e53563ba7f3567d52dafe23d17003b485"
+  },
+  "first_outer_test": {
+    "panels": [
+      {
+        "panel": 1,
+        "prediction": {
+          "file": "COWLS-jwst-17-2.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.4094446897506714,
+          "outer_channel_MAE": [
+            1.3196675777435303,
+            1.3496085405349731,
+            1.5590578317642212
+          ],
+          "outer_green_MAE": 1.3496085405349731,
+          "outer_RGB_exact_pct": 2.389781623403379,
+          "outer_green_exact_pct": 24.866089822826535,
+          "outer_RGB_all5_pct": 99.27894519983519,
+          "outer_hp_channel_r": [
+            0.6794770956039429,
+            0.7419662475585938,
+            0.7761508226394653
+          ]
+        },
+        "runner_up_green": {
+          "file": "cosmos_jw01727-o124_t040_nircam_clear-149.82149946199957-1.9069663898187883.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 24.90395164489746,
+          "outer_channel_MAE": [
+            31.549169540405273,
+            10.505082130432129,
+            32.65760040283203
+          ],
+          "outer_green_MAE": 10.505082130432129,
+          "outer_RGB_exact_pct": 0,
+          "outer_green_exact_pct": 5.8165087213294875,
+          "outer_RGB_all5_pct": 0.02746875429199286,
+          "outer_hp_channel_r": [
+            -0.024685772135853767,
+            0.013728128746151924,
+            0.046446628868579865
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-11.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 13.2843017578125,
+          "outer_channel_MAE": [
+            13.011811256408691,
+            13.721535682678223,
+            13.11955738067627
+          ],
+          "outer_green_MAE": 13.721535682678223,
+          "outer_RGB_exact_pct": 0.01373437714599643,
+          "outer_green_exact_pct": 5.459414915533581,
+          "outer_RGB_all5_pct": 14.894932014833126,
+          "outer_hp_channel_r": [
+            -0.028207266703248024,
+            -0.03316937014460564,
+            0.009065935388207436
+          ]
+        },
+        "green_MAE_ratio": 7.7837993869452,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 2,
+        "prediction": {
+          "file": "COWLS-jwst-17-4.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.75804603099823,
+          "outer_channel_MAE": [
+            1.1852080821990967,
+            1.9902485609054565,
+            2.0986814498901367
+          ],
+          "outer_green_MAE": 1.9902485609054565,
+          "outer_RGB_exact_pct": 1.7511330861145449,
+          "outer_green_exact_pct": 23.61626150254086,
+          "outer_RGB_all5_pct": 98.75703886828732,
+          "outer_hp_channel_r": [
+            0.9769680500030518,
+            0.7017479538917542,
+            0.6460707783699036
+          ]
+        },
+        "runner_up_green": {
+          "file": "cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 7.66442346572876,
+          "outer_channel_MAE": [
+            10.570182800292969,
+            2.757244825363159,
+            9.66584300994873
+          ],
+          "outer_green_MAE": 2.757244825363159,
+          "outer_RGB_exact_pct": 0.0480703200109875,
+          "outer_green_exact_pct": 15.746463397884906,
+          "outer_RGB_all5_pct": 23.88408185688779,
+          "outer_hp_channel_r": [
+            0.44444820284843445,
+            0.6975676417350769,
+            0.2884652316570282
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 7.66442346572876,
+          "outer_channel_MAE": [
+            10.570182800292969,
+            2.757244825363159,
+            9.66584300994873
+          ],
+          "outer_green_MAE": 2.757244825363159,
+          "outer_RGB_exact_pct": 0.0480703200109875,
+          "outer_green_exact_pct": 15.746463397884906,
+          "outer_RGB_all5_pct": 23.88408185688779,
+          "outer_hp_channel_r": [
+            0.44444820284843445,
+            0.6975676417350769,
+            0.2884652316570282
+          ]
+        },
+        "green_MAE_ratio": 1.3853771230005363,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 3,
+        "prediction": {
+          "file": "COWLS-jwst-17-5.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.8089548349380493,
+          "outer_channel_MAE": [
+            1.2184453010559082,
+            2.0598132610321045,
+            2.148606061935425
+          ],
+          "outer_green_MAE": 2.0598132610321045,
+          "outer_RGB_exact_pct": 1.9914846861694824,
+          "outer_green_exact_pct": 23.95962093119077,
+          "outer_RGB_all5_pct": 98.69523417113034,
+          "outer_hp_channel_r": [
+            0.9152959585189819,
+            0.5532119870185852,
+            0.6083542704582214
+          ]
+        },
+        "runner_up_green": {
+          "file": "COWLS-jwst-17-24.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 16.81362533569336,
+          "outer_channel_MAE": [
+            16.21617889404297,
+            6.596072196960449,
+            27.62862205505371
+          ],
+          "outer_green_MAE": 6.596072196960449,
+          "outer_RGB_exact_pct": 0,
+          "outer_green_exact_pct": 6.571899464359292,
+          "outer_RGB_all5_pct": 0.01373437714599643,
+          "outer_hp_channel_r": [
+            0.001132793608121574,
+            -0.0011451065074652433,
+            0.022202562540769577
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-4.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 8.218032836914062,
+          "outer_channel_MAE": [
+            6.955431938171387,
+            8.416632652282715,
+            9.282035827636719
+          ],
+          "outer_green_MAE": 8.416632652282715,
+          "outer_RGB_exact_pct": 0.02746875429199286,
+          "outer_green_exact_pct": 5.342672709792611,
+          "outer_RGB_all5_pct": 17.11303392391155,
+          "outer_hp_channel_r": [
+            -0.028342554345726967,
+            -0.01232931949198246,
+            -0.0027070720680058002
+          ]
+        },
+        "green_MAE_ratio": 3.2022670801018998,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 4,
+        "prediction": {
+          "file": "COWLS-jwst-17-6.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.6781349182128906,
+          "outer_channel_MAE": [
+            1.2576569318771362,
+            1.9307787418365479,
+            1.8459689617156982
+          ],
+          "outer_green_MAE": 1.9307787418365479,
+          "outer_RGB_exact_pct": 2.1906331547864304,
+          "outer_green_exact_pct": 23.760472462573823,
+          "outer_RGB_all5_pct": 98.8188435654443,
+          "outer_hp_channel_r": [
+            0.9893421530723572,
+            0.7796320915222168,
+            0.7282208800315857
+          ]
+        },
+        "runner_up_green": {
+          "file": "cosmos_jw01727-o006_t018_nircam_clear-149.97466091383416-2.555467548538879.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 15.360092163085938,
+          "outer_channel_MAE": [
+            20.754634857177734,
+            4.9219889640808105,
+            20.403654098510742
+          ],
+          "outer_green_MAE": 4.9219889640808105,
+          "outer_RGB_exact_pct": 0,
+          "outer_green_exact_pct": 8.790001373437715,
+          "outer_RGB_all5_pct": 0.9888751545117428,
+          "outer_hp_channel_r": [
+            0.5904146432876587,
+            0.702003538608551,
+            0.4462963938713074
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-17.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 12.093301773071289,
+          "outer_channel_MAE": [
+            10.374261856079102,
+            12.790069580078125,
+            13.115574836730957
+          ],
+          "outer_green_MAE": 12.790069580078125,
+          "outer_RGB_exact_pct": 0.006867188572998215,
+          "outer_green_exact_pct": 3.282516137893147,
+          "outer_RGB_all5_pct": 6.365883807169345,
+          "outer_hp_channel_r": [
+            0.026881951838731766,
+            0.03284284844994545,
+            0.03685082122683525
+          ]
+        },
+        "green_MAE_ratio": 2.549224754463081,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 5,
+        "prediction": {
+          "file": "COWLS-jwst-17-9.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.9122601747512817,
+          "outer_channel_MAE": [
+            2.1295151710510254,
+            2.136176347732544,
+            1.4710891246795654
+          ],
+          "outer_green_MAE": 2.136176347732544,
+          "outer_RGB_exact_pct": 2.1631644004944377,
+          "outer_green_exact_pct": 24.145035022661723,
+          "outer_RGB_all5_pct": 98.71583573684933,
+          "outer_hp_channel_r": [
+            0.8207241296768188,
+            0.8011856079101562,
+            0.9618543386459351
+          ]
+        },
+        "runner_up_green": {
+          "file": "COWLS-jwst-17-24.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 19.92784881591797,
+          "outer_channel_MAE": [
+            23.532825469970703,
+            8.393558502197266,
+            27.857162475585938
+          ],
+          "outer_green_MAE": 8.393558502197266,
+          "outer_RGB_exact_pct": 0,
+          "outer_green_exact_pct": 5.177860184040654,
+          "outer_RGB_all5_pct": 0.006867188572998215,
+          "outer_hp_channel_r": [
+            0.022832665592432022,
+            0.03660265728831291,
+            0.005127661395817995
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-5.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 8.83949089050293,
+          "outer_channel_MAE": [
+            10.645790100097656,
+            8.44499397277832,
+            7.4276885986328125
+          ],
+          "outer_green_MAE": 8.44499397277832,
+          "outer_RGB_exact_pct": 0.01373437714599643,
+          "outer_green_exact_pct": 4.896305452547727,
+          "outer_RGB_all5_pct": 12.11372064276885,
+          "outer_hp_channel_r": [
+            0.09177885949611664,
+            0.10337542742490768,
+            0.025557273998856544
+          ]
+        },
+        "green_MAE_ratio": 3.9292441895570347,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 6,
+        "prediction": {
+          "file": "COWLS-jwst-17-11.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.6000092029571533,
+          "outer_channel_MAE": [
+            1.0517098903656006,
+            1.7768850326538086,
+            1.9714324474334717
+          ],
+          "outer_green_MAE": 1.7768850326538086,
+          "outer_RGB_exact_pct": 1.7786018404065376,
+          "outer_green_exact_pct": 24.117566268369732,
+          "outer_RGB_all5_pct": 98.90124982832027,
+          "outer_hp_channel_r": [
+            0.8990468382835388,
+            0.4874260127544403,
+            0.6810659766197205
+          ]
+        },
+        "runner_up_green": {
+          "file": "COWLS-jwst-17-16.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 8.003044128417969,
+          "outer_channel_MAE": [
+            6.0232110023498535,
+            7.939499855041504,
+            10.046422004699707
+          ],
+          "outer_green_MAE": 7.939499855041504,
+          "outer_RGB_exact_pct": 0.01373437714599643,
+          "outer_green_exact_pct": 4.243922538112897,
+          "outer_RGB_all5_pct": 13.095728608707596,
+          "outer_hp_channel_r": [
+            -0.03683624044060707,
+            0.048500169068574905,
+            0.020536867901682854
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-16.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 8.003044128417969,
+          "outer_channel_MAE": [
+            6.0232110023498535,
+            7.939499855041504,
+            10.046422004699707
+          ],
+          "outer_green_MAE": 7.939499855041504,
+          "outer_RGB_exact_pct": 0.01373437714599643,
+          "outer_green_exact_pct": 4.243922538112897,
+          "outer_RGB_all5_pct": 13.095728608707596,
+          "outer_hp_channel_r": [
+            -0.03683624044060707,
+            0.048500169068574905,
+            0.020536867901682854
+          ]
+        },
+        "green_MAE_ratio": 4.468212466837949,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 7,
+        "prediction": {
+          "file": "COWLS-jwst-17-16.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.6123930215835571,
+          "outer_channel_MAE": [
+            1.7577942609786987,
+            1.7969372272491455,
+            1.2824474573135376
+          ],
+          "outer_green_MAE": 1.7969372272491455,
+          "outer_RGB_exact_pct": 2.1562972119214394,
+          "outer_green_exact_pct": 24.481527262738634,
+          "outer_RGB_all5_pct": 99.2240076912512,
+          "outer_hp_channel_r": [
+            0.41005924344062805,
+            0.47277912497520447,
+            0.9403197765350342
+          ]
+        },
+        "runner_up_green": {
+          "file": "cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 23.825183868408203,
+          "outer_channel_MAE": [
+            34.51874923706055,
+            5.284576416015625,
+            31.672229766845703
+          ],
+          "outer_green_MAE": 5.284576416015625,
+          "outer_RGB_exact_pct": 0,
+          "outer_green_exact_pct": 7.107540173053152,
+          "outer_RGB_all5_pct": 0,
+          "outer_hp_channel_r": [
+            0.01471889391541481,
+            0.07402197271585464,
+            -0.002438473282381892
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-11.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 7.583573818206787,
+          "outer_channel_MAE": [
+            6.450075626373291,
+            7.173808574676514,
+            9.126836776733398
+          ],
+          "outer_green_MAE": 7.173808574676514,
+          "outer_RGB_exact_pct": 0.006867188572998215,
+          "outer_green_exact_pct": 5.315203955500618,
+          "outer_RGB_all5_pct": 15.100947672023073,
+          "outer_hp_channel_r": [
+            -0.03663436323404312,
+            -0.011896482668817043,
+            0.004862301517277956
+          ]
+        },
+        "green_MAE_ratio": 2.9408798125383364,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 8,
+        "prediction": {
+          "file": "COWLS-jwst-17-17.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.8256421089172363,
+          "outer_channel_MAE": [
+            1.7689191102981567,
+            1.9408735036849976,
+            1.7671335935592651
+          ],
+          "outer_green_MAE": 1.9408735036849976,
+          "outer_RGB_exact_pct": 1.5588518060705947,
+          "outer_green_exact_pct": 23.018816096690013,
+          "outer_RGB_all5_pct": 97.19818706221672,
+          "outer_hp_channel_r": [
+            0.49494704604148865,
+            0.6013877391815186,
+            0.9605914354324341
+          ]
+        },
+        "runner_up_green": {
+          "file": "cosmos_jw01727-o140_t104_nircam_clear-150.10670721619695-1.8792895241355392.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 18.30547523498535,
+          "outer_channel_MAE": [
+            26.892322540283203,
+            3.3348441123962402,
+            24.689260482788086
+          ],
+          "outer_green_MAE": 3.3348441123962402,
+          "outer_RGB_exact_pct": 0,
+          "outer_green_exact_pct": 12.690564482900701,
+          "outer_RGB_all5_pct": 1.7648674632605412,
+          "outer_hp_channel_r": [
+            0.012244156561791897,
+            0.49211111664772034,
+            -0.018660373985767365
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-16.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 8.887011528015137,
+          "outer_channel_MAE": [
+            8.83312702178955,
+            7.772146701812744,
+            10.055761337280273
+          ],
+          "outer_green_MAE": 7.772146701812744,
+          "outer_RGB_exact_pct": 0.006867188572998215,
+          "outer_green_exact_pct": 4.758961681087762,
+          "outer_RGB_all5_pct": 7.0732042301881615,
+          "outer_hp_channel_r": [
+            0.005588429514318705,
+            0.03388578072190285,
+            0.024517249315977097
+          ]
+        },
+        "green_MAE_ratio": 1.7182181662352598,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 9,
+        "prediction": {
+          "file": "COWLS-jwst-17-19.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 13.773177146911621,
+          "outer_channel_MAE": [
+            20.008377075195312,
+            2.129377841949463,
+            19.181774139404297
+          ],
+          "outer_green_MAE": 2.129377841949463,
+          "outer_RGB_exact_pct": 0.006867188572998215,
+          "outer_green_exact_pct": 24.48839445131163,
+          "outer_RGB_all5_pct": 1.799203406125532,
+          "outer_hp_channel_r": [
+            0.8361151814460754,
+            0.7201206088066101,
+            0.6304202079772949
+          ]
+        },
+        "runner_up_green": {
+          "file": "astrodeep_jw01837-o003_t003_nircam_clear-150.119053-2.324507.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 12.600993156433105,
+          "outer_channel_MAE": [
+            11.797554969787598,
+            13.431533813476562,
+            12.573890686035156
+          ],
+          "outer_green_MAE": 13.431533813476562,
+          "outer_RGB_exact_pct": 0.03433594286499107,
+          "outer_green_exact_pct": 4.8207663782447465,
+          "outer_RGB_all5_pct": 19.30366707869798,
+          "outer_hp_channel_r": [
+            -0.10795076936483383,
+            -0.07774201035499573,
+            -0.07985169440507889
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "astrodeep_jw01837-o003_t003_nircam_clear-150.119053-2.324507.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 12.600993156433105,
+          "outer_channel_MAE": [
+            11.797554969787598,
+            13.431533813476562,
+            12.573890686035156
+          ],
+          "outer_green_MAE": 13.431533813476562,
+          "outer_RGB_exact_pct": 0.03433594286499107,
+          "outer_green_exact_pct": 4.8207663782447465,
+          "outer_RGB_all5_pct": 19.30366707869798,
+          "outer_hp_channel_r": [
+            -0.10795076936483383,
+            -0.07774201035499573,
+            -0.07985169440507889
+          ]
+        },
+        "green_MAE_ratio": 6.307726862218066,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 10,
+        "prediction": {
+          "file": "COWLS-jwst-17-23.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 1.8404980897903442,
+          "outer_channel_MAE": [
+            1.2206428050994873,
+            2.112072467803955,
+            2.18877911567688
+          ],
+          "outer_green_MAE": 2.112072467803955,
+          "outer_RGB_exact_pct": 2.176898777640434,
+          "outer_green_exact_pct": 24.467792885592637,
+          "outer_RGB_all5_pct": 98.55102321109737,
+          "outer_hp_channel_r": [
+            0.9970770478248596,
+            0.8929080963134766,
+            0.8746115565299988
+          ]
+        },
+        "runner_up_green": {
+          "file": "cosmos_jw01727-o146_t128_nircam_clear-150.19857069491073-1.8397944520315423.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 14.240214347839355,
+          "outer_channel_MAE": [
+            19.71075439453125,
+            4.26129674911499,
+            18.748592376708984
+          ],
+          "outer_green_MAE": 4.26129674911499,
+          "outer_RGB_exact_pct": 0.020601565718994644,
+          "outer_green_exact_pct": 12.669962917181707,
+          "outer_RGB_all5_pct": 4.051641258068947,
+          "outer_hp_channel_r": [
+            0.8403975963592529,
+            0.8474818468093872,
+            0.6746823787689209
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-17.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 13.666850090026855,
+          "outer_channel_MAE": [
+            13.359016418457031,
+            13.178478240966797,
+            14.463054656982422
+          ],
+          "outer_green_MAE": 13.178478240966797,
+          "outer_RGB_exact_pct": 0.01373437714599643,
+          "outer_green_exact_pct": 3.7563521494300236,
+          "outer_RGB_all5_pct": 7.471501167422058,
+          "outer_hp_channel_r": [
+            -0.04358799755573273,
+            0.02725081518292427,
+            0.08501311391592026
+          ]
+        },
+        "green_MAE_ratio": 2.0175902172266413,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      },
+      {
+        "panel": 11,
+        "prediction": {
+          "file": "COWLS-jwst-17-24.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 19.413930892944336,
+          "outer_channel_MAE": [
+            29.511812210083008,
+            1.0028156042099,
+            27.7271671295166
+          ],
+          "outer_green_MAE": 1.0028156042099,
+          "outer_RGB_exact_pct": 0,
+          "outer_green_exact_pct": 24.57766790276061,
+          "outer_RGB_all5_pct": 0.7828594973217964,
+          "outer_hp_channel_r": [
+            -0.03528456389904022,
+            0.9953266382217407,
+            -0.03477044031023979
+          ]
+        },
+        "runner_up_green": {
+          "file": "cosmos_jw01727-o152_t152_nircam_clear-150.3305261317461-1.813614220957787.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 19.8107852935791,
+          "outer_channel_MAE": [
+            29.228334426879883,
+            2.4768576622009277,
+            27.7271671295166
+          ],
+          "outer_green_MAE": 2.4768576622009277,
+          "outer_RGB_exact_pct": 0.006867188572998215,
+          "outer_green_exact_pct": 12.690564482900701,
+          "outer_RGB_all5_pct": 0.6111797829968412,
+          "outer_hp_channel_r": [
+            -0.031182264909148216,
+            0.8789037466049194,
+            -0.03477044031023979
+          ]
+        },
+        "runner_up_rgb": {
+          "file": "COWLS-jwst-17-17.png",
+          "kernel": "BILINEAR",
+          "outer_MAE": 7.567504405975342,
+          "outer_channel_MAE": [
+            5.518678665161133,
+            5.641807556152344,
+            11.542027473449707
+          ],
+          "outer_green_MAE": 5.641807556152344,
+          "outer_RGB_exact_pct": 0.01373437714599643,
+          "outer_green_exact_pct": 5.624227441285537,
+          "outer_RGB_all5_pct": 10.548001648125258,
+          "outer_hp_channel_r": [
+            -0.043829545378685,
+            0.0068116686306893826,
+            0.01713620312511921
+          ]
+        },
+        "green_MAE_ratio": 2.469903391812893,
+        "green_identity_alignment": false,
+        "three_channel_agreement": false,
+        "scope": "resized figure; original archive bytes are not figure model input proof"
+      }
+    ],
+    "summary": {
+      "fit_inner_pixels": 9968,
+      "holdout_outer_pixels": 14562,
+      "candidate_count": 77,
+      "populated_cells": 11,
+      "green_identity_alignments": 0,
+      "three_channel_agreements": 0,
+      "labels_added": 0
+    },
+    "receipts": {
+      "receipt_sha256": "98146ecbbbb85662bc01e1227a0e6cb5c4e1c42f60d24ca78de5a361460b0e1a",
+      "zip_sha256": "99713e039dc0ed44108ebcdde32e74989ba82208683a8498499c3099b9d35f45"
+    }
+  },
+  "far_outer_and_author_csv": {
+    "panels": [
+      {
+        "panel": 1,
+        "predicted": "COWLS-jwst-17-2.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          1.7053855959209687,
+          "COWLS-jwst-17-2.png"
+        ],
+        "full_ring_green_next_rival": [
+          10.559910771191841,
+          "cosmos_jw01727-o124_t040_nircam_clear-149.82149946199957-1.9069663898187883.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 4.742971887550201,
+            "best_other_green_error": 21.03614457831325
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9791164658634538,
+            "best_other_green_error": 8.690763052208835
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.948230322239831,
+            "best_other_green_error": 4.903856312731115
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.942419440042261,
+            "best_other_green_error": 4.535657686212361
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 1.7053855959209687,
+          "RGB_MAE": 1.5432334820480136,
+          "green_exact_pct": 24.69725940089229
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 0.9561512884455527,
+          "RGB_MAE": 0.9444790800775839,
+          "green_exact_pct": 24.76101413133832
+        },
+        "transformed_outer": {
+          "green_MAE": 1.7053855959209687,
+          "RGB_MAE": 1.5432334820480136,
+          "green_exact_pct": 24.69725940089229
+        }
+      },
+      {
+        "panel": 2,
+        "predicted": "COWLS-jwst-17-4.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          2.103091140854047,
+          "COWLS-jwst-17-4.png"
+        ],
+        "full_ring_green_next_rival": [
+          2.9177820267686423,
+          "cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 6.094779116465864,
+            "best_other_green_error": 6.745381526104418
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.127710843373494,
+            "best_other_green_error": 1.819277108433735
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0940306391970418,
+            "best_other_green_error": 1.9667194928684628
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.1283676703645007,
+            "best_other_green_error": 2.073956682514527
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 2.103091140854047,
+          "RGB_MAE": 1.8450180582111748,
+          "green_exact_pct": 23.75717017208413
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 1.104426433915212,
+          "RGB_MAE": 1.1081324466611249,
+          "green_exact_pct": 24.241479634247714
+        },
+        "transformed_outer": {
+          "green_MAE": 2.103091140854047,
+          "RGB_MAE": 1.8450180582111748,
+          "green_exact_pct": 23.75717017208413
+        }
+      },
+      {
+        "panel": 3,
+        "predicted": "COWLS-jwst-17-5.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          2.134161886551944,
+          "COWLS-jwst-17-5.png"
+        ],
+        "full_ring_green_next_rival": [
+          7.245697896749522,
+          "COWLS-jwst-17-24.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 6.006425702811245,
+            "best_other_green_error": 11.034538152610441
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.110843373493976,
+            "best_other_green_error": 5.305220883534137
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.213946117274168,
+            "best_other_green_error": 5.737453777073428
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.1806656101426307,
+            "best_other_green_error": 5.661912308505019
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 2.134161886551944,
+          "RGB_MAE": 1.858083705120034,
+          "green_exact_pct": 22.801147227533463
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 1.0485245220282626,
+          "RGB_MAE": 1.047901080631754,
+          "green_exact_pct": 25.20781379883624
+        },
+        "transformed_outer": {
+          "green_MAE": 2.134161886551944,
+          "RGB_MAE": 1.858083705120034,
+          "green_exact_pct": 22.801147227533463
+        }
+      },
+      {
+        "panel": 4,
+        "predicted": "COWLS-jwst-17-6.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          2.0607074569789674,
+          "COWLS-jwst-17-6.png"
+        ],
+        "full_ring_green_next_rival": [
+          4.880656469088591,
+          "cosmos_jw01727-o006_t018_nircam_clear-149.97466091383416-2.555467548538879.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 6.126907630522088,
+            "best_other_green_error": 9.390361445783132
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0506024096385542,
+            "best_other_green_error": 3.029718875502008
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.1288959323824617,
+            "best_other_green_error": 4.717908082408875
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9825673534072901,
+            "best_other_green_error": 3.294770206022187
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 2.0607074569789674,
+          "RGB_MAE": 1.7647121308689186,
+          "green_exact_pct": 24.219247928616955
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 1.0485245220282626,
+          "RGB_MAE": 1.0541354945968413,
+          "green_exact_pct": 24.85453034081463
+        },
+        "transformed_outer": {
+          "green_MAE": 2.0607074569789674,
+          "RGB_MAE": 1.7647121308689186,
+          "green_exact_pct": 24.219247928616955
+        }
+      },
+      {
+        "panel": 5,
+        "predicted": "COWLS-jwst-17-9.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          2.0917782026768643,
+          "COWLS-jwst-17-9.png"
+        ],
+        "full_ring_green_next_rival": [
+          7.974984066284257,
+          "cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 6.194377510040161,
+            "best_other_green_error": 14.98875502008032
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0522088353413654,
+            "best_other_green_error": 4.710040160642571
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.1283676703645007,
+            "best_other_green_error": 5.565240359218172
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.04067617538299,
+            "best_other_green_error": 5.350765979926043
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 2.0917782026768643,
+          "RGB_MAE": 1.878319524113023,
+          "green_exact_pct": 23.59783301465902
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 1.0661886949293433,
+          "RGB_MAE": 1.0874203380437795,
+          "green_exact_pct": 23.960931005818786
+        },
+        "transformed_outer": {
+          "green_MAE": 2.0917782026768643,
+          "RGB_MAE": 1.878319524113023,
+          "green_exact_pct": 23.59783301465902
+        }
+      },
+      {
+        "panel": 6,
+        "predicted": "COWLS-jwst-17-11.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          1.6354365838113447,
+          "COWLS-jwst-17-11.png"
+        ],
+        "full_ring_green_next_rival": [
+          6.734703632887189,
+          "cosmos_jw01727-o140_t104_nircam_clear-150.10070232764485-1.893018414898449.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 4.293172690763052,
+            "best_other_green_error": 12.26265060240964
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9855421686746988,
+            "best_other_green_error": 4.914056224899598
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9550977284733227,
+            "best_other_green_error": 4.258848388800845
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9952456418383518,
+            "best_other_green_error": 4.942947702060222
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 1.6354365838113447,
+          "RGB_MAE": 1.6036753770979393,
+          "green_exact_pct": 24.29891650732951
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 0.9626974231088944,
+          "RGB_MAE": 1.0047450817400942,
+          "green_exact_pct": 25.2597672485453
+        },
+        "transformed_outer": {
+          "green_MAE": 1.6354365838113447,
+          "RGB_MAE": 1.6036753770979393,
+          "green_exact_pct": 24.29891650732951
+        }
+      },
+      {
+        "panel": 7,
+        "predicted": "COWLS-jwst-17-16.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          1.8965901848311026,
+          "COWLS-jwst-17-16.png"
+        ],
+        "full_ring_green_next_rival": [
+          5.550987890376036,
+          "cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 5.906827309236948,
+            "best_other_green_error": 9.456224899598393
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9357429718875502,
+            "best_other_green_error": 4.493975903614458
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9086106708927628,
+            "best_other_green_error": 3.965662968832541
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.879027997886952,
+            "best_other_green_error": 4.190174326465927
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 1.8965901848311026,
+          "RGB_MAE": 1.6839281920543872,
+          "green_exact_pct": 23.948374760994266
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 0.9104322527015793,
+          "RGB_MAE": 0.9293086727625381,
+          "green_exact_pct": 23.65960099750623
+        },
+        "transformed_outer": {
+          "green_MAE": 1.8965901848311026,
+          "RGB_MAE": 1.6839281920543872,
+          "green_exact_pct": 23.948374760994266
+        }
+      },
+      {
+        "panel": 8,
+        "predicted": "COWLS-jwst-17-17.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          2.086998087954111,
+          "COWLS-jwst-17-17.png"
+        ],
+        "full_ring_green_next_rival": [
+          3.463193116634799,
+          "cosmos_jw01727-o140_t104_nircam_clear-150.10670721619695-1.8792895241355392.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 6.028112449799197,
+            "best_other_green_error": 7.133333333333334
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.091566265060241,
+            "best_other_green_error": 2.6963855421686747
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.1188589540412044,
+            "best_other_green_error": 2.3486529318541995
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.1178024300052827,
+            "best_other_green_error": 2.668251452720549
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 2.086998087954111,
+          "RGB_MAE": 1.9384427448480985,
+          "green_exact_pct": 22.27533460803059
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 1.0734621778886118,
+          "RGB_MAE": 1.1411402050429482,
+          "green_exact_pct": 24.137572734829593
+        },
+        "transformed_outer": {
+          "green_MAE": 2.086998087954111,
+          "RGB_MAE": 1.9384427448480985,
+          "green_exact_pct": 22.27533460803059
+        }
+      },
+      {
+        "panel": 9,
+        "predicted": "COWLS-jwst-17-19.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          2.1018164435946463,
+          "COWLS-jwst-17-19.png"
+        ],
+        "full_ring_green_next_rival": [
+          15.051943913320587,
+          "astrodeep_jw01837-o003_t003_nircam_clear-150.119053-2.324507.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 6.531726907630522,
+            "best_other_green_error": 10.461847389558233
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0072289156626506,
+            "best_other_green_error": 22.316465863453814
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9920760697305864,
+            "best_other_green_error": 6.536185948230322
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.017960908610671,
+            "best_other_green_error": 5.687797147385103
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 2.1018164435946463,
+          "RGB_MAE": 14.036275759507117,
+          "green_exact_pct": 23.932441045251753
+        },
+        "jpeg_or_channel_rule": "red_blue_swap",
+        "transformed_inner": {
+          "green_MAE": 0.9651911886949294,
+          "RGB_MAE": 1.0223053477417567,
+          "green_exact_pct": 25.010390689941815
+        },
+        "transformed_outer": {
+          "green_MAE": 2.1018164435946463,
+          "RGB_MAE": 1.7796367112810707,
+          "green_exact_pct": 23.932441045251753
+        }
+      },
+      {
+        "panel": 10,
+        "predicted": "COWLS-jwst-17-23.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          2.0274059910771194,
+          "COWLS-jwst-17-23.png"
+        ],
+        "full_ring_green_next_rival": [
+          3.81421287444232,
+          "cosmos_jw01727-o146_t128_nircam_clear-150.19857069491073-1.8397944520315423.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 6.151004016064257,
+            "best_other_green_error": 7.681124497991968
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0281124497991967,
+            "best_other_green_error": 4.035341365461847
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0206022187004755,
+            "best_other_green_error": 2.2646592709984152
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9793977812995246,
+            "best_other_green_error": 2.675118858954041
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 2.0274059910771194,
+          "RGB_MAE": 1.7932865944338219,
+          "green_exact_pct": 25.637348629700448
+        },
+        "jpeg_or_channel_rule": "plain",
+        "transformed_inner": {
+          "green_MAE": 0.9825436408977556,
+          "RGB_MAE": 1.0213009143807148,
+          "green_exact_pct": 25.363674147963422
+        },
+        "transformed_outer": {
+          "green_MAE": 2.0274059910771194,
+          "RGB_MAE": 1.7932865944338219,
+          "green_exact_pct": 25.637348629700448
+        }
+      },
+      {
+        "panel": 11,
+        "predicted": "COWLS-jwst-17-24.png",
+        "full_ring_green_rank": 1,
+        "full_ring_green_best": [
+          0.9993626513702996,
+          "COWLS-jwst-17-24.png"
+        ],
+        "full_ring_green_next_rival": [
+          2.494263862332696,
+          "cosmos_jw01727-o152_t152_nircam_clear-150.3305261317461-1.813614220957787.png"
+        ],
+        "sectors": [
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0016064257028112,
+            "best_other_green_error": 2.5349397590361447
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 1.0457831325301206,
+            "best_other_green_error": 2.870682730923695
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9809825673534073,
+            "best_other_green_error": 2.3370311674590596
+          },
+          {
+            "locked_rank": 1,
+            "locked_green_error": 0.9857369255150554,
+            "best_other_green_error": 2.3771790808240887
+          }
+        ],
+        "baseline_outer": {
+          "green_MAE": 0.9993626513702996,
+          "RGB_MAE": 20.36530698958997,
+          "green_exact_pct": 24.31485022307202
+        },
+        "jpeg_or_channel_rule": "red_blue_swap",
+        "transformed_inner": {
+          "green_MAE": 1.013715710723192,
+          "RGB_MAE": 1.185231366029371,
+          "green_exact_pct": 24.70906068162926
+        },
+        "transformed_outer": {
+          "green_MAE": 0.9993626513702996,
+          "RGB_MAE": 1.1492458041215212,
+          "green_exact_pct": 24.31485022307202
+        }
+      }
+    ],
+    "summary": {
+      "whole_ring_rank1": 11,
+      "sectors_rank1": 44,
+      "all_sectors_rank1_panels": 11,
+      "ring_pixels": 6276,
+      "sector_pixels": [
+        1245,
+        1245,
+        1893,
+        1893
+      ],
+      "nominal_labels_recovered": 0,
+      "release_candidates": 77,
+      "source_model_weights_recovered": false
+    },
+    "author_label_positions": {
+      "source_url": "https://zenodo.org/records/19147582/files/lenses_confirmed.csv",
+      "sha256": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+      "source_rows": 69,
+      "join": {
+        "1": {
+          "file": "COWLS-jwst-17-2.png",
+          "source_ra": 149.821462,
+          "source_dec": 1.906873,
+          "nearest_cowls": "COSJ095917+015424",
+          "offset_arcsec": 0.0007108928726952965,
+          "next_cowls_offset_arcsec": 270.3168786136956,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-2.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-2.png",
+            "RA": "149.821462",
+            "DEC": "1.906873",
+            "CATALOGUE": "COWLS",
+            "zspec": "",
+            "zphot": "1.252",
+            "Identified": "True",
+            "ID": "COSJ095917+015424",
+            "voted_class": "Class A.",
+            "zlens": "1.252",
+            "our_ID": "J000149.821+00001.907"
+          }
+        },
+        "2": {
+          "file": "COWLS-jwst-17-4.png",
+          "source_ra": 149.840689,
+          "source_dec": 2.110653,
+          "nearest_cowls": "COSJ095921+020638",
+          "offset_arcsec": 0.002307065350130724,
+          "next_cowls_offset_arcsec": 357.1077696877577,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-4.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-4.png",
+            "RA": "149.840689",
+            "DEC": "2.110653",
+            "CATALOGUE": "COWLS",
+            "zspec": "0.469",
+            "zphot": "",
+            "Identified": "True",
+            "ID": "COSJ095921+020638",
+            "voted_class": "Class A.",
+            "zlens": "0.469",
+            "our_ID": "J000149.841+00002.111"
+          }
+        },
+        "3": {
+          "file": "COWLS-jwst-17-5.png",
+          "source_ra": 149.96143,
+          "source_dec": 2.349412,
+          "nearest_cowls": "COSJ095950+022057",
+          "offset_arcsec": 0.0020045731747258067,
+          "next_cowls_offset_arcsec": 140.805264011158,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-5.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-5.png",
+            "RA": "149.96143",
+            "DEC": "2.349412",
+            "CATALOGUE": "COWLS",
+            "zspec": "0.939",
+            "zphot": "",
+            "Identified": "True",
+            "ID": "COSJ095950+022057",
+            "voted_class": "Class A.",
+            "zlens": "0.939",
+            "our_ID": "J000149.961+00002.349"
+          }
+        },
+        "4": {
+          "file": "COWLS-jwst-17-6.png",
+          "source_ra": 149.974678,
+          "source_dec": 2.555446,
+          "nearest_cowls": "COSJ095953+023319",
+          "offset_arcsec": 0.0013541456121684684,
+          "next_cowls_offset_arcsec": 298.6927811910873,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-6.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-6.png",
+            "RA": "149.974678",
+            "DEC": "2.555446",
+            "CATALOGUE": "COWLS",
+            "zspec": "0.731",
+            "zphot": "",
+            "Identified": "True",
+            "ID": "COSJ095953+023319",
+            "voted_class": "Class A.",
+            "zlens": "0.731",
+            "our_ID": "J000149.975+00002.555"
+          }
+        },
+        "5": {
+          "file": "COWLS-jwst-17-9.png",
+          "source_ra": 150.055775,
+          "source_dec": 2.573347,
+          "nearest_cowls": "COSJ100013+023424",
+          "offset_arcsec": 0.0011794996527019256,
+          "next_cowls_offset_arcsec": 298.6913785203977,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-9.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-9.png",
+            "RA": "150.055775",
+            "DEC": "2.573347",
+            "CATALOGUE": "COWLS",
+            "zspec": "",
+            "zphot": "0.89",
+            "Identified": "True",
+            "ID": "COSJ100013+023424",
+            "voted_class": "Class A.",
+            "zlens": "0.89",
+            "our_ID": "J000150.056+00002.573"
+          }
+        },
+        "6": {
+          "file": "COWLS-jwst-17-11.png",
+          "source_ra": 150.076935,
+          "source_dec": 2.360757,
+          "nearest_cowls": "COSJ100018+022138",
+          "offset_arcsec": 0.0017791013724125628,
+          "next_cowls_offset_arcsec": 120.64546877526242,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-11.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-11.png",
+            "RA": "150.076935",
+            "DEC": "2.360757",
+            "CATALOGUE": "COWLS",
+            "zspec": "1.53",
+            "zphot": "",
+            "Identified": "True",
+            "ID": "COSJ100018+022138",
+            "voted_class": "Class A.",
+            "zlens": "1.53",
+            "our_ID": "J000150.077+00002.361"
+          }
+        },
+        "7": {
+          "file": "COWLS-jwst-17-16.png",
+          "source_ra": 150.100467,
+          "source_dec": 1.893029,
+          "nearest_cowls": "COSJ100024+015334",
+          "offset_arcsec": 0.0013800683734957644,
+          "next_cowls_offset_arcsec": 54.32856619385541,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-16.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-16.png",
+            "RA": "150.100467",
+            "DEC": "1.893029",
+            "CATALOGUE": "COWLS",
+            "zspec": "",
+            "zphot": "2.02",
+            "Identified": "True",
+            "ID": "COSJ100024+015334",
+            "voted_class": "Class A.",
+            "zlens": "2.02",
+            "our_ID": "J000150.100+00001.893"
+          }
+        },
+        "8": {
+          "file": "COWLS-jwst-17-17.png",
+          "source_ra": 150.106708,
+          "source_dec": 1.879287,
+          "nearest_cowls": "COSJ100025+015245",
+          "offset_arcsec": 0.0005155465287286109,
+          "next_cowls_offset_arcsec": 54.32977360194417,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-17.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-17.png",
+            "RA": "150.106708",
+            "DEC": "1.879287",
+            "CATALOGUE": "COWLS",
+            "zspec": "",
+            "zphot": "2.449",
+            "Identified": "True",
+            "ID": "COSJ100025+015245",
+            "voted_class": "Class A.",
+            "zlens": "2.449",
+            "our_ID": "J000150.107+00001.879"
+          }
+        },
+        "9": {
+          "file": "COWLS-jwst-17-19.png",
+          "source_ra": 150.119067,
+          "source_dec": 2.324503,
+          "nearest_cowls": "COSJ100028+021928",
+          "offset_arcsec": 0.0010416668559675986,
+          "next_cowls_offset_arcsec": 119.87053619289486,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-19.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-19.png",
+            "RA": "150.119067",
+            "DEC": "2.324503",
+            "CATALOGUE": "COWLS",
+            "zspec": "0.604",
+            "zphot": "",
+            "Identified": "True",
+            "ID": "COSJ100028+021928",
+            "voted_class": "Class A.",
+            "zlens": "0.604",
+            "our_ID": "J000150.119+00002.325"
+          }
+        },
+        "10": {
+          "file": "COWLS-jwst-17-23.png",
+          "source_ra": 150.198584,
+          "source_dec": 1.839785,
+          "nearest_cowls": "COSJ100047+015023",
+          "offset_arcsec": 0.0016210941112219245,
+          "next_cowls_offset_arcsec": 359.8693907449252,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-23.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-23.png",
+            "RA": "150.198584",
+            "DEC": "1.839785",
+            "CATALOGUE": "COWLS",
+            "zspec": "0.8932",
+            "zphot": "",
+            "Identified": "True",
+            "ID": "COSJ100047+015023",
+            "voted_class": "Class A.",
+            "zlens": "0.8932",
+            "our_ID": "J000150.199+00001.840"
+          }
+        },
+        "11": {
+          "file": "COWLS-jwst-17-24.png",
+          "source_ra": 150.330526,
+          "source_dec": 1.813616,
+          "nearest_cowls": "COSJ100119+014849",
+          "offset_arcsec": 0.0009609865290184657,
+          "next_cowls_offset_arcsec": 484.00619264071355,
+          "selected_author_row": {
+            "filename": "COWLS-jwst-17-24.png",
+            "label": "anomaly",
+            "filename_before": "COWLS-jwst-17-24.png",
+            "RA": "150.330526",
+            "DEC": "1.813616",
+            "CATALOGUE": "COWLS",
+            "zspec": "",
+            "zphot": "",
+            "Identified": "True",
+            "ID": "COSJ100119+014849",
+            "voted_class": "Class A.",
+            "zlens": "",
+            "our_ID": "J000150.331+00001.814"
+          }
+        }
+      }
+    },
+    "receipt_sha256": "0829fabe886136fc882d1d775dca4072d101c36be88aeae5c0ece564103b1f9b",
+    "zip_sha256": "d664080a6acee25e7eed22ab0b46799d62542b32d85abfe3d4a4ed5177fcf4c6"
+  },
+  "exposure_policy": [
+    {
+      "panel": 1,
+      "release_filename": "COWLS-jwst-17-2.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ095917+015424",
+      "source_id": "COSJ095917+015424",
+      "author_RA_deg": 149.821462,
+      "author_DEC_deg": 1.906873,
+      "author_to_cowls_offset_arcsec": 0.0007108928726952965,
+      "release_image_sha256": "386fd5cc7893123e905b7330bcea5ef1af6b703f6db896dfe0b7f96e3ec6bb8e",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 2,
+      "release_filename": "COWLS-jwst-17-4.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ095921+020638",
+      "source_id": "COSJ095921+020638",
+      "author_RA_deg": 149.840689,
+      "author_DEC_deg": 2.110653,
+      "author_to_cowls_offset_arcsec": 0.002307065350130724,
+      "release_image_sha256": "579a9212ab1861a1250ee48fe9e52b03b9d66eadfbdb6ada0ece720d1655891b",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 3,
+      "release_filename": "COWLS-jwst-17-5.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ095950+022057",
+      "source_id": "COSJ095950+022057",
+      "author_RA_deg": 149.96143,
+      "author_DEC_deg": 2.349412,
+      "author_to_cowls_offset_arcsec": 0.0020045731747258067,
+      "release_image_sha256": "4fe6c4c7700fb8785d462455b2c7625a64b9e16ddbd49d900824efc00525042f",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 4,
+      "release_filename": "COWLS-jwst-17-6.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ095953+023319",
+      "source_id": "COSJ095953+023319",
+      "author_RA_deg": 149.974678,
+      "author_DEC_deg": 2.555446,
+      "author_to_cowls_offset_arcsec": 0.0013541456121684684,
+      "release_image_sha256": "c2d6d2aa41105073b0b4b17a8c87f915edb9ca482874b4fae88ecc982292953f",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 5,
+      "release_filename": "COWLS-jwst-17-9.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ100013+023424",
+      "source_id": "COSJ100013+023424",
+      "author_RA_deg": 150.055775,
+      "author_DEC_deg": 2.573347,
+      "author_to_cowls_offset_arcsec": 0.0011794996527019256,
+      "release_image_sha256": "79e81703608c2982458498cc534734c634ad01bfd8ef577fd5d8aaff6aa329d0",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 6,
+      "release_filename": "COWLS-jwst-17-11.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ100018+022138",
+      "source_id": "COSJ100018+022138",
+      "author_RA_deg": 150.076935,
+      "author_DEC_deg": 2.360757,
+      "author_to_cowls_offset_arcsec": 0.0017791013724125628,
+      "release_image_sha256": "9033533c8638de25eea47c44be10fb77126eca2751b63fc4f6a60232419777b3",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 7,
+      "release_filename": "COWLS-jwst-17-16.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ100024+015334",
+      "source_id": "COSJ100024+015334",
+      "author_RA_deg": 150.100467,
+      "author_DEC_deg": 1.893029,
+      "author_to_cowls_offset_arcsec": 0.0013800683734957644,
+      "release_image_sha256": "423cfdb7231810f9a4b7b0920766c5f5bffdeb2978d64e8975e3ac5c4f300b09",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 8,
+      "release_filename": "COWLS-jwst-17-17.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ100025+015245",
+      "source_id": "COSJ100025+015245",
+      "author_RA_deg": 150.106708,
+      "author_DEC_deg": 1.879287,
+      "author_to_cowls_offset_arcsec": 0.0005155465287286109,
+      "release_image_sha256": "0389cda1ac48dd7f933a5eb10b65f33aea7a619037ffb44e8d65962ce2275cfc",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 9,
+      "release_filename": "COWLS-jwst-17-19.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ100028+021928",
+      "source_id": "COSJ100028+021928",
+      "author_RA_deg": 150.119067,
+      "author_DEC_deg": 2.324503,
+      "author_to_cowls_offset_arcsec": 0.0010416668559675986,
+      "release_image_sha256": "43dad8795cd951d64af735c983115886f6d6dd1ef0d9c9973e91f1ee0051ea78",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 10,
+      "release_filename": "COWLS-jwst-17-23.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ100047+015023",
+      "source_id": "COSJ100047+015023",
+      "author_RA_deg": 150.198584,
+      "author_DEC_deg": 1.839785,
+      "author_to_cowls_offset_arcsec": 0.0016210941112219245,
+      "release_image_sha256": "6e7a36203ed0ef00f3ee238ce424f7c900097ff0eb95363a9458f7841293e4ad",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    },
+    {
+      "panel": 11,
+      "release_filename": "COWLS-jwst-17-24.png",
+      "source_qualified_id": "cowls-ii-m25:COSJ100119+014849",
+      "source_id": "COSJ100119+014849",
+      "author_RA_deg": 150.330526,
+      "author_DEC_deg": 1.813616,
+      "author_to_cowls_offset_arcsec": 0.0009609865290184657,
+      "release_image_sha256": "18c7000ae543439e8d7180669a07c76b79d0d20bb887d968f55b6df2e4d8676e",
+      "scope": "published_figure3_prior_author_exposure",
+      "eligible_for_independent_holdout": false,
+      "exact_historical_training_bytes_verified": false
+    }
+  ],
+  "labels_added": 0,
+  "model_fit": false,
+  "full_release_scored": false
+}

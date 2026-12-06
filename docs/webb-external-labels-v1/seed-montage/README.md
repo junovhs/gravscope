@@ -1,0 +1,5 @@
+# Published seed-figure reproducibility
+
+See [the report](../DIMA-SEED-PROVENANCE.md) and [input inventory](../dima-montage-inputs.json). The acquisition script reuses a locally checksum-verified 40.8 GB release cache and a pinned archive block manifest. It deliberately never downloads the archive. The original figure can be fetched at the report's exact arXiv URL. Use the released archive to reconstruct the 77 input PNGs by exact relative filenames from the inventory, and use the named COWLS PNG URLs and hashes listed there. Preserve the image filenames and each original hash.
+
+The SHA-pinned input directory has `figure.png`, `release/`, `named/`, and the acquisition `receipt.json`. Python dependencies: NumPy 2.2.6, Pillow 11.3.0 and SciPy 1.15.3. For each separate comparison, populate `montage-comparison-in/`, then run one of the three `compare_seed_*.py` scripts from a clean working directory. Each writes its receipt under `montage-comparison-out/`. The three comparisons are stages of one reconstruction and are not independent estimates of model performance.
