@@ -104,39 +104,63 @@
 
       <div class="panel-block">
         <div class="block-head">
-          <h2>Palette &amp; Auto</h2>
-          <button id="btn-autobalance" class="quiet-btn" type="button">Auto-Balance</button>
-        </div>
-        <div id="palette-grid" class="palette-grid" role="group" aria-label="Color palette"></div>
-      </div>
-
-      <div class="panel-block">
-        <div class="block-head">
           <h2>Observation Layers</h2>
           <span id="wcs-summary" class="mono-pill">WCS Ready</span>
         </div>
+        <p class="layer-hint">Top of stack draws on top. Drag layers or use ↑ / ↓ to reorder.</p>
         <div id="layer-list" class="layer-list"></div>
       </div>
 
       <div class="panel-block">
         <div class="block-head">
-          <h2>Tone &amp; Color</h2>
-          <button id="btn-reset" class="quiet-btn" type="button">Reset</button>
+          <h2>Controls</h2>
+          <div class="inline-actions">
+            <button id="btn-autobalance" class="quiet-btn" type="button">Auto-Balance</button>
+            <button id="btn-reset" class="quiet-btn" type="button">Reset</button>
+          </div>
         </div>
-        <div id="sliders" class="sliders"></div>
-      </div>
+        <div id="instrument-tabs" class="instrument-tabs" role="tablist" aria-label="Control sections">
+          <button type="button" class="inst-tab" data-panel="tone" aria-pressed="true">Tone</button>
+          <button type="button" class="inst-tab" data-panel="color" aria-pressed="false">Color</button>
+          <button type="button" class="inst-tab" data-panel="thermal" aria-pressed="false" hidden>Thermal</button>
+          <button type="button" class="inst-tab" data-panel="radio" aria-pressed="false" hidden>Radio</button>
+          <button type="button" class="inst-tab" data-panel="xray" aria-pressed="false" hidden>X-ray</button>
+          <button type="button" class="inst-tab" data-panel="credit" aria-pressed="false">Credit</button>
+        </div>
 
-      <div class="panel-block">
-        <div class="block-head">
-          <h2>Credit &amp; Provenance</h2>
-          <label class="inline-check"><input id="credit-enabled" type="checkbox" checked /> Burn on PNG</label>
+        <div id="panel-tone" class="tab-panel">
+          <div id="sliders-tone" class="sliders"></div>
         </div>
-        <div class="credit-fields">
-          <label>Title <input id="credit-title" type="text" /></label>
-          <label>Subtitle <input id="credit-subtitle" type="text" /></label>
-          <label>Data Credit <input id="credit-data" type="text" /></label>
-          <label>Processor <input id="credit-processor" type="text" /></label>
-          <button id="btn-copy-credit" class="btn full" type="button">Copy Attribution Text</button>
+
+        <div id="panel-color" class="tab-panel" hidden>
+          <div id="palette-grid" class="palette-grid" role="group" aria-label="Color palette"></div>
+          <div id="sliders-color" class="sliders" style="margin-top:10px"></div>
+        </div>
+
+        <div id="panel-thermal" class="tab-panel" hidden>
+          <div id="sliders-thermal" class="sliders"></div>
+        </div>
+
+        <div id="panel-radio" class="tab-panel" hidden>
+          <div id="sliders-radio" class="sliders"></div>
+        </div>
+
+        <div id="panel-xray" class="tab-panel" hidden>
+          <div id="sliders-xray" class="sliders"></div>
+        </div>
+
+        <div id="panel-credit" class="tab-panel" hidden>
+          <div class="credit-toggles">
+            <label class="inline-check"><input id="credit-preview" type="checkbox" checked /> Live preview</label>
+            <label class="inline-check"><input id="credit-enabled" type="checkbox" checked /> Burn on PNG</label>
+          </div>
+          <div class="credit-fields">
+            <label>Title <input id="credit-title" type="text" /></label>
+            <label>Subtitle <input id="credit-subtitle" type="text" /></label>
+            <label>Data Credit <input id="credit-data" type="text" /></label>
+            <label>Processor <input id="credit-processor" type="text" /></label>
+            <button id="btn-copy-credit" class="btn full" type="button">Copy Attribution Text</button>
+          </div>
         </div>
       </div>
     </aside>

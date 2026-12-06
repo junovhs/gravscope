@@ -203,15 +203,37 @@ function blendRgb(
   ];
 }
 
+function applySat(r: number, g: number, b: number, satPct: number): [number, number, number] {
+  if (satPct === 100) return [r, g, b];
+  const m = satPct / 100;
+  const luma = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  return [
+    Math.max(0, Math.min(1, luma + (r - luma) * m)),
+    Math.max(0, Math.min(1, luma + (g - luma) * m)),
+    Math.max(0, Math.min(1, luma + (b - luma) * m)),
+  ];
+}
+
+function sampleMask(layer: LayerState, x: number, fy: number, w: number, h: number): number {
+  if (!layer.mask) return 1;
+  const mx = w === layer.previewWidth ? x : Math.min(layer.previewWidth - 1, Math.floor((x / w) * layer.previewWidth));
+  const my = h === layer.previewHeight ? fy : Math.min(layer.previewHeight - 1, Math.floor((fy / h) * layer.previewHeight));
+  const v = layer.mask[my * layer.previewWidth + mx];
+  return layer.maskInverted ? 1 - v : v;
+}
+
 /**
  * Composite all active layers into a top-down RGBA canvas buffer and 256-bin luma histogram.
+ * Index 0 in `layers` is the TOP layer (composited LAST over everything below it).
+ * When `usePreview` is true, renders from the fast working-resolution preview buffers.
  */
 export function renderComposite(
   layers: LayerState[],
   width: number,
   height: number,
   grade: GradeParams,
-  compareLinear = false
+  compareLinear = false,
+  usePreview = false
 ): { rgba: Uint8ClampedArray; histogram: Uint32Array } {
   const rgba = new Uint8ClampedArray(width * height * 4);
   const histogram = new Uint32Array(256);
@@ -243,63 +265,97 @@ export function renderComposite(
       let b = 0;
 
       if (useForaxxMath && haLayer && oiiiLayer) {
-        const ha = stretchPixel(haLayer.alignedValues[idx], haLayer.stats, haLayer.blackOffset, haLayer.gain, grade, false) * haLayer.opacity;
-        const o3 = stretchPixel(oiiiLayer.alignedValues[idx], oiiiLayer.stats, oiiiLayer.blackOffset, oiiiLayer.gain, grade, false) * oiiiLayer.opacity;
-        const s2 = siiLayer
-          ? stretchPixel(siiLayer.alignedValues[idx], siiLayer.stats, siiLayer.blackOffset, siiLayer.gain, grade, false) * siiLayer.opacity
+        const haBuf = usePreview ? haLayer.previewValues : haLayer.alignedValues;
+        const o3Buf = usePreview ? oiiiLayer.previewValues : oiiiLayer.alignedValues;
+        const s2Buf = siiLayer ? (usePreview ? siiLayer.previewValues : siiLayer.alignedValues) : null;
+        const ha = stretchPixel(haBuf[idx], haLayer.stats, haLayer.blackOffset, haLayer.gain, grade, false) * haLayer.opacity;
+        const o3 = stretchPixel(o3Buf[idx], oiiiLayer.stats, oiiiLayer.blackOffset, oiiiLayer.gain, grade, false) * oiiiLayer.opacity;
+        const s2 = siiLayer && s2Buf
+          ? stretchPixel(s2Buf[idx], siiLayer.stats, siiLayer.blackOffset, siiLayer.gain, grade, false) * siiLayer.opacity
           : ha * 0.65;
-        // Classic Foraxx dynamic narrowband mixing
         const t = Math.pow(Math.max(0, Math.min(1, o3)), 1 - Math.max(0, Math.min(1, o3)));
         r = Math.min(1, t * s2 + (1 - t) * ha);
         g = Math.min(1, (ha * o3) ** 0.5 * 0.85 + o3 * 0.35);
         b = Math.min(1, o3 * 1.05);
       } else {
-        for (let li = 0; li < active.length; li++) {
+        // Composite BOTTOM-TO-TOP so index 0 in the layer list is the TOP layer!
+        for (let li = active.length - 1; li >= 0; li--) {
           const layer = active[li];
-          const s = stretchPixel(
-            layer.alignedValues[idx],
+          const buf = usePreview ? layer.previewValues : layer.alignedValues;
+          const rawVal = buf[idx];
+
+          const isThermal = layer.overlayKind === "thermal" || layer.colormap === "thermal-fire";
+          const isRadio = layer.overlayKind === "radio" || layer.role === "radio";
+          const isXray = layer.overlayKind === "xray" || layer.role === "xray";
+
+          let extraFloor = 0;
+          if (isThermal) extraFloor = grade.thermalFloor;
+          else if (isRadio) extraFloor = grade.radioFloor;
+          else if (isXray) extraFloor = grade.xrayFloor;
+
+          let s = stretchPixel(
+            rawVal,
             layer.stats,
-            layer.blackOffset,
+            layer.blackOffset + extraFloor,
             layer.gain,
             grade,
             compareLinear
           );
           if (s <= 0) continue;
 
-          let lr = s * layer.color[0];
-          let lg = s * layer.color[1];
-          let lb = s * layer.color[2];
-
-          // Observatory plasma, X-ray & thermal blackbody ramps
+          // Apply dedicated per-kind gamma/contrast independently of base Tone controls
           if (!compareLinear) {
-            if (layer.colormap === "thermal-fire" || layer.overlayKind === "thermal") {
-              // Deep ember red -> molten orange -> incandescent yellow-white hot core
-              const s2 = s * s;
-              const s3 = s2 * s;
-              lr = Math.min(1, s * 1.15 + s2 * 0.2);
-              lg = Math.min(1, s2 * 0.78 + s3 * 0.25);
-              lb = Math.min(1, s3 * 0.65);
-            } else if (grade.palette === "observatory") {
-              if (layer.role === "radio") {
-                const core = s * s;
-                lr = Math.min(1, s * 0.16 + core * 0.84);
-                lg = Math.min(1, s * 0.68 + core * 0.32);
-                lb = Math.min(1, s * 1.0 + core * 0.1);
-              } else if (layer.role === "xray") {
-                const core = s * s;
-                lr = Math.min(1, s * 0.95 + core * 0.1);
-                lg = Math.min(1, s * 0.12 + core * 0.52);
-                lb = Math.min(1, s * 0.22 + core * 0.18);
+            if (isThermal && grade.thermalGamma !== 100) {
+              s = Math.pow(s, 100 / grade.thermalGamma);
+            } else if (isRadio && grade.radioGamma !== 100) {
+              s = Math.pow(s, 100 / grade.radioGamma);
+            } else if (isXray) {
+              if (grade.xrayGamma !== 100) s = Math.pow(s, 100 / grade.xrayGamma);
+              if (grade.xrayContrast !== 0) {
+                s = Math.max(0, Math.min(1, 0.5 + (s - 0.5) * (1 + grade.xrayContrast / 70)));
               }
             }
           }
 
-          [r, g, b] = blendRgb(r, g, b, lr, lg, lb, s, layer.blendMode, layer.opacity);
+          let lr = s * layer.color[0];
+          let lg = s * layer.color[1];
+          let lb = s * layer.color[2];
+
+          // Dedicated multi-wavelength ramps (Thermal blackbody lava, Radio plasma spine, X-ray hot gas)
+          if (!compareLinear) {
+            if (isThermal) {
+              const coreBoost = grade.thermalCore / 100;
+              const s2 = s * s;
+              const s3 = s2 * s;
+              lr = Math.min(1, s * 1.15 + s2 * 0.25);
+              lg = Math.min(1, s2 * (0.45 + 0.55 * coreBoost) + s3 * 0.25);
+              lb = Math.min(1, s3 * (0.25 + 0.65 * coreBoost));
+              [lr, lg, lb] = applySat(lr, lg, lb, grade.thermalSaturation);
+            } else if (isRadio && (grade.palette === "observatory" || layer.colormap === "cyan-ice")) {
+              const spine = Math.max(0, (grade.radioSpine + 45) / 115);
+              const core = s * s * spine;
+              lr = Math.min(1, s * 0.16 + core * 0.84);
+              lg = Math.min(1, s * 0.68 + core * 0.32);
+              lb = Math.min(1, s * 1.0 + core * 0.1);
+              [lr, lg, lb] = applySat(lr, lg, lb, grade.radioSaturation);
+            } else if (isXray && (grade.palette === "observatory" || layer.colormap === "crimson-xray")) {
+              const core = s * s;
+              lr = Math.min(1, s * 0.95 + core * 0.1);
+              lg = Math.min(1, s * 0.12 + core * 0.52);
+              lb = Math.min(1, s * 0.22 + core * 0.18);
+              [lr, lg, lb] = applySat(lr, lg, lb, grade.xraySaturation);
+            }
+          }
+
+          const maskMul = sampleMask(layer, x, fy, width, height);
+          const effOpacity = layer.opacity * maskMul;
+          if (effOpacity <= 0) continue;
+
+          [r, g, b] = blendRgb(r, g, b, lr, lg, lb, s, layer.blendMode, effOpacity);
         }
       }
 
       if (!compareLinear) {
-        // SCNR green-cast reduction (classic SHO finishing step)
         if (scnr > 0) {
           const avgRB = 0.5 * (r + b);
           if (g > avgRB) {
@@ -307,12 +363,10 @@ export function renderComposite(
           }
         }
 
-        // Warmth & tint
         r = Math.max(0, Math.min(1, r * (1 + warmthShift) * (1 + tintShift * 0.35)));
         g = Math.max(0, Math.min(1, g * (1 - tintShift * 0.5)));
         b = Math.max(0, Math.min(1, b * (1 - warmthShift) * (1 + tintShift * 0.35)));
 
-        // Saturation
         if (satMul !== 1) {
           const luma = 0.2126 * r + 0.7152 * g + 0.0722 * b;
           r = Math.max(0, Math.min(1, luma + (r - luma) * satMul));

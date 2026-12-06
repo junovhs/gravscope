@@ -13,7 +13,52 @@ export const DEFAULT_GRADE: GradeParams = {
   warmth: 0,
   tint: 0,
   scnrGreen: 0,
+  thermalFloor: 0,
+  thermalGamma: 100,
+  thermalSaturation: 115,
+  thermalCore: 55,
+  radioFloor: 0,
+  radioGamma: 100,
+  radioSaturation: 105,
+  radioSpine: 20,
+  xrayFloor: 0,
+  xrayGamma: 100,
+  xraySaturation: 105,
+  xrayContrast: 0,
 };
+
+/**
+ * Downsample a Float32Array plane to <= maxEdge pixels on the long side for instant 60fps preview.
+ * Export PNG always uses the full-resolution alignedValues buffer.
+ */
+export function buildPreviewPlane(
+  values: Float32Array,
+  width: number,
+  height: number,
+  maxEdge = 860
+): { values: Float32Array; width: number; height: number } {
+  const maxDim = Math.max(width, height);
+  if (maxDim <= maxEdge) {
+    return { values, width, height };
+  }
+  const scale = maxEdge / maxDim;
+  const pw = Math.max(2, Math.round(width * scale));
+  const ph = Math.max(2, Math.round(height * scale));
+  const out = new Float32Array(pw * ph);
+  const stepX = width / pw;
+  const stepY = height / ph;
+
+  for (let py = 0; py < ph; py++) {
+    const sy = Math.min(height - 1, Math.floor((py + 0.5) * stepY));
+    const srcRow = sy * width;
+    const dstRow = py * pw;
+    for (let px = 0; px < pw; px++) {
+      const sx = Math.min(width - 1, Math.floor((px + 0.5) * stepX));
+      out[dstRow + px] = values[srcRow + sx];
+    }
+  }
+  return { values: out, width: pw, height: ph };
+}
 
 /**
  * Compute robust sigma-clipped statistics (median, MAD sigma, percentiles) on a Float32Array.
