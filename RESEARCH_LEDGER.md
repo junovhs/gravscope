@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 10:30 p.m. PST — check published Euclid metadata and finish the CL8 component inventory
+- [Euclid ZIP directory, sampled JSON, and CL8 receipt](docs/webb-external-labels-v1/Q1-UNSUCCESS-AND-CL8.md): 144 Euclid object folders, 12 CRC-verified JSONs from six folders, no classification in sampled JSON. No PNG/FITS payload requested. CL8's nine FITS members exhaust the deposited content and contain no separate component region; the arc remains unassigned. No grades transferred to Webb, labels admitted, model fit or scores. Kept the owner's MRC viewer changes intact.
+
 ## 2026-12-05, 9:30 p.m. PST — verify CEERS shutter geometry and audit the four CL8 cutouts
 - [Exact DAWN IDs, shutter geometry, and CL8 FITS extension receipts](docs/webb-external-labels-v1/CL8-WCS-DAWN.md): two distinct merged-object IDs, nine valid source shutters, and no celestial coordinate axes in any of the four author cutouts. The identical PEARLS response explicitly reports no v4 extraction in its queried box. No spectrum downloads, component associations, label admissions, fit or scores. Preserved the owner's MRC 0600−399 site commits without edits.
 - [Independent Webb coordinate registration](docs/webb-external-labels-v1/CL8-REFERENCE-REGISTRATION.md): two 480 × 480 DAWN references, each with 230,400 eligible SCI/WHT pixels. Two separately fitted transforms agree within 0.063″ at three positions and pass the fixed cross-band and translated-control gates. A published arc footprint is still needed. No labels, model fit or scoring.

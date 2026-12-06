@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T05:32:59.287Z",
-  "valid_until": "2026-12-06T06:50:00.000Z",
+  "observed_at": "2026-12-06T06:24:49.277Z",
+  "valid_until": "2026-12-06T07:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Match published CEERS components to spectra",
+      "title": "Find independent, traceable training controls",
       "state": "queued",
-      "detail": "Two-filter coordinate registration passed. Next: verify whether the publisher's arc region is available; no arc association yet."
+      "detail": "Euclid’s mixed archive is not a verified negative-label list. The CEERS arc remains unassigned without its published component region."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked the 144-object Euclid archive for explicit labels",
+      "detail": "Full directory and 12 JSON files checked. The sampled NEG names encode sky position; no vetted Webb labels were added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/Q1-UNSUCCESS-AND-CL8.md",
+      "at": "2026-12-06T06:24:49.277Z"
+    },
     {
       "title": "Aligned two Webb filters to the original CEERS cutouts",
       "detail": "Both independent fits agree within 0.063″ at three positions. The published arc still needs a component match; no labels added.",
@@ -50,12 +56,6 @@
       "detail": "All ten DESI positions returned zero public NIRCam Level 3 matches in the 20″ cones. The repeated control returned all four expected bands. No labels added.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DESI-FOUNDRY-II-METADATA.md",
       "at": "2026-12-06T04:24:56.607Z"
-    },
-    {
-      "title": "The current Webb mosaics aren’t the versions used in the paper",
-      "detail": "All four were processed in September; the May paper used earlier files. Public version lists expose no older entries for these keys.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-CURRENT-MOSAIC-HEADERS.md",
-      "at": "2026-12-06T03:27:26.793Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T06:30:00.000Z",
-  "next_wake": "2026-12-06T06:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T07:30:00.000Z",
+  "next_wake": "2026-12-06T07:30:00.000Z"
 }

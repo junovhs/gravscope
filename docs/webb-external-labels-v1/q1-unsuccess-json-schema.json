@@ -1,0 +1,512 @@
+{
+  "archive_total": 315674226,
+  "checked_at": "2026-12-06T06:24:02.485440+00:00",
+  "eligible_folders_no_prefix": 49,
+  "eligible_folders_prefix_NEG": 81,
+  "fits_or_png_members_requested": 0,
+  "label_admissions": 0,
+  "read_receipts": [
+    {
+      "bytes": 128439,
+      "content_length": "128439",
+      "content_range": "bytes 315545765-315674203/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "315545765-315674203",
+      "sha256": "6ce584ee15aad350c0f61f3b3a0e1206c3431b3443611c713876b23f675d8dfb",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 1975531-1975560/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "1975531-1975560",
+      "sha256": "88c314fbe998d5e7e70adade8af7c177334e7721c9487c43b3e3f4c9b4fa4e9e",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 1976898-1976927/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "1976898-1976927",
+      "sha256": "2b77ccd0ddc126fe765e406442d87c04c61286e77a5b05a8538966e6d37aa599",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 102508736-102508765/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "102508736-102508765",
+      "sha256": "5469cb5b6004b61362d31490b0c61d78be952aa633556dbf2271ff1ef12244a1",
+      "status": 206
+    },
+    {
+      "bytes": 325,
+      "content_length": "325",
+      "content_range": "bytes 1976928-1977252/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "1976928-1977252",
+      "sha256": "d4ffd5c668f54f517f82105eb15957a170cef0a53c98e2339b99b44ef41165e3",
+      "status": 206
+    },
+    {
+      "bytes": 224,
+      "content_length": "224",
+      "content_range": "bytes 1975561-1975784/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "1975561-1975784",
+      "sha256": "56b88fd94945a799dee05499338efa95f742058aa879577cf15f8107ac437e68",
+      "status": 206
+    },
+    {
+      "bytes": 225,
+      "content_length": "225",
+      "content_range": "bytes 102508766-102508990/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "102508766-102508990",
+      "sha256": "72013afa3a294f37c5cd12148cb414f6ecba43d2362f0113ab5ae62cfe0d3a43",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 102510146-102510175/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "102510146-102510175",
+      "sha256": "57e27d7175939e3d9733d19baa191c927275fa91ecd0b5c20e8f09abc0eba477",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 199090197-199090226/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "199090197-199090226",
+      "sha256": "6e943e0c5bf021cbd75efd336055e74b5d139e239d111e9402ccc86dbd0d6772",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 199091613-199091642/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "199091613-199091642",
+      "sha256": "51891e82112230db9901521f242f18243cfe111afcd6add1479b60d76a1a66e6",
+      "status": 206
+    },
+    {
+      "bytes": 215,
+      "content_length": "215",
+      "content_range": "bytes 199090227-199090441/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "199090227-199090441",
+      "sha256": "908535d94c9ac358c0c2c428108a851d511cafb02c512d7d8918c286390333ab",
+      "status": 206
+    },
+    {
+      "bytes": 328,
+      "content_length": "328",
+      "content_range": "bytes 102510176-102510503/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "102510176-102510503",
+      "sha256": "9d51d13c651031208bc49abb8ddaf12b35d01fc76717ef61ac96e2ed6dff1b75",
+      "status": 206
+    },
+    {
+      "bytes": 326,
+      "content_length": "326",
+      "content_range": "bytes 199091643-199091968/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "199091643-199091968",
+      "sha256": "0db25f19c7b35d1a817b1e3fa4c2c850e77b1ea38a10136c4d75c9ca8e1c42d9",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 201416847-201416876/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "201416847-201416876",
+      "sha256": "42713d63d00a8c17a540628ec871b7968972c5fa91e4f7a4f9eea2555770dcf9",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 201418300-201418329/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "201418300-201418329",
+      "sha256": "89db918577dd3c8e15f2957398aa7c2b74265b28a160baaef3e4e4f7864d882d",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 260126483-260126512/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "260126483-260126512",
+      "sha256": "8b9e3640d18bb1d563155757335dfd923e75695cc0300baf32dae21d9c43ce7a",
+      "status": 206
+    },
+    {
+      "bytes": 215,
+      "content_length": "215",
+      "content_range": "bytes 201416877-201417091/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "201416877-201417091",
+      "sha256": "8420c6ec53451fd4ef65da6c65c949a46a427914b5902848fa4a6f70d26cb268",
+      "status": 206
+    },
+    {
+      "bytes": 328,
+      "content_length": "328",
+      "content_range": "bytes 201418330-201418657/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "201418330-201418657",
+      "sha256": "3c073a8308c32e80ffad1167bbfe69331e170a44f34eff6f3a16fd3a92fd58b2",
+      "status": 206
+    },
+    {
+      "bytes": 208,
+      "content_length": "208",
+      "content_range": "bytes 260126513-260126720/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "260126513-260126720",
+      "sha256": "5e07c45b0da17fa6afd7930fcd506966185ebe8bd54c95f5ca888af4b8e8cf47",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 260127995-260128024/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "260127995-260128024",
+      "sha256": "74def5ef6957ab5044067d417752723d9d3d4d3a96468a287f5e02e32967f9e6",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 315391661-315391690/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "315391661-315391690",
+      "sha256": "5cdecf84be7c7ad909769ec2c3de511d7a2182cfc5400bc914c4e51490a0a1bf",
+      "status": 206
+    },
+    {
+      "bytes": 30,
+      "content_length": "30",
+      "content_range": "bytes 315393130-315393159/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "315393130-315393159",
+      "sha256": "89db918577dd3c8e15f2957398aa7c2b74265b28a160baaef3e4e4f7864d882d",
+      "status": 206
+    },
+    {
+      "bytes": 324,
+      "content_length": "324",
+      "content_range": "bytes 260128025-260128348/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "260128025-260128348",
+      "sha256": "818696cf73c124cd8a6c582b6dd3ee0bb67154ba30bc9ecddcb6d7c6f5f2f89d",
+      "status": 206
+    },
+    {
+      "bytes": 216,
+      "content_length": "216",
+      "content_range": "bytes 315391691-315391906/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "315391691-315391906",
+      "sha256": "ba3d71719643b3caed37a38716c69157b2a86918909e0024f03b89155f06a1ab",
+      "status": 206
+    },
+    {
+      "bytes": 326,
+      "content_length": "326",
+      "content_range": "bytes 315393160-315393485/315674226",
+      "etag": null,
+      "final_url": "https://zenodo.org/records/15025832/files/unsuccess.zip?download=1",
+      "range": "315393160-315393485",
+      "sha256": "90ae96d9e0d12624a9b33c382bdd8102a1e5e926b2ae338915cd02d4fbb322b8",
+      "status": 206
+    }
+  ],
+  "selection": "first, middle and last sorted eligible folder per name stratum, both metadata members",
+  "sampled_keys": {
+    "info.json": [
+      "id_str",
+      "index",
+      "mask_centre",
+      "mask_radius",
+      "target_dec",
+      "target_ra"
+    ],
+    "result.json": [
+      "einstein_radius_lower_3_sigma",
+      "einstein_radius_max_lh",
+      "einstein_radius_median_pdf",
+      "einstein_radius_upper_3_sigma",
+      "vis_magnification",
+      "vis_max_lensed_source_signal_to_noise_ratio",
+      "vis_total_lens_flux",
+      "vis_total_lensed_source_flux",
+      "vis_total_source_flux"
+    ]
+  },
+  "samples": [
+    {
+      "bytes": 224,
+      "crc32": "b12113ae",
+      "decoded": {
+        "id_str": "102019124_NEG572893989502570421",
+        "index": 269,
+        "mask_centre": [
+          0,
+          0
+        ],
+        "mask_radius": 4,
+        "target_dec": "-50.25704215991417",
+        "target_ra": "57.28939899045425"
+      },
+      "deflated_bytes": 141,
+      "header_offset": 1975531,
+      "path": "unsuccess/102019124_NEG572893989502570421/info.json",
+      "sha256": "ccbd35d8319e7d1a5324da847466326c0e1d56eda11c1a0246158303a5207bc5"
+    },
+    {
+      "bytes": 483,
+      "crc32": "1f3d0f95",
+      "decoded": {
+        "einstein_radius_lower_3_sigma": 1.2064214207163726,
+        "einstein_radius_max_lh": 1.2192028018323566,
+        "einstein_radius_median_pdf": 1.214386550750262,
+        "einstein_radius_upper_3_sigma": 1.2445136800431038,
+        "vis_magnification": 2.59623856597758,
+        "vis_max_lensed_source_signal_to_noise_ratio": 5.520916901344511,
+        "vis_total_lens_flux": 412.5056650729306,
+        "vis_total_lensed_source_flux": 4.0773402310445075,
+        "vis_total_source_flux": 2.8190256545259937
+      },
+      "deflated_bytes": 240,
+      "header_offset": 1976898,
+      "path": "unsuccess/102019124_NEG572893989502570421/result.json",
+      "sha256": "ee2e1dee0e13ae7d65517d321cff84ae47f3b05cfee353f4885c158e9532650a"
+    },
+    {
+      "bytes": 224,
+      "crc32": "6da527ee",
+      "decoded": {
+        "id_str": "102022478_NEG615325075470840323",
+        "index": 405,
+        "mask_centre": [
+          0,
+          0
+        ],
+        "mask_radius": 4,
+        "target_dec": "-47.08403232533755",
+        "target_ra": "61.53250755299951"
+      },
+      "deflated_bytes": 142,
+      "header_offset": 102508736,
+      "path": "unsuccess/102022478_NEG615325075470840323/info.json",
+      "sha256": "fbb3631b7f4869622b51ae8a9199e43fe0fa4492bca1e2d0d234adc3c1108f87"
+    },
+    {
+      "bytes": 484,
+      "crc32": "3956da0d",
+      "decoded": {
+        "einstein_radius_lower_3_sigma": 1.455892982912647,
+        "einstein_radius_max_lh": 1.5345341463826434,
+        "einstein_radius_median_pdf": 1.5296277038196524,
+        "einstein_radius_upper_3_sigma": 1.577274695506392,
+        "vis_magnification": 1.9835247482386456,
+        "vis_max_lensed_source_signal_to_noise_ratio": 4.545489468907831,
+        "vis_total_lens_flux": 234.36411037226205,
+        "vis_total_lensed_source_flux": 5.041061799343906,
+        "vis_total_source_flux": 1.8709051743045189
+      },
+      "deflated_bytes": 243,
+      "header_offset": 102510146,
+      "path": "unsuccess/102022478_NEG615325075470840323/result.json",
+      "sha256": "8d4ef0ae9d114eebaa1cab2dbf784795c5c79aca8c268519aeff78754eb320c2"
+    },
+    {
+      "bytes": 211,
+      "crc32": "4fb35dc9",
+      "decoded": {
+        "id_str": "102046761_NEG534264558260612632",
+        "index": 250,
+        "mask_centre": [
+          0,
+          0
+        ],
+        "mask_radius": 4,
+        "target_dec": "-26.06126323",
+        "target_ra": "53.4264558"
+      },
+      "deflated_bytes": 132,
+      "header_offset": 199090197,
+      "path": "unsuccess/102046761_NEG534264558260612632/info.json",
+      "sha256": "26c3802fc50b55fa262e667bb13d7b7597bc9ba47dfc73652c19ffaeaeadcb42"
+    },
+    {
+      "bytes": 484,
+      "crc32": "3cb597c1",
+      "decoded": {
+        "einstein_radius_lower_3_sigma": 0.947911949439163,
+        "einstein_radius_max_lh": 0.9753036429241949,
+        "einstein_radius_median_pdf": 0.9684431249162114,
+        "einstein_radius_upper_3_sigma": 1.0300262640485338,
+        "vis_magnification": 2.0585239582528123,
+        "vis_max_lensed_source_signal_to_noise_ratio": 4.091313694401928,
+        "vis_total_lens_flux": 782.6419558655815,
+        "vis_total_lensed_source_flux": 3.296805030444903,
+        "vis_total_source_flux": 2.6905021850408484
+      },
+      "deflated_bytes": 241,
+      "header_offset": 199091613,
+      "path": "unsuccess/102046761_NEG534264558260612632/result.json",
+      "sha256": "8026aa135fb996739b4970d863dcd0377f071bbcdabb1e6b0ab0989554fc9278"
+    },
+    {
+      "bytes": 221,
+      "crc32": "321e139e",
+      "decoded": {
+        "id_str": "102157632_2691754663635937458",
+        "index": 276,
+        "mask_centre": [
+          0,
+          0
+        ],
+        "mask_radius": 4,
+        "target_dec": "63.59374584927868",
+        "target_ra": "269.1754663378086"
+      },
+      "deflated_bytes": 134,
+      "header_offset": 201416847,
+      "path": "unsuccess/102157632_2691754663635937458/info.json",
+      "sha256": "08659074e5fed8b595be01def4982a4baecc8c7a7ba68a45acdd04918d9ecdc9"
+    },
+    {
+      "bytes": 487,
+      "crc32": "fd0f09f2",
+      "decoded": {
+        "einstein_radius_lower_3_sigma": 0.47475599143125824,
+        "einstein_radius_max_lh": 0.5131183509324633,
+        "einstein_radius_median_pdf": 0.5100126245900589,
+        "einstein_radius_upper_3_sigma": 0.5211089280645996,
+        "vis_magnification": 2.6918766412315227,
+        "vis_max_lensed_source_signal_to_noise_ratio": 19.748249884979426,
+        "vis_total_lens_flux": 195.73477992102855,
+        "vis_total_lensed_source_flux": 5.223093073323187,
+        "vis_total_source_flux": 9.713457368390426
+      },
+      "deflated_bytes": 245,
+      "header_offset": 201418300,
+      "path": "unsuccess/102157632_2691754663635937458/result.json",
+      "sha256": "49462e72beacdbad87bc6f0a197baa5bc19fb3a87dd853b0b580110b0d0cd0fc"
+    },
+    {
+      "bytes": 209,
+      "crc32": "ba837cd6",
+      "decoded": {
+        "id_str": "102159194_2720218468661752478",
+        "index": 491,
+        "mask_centre": [
+          0,
+          0
+        ],
+        "mask_radius": 4,
+        "target_dec": "66.17524782",
+        "target_ra": "272.0218468"
+      },
+      "deflated_bytes": 127,
+      "header_offset": 260126483,
+      "path": "unsuccess/102159194_2720218468661752478/info.json",
+      "sha256": "d05e9484b968c56aab9651700ef2b494222ae18b68c2fd973855d8262e2c1f6c"
+    },
+    {
+      "bytes": 481,
+      "crc32": "bcb21edb",
+      "decoded": {
+        "einstein_radius_lower_3_sigma": 0.8745158469280516,
+        "einstein_radius_max_lh": 0.9552740145990829,
+        "einstein_radius_median_pdf": 0.9204360912307954,
+        "einstein_radius_upper_3_sigma": 0.95324860510513,
+        "vis_magnification": 1.706851259731418,
+        "vis_max_lensed_source_signal_to_noise_ratio": 5.58177197439212,
+        "vis_total_lens_flux": 1504.3595614156843,
+        "vis_total_lensed_source_flux": 6.231358406825704,
+        "vis_total_source_flux": 3.563948724332752
+      },
+      "deflated_bytes": 241,
+      "header_offset": 260127995,
+      "path": "unsuccess/102159194_2720218468661752478/result.json",
+      "sha256": "851bcf5f67af50412efcadc245db355b5e745720c22ff17b78528373f99ab7dc"
+    },
+    {
+      "bytes": 222,
+      "crc32": "b54ab9a1",
+      "decoded": {
+        "id_str": "102160610_2728596478683519590",
+        "index": 251,
+        "mask_centre": [
+          0,
+          0
+        ],
+        "mask_radius": 4,
+        "target_dec": "68.35195904078404",
+        "target_ra": "272.85964788998524"
+      },
+      "deflated_bytes": 135,
+      "header_offset": 315391661,
+      "path": "unsuccess/102160610_2728596478683519590/info.json",
+      "sha256": "2413316c29f38c0cc8112b693075dbcd56d2c1e1faf0d998a28f6552d472ded3"
+    },
+    {
+      "bytes": 487,
+      "crc32": "dd4c1e99",
+      "decoded": {
+        "einstein_radius_lower_3_sigma": 0.39811863607767883,
+        "einstein_radius_max_lh": 0.5007278607741914,
+        "einstein_radius_median_pdf": 0.43213377672519904,
+        "einstein_radius_upper_3_sigma": 0.5170237359767393,
+        "vis_magnification": 1.3665564168288986,
+        "vis_max_lensed_source_signal_to_noise_ratio": 11.000467282400937,
+        "vis_total_lens_flux": 1536.0125324310325,
+        "vis_total_lensed_source_flux": 5.629156943307269,
+        "vis_total_source_flux": 5.17908663281897
+      },
+      "deflated_bytes": 243,
+      "header_offset": 315393130,
+      "path": "unsuccess/102160610_2728596478683519590/result.json",
+      "sha256": "ac3b84d49059ac5cbe04475514440cd43a45cf9afdb6cfaf0e49cafbf50a9393"
+    }
+  ]
+}
