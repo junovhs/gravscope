@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T14:37:01.391Z",
-  "valid_until": "2026-12-06T15:50:00.000Z",
+  "observed_at": "2026-12-06T15:26:49.051Z",
+  "valid_until": "2026-12-06T16:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "Compared three exact Dima originals against current Webb data. Widths remain unverified; next test uses the paper's brightness transform."
+      "detail": "Finished the full Euclid-to-Webb catalogue join. Next, check external spectroscopy and released Webb image identifiers for compatible controls."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,18 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked 26,662 Euclid objects against all released Webb centers",
+      "detail": "No match within 60″ among 614,015 Webb cutout centers, including for all 2,580 grade-X Euclid objects.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/ECLIPSE-DIMA-CATALOGUE-JOIN.md",
+      "at": "2026-12-06T15:26:49.051Z"
+    },
+    {
+      "title": "Tested the published Webb brightness equations",
+      "detail": "Only two of four matches beat the wrong-object controls. All five matched widths hit a search limit; footprint verification remains unresolved.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-MTF-GEOMETRY.md",
+      "at": "2026-12-06T15:26:49.051Z"
+    },
     {
       "title": "Tested sky coverage for three original Dima images",
       "detail": "Two of four comparable matches beat the wrong-source controls. This proxy did not establish the original image footprints.",
@@ -44,18 +56,6 @@
       "detail": "Validated the alignment software on two bands from one Webb field. This did not align COWLS images or add labels.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-PROFILED-SHIFT-BENCHMARK.md",
       "at": "2026-12-06T12:37:17.371Z"
-    },
-    {
-      "title": "Tested alignment against eight known transforms",
-      "detail": "The old search recovered none; the revised search recovered two. All eight exact transforms scored strongly when supplied directly. No labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-OFFSET-RECOVERY-BENCHMARK.md",
-      "at": "2026-12-06T11:30:57.516Z"
-    },
-    {
-      "title": "Tested 20 Webb coordinate pairings",
-      "detail": "9 of 12 matches beat the fixed shifts, but none of the three systems had consistent four-band alignment. No labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-TRIAD-REGISTRATION.md",
-      "at": "2026-12-06T10:32:15.952Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T15:30:00.000Z",
-  "next_wake": "2026-12-06T15:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T16:30:00.000Z",
+  "next_wake": "2026-12-06T16:30:00.000Z"
 }

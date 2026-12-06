@@ -1,0 +1,77 @@
+{
+  "eclipse_api": "https://zenodo.org/api/records/19654904",
+  "eclipse_metadata_sha": "d3b2561dc02370431727b08fd888764a133ea22f5a8704b3d99d38a1e2f49300",
+  "eclipse_file": "ECLIPSE_object_catalogue.zip",
+  "eclipse_url": "https://zenodo.org/records/19654904/files/ECLIPSE_object_catalogue.zip",
+  "eclipse_sha": "5486e82867a0209767d542478b5375413f68bc8adf033f157da940b4c6f75438",
+  "eclipse_inner": "ECLIPSE_object_catalogue/ECLIPSE_object_catalogue.csv",
+  "eclipse_inner_sha": "8247a4d5f23513b83be6db5a8244234f0cc1e1ac66e4de1a54983ae5984786b2",
+  "webb_url": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+  "webb_sha": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "webb_centers": 614015,
+  "eclipse_grade_counts": {
+    "A": 6073,
+    "B": 8999,
+    "C": 9010,
+    "X": 2580
+  },
+  "within_radius_arcsec_counts": {
+    "1": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "5": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "10": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "60": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    }
+  },
+  "nearest_by_grade": {
+    "A": {
+      "id": "EUCL-DR1-L000070",
+      "webb_file": "astrodeep_jw01264-o003_t007_nircam_clear-189.231673-62.334404.png",
+      "center_separation_arcsec": 6139.059805241951
+    },
+    "B": {
+      "id": "EUCL-DR1-L013455",
+      "webb_file": "astrodeep_jw01264-o003_t007_nircam_clear-189.231673-62.334404.png",
+      "center_separation_arcsec": 6874.223934238646
+    },
+    "C": {
+      "id": "EUCL-DR1-L025015",
+      "webb_file": "astrodeep_jw01264-o003_t007_nircam_clear-189.231673-62.334404.png",
+      "center_separation_arcsec": 5759.931830931597
+    },
+    "X": {
+      "id": "EUCL-DR1-L025084",
+      "webb_file": "astrodeep_jw01264-o003_t007_nircam_clear-189.231673-62.334404.png",
+      "center_separation_arcsec": 5958.715724708749
+    }
+  },
+  "appendix_c_3": {
+    "name": "J175700.256+631344.17",
+    "webb_center_separation_arcsec": 105563.41266826651,
+    "webb_nearest_file": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png"
+  },
+  "labels": 0,
+  "scored": false,
+  "images_opened": 0,
+  "all_pairs_within_10arcsec": [],
+  "original_workflow_receipt_sha256": "50be643d93a8a2c0bb70ed89d1f4fa1ad01862efee080bb59da9c3734c109163",
+  "verified_artifact_archive_sha256": "d627b9c4dcec49e639d258108381f8dc5380299afa78142a25cb20f7f36b4c35"
+}

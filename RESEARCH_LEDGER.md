@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 7:30 a.m. PST checkpoint — test cross-survey controls at full catalogue scale
+- [Full Euclid-to-Webb coordinate match](docs/webb-external-labels-v1/ECLIPSE-DIMA-CATALOGUE-JOIN.md): all 26,662 expert-graded Euclid DR1 objects against 614,015 released Webb centers. Zero associations within 60″, including all 2,580 grade-X objects. This is a catalogue join, not image scoring or an archive footprint check.
+- [Webb brightness-transform check](docs/webb-external-labels-v1/DIMA-MTF-GEOMETRY.md): nine tested configurations, one outside certified coverage. Two of four applicable same-object rows beat their wrong-object swaps; all five successful matched widths reached a search bound. Park this geometry proxy. No labels, model fit, or scoring. No new verified owner instructions.
+
 ## 2026-12-06, 6:30 a.m. PST — compare exact Dima images to common Webb sky
 - [Two-width original RGB test](docs/webb-external-labels-v1/DIMA-ORIGINAL-RGB-GEOMETRY.md): three release PNGs checked in 10 matched and wrong-source configurations. Only two of four applicable matches beat their swaps; four of six matched fits hit the lower scale bound. The current-data proxy did not establish accurate footprints. No labels, model fit, or scoring. No new verified owner instructions.
 
