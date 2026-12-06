@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 6:30 p.m. PST — match six cutouts to original publisher mosaic records
+- [Historical exact-coordinate joins and geometric alternatives](docs/webb-external-labels-v1/DIMA-HISTORICAL-FOOTPRINTS.md): six unique historical publisher rows, 24 same-association per-filter footprints, four alternative F115W overlaps. Separately 12/20 current MAST product names verified, eight timed out. Neither establishes valid pixel coverage or historical processing identity. No new verified GitHub directive, labels, fit or scores.
+
 ## 2026-12-05, 5:30 p.m. PST — verify original four-band COWLS FITS inputs
 - [Four-band header audit](docs/webb-external-labels-v1/COWLS-FOUR-BAND-FITS-HEADERS.md): 24/24 exact Git blob checksums, 21,150,720 original bytes. None has celestial WCS and five have an explicit pixel scale. No pretense of common sky coverage or review equivalence, no labels, fit, scores or new verified GitHub directive.
 

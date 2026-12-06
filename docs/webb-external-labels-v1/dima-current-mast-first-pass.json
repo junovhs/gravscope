@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "checked_at": "2026-12-06T01:36:36.632226+00:00",
+    "source_sha256": "717311b33569fba78b240ebd742e167967654e4b15de0acdb6a7fd14e4f332a9",
+    "requests": 20,
+    "verified_observations": 12,
+    "consumed_metadata_bytes": 22728,
+    "image_requests": 0,
+    "coordinate_transforms_run": 0,
+    "labels_admitted": 0
+  },
+  "rows": [
+    {
+      "expected_obs_id": "jw01727-o116_t008_nircam_clear-f115w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o116_t008_nircam_clear-f150w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o116_t008_nircam_clear-f277w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o116_t008_nircam_clear-f444w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o131_t071_nircam_clear-f115w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o131_t071_nircam_clear-f150w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o131_t071_nircam_clear-f277w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o131_t071_nircam_clear-f444w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o140_t104_nircam_clear-f115w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o140_t104_nircam_clear-f150w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o140_t104_nircam_clear-f277w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o140_t104_nircam_clear-f444w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o143_t119_nircam_clear-f115w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o143_t119_nircam_clear-f150w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o143_t119_nircam_clear-f277w",
+      "http_status": null,
+      "verified": false,
+      "failure": "TimeoutError"
+    },
+    {
+      "expected_obs_id": "jw01727-o143_t119_nircam_clear-f444w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o146_t128_nircam_clear-f115w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o146_t128_nircam_clear-f150w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o146_t128_nircam_clear-f277w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    },
+    {
+      "expected_obs_id": "jw01727-o146_t128_nircam_clear-f444w",
+      "http_status": 200,
+      "verified": true,
+      "failure": null
+    }
+  ]
+}

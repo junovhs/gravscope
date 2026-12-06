@@ -1,0 +1,10 @@
+# Six exact historical publisher geometry joins
+
+Joined the six released Dima PNG centers to both original Zenodo v1 metadata tables. Verified the 357,891-byte historical polygon table and 7,777,891-byte COSMOS footprint-match table against the previously published SHA-256 receipt. The original API route returned HTTP 403. The pinned user-supplied copy reproduced both publisher digests. No telescope pixel files were read.
+
+- All **6/6** centers have exactly one row in the 393,429-row historical COSMOS footprint-match table. Each row matches its expected segmentation area and names a mosaic from the same association as its published PNG basename. Those rows each name only **one** mosaic: one F115W, two F150W, three F277W.
+- The 3,663-row footprint table identifies a same-association covering mosaic for **all 24 source/filter slots** (20 distinct same-association products since two centers share one association). There are also **four alternative F115W overlaps** across three centers. The receipt preserves all 28 source/filter/product instances; it does not choose between overlaps or imply the release actually read all those files.
+- The smallest approximate same-association margin is **4.535″** at COSJ095846+020304. The geometric half-diagonal is 4.518″ in the conditional 0.03″ sampling scenario (only about 0.016″ clearance) and 9.037″ in the 0.06″ scenario, which does not clear the edge. This is not a measured footprint and should not be used to certify coverage near the boundary.
+- The separate MAST metadata run verified **[12 of 20](dima-current-mast-first-pass.json)** exact current public Level 3 product URIs; eight requests timed out. Only o146_t128 verified in all four filters in that pass. A MAST timeout does not contradict the historical table. A current URI match also does not establish the historical processing version or SCI/WHT validity.
+
+[Publisher data release](https://doi.org/10.5281/zenodo.19147582). Next assess FITS/WCS and valid SCI/WHT using a bounded, version-aware retrieval, starting with the four verified current products on o146_t128. No registration, label transfer, fit, scoring, or lens conclusion.
