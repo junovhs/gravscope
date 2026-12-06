@@ -14,7 +14,14 @@ export type BandRole =
   | "xray"
   | "unknown";
 
-export type BlendMode = "screen" | "normal" | "add" | "lighten";
+export type BlendMode =
+  | "screen"
+  | "add"
+  | "lighten"
+  | "normal-key"
+  | "color"
+  | "overlay"
+  | "normal";
 
 export type PaletteId =
   | "natural"

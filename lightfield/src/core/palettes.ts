@@ -112,6 +112,16 @@ export function applyPaletteToLayers(layers: LayerState[], palette: PaletteId): 
   });
 }
 
+export const BLEND_MODE_CHOICES: Array<{ id: BlendMode; label: string }> = [
+  { id: "screen", label: "Screen" },
+  { id: "add", label: "Add" },
+  { id: "lighten", label: "Lighten" },
+  { id: "normal-key", label: "Normal (key black)" },
+  { id: "color", label: "Color (tint)" },
+  { id: "overlay", label: "Overlay (key black)" },
+  { id: "normal", label: "Normal (opaque)" },
+];
+
 function blendChannel(base: number, src: number, mode: BlendMode, alpha: number): number {
   let blended: number;
   switch (mode) {
@@ -121,7 +131,11 @@ function blendChannel(base: number, src: number, mode: BlendMode, alpha: number)
     case "lighten":
       blended = Math.max(base, src);
       break;
+    case "overlay":
+      blended = base < 0.5 ? 2 * base * src : 1 - 2 * (1 - base) * (1 - src);
+      break;
     case "normal":
+    case "normal-key":
       blended = src;
       break;
     case "screen":
@@ -130,6 +144,63 @@ function blendChannel(base: number, src: number, mode: BlendMode, alpha: number)
       break;
   }
   return base * (1 - alpha) + blended * alpha;
+}
+
+function blendRgb(
+  r: number,
+  g: number,
+  b: number,
+  lr: number,
+  lg: number,
+  lb: number,
+  signal: number,
+  mode: BlendMode,
+  opacity: number
+): [number, number, number] {
+  if (mode === "normal-key") {
+    // Key out black smoothly using signal intensity so dark background is 100% transparent
+    // while bright lava/emission paints cleanly over sunlit terrain.
+    const keyAlpha = opacity * Math.min(1, Math.pow(Math.max(0, signal), 0.75));
+    return [
+      r * (1 - keyAlpha) + lr * keyAlpha,
+      g * (1 - keyAlpha) + lg * keyAlpha,
+      b * (1 - keyAlpha) + lb * keyAlpha,
+    ];
+  }
+
+  if (mode === "color") {
+    // Luminance-preserving tint keyed by overlay signal: keeps crisp underlying surface detail
+    // while shifting its color toward the overlay's hue/saturation.
+    const keyAlpha = opacity * Math.min(1, signal);
+    const baseLuma = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    const srcLuma = Math.max(0.001, 0.2126 * lr + 0.7152 * lg + 0.0722 * lb);
+    // Keep underlying texture while gently lifting very dark pits so lava remains visible
+    const targetLuma = Math.max(baseLuma, signal * 0.45);
+    const scale = targetLuma / srcLuma;
+    const cr = Math.min(1, lr * scale);
+    const cg = Math.min(1, lg * scale);
+    const cb = Math.min(1, lb * scale);
+    return [
+      r * (1 - keyAlpha) + cr * keyAlpha,
+      g * (1 - keyAlpha) + cg * keyAlpha,
+      b * (1 - keyAlpha) + cb * keyAlpha,
+    ];
+  }
+
+  if (mode === "overlay") {
+    const keyAlpha = opacity * Math.min(1, signal);
+    return [
+      blendChannel(r, lr, "overlay", keyAlpha),
+      blendChannel(g, lg, "overlay", keyAlpha),
+      blendChannel(b, lb, "overlay", keyAlpha),
+    ];
+  }
+
+  return [
+    blendChannel(r, lr, mode, opacity),
+    blendChannel(g, lg, mode, opacity),
+    blendChannel(b, lb, mode, opacity),
+  ];
 }
 
 /**
@@ -199,24 +270,31 @@ export function renderComposite(
           let lg = s * layer.color[1];
           let lb = s * layer.color[2];
 
-          // Observatory plasma & hot-gas ramp enhancement (cyan-white spine for radio, crimson-gold for X-ray)
-          if (grade.palette === "observatory" && !compareLinear) {
-            if (layer.role === "radio") {
-              const core = s * s;
-              lr = Math.min(1, s * 0.16 + core * 0.84);
-              lg = Math.min(1, s * 0.68 + core * 0.32);
-              lb = Math.min(1, s * 1.0 + core * 0.1);
-            } else if (layer.role === "xray") {
-              const core = s * s;
-              lr = Math.min(1, s * 0.95 + core * 0.1);
-              lg = Math.min(1, s * 0.12 + core * 0.52);
-              lb = Math.min(1, s * 0.22 + core * 0.18);
+          // Observatory plasma, X-ray & thermal blackbody ramps
+          if (!compareLinear) {
+            if (layer.colormap === "thermal-fire" || layer.overlayKind === "thermal") {
+              // Deep ember red -> molten orange -> incandescent yellow-white hot core
+              const s2 = s * s;
+              const s3 = s2 * s;
+              lr = Math.min(1, s * 1.15 + s2 * 0.2);
+              lg = Math.min(1, s2 * 0.78 + s3 * 0.25);
+              lb = Math.min(1, s3 * 0.65);
+            } else if (grade.palette === "observatory") {
+              if (layer.role === "radio") {
+                const core = s * s;
+                lr = Math.min(1, s * 0.16 + core * 0.84);
+                lg = Math.min(1, s * 0.68 + core * 0.32);
+                lb = Math.min(1, s * 1.0 + core * 0.1);
+              } else if (layer.role === "xray") {
+                const core = s * s;
+                lr = Math.min(1, s * 0.95 + core * 0.1);
+                lg = Math.min(1, s * 0.12 + core * 0.52);
+                lb = Math.min(1, s * 0.22 + core * 0.18);
+              }
             }
           }
 
-          r = blendChannel(r, lr, layer.blendMode, layer.opacity);
-          g = blendChannel(g, lg, layer.blendMode, layer.opacity);
-          b = blendChannel(b, lb, layer.blendMode, layer.opacity);
+          [r, g, b] = blendRgb(r, g, b, lr, lg, lb, s, layer.blendMode, layer.opacity);
         }
       }
 

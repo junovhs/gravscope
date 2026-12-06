@@ -63,7 +63,7 @@ When dropped onto Lightfield (or opened via **Import Project Folder**), the bund
 | `label` | `string` | Yes | Human-readable layer label shown in Lightfield's layer stack. |
 | `file` | `string` | Yes | Filename of the overlay FITS plane inside the bundle folder. |
 | `kind` | `"radio" \| "xray" \| "thermal" \| "detail" \| "other"` | Yes | Physical/visual role of the overlay. |
-| `blend` | `"screen" \| "add" \| "normal"` | Yes | Compositing blend mode. |
+| `blend` | `"screen" \| "add" \| "lighten" \| "normal-key" \| "color" \| "overlay" \| "normal"` | Yes | Compositing blend mode (`normal-key` keys out black smoothly; `color` tints while preserving underlying luminance). |
 | `colormap` | `string` | No | Named ramp (`"cyan-ice"`, `"crimson-xray"`, `"thermal-fire"`, `"gold-dust"`, `"emerald"`, `"violet"`, `"neutral"`) or `#rrggbb` hex color. Defaults by `kind`. |
 | `enabled` | `boolean` | No | Initial visibility toggle (default `true`). |
 | `opacity` | `number` | No | Initial opacity in `[0, 1]` (default `0.85`). |

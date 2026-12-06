@@ -12,7 +12,7 @@ import {
 } from "../src/core/project-bundle";
 import { InMemoryProjectStore } from "../src/core/project-store";
 import { computeLayerStats, DEFAULT_GRADE } from "../src/core/stretch";
-import type { GradeParams, LayerState, StudioRecipe } from "../src/core/types";
+import type { BlendMode, GradeParams, LayerState, StudioRecipe } from "../src/core/types";
 import { reprojectPlaneToReference } from "../src/core/wcs";
 
 function makeMemFile(content: string | ArrayBuffer) {
@@ -140,7 +140,7 @@ describe("Lightfield Project Bundle (lightfield.project.v1)", () => {
     const makeLayer = (
       plane: typeof rPlane,
       color: [number, number, number],
-      blend: "add" | "screen" | "normal" | "lighten",
+      blend: BlendMode,
       visible: boolean,
       opacity: number
     ): LayerState => {

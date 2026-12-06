@@ -4,7 +4,7 @@ export const PROJECT_BUNDLE_SCHEMA = "lightfield.project.v1" as const;
 export const CREDIT_SCHEMA = "lightfield.credit.v1" as const;
 
 export type ProjectOverlayKind = "radio" | "xray" | "thermal" | "detail" | "other";
-export type ProjectOverlayBlend = "screen" | "add" | "normal";
+export type ProjectOverlayBlend = "screen" | "add" | "lighten" | "normal-key" | "color" | "overlay" | "normal";
 
 export interface ProjectBaseConfig {
   mode: "rgb-fits";
@@ -69,7 +69,7 @@ export const COLORMAP_CHOICES: Array<{ id: string; label: string; rgb: [number, 
 ];
 
 const VALID_KINDS = new Set<ProjectOverlayKind>(["radio", "xray", "thermal", "detail", "other"]);
-const VALID_BLENDS = new Set<ProjectOverlayBlend>(["screen", "add", "normal"]);
+const VALID_BLENDS = new Set<ProjectOverlayBlend>(["screen", "add", "lighten", "normal-key", "color", "overlay", "normal"]);
 const VALID_PALETTES = new Set<PaletteId>(["natural", "sho", "hoo", "foraxx", "observatory"]);
 const SLUG_RE = /^[a-z0-9][a-z0-9._-]{0,63}$/i;
 
@@ -196,7 +196,7 @@ export function validateProjectManifest(raw: unknown, availableFiles: Set<string
         errors.push(`overlays[${idx}].kind must be one of radio | xray | thermal | detail | other.`);
       }
       if (!VALID_BLENDS.has(blend)) {
-        errors.push(`overlays[${idx}].blend must be one of screen | add | normal.`);
+        errors.push(`overlays[${idx}].blend must be one of screen | add | lighten | normal-key | color | overlay | normal.`);
       }
 
       const opacity = typeof o.opacity === "number" && Number.isFinite(o.opacity) ? Math.max(0, Math.min(1, o.opacity)) : 0.85;

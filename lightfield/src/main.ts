@@ -1,7 +1,7 @@
 import { buildAttributionText, buildAutoCredit, drawCreditBar } from "./core/credit";
 import { DEMO_DATASETS } from "./core/demos";
 import { parseFitsFile, parseStoredFits } from "./core/fits";
-import { applyPaletteToLayers, PALETTES, renderComposite } from "./core/palettes";
+import { applyPaletteToLayers, BLEND_MODE_CHOICES, PALETTES, renderComposite } from "./core/palettes";
 import { embedRecipeInPng, extractRecipeFromPng, parseRecipeJson } from "./core/png-recipe";
 import { isPresetConnected, loadSavedPresets, savePresetFromRecipe, type SavedPreset } from "./core/preset-store";
 import {
@@ -291,8 +291,8 @@ function syncUI(): void {
         </label>
         <label>Blend
           <select class="l-blend">
-            ${(["screen", "add", "lighten", "normal"] as BlendMode[])
-              .map((m) => `<option value="${m}" ${layer.blendMode === m ? "selected" : ""}>${m}</option>`)
+            ${BLEND_MODE_CHOICES
+              .map((m) => `<option value="${m.id}" ${layer.blendMode === m.id ? "selected" : ""}>${m.label}</option>`)
               .join("")}
           </select>
         </label>

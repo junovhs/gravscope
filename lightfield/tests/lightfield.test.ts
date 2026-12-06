@@ -279,3 +279,70 @@ describe("Browser Preset Persistence & Reconnect Detection", () => {
     expect(isPresetConnected(saved, [matchingPlane])).toBe(true);
   });
 });
+
+describe("Keyed Normal & Color Blend Modes (Thermal Overlays)", () => {
+  it("normal-key preserves sunlit surface where thermal is dark and paints bright lava; color tints while preserving surface luminance", () => {
+    const w = 4;
+    const h = 4;
+    const baseData = new Float32Array(w * h).fill(0.6); // Bright sunlit planetary terrain
+    const lavaData = new Float32Array(w * h).fill(0.0);
+    lavaData[0] = 0.9; // Hot lava pixel at FITS (0,0) -> canvas bottom-left (0, h-1)
+
+    const basePlane = parseFitsBuffer(encodeFits2D(w, h, baseData), "base.fits");
+    const lavaPlane = parseFitsBuffer(encodeFits2D(w, h, lavaData), "jiram_thermal.fits");
+    const baseStats = computeLayerStats(basePlane.values);
+    const lavaStats = computeLayerStats(lavaPlane.values);
+
+    const makeLayers = (mode: "normal-key" | "color"): LayerState[] => [
+      {
+        id: "base",
+        plane: basePlane,
+        alignedValues: basePlane.values,
+        stats: baseStats,
+        alignment: { status: "reference", overlapFraction: 1, pixelScaleArcsec: null, rotationDeg: null, detail: "" },
+        visible: true,
+        solo: false,
+        role: "luminance",
+        color: [1, 1, 1],
+        opacity: 1,
+        gain: 1,
+        blackOffset: 0,
+        blendMode: "add",
+      },
+      {
+        id: "lava",
+        plane: lavaPlane,
+        alignedValues: lavaPlane.values,
+        stats: lavaStats,
+        alignment: { status: "pixel-grid", overlapFraction: 1, pixelScaleArcsec: null, rotationDeg: null, detail: "" },
+        visible: true,
+        solo: false,
+        role: "ir",
+        isOverlay: true,
+        overlayKind: "thermal",
+        colormap: "thermal-fire",
+        color: [1, 0.3, 0.1],
+        opacity: 1,
+        gain: 1,
+        blackOffset: 0,
+        blendMode: mode,
+      },
+    ];
+
+    const grade = { ...DEFAULT_GRADE, autoStretch: false, sky: 0, faintDetail: 0, contrast: 0, highlights: 0, saturation: 100 };
+    const lavaIdx = ((h - 1) * w + 0) * 4;
+    const terrainIdx = ((h - 1) * w + 1) * 4;
+
+    // normal-key: sunlit terrain (where lava=0) stays bright ~153 gray, NOT blacked out; lava pixel glows hot orange-red
+    const resKey = renderComposite(makeLayers("normal-key"), w, h, grade);
+    expect(resKey.rgba[terrainIdx]).toBeGreaterThan(140);
+    expect(resKey.rgba[terrainIdx]).toBe(resKey.rgba[terrainIdx + 2]);
+    expect(resKey.rgba[lavaIdx]).toBeGreaterThan(220);
+    expect(resKey.rgba[lavaIdx]).toBeGreaterThan(resKey.rgba[lavaIdx + 2] + 80);
+
+    // color: terrain stays untouched, lava pixel shifts strongly toward red/orange while keeping brightness
+    const resColor = renderComposite(makeLayers("color"), w, h, grade);
+    expect(resColor.rgba[terrainIdx]).toBeGreaterThan(140);
+    expect(resColor.rgba[lavaIdx]).toBeGreaterThan(resColor.rgba[lavaIdx + 2] + 60);
+  });
+});
