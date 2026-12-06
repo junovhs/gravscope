@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T19:23:21.938Z",
+  "observed_at": "2026-12-06T19:38:07.702Z",
   "valid_until": "2026-12-06T20:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -18,7 +18,7 @@
     {
       "title": "Prepare reproducible Webb training inputs",
       "state": "queued",
-      "detail": "Audited the paper source and official release. Next: build a reproducible unlabeled input manifest from the verified Homebox archive without assigning negative labels or opening blind-test inputs."
+      "detail": "20,000 exact COSMOS images verified and indexed without labels or split assignments. Next: check where these cutouts overlap and which data can stay isolated for testing."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified 20,000 original Webb cutouts",
+      "detail": "Each exact COSMOS PNG was decoded and hashed. The reproducible pool has no labels or split assignments; no model was fit.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-UNASSIGNED-20000.md",
+      "at": "2026-12-06T19:38:07.702Z"
+    },
     {
       "title": "Checked the published Webb training release",
       "detail": "14 arXiv source files, 11 Zenodo files and 69 lens labels checked. The original 400 nominal labels and lens-trained weights were not in either release inventory.",
@@ -50,12 +56,6 @@
       "detail": "17 COWLS positions yielded 63 nearby release files. Another 14 COWLS files sit outside that catalogue. No panel identity assumed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-TRAINING-FIGURE-INTAKE.md",
       "at": "2026-12-06T17:27:26.907Z"
-    },
-    {
-      "title": "Checked 149 cluster images against the Webb release",
-      "detail": "50 rows matched 49 centers within 0.2″. Two nearby JADES spectra each matched the other's 0.5″ search radius, so distance alone is not enough.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PUBLISHED-JWST-COMPONENTS.md",
-      "at": "2026-12-06T16:28:14.541Z"
     }
   ],
   "coordinator_active": false,

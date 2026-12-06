@@ -4,6 +4,9 @@ Updated 2026-12-06 UTC · public astronomical data only · evidence is not disco
 ## 2026-12-06, 11:30 a.m. PST checkpoint — inventory the official training release
 - [Public artifact inventory](docs/webb-external-labels-v1/DIMA-PUBLIC-ARTIFACT-INVENTORY.md): 14 pinned arXiv source members, one Zenodo release version with 11 files, 69 CSV labels (all anomaly, zero nominal). Neither bundle supplied the original 411-row input manifest or lens-trained weights. Checked why a final ESA session table cannot by itself prove which labels were initial. No new verified owner instructions; no label or split changes, fit or full scoring.
 
+### 11:37 a.m. PST follow-through
+- [20,000 unassigned COSMOS cutouts](docs/webb-external-labels-v1/COSMOS-UNASSIGNED-20000.md): deterministic draw from 277,935 eligible release rows after scope and anchor exclusions. All 20,000 distinct originals verified by CRC, PNG decode and SHA-256 from the existing cache. No new labels, splits, fits or scores. This is not the historical AnomalyMatch sample.
+
 ## 2026-12-06, 10:30 a.m. PST checkpoint — map the eleven published training images
 - [Dima Figure 3 provenance](docs/webb-external-labels-v1/DIMA-SEED-PROVENANCE.md): verified 77 original release PNGs plus 17 separately named COWLS renders. Locked archive matches ranked first in the distant green-channel ring for all 11 panels (44/44 sectors). All 11 exact filenames uniquely match the official CSV and its source IDs agree with COWLS coordinates within 0.00231″. Keep these eleven systems out of independent holdouts; byte-identical training inputs not established, and the direct-render absolute agreement check did not pass. No new binary labels or split changes, no fit or full scores. No new verified owner instructions.
 
