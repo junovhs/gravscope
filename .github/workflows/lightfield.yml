@@ -45,5 +45,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: lightfield-dist
-          path: lightfield/dist
+          path: docs/lightfield
           retention-days: 14

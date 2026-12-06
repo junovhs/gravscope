@@ -30,8 +30,11 @@ html, body { margin: 0; padding: 0; height: 100%; background: var(--bg); color: 
   border-bottom: 1px solid var(--line);
 }
 
+.brand-group { display: flex; align-items: center; gap: 14px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 14px; letter-spacing: 0.02em; }
 .brand small { display: block; font: 600 9px/1.2 var(--mono); letter-spacing: 0.14em; color: var(--muted); }
+.back-link { color: var(--muted); text-decoration: none; font-size: 11px; padding-left: 12px; border-left: 1px solid var(--line); white-space: nowrap; }
+.back-link:hover { color: var(--ink); }
 .aperture { color: var(--accent); font-size: 18px; line-height: 1; }
 
 .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
