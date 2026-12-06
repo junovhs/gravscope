@@ -4,6 +4,9 @@ Updated 2026-12-06 UTC · public astronomical data only · evidence is not disco
 ## 2026-12-06, 1:30 p.m. PST checkpoint — cross-check published model evidence
 - [COWLS I model and release bytes](docs/webb-external-labels-v1/COWLS-HIGH-TIER-RELEASE-EVIDENCE.md): 22 published positions, 17 model text packages verified, 14 nearby original author PNGs decoded and hashed, including 10 with COWLS fits. Two S10 entries lie 2.305″ and 3.604″ from Dima Grade A centers, unresolved as physical associations. No scientific labels, splits, fit or scores. Verified owner Lightfield edits preserved; no new owner research instructions.
 
+### Archival source and spectrum follow-through
+- [Earlier COSMOS catalogues and DAWN spectra](docs/webb-external-labels-v1/COWLS-SPECTROSCOPY-COORDINATES.md): 67 Faure and 92 LensFlow entries checked; seven original COWLS positions match a historical center within 6″. The verified 80,367-row DAWN v4.4 catalogue and live queries return offset spectral neighbors for the same two of 24 positions, both at least 4.50″ away. No spectrum assigned to a modeled background component and no labels, fits or scores.
+
 ## 2026-12-06, 12:30 p.m. PST checkpoint — audit cross-catalogue isolation
 - [COSMOS–ASTRODEEP isolation measurements](docs/webb-external-labels-v1/COSMOS-POOL-CROSS-CATALOGUE.md): joined all 20,000 unassigned COSMOS positions to 314,449 ASTRODEEP positions. At 10″, 10,187 pairs involve 320 pool rows and 4,200 ASTRODEEP rows; five filename stems occur in both catalogues. All 20,000 have one exact nominated mosaic path, and four-band center coverage is possible but does not prove historical pixel lineage or cutout footprints. No images opened, labels added, splits assigned, fit or scoring. No new verified owner instructions.
 

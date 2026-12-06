@@ -1,0 +1,954 @@
+{
+  "caution": "Catalog or extraction centers alone do not identify a source component or certify a lens. Candidate publications are not confirmations.",
+  "dawn": [
+    {
+      "bytes": 391,
+      "dec": 1.904211385632276,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100110+015415",
+      "query_radius_arcsec": 6,
+      "ra": 150.29218875737612,
+      "sha256": "1b1ea034b8f1cd2ecf5c6fedb1ad657613d2f6c13e1a02330356c357b53eb900",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.29218876%2C1.90421139&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.29218876%2C1.90421139&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.266505888755059,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095908+021559",
+      "query_radius_arcsec": 6,
+      "ra": 149.78554235257505,
+      "sha256": "fef2520f767af2f49f510da0fb5741cdf960e40d64846c9e2c430a0beb5b1415",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.78554235%2C2.26650589&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.78554235%2C2.26650589&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.482339030943524,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100152+022856",
+      "query_radius_arcsec": 6,
+      "ra": 150.46973049339522,
+      "sha256": "18a5628d9a4dcc42c5dc927d19068eb4fe975baefd4ca229b8443e233172de61",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.46973049%2C2.48233903&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.46973049%2C2.48233903&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 1.8156437868807471,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100052+014856",
+      "query_radius_arcsec": 6,
+      "ra": 150.21825342274576,
+      "sha256": "d85bb3906ae5472ed43fc5613bc0ae49a94f6004afe83a71dce48dca0d194c6b",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.21825342%2C1.81564379&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.21825342%2C1.81564379&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.44297240104556,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095941+022634",
+      "query_radius_arcsec": 6,
+      "ra": 149.92275460138035,
+      "sha256": "948996ff7c0ac096e641e9ed32ad48e1aac4c6261fc61d9901d7dce23f34f7a4",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.92275460%2C2.44297240&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.92275460%2C2.44297240&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.2310996844049047,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095930+021351",
+      "query_radius_arcsec": 6,
+      "ra": 149.87535531302692,
+      "sha256": "bfebf75b2adf62222342bf56c503d0544c2b4ed0c69f6b6ff89ba5ea71fcc5c7",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.87535531%2C2.23109968&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.87535531%2C2.23109968&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.0660897406963152,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100050+020357",
+      "query_radius_arcsec": 6,
+      "ra": 150.21190845567642,
+      "sha256": "48f6c2f8bab0d499caaa04c179666f83b88f7cc0e97092d9d1a9cad7faa9f986",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.21190846%2C2.06608974&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.21190846%2C2.06608974&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.5590671846988933,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100020+023332",
+      "query_radius_arcsec": 6,
+      "ra": 150.08343344395638,
+      "sha256": "86c9e1961b548f817debc3f11ffa0489edb0057570e1bf0d25d76c27203c928f",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.08343344%2C2.55906718&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.08343344%2C2.55906718&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.303377099000925,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095922+021812",
+      "query_radius_arcsec": 6,
+      "ra": 149.84222277349824,
+      "sha256": "8eed6037fd66dda6f74cb99d08efdfab1407b05eeef20aa9ca5bc42e4e9d1e62",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.84222277%2C2.30337710&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.84222277%2C2.30337710&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.235357128701907,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100157+021407",
+      "query_radius_arcsec": 6,
+      "ra": 150.49052322787023,
+      "sha256": "94a9887872db013c54d115a6428e0e2864977feb7d537db835e6282844219e71",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.49052323%2C2.23535713&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.49052323%2C2.23535713&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 1.9421776224325604,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100104+015631",
+      "query_radius_arcsec": 6,
+      "ra": 150.27045494831992,
+      "sha256": "c79e701c9dc4581b8d467f1ec2b078ace0f3e4875e9d14c1fa738652dd754165",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.27045495%2C1.94217762&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.27045495%2C1.94217762&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.014217545476713,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100027+020051",
+      "query_radius_arcsec": 6,
+      "ra": 150.1132223437637,
+      "sha256": "4df04b7b3f80adbc3dad69fa7278d13de8d18ddb5edc0375402dfe08a5f66754",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.11322234%2C2.01421755&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.11322234%2C2.01421755&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.2064831180216693,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100005+021223",
+      "query_radius_arcsec": 6,
+      "ra": 150.02317718432357,
+      "sha256": "f3849450917feeb9ebb1dd51196ecd4ada216768a55d279f62cc1c1c47504f5f",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.02317718%2C2.20648312&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.02317718%2C2.20648312&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.346200136560891,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095943+022046",
+      "query_radius_arcsec": 6,
+      "ra": 149.93243506883567,
+      "sha256": "2fe06e4cf8b8228d20f1d1bbe0cc7c812ac1fb728e062b24e1e5281f949dca22",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.93243507%2C2.34620014&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.93243507%2C2.34620014&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.310166367821878,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095923+021836",
+      "query_radius_arcsec": 6,
+      "ra": 149.84686336108354,
+      "sha256": "8d7ec88eb821e2b64ca04ad83497e9b8279e1b865aa7140fc363986afb9709ab",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.84686336%2C2.31016637&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.84686336%2C2.31016637&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.131076032744663,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095912+020751",
+      "query_radius_arcsec": 6,
+      "ra": 149.8006357447148,
+      "sha256": "ca22445f26b8749a15b214c2e3f657426fd73704da7cce52848df5ed2e424231",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.80063574%2C2.13107603&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.80063574%2C2.13107603&size=6&output=csv"
+    },
+    {
+      "bytes": 2701,
+      "dec": 2.2920934155835826,
+      "http": 200,
+      "id": "COSJ100028+021731",
+      "in_cone": [
+        {
+          "dec": "2.29191408811",
+          "exptime": "23342.225",
+          "file": "bluejay2-v4_g235h-f170lp_5427_11038.spec.fits",
+          "grade": "3",
+          "grating": "G235H_F170LP",
+          "ra": "150.11954406245",
+          "root": "bluejay2-v4",
+          "separation_arcsec": 4.713855824464274,
+          "srcid": "11038",
+          "version": "0.9.5.dev8+ge2b237b",
+          "z": "3.00419"
+        },
+        {
+          "dec": "2.291914088118515",
+          "exptime": "46684.45",
+          "file": "bluejay-south-v4_g140m-f100lp_1810_11038.spec.fits",
+          "grade": "3",
+          "grating": "G140M_F100LP",
+          "ra": "150.11954406245147",
+          "root": "bluejay-south-v4",
+          "separation_arcsec": 4.71385582552455,
+          "srcid": "11038",
+          "version": "0.9.5.dev2+g80b81b4",
+          "z": "3.0045166"
+        },
+        {
+          "dec": "2.291914088118515",
+          "exptime": "11671.112",
+          "file": "bluejay-south-v4_g235m-f170lp_1810_11038.spec.fits",
+          "grade": "3",
+          "grating": "G235M_F170LP",
+          "ra": "150.11954406245147",
+          "root": "bluejay-south-v4",
+          "separation_arcsec": 4.71385582552455,
+          "srcid": "11038",
+          "version": "0.9.5.dev2+g80b81b4",
+          "z": "3.0045166"
+        },
+        {
+          "dec": "2.291914088118515",
+          "exptime": "5835.556",
+          "file": "bluejay-south-v4_g395m-f290lp_1810_11038.spec.fits",
+          "grade": "3",
+          "grating": "G395M_F290LP",
+          "ra": "150.11954406245147",
+          "root": "bluejay-south-v4",
+          "separation_arcsec": 4.71385582552455,
+          "srcid": "11038",
+          "version": "0.9.5.dev2+g80b81b4",
+          "z": "3.0045166"
+        },
+        {
+          "dec": "2.2919087",
+          "exptime": "15756.003",
+          "file": "mom-cos04-v4_prism-clear_5224_37567.spec.fits",
+          "grade": "3",
+          "grating": "PRISM_CLEAR",
+          "ra": "150.1195542",
+          "root": "mom-cos04-v4",
+          "separation_arcsec": 4.752656002637203,
+          "srcid": "37567",
+          "version": "0.9.5.dev8+ge2b237b",
+          "z": "3.00554"
+        }
+      ],
+      "query_radius_arcsec": 6,
+      "ra": 150.11824595743911,
+      "sha256": "3608884e0795067f0f368b7e102aaff511fe12f22b1306d7fcb33d39e614f1cd",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.11824596%2C2.29209342&size=6&output=csv",
+      "total_api_rows": 9,
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.11824596%2C2.29209342&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.492003537042576,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ100047+022931",
+      "query_radius_arcsec": 6,
+      "ra": 150.19655196267485,
+      "sha256": "e6f94f386706aad01e34ea105786f0bf51e0b5714cd6f482b990a99f247c1926",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.19655196%2C2.49200354&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.19655196%2C2.49200354&size=6&output=csv"
+    },
+    {
+      "bytes": 376,
+      "dec": 2.300495816930884,
+      "http": 200,
+      "id": "COSJ100022+021801",
+      "in_cone": [
+        {
+          "dec": "2.2993484",
+          "exptime": "5689.668",
+          "file": "capers-cos07-v4_prism-clear_6368_33657.spec.fits",
+          "grade": "3",
+          "grating": "PRISM_CLEAR",
+          "ra": "150.0955546",
+          "root": "capers-cos07-v4",
+          "separation_arcsec": 4.501532580163303,
+          "srcid": "33657",
+          "version": "0.9.5.dev8+ge2b237b",
+          "z": "0.3600464365216059"
+        }
+      ],
+      "query_radius_arcsec": 6,
+      "ra": 150.09505720952853,
+      "sha256": "2a23f62b1d9807866882cfe9f36a7e9b7b37f56a151fed2070bcea9af23828ce",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.09505721%2C2.30049582&size=6&output=csv",
+      "total_api_rows": 1,
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=150.09505721%2C2.30049582&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.109369633329365,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095934+020633",
+      "query_radius_arcsec": 6,
+      "ra": 149.89478990698768,
+      "sha256": "f22435582e351256ffdf318c6efdff60e00b612eeb48d17ce6087246060b03e4",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.89478991%2C2.10936963&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.89478991%2C2.10936963&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.112130639607233,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095925+020643",
+      "query_radius_arcsec": 6,
+      "ra": 149.85617118816407,
+      "sha256": "a46b55a4e0e81bf38acf7b94902af184d956c8287bd6c94172c9369356af375d",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.85617119%2C2.11213064&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.85617119%2C2.11213064&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 1.9970829745733696,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "COSJ095857+015949",
+      "query_radius_arcsec": 6,
+      "ra": 149.73771316482984,
+      "sha256": "8f8d7e932899c05cc789649045fdd7c2ebd5a3e81a4b3f4c098717633cd15e2c",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.73771316%2C1.99708297&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.73771316%2C1.99708297&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.2311562994152285,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "DIMA-near-COSJ095930+021351",
+      "query_radius_arcsec": 6,
+      "ra": 149.8747171774751,
+      "sha256": "2eb54204f17e615466165fdb242d95ae026100a2efcd2ef1b15ad3a7845d2892",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.87471718%2C2.23115630&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.87471718%2C2.23115630&size=6&output=csv"
+    },
+    {
+      "bytes": 391,
+      "dec": 2.1308188136347024,
+      "failure": "ValueError: DAWN CSV schema not verifiable",
+      "http": 200,
+      "id": "DIMA-near-COSJ095912+020751",
+      "query_radius_arcsec": 6,
+      "ra": 149.80160353560535,
+      "sha256": "9e48e874571e3542d5bfcf0edad34fa8d22194f72c556a9acb81f169e149031f",
+      "source_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.80160354%2C2.13081881&size=6&output=csv",
+      "url_final": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=149.80160354%2C2.13081881&size=6&output=csv"
+    }
+  ],
+  "historical_catalogues": [
+    {
+      "bytes": 13484,
+      "catalogue": "J/ApJS/176/19/lens",
+      "columns": [
+        "_RAJ2000",
+        "_DEJ2000",
+        "recno",
+        "n_COSMOS",
+        "COSMOS",
+        "f_COSMOS",
+        "RAJ2000",
+        "DEJ2000",
+        "zph",
+        "E_zph",
+        "e_zph",
+        "r",
+        "reff",
+        "n",
+        "F814W",
+        "E_F814W",
+        "e_F814W",
+        "PA",
+        "Ell",
+        "sb814W",
+        "C"
+      ],
+      "http": 200,
+      "numeric_coordinate_rows": 67,
+      "sha256": "8c7c44b01f8157049771ccf08e25ce61caa79aa6168d9427e3a05f10f95e614a",
+      "skipped": 0,
+      "source_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F176%2F19%2Flens&-out.add=_RAJ%2C_DEJ&-out.max=1000&-out.all=1&-oc.form=d",
+      "targets": [
+        {
+          "id": "COSJ100110+015415",
+          "nearest_distance_arcsec": 115.32790980633308,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095908+021559",
+          "nearest_distance_arcsec": 239.0338062146511,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100152+022856",
+          "nearest_distance_arcsec": 338.62148712316423,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100052+014856",
+          "nearest_distance_arcsec": 112.47796194519344,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095941+022634",
+          "nearest_distance_arcsec": 104.23365197935959,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095930+021351",
+          "nearest_distance_arcsec": 2.7785178456223725,
+          "within_6arcsec": [
+            {
+              "dec": 2.231111,
+              "distance_arcsec": 2.7785178456223725,
+              "ra": 149.874583,
+              "row": {
+                "C": "C",
+                "COSMOS": "5929+1352",
+                "DEJ2000": "+02 13 52",
+                "E_F814W": "",
+                "E_zph": "0.04",
+                "Ell": "",
+                "F814W": "",
+                "PA": "",
+                "RAJ2000": "09 59 29.9",
+                "_DEJ2000": "+2.231111",
+                "_RAJ2000": "149.874583",
+                "e_F814W": "",
+                "e_zph": "0.04",
+                "f_COSMOS": "",
+                "n": "",
+                "n_COSMOS": "a",
+                "r": "2.46",
+                "recno": "56",
+                "reff": "",
+                "sb814W": "22.0",
+                "zph": "0.36"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ100050+020357",
+          "nearest_distance_arcsec": 1.2684106418868717,
+          "within_6arcsec": [
+            {
+              "dec": 2.065833,
+              "distance_arcsec": 1.2684106418868717,
+              "ra": 150.211667,
+              "row": {
+                "C": "C",
+                "COSMOS": "0050+0357",
+                "DEJ2000": "+02 03 57",
+                "E_F814W": "0.02",
+                "E_zph": "0.04",
+                "Ell": "0.40",
+                "F814W": "22.31",
+                "PA": "-44.7",
+                "RAJ2000": "10 00 50.8",
+                "_DEJ2000": "+2.065833",
+                "_RAJ2000": "150.211667",
+                "e_F814W": "0.02",
+                "e_zph": "0.04",
+                "f_COSMOS": "",
+                "n": "2.8",
+                "n_COSMOS": "a",
+                "r": "0.66",
+                "recno": "25",
+                "reff": "0.31",
+                "sb814W": "22.5",
+                "zph": "0.84"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ100020+023332",
+          "nearest_distance_arcsec": 313.3033705231426,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095922+021812",
+          "nearest_distance_arcsec": 285.0130322695594,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100157+021407",
+          "nearest_distance_arcsec": 162.16317729658488,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100104+015631",
+          "nearest_distance_arcsec": 53.0524091451752,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100027+020051",
+          "nearest_distance_arcsec": 399.9602272901861,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100005+021223",
+          "nearest_distance_arcsec": 218.64252511965833,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095943+022046",
+          "nearest_distance_arcsec": 433.0069874347776,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095923+021836",
+          "nearest_distance_arcsec": 301.56147954932214,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095912+020751",
+          "nearest_distance_arcsec": 161.05535370660556,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100028+021731",
+          "nearest_distance_arcsec": 107.5131628152988,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100047+022931",
+          "nearest_distance_arcsec": 1.106985315496635,
+          "within_6arcsec": [
+            {
+              "dec": 2.491944,
+              "distance_arcsec": 1.106985315496635,
+              "ra": 150.19625,
+              "row": {
+                "C": "C",
+                "COSMOS": "0047+2931",
+                "DEJ2000": "+02 29 31",
+                "E_F814W": "0.01",
+                "E_zph": "0.04",
+                "Ell": "0.29",
+                "F814W": "19.56",
+                "PA": "-38.4",
+                "RAJ2000": "10 00 47.1",
+                "_DEJ2000": "+2.491944",
+                "_RAJ2000": "150.196250",
+                "e_F814W": "0.01",
+                "e_zph": "0.04",
+                "f_COSMOS": "",
+                "n": "2.3",
+                "n_COSMOS": "a",
+                "r": "2.00",
+                "recno": "24",
+                "reff": "0.73",
+                "sb814W": "21.6",
+                "zph": "0.32"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ100022+021801",
+          "nearest_distance_arcsec": 116.11667074052453,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095934+020633",
+          "nearest_distance_arcsec": 195.65637292850747,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095925+020643",
+          "nearest_distance_arcsec": 56.9593565699075,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095857+015949",
+          "nearest_distance_arcsec": 0.9156888409963028,
+          "within_6arcsec": [
+            {
+              "dec": 1.996944,
+              "distance_arcsec": 0.9156888409963028,
+              "ra": 149.7375,
+              "row": {
+                "C": "C",
+                "COSMOS": "5857+5949",
+                "DEJ2000": "+01 59 49",
+                "E_F814W": "0.01",
+                "E_zph": "0.03",
+                "Ell": "0.36",
+                "F814W": "20.05",
+                "PA": "-32.8",
+                "RAJ2000": "09 58 57.0",
+                "_DEJ2000": "+1.996944",
+                "_RAJ2000": "149.737500",
+                "e_F814W": "0.01",
+                "e_zph": "0.05",
+                "f_COSMOS": "",
+                "n": "1.4",
+                "n_COSMOS": "B",
+                "r": "2.15",
+                "recno": "16",
+                "reff": "0.61",
+                "sb814W": "21.9",
+                "zph": "0.39"
+              }
+            }
+          ]
+        },
+        {
+          "id": "DIMA-near-COSJ095930+021351",
+          "nearest_distance_arcsec": 0.5094775339096347,
+          "within_6arcsec": [
+            {
+              "dec": 2.231111,
+              "distance_arcsec": 0.5094775339096347,
+              "ra": 149.874583,
+              "row": {
+                "C": "C",
+                "COSMOS": "5929+1352",
+                "DEJ2000": "+02 13 52",
+                "E_F814W": "",
+                "E_zph": "0.04",
+                "Ell": "",
+                "F814W": "",
+                "PA": "",
+                "RAJ2000": "09 59 29.9",
+                "_DEJ2000": "+2.231111",
+                "_RAJ2000": "149.874583",
+                "e_F814W": "",
+                "e_zph": "0.04",
+                "f_COSMOS": "",
+                "n": "",
+                "n_COSMOS": "a",
+                "r": "2.46",
+                "recno": "56",
+                "reff": "",
+                "sb814W": "22.0",
+                "zph": "0.36"
+              }
+            }
+          ]
+        },
+        {
+          "id": "DIMA-near-COSJ095912+020751",
+          "nearest_distance_arcsec": 157.53872038595998,
+          "within_6arcsec": []
+        }
+      ],
+      "url_final": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F176%2F19%2Flens&-out.add=_RAJ%2C_DEJ&-out.max=1000&-out.all=1&-oc.form=d"
+    },
+    {
+      "bytes": 13516,
+      "catalogue": "J/ApJ/856/68/table2",
+      "columns": [
+        "_RAJ2000",
+        "_DEJ2000",
+        "recno",
+        "Seq",
+        "f_Seq",
+        "RAJ2000",
+        "DEJ2000",
+        "RE",
+        "imag",
+        "Rank",
+        "Grade",
+        "COSMOS",
+        "SimbadName"
+      ],
+      "http": 200,
+      "numeric_coordinate_rows": 92,
+      "sha256": "4cc1ace1858349d725f4a97dddcd463df301400f56f53eeca2e5450c5b06e4e2",
+      "skipped": 0,
+      "source_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F856%2F68%2Ftable2&-out.add=_RAJ%2C_DEJ&-out.max=1000&-out.all=1&-oc.form=d",
+      "targets": [
+        {
+          "id": "COSJ100110+015415",
+          "nearest_distance_arcsec": 277.08142474346266,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095908+021559",
+          "nearest_distance_arcsec": 239.03360703371695,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100152+022856",
+          "nearest_distance_arcsec": 338.6213199875744,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100052+014856",
+          "nearest_distance_arcsec": 112.47765790784915,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095941+022634",
+          "nearest_distance_arcsec": 104.23408767715061,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095930+021351",
+          "nearest_distance_arcsec": 215.8740125365658,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100050+020357",
+          "nearest_distance_arcsec": 1.2684011157810156,
+          "within_6arcsec": [
+            {
+              "dec": 2.06583306,
+              "distance_arcsec": 1.2684011157810156,
+              "ra": 150.21166694,
+              "row": {
+                "COSMOS": "COSMOS",
+                "DEJ2000": "+02.065833",
+                "Grade": "B",
+                "RAJ2000": "150.211667",
+                "RE": "0.66",
+                "Rank": "1197",
+                "Seq": "66",
+                "SimbadName": "[FKC2008] COSMOS 0050+0357 lens",
+                "_DEJ2000": "+02.06583306",
+                "_RAJ2000": "150.21166694",
+                "f_Seq": "b",
+                "imag": "22.31",
+                "recno": "66"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ100020+023332",
+          "nearest_distance_arcsec": 182.42117305475006,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095922+021812",
+          "nearest_distance_arcsec": 370.31472409614736,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100157+021407",
+          "nearest_distance_arcsec": 162.16292642963182,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100104+015631",
+          "nearest_distance_arcsec": 384.4241435489614,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100027+020051",
+          "nearest_distance_arcsec": 293.15715272676033,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100005+021223",
+          "nearest_distance_arcsec": 397.8890679235208,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095943+022046",
+          "nearest_distance_arcsec": 104.98159585646302,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095923+021836",
+          "nearest_distance_arcsec": 398.7379879372126,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ095912+020751",
+          "nearest_distance_arcsec": 161.05498025990636,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100028+021731",
+          "nearest_distance_arcsec": 88.55860131538499,
+          "within_6arcsec": []
+        },
+        {
+          "id": "COSJ100047+022931",
+          "nearest_distance_arcsec": 1.1070620568223277,
+          "within_6arcsec": [
+            {
+              "dec": 2.49194389,
+              "distance_arcsec": 1.1070620568223277,
+              "ra": 150.19625,
+              "row": {
+                "COSMOS": "COSMOS",
+                "DEJ2000": "+02.491944",
+                "Grade": "A",
+                "RAJ2000": "150.196250",
+                "RE": "2.00",
+                "Rank": "13476",
+                "Seq": "65",
+                "SimbadName": "[FKC2008] COSMOS 0047+2931 lens",
+                "_DEJ2000": "+02.49194389",
+                "_RAJ2000": "150.19625000",
+                "f_Seq": "b",
+                "imag": "19.56",
+                "recno": "65"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ100022+021801",
+          "nearest_distance_arcsec": 0.1830923146777589,
+          "within_6arcsec": [
+            {
+              "dec": 2.30049806,
+              "distance_arcsec": 0.1830923146777589,
+              "ra": 150.09510806,
+              "row": {
+                "COSMOS": "COSMOS",
+                "DEJ2000": "+02.300498",
+                "Grade": "C",
+                "RAJ2000": "150.095108",
+                "RE": "0.43",
+                "Rank": "1593",
+                "Seq": "19",
+                "SimbadName": "",
+                "_DEJ2000": "+02.30049806",
+                "_RAJ2000": "150.09510806",
+                "f_Seq": "",
+                "imag": "18.57",
+                "recno": "19"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ095934+020633",
+          "nearest_distance_arcsec": 0.0629452393444611,
+          "within_6arcsec": [
+            {
+              "dec": 2.10935694,
+              "distance_arcsec": 0.0629452393444611,
+              "ra": 149.89480194,
+              "row": {
+                "COSMOS": "COSMOS",
+                "DEJ2000": "+02.109357",
+                "Grade": "B",
+                "RAJ2000": "149.894802",
+                "RE": "0.72",
+                "Rank": "845",
+                "Seq": "10",
+                "SimbadName": "[PNC2018] 10",
+                "_DEJ2000": "+02.10935694",
+                "_RAJ2000": "149.89480194",
+                "f_Seq": "",
+                "imag": "20.44",
+                "recno": "10"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ095925+020643",
+          "nearest_distance_arcsec": 0.06433473071086816,
+          "within_6arcsec": [
+            {
+              "dec": 2.11211806,
+              "distance_arcsec": 0.06433473071086816,
+              "ra": 149.85618389,
+              "row": {
+                "COSMOS": "COSMOS",
+                "DEJ2000": "+02.112118",
+                "Grade": "B",
+                "RAJ2000": "149.856184",
+                "RE": "2.33",
+                "Rank": "1321",
+                "Seq": "11",
+                "SimbadName": "[PNC2018] 11",
+                "_DEJ2000": "+02.11211806",
+                "_RAJ2000": "149.85618389",
+                "f_Seq": "",
+                "imag": "21.61",
+                "recno": "11"
+              }
+            }
+          ]
+        },
+        {
+          "id": "COSJ095857+015949",
+          "nearest_distance_arcsec": 0.9159052651246464,
+          "within_6arcsec": [
+            {
+              "dec": 1.99694389,
+              "distance_arcsec": 0.9159052651246464,
+              "ra": 149.7375,
+              "row": {
+                "COSMOS": "COSMOS",
+                "DEJ2000": "+01.996944",
+                "Grade": "C",
+                "RAJ2000": "149.737500",
+                "RE": "2.15",
+                "Rank": "1164",
+                "Seq": "60",
+                "SimbadName": "[FKC2008] COSMOS 5857+5949 lens",
+                "_DEJ2000": "+01.99694389",
+                "_RAJ2000": "149.73750000",
+                "f_Seq": "b",
+                "imag": "20.05",
+                "recno": "60"
+              }
+            }
+          ]
+        },
+        {
+          "id": "DIMA-near-COSJ095930+021351",
+          "nearest_distance_arcsec": 216.39287598812902,
+          "within_6arcsec": []
+        },
+        {
+          "id": "DIMA-near-COSJ095912+020751",
+          "nearest_distance_arcsec": 157.5383457012758,
+          "within_6arcsec": []
+        }
+      ],
+      "url_final": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F856%2F68%2Ftable2&-out.add=_RAJ%2C_DEJ&-out.max=1000&-out.all=1&-oc.form=d"
+    }
+  ],
+  "images_opened": 0,
+  "labels_added": 0,
+  "spectra_downloaded": 0,
+  "split_assignments": 0
+}

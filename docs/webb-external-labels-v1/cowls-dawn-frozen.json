@@ -1,0 +1,228 @@
+{
+  "images_opened": 0,
+  "labels_added": 0,
+  "raw_non_csv_response_identity_verified": 22,
+  "raw_non_csv_responses": [
+    {
+      "target": "COSJ100110+015415",
+      "sha256": "1b1ea034b8f1cd2ecf5c6fedb1ad657613d2f6c13e1a02330356c357b53eb900",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095908+021559",
+      "sha256": "fef2520f767af2f49f510da0fb5741cdf960e40d64846c9e2c430a0beb5b1415",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100152+022856",
+      "sha256": "18a5628d9a4dcc42c5dc927d19068eb4fe975baefd4ca229b8443e233172de61",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100052+014856",
+      "sha256": "d85bb3906ae5472ed43fc5613bc0ae49a94f6004afe83a71dce48dca0d194c6b",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095941+022634",
+      "sha256": "948996ff7c0ac096e641e9ed32ad48e1aac4c6261fc61d9901d7dce23f34f7a4",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095930+021351",
+      "sha256": "bfebf75b2adf62222342bf56c503d0544c2b4ed0c69f6b6ff89ba5ea71fcc5c7",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100050+020357",
+      "sha256": "48f6c2f8bab0d499caaa04c179666f83b88f7cc0e97092d9d1a9cad7faa9f986",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100020+023332",
+      "sha256": "86c9e1961b548f817debc3f11ffa0489edb0057570e1bf0d25d76c27203c928f",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095922+021812",
+      "sha256": "8eed6037fd66dda6f74cb99d08efdfab1407b05eeef20aa9ca5bc42e4e9d1e62",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100157+021407",
+      "sha256": "94a9887872db013c54d115a6428e0e2864977feb7d537db835e6282844219e71",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100104+015631",
+      "sha256": "c79e701c9dc4581b8d467f1ec2b078ace0f3e4875e9d14c1fa738652dd754165",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100027+020051",
+      "sha256": "4df04b7b3f80adbc3dad69fa7278d13de8d18ddb5edc0375402dfe08a5f66754",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100005+021223",
+      "sha256": "f3849450917feeb9ebb1dd51196ecd4ada216768a55d279f62cc1c1c47504f5f",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095943+022046",
+      "sha256": "2fe06e4cf8b8228d20f1d1bbe0cc7c812ac1fb728e062b24e1e5281f949dca22",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095923+021836",
+      "sha256": "8d7ec88eb821e2b64ca04ad83497e9b8279e1b865aa7140fc363986afb9709ab",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095912+020751",
+      "sha256": "ca22445f26b8749a15b214c2e3f657426fd73704da7cce52848df5ed2e424231",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ100047+022931",
+      "sha256": "e6f94f386706aad01e34ea105786f0bf51e0b5714cd6f482b990a99f247c1926",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095934+020633",
+      "sha256": "f22435582e351256ffdf318c6efdff60e00b612eeb48d17ce6087246060b03e4",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095925+020643",
+      "sha256": "a46b55a4e0e81bf38acf7b94902af184d956c8287bd6c94172c9369356af375d",
+      "no_match_marker": true
+    },
+    {
+      "target": "COSJ095857+015949",
+      "sha256": "8f8d7e932899c05cc789649045fdd7c2ebd5a3e81a4b3f4c098717633cd15e2c",
+      "no_match_marker": true
+    },
+    {
+      "target": "DIMA-near-COSJ095930+021351",
+      "sha256": "2eb54204f17e615466165fdb242d95ae026100a2efcd2ef1b15ad3a7845d2892",
+      "no_match_marker": true
+    },
+    {
+      "target": "DIMA-near-COSJ095912+020751",
+      "sha256": "9e48e874571e3542d5bfcf0edad34fa8d22194f72c556a9acb81f169e149031f",
+      "no_match_marker": true
+    }
+  ],
+  "spectra_read": 0,
+  "static_release": {
+    "archive_metadata": "https://zenodo.org/api/records/15472354",
+    "coordinate_cone_source": "Complete archived table, no inference from absence beyond this version",
+    "cosmos_box_rows": 7370,
+    "exact_file_bytes": 133004545,
+    "file_url": "https://zenodo.org/records/15472354/files/dja_msaexp_emission_lines_v4.4.csv.gz",
+    "invalid_coordinate_rows": 0,
+    "publisher_file_bytes": 133004545,
+    "publisher_hash": "md5:721c58c446f4a4eb1570aef02c4ab47b",
+    "record_sha256": "4b1e11190f17dff5fb4f30eb2ef09d994093e22327826a066819c3574938de42",
+    "rows": 80367,
+    "sha256": "728afcdd5ec4d164b9d816ea903e648b1d4937ae52c8a271056c9119cabf1ccf",
+    "targets": {
+      "COSJ095857+015949": [],
+      "COSJ095908+021559": [],
+      "COSJ095912+020751": [],
+      "COSJ095922+021812": [],
+      "COSJ095923+021836": [],
+      "COSJ095925+020643": [],
+      "COSJ095930+021351": [],
+      "COSJ095934+020633": [],
+      "COSJ095941+022634": [],
+      "COSJ095943+022046": [],
+      "COSJ100005+021223": [],
+      "COSJ100020+023332": [],
+      "COSJ100022+021801": [
+        {
+          "dec": "2.29934840",
+          "exptime": "5689.668",
+          "file": "capers-cos07-v4_prism-clear_6368_33657.spec.fits",
+          "grade": "3",
+          "grating": "PRISM",
+          "objid": "143807",
+          "ra": "150.09555460",
+          "root": "capers-cos07-v4",
+          "separation_arcsec": 4.501532580163303,
+          "srcid": "33657",
+          "z": null,
+          "z_best": "0.3600464365216059",
+          "zfit": null,
+          "zfit_max": null,
+          "zfit_min": null
+        }
+      ],
+      "COSJ100027+020051": [],
+      "COSJ100028+021731": [
+        {
+          "dec": "2.29191409",
+          "exptime": "46684.45",
+          "file": "bluejay-south-v4_g140m-f100lp_1810_11038.spec.fits",
+          "grade": "3",
+          "grating": "G140M",
+          "objid": "173786",
+          "ra": "150.11954406",
+          "root": "bluejay-south-v4",
+          "separation_arcsec": 4.713846162841337,
+          "srcid": "11038",
+          "z": null,
+          "z_best": "3.0045166",
+          "zfit": null,
+          "zfit_max": null,
+          "zfit_min": null
+        },
+        {
+          "dec": "2.29191409",
+          "exptime": "11671.112",
+          "file": "bluejay-south-v4_g235m-f170lp_1810_11038.spec.fits",
+          "grade": "3",
+          "grating": "G235M",
+          "objid": "173786",
+          "ra": "150.11954406",
+          "root": "bluejay-south-v4",
+          "separation_arcsec": 4.713846162841337,
+          "srcid": "11038",
+          "z": null,
+          "z_best": "3.0045166",
+          "zfit": null,
+          "zfit_max": null,
+          "zfit_min": null
+        },
+        {
+          "dec": "2.29191409",
+          "exptime": "5835.556",
+          "file": "bluejay-south-v4_g395m-f290lp_1810_11038.spec.fits",
+          "grade": "3",
+          "grating": "G395M",
+          "objid": "173786",
+          "ra": "150.11954406",
+          "root": "bluejay-south-v4",
+          "separation_arcsec": 4.713846162841337,
+          "srcid": "11038",
+          "z": null,
+          "z_best": "3.0045166",
+          "zfit": null,
+          "zfit_max": null,
+          "zfit_min": null
+        }
+      ],
+      "COSJ100047+022931": [],
+      "COSJ100050+020357": [],
+      "COSJ100052+014856": [],
+      "COSJ100104+015631": [],
+      "COSJ100110+015415": [],
+      "COSJ100152+022856": [],
+      "COSJ100157+021407": [],
+      "DIMA-near-COSJ095912+020751": [],
+      "DIMA-near-COSJ095930+021351": []
+    },
+    "verified_publisher_checksum": true
+  }
+}
