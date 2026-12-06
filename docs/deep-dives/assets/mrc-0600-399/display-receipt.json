@@ -26,5 +26,67 @@
       "source": "mrc-0600-399-complete.png",
       "sourceSha256": "9eeb73c9f685745c3ad4ea645f5d8f585d1d8811c99d103b28bf23fcb62390fb"
     }
+  },
+  "frame": {
+    "projection": "ICRS TAN",
+    "referenceRaDecDeg": [
+      90.556714332833,
+      -39.944443302568
+    ],
+    "referencePixelFitsOneBased": [
+      3000.5,
+      1688.0
+    ],
+    "matrixDegPerPixel": [
+      [
+        -2.6365674789057e-05,
+        -8.7439196696502e-06
+      ],
+      [
+        -8.7439196696502e-06,
+        2.6365674789057e-05
+      ]
+    ],
+    "fieldArcmin": [
+      10,
+      5.625
+    ],
+    "verticalOrientation": "FITS row order runs from bottom to top in the web images"
+  },
+  "opticalInputs": {
+    "release": "Euclid DR1 Foundation",
+    "merTileId": "102029878",
+    "products": [
+      {
+        "band": "Euclid VIS",
+        "filename": "EUC_MER_BGSUB-MOSAIC-VIS_TILE102029878-F6A646_20250810T213739.232161Z_00.00.fits",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102029878-F6A646_20250810T213739.232161Z_00.00.fits"
+      },
+      {
+        "band": "DES DECam z",
+        "filename": "EUC_MER_BGSUB-MOSAIC-DES-Z_TILE102029878-10687E_20250810T180422.878785Z_00.00.fits",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/DECAM/EUC_MER_BGSUB-MOSAIC-DES-Z_TILE102029878-10687E_20250810T180422.878785Z_00.00.fits"
+      },
+      {
+        "band": "DES DECam r",
+        "filename": "EUC_MER_BGSUB-MOSAIC-DES-R_TILE102029878-71DADC_20250810T180223.223503Z_00.00.fits",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/DECAM/EUC_MER_BGSUB-MOSAIC-DES-R_TILE102029878-71DADC_20250810T180223.223503Z_00.00.fits"
+      },
+      {
+        "band": "DES DECam g",
+        "filename": "EUC_MER_BGSUB-MOSAIC-DES-G_TILE102029878-809BC5_20250810T180215.264943Z_00.00.fits",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/DECAM/EUC_MER_BGSUB-MOSAIC-DES-G_TILE102029878-809BC5_20250810T180215.264943Z_00.00.fits"
+      },
+      {
+        "band": "Euclid NISP H",
+        "filename": "EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102029878-3F4894_20250810T182002.809054Z_00.00.fits",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102029878-3F4894_20250810T182002.809054Z_00.00.fits"
+      },
+      {
+        "band": "Euclid NISP J",
+        "filename": "EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102029878-D5FE11_20250810T181902.319264Z_00.00.fits",
+        "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102029878-D5FE11_20250810T181902.319264Z_00.00.fits"
+      }
+    ]
   }
 }

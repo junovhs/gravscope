@@ -33,13 +33,13 @@
       maxImageCacheCount: 128,
       gestureSettingsMouse: { clickToZoom: false },
     });
-    const views = ["complete", "optical", "radio", "xray"];
+    const views = ["optical", "radio", "xray", "complete"];
 
     function addView(name, index) {
       return new Promise((resolve, reject) => viewer.addTiledImage({
         tileSource: "assets/mrc-0600-399/" + name + ".dzi",
         index,
-        opacity: name === "complete" ? 1 : 0,
+        opacity: name === "optical" ? 1 : 0,
         success: ({ item }) => resolve([name, item]),
         error: reject,
       }));
@@ -54,7 +54,7 @@
       return;
     }
 
-    let selected = layers.complete;
+    let selected = layers.optical;
     let visible = selected;
 
     function finishSelection(layer) {
@@ -64,10 +64,11 @@
     }
 
     function showInitialView() {
-      if (!layers.complete.getFullyLoaded()) return;
-      layers.complete.removeHandler("fully-loaded-change", showInitialView);
+      if (!layers.optical.getFullyLoaded()) return;
+      layers.optical.removeHandler("fully-loaded-change", showInitialView);
       element.setAttribute("aria-busy", "false");
       fallback.hidden = true;
+      caption.textContent = captions.optical;
       controls.hidden = false;
       byId("view-instructions").hidden = false;
     }
@@ -101,7 +102,7 @@
     byId("zoom-out").addEventListener("click", () => viewer.viewport.zoomBy(1 / 1.5, undefined, motion.matches).applyConstraints(motion.matches));
     byId("zoom-reset").addEventListener("click", () => viewer.viewport.goHome(motion.matches));
     viewer.viewport.goHome(true);
-    layers.complete.addHandler("fully-loaded-change", showInitialView);
+    layers.optical.addHandler("fully-loaded-change", showInitialView);
     showInitialView();
   }
 

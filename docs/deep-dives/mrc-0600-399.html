@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Follow two sharply bent black hole jets in MRC 0600-399, with zoomable Euclid, DECam, MeerKAT and Chandra views inside Abell 3376.">
+<meta name="description" content="See where two black hole jets turn 90° in Abell 3376. Reveal MeerKAT radio and Chandra X-rays over a new Euclid DR1 portrait of MRC 0600-399.">
 <title>MRC 0600-399 · Where two jets turn sideways · Gravscope</title>
 <link rel="stylesheet" href="../status.css?v=20261203-8">
 <link rel="stylesheet" href="abell-3376.css">
 <link rel="stylesheet" href="mrc-0600-399.css">
 <script defer src="vendor/openseadragon-6.1.1.min.js"></script>
-<script defer src="mrc-0600-399.js"></script>
+<script defer src="mrc-0600-399.js?v=optical-first"></script>
 </head>
 <body class="abell mrc">
 <header class="site-header">
@@ -28,7 +28,7 @@
  <header class="abell-intro">
   <p class="abell-eyebrow">MRC 0600-399 <span aria-hidden="true">/</span> Abell 3376 <span aria-hidden="true">/</span> Columba</p>
   <h1>Where two jets<br> turn sideways</h1>
-  <p>Two jets shoot out of a giant galaxy in opposite directions. Then both make nearly right-angle turns and head east. The best clue to what bent them is a boundary in the hot gas between the galaxies.</p>
+  <p>Two jets shoot out of a giant galaxy in opposite directions. Then both turn nearly 90° and head east. Start with Euclid’s sharp portrait of the host galaxy, then reveal the radio jets and the hot gas that holds the clue to their sudden turn.</p>
  </header>
 
  <section class="abell-wide" aria-labelledby="explorer-title">
@@ -40,9 +40,9 @@
    </div>
    <div class="abell-controls" id="sky-controls" hidden>
     <div class="abell-radio" role="group" aria-label="Image layers">
-     <button id="optical-only" type="button" aria-pressed="false">Optical + IR only</button>
-     <button id="radio-toggle" type="button" aria-pressed="true">MeerKAT radio</button>
-     <button id="xray-toggle" type="button" aria-pressed="true">Chandra X-ray</button>
+     <button id="optical-only" type="button" aria-pressed="true">Optical + IR only</button>
+     <button id="radio-toggle" type="button" aria-pressed="false">+ MeerKAT radio</button>
+     <button id="xray-toggle" type="button" aria-pressed="false">+ Chandra X-ray</button>
     </div>
     <div class="abell-zoom" role="group" aria-label="Zoom controls">
      <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
@@ -52,46 +52,70 @@
    </div>
    <figcaption>
     <span id="view-caption" aria-live="polite">Blue traces the radio jets as they turn toward the left of the frame. Crimson shows hot gas trailing toward the right.</span>
-    <span id="view-instructions" hidden>Drag to pan and scroll or pinch to zoom. The optical and infrared background stays in place while you switch layers.</span>
+    <span id="view-instructions" hidden>Add MeerKAT radio to see the jets, then Chandra X-rays to see the gas. Drag to pan and scroll or pinch to zoom.</span>
     <small class="mrc-credit">MRC 0600-399 · Abell 3376 · Data: ESA/Euclid, NOIRLab/DECam, SARAO/MeerKAT, NASA/Chandra · Processing: Spencer Nunamaker / Gravscope</small>
    </figcaption>
   </figure>
   <dl class="mrc-facts">
    <div><dt>Host galaxy</dt><dd>MRC 0600-399</dd><dd>Abell 3376, Columba</dd></div>
-   <div><dt>Distance</dt><dd>About 600 million light-years</dd><dd>Galaxy redshift <i>z</i> = 0.04559</dd></div>
+   <div><dt>Distance</dt><dd>About 659 million light-years</dd><dd>Luminosity distance · 202 Mpc</dd></div>
    <div><dt>Beyond the bends</dt><dd>Northern jet · ~326,000 ly</dd><dd>Southern jet · ~163,000 ly</dd></div>
    <div><dt>Field of view</dt><dd>10′ × 5.625′</dd><dd>6,000 × 3,375 pixels</dd></div>
   </dl>
  </section>
 
  <div class="abell-story">
+  <section aria-labelledby="portrait-title">
+   <h2 id="portrait-title">The galaxy comes into focus</h2>
+   <p>Start with optical and infrared light. The golden elliptical just right of center is MRC 0600-399, the second-brightest galaxy in Abell 3376. The 2021 <i>Nature</i> discovery composite and the 2010 Chandra press image both used Digitized Sky Survey photographic plates for the starlight. In those plates, a blur of roughly 2″–3″ spans about 1.8–2.7 kiloparsecs at the galaxy. The core also saturated in Durret and colleagues’ deep ground-based B-band survey. <a href="https://arxiv.org/html/2106.13049v1">2021 discovery composite</a> · <a href="https://chandra.harvard.edu/photo/2010/a3376/">2010 Chandra image</a> · <a href="https://arxiv.org/html/1310.7493">Durret and colleagues, 2013</a></p>
+   <p>ESA released Euclid DR1 Foundation on November 12, 2026. Its sharper visible-light images let you pick out the host’s core and nearby galaxies as you bring the radio and X-ray signals into view. Among the published images we reviewed, this is the first dedicated portrait of the cold-front interaction zone to combine space-based Euclid optical imaging with Chandra X-rays and MeerKAT radio data. Our <a href="abell-3376.html">60′ × 33.75′ Abell 3376 mosaic</a> puts the same galaxy in the wider collision and traces the outer radio relics with Euclid, DECam and MeerKAT. <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid release overview</a></p>
+   <details><summary>What the earlier images could resolve</summary>
+    <p>Euclid VIS samples the sky every 0.10″. A 0.16″–0.18″ optical point-spread width corresponds to about 145–160 parsecs at this distance. As a benchmark, 0.16″ is about seven times finer than typical DES DECam <i>g</i>-band seeing (1.11″), and 0.17″ is about fifteen times finer than a 2.5″ DSS image. These are comparisons of angular detail, using representative survey values. <a href="https://arxiv.org/abs/2611.15890">Euclid VIS performance</a> · <a href="https://datalab.noirlab.edu/data/dark-energy-survey">DES image quality</a> · <a href="https://archive.stsci.edu/missions-and-data/dss--gsc/dss-information">DSS documentation</a></p>
+    <p>Our literature review found no published Hubble optical or near-infrared or Webb morphology study of this host. Hubble program 11980 listed far-ultraviolet visits for both this galaxy and the other bright cluster galaxy about 18′ away. STScI lists both visits as inactive. <a href="https://www.stsci.edu/hst/phase2-public/11980.pro">Hubble target list</a> · <a href="https://www.stsci.edu/hst-program-info/visits/?program=11980">Hubble visit status</a></p>
+   </details>
+  </section>
+
   <section aria-labelledby="jets-title">
-   <h2 id="jets-title">Follow the jets from the galaxy</h2>
-   <p>Start with optical and infrared light. The warm elliptical just right of center is the second-brightest galaxy in Abell 3376. Switch on MeerKAT and follow the blue jets above and below its nucleus. A supermassive black hole powers both streams. Their fast-moving electrons emit radio waves as they spiral around magnetic fields.</p>
-   <p>Both jets turn toward the left of this rotated view, the eastward side. The northern jet stays narrow for about 100 kiloparsecs beyond the bend, roughly 326,000 light-years in projection. The southern jet continues for about half that distance. Chibueze and colleagues used MeerKAT to resolve the near-right-angle bends and the curved structures they called the double scythe. <a href="https://www.nature.com/articles/s41586-021-03434-1">Chibueze and colleagues, 2021</a></p>
+   <h2 id="jets-title">A right-angle turn into the wind</h2>
+   <p>Switch on MeerKAT and follow the blue jets above and below the galaxy. Both turn east, to the left in this rotated view, in the direction the subcluster is moving. Gas drag usually sweeps radio tails backward. Here the northern jet stays narrow for about 100 kiloparsecs beyond the bend, roughly 326,000 light-years in projection. The southern jet continues for about 50 kiloparsecs, or 163,000 light-years. Fainter strands curl westward at the bends, giving the two structures their “double scythe” shape. <a href="https://www.nature.com/articles/s41586-021-03434-1">Chibueze and colleagues, 2021</a></p>
+   <p>The cluster supplies a comparison right next door. Galaxy B’s jets bend gently and the southern jet fans into a broad plume. Its Faraday measurements also show a smoother spread of values. Galaxy B is a D-type elliptical at <i>z</i> = 0.0480, about 690 km/s away in line-of-sight velocity from MRC 0600-399. <a href="https://arxiv.org/html/2106.13049v1">Radio morphology and redshifts</a> · <a href="https://arxiv.org/html/2508.13454v2">Polarization comparison</a></p>
   </section>
 
   <section aria-labelledby="front-title">
-   <h2 id="front-title">What could turn two jets at once?</h2>
-   <p>Turn on Chandra. The crimson glow comes from gas heated to millions of degrees. As two galaxy clusters merge, a cooler, denser pocket of gas pushes through the hotter surrounding plasma. The boundary between them is called a cold front. In this frame, the gas trails off toward the right, on the westward side.</p>
-   <p>Magnetic fields can pile up along that boundary. The jets appear to turn where they reach it, then travel along it. The 2021 team proposed that magnetic reconnection, a rearrangement of magnetic fields that releases energy, could give some of the electrons a fresh boost. Later MeerKAT polarization measurements linked radio emission near the northern jet tip to the field at the cold front. <a href="https://arxiv.org/html/2106.13049v1">Magnetic-field interpretation</a> · <a href="https://arxiv.org/abs/2508.13454">Sakemi and colleagues’ polarization study</a></p>
-   <details><summary>Published measurements of the cold front</summary>
-    <p>The XMM-Newton brightness profile near the northern bend gave a fitted density ratio of 1.6 ± 0.1 across the edge. An earlier study reported 1.8 ± 0.2 at the tip of the subcluster. The Chandra display here shows soft X-ray brightness. Those density estimates come from the published profiles. <a href="https://arxiv.org/html/2106.13049v1">XMM-Newton analysis</a> · <a href="https://doi.org/10.1051/0004-6361/201732496">Earlier cold-front study</a></p>
+   <h2 id="front-title">A magnetic field along the cold front</h2>
+   <p>Now add Chandra. The crimson glow comes from hot gas, with a comet-like tail trailing west to the right of the frame. A cooler, denser pocket of gas is pushing east through hotter plasma. The two meet at a cold front, where the temperature and density change abruptly while pressure stays nearly even. A shock would also produce a pressure jump. As gas moves past the front, magnetic fields can pile up and run along it. That gives the jets a way to turn together. <a href="https://arxiv.org/html/1806.07817">Urdampilleta and colleagues, 2018</a> · <a href="https://arxiv.org/html/2106.13049v1">Chibueze and colleagues’ magnetic-field model</a></p>
+   <details><summary>Cold-front measurements and the magnetic model</summary>
+    <p>Across the front, the fitted temperature rises outward from about 3.0 to 4.6 keV. The density ratio is 1.78 ± 0.15 and the pressure ratio is 1.16 ± 0.17, consistent with pressure balance within the uncertainty. An XMM-Newton profile at the northern jet bend gives a density ratio of 1.6 ± 0.1. The cool cloud’s estimated speed is 1,300 ± 250 km/s (Mach 1.2 ± 0.2). A separate dynamical model places the larger merger 11° ± 10° from the plane of the sky and estimates a collision speed of about 1,849 km/s for the outgoing solution. <a href="https://arxiv.org/html/1806.07817">Cold-front analysis</a> · <a href="https://arxiv.org/html/2106.13049v1">Bend profile</a> · <a href="https://arxiv.org/abs/1612.07935">Merger dynamics</a></p>
+    <p>The 2021 magnetohydrodynamic simulation used an ordered arch of about 10 μG, peaking at 18 μG. The injected jet’s thermal, kinetic and magnetic luminosities add to about 1.13 × 10<sup>44</sup> erg/s. These values describe the simulation’s field and jet inputs. <a href="https://arxiv.org/pdf/2106.13049">Simulation methods</a></p>
+   </details>
+   <p>The surprise is which side held on to its gas. Weak gravitational lensing, measured from subtle distortions of more distant galaxies, puts the eastern subcluster at roughly one-third the western subcluster’s mass. Yet the X-ray peak sits in the east, with MRC 0600-399. The western core appears to have lost much of its gas. Merger models suggest the smaller eastern core survived because it came in cooler, denser and more compact. <a href="https://arxiv.org/abs/1612.07935">Monteiro-Oliveira and colleagues’ mass map</a> · <a href="https://arxiv.org/html/1806.07817">Comparison with merger simulations</a></p>
+   <details><summary>How much mass is on each side?</summary>
+    <p>The lensing fit gave <i>M</i><sub>200</sub> of about 0.9 × 10<sup>14</sup> solar masses for A3376E and 3.0 × 10<sup>14</sup> solar masses for A3376W, with substantial uncertainty on both. <a href="https://arxiv.org/abs/1612.07935">Published mass estimates and uncertainties</a></p>
    </details>
   </section>
 
-  <section aria-labelledby="portrait-title">
-   <h2 id="portrait-title">A sharper view of the galaxies</h2>
-   <p>The 2021 discovery paper set its cluster-wide radio and X-ray composite against optical plates from the Digitized Sky Survey. Here, Euclid’s November 2026 DR1 Foundation release brings the starlight into sharper focus. DECam and Euclid’s infrared instrument add color. On the same patch of sky, you can pick out the host and its neighbors, trace the two bends, and follow the hot gas with a click. <a href="https://arxiv.org/html/2106.13049v1">The published comparison</a> · <a href="https://euclid.esac.esa.int/dr/dr1/expsup/">Euclid DR1 Foundation</a></p>
+  <section aria-labelledby="electrons-title">
+   <h2 id="electrons-title">Where the electrons get a second wind</h2>
+   <p>As the electrons stream away from the galaxy, they lose energy and the jet fades faster at higher radio frequencies. Near the northern bend, the jet brightens and that steepening eases. Together those changes are strong evidence that electrons gain energy locally. Magnetic reconnection, in which field lines rearrange and release energy, is one explanation. Turbulence and transport along narrow bundles of magnetic field lines could also play a role. <a href="https://arxiv.org/html/2106.13049v1">MeerKAT spectrum and reconnection model</a> · <a href="https://arxiv.org/abs/2305.04795">Ohmura and colleagues’ jet simulations</a> · <a href="https://arxiv.org/abs/2606.29670">Akahori and colleagues, 2026</a></p>
+   <p>In October 2025, Sakemi and colleagues published a new test. They tracked how the polarization of the radio waves rotated with wavelength, a way to probe magnetic fields and plasma along the line of sight. Their Faraday-depth map found a sharp gap at the northern jet tip and linked its emission to the field along the cold front. The bend shows where to look, and the polarization reveals a connection the portrait alone can’t show. <a href="https://arxiv.org/html/2508.13454v2">Sakemi and colleagues, <i>ApJ</i> 992, 14</a></p>
+   <details><summary>How much did the radio spectrum change?</summary>
+    <p>Across MeerKAT’s 909–1658 MHz sub-bands, the spectral index steepened by about 0.76 over 49 kiloparsecs in the northern jet segment called N1. It flattened downstream in N2, where the flux rose around the bend. These measurements support local particle re-energization. <a href="https://arxiv.org/html/2106.13049v1">Spectral profiles in Figure 2</a></p>
+   </details>
+  </section>
+
+  <section aria-labelledby="methods-title">
+   <h2 id="methods-title">Making the portrait</h2>
+   <p>Euclid and DECam provide the starlight, MeerKAT traces the jets in blue and Chandra shows the hot gas in crimson. Chandra’s sub-arcsecond imaging near the telescope’s aim point gives us a compact source to check the alignment at the nucleus. The diffuse gas is displayed as a smooth veil so its larger shape is easier to follow. Turn the overlays off and on to see how the jet bends and the gas sit around the same galaxy.</p>
    <details><summary>Image data, alignment and processing</summary>
     <dl>
-     <dt>Optical and infrared</dt><dd>Euclid DR1 VIS and NISP J/H with DES/DECam g/r/z. The frame is 10′ × 5.625′ at position angle 71.6524°, sampled at 0.10″ per pixel on a common ICRS TAN grid. Cluster redshift <i>z</i> = 0.0461. <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid archive</a></dd>
-     <dt>MeerKAT</dt><dd>MGCLS Stokes I at 1.284 GHz, with a 7.44″ × 7.31″ beam. At 100 μJy/beam the bright connected radio structure occupies roughly 2.9′ × 2.7′ along the frame axes. Resampling aligns it with Euclid while retaining the radio image’s coarser angular resolution. <a href="https://doi.org/10.48479/7epd-w356">MGCLS DR1</a></dd>
-     <dt>Chandra</dt><dd>ACIS-I ObsIDs 3202 and 3450 provide 64.1 ks of event-file live time. The geometry estimate puts 97.2% of the frame above 32 ks. Exposure-corrected counts from 0.5 to 2.0 keV were smoothed for display. The cataloged compact X-ray source lies 0.24″ from the Euclid VIS peak. <a href="https://cxc.cfa.harvard.edu/csc2.2/data_products/full-field/index.html">Chandra data products</a></dd>
-     <dt>Display</dt><dd>The luminance-weighted Optical core lift affects 0.36% of pixels and keeps bright starlight visible through the colored overlays. In a small VIS coverage gap, other observed bands supply a coarser estimate. Crimson encodes soft X-ray brightness. Blue encodes radio intensity. <a href="assets/mrc-0600-399/display-receipt.json">Web image receipt</a></dd>
+     <dt>Target and scale</dt><dd>The optical and near-infrared host is 2MASX J06020973−3956597 (BCG2). Its spectroscopic redshift is <i>z</i> = 0.045591 ± 0.000080, compared with about 0.0461 for Abell 3376. For flat ΛCDM with <i>H</i><sub>0</sub> = 70 km/s/Mpc and Ω<sub>m</sub> = 0.3, the luminosity distance is about 202 Mpc (659 million light-years) and the 10′ × 5.625′ frame spans about 538 × 302 kpc in projection. <a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06020973-3956597">Host catalog record</a></dd>
+     <dt>Optical and infrared</dt><dd>Euclid VIS and NISP J/H with DES/DECam g/r/z from DR1 MER tile 102029878. The 6,000 × 3,375 grid uses a common ICRS TAN solution at position angle 71.6524° and 0.10″ per pixel. NISP samples natively at about 0.30″ per pixel and is resampled onto the 0.10″ MER grid. <a href="assets/mrc-0600-399/display-receipt.json">Exact archive filenames and display receipt</a> · <a href="https://irsa.ipac.caltech.edu/euclid-archive-documentation/data-products/">Euclid archive documentation</a></dd>
+     <dt>MeerKAT</dt><dd>MGCLS Stokes I at 1.284 GHz, with a 7.44″ × 7.31″ beam. The beam spans about 74 Euclid display pixels across its major axis. At 100 μJy/beam the bright connected structure spans about 2.9′ × 2.7′ on the rotated frame. <a href="https://doi.org/10.48479/7epd-w356">MGCLS DR1</a></dd>
+     <dt>Chandra</dt><dd>Co-added ACIS-I ObsIDs 3202 and 3450 provide 64.1 ks of event-file live time, with estimated geometric coverage above 32 ks across 97.2% of the frame. The exposure-corrected 0.5–2.0 keV data were adaptively smoothed to show soft X-ray surface brightness. The cataloged compact Chandra source lies 0.24″ from the Euclid VIS peak. <a href="https://cxc.cfa.harvard.edu/csc2.2/data_products/full-field/index.html">Chandra data products</a></dd>
+     <dt>Display</dt><dd>A global luminance-weighted Optical core lift affects 0.36% of pixels, keeping bright starlight visible through the radio and X-ray peaks. The rule is applied across the frame. In a small VIS coverage gap, other observed bands supply a coarser optical estimate.</dd>
     </dl>
    </details>
-   <p>Seen together, the layers show a galaxy at the edge of a much bigger event. The jets start at a black hole, but their bends tell us about the space between galaxies. <a href="abell-3376.html">Zoom out to the full Abell 3376 collision</a>.</p>
+   <p>Look back at the two turns. The jets begin at a single galaxy, but their shape tells us about the gas and magnetic fields of an entire cluster merger. <a href="abell-3376.html">Explore the wider Abell 3376 collision</a>.</p>
    <p class="abell-credit">The South African Radio Astronomy Observatory and the MGCLS team provided the radio products from MeerKAT, operated by SARAO, a facility of South Africa’s National Research Foundation under the Department of Science and Innovation. <a href="https://arxiv.org/abs/2111.05673">Knowles and colleagues’ survey paper</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">MGCLS data license</a></p>
   </section>
  </div>
