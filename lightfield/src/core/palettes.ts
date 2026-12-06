@@ -158,13 +158,17 @@ function blendRgb(
   opacity: number
 ): [number, number, number] {
   if (mode === "normal-key") {
-    // Key out black smoothly using signal intensity so dark background is 100% transparent
-    // while bright lava/emission paints cleanly over sunlit terrain.
-    const keyAlpha = opacity * Math.min(1, Math.pow(Math.max(0, signal), 0.75));
+    // Smoothly feather the overlay's full-brightness chromatic color using linear signal alpha
+    // so faint edges NEVER darken sunlit terrain into an artificial dark halo / drop-shadow.
+    const keyAlpha = opacity * Math.min(1, Math.max(0, signal));
+    const peak = Math.max(lr, lg, lb, 1e-4);
+    const cr = Math.min(1, lr / peak);
+    const cg = Math.min(1, lg / peak);
+    const cb = Math.min(1, lb / peak);
     return [
-      r * (1 - keyAlpha) + lr * keyAlpha,
-      g * (1 - keyAlpha) + lg * keyAlpha,
-      b * (1 - keyAlpha) + lb * keyAlpha,
+      r * (1 - keyAlpha) + cr * keyAlpha,
+      g * (1 - keyAlpha) + cg * keyAlpha,
+      b * (1 - keyAlpha) + cb * keyAlpha,
     ];
   }
 
@@ -259,6 +263,7 @@ export function renderComposite(
     .reverse()
     .map((layer) => {
       const isThermal = layer.overlayKind === "thermal" || layer.colormap === "thermal-fire";
+      const useThermalRamp = layer.colormap === "thermal-fire";
       const isRadio = layer.overlayKind === "radio" || layer.role === "radio";
       const isXray = layer.overlayKind === "xray" || layer.role === "xray";
       const extraFloor = isThermal ? grade.thermalFloor : isRadio ? grade.radioFloor : isXray ? grade.xrayFloor : 0;
@@ -272,7 +277,7 @@ export function renderComposite(
         blackPoint,
         invSpan,
         lut,
-        isThermal,
+        isThermal: useThermalRamp,
         isRadio: isRadio && (grade.palette === "observatory" || layer.colormap === "cyan-ice"),
         isXray: isXray && (grade.palette === "observatory" || layer.colormap === "crimson-xray"),
         hasMask: Boolean(layer.mask),

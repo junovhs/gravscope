@@ -101,6 +101,7 @@ let layers: LayerState[] = [];
 let grade: GradeParams = { ...DEFAULT_GRADE };
 let credit: CreditConfig = { enabled: true, showPreview: true, title: "", subtitle: "", dataCredit: "", processor: "Processed in Lightfield" };
 let compareLinear = false;
+let actualSizeView = false;
 let histLog = true;
 let lastHistogram: Uint32Array = new Uint32Array(256);
 let activePanel = "tone";
@@ -110,6 +111,7 @@ let maskBrushSize = 28;
 let paintingMask = false;
 let draggedLayerId: string | null = null;
 let rafPending = false;
+let nativeRefineTimer: number | null = null;
 
 const undoStack: Snapshot[] = [];
 const redoStack: Snapshot[] = [];
@@ -268,41 +270,55 @@ function drawHistogram(hist: Uint32Array): void {
   }
 }
 
-function scheduleRender(): void {
+function scheduleRender(forceNative = false): void {
+  if (nativeRefineTimer !== null) {
+    window.clearTimeout(nativeRefineTimer);
+    nativeRefineTimer = null;
+  }
+  if (forceNative) {
+    renderFrame(true);
+    return;
+  }
   if (rafPending) return;
   rafPending = true;
   requestAnimationFrame(() => {
     rafPending = false;
-    renderFrame();
+    // Fast 600px LUT preview while actively dragging, then auto-refine to full native res 160ms after release!
+    renderFrame(false);
+    nativeRefineTimer = window.setTimeout(() => {
+      nativeRefineTimer = null;
+      renderFrame(true);
+    }, 160);
   });
 }
 
-function renderFrame(): void {
+function renderFrame(useNative = actualSizeView): void {
   const ref = planes[referenceIndex];
   const firstLayer = layers[0];
   if (!ref || !firstLayer) return;
 
-  const pw = firstLayer.previewWidth;
-  const ph = firstLayer.previewHeight;
-  if (canvas.width !== pw || canvas.height !== ph) {
-    canvas.width = pw;
-    canvas.height = ph;
+  const native = useNative || actualSizeView;
+  const w = native ? ref.width : firstLayer.previewWidth;
+  const h = native ? ref.height : firstLayer.previewHeight;
+  if (canvas.width !== w || canvas.height !== h) {
+    canvas.width = w;
+    canvas.height = h;
   }
 
-  const { rgba, histogram } = renderComposite(layers, pw, ph, grade, compareLinear, true);
-  const img = new ImageData(new Uint8ClampedArray(rgba), pw, ph);
+  const { rgba, histogram } = renderComposite(layers, w, h, grade, compareLinear, !native);
+  const img = new ImageData(new Uint8ClampedArray(rgba), w, h);
   ctx.putImageData(img, 0, 0);
 
   // Live Credit / Signature preview directly on canvas
   if (credit.showPreview !== false) {
-    drawCreditBar(ctx, pw, ph, { ...credit, enabled: true });
+    drawCreditBar(ctx, w, h, { ...credit, enabled: true });
   }
 
   drawHistogram(histogram);
 
   const wcsCount = layers.filter((l) => l.alignment.status === "wcs-aligned").length;
-  const previewNote = pw < ref.width ? ` (preview ${pw}×${ph}, exports native ${ref.width}×${ref.height})` : "";
-  $("status-readout").textContent = `${ref.width} × ${ref.height} px${previewNote} · ${layers.length} layer${layers.length === 1 ? "" : "s"}${wcsCount > 0 ? ` · ${wcsCount} auto-aligned via TAN WCS` : ""}`;
+  const resTag = native ? `native ${w} × ${h} px` : `fast preview ${w} × ${h} (refining to ${ref.width} × ${ref.height})`;
+  $("status-readout").textContent = `${resTag} · ${layers.length} layer${layers.length === 1 ? "" : "s"}${wcsCount > 0 ? ` · ${wcsCount} auto-aligned via TAN WCS` : ""}`;
   scheduleProjectGradeSave();
 }
 
@@ -1187,14 +1203,18 @@ $("btn-compare").addEventListener("click", (e) => {
   renderFrame();
 });
 $("btn-fit").addEventListener("click", () => {
+  actualSizeView = false;
   $("canvas-wrap").className = "canvas-wrap fit";
   $("btn-fit").setAttribute("aria-pressed", "true");
   $("btn-actual").setAttribute("aria-pressed", "false");
+  scheduleRender(true);
 });
 $("btn-actual").addEventListener("click", () => {
+  actualSizeView = true;
   $("canvas-wrap").className = "canvas-wrap actual";
   $("btn-fit").setAttribute("aria-pressed", "false");
   $("btn-actual").setAttribute("aria-pressed", "true");
+  scheduleRender(true);
 });
 
 $("btn-autobalance").addEventListener("click", () => {

@@ -290,6 +290,7 @@ describe("Keyed Normal & Color Blend Modes (Thermal Overlays)", () => {
     const baseData = new Float32Array(w * h).fill(0.6); // Bright sunlit planetary terrain
     const lavaData = new Float32Array(w * h).fill(0.0);
     lavaData[0] = 0.9; // Hot lava pixel at FITS (0,0) -> canvas bottom-left (0, h-1)
+    lavaData[2] = 0.15; // Faint edge pixel: must NEVER darken sunlit terrain into a dark halo!
 
     const basePlane = parseFitsBuffer(encodeFits2D(w, h, baseData), "base.fits");
     const lavaPlane = parseFitsBuffer(encodeFits2D(w, h, lavaData), "jiram_thermal.fits");
@@ -342,11 +343,13 @@ describe("Keyed Normal & Color Blend Modes (Thermal Overlays)", () => {
     const grade = { ...DEFAULT_GRADE, autoStretch: false, sky: 0, faintDetail: 0, contrast: 0, highlights: 0, saturation: 100 };
     const lavaIdx = ((h - 1) * w + 0) * 4;
     const terrainIdx = ((h - 1) * w + 1) * 4;
+    const edgeIdx = ((h - 1) * w + 2) * 4;
 
-    // normal-key: sunlit terrain (where lava=0) stays bright ~153 gray, NOT blacked out; lava pixel glows hot orange-red
+    // normal-key: sunlit terrain (where lava=0) stays bright ~153 gray, faint edge never darkens below terrain, lava glows hot
     const resKey = renderComposite(makeLayers("normal-key"), w, h, grade);
     expect(resKey.rgba[terrainIdx]).toBeGreaterThan(140);
     expect(resKey.rgba[terrainIdx]).toBe(resKey.rgba[terrainIdx + 2]);
+    expect(resKey.rgba[edgeIdx]).toBeGreaterThanOrEqual(resKey.rgba[terrainIdx]);
     expect(resKey.rgba[lavaIdx]).toBeGreaterThan(220);
     expect(resKey.rgba[lavaIdx]).toBeGreaterThan(resKey.rgba[lavaIdx + 2] + 80);
 
