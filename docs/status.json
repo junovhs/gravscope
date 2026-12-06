@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T09:31:18.242Z",
-  "valid_until": "2026-12-06T10:50:00.000Z",
+  "observed_at": "2026-12-06T10:32:15.952Z",
+  "valid_until": "2026-12-06T11:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "Verified four-band Webb reference pixels for three COWLS targets. Next, measure whether the original cutouts cover the same sky."
+      "detail": "Ran the held-out Webb coordinate checks. The first alignment method did not recover consistent geometry across four filters."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Tested 20 Webb coordinate pairings",
+      "detail": "9 of 12 matches beat the fixed shifts, but none of the three systems had consistent four-band alignment. No labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-TRIAD-REGISTRATION.md",
+      "at": "2026-12-06T10:32:15.952Z"
+    },
     {
       "title": "Verified four-band Webb references for three COWLS targets",
       "detail": "All 12 target/filter combinations pass. The current mosaics are coordinate references, not the historical inputs. No labels added.",
@@ -50,12 +56,6 @@
       "detail": "All 50,176 grid points pass in every band. The extended reserve was not rendered, scored, or admitted as a blind test.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SGAS1226-NATIVE-RESERVE.md",
       "at": "2026-12-06T06:31:24.342Z"
-    },
-    {
-      "title": "Checked the 144-object Euclid archive for explicit labels",
-      "detail": "Full directory and 12 JSON files checked. The sampled NEG names encode sky position; no vetted Webb labels were added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/Q1-UNSUCCESS-AND-CL8.md",
-      "at": "2026-12-06T06:24:49.277Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T10:30:00.000Z",
-  "next_wake": "2026-12-06T10:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T11:30:00.000Z",
+  "next_wake": "2026-12-06T11:30:00.000Z"
 }

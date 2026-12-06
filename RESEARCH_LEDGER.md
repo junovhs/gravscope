@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 2:30 a.m. PST — test Webb coordinate registration against held-out shifts and swaps
+- [Same-band registration diagnostic](docs/webb-external-labels-v1/COWLS-TRIAD-REGISTRATION.md): 12 matched and eight same-parent swap fits. Nine of 12 matched fits beat all four fixed shifts; six of eight beat their paired swap. All winning matches stayed at their coarse initialization, so a reusable four-band alignment was not established. No Dima rendering, labels, detector fit or scoring. No new verified GitHub instructions.
+
 ## 2026-12-06, 1:30 a.m. PST — verify native Webb reference coverage for three COWLS systems
 - [Bounded version-pinned reference arrays](docs/webb-external-labels-v1/COWLS-CURRENT-REFERENCE-TRIAD.md): all 12 target/band slots passed the fixed 50,176-point support check, including the same-association comparison pair. Saved 24 native reference arrays from eight products, not full mosaics. No historical-input equivalence, training labels, fit, scoring or registration. No new verified owner directive; Project Lookback redesign untouched.
 

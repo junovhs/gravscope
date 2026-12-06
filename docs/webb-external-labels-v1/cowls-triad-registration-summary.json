@@ -1,0 +1,930 @@
+{
+  "original_full_receipt_sha256": "a6d1bd467cc9347dcbd80b73c3069a7f51ccbdbc4b99f26c3ab5eed746d4eb4b",
+  "input_original_fits_receipt_sha256": "b560f163c797d2a3ded372821605fb8c25c3b652a4558b80bb850745bd6ff340",
+  "input_current_reference_receipt_sha256": "133a166c078e8d32a2e5d6b5f4c5ba74a49bfc169facd65f8d0ff9b07430b69e",
+  "matched_count": 12,
+  "same_association_swap_count": 8,
+  "labels_admitted": 0,
+  "rows": [
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F115W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.06806649973669707,
+        "heldout_raw": 0.4983807906857393,
+        "parity": -1,
+        "params": [
+          -0.5235987755982988,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.09467476921624292,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 998,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.023793744060827297,
+            "heldout_raw": 0.05542623469249747
+          },
+          "x-3": {
+            "heldout_n": 991,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.007077915842308829,
+            "heldout_raw": -0.020158656878945663
+          },
+          "y+3": {
+            "heldout_n": 1000,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.013083292010911539,
+            "heldout_raw": -0.06495401064379269
+          },
+          "y-3": {
+            "heldout_n": 989,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.026993933267807264,
+            "heldout_raw": -0.025884718304230357
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F115W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.716835870539331,
+        "heldout_raw": 0.8433978824727134,
+        "parity": -1,
+        "params": [
+          -0.2617993877991494,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.6147830518408114,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 979,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.00382050641578733,
+            "heldout_raw": -0.05068284083899186
+          },
+          "x-3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.029745510934153677,
+            "heldout_raw": -0.0837195341005922
+          },
+          "y+3": {
+            "heldout_n": 973,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.022491717695565773,
+            "heldout_raw": 0.03815968226331257
+          },
+          "y-3": {
+            "heldout_n": 968,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.022109599552271132,
+            "heldout_raw": 0.07461982680071419
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F115W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.16145629614721918,
+        "heldout_raw": 0.5847319475322859,
+        "parity": 1,
+        "params": [
+          1.3089969389957472,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.3167790789383668,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 969,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.030958073147103242,
+            "heldout_raw": -0.09429791769839091
+          },
+          "x-3": {
+            "heldout_n": 971,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.037240726269072204,
+            "heldout_raw": -0.07260279986600034
+          },
+          "y+3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.07287322105624139,
+            "heldout_raw": -0.014950444104120709
+          },
+          "y-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.005910496949112526,
+            "heldout_raw": -0.03677377257666732
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F115W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": -0.024734464023190798,
+        "heldout_raw": -0.004224330888771289,
+        "parity": 1,
+        "params": [
+          -0.7853981633974483,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.052065179359843165,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 993,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.058915197865934466,
+            "heldout_raw": -0.016936332880576162
+          },
+          "x-3": {
+            "heldout_n": 981,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.011790696680740275,
+            "heldout_raw": -0.09472638322673617
+          },
+          "y+3": {
+            "heldout_n": 993,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.01700986628737407,
+            "heldout_raw": 0.019824307720779956
+          },
+          "y-3": {
+            "heldout_n": 981,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.006565780947399584,
+            "heldout_raw": 0.4997266986183421
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F115W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.033066342247092026,
+        "heldout_raw": 0.024439867279688596,
+        "parity": -1,
+        "params": [
+          0.7597094742578513,
+          0.9849356014336149,
+          -0.15574168133522903,
+          0.18362781683629548
+        ],
+        "training_hp_times_coverage": 0.10304958950428274,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 970,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.015243801043226604,
+            "heldout_raw": -0.03319471764554696
+          },
+          "x-3": {
+            "heldout_n": 956,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.04919952401872138,
+            "heldout_raw": 0.0669422142764745
+          },
+          "y+3": {
+            "heldout_n": 929,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.005375540488519541,
+            "heldout_raw": -0.05602215439843715
+          },
+          "y-3": {
+            "heldout_n": 1000,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.06119368583092571,
+            "heldout_raw": 0.09580440209353962
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F150W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.003031708212312877,
+        "heldout_raw": 0.14216653794827352,
+        "parity": 1,
+        "params": [
+          1.3089969389957472,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.2592176739138065,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 977,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.009882053042134952,
+            "heldout_raw": -0.03717882667874013
+          },
+          "x-3": {
+            "heldout_n": 963,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.010963267031186854,
+            "heldout_raw": 0.02704438303380748
+          },
+          "y+3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.04227194338183937,
+            "heldout_raw": 0.04495371539952454
+          },
+          "y-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.01777167145295749,
+            "heldout_raw": -0.06920255406349188
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F150W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.8480976158818809,
+        "heldout_raw": 0.863660022211087,
+        "parity": -1,
+        "params": [
+          -0.2617993877991494,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.6538503555400572,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 979,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.02745345879746991,
+            "heldout_raw": -0.07646062244970361
+          },
+          "x-3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.02200932153301275,
+            "heldout_raw": -0.06547275113722754
+          },
+          "y+3": {
+            "heldout_n": 973,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.016734966573331074,
+            "heldout_raw": 0.03410225262548384
+          },
+          "y-3": {
+            "heldout_n": 968,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.06475996239854105,
+            "heldout_raw": 0.09329818265590498
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F150W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1125,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.35434137016837897,
+        "heldout_raw": 0.7142842544530922,
+        "parity": 1,
+        "params": [
+          1.3089969389957472,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.5220418725669423,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 960,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.006373701960343791,
+            "heldout_raw": -0.05035089729995134
+          },
+          "x-3": {
+            "heldout_n": 971,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.013638040414962043,
+            "heldout_raw": -0.08051076083540072
+          },
+          "y+3": {
+            "heldout_n": 975,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.005723529110910319,
+            "heldout_raw": -0.05915969954348482
+          },
+          "y-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.026052058686525666,
+            "heldout_raw": -0.10877702558152195
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F150W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": -0.027158466778135937,
+        "heldout_raw": 0.02970100121229675,
+        "parity": 1,
+        "params": [
+          -0.9077005944492248,
+          0.9477602700546233,
+          -0.10473160998602064,
+          -0.12904643998494358
+        ],
+        "training_hp_times_coverage": 0.24644008373856777,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 963,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.02950446317808754,
+            "heldout_raw": -0.041087683908190814
+          },
+          "x-3": {
+            "heldout_n": 913,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.012201476720043751,
+            "heldout_raw": -0.0740247337931418
+          },
+          "y+3": {
+            "heldout_n": 956,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.011853354488393647,
+            "heldout_raw": 0.03058965254329983
+          },
+          "y-3": {
+            "heldout_n": 908,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.18821137784831785,
+            "heldout_raw": 0.43106356792772965
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F150W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.022720981132391023,
+        "heldout_raw": 0.030510576908953146,
+        "parity": -1,
+        "params": [
+          1.6600933087559082,
+          1.0310962439247533,
+          -0.04198463609062461,
+          -0.2614166308937344
+        ],
+        "training_hp_times_coverage": 0.05063905261205275,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 986,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.03023673849155445,
+            "heldout_raw": 0.0216941719761442
+          },
+          "x-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.04464651461451319,
+            "heldout_raw": 0.24594204574193723
+          },
+          "y+3": {
+            "heldout_n": 1019,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.01287984090971085,
+            "heldout_raw": -0.10477946896604741
+          },
+          "y-3": {
+            "heldout_n": 955,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.025992198701752966,
+            "heldout_raw": -0.019805692431871347
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F277W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.651388189067338,
+        "heldout_raw": 0.8942656677894145,
+        "parity": -1,
+        "params": [
+          -0.2617993877991494,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.7506423853005904,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.001431557463098493,
+            "heldout_raw": -0.05038320534544537
+          },
+          "x-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.02726228029674341,
+            "heldout_raw": -0.0373898573755448
+          },
+          "y+3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.027016887319381074,
+            "heldout_raw": 0.008550291287730504
+          },
+          "y-3": {
+            "heldout_n": 963,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.012168248361410313,
+            "heldout_raw": -0.06270659442995546
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F277W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.007450240651302086,
+        "heldout_raw": -0.004872290353316765,
+        "parity": 1,
+        "params": [
+          -1.0471975511965976,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.5504236669826048,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 989,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.02320323456160437,
+            "heldout_raw": -0.02859737061829917
+          },
+          "x-3": {
+            "heldout_n": 1000,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.00213024451652883,
+            "heldout_raw": -0.012681552651294928
+          },
+          "y+3": {
+            "heldout_n": 996,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.007399605908948547,
+            "heldout_raw": -0.01734081140710195
+          },
+          "y-3": {
+            "heldout_n": 993,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.09243801762655406,
+            "heldout_raw": 0.17614854221935478
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F277W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.6617070186731872,
+        "heldout_raw": 0.897620883324043,
+        "parity": -1,
+        "params": [
+          -0.2617993877991494,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.883231185423564,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 975,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.02400863906858121,
+            "heldout_raw": -0.06706609025320423
+          },
+          "x-3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.008347215056116908,
+            "heldout_raw": -0.09009688339532677
+          },
+          "y+3": {
+            "heldout_n": 973,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.026567768830416002,
+            "heldout_raw": -0.0588527635933048
+          },
+          "y-3": {
+            "heldout_n": 968,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.043132867140006304,
+            "heldout_raw": -0.06348397650632104
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F277W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": -0.014032878221565194,
+        "heldout_raw": -0.006403087924697965,
+        "parity": -1,
+        "params": [
+          -1.0162638604334828,
+          0.912720019079399,
+          -0.40688789138726417,
+          -0.20417019421860202
+        ],
+        "training_hp_times_coverage": 0.23657421259204664,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 962,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.025931961328310403,
+            "heldout_raw": -0.05114958483654486
+          },
+          "x-3": {
+            "heldout_n": 818,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.03196290792348974,
+            "heldout_raw": -0.05449948252696387
+          },
+          "y+3": {
+            "heldout_n": 932,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.031859213863733374,
+            "heldout_raw": -0.02647184417543261
+          },
+          "y-3": {
+            "heldout_n": 844,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.14636886694445664,
+            "heldout_raw": 0.04557210425983579
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F277W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.02118967405693645,
+        "heldout_raw": -0.01206349459592148,
+        "parity": -1,
+        "params": [
+          -2.356194490192345,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.025998686942065412,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 977,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.09545775902503904,
+            "heldout_raw": 0.39809027965767635
+          },
+          "x-3": {
+            "heldout_n": 1005,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.0538389447059842,
+            "heldout_raw": 0.08795580677308529
+          },
+          "y+3": {
+            "heldout_n": 977,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.0080599219257093,
+            "heldout_raw": -0.06790078861397982
+          },
+          "y-3": {
+            "heldout_n": 1005,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.04276498136074278,
+            "heldout_raw": -0.052425878894250204
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F444W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.7968978690891375,
+        "heldout_raw": 0.898182782801309,
+        "parity": -1,
+        "params": [
+          -0.2617993877991494,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.7231482172464402,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.009359655537225063,
+            "heldout_raw": -0.0488745314438506
+          },
+          "x-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.035173085997549515,
+            "heldout_raw": -0.034812472244280766
+          },
+          "y+3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.01973334542895615,
+            "heldout_raw": 0.0009752382438879518
+          },
+          "y-3": {
+            "heldout_n": 963,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.005289336016639596,
+            "heldout_raw": -0.0778664191103578
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F444W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": -0.3614079276409834,
+        "heldout_raw": 0.7695685127972602,
+        "parity": 1,
+        "params": [
+          -0.5235987755982988,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.7920679841767673,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 993,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.00042798908438582725,
+            "heldout_raw": -0.011853106098171081
+          },
+          "x-3": {
+            "heldout_n": 998,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.006061856223806108,
+            "heldout_raw": -0.01204265013083285
+          },
+          "y+3": {
+            "heldout_n": 994,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.0064629951759013725,
+            "heldout_raw": -0.008608786043228886
+          },
+          "y-3": {
+            "heldout_n": 996,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.03883324938337552,
+            "heldout_raw": 0.06779074077754128
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F444W",
+      "same_object": true,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.7101984325342938,
+        "heldout_raw": 0.9137436384045281,
+        "parity": 1,
+        "params": [
+          1.3089969389957472,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.8057666815349682,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 969,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.014632869798923542,
+            "heldout_raw": -0.052193386780927956
+          },
+          "x-3": {
+            "heldout_n": 971,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.03889609409842494,
+            "heldout_raw": -0.07558330456682393
+          },
+          "y+3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.049211614221054883,
+            "heldout_raw": -0.06711816016909852
+          },
+          "y-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.0014210761468699863,
+            "heldout_raw": -0.08769812717267632
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F444W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": -0.03841417371880624,
+        "heldout_raw": -0.013636512321731154,
+        "parity": 1,
+        "params": [
+          -0.7488677559859297,
+          0.990398799019263,
+          -0.21641567773689407,
+          -0.18795768938436874
+        ],
+        "training_hp_times_coverage": 0.025496506945606005,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 1035,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.027486144025673252,
+            "heldout_raw": -0.04030379194801467
+          },
+          "x-3": {
+            "heldout_n": 957,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.030488545301716595,
+            "heldout_raw": -0.04670399141905301
+          },
+          "y+3": {
+            "heldout_n": 1038,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.05580689591395166,
+            "heldout_raw": 0.02713258731346101
+          },
+          "y-3": {
+            "heldout_n": 956,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.43106571577140396,
+            "heldout_raw": 0.22310084880448686
+          }
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F444W",
+      "same_object": false,
+      "result": {
+        "heldout_n": 1134,
+        "heldout_eligible_ref": 1134,
+        "heldout_hp": 0.02337918200439571,
+        "heldout_raw": -0.0028434495171502316,
+        "parity": -1,
+        "params": [
+          0.2617993877991494,
+          1,
+          0,
+          0
+        ],
+        "training_hp_times_coverage": 0.017313692951397473,
+        "fixed_offsets": {
+          "x+3": {
+            "heldout_n": 970,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.0521493312229005,
+            "heldout_raw": -0.0896799279874249
+          },
+          "x-3": {
+            "heldout_n": 971,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": 0.005797582836365033,
+            "heldout_raw": -0.02152791171427341
+          },
+          "y+3": {
+            "heldout_n": 984,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.0028161627948438427,
+            "heldout_raw": -0.025250821939755176
+          },
+          "y-3": {
+            "heldout_n": 976,
+            "heldout_eligible_ref": 1134,
+            "heldout_hp": -0.05645849066664433,
+            "heldout_raw": 0.29435138057780547
+          }
+        }
+      }
+    }
+  ]
+}
