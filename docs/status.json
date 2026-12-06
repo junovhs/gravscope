@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T04:24:56.607Z",
+  "observed_at": "2026-12-06T04:33:21.414Z",
   "valid_until": "2026-12-06T05:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Check archival coverage for published spectroscopy controls",
+      "title": "Check published Webb FITS and spectral crossmatches",
       "state": "queued",
-      "detail": "Ten published DESI systems lack a matching public NIRCam Level 3 record within the queried 20″ cones. Next: check other published sources with existing Webb coverage."
+      "detail": "Three FITS packets verified. Next: check which catalog spectra, if any, belong to the exact components."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified three published Webb packets",
+      "detail": "27 FITS members indexed; two DAWN rows are near one CEERS system. Their component identities remain unverified. No labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-DAWN-METADATA.md",
+      "at": "2026-12-06T04:33:21.414Z"
+    },
     {
       "title": "Checked ten published spectroscopy controls against Webb",
       "detail": "All ten DESI positions returned zero public NIRCam Level 3 matches in the 20″ cones. The repeated control returned all four expected bands. No labels added.",
@@ -50,12 +56,6 @@
       "detail": "Pinned four-band inputs for all six objects. Same sky coverage and reviewed image equivalence remain unverified.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-FOUR-BAND-FITS-HEADERS.md",
       "at": "2026-12-06T01:34:07.315Z"
-    },
-    {
-      "title": "Verified six original Webb cutouts",
-      "detail": "Homebox saved 6/6 originals, with verified block, ZIP and PNG checks. No labels transferred.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-EXACT-DIMA-PNGS.md",
-      "at": "2026-12-06T00:34:14.683Z"
     }
   ],
   "coordinator_active": false,
