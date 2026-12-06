@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 6:30 a.m. PST — compare exact Dima images to common Webb sky
+- [Two-width original RGB test](docs/webb-external-labels-v1/DIMA-ORIGINAL-RGB-GEOMETRY.md): three release PNGs checked in 10 matched and wrong-source configurations. Only two of four applicable matches beat their swaps; four of six matched fits hit the lower scale bound. The current-data proxy did not establish accurate footprints. No labels, model fit, or scoring. No new verified owner instructions.
+
 ## 2026-12-06, 5:30 a.m. PST — verify actual COWLS coordinate matches against Webb
 - [Twelve aligned bands and controls](docs/webb-external-labels-v1/COWLS-PROFILED-REAL-REGISTRATION.md): 12/12 matched fits beat all four fixed shifts, and all eight applicable fits beat their same-pointing swap. All twelve agree in parity; band-to-band mapping differences reach 0.210″. No original Dima imagery analyzed, labels transferred, model fit or scoring. No new verified owner instructions.
 

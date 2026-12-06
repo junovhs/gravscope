@@ -1,0 +1,386 @@
+{
+  "exact_original_receipt_sha256": "09bca5eae17ae543881018c04255b29e1f5ddbfab32583784e82e93bf2cd2316",
+  "rows": [
+    {
+      "dima_source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "same_object": true,
+      "nominal_native_scale": 0.03,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 5.218830651502615,
+      "fit_objective": 0.591708646177897,
+      "heldout_hp": -0.08144488929891867,
+      "heldout_n": 388,
+      "params": [
+        -76.5625,
+        1.00625,
+        -0.34375,
+        -0.146875,
+        -1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": -0.1236378225712913,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": 0.0951473892521575,
+          "heldout_n": 363
+        },
+        "y+.9": {
+          "heldout_hp": -0.10611726355070318,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": 0.00009414765246853405,
+          "heldout_n": 387
+        }
+      },
+      "implied_square_width_arcsec": 5.2514483430745065
+    },
+    {
+      "dima_source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "same_object": true,
+      "nominal_native_scale": 0.06,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 10.43766130300523,
+      "fit_objective": 0.6441813717320185,
+      "heldout_hp": 0.11124909427478956,
+      "heldout_n": 388,
+      "params": [
+        -1.25,
+        0.9,
+        0.3625,
+        -0.0875,
+        1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": 0.04740456638189016,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": -0.24658406780352485,
+          "heldout_n": 388
+        },
+        "y+.9": {
+          "heldout_hp": 0.0042226256733917675,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": 0.0007772387817490779,
+          "heldout_n": 388
+        }
+      },
+      "implied_square_width_arcsec": 9.393895172704708
+    },
+    {
+      "dima_source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "same_object": true,
+      "nominal_native_scale": 0.03,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 3.6489089441501354,
+      "fit_objective": 0.8528305263908468,
+      "heldout_hp": 0.41270259911531565,
+      "heldout_n": 388,
+      "params": [
+        -110.3125,
+        1.09375,
+        -0.0875,
+        0.23125,
+        -1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": 0.0340115949778881,
+          "heldout_n": 322
+        },
+        "x-.9": {
+          "heldout_hp": 0.051348363494185756,
+          "heldout_n": 290
+        },
+        "y+.9": {
+          "heldout_hp": -0.14720303585025135,
+          "heldout_n": 271
+        },
+        "y-.9": {
+          "heldout_hp": -0.013944178536012668,
+          "heldout_n": 355
+        }
+      },
+      "implied_square_width_arcsec": 3.9909941576642107
+    },
+    {
+      "dima_source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "same_object": true,
+      "nominal_native_scale": 0.06,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 7.297817888300271,
+      "fit_objective": 0.6628274174506933,
+      "heldout_hp": 0.22048312636827996,
+      "heldout_n": 388,
+      "params": [
+        -129.375,
+        0.9,
+        -0.24375,
+        -0.19375,
+        -1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": -0.010711591272227781,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": 0.16837486476415028,
+          "heldout_n": 388
+        },
+        "y+.9": {
+          "heldout_hp": -0.230705380381864,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": 0.13410597808332284,
+          "heldout_n": 388
+        }
+      },
+      "implied_square_width_arcsec": 6.568036099470244
+    },
+    {
+      "dima_source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "same_object": true,
+      "nominal_native_scale": 0.03,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 8.510570785437572,
+      "fit_objective": 0.46345885996582803,
+      "heldout_hp": 0.06223679995250943,
+      "heldout_n": 388,
+      "params": [
+        170.625,
+        0.9,
+        0.065625,
+        0.159375,
+        1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": -0.045161004746077,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": -0.030490444382844727,
+          "heldout_n": 388
+        },
+        "y+.9": {
+          "heldout_hp": 0.16616984150369957,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": -0.15170835103912816,
+          "heldout_n": 388
+        }
+      },
+      "implied_square_width_arcsec": 7.659513706893815
+    },
+    {
+      "dima_source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "same_object": true,
+      "nominal_native_scale": 0.06,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 17.021141570875145,
+      "fit_objective": 0.14803456987323996,
+      "heldout_hp": -0.27390081131015076,
+      "heldout_n": 388,
+      "params": [
+        135,
+        0.9,
+        -0.328125,
+        0.16875,
+        1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": -0.21472206181996545,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": -0.03263024933140844,
+          "heldout_n": 388
+        },
+        "y+.9": {
+          "heldout_hp": 0.034183727150742645,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": 0.008900612200818689,
+          "heldout_n": 388
+        }
+      },
+      "implied_square_width_arcsec": 15.31902741378763
+    },
+    {
+      "dima_source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "same_object": false,
+      "nominal_native_scale": 0.03,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 5.218830651502615,
+      "fit_objective": 0.7494278035518195,
+      "heldout_hp": 0.21276732504719476,
+      "heldout_n": 388,
+      "params": [
+        131.5625,
+        0.915625,
+        -0.053125,
+        0.053125,
+        1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": 0.030221774443141666,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": 0.08240447161357446,
+          "heldout_n": 385
+        },
+        "y+.9": {
+          "heldout_hp": -0.2301822674343533,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": -0.013033831394658971,
+          "heldout_n": 388
+        }
+      },
+      "implied_square_width_arcsec": 4.778491815282082
+    },
+    {
+      "dima_source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "same_object": false,
+      "nominal_native_scale": 0.06,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 10.43766130300523,
+      "fit_objective": 0.538453069013489,
+      "heldout_hp": 0.055038313740669746,
+      "heldout_n": 388,
+      "params": [
+        13.4375,
+        0.98125,
+        -0.290625,
+        0.19375,
+        -1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": 0.08125580246098577,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": 0.13472106191329553,
+          "heldout_n": 388
+        },
+        "y+.9": {
+          "heldout_hp": 0.1574411147434543,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": -0.05303232846369309,
+          "heldout_n": 388
+        }
+      },
+      "implied_square_width_arcsec": 10.241955153573882
+    },
+    {
+      "dima_source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "same_object": false,
+      "nominal_native_scale": 0.03,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 3.6489089441501354,
+      "fit_objective": 0.5227199965734327,
+      "heldout_hp": -0.08210052322799195,
+      "heldout_n": 374,
+      "params": [
+        27.1875,
+        0.978125,
+        0.140625,
+        0.296875,
+        1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": 0.022643097467376787,
+          "heldout_n": 229
+        },
+        "x-.9": {
+          "heldout_hp": -0.09799794231943701,
+          "heldout_n": 294
+        },
+        "y+.9": {
+          "heldout_hp": -0.025659729653571803,
+          "heldout_n": 219
+        },
+        "y-.9": {
+          "heldout_hp": 0.21225074756267484,
+          "heldout_n": 323
+        }
+      },
+      "implied_square_width_arcsec": 3.5690890609968515
+    },
+    {
+      "dima_source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "same_object": false,
+      "nominal_native_scale": 0.06,
+      "black_pixels_raw": 0,
+      "nominal_width_arcsec": 7.297817888300271,
+      "fit_objective": 0.6497168936840124,
+      "heldout_hp": 0.40373119202187013,
+      "heldout_n": 388,
+      "params": [
+        -11.25,
+        0.96875,
+        0.1625,
+        -0.3375,
+        -1
+      ],
+      "heldout_ref_total": 388,
+      "offset_controls": {
+        "x+.9": {
+          "heldout_hp": -0.02328621134796297,
+          "heldout_n": 388
+        },
+        "x-.9": {
+          "heldout_hp": -0.08453287757518305,
+          "heldout_n": 388
+        },
+        "y+.9": {
+          "heldout_hp": 0.003988204996900504,
+          "heldout_n": 388
+        },
+        "y-.9": {
+          "heldout_hp": 0.0627059272611094,
+          "heldout_n": 388
+        }
+      },
+      "implied_square_width_arcsec": 7.069761079290887
+    }
+  ],
+  "labels_added": 0
+}

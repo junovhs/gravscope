@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T13:38:23.923Z",
-  "valid_until": "2026-12-06T14:50:00.000Z",
+  "observed_at": "2026-12-06T14:37:01.391Z",
+  "valid_until": "2026-12-06T15:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "Aligned the twelve published COWLS filter cutouts against current Webb coordinates. Exact Dima image coverage and label scope still need verification."
+      "detail": "Compared three exact Dima originals against current Webb data. Widths remain unverified; next test uses the paper's brightness transform."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Tested sky coverage for three original Dima images",
+      "detail": "Two of four comparable matches beat the wrong-source controls. This proxy did not establish the original image footprints.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-ORIGINAL-RGB-GEOMETRY.md",
+      "at": "2026-12-06T14:37:01.391Z"
+    },
     {
       "title": "Verified 12 matched filter alignments",
       "detail": "All matched alignments beat fixed shifted controls. Filter positions disagree by up to 0.210″; no labels added.",
@@ -50,12 +56,6 @@
       "detail": "9 of 12 matches beat the fixed shifts, but none of the three systems had consistent four-band alignment. No labels added.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-TRIAD-REGISTRATION.md",
       "at": "2026-12-06T10:32:15.952Z"
-    },
-    {
-      "title": "Verified four-band Webb references for three COWLS targets",
-      "detail": "All 12 target/filter combinations pass. The current mosaics are coordinate references, not the historical inputs. No labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-CURRENT-REFERENCE-TRIAD.md",
-      "at": "2026-12-06T09:31:18.242Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T14:30:00.000Z",
-  "next_wake": "2026-12-06T14:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T15:30:00.000Z",
+  "next_wake": "2026-12-06T15:30:00.000Z"
 }
