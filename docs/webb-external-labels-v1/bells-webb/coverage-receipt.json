@@ -1,0 +1,391 @@
+{
+  "receipt_sha256": "65065ee400dca7393087ec032aec9ce44e42ca088cacf07fa9645ee610274d8a",
+  "checked_at": "2026-12-06T22:33:22.456483+00:00",
+  "target_csv_sha256": "6ca89c890055ec879c42a3aa538bc91187de4d22138f0c2f80be71373f36eaba",
+  "release": {
+    "all_cutouts_df.parquet": [
+      18399702,
+      614015,
+      "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b"
+    ],
+    "jwst_stage3_footprints.parquet": [
+      357891,
+      3663,
+      "0a9238c2e0be3586d38fedc748854bf754873cb81e39fde4c243fe45064a5594"
+    ]
+  },
+  "tap_url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+  "tap_expected_control_passed": false,
+  "images_opened": 0,
+  "labels_admitted": 0,
+  "fit": false,
+  "scored": false,
+  "rows": [
+    {
+      "survey": "BELLS",
+      "target": "075754.10+431353.8",
+      "scope": "ambiguous_foreground_spiral_pair",
+      "hst_program": "12209",
+      "ra_deg": 119.47541666666666,
+      "dec_deg": 43.231611111111114,
+      "dima_nearest": {
+        "arcsec": 156685.80720289983,
+        "file": "astrodeep_jw01181-o003_t007_nircam_clear-188.966899-62.289484.png",
+        "row_zero_based": 62875
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',119.475416666667,43.231611111111),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-075754.10p431353.8.vot"
+      }
+    },
+    {
+      "survey": "BELLS",
+      "target": "083727.02+493703.7",
+      "scope": "no_multiple_images_seen_in_f814w",
+      "hst_program": "12209",
+      "ra_deg": 129.36258333333333,
+      "dec_deg": 49.617694444444446,
+      "dima_nearest": {
+        "arcsec": 123220.64065278738,
+        "file": "astrodeep_jw01181-o003_t007_nircam_clear-188.966899-62.289484.png",
+        "row_zero_based": 62875
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',129.362583333333,49.617694444444),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-083727.02p493703.7.vot"
+      }
+    },
+    {
+      "survey": "BELLS",
+      "target": "111737.72-013308.9",
+      "scope": "single_band_model_ambiguous",
+      "hst_program": "12209",
+      "ra_deg": 169.40716666666668,
+      "dec_deg": -1.5524722222222223,
+      "dima_nearest": {
+        "arcsec": 69513.90738941333,
+        "file": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "row_zero_based": 453365
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',169.407166666667,-1.552472222222),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-111737.72m013308.9.vot"
+      }
+    },
+    {
+      "survey": "BELLS",
+      "target": "122113.28-022037.8",
+      "scope": "double_foreground_nucleus",
+      "hst_program": "12209",
+      "ra_deg": 185.30533333333335,
+      "dec_deg": -2.3438333333333334,
+      "dima_nearest": {
+        "arcsec": 126492.19578720491,
+        "file": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "row_zero_based": 453365
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',185.305333333333,-2.343833333333),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-122113.28m022037.8.vot"
+      }
+    },
+    {
+      "survey": "BELLS",
+      "target": "134507.63-012939.8",
+      "scope": "no_plausible_strong_lensing_in_f814w",
+      "hst_program": "12209",
+      "ra_deg": 206.28179166666666,
+      "dec_deg": -1.494388888888889,
+      "dima_nearest": {
+        "arcsec": 197124.99592174968,
+        "file": "astrodeep_jw01345-c1002_t024_nircam_clear-214.832794-52.789728.png",
+        "row_zero_based": 110279
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',206.281791666667,-1.494388888889),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-134507.63m012939.8.vot"
+      }
+    },
+    {
+      "survey": "BELLS",
+      "target": "161523.55+205636.3",
+      "scope": "ambiguous_possible_arc",
+      "hst_program": "12209",
+      "ra_deg": 243.848125,
+      "dec_deg": 20.943416666666668,
+      "dima_nearest": {
+        "arcsec": 139785.91275546042,
+        "file": "astrodeep_jw02750-o002_t002_nircam_clear-215.041215-52.8629.png",
+        "row_zero_based": 299032
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',243.848125000000,20.943416666667),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-161523.55p205636.3.vot"
+      }
+    },
+    {
+      "survey": "BELLS",
+      "target": "161846.74+193026.7",
+      "scope": "ambiguous_foreground_structure",
+      "hst_program": "12209",
+      "ra_deg": 244.69474999999997,
+      "dec_deg": 19.507416666666668,
+      "dima_nearest": {
+        "arcsec": 145691.96979245648,
+        "file": "astrodeep_jw02750-o002_t002_nircam_clear-215.041215-52.8629.png",
+        "row_zero_based": 299032
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',244.694750000000,19.507416666667),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-161846.74p193026.7.vot"
+      }
+    },
+    {
+      "survey": "BELLS",
+      "target": "162754.57+191004.9",
+      "scope": "no_strong_lensing_evidence_in_f814w",
+      "hst_program": "12209",
+      "ra_deg": 246.97737500000002,
+      "dec_deg": 19.168027777777777,
+      "dima_nearest": {
+        "arcsec": 150414.05861119993,
+        "file": "astrodeep_jw02750-o002_t002_nircam_clear-215.041215-52.8629.png",
+        "row_zero_based": 299032
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',246.977375000000,19.168027777778),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-162754.57p191004.9.vot"
+      }
+    },
+    {
+      "survey": "BELLS-GALLERY",
+      "target": "005409.97+294450.8",
+      "scope": "single_image_of_background_source",
+      "hst_program": "14189",
+      "ra_deg": 13.541541666666667,
+      "dec_deg": 29.747444444444444,
+      "dima_nearest": {
+        "arcsec": 144275.60317256037,
+        "file": "astrodeep_jw01837-o002_t002_nircam_clear-34.199886--5.08852.png",
+        "row_zero_based": 234100
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',13.541541666667,29.747444444444),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-005409.97p294450.8.vot"
+      }
+    },
+    {
+      "survey": "BELLS-GALLERY",
+      "target": "151641.22+495440.7",
+      "scope": "single_image_of_background_source",
+      "hst_program": "14189",
+      "ra_deg": 229.17175,
+      "dec_deg": 49.91130555555556,
+      "dima_nearest": {
+        "arcsec": 33222.94128180183,
+        "file": "astrodeep_jw06368-o044_t056_nircam_clear-215.170298-52.965043.png",
+        "row_zero_based": 307409
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',229.171750000000,49.911305555556),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-151641.22p495440.7.vot"
+      }
+    },
+    {
+      "survey": "BELLS-GALLERY",
+      "target": "152926.41+401548.8",
+      "scope": "single_image_of_background_source",
+      "hst_program": "14189",
+      "ra_deg": 232.36004166666666,
+      "dec_deg": 40.263555555555556,
+      "dima_nearest": {
+        "arcsec": 62090.92883564186,
+        "file": "astrodeep_jw02750-o002_t002_nircam_clear-215.041215-52.8629.png",
+        "row_zero_based": 299032
+      },
+      "dima_counts": {
+        "1": 0,
+        "10": 0,
+        "60": 0
+      },
+      "dima_footprints": [],
+      "invalid_polygon_rows": 0,
+      "tap": {
+        "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',232.360041666667,40.263555555556),s_region)",
+        "status": "unverified",
+        "http": 400,
+        "bytes": 631,
+        "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+        "response_file": "mast-152926.41p401548.8.vot"
+      }
+    }
+  ],
+  "archive_control": {
+    "survey": "verified_control",
+    "target": "sgas1226",
+    "scope": "positive_archive_query_control_only",
+    "hst_program": "",
+    "ra_deg": 186.7137333333,
+    "dec_deg": 21.8722138889,
+    "dima_nearest": {
+      "arcsec": 135522.56942160593,
+      "file": "astrodeep_jw01345-c1001_t023_nircam_clear-214.735703-52.830912.png",
+      "row_zero_based": 107324
+    },
+    "dima_counts": {
+      "1": 0,
+      "10": 0,
+      "60": 0
+    },
+    "dima_footprints": [
+      [
+        851,
+        "/media/home/data/user/jwst_jw01/jw01355/jw01355-o003_t012_nircam_clear-f277w_i2d.fits.gz"
+      ],
+      [
+        852,
+        "/media/home/data/user/jwst_jw01/jw01355/jw01355-o003_t012_nircam_clear-f444w_i2d.fits.gz"
+      ],
+      [
+        853,
+        "/media/home/data/user/jwst_jw01/jw01355/jw01355-o003_t012_nircam_clear-f115w_i2d.fits.gz"
+      ],
+      [
+        854,
+        "/media/home/data/user/jwst_jw01/jw01355/jw01355-o003_t012_nircam_clear-f150w_i2d.fits.gz"
+      ]
+    ],
+    "invalid_polygon_rows": 0,
+    "tap": {
+      "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,proposal_id,data_rights,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND 1=CONTAINS(POINT('ICRS',186.713733333300,21.872213888900),s_region)",
+      "status": "unverified",
+      "http": 400,
+      "bytes": 631,
+      "sha256": "c9941fa2dfef746cbee1e8967a6702573ee08ef03cb5728d80b319556c817e7a",
+      "response_file": "mast-sgas1226.vot"
+    }
+  },
+  "independent_coordinate_conversion_max_difference_deg": 2.842170943040401e-14,
+  "raw_first_error_xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n  xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\"\n  xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3\">\n  <DESCRIPTION>MAST VO TAP Service</DESCRIPTION>\n  <RESOURCE type=\"results\">\n  <INFO name=\"QUERY_STATUS\" value=\"ERROR\">\n  Exception translating ADQL: 2 unresolved identifiers: proposal_id [l.1 c.70 - l.1 c.81], data_rights [l.1 c.82 - l.1 c.93]!   - Unknown column &quot;proposal_id&quot; !   - Unknown column &quot;data_rights&quot; !\n  </INFO>\n  </RESOURCE>\n</VOTABLE>",
+  "tap_documented_control_retry": {
+    "passed": false,
+    "query": "SELECT obs_collection,obs_id,instrument_name,calib_level,target_name,s_region FROM ivoa.obscore WHERE obs_collection IN ('JWST','HST') AND dataproduct_type='image' AND calib_level>=2 AND CONTAINS(POINT('ICRS',186.713733333300,21.872213888900),s_region)=1",
+    "status": "unverified",
+    "http": 400,
+    "bytes": 522,
+    "sha256": "a50aaf7d8d3a7705098d45b3d4fd725ecf8b0e2438c0c102ded49906301691c0",
+    "response_file": "mast-sgas1226.vot",
+    "error_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VOTABLE version=\"1.4\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n  xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\"\n  xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3\">\n  <DESCRIPTION>MAST VO TAP Service</DESCRIPTION>\n  <RESOURCE type=\"results\">\n  <INFO name=\"QUERY_STATUS\" value=\"ERROR\">\n  Exception translating ADQL: Unexpected issue translating non-geometry section of WHERE constraints: null\n  </INFO>\n  </RESOURCE>\n</VOTABLE>"
+  },
+  "raw_tap_retry_receipt_sha256": "5e699920d5a256356ae3055c5c290621534af82dbb967e8bd10c4c18c3548fa2"
+}

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T22:18:43.536Z",
-  "valid_until": "2026-12-06T22:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-06T22:35:49.744Z",
+  "valid_until": "2026-12-06T23:50:00.000Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify external labels on exact Webb inputs",
-      "state": "queued",
-      "detail": "Both 16″ reserves miss published counterimages even though all component positions have Webb pixels. Keep these partial-system controls separate from independent tests."
+      "title": "Check published comparison labels on exact Webb inputs",
+      "state": "working",
+      "detail": "Homebox is joining the DEVILS COSMOS blended-spectrum table to public Webb cutout positions and footprints."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked 11 published BELLS exclusions against the Webb release",
+      "detail": "None match a released cutout or observation footprint. The separate current-archive query did not pass its control.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BELLS-WEBB-OVERLAP.md",
+      "at": "2026-12-06T22:35:49.744Z"
+    },
     {
       "title": "Verified Webb pixels at 38 published lens positions",
       "detail": "All 152 coordinate–band checks passed. Both existing 16″ reserve windows miss a published counterimage; neither reserve was admitted to testing.",
@@ -50,15 +56,9 @@
       "detail": "No overlap in 3,360 comparisons with possible COSMOS parent mosaics. Both fields remain reservations, not admitted test sets.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-POOL-PARENT-ENVELOPE.md",
       "at": "2026-12-06T20:32:00.284Z"
-    },
-    {
-      "title": "Measured COSMOS–ASTRODEEP overlap",
-      "detail": "320 of 20,000 COSMOS cutouts have an ASTRODEEP center within 10″. All 20,000 match one exact published mosaic path; full cutout footprints and split eligibility are unverified.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-POOL-CROSS-CATALOGUE.md",
-      "at": "2026-12-06T20:28:08.486Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 57,
   "agents": [
     {
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T22:30:00.000Z",
-  "next_wake": "2026-12-06T22:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T23:30:00.000Z",
+  "next_wake": "2026-12-06T23:30:00.000Z"
 }
