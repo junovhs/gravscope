@@ -1,0 +1,1381 @@
+{
+  "admitted_labels": 0,
+  "arrays_with_total_paired_support": 17,
+  "byte_count": 45826560,
+  "commit": "c93d2889b82feabfe55f4c238ec782973aaa9e33",
+  "matched_arrays": 24,
+  "model_masks": 4,
+  "preserved_fits": 52,
+  "rows": [
+    {
+      "code": "COSJ100051+015724",
+      "files": {
+        "data.fits": {
+          "blob": "893af9c473cf0829b84520bfcdfae30ea928bc41",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "17c8b8868c7ede485dc42d757097a336e3a6c6e547243f4fdb5aa7400a09ff46",
+          "path": "S00/COSJ100051+015724/F115W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "4542ae1a23efe828f04f47ed6c80bd611438ef2d",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "7ef6293fe2bed23513744ca477ef17838ce4003ad2a23af5fb98a3472f94c285",
+          "path": "S00/COSJ100051+015724/F115W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F115W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175561,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100051+015724",
+      "files": {
+        "data.fits": {
+          "blob": "3c29ef02a8a8b38ebbcb078c14ab5588a1fd81e5",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "db7662d60bce38c48af9bcbdde9f7954fad23ea11d315ac44a203cad9846a78f",
+          "path": "S00/COSJ100051+015724/F150W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "167d9de6f260badc37789b68d31fe7c16f4c1439",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "3ef8e59b67dcfb7904364499d8c388fcdd3eb5b2c5e7b48ae1a45fcd804d5763",
+          "path": "S00/COSJ100051+015724/F150W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F150W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175561,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100051+015724",
+      "files": {
+        "data.fits": {
+          "blob": "3f5681f81cef8be45eff3848a49896c4e51c9837",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "e8f16ad0891c391fb2a7cadf120fa051be62012d73b61a3de2dfd4e7a60aeb7b",
+          "path": "S00/COSJ100051+015724/F277W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "878f416571144811e1021b17662abc86e35fe082",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "825f8de358e95d8eabac65ac05c9e9c65af74a5787449f75ce04620369893784",
+          "path": "S00/COSJ100051+015724/F277W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F277W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ100051+015724",
+      "files": {
+        "data.fits": {
+          "blob": "01e4d9c4d98f56b0cdbc275b86ec9cf6028639f3",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "46b6fbc839edf772d552ca9787382da363c60375ccb9112f414010c82a085c06",
+          "path": "S00/COSJ100051+015724/F444W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "2b90d76adb56533dc31c6106402a635824d8603d",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "ad62c6cd0f8099ac4a254a0d1f65b779a21f004bad0e301caeb6bc7ad8353f73",
+          "path": "S00/COSJ100051+015724/F444W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F444W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ100048+015412",
+      "files": {
+        "data.fits": {
+          "blob": "e6c39ea413490ebb386972f2187c67d226533829",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "70e039983f75b9f0cdd9f96c26fa0486769e97e96d331b411cedd4e6ebf8f0d7",
+          "path": "S00/COSJ100048+015412/F115W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "019fd0d8e714e809298bfda1b625a8bc78110555",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "a2cc17b34642e64f789880d63ddb2b6baea8df67cd2c5f85bebbb0cefad28dd0",
+          "path": "S00/COSJ100048+015412/F115W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F115W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175561,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100048+015412",
+      "files": {
+        "data.fits": {
+          "blob": "bb4ec24ac8cb7a6a9a5e218f78445bc825db5a19",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "2b0e6db15ef58f49cacdfcf753c5dc8aa56dadc5152e37c56382d8259744d596",
+          "path": "S00/COSJ100048+015412/F150W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "aaa56ec733a96ef40664f708f3080df762d48f39",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "dba3d502032e0f53bf8ce5866667f3eb688b91a93bb1986aeec6c476269e211e",
+          "path": "S00/COSJ100048+015412/F150W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F150W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175561,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100048+015412",
+      "files": {
+        "data.fits": {
+          "blob": "0c9030a67fcf959dff2f2a88a77361f7f25bad85",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "9ef2ae990cc5be609192f147b56e6be7214ac2fb9190220e83c9cfbcf69773af",
+          "path": "S00/COSJ100048+015412/F277W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "f579c2a74ded8a0f95d52d302a0d9f94357b95de",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "788c366a94debf192f88aeaabadd05acba6154153d6079dcb7d4e2811783690a",
+          "path": "S00/COSJ100048+015412/F277W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F277W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ100048+015412",
+      "files": {
+        "data.fits": {
+          "blob": "02f52bef4a9d65999aaf28a11768b59fe928a834",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "6a4c6e89c115b3ff385b8e99a6bcd8644e65863ba216134b9f470d270399dc97",
+          "path": "S00/COSJ100048+015412/F444W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "1e23478427f458afa78fea2f87f20a1de26d0f0b",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "2698627f33967fea2a36796a6518931070c1a84a0b2c5d52af269d71a435d755",
+          "path": "S00/COSJ100048+015412/F444W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F444W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ100045+014712",
+      "files": {
+        "data.fits": {
+          "blob": "a39155e3b3922b8a1e1f3da0f3ccafbb0ba0e850",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "1adf3af90499ebe9263982f6a9d005ac0b9565df1434a35b000591035290cc7d",
+          "path": "S00/COSJ100045+014712/F115W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "edcf424294e8080c5d2205ea0e842628cf266c47",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "016c4feb3f253bb113052ead477266bd21150ad16098a0dd2d77e612bfb91b86",
+          "path": "S00/COSJ100045+014712/F115W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F115W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175561,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100045+014712",
+      "files": {
+        "data.fits": {
+          "blob": "d347ad78a82eeade811470fa5ecff14b03a0d7f3",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "2fb29bfda35af7d62854ef5ee569df66a44a0acd31261ff6c1b0338facce4c4a",
+          "path": "S00/COSJ100045+014712/F150W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "46998f4224e669f45ffc619a949b5ed6f36996fc",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "2080de2a65d66026579f09e695970021ae6bcd70206bc27fa89a0b4cc072f4e2",
+          "path": "S00/COSJ100045+014712/F150W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F150W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175560,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49628,
+          49629
+        ],
+        "0.45": [
+          111700,
+          111701
+        ]
+      },
+      "science_finite": 175560,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100045+014712",
+      "files": {
+        "data.fits": {
+          "blob": "b132e683a815d159d3e569f542daa5a0a45c7544",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "81597b6072b965445afcde39fd57ea95ca154d30529884480cde3d809de91e35",
+          "path": "S00/COSJ100045+014712/F277W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "5ea22a25f611685a3fadfa68f6fdb8cf5c3502a1",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "64aedc89d15c0374b02d3be1ed2449b8b65af69afabbd5ea789076ac1575d4cf",
+          "path": "S00/COSJ100045+014712/F277W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F277W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ100045+014712",
+      "files": {
+        "data.fits": {
+          "blob": "8654385169c16daba712d0bd5023bdcc02a93ac9",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "eb7abec820899751114b18acd6ff2f5f7256e4fc5688f05b41915e50380e3043",
+          "path": "S00/COSJ100045+014712/F444W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "1eb21837958844a37c6a670186b94d19dea85aec",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "3f40285000846be75cc5dd27e44c5ac11dd44cd35559d610e1dc4fd2298d143e",
+          "path": "S00/COSJ100045+014712/F444W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F444W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ100021+014915",
+      "files": {
+        "data.fits": {
+          "blob": "467d473550a90fb17e6e3359f9629913593e4c25",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.03"
+          },
+          "content_sha256": "954db57594d9f5abf3d8d0366ca8244110571615e7848c165095b1cb5923a179",
+          "path": "S00/COSJ100021+014915/F115W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "mask_extra_galaxies.fits": {
+          "blob": "a1ef7db2d7b3ee315102c97d654ef12f38bd3a7e",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.03"
+          },
+          "content_sha256": "8e5753dc71b1b84efcd69cec449032c39b07ea161e330fdf6814dea272a7566a",
+          "path": "S00/COSJ100021+014915/F115W/mask_extra_galaxies.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "b83973a459ca8b6143492e0704577ca4f54b1361",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.03"
+          },
+          "content_sha256": "3b565c0bd8885f8b2d837f34b39bb58423163a6fb81808dcc90ef1896dc28625",
+          "path": "S00/COSJ100021+014915/F115W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F115W",
+      "mask_used_as_coverage": false,
+      "model_mask_literal_counts": {
+        "not_finite": 0,
+        "one": 25793,
+        "other_finite": 0,
+        "zero": 149768
+      },
+      "noise_finite_positive": 172640,
+      "noise_negative": 0,
+      "noise_zero": 2921,
+      "paired": 172640,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100021+014915",
+      "files": {
+        "data.fits": {
+          "blob": "0cfb74995fc89babc159118acf8a70c491470c6e",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "7f240738cfb7a8f228b01b3837c5603ff35a85292d4b59d74b83b9102462c071",
+          "path": "S00/COSJ100021+014915/F150W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "mask_extra_galaxies.fits": {
+          "blob": "4901b74872e5788f48eaa402f1e60608599a2a8b",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.06"
+          },
+          "content_sha256": "1620b8b7f05b42cade1de15097ef5ef9582dc54c8cbfe6f2934204b78b786b56",
+          "path": "S00/COSJ100021+014915/F150W/mask_extra_galaxies.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "10c014af213fa444c43485bda6c5647a0436a3a3",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "5d6dba96f8433e8fe6b3db81ce5d45e7472f1889ab4c58459b6e2a15f9575ad7",
+          "path": "S00/COSJ100021+014915/F150W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F150W",
+      "mask_used_as_coverage": false,
+      "model_mask_literal_counts": {
+        "not_finite": 0,
+        "one": 27139,
+        "other_finite": 0,
+        "zero": 148422
+      },
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175560,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175560,
+      "total": 175561
+    },
+    {
+      "code": "COSJ100021+014915",
+      "files": {
+        "data.fits": {
+          "blob": "da6eb3e87b36cbd9490dbe7611452adbaffe2182",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "9c48032f864d0ecb2355f7be4cafb130332d5fb5b24bc49c3ed0609eeb3b2786",
+          "path": "S00/COSJ100021+014915/F277W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "mask_extra_galaxies.fits": {
+          "blob": "1a079e6685d69eabd7f6396d2efbea8ec708d441",
+          "bytes": 354240,
+          "cards": {
+            "PIXSCALE": "0.06"
+          },
+          "content_sha256": "2c718a6ec3cbade51d9f8d2f9f599377785d5e6c34dee04373b47bd6b59af525",
+          "path": "S00/COSJ100021+014915/F277W/mask_extra_galaxies.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "3da3e8ec35c8b17bc3f124001f14dbdf7c4aa1d5",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "9e4b4e20b74576b8154b6352f0860f03fed8868b5b6b2969c084446cbad59073",
+          "path": "S00/COSJ100021+014915/F277W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F277W",
+      "mask_used_as_coverage": false,
+      "model_mask_literal_counts": {
+        "not_finite": 0,
+        "one": 6766,
+        "other_finite": 0,
+        "zero": 36915
+      },
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ100021+014915",
+      "files": {
+        "data.fits": {
+          "blob": "fd0213969db5d07bb9fd50b785f826b1b0a89a59",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "59b9adfb7974aec26758c9161d91c7720575097f84fc19cc3ff17960db22ef0e",
+          "path": "S00/COSJ100021+014915/F444W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "mask_extra_galaxies.fits": {
+          "blob": "ee0a555ddcc66fe34651ec0380ed40fd0e4efded",
+          "bytes": 354240,
+          "cards": {
+            "PIXSCALE": "0.06"
+          },
+          "content_sha256": "42d84b948fd32ceba98a3a03453009b941366d1df5dedb2b26d65efc1ee066d9",
+          "path": "S00/COSJ100021+014915/F444W/mask_extra_galaxies.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "4596ded81fa042d69f5280f9b3f11f9267c3b3ab",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "8015f8fa292811918bc92194a93cae9579c2385e7959db94a0a94628e5faa88b",
+          "path": "S00/COSJ100021+014915/F444W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F444W",
+      "mask_used_as_coverage": false,
+      "model_mask_literal_counts": {
+        "not_finite": 0,
+        "one": 6448,
+        "other_finite": 0,
+        "zero": 37233
+      },
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ095959+020105",
+      "files": {
+        "data.fits": {
+          "blob": "9bbc3c8a2b0e914e53222559d198889e21e57579",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "fa2c2da629d3bf4e0b7be80f55fe35e32132267c1aa9642b047657c7b7e5647b",
+          "path": "S00/COSJ095959+020105/F115W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "08c2bde3fffe7dafef9f954adf612ea540a39c00",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "967144358fbe8cf3964fb5fef429f10c1b2ff8c0605b7480afde7fda54378451",
+          "path": "S00/COSJ095959+020105/F115W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F115W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175561,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ095959+020105",
+      "files": {
+        "data.fits": {
+          "blob": "939cab020947bf36f1e4e69d2f47ea7e253bcb48",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "485bed9ad23662a4da6c5a9f66c33d7d290cbb74247fdd9eac6fb1070267f750",
+          "path": "S00/COSJ095959+020105/F150W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "ca2bc9d54140d68a549b3c5a0beaa880310da84e",
+          "bytes": 1408320,
+          "cards": {},
+          "content_sha256": "8285d8fea437af1a43a642367748dddf3c74fda352aa8867703aa947c9e70e72",
+          "path": "S00/COSJ095959+020105/F150W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F150W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 175561,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22057,
+          22057
+        ],
+        "0.3": [
+          49629,
+          49629
+        ],
+        "0.45": [
+          111701,
+          111701
+        ]
+      },
+      "science_finite": 175561,
+      "total": 175561
+    },
+    {
+      "code": "COSJ095959+020105",
+      "files": {
+        "data.fits": {
+          "blob": "e81ad5d71309498783eb4aa9f98659dcadf15b7f",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "656d032233aabcc9748ee5d6f44ec5cc9ea9d271e21dd9c4a7cad776ce23eaab",
+          "path": "S00/COSJ095959+020105/F277W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "75ea4a4de0c2b277d78a056cdb7f9c17c947794c",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "0d0f95f3e0793d07ae408eec793a6e0bb0cf0441ad6aa0869033d764b6eb6c5d",
+          "path": "S00/COSJ095959+020105/F277W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F277W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ095959+020105",
+      "files": {
+        "data.fits": {
+          "blob": "97be79f084eac5cfaa82d8392905769727564d5e",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "f763a5155794a08b45dcb31dc2927acf343d25479b93fbdadbd99d013980deaf",
+          "path": "S00/COSJ095959+020105/F444W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "a4c2be0800e39476f696369a5d830e11c53ff83a",
+          "bytes": 354240,
+          "cards": {},
+          "content_sha256": "f6e1f67c12634c4a7df5df81c9fa0fec5b8048a71529c2bcaa3ac0912a3b0486",
+          "path": "S00/COSJ095959+020105/F444W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F444W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 43681,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          5497,
+          5497
+        ],
+        "0.3": [
+          12361,
+          12361
+        ],
+        "0.45": [
+          27809,
+          27809
+        ]
+      },
+      "science_finite": 43681,
+      "total": 43681
+    },
+    {
+      "code": "COSJ095846+020304",
+      "files": {
+        "data.fits": {
+          "blob": "345ac976e00dc86be2500217b417547978ee94dd",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.03"
+          },
+          "content_sha256": "95d6b11709d62536be71b4cef3591c79ff71740260d59d221e1be587d5242135",
+          "path": "S00/COSJ095846+020304/F115W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "d60a70cbf9120a702a54f436ff19b55a6ad32ab6",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.03"
+          },
+          "content_sha256": "980c3db0b3b016b9d126b87ae76f06c15dcabcfd4fe37652219f81e203cbc031",
+          "path": "S00/COSJ095846+020304/F115W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F115W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 122708,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22054,
+          22057
+        ],
+        "0.3": [
+          44107,
+          49629
+        ],
+        "0.45": [
+          86213,
+          111701
+        ]
+      },
+      "science_finite": 122708,
+      "total": 175561
+    },
+    {
+      "code": "COSJ095846+020304",
+      "files": {
+        "data.fits": {
+          "blob": "c8c2ccee72ca1984ee8cbb6b894cc585967f651a",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.03"
+          },
+          "content_sha256": "4da8d94e3bceefac1f61757a9d67770313c817b7a5ecc8e4373319ec7bb1cc6e",
+          "path": "S00/COSJ095846+020304/F150W/data.fits",
+          "shape": [
+            419,
+            419
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "ae3b2500a48ca171087f52d4d152037d7577a471",
+          "bytes": 1408320,
+          "cards": {
+            "PIXSCALE": "0.03"
+          },
+          "content_sha256": "ff8fac37b431186cdc58b6d95d519e04bba48309a2cadf3a1c74bd9a86adf2a7",
+          "path": "S00/COSJ095846+020304/F150W/noise_map.fits",
+          "shape": [
+            419,
+            419
+          ]
+        }
+      },
+      "filter": "F150W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 175561,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 122883,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          5513,
+          5513
+        ],
+        "0.2": [
+          22055,
+          22057
+        ],
+        "0.3": [
+          44182,
+          49629
+        ],
+        "0.45": [
+          86363,
+          111701
+        ]
+      },
+      "science_finite": 122883,
+      "total": 175561
+    },
+    {
+      "code": "COSJ095846+020304",
+      "files": {
+        "data.fits": {
+          "blob": "a1781ed9d78aedf659e83edc6db9a5767f1f04de",
+          "bytes": 354240,
+          "cards": {
+            "PIXSCALE": "0.06"
+          },
+          "content_sha256": "902ffca511bee114f6f4f3de1a52b7bca5ab97d1b95bc482a18866b59a1f50d9",
+          "path": "S00/COSJ095846+020304/F277W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "e67b210a5c77d807e049c827c10b60e3f9c699a6",
+          "bytes": 354240,
+          "cards": {
+            "PIXSCALE": "0.06"
+          },
+          "content_sha256": "b76b9d22e07610aa04355027602aad7b6aae7a96a9db1fc7bf4140ad775b7958",
+          "path": "S00/COSJ095846+020304/F277W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F277W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 26059,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1353,
+          1369
+        ],
+        "0.2": [
+          4298,
+          5497
+        ],
+        "0.3": [
+          8553,
+          12361
+        ],
+        "0.45": [
+          17491,
+          27809
+        ]
+      },
+      "science_finite": 26059,
+      "total": 43681
+    },
+    {
+      "code": "COSJ095846+020304",
+      "files": {
+        "data.fits": {
+          "blob": "45a2732e5471afbc4e118da5234d0529a9dde960",
+          "bytes": 354240,
+          "cards": {
+            "PIXSCALE": "0.06"
+          },
+          "content_sha256": "c6eedf95d988a338c4d078106fc74389e98c7611dd4e38d1867f1559b83d6f68",
+          "path": "S00/COSJ095846+020304/F444W/data.fits",
+          "shape": [
+            209,
+            209
+          ]
+        },
+        "noise_map.fits": {
+          "blob": "212c0a45d6c52a00bc17c6cb8c15e05ceb865da3",
+          "bytes": 354240,
+          "cards": {
+            "PIXSCALE": "0.06"
+          },
+          "content_sha256": "f1f0acd096b0ebd5aedfd105f9bff96fc7c037416891b48f5f1badf68d6104d9",
+          "path": "S00/COSJ095846+020304/F444W/noise_map.fits",
+          "shape": [
+            209,
+            209
+          ]
+        }
+      },
+      "filter": "F444W",
+      "mask_used_as_coverage": false,
+      "noise_finite_positive": 43681,
+      "noise_negative": 0,
+      "noise_zero": 0,
+      "paired": 26152,
+      "paired_disk_counts_by_radius_fraction": {
+        "0.1": [
+          1369,
+          1369
+        ],
+        "0.2": [
+          4404,
+          5497
+        ],
+        "0.3": [
+          8723,
+          12361
+        ],
+        "0.45": [
+          17762,
+          27809
+        ]
+      },
+      "science_finite": 26152,
+      "total": 43681
+    }
+  ],
+  "upstream": "Jammy2211/COWLS_COSMOS_Web_Lens_Survey",
+  "original_job_receipt_sha256": "b560f163c797d2a3ded372821605fb8c25c3b652a4558b80bb850745bd6ff340"
+}

@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 12:30 a.m. PST — measure native COWLS noise and science support
+- [Exact 52-file FITS audit](docs/webb-external-labels-v1/COWLS-NATIVE-NOISE-AND-MASKS.md): 24 science/noise pairs and four model masks verified. Seventeen pairs pass the full-array numerical support check. One source has four incomplete science arrays despite positive noise everywhere, so RMS alone cannot certify coverage. No grader-footprint equivalence, label transfer, fit, or scores. Prior Pages deployment verified; no new owner directives.
+
 ## 2026-12-05, 11:30 p.m. PST — verify the COWLS comparison inventory and VENUS release scope
 - [Pinned release and full numeric receipt](docs/webb-external-labels-v1/COWLS-PRIOR-CONTROL-INVENTORY.md): all 435 object folders match 14 tier listings; all 44 lowest-tier per-target records match their public vote strings. Six are previously known unanimous-X votes; 38 include uncertainty. No per-object rejection map for the prior HST cohort was found in the checked metadata. The VENUS paper reports 1,733 systems; the team catalog and model links remain placeholders. No labels added, fit, or scores. No new verified GitHub instruction; site redesign untouched.
 
