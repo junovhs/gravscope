@@ -1,0 +1,141 @@
+{
+  "legacy_cutouts": [
+    {
+      "file": "legacy-30.jpg",
+      "url": "https://www.legacysurvey.org/viewer/jpeg-cutout?ra=90.53249736&dec=-40.07598862&layer=ls-dr10&pixscale=.262&size=114&bands=grz",
+      "status": 200,
+      "retrieved_utc": "2026-12-06T22:02:17.124809+00:00",
+      "sha256": "e6620ad49dcac7fd9c28909b9255ba755bd1f53f8979512ec9ba82f690e7c0bd",
+      "pixel_scale_arcsec": 0.262,
+      "dimensions_px": [
+        114,
+        114
+      ],
+      "center_icrs_deg": [
+        90.53249736001882,
+        -40.075988624469915
+      ],
+      "bands": "grz",
+      "angular_extent_arcsec": 29.868000000000002
+    },
+    {
+      "file": "legacy-90.jpg",
+      "url": "https://www.legacysurvey.org/viewer/jpeg-cutout?ra=90.53249736&dec=-40.07598862&layer=ls-dr10&pixscale=.262&size=344&bands=grz",
+      "status": 200,
+      "retrieved_utc": "2026-12-06T22:02:22.361837+00:00",
+      "sha256": "9bd86f158e46884da1c6521d2b2c009fb8f217aec328241407309f2587f6b6cd",
+      "pixel_scale_arcsec": 0.262,
+      "dimensions_px": [
+        344,
+        344
+      ],
+      "center_icrs_deg": [
+        90.53249736001882,
+        -40.075988624469915
+      ],
+      "bands": "grz",
+      "angular_extent_arcsec": 90.128
+    }
+  ],
+  "euclid_mer_tile": 102029878,
+  "legacy_epoch_mjd": [
+    56648.330739382596,
+    58465.144783570744
+  ],
+  "local_tractor_effective_psf_arcsec": {
+    "g": 1.33067429,
+    "r": 1.19664896,
+    "z": 1.19916177
+  },
+  "original_data": "Exact unaltered WCS-bearing MER cutouts are provided as compressed FITS.",
+  "display": "Legacy viewer JPEG served as published. VIS grayscale uses asinh; anatomy combines narrow and broad Gaussian components. Portrait uses the pre-balanced g/r/z + VIS/Y/J/H Lightfield RGB with a 21% native VIS screen blend. No radio or X-ray pixels in these views.",
+  "cosmology": {
+    "H0_km_s_Mpc": 67.4,
+    "Omega_m": 0.315,
+    "fiducial_z": 0.22,
+    "lookback_gyr": 2.7355,
+    "comoving_distance_billion_ly": 3.0207,
+    "projected_separation_ly": 38977
+  },
+  "euclid_mer_tile_detector_metadata": [
+    {
+      "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/VIS/EUC_MER_DETECTOR-LAYERING-VIS_TILE102029878-88401C_20250810T175527.499936Z_00.00.fits",
+      "band": "VIS",
+      "metadata": {
+        "EXPTIME": [
+          "560.52",
+          "89.52"
+        ],
+        "MJD-OBS": [
+          "60758.82",
+          "60758.832",
+          "60758.844",
+          "60758.86",
+          "60761.027",
+          "60761.04",
+          "60761.043",
+          "60761.05",
+          "60761.055",
+          "60761.066"
+        ]
+      }
+    },
+    {
+      "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_DETECTOR-LAYERING-NIR-Y_TILE102029878-672629_20250810T175543.634918Z_00.00.fits",
+      "band": "Y",
+      "metadata": {
+        "EXPTIME": [
+          "87.2448"
+        ],
+        "MJD-OBS": [
+          "60758.832",
+          "60758.844",
+          "60758.855",
+          "60758.867",
+          "60761.04",
+          "60761.05",
+          "60761.062",
+          "60761.08"
+        ]
+      }
+    },
+    {
+      "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_DETECTOR-LAYERING-NIR-H_TILE102029878-FF6182_20250810T175505.178366Z_00.00.fits",
+      "band": "H",
+      "metadata": {
+        "EXPTIME": [
+          "87.2448"
+        ],
+        "MJD-OBS": [
+          "60758.83",
+          "60758.84",
+          "60758.855",
+          "60758.867",
+          "60761.04",
+          "60761.05",
+          "60761.062",
+          "60761.074"
+        ]
+      }
+    },
+    {
+      "url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_DETECTOR-LAYERING-NIR-J_TILE102029878-DF56CF_20250810T175508.072732Z_00.00.fits",
+      "band": "J",
+      "metadata": {
+        "EXPTIME": [
+          "87.2448"
+        ],
+        "MJD-OBS": [
+          "60758.83",
+          "60758.84",
+          "60758.85",
+          "60758.863",
+          "60761.035",
+          "60761.047",
+          "60761.062",
+          "60761.074"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+.crescent-comparison { max-width: 1030px; }
+.crescent-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.2rem; }
+.crescent-toolbar h2 { font-size: clamp(1.1rem, 2.3vw, 1.55rem); }
+.crescent-controls { display: flex; flex-wrap: wrap; gap: .65rem 1rem; }
+.crescent-controls label { display: flex; align-items: center; gap: .45rem; color: var(--lb-text-2); font-size: .85rem; }
+.crescent-controls select { border: 1px solid var(--lb-line-2); border-radius: 5px; padding: .4rem; color: var(--lb-text); background: var(--lb-night-3); font: inherit; }
+.crescent-frames { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.6rem, 2vw, 1.1rem); }
+.crescent-frames figure { margin: 0; }
+.crescent-frames img { width: 100%; aspect-ratio: 1; object-fit: contain; border: 1px solid var(--lb-line); border-radius: var(--lb-radius); background: #060709; }
+.crescent-frames figcaption { margin-top: .55rem; line-height: 1.45; }
+.crescent-frames figcaption strong, .crescent-frames figcaption span { display: block; }
+.crescent-frames figcaption span, .crescent-caption { font-size: .8rem; color: var(--lb-text-2); }
+.crescent-caption { margin-top: .65rem; }
+.crescent-table { overflow-x: auto; }
+.crescent-table table { border-collapse: collapse; min-width: 490px; font-size: .88rem; width: 100%; }
+.crescent-table caption { color: var(--lb-text-2); text-align: left; }
+.crescent-table th, .crescent-table td { padding: .45rem; border-bottom: 1px solid var(--lb-line); text-align: left; font-variant-numeric: tabular-nums; }
+.crescent-downloads { padding-inline-start: 1.15rem; }
+@media (max-width: 500px) {
+  .crescent-frames figcaption strong { font-size: .85rem; }
+  .crescent-frames figcaption span { font-size: .72rem; }
+}

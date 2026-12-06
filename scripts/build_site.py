@@ -23,7 +23,7 @@ NAME = "Project Lookback"
 CSS_VERSION = "20261206f"
 
 NAV = [("c100", "case-studies.html", "Cosmic 100"), ("search", "live-search.html", "Lens Search"),
-       ("images", "gallery.html", "Images"), ("about", "about.html", "About")]
+       ("images", "gallery.html", "Images"), ("lightfield", "lightfield/", "Lightfield"), ("about", "about.html", "About")]
 
 MARK = ('<svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/>'
         '<circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/>'

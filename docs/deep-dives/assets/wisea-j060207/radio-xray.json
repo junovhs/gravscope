@@ -1,0 +1,599 @@
+{
+  "coordinates_icrs_deg": {
+    "requested": [
+      90.5325,
+      -40.076
+    ],
+    "A_north": [
+      90.53275884908423,
+      -40.074334188206166
+    ],
+    "B_south": [
+      90.53241208182544,
+      -40.07519621811484
+    ],
+    "photocenter": [
+      90.53259405224202,
+      -40.074781099274965
+    ],
+    "MGCLS_catalog": [
+      90.5328,
+      -40.0745
+    ]
+  },
+  "radio": {
+    "input": {
+      "file": "sidequest/.work/abell-3376-60/masters/radio-jet.fits",
+      "url": "https://archive-gw-1.kat.ac.za/public/repository/10.48479/7epd-w356/data/enhanced_products/5pln_cubes/Abell_3376_aFix_pol_I_Farcsec_5pln_cor.fits.gz",
+      "sha256": "20cc4562c086dfb250f8e56389ccddfdff2598a112c974413fbaa6c6a20f7fc2"
+    },
+    "beam_major_arcsec": 7.437005999999999,
+    "beam_minor_arcsec": 7.307031599999999,
+    "header_reference_Hz": 1283791015.625,
+    "image_grid_arcsec": 0.46874999999999845,
+    "peak_uJy_beam": 79.543701171875,
+    "peak_ra_deg": 90.53285665674245,
+    "peak_dec_deg": -40.074632492666304,
+    "annulus_median_uJy_beam": -4.894906997680664,
+    "annulus_MAD_sigma_uJy_beam": 3.483617067337036,
+    "annulus_arcsec": [
+      20,
+      70
+    ],
+    "peak_above_median_in_MAD_sigma": 24.238773345947266,
+    "at_coordinates": {
+      "requested": {
+        "uJy_beam": 24.249420166015625,
+        "separation_from_catalog_arcsec": 5.4628712815632925
+      },
+      "A_north": {
+        "uJy_beam": 78.2321548461914,
+        "separation_from_catalog_arcsec": 0.6075911785692117
+      },
+      "B_south": {
+        "uJy_beam": 60.69281005859375,
+        "separation_from_catalog_arcsec": 2.7246830494429415
+      },
+      "photocenter": {
+        "uJy_beam": 75.7961196899414,
+        "separation_from_catalog_arcsec": 1.16013994034282
+      },
+      "MGCLS_catalog": {
+        "uJy_beam": 79.41751861572266,
+        "separation_from_catalog_arcsec": 0.0
+      }
+    }
+  },
+  "xray": {
+    "3202": {
+      "events": {
+        "file": "sidequest/.work/mrc-0600-399/acisf03202N005_evt2.fits.gz",
+        "url": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/2/3202/primary/acisf03202N005_evt2.fits.gz",
+        "sha256": "7952b5f0712ac5a48f380e1a437411a9ffd5eccee2c43fd60c10893f2696813b"
+      },
+      "footprint": {
+        "file": "sidequest/.work/merger-scout/a3376-chandra-fov.fits.gz",
+        "url": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/2/3202/primary/acisf03202_002N005_fov1.fits.gz",
+        "sha256": "1919553ac1a48327c73fc1b7227c8db7dcfdaebeeb8cf898fdfc5b807224801c"
+      },
+      "exposure_s": 44267.729405312,
+      "nominal_aimpoint_offset_arcmin": 5.330433276253727,
+      "apertures_arcsec": [
+        3,
+        6,
+        10
+      ],
+      "background_annulus_arcsec": [
+        14,
+        28
+      ],
+      "positions": {
+        "requested": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 109,
+              "apertures": {
+                "3": {
+                  "counts": 3,
+                  "background_expected": 1.6683673469387754,
+                  "binomial_tail": 0.23909721068868223
+                },
+                "6": {
+                  "counts": 10,
+                  "background_expected": 6.673469387755102,
+                  "binomial_tail": 0.14986503341084242
+                },
+                "10": {
+                  "counts": 16,
+                  "background_expected": 18.537414965986393,
+                  "binomial_tail": 0.7455531105195246
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 57,
+              "apertures": {
+                "3": {
+                  "counts": 1,
+                  "background_expected": 0.8724489795918368,
+                  "binomial_tail": 0.5856439284698324
+                },
+                "6": {
+                  "counts": 4,
+                  "background_expected": 3.489795918367347,
+                  "binomial_tail": 0.47082070107324053
+                },
+                "10": {
+                  "counts": 8,
+                  "background_expected": 9.693877551020408,
+                  "binomial_tail": 0.7461283295255918
+                }
+              }
+            }
+          }
+        },
+        "A_north": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 106,
+              "apertures": {
+                "3": {
+                  "counts": 6,
+                  "background_expected": 1.6224489795918366,
+                  "binomial_tail": 0.0072294733308798775
+                },
+                "6": {
+                  "counts": 14,
+                  "background_expected": 6.489795918367347,
+                  "binomial_tail": 0.009495930880603212
+                },
+                "10": {
+                  "counts": 22,
+                  "background_expected": 18.027210884353742,
+                  "binomial_tail": 0.22957520193508624
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 56,
+              "apertures": {
+                "3": {
+                  "counts": 3,
+                  "background_expected": 0.8571428571428571,
+                  "binomial_tail": 0.05975251710284737
+                },
+                "6": {
+                  "counts": 5,
+                  "background_expected": 3.4285714285714284,
+                  "binomial_tail": 0.27538339499116266
+                },
+                "10": {
+                  "counts": 9,
+                  "background_expected": 9.523809523809524,
+                  "binomial_tail": 0.6160139671607985
+                }
+              }
+            }
+          }
+        },
+        "B_south": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 104,
+              "apertures": {
+                "3": {
+                  "counts": 6,
+                  "background_expected": 1.5918367346938775,
+                  "binomial_tail": 0.006637275572223431
+                },
+                "6": {
+                  "counts": 11,
+                  "background_expected": 6.36734693877551,
+                  "binomial_tail": 0.06866188780800436
+                },
+                "10": {
+                  "counts": 19,
+                  "background_expected": 17.687074829931973,
+                  "binomial_tail": 0.42520190834834176
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 51,
+              "apertures": {
+                "3": {
+                  "counts": 3,
+                  "background_expected": 0.7806122448979592,
+                  "binomial_tail": 0.04813900029496198
+                },
+                "6": {
+                  "counts": 5,
+                  "background_expected": 3.122448979591837,
+                  "binomial_tail": 0.2206665032837785
+                },
+                "10": {
+                  "counts": 7,
+                  "background_expected": 8.673469387755102,
+                  "binomial_tail": 0.7570562730186493
+                }
+              }
+            }
+          }
+        },
+        "photocenter": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 109,
+              "apertures": {
+                "3": {
+                  "counts": 6,
+                  "background_expected": 1.6683673469387754,
+                  "binomial_tail": 0.008187949834569115
+                },
+                "6": {
+                  "counts": 11,
+                  "background_expected": 6.673469387755102,
+                  "binomial_tail": 0.08687023032194266
+                },
+                "10": {
+                  "counts": 19,
+                  "background_expected": 18.537414965986393,
+                  "binomial_tail": 0.4985491436018617
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 57,
+              "apertures": {
+                "3": {
+                  "counts": 3,
+                  "background_expected": 0.8724489795918368,
+                  "binomial_tail": 0.06221869985700359
+                },
+                "6": {
+                  "counts": 5,
+                  "background_expected": 3.489795918367347,
+                  "binomial_tail": 0.28665862418820626
+                },
+                "10": {
+                  "counts": 7,
+                  "background_expected": 9.693877551020408,
+                  "binomial_tail": 0.8402910926892824
+                }
+              }
+            }
+          }
+        },
+        "MGCLS_catalog": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 108,
+              "apertures": {
+                "3": {
+                  "counts": 5,
+                  "background_expected": 1.653061224489796,
+                  "binomial_tail": 0.028729002004828776
+                },
+                "6": {
+                  "counts": 14,
+                  "background_expected": 6.612244897959184,
+                  "binomial_tail": 0.01090742545135623
+                },
+                "10": {
+                  "counts": 22,
+                  "background_expected": 18.36734693877551,
+                  "binomial_tail": 0.25297097123846374
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 56,
+              "apertures": {
+                "3": {
+                  "counts": 3,
+                  "background_expected": 0.8571428571428571,
+                  "binomial_tail": 0.05975251710284737
+                },
+                "6": {
+                  "counts": 5,
+                  "background_expected": 3.4285714285714284,
+                  "binomial_tail": 0.27538339499116266
+                },
+                "10": {
+                  "counts": 9,
+                  "background_expected": 9.523809523809524,
+                  "binomial_tail": 0.6160139671607985
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "3450": {
+      "events": {
+        "file": "sidequest/.work/mrc-0600-399/acisf03450N004_evt2.fits.gz",
+        "url": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/0/3450/primary/acisf03450N004_evt2.fits.gz",
+        "sha256": "1b02ff934131d1e2ed72f04f48d62d4975b9369a122b873d8902dc93725d7cd8"
+      },
+      "footprint": {
+        "file": "sidequest/.work/mrc-0600-399/acisf03450_002N004_fov1.fits.gz",
+        "url": "https://cxc.cfa.harvard.edu/cdaftp/byobsid/0/3450/primary/acisf03450_002N004_fov1.fits.gz",
+        "sha256": "bc51de18ab3aeb2f4757a80bc37ff823e78fa0c9d935e5f99004d1262ba5e2ce"
+      },
+      "exposure_s": 19846.686321214,
+      "nominal_aimpoint_offset_arcmin": 5.333235982860441,
+      "apertures_arcsec": [
+        3,
+        6,
+        10
+      ],
+      "background_annulus_arcsec": [
+        14,
+        28
+      ],
+      "positions": {
+        "requested": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 62,
+              "apertures": {
+                "3": {
+                  "counts": 2,
+                  "background_expected": 0.9489795918367346,
+                  "binomial_tail": 0.25119742217885427
+                },
+                "6": {
+                  "counts": 8,
+                  "background_expected": 3.7959183673469385,
+                  "binomial_tail": 0.0481137405037028
+                },
+                "10": {
+                  "counts": 13,
+                  "background_expected": 10.544217687074829,
+                  "binomial_tail": 0.290592321579644
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 27,
+              "apertures": {
+                "3": {
+                  "counts": 0,
+                  "background_expected": 0.413265306122449,
+                  "binomial_tail": 1.0
+                },
+                "6": {
+                  "counts": 4,
+                  "background_expected": 1.653061224489796,
+                  "binomial_tail": 0.10101060260649376
+                },
+                "10": {
+                  "counts": 8,
+                  "background_expected": 4.591836734693877,
+                  "binomial_tail": 0.12587166059723517
+                }
+              }
+            }
+          }
+        },
+        "A_north": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 55,
+              "apertures": {
+                "3": {
+                  "counts": 2,
+                  "background_expected": 0.8418367346938775,
+                  "binomial_tail": 0.21226397927783397
+                },
+                "6": {
+                  "counts": 7,
+                  "background_expected": 3.36734693877551,
+                  "binomial_tail": 0.06552606789518016
+                },
+                "10": {
+                  "counts": 21,
+                  "background_expected": 9.353741496598639,
+                  "binomial_tail": 0.002243172070222399
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 25,
+              "apertures": {
+                "3": {
+                  "counts": 1,
+                  "background_expected": 0.3826530612244898,
+                  "binomial_tail": 0.32628243764350173
+                },
+                "6": {
+                  "counts": 5,
+                  "background_expected": 1.530612244897959,
+                  "binomial_tail": 0.027209054516885274
+                },
+                "10": {
+                  "counts": 12,
+                  "background_expected": 4.2517006802721085,
+                  "binomial_tail": 0.004722300077771465
+                }
+              }
+            }
+          }
+        },
+        "B_south": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 61,
+              "apertures": {
+                "3": {
+                  "counts": 2,
+                  "background_expected": 0.9336734693877551,
+                  "binomial_tail": 0.2456144869060713
+                },
+                "6": {
+                  "counts": 6,
+                  "background_expected": 3.7346938775510203,
+                  "binomial_tail": 0.1890049278532197
+                },
+                "10": {
+                  "counts": 16,
+                  "background_expected": 10.374149659863946,
+                  "binomial_tail": 0.08615264477454318
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 26,
+              "apertures": {
+                "3": {
+                  "counts": 1,
+                  "background_expected": 0.3979591836734694,
+                  "binomial_tail": 0.3364389838096801
+                },
+                "6": {
+                  "counts": 2,
+                  "background_expected": 1.5918367346938775,
+                  "binomial_tail": 0.485894582977192
+                },
+                "10": {
+                  "counts": 10,
+                  "background_expected": 4.421768707482993,
+                  "binomial_tail": 0.028934497425764684
+                }
+              }
+            }
+          }
+        },
+        "photocenter": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 57,
+              "apertures": {
+                "3": {
+                  "counts": 2,
+                  "background_expected": 0.8724489795918368,
+                  "binomial_tail": 0.22334263979521368
+                },
+                "6": {
+                  "counts": 7,
+                  "background_expected": 3.489795918367347,
+                  "binomial_tail": 0.07510380051206147
+                },
+                "10": {
+                  "counts": 18,
+                  "background_expected": 9.693877551020408,
+                  "binomial_tail": 0.02006227654092474
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 26,
+              "apertures": {
+                "3": {
+                  "counts": 1,
+                  "background_expected": 0.3979591836734694,
+                  "binomial_tail": 0.3364389838096801
+                },
+                "6": {
+                  "counts": 3,
+                  "background_expected": 1.5918367346938775,
+                  "binomial_tail": 0.23300467136475841
+                },
+                "10": {
+                  "counts": 11,
+                  "background_expected": 4.421768707482993,
+                  "binomial_tail": 0.013532796752395274
+                }
+              }
+            }
+          }
+        },
+        "MGCLS_catalog": {
+          "CCD_ids": [
+            2
+          ],
+          "annulus_geometric_support_fraction": 1.0,
+          "counts": {
+            "0.5-7_keV": {
+              "annulus_counts": 56,
+              "apertures": {
+                "3": {
+                  "counts": 2,
+                  "background_expected": 0.8571428571428571,
+                  "binomial_tail": 0.2177972119073368
+                },
+                "6": {
+                  "counts": 7,
+                  "background_expected": 3.4285714285714284,
+                  "binomial_tail": 0.07021758987112395
+                },
+                "10": {
+                  "counts": 22,
+                  "background_expected": 9.523809523809524,
+                  "binomial_tail": 0.001336625550794425
+                }
+              }
+            },
+            "0.5-2_keV": {
+              "annulus_counts": 25,
+              "apertures": {
+                "3": {
+                  "counts": 1,
+                  "background_expected": 0.3826530612244898,
+                  "binomial_tail": 0.32628243764350173
+                },
+                "6": {
+                  "counts": 4,
+                  "background_expected": 1.530612244897959,
+                  "binomial_tail": 0.08333513183903249
+                },
+                "10": {
+                  "counts": 13,
+                  "background_expected": 4.2517006802721085,
+                  "binomial_tail": 0.001947676609503308
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

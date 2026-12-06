@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07080b">
+<title>WISEA J060207.83−400428.8 · A crescent behind Abell 3376 · Project Lookback</title>
+<meta name="description" content="Euclid DR1 resolves two optical peaks and a curved ridge in WISEA J060207.83−400428.8, a likely background galaxy with a MeerKAT radio counterpart.">
+<link rel="canonical" href="https://junovhs.github.io/gravscope/deep-dives/wisea-j060207.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Project Lookback">
+<meta property="og:title" content="A crescent behind Abell 3376 · Project Lookback">
+<meta property="og:description" content="Compare the Legacy Survey's ground-based view with Euclid DR1's close-up of a radio-detected galaxy with two bright cores.">
+<meta property="og:url" content="https://junovhs.github.io/gravscope/deep-dives/wisea-j060207.html">
+<meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/wisea-j060207/portrait-30.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A crescent behind Abell 3376 · Project Lookback">
+<meta name="twitter:description" content="What looked like a fuzzy comma from the ground breaks into two bright cores in Euclid's view.">
+<meta name="twitter:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/wisea-j060207/portrait-30.webp">
+<link rel="stylesheet" href="../gs.css?v=20261206f">
+<link rel="stylesheet" href="wisea-j060207.css">
+<script src="wisea-j060207.js" defer></script>
+</head>
+<body class="gs">
+<!-- gs:mast:start story -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+ <div class="mast-inner">
+  <a class="wordmark" href="../" aria-label="Project Lookback home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
+  <nav class="links" aria-label="Primary"><a href="../case-studies.html">Cosmic 100</a><a href="../live-search.html">Lens Search</a><a href="../gallery.html">Images</a><a href="../lightfield/">Lightfield</a><a href="../about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
+ </div>
+</header>
+<!-- gs:mast:end -->
+<main id="main">
+<header class="wrap story-head">
+ <span class="kicker">WISEA J060207.83−400428.8</span>
+ <h1>A crescent behind Abell 3376</h1>
+ <p class="lede">While exploring our giant mosaic of Abell 3376, we noticed a tiny crescent 7.5 arcminutes south of the radio galaxy MRC 0600-399. As we zoomed in with ESA’s new Euclid DR1 images, the smudge broke into two glowing cores. A bright ridge curls around the southern peak, and a broad fan of light opens above the northern one.</p>
+</header>
+
+<section class="wrap crescent-comparison" aria-labelledby="comparison-title">
+ <div class="crescent-toolbar">
+  <h2 id="comparison-title">The same patch of sky, from Earth and space</h2>
+  <div class="crescent-controls" hidden>
+   <label>Field <select id="crescent-field"><option value="30">30″ close-up</option><option value="90">90″ context</option></select></label>
+   <label>Euclid view <select id="crescent-view"><option value="vis">Native VIS</option><option value="anatomy">Enhanced VIS</option><option value="portrait">Optical + infrared</option></select></label>
+  </div>
+ </div>
+ <div class="crescent-frames">
+  <figure>
+   <img id="crescent-legacy" src="assets/wisea-j060207/legacy-30.jpg" width="114" height="114" alt="Legacy Survey close-up where the galaxy resembles a softly glowing comma">
+   <figcaption><strong>Earlier ground-based view</strong><span>DESI Legacy Imaging Surveys DR10 · NOIRLab/DECam <i>g</i>, <i>r</i>, <i>z</i> · <a href="https://www.legacysurvey.org/acknowledgment/">CC BY 4.0</a></span></figcaption>
+  </figure>
+  <figure>
+   <img id="crescent-euclid" src="assets/wisea-j060207/vis-30.webp" width="300" height="300" alt="Euclid visible-light close-up showing two distinct bright peaks in the crescent" fetchpriority="high">
+   <figcaption><strong id="crescent-view-title">Native Euclid VIS</strong><span id="crescent-credit">ESA/Euclid · Processing: Spencer Nunamaker / Gravscope</span></figcaption>
+  </figure>
+ </div>
+ <p class="crescent-caption" id="crescent-caption" aria-live="polite">Both panels cover about 30″. North is up and east is left. The native VIS view uses a display stretch.</p>
+ <noscript><p class="crescent-caption"><a href="assets/wisea-j060207/anatomy-30.webp">Enhanced VIS</a> · <a href="assets/wisea-j060207/portrait-30.webp">Optical + infrared</a> · <a href="assets/wisea-j060207/portrait-90.webp">90″ portrait</a></p></noscript>
+</section>
+
+<article class="story-body">
+ <section id="distance">
+  <h2>The crescent is probably far behind the cluster</h2>
+  <p>The crescent shares the cluster’s patch of sky, but its colors suggest it sits much farther away. At a redshift of about 0.22, its light has been travelling for roughly 2.7 billion years, more than four times the light-travel time from Abell 3376. If both peaks are at that distance, their separation across the sky is about 39,000 light-years.</p>
+  <details>
+   <summary>Measurements of the two peaks</summary>
+   <div class="crescent-table" tabindex="0" role="region" aria-label="Euclid peak coordinates and Legacy Survey redshifts">
+    <table>
+     <caption>ICRS positions from Euclid VIS tile 102029878</caption>
+     <thead><tr><th scope="col">Peak</th><th scope="col">RA</th><th scope="col">Dec</th><th scope="col">Photometric <i>z</i> (68%)</th></tr></thead>
+     <tbody>
+      <tr><th scope="row">A · north</th><td>90.53275885°</td><td>−40.07433419°</td><td>0.230 [0.147–0.275]</td></tr>
+      <tr><th scope="row">B · south</th><td>90.53241208°</td><td>−40.07519622°</td><td>0.218 [0.195–0.242]</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <p>The peaks are 3.247″ apart (32.47 native VIS pixels). The connected 5σ VIS contour spans 17.62″ × 12.02″ (176 × 120 pixels) after 0.30″ Gaussian smoothing. The photocenter is 7.50′ from MRC 0600-399. The separation in light-years is projected and assumes flat ΛCDM with H<sub>0</sub> = 67.4 km/s/Mpc and Ω<sub>m</sub> = 0.315. <a href="assets/wisea-j060207/measurements.json">VIS measurement JSON</a> · <a href="https://doi.org/10.1051/0004-6361/201833910">Planck cosmology</a>.</p>
+   <p>The two color-based estimates use the DESI Legacy Survey DR10 Tractor components matched to the DR10.1 <i>grz</i> + W1/W2 photometric-redshift sweep. Abell 3376 is at <i>z</i> ≈ 0.046. No spectroscopic redshift was found for either peak in NED, WINGS/OmegaWINGS, or 6dFGS. The auxiliary DESI spectroscopy query could not be verified. <a href="assets/wisea-j060207/legacy-matches.json">Exact Legacy matches and redshifts</a> · <a href="https://www.nature.com/articles/s41586-021-03434-1">Abell 3376 redshift</a>.</p>
+  </details>
+  <p>A color-based redshift estimates distance from the mix of light seen through different filters. Where the two cores overlap, blended light can bias both estimates. The measurements favor a background system, and the twisted shape makes an interaction plausible. Spectroscopy of both peaks could test whether they are at the same distance. For now, both a physical merger and gravitational lensing remain unconfirmed.</p>
+ </section>
+
+ <section id="prior-images">
+  <h2>What Euclid brings into focus</h2>
+  <p>In the best earlier public optical view we found, the Dark Energy Camera on the Blanco telescope shows the galaxy as a soft comma. At this spot the effective seeing is about 1.2″ in the redder bands. Euclid’s 0.10″-per-pixel visible-light images let us follow the narrow curve around the southern peak and see bright knots in the northern fan. Switch to <b>Enhanced VIS</b> to trace those features, or choose <b>Optical + infrared</b> to see how the two peaks look in color.</p>
+  <p>We found no Hubble or Webb observations in the MAST checks for this field, and SIMBAD returned no entry within 15″ of the search center. The galaxy was already cataloged in NED as WISEA J060207.83−400428.8 and in Durret and colleagues’ Abell 3376 survey as source 17587. Euclid is the sharpest public view we found in this search. <a href="assets/wisea-j060207/prior-art.md">Prior images and newest-data review</a> · <a href="assets/wisea-j060207/archive-queries.json">Archive query receipt</a>.</p>
+  <details>
+   <summary>Instruments, image processing and the faint ring</summary>
+   <p>The matched fields use Legacy DR10 DECam <i>grz</i> images (0.262″/px) and the November 2026 public Euclid DR1 Foundation release. The comparison shows what each instrument reveals across different passbands. The enhanced view combines fine and broad VIS smoothing scales, and the portrait combines DECam <i>g/r/z</i> with Euclid VIS and NISP <i>Y/J/H</i>. The warmer tone of the northern core is a color in that composite. It is not a temperature measurement.</p>
+   <p>In the 90″ field a faint speckled ring sits well to the left of the galaxy. It has the appearance of a Euclid VIS optical reflection, a known bright-star ghost in the instrument. The curved ridge right beside the southern core is a separate feature. <a href="https://doi.org/10.1051/0004-6361/202554594">Euclid VIS processing and optical ghosts</a> · <a href="assets/wisea-j060207/comparison-provenance.json">Comparison and processing receipt</a>.</p>
+  </details>
+ </section>
+
+ <section id="radio-xray">
+  <h2>There is a radio source at the crescent</h2>
+  <p>MeerKAT detected a radio source whose catalog position falls just 0.61″ from the warmer-looking northern core. That is a close match on the sky, but MeerKAT’s beam is wider than the gap between the two peaks. The radio emission could come from one core or extend across the system. A small excess of X-ray counts in one Chandra observation remains an unconfirmed hint.</p>
+  <details>
+   <summary>MeerKAT and Chandra measurements</summary>
+   <p>MGCLS J060207.86−400428.3 has an integrated flux density of 103 ± 19 µJy at 1.284 GHz. The 7.44″ × 7.31″ radio beam blends A and B. Within 3″ of the VIS photocenter at 0.5–7 keV, Chandra ObsID 3202 recorded 6 counts versus 1.67 expected background, and ObsID 3450 recorded 2 versus 0.87. The Chandra Source Catalog returned zero matches within 15″. The optical figures contain no radio or X-ray overlay. <a href="assets/wisea-j060207/radio-xray.json">Radio and X-ray measurement JSON</a> · <a href="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A%2BA/657/A56">MeerKAT MGCLS catalog</a>.</p>
+  </details>
+  <p>On the wide mosaic, the crescent looks like just another member of a crowded cluster. Zoom in and it becomes a reminder of how much sky lies behind any one cluster, and how a sharper view can turn a familiar patch of sky into a new question.</p>
+ </section>
+
+ <section id="downloads">
+  <h2>Download the views and data</h2>
+  <ul class="crescent-downloads">
+   <li><a href="assets/wisea-j060207/portrait-90.webp" download>90″ optical + infrared portrait</a> · 900 × 900 WebP</li>
+   <li><a href="assets/wisea-j060207/portrait-30.webp" download>30″ optical + infrared portrait</a> · 300 × 300 WebP</li>
+   <li><a href="assets/wisea-j060207/vis-90.webp" download>Native VIS display</a> · 900 × 900 WebP</li>
+   <li><a href="assets/wisea-j060207/anatomy-90.webp" download>Enhanced VIS display</a> · 900 × 900 WebP</li>
+   <li><a href="assets/wisea-j060207/legacy-90.jpg" download>Legacy Survey comparison</a> · 344 × 344 JPEG</li>
+   <li><a href="assets/wisea-j060207/cutout-30arcsec.fits.gz" download>30″ seven-band FITS</a> · 0.10″/px</li>
+   <li><a href="assets/wisea-j060207/cutout-90arcsec.fits.gz" download>90″ seven-band FITS</a> · 0.10″/px</li>
+  </ul>
+  <p>Portrait and FITS data: ESA/Euclid and NOIRLab/DECam. VIS displays: ESA/Euclid. Legacy JPEG: DESI Legacy Imaging Surveys and NOIRLab/DECam. Processing: Spencer Nunamaker / Gravscope.</p>
+  <p><a href="abell-3376.html">Explore the full Abell 3376 mosaic</a> · <a href="mrc-0600-399.html">See the bent jets of MRC 0600-399</a>.</p>
+ </section>
+</article>
+</main>
+<!-- gs:foot:start -->
+<footer class="foot">
+<div class="foot-inner">
+ <div><a class="wordmark" href="../"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
+  <p>Project Lookback is an independent science project built on public data from JWST, Euclid, DECam, MeerKAT and Chandra. It is not affiliated with NASA, ESA or any observatory.</p></div>
+ <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="../case-studies.html">The Cosmic 100</a></li><li><a href="../live-search.html">Lens Search</a></li><li><a href="../gallery.html">Images</a></li><li><a href="../about.html">About</a></li></ul></nav>
+ <nav aria-label="Open records"><h2>Open records</h2><ul><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="../status.json">Live status feed</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
+</div>
+</footer>
+<!-- gs:foot:end -->
+</body>
+</html>

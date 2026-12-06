@@ -1,0 +1,212 @@
+[
+  {
+    "band": "VIS",
+    "parent_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102029878-F6A646_20250810T213739.232161Z_00.00.fits",
+    "ETag": "\"8d648661e8186c2d7d8c7ce356f39628-285\"",
+    "origin_xy_zero_indexed": [
+      14251,
+      6525
+    ],
+    "target_xy_parent": [
+      14700.4264255657,
+      6974.090631156224
+    ],
+    "native_parent_product_pixel_scale_arcsec": 0.1,
+    "range_request": {
+      "utc": "2026-12-06T20:57:48.719093+00:00",
+      "headers": {
+        "Range": "bytes=501125760-570245759",
+        "If-Match": "\"8d648661e8186c2d7d8c7ce356f39628-285\""
+      },
+      "status": 206,
+      "content_range": "bytes 501125760-570245759/1492997760",
+      "bytes": 69120000,
+      "stripe_sha256": "24824053533d0103a3e9c5451a3faa6d7367a669055fcb1a93477d450f7c9823",
+      "attempts": 1
+    },
+    "coverage": {
+      "900": 809413,
+      "300": 90000
+    }
+  },
+  {
+    "band": "Y",
+    "parent_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE102029878-D1D191_20250810T182104.238078Z_00.00.fits",
+    "ETag": "\"3e152becbfd75ca70c5b675bcbd18410-285\"",
+    "origin_xy_zero_indexed": [
+      14251,
+      6525
+    ],
+    "target_xy_parent": [
+      14700.4264255657,
+      6974.090631156224
+    ],
+    "native_parent_product_pixel_scale_arcsec": 0.1,
+    "range_request": {
+      "utc": "2026-12-06T20:57:37.247194+00:00",
+      "headers": {
+        "Range": "bytes=501125760-570245759",
+        "If-Match": "\"3e152becbfd75ca70c5b675bcbd18410-285\""
+      },
+      "status": 206,
+      "content_range": "bytes 501125760-570245759/1492997760",
+      "bytes": 69120000,
+      "stripe_sha256": "873a4c8fe0b5688ed7af032b40073666b95f906ae72035772f42ef51dbaa5fdc",
+      "attempts": 1
+    },
+    "coverage": {
+      "900": 807149,
+      "300": 90000
+    }
+  },
+  {
+    "band": "J",
+    "parent_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102029878-D5FE11_20250810T181902.319264Z_00.00.fits",
+    "ETag": "\"eb65cc96d9bc3ea0e3b6e451293f9d52-285\"",
+    "origin_xy_zero_indexed": [
+      14251,
+      6525
+    ],
+    "target_xy_parent": [
+      14700.4264255657,
+      6974.090631156224
+    ],
+    "native_parent_product_pixel_scale_arcsec": 0.1,
+    "range_request": {
+      "utc": "2026-12-06T20:57:40.629011+00:00",
+      "headers": {
+        "Range": "bytes=501125760-570245759",
+        "If-Match": "\"eb65cc96d9bc3ea0e3b6e451293f9d52-285\""
+      },
+      "status": 206,
+      "content_range": "bytes 501125760-570245759/1492997760",
+      "bytes": 69120000,
+      "stripe_sha256": "adf5cd85becccaf0258a56c44a7c59898f208e90d2f0c63daad64b30105f0e99",
+      "attempts": 1
+    },
+    "coverage": {
+      "900": 807087,
+      "300": 90000
+    }
+  },
+  {
+    "band": "H",
+    "parent_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102029878-3F4894_20250810T182002.809054Z_00.00.fits",
+    "ETag": "\"f05c1d9130d61d438cda13193d945515-285\"",
+    "origin_xy_zero_indexed": [
+      14251,
+      6525
+    ],
+    "target_xy_parent": [
+      14700.4264255657,
+      6974.090631156224
+    ],
+    "native_parent_product_pixel_scale_arcsec": 0.1,
+    "range_request": {
+      "utc": "2026-12-06T20:57:46.866275+00:00",
+      "headers": {
+        "Range": "bytes=501125760-570245759",
+        "If-Match": "\"f05c1d9130d61d438cda13193d945515-285\""
+      },
+      "status": 206,
+      "content_range": "bytes 501125760-570245759/1492997760",
+      "bytes": 69120000,
+      "stripe_sha256": "1f140ec7eec7fab0fe1147887d8e88a6667910e7229900b2bd15aef4308c7fa2",
+      "attempts": 1
+    },
+    "coverage": {
+      "900": 806987,
+      "300": 90000
+    }
+  },
+  {
+    "band": "G",
+    "parent_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/DECAM/EUC_MER_BGSUB-MOSAIC-DES-G_TILE102029878-809BC5_20250810T180215.264943Z_00.00.fits",
+    "ETag": "\"ef4d98edfe95a391f489b0dc64a0c2e8-285\"",
+    "origin_xy_zero_indexed": [
+      14251,
+      6525
+    ],
+    "target_xy_parent": [
+      14700.4264255657,
+      6974.090631156224
+    ],
+    "native_parent_product_pixel_scale_arcsec": 0.1,
+    "range_request": {
+      "utc": "2026-12-06T20:57:42.366895+00:00",
+      "headers": {
+        "Range": "bytes=501125760-570245759",
+        "If-Match": "\"ef4d98edfe95a391f489b0dc64a0c2e8-285\""
+      },
+      "status": 206,
+      "content_range": "bytes 501125760-570245759/1492997760",
+      "bytes": 69120000,
+      "stripe_sha256": "c27268314b481aae3d71e0e40d6c248c420acf961c8ad6bda8875bf10a1a620c",
+      "attempts": 1
+    },
+    "coverage": {
+      "900": 810000,
+      "300": 90000
+    }
+  },
+  {
+    "band": "R",
+    "parent_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/DECAM/EUC_MER_BGSUB-MOSAIC-DES-R_TILE102029878-71DADC_20250810T180223.223503Z_00.00.fits",
+    "ETag": "\"0fa643b240aa3dcb424615d6fcc49625-285\"",
+    "origin_xy_zero_indexed": [
+      14251,
+      6525
+    ],
+    "target_xy_parent": [
+      14700.4264255657,
+      6974.090631156224
+    ],
+    "native_parent_product_pixel_scale_arcsec": 0.1,
+    "range_request": {
+      "utc": "2026-12-06T20:57:31.416462+00:00",
+      "headers": {
+        "Range": "bytes=501125760-570245759",
+        "If-Match": "\"0fa643b240aa3dcb424615d6fcc49625-285\""
+      },
+      "status": 206,
+      "content_range": "bytes 501125760-570245759/1492997760",
+      "bytes": 69120000,
+      "stripe_sha256": "9729c36cae0f9cf60a171b06f75278e1c804aaea7453af724bdceb5d6c4466c9",
+      "attempts": 1
+    },
+    "coverage": {
+      "900": 810000,
+      "300": 90000
+    }
+  },
+  {
+    "band": "Z",
+    "parent_url": "https://nasa-irsa-euclid-dr1.s3.us-east-1.amazonaws.com/dr1/MER/102029878/DECAM/EUC_MER_BGSUB-MOSAIC-DES-Z_TILE102029878-10687E_20250810T180422.878785Z_00.00.fits",
+    "ETag": "\"1a0f4b419f64acf3a69d4f5096330c7b-285\"",
+    "origin_xy_zero_indexed": [
+      14251,
+      6525
+    ],
+    "target_xy_parent": [
+      14700.4264255657,
+      6974.090631156224
+    ],
+    "native_parent_product_pixel_scale_arcsec": 0.1,
+    "range_request": {
+      "utc": "2026-12-06T20:57:48.781619+00:00",
+      "headers": {
+        "Range": "bytes=501125760-570245759",
+        "If-Match": "\"1a0f4b419f64acf3a69d4f5096330c7b-285\""
+      },
+      "status": 206,
+      "content_range": "bytes 501125760-570245759/1492997760",
+      "bytes": 69120000,
+      "stripe_sha256": "433c393e697c7d2b417b62164af22b741335362dbe3bbcb392926667b1a56796",
+      "attempts": 1
+    },
+    "coverage": {
+      "900": 810000,
+      "300": 90000
+    }
+  }
+]

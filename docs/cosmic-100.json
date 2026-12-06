@@ -1,6 +1,6 @@
 {
   "title": "The Gravscope Cosmic 100",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "completion_rule": "Complete only when a prior-art and newest-data feasibility approved, evidence-backed visual experience and case study are published. Known phenomena count; scientific novelty claims require independent validation. Related challenges require distinct contributions.",
   "entries": [
     {
@@ -916,6 +916,17 @@
       "related_case_study": "deep-dives/abell-3376.html",
       "receipt": "docs/deep-dives/assets/abell-3376/native-receipt.json",
       "theme": "collisions"
+    },
+    {
+      "id": 102,
+      "track": "exploratory",
+      "phenomenon": "Resolve the two optical peaks and curved light in a radio-detected background galaxy",
+      "lead": "WISEA J060207.83−400428.8",
+      "format": "Reveal",
+      "status": "complete",
+      "related_case_study": "deep-dives/wisea-j060207.html",
+      "receipt": "docs/deep-dives/assets/wisea-j060207/prior-art.md",
+      "theme": "investigations"
     }
   ],
   "themes": [
@@ -970,5 +981,32 @@
       "blurb": "Rare events we would love to catch, if the data allows."
     }
   ],
-  "themes_note": "Themes group entries for the public page. Entry ids never change; set an entry's theme to one of the theme ids."
+  "themes_note": "Themes group entries for the public page. Entry ids never change; set an entry's theme to one of the theme ids.",
+  "published_stories": [
+    {
+      "number": 1,
+      "lead": "Abell 3376",
+      "case_study": "deep-dives/abell-3376.html"
+    },
+    {
+      "number": 2,
+      "lead": "MRC 0600-399",
+      "case_study": "deep-dives/mrc-0600-399.html"
+    },
+    {
+      "number": 3,
+      "lead": "ESO 300-014",
+      "case_study": "deep-dives/eso-300-014.html"
+    },
+    {
+      "number": 4,
+      "lead": "WISEA J132854.01+470717.8",
+      "case_study": "deep-dives/26948.html"
+    },
+    {
+      "number": 5,
+      "lead": "WISEA J060207.83−400428.8",
+      "case_study": "deep-dives/wisea-j060207.html"
+    }
+  ]
 }
