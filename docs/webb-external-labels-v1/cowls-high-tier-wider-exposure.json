@@ -1,0 +1,315 @@
+{
+  "author_blob": "d568cd75b450a49ec84151b14cddc236bb5fc175",
+  "paper_blob": "580b7fd2f32e9c1ca05488b3094ad6d9b2fe2ccc",
+  "distance": "great circle haversine",
+  "rows": [
+    {
+      "id": "COSJ100110+015415",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o151_t151_nircam_clear-150.3327088651361-1.8682277016300035.png",
+        "distance": 195.02948923474924,
+        "grade": "Class C."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 195.02948923474924,
+        "grade": "C",
+        "ref": "226"
+      }
+    },
+    {
+      "id": "COSJ095908+021559",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o080_t014_nircam_clear-149.81140746038685-2.2054253447495427.png",
+        "distance": 238.76541249235987,
+        "grade": "Class C."
+      },
+      "nearest_paper": {
+        "id": "COSJ095914+021219",
+        "distance": 238.76541249235987,
+        "grade": "C",
+        "ref": "240"
+      }
+    },
+    {
+      "id": "COSJ100152+022856",
+      "nearest_author": {
+        "id": "astrodeep_jw01727-o060_t084_nircam_clear-150.183582-2.252408.png",
+        "distance": 1320.809630770343,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "PRIMER-COSMOS_26353",
+        "distance": 1320.809630770343,
+        "grade": "A",
+        "ref": "200"
+      }
+    },
+    {
+      "id": "COSJ100052+014856",
+      "nearest_author": {
+        "id": "COWLS-jwst-17-23.png",
+        "distance": 112.08036742688618,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 405.17040981174864,
+        "grade": "C",
+        "ref": "239"
+      }
+    },
+    {
+      "id": "COSJ095941+022634",
+      "nearest_author": {
+        "id": "COWLS-jwst-17-5.png",
+        "distance": 364.41390295874595,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "COSJ095940+023253",
+        "distance": 379.2106227130574,
+        "grade": "B",
+        "ref": "217"
+      }
+    },
+    {
+      "id": "COSJ095930+021351",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o081_t021_nircam_clear-149.8747171774751-2.2311562994152285.png",
+        "distance": 2.305117545436355,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 2.305117545436355,
+        "grade": "A",
+        "ref": "201"
+      }
+    },
+    {
+      "id": "COSJ100050+020357",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o100_t094_nircam_clear-150.14636346599957-2.0613564707580965.png",
+        "distance": 236.4255641489014,
+        "grade": "Class C."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 236.4255641489014,
+        "grade": "C",
+        "ref": "233"
+      }
+    },
+    {
+      "id": "COSJ100020+023332",
+      "nearest_author": {
+        "id": "COWLS-jwst-17-9.png",
+        "distance": 111.96920650795563,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "COSJ095940+023253",
+        "distance": 593.7128767763568,
+        "grade": "B",
+        "ref": "217"
+      }
+    },
+    {
+      "id": "COSJ095922+021812",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o079_t013_nircam_clear-149.85470095698113-2.296876339264152.png",
+        "distance": 50.620611541406255,
+        "grade": "Class C."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 50.620611541406255,
+        "grade": "C",
+        "ref": "235"
+      }
+    },
+    {
+      "id": "COSJ100157+021407",
+      "nearest_author": {
+        "id": "MANUAL_jw01727-o107_t125_nircam_clear-150.3046266-2.0559068.png",
+        "distance": 929.8270224809229,
+        "grade": "Class B."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 929.8270224809229,
+        "grade": "B",
+        "ref": "219"
+      }
+    },
+    {
+      "id": "COSJ100104+015631",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o151_t151_nircam_clear-150.3327088651361-1.8682277016300035.png",
+        "distance": 347.91405473074065,
+        "grade": "Class C."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 347.91405473074065,
+        "grade": "C",
+        "ref": "226"
+      }
+    },
+    {
+      "id": "COSJ100027+020051",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o100_t094_nircam_clear-150.14636346599957-2.0613564707580965.png",
+        "distance": 207.39712853014493,
+        "grade": "Class C."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 207.39712853014493,
+        "grade": "C",
+        "ref": "233"
+      }
+    },
+    {
+      "id": "COSJ100005+021223",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o091_t061_nircam_clear-150.0496918200376-2.217150081889714.png",
+        "distance": 102.82211679951153,
+        "grade": "Class B."
+      },
+      "nearest_paper": {
+        "id": "COSJ100011+021301",
+        "distance": 102.82211679951153,
+        "grade": "B",
+        "ref": "220"
+      }
+    },
+    {
+      "id": "COSJ095943+022046",
+      "nearest_author": {
+        "id": "COWLS-jwst-17-5.png",
+        "distance": 104.93313023698816,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 331.2301399747298,
+        "grade": "C",
+        "ref": "235"
+      }
+    },
+    {
+      "id": "COSJ095923+021836",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o079_t013_nircam_clear-149.85470095698113-2.296876339264152.png",
+        "distance": 55.53380383697739,
+        "grade": "Class C."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 55.53380383697739,
+        "grade": "C",
+        "ref": "235"
+      }
+    },
+    {
+      "id": "COSJ095912+020751",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o080_t014_nircam_clear-149.80160353560535-2.1308188136347024.png",
+        "distance": 3.6041158780875104,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "COSJ095912+020750",
+        "distance": 3.6041158780875104,
+        "grade": "A",
+        "ref": "203"
+      }
+    },
+    {
+      "id": "COSJ100028+021731",
+      "nearest_author": {
+        "id": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+        "distance": 67.7634773424028,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "PRIMER-COSMOS_46427",
+        "distance": 67.7634773424028,
+        "grade": "A",
+        "ref": "202"
+      }
+    },
+    {
+      "id": "COSJ100047+022931",
+      "nearest_author": {
+        "id": "COWLS-jwst-17-9.png",
+        "distance": 584.88878079272,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "PRIMER-COSMOS_46427",
+        "distance": 782.6532704832896,
+        "grade": "A",
+        "ref": "202"
+      }
+    },
+    {
+      "id": "COSJ100022+021801",
+      "nearest_author": {
+        "id": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+        "distance": 21.800261423674094,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "PRIMER-COSMOS_46427",
+        "distance": 21.800261423674094,
+        "grade": "A",
+        "ref": "202"
+      }
+    },
+    {
+      "id": "COSJ095934+020633",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o084_t030_nircam_clear-149.85113930341106-2.13545532073203.png",
+        "distance": 182.97191242082394,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "COSJ095924+020807",
+        "distance": 182.97191242082394,
+        "grade": "A",
+        "ref": "198"
+      }
+    },
+    {
+      "id": "COSJ095925+020643",
+      "nearest_author": {
+        "id": "COWLS-jwst-17-4.png",
+        "distance": 55.951483502120034,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": "COSJ095924+020807",
+        "distance": 85.8970808954428,
+        "grade": "A",
+        "ref": "198"
+      }
+    },
+    {
+      "id": "COSJ095857+015949",
+      "nearest_author": {
+        "id": "cosmos_jw01727-o122_t032_nircam_clear-149.79403966411817-2.0082403709022287.png",
+        "distance": 206.59474401562744,
+        "grade": "Class A."
+      },
+      "nearest_paper": {
+        "id": null,
+        "distance": 206.59474401562744,
+        "grade": "A",
+        "ref": "189"
+      }
+    }
+  ]
+}

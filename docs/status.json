@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T20:32:00.284Z",
-  "valid_until": "2026-12-06T21:50:00.000Z",
+  "observed_at": "2026-12-06T21:24:17.104Z",
+  "valid_until": "2026-12-06T22:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Build verifiable Webb training and test sets",
+      "title": "Verify external labels on exact Webb inputs",
       "state": "queued",
-      "detail": "The two reserved Webb fields are geometrically separate from the COSMOS pool. Next: verify exact data and independent labels for the benchmark before fitting."
+      "detail": "Ten published COWLS models now have nearby verified Dima inputs. Next: check ambiguous source IDs and independent evidence before adding any of them to training."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Linked 10 published COWLS models to nearby Webb inputs",
+      "detail": "Published fits and 14 archived PNGs verified. Two Grade A centers lie within 4″ of separate entries; physical identity and new labels remain unverified.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-HIGH-TIER-RELEASE-EVIDENCE.md",
+      "at": "2026-12-06T21:24:17.104Z"
+    },
     {
       "title": "Checked the full Webb mosaics for two test reservations",
       "detail": "No overlap in 3,360 comparisons with possible COSMOS parent mosaics. Both fields remain reservations, not admitted test sets.",
@@ -50,12 +56,6 @@
       "detail": "14 arXiv source files, 11 Zenodo files and 69 lens labels checked. The original 400 nominal labels and lens-trained weights were not in either release inventory.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-PUBLIC-ARTIFACT-INVENTORY.md",
       "at": "2026-12-06T19:23:21.938Z"
-    },
-    {
-      "title": "Mapped all 11 published Webb training panels",
-      "detail": "Each archive match ranked first on the outer image area and agrees with an author source ID. Keep these systems out of blind tests; exact training bytes remain unverified.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-SEED-PROVENANCE.md",
-      "at": "2026-12-06T18:25:49.265Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T21:30:00.000Z",
-  "next_wake": "2026-12-06T21:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T22:30:00.000Z",
+  "next_wake": "2026-12-06T22:30:00.000Z"
 }
