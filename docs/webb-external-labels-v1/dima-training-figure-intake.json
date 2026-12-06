@@ -1,0 +1,630 @@
+{
+  "figure": {
+    "url": "https://arxiv.org/html/2605.03442v1/mosaic_COWLS.png",
+    "sha256": "0757a6fc7fc3645d96df06d4923107215c54d57f814e4b6c3c5e6948b78f2d1c",
+    "bytes": 1434466,
+    "width": 720,
+    "height": 960,
+    "image_mode": "RGB",
+    "nonblack_pixel_count": 691200,
+    "all_zero_row_runs": [],
+    "all_zero_col_runs": [],
+    "nonblack_rows_runs": [
+      [
+        0,
+        960
+      ]
+    ],
+    "per_row_active_column_runs": [
+      {
+        "row_range": [
+          0,
+          960
+        ],
+        "runs": [
+          [
+            0,
+            720
+          ]
+        ]
+      }
+    ]
+  },
+  "cowls_and_release": {
+    "cowls_index": "https://api.github.com/repos/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/contents/M25?ref=c93d2889b82feabfe55f4c238ec782973aaa9e33",
+    "cowls_index_sha256": "f21ba251ebf42cce4b8a6c08db110e126c21aeef5ec27d25e0f350366b3a3336",
+    "webb_url": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+    "webb_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "metadata_rows": 614015,
+    "cutoff_counts": {
+      "0.2": 10,
+      "1.0": 12,
+      "4.0": 12
+    },
+    "different_candidate_release_files": 63,
+    "targets": [
+      {
+        "id": "COSJ095914+021219",
+        "ra": 149.81142152376898,
+        "dec": 2.2054401069265896,
+        "catalogue_number": "12164",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095914%2B021219/info.json",
+        "sha256": "555b69e10acc50827809932de9942b95b87837440999cc2a0512602b7424dce4",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 149.81140746038685,
+            "dec": 2.2054253447495427,
+            "sep_arcsec": 0.07337359022089705,
+            "filename": "cosmos_jw01727-o080_t014_nircam_clear-149.81140746038685-2.2054253447495427.png"
+          },
+          {
+            "ra": 149.8113718578385,
+            "dec": 2.2051885366897834,
+            "sep_arcsec": 0.9231079266273229,
+            "filename": "cosmos_jw01727-o080_t014_nircam_clear-149.8113718578385-2.2051885366897834.png"
+          },
+          {
+            "ra": 149.81074547426178,
+            "dec": 2.204921667667295,
+            "sep_arcsec": 3.0655971545239296,
+            "filename": "cosmos_jw01727-o080_t014_nircam_clear-149.81074547426178-2.204921667667295.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ095917+015424",
+        "ra": 149.82146219474356,
+        "dec": 1.9068730333381596,
+        "catalogue_number": "187897",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095917%2B015424/info.json",
+        "sha256": "8ae938fc8b7c6cb853a5bdd9b73e593053c3fe4f6ec7fb15e769fe721ec1b882",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 149.82149946199957,
+            "dec": 1.9069663898187883,
+            "sep_arcsec": 0.36184464792844695,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82149946199957-1.9069663898187883.png"
+          },
+          {
+            "ra": 149.82167673614768,
+            "dec": 1.907067895611607,
+            "sep_arcsec": 1.0430583049039879,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82167673614768-1.907067895611607.png"
+          },
+          {
+            "ra": 149.8213449321102,
+            "dec": 1.907348999057742,
+            "sep_arcsec": 1.7646561895454893,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.8213449321102-1.907348999057742.png"
+          },
+          {
+            "ra": 149.82089525298903,
+            "dec": 1.9067722855928229,
+            "sep_arcsec": 2.0718529853258745,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82089525298903-1.9067722855928229.png"
+          },
+          {
+            "ra": 149.82129255634555,
+            "dec": 1.9075121576660632,
+            "sep_arcsec": 2.3804282886729746,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82129255634555-1.9075121576660632.png"
+          },
+          {
+            "ra": 149.82095043179373,
+            "dec": 1.9063713890748528,
+            "sep_arcsec": 2.5791139057541588,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82095043179373-1.9063713890748528.png"
+          },
+          {
+            "ra": 149.8208823767693,
+            "dec": 1.9073522443983724,
+            "sep_arcsec": 2.707094179638025,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.8208823767693-1.9073522443983724.png"
+          },
+          {
+            "ra": 149.82114210932642,
+            "dec": 1.907701508956976,
+            "sep_arcsec": 3.1971426202652826,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82114210932642-1.907701508956976.png"
+          },
+          {
+            "ra": 149.82087539248295,
+            "dec": 1.907689465180412,
+            "sep_arcsec": 3.618880052958701,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82087539248295-1.907689465180412.png"
+          },
+          {
+            "ra": 149.82200829980215,
+            "dec": 1.907794186660448,
+            "sep_arcsec": 3.854562564003652,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.82200829980215-1.907794186660448.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ095920+015851",
+        "ra": 149.8338874862676,
+        "dec": 1.9809270072173886,
+        "catalogue_number": "199150",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095920%2B015851/info.json",
+        "sha256": "52956acec63cc800d49f3ff241df0ab05f60a09d3778073b000a6a17a6496b6f",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 149.83391964689258,
+            "dec": 1.981015189818376,
+            "sep_arcsec": 0.3378872051916526,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.83391964689258-1.981015189818376.png"
+          },
+          {
+            "ra": 149.83299169982214,
+            "dec": 1.9809598963855053,
+            "sep_arcsec": 3.2250781149904446,
+            "filename": "cosmos_jw01727-o124_t040_nircam_clear-149.83299169982214-1.9809598963855053.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ095921+020638",
+        "ra": 149.8406894085935,
+        "dec": 2.1106525060684014,
+        "catalogue_number": "187122",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095921%2B020638/info.json",
+        "sha256": "152fc7c53b2dee98f2783b18c7f4204d821008201ab3f8ae808824e144c4df50",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 149.8406885718173,
+            "dec": 2.1106503981735374,
+            "sep_arcsec": 0.00816372168552354,
+            "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png"
+          },
+          {
+            "ra": 149.84175004856598,
+            "dec": 2.110501118456757,
+            "sep_arcsec": 3.8544377470987388,
+            "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.84175004856598-2.110501118456757.png"
+          },
+          {
+            "ra": 149.83973922187937,
+            "dec": 2.111194073066386,
+            "sep_arcsec": 3.9352539221281657,
+            "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.83973922187937-2.111194073066386.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ095950+022057",
+        "ra": 149.96143032013242,
+        "dec": 2.3494115442121966,
+        "catalogue_number": "222021",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095950%2B022057/info.json",
+        "sha256": "f65bf3e2e94ad683293712b7ee7dcac84ea12aab46ea6c94f3a3d32e9acbe1a7",
+        "release_centers_within_4arcsec": []
+      },
+      {
+        "id": "COSJ095953+023319",
+        "ra": 149.97467814578562,
+        "dec": 2.555445653187655,
+        "catalogue_number": "9991",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095953%2B023319/info.json",
+        "sha256": "34502d8d7d93a27098643976661bcff557525a92a07df93960875eb0a65990bc",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 149.97466091383416,
+            "dec": 2.555467548538879,
+            "sep_arcsec": 0.10026864455337557,
+            "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97466091383416-2.555467548538879.png"
+          },
+          {
+            "ra": 149.97421087048653,
+            "dec": 2.555385622999822,
+            "sep_arcsec": 1.6943566760357507,
+            "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97421087048653-2.555385622999822.png"
+          },
+          {
+            "ra": 149.97448337474503,
+            "dec": 2.555961563535951,
+            "sep_arcsec": 1.9849807729737707,
+            "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97448337474503-2.555961563535951.png"
+          },
+          {
+            "ra": 149.97399259870207,
+            "dec": 2.555529205376758,
+            "sep_arcsec": 2.48379512229611,
+            "filename": "cosmos_jw01727-o006_t018_nircam_clear-149.97399259870207-2.555529205376758.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ095955+021900",
+        "ra": 149.98316205400624,
+        "dec": 2.316880569919107,
+        "catalogue_number": "199480",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ095955%2B021900/info.json",
+        "sha256": "927503dee2ed89f5cf9c8be77289254530f8a055708f3f3adaedd188b0e250b5",
+        "release_centers_within_4arcsec": []
+      },
+      {
+        "id": "COSJ100012+022015",
+        "ra": 150.05258822687836,
+        "dec": 2.3377064685593014,
+        "catalogue_number": "206084",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100012%2B022015/info.json",
+        "sha256": "a6a9b2140a96131a376a8835eca0912eb8a0231c93ed33313351a73fb43575d5",
+        "release_centers_within_4arcsec": []
+      },
+      {
+        "id": "COSJ100013+023424",
+        "ra": 150.05577532775754,
+        "dec": 2.573347011778415,
+        "catalogue_number": "46138",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100013%2B023424/info.json",
+        "sha256": "79d59e8eebe40857a4efdeecedf8ce6b5cc67e85f9b1e5ce2601676d216fc473",
+        "release_centers_within_4arcsec": []
+      },
+      {
+        "id": "COSJ100018+022138",
+        "ra": 150.07693452226474,
+        "dec": 2.3607571280031108,
+        "catalogue_number": "210140",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100018%2B022138/info.json",
+        "sha256": "7ce741e39ed4a2ca50307ad2d20acc212b98582e27526f404d523c5ddb152934",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 150.076927,
+            "dec": 2.36076,
+            "sep_arcsec": 0.028965310981469202,
+            "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.076927-2.36076.png"
+          },
+          {
+            "ra": 150.077581,
+            "dec": 2.360358,
+            "sep_arcsec": 2.733458988183386,
+            "filename": "astrodeep_jw01727-o053_t059_nircam_clear-150.077581-2.360358.png"
+          },
+          {
+            "ra": 150.076249,
+            "dec": 2.360375,
+            "sep_arcsec": 2.823569194711927,
+            "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.076249-2.360375.png"
+          },
+          {
+            "ra": 150.076907,
+            "dec": 2.359861,
+            "sep_arcsec": 3.227579369129596,
+            "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.076907-2.359861.png"
+          },
+          {
+            "ra": 150.075917,
+            "dec": 2.360447,
+            "sep_arcsec": 3.826470568526505,
+            "filename": "astrodeep_jw01727-o051_t051_nircam_clear-150.075917-2.360447.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ100024+015334",
+        "ra": 150.1004672146689,
+        "dec": 1.8930293176894097,
+        "catalogue_number": "280702",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100024%2B015334/info.json",
+        "sha256": "6464999c5d6b1d85d99f9fcc465dbea876a88fa23f599a41ee0d29c6f07eccd8",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 150.10047384907813,
+            "dec": 1.893013610802264,
+            "sep_arcsec": 0.061376955161052876,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png"
+          },
+          {
+            "ra": 150.1003011818942,
+            "dec": 1.892973621631563,
+            "sep_arcsec": 0.6301424673473444,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.1003011818942-1.892973621631563.png"
+          },
+          {
+            "ra": 150.1005042398492,
+            "dec": 1.893253446177972,
+            "sep_arcsec": 0.8177861558206609,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.1005042398492-1.893253446177972.png"
+          },
+          {
+            "ra": 150.10070232764485,
+            "dec": 1.893018414898449,
+            "sep_arcsec": 0.8468548530250762,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10070232764485-1.893018414898449.png"
+          },
+          {
+            "ra": 150.10023231716065,
+            "dec": 1.892760578343616,
+            "sep_arcsec": 1.2846375608334735,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10023231716065-1.892760578343616.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ100024+021749",
+        "ra": 150.10008884771986,
+        "dec": 2.2971327568143396,
+        "catalogue_number": "256338",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100024%2B021749/info.json",
+        "sha256": "f690a3a4f483c4535a43414c3d7f4a5970b453179979531586e47790815a0de1",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 150.100094,
+            "dec": 2.297128,
+            "sep_arcsec": 0.025233567170804064,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png"
+          },
+          {
+            "ra": 150.099946,
+            "dec": 2.297314,
+            "sep_arcsec": 0.8305144480948459,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099946-2.297314.png"
+          },
+          {
+            "ra": 150.100463,
+            "dec": 2.296523,
+            "sep_arcsec": 2.5748645099014085,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100463-2.296523.png"
+          },
+          {
+            "ra": 150.099362,
+            "dec": 2.297232,
+            "sep_arcsec": 2.63884672733702,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099362-2.297232.png"
+          },
+          {
+            "ra": 150.099364,
+            "dec": 2.297318,
+            "sep_arcsec": 2.691286175669192,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099364-2.297318.png"
+          },
+          {
+            "ra": 150.099405,
+            "dec": 2.297572,
+            "sep_arcsec": 2.92427899659736,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099405-2.297572.png"
+          },
+          {
+            "ra": 150.100435,
+            "dec": 2.298014,
+            "sep_arcsec": 3.4080772013782967,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100435-2.298014.png"
+          },
+          {
+            "ra": 150.100929,
+            "dec": 2.29666,
+            "sep_arcsec": 3.468392344424467,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100929-2.29666.png"
+          },
+          {
+            "ra": 150.100644,
+            "dec": 2.296229,
+            "sep_arcsec": 3.8174864071596613,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100644-2.296229.png"
+          },
+          {
+            "ra": 150.100479,
+            "dec": 2.298156,
+            "sep_arcsec": 3.941960157671946,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100479-2.298156.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ100025+015245",
+        "ra": 150.10670790017426,
+        "dec": 1.8792871027321225,
+        "catalogue_number": "264181",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100025%2B015245/info.json",
+        "sha256": "d493fbcc0461c4703c01a5c03cf00aa15df15b210801fb1aaab1ecbd253326e1",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 150.10670721619695,
+            "dec": 1.8792895241355392,
+            "sep_arcsec": 0.009057786240142942,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10670721619695-1.8792895241355392.png"
+          },
+          {
+            "ra": 150.10688065880132,
+            "dec": 1.8797217761308664,
+            "sep_arcsec": 1.6837627667110757,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10688065880132-1.8797217761308664.png"
+          },
+          {
+            "ra": 150.10746592059172,
+            "dec": 1.8798322529438367,
+            "sep_arcsec": 3.360105057765306,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10746592059172-1.8798322529438367.png"
+          },
+          {
+            "ra": 150.105775781472,
+            "dec": 1.8795364721105168,
+            "sep_arcsec": 3.4718931728298705,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.105775781472-1.8795364721105168.png"
+          },
+          {
+            "ra": 150.10572429034204,
+            "dec": 1.8797412714609265,
+            "sep_arcsec": 3.8985138035990077,
+            "filename": "cosmos_jw01727-o140_t104_nircam_clear-150.10572429034204-1.8797412714609265.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ100028+021928",
+        "ra": 150.1190671708019,
+        "dec": 2.324503233664766,
+        "catalogue_number": "241858",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100028%2B021928/info.json",
+        "sha256": "77f4b927cd9a7007bfc335c20ef5148e2cc1c6b11da4a4419e4d4090d9f6e91b",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 150.119053,
+            "dec": 2.324507,
+            "sep_arcsec": 0.05274541367614142,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.119053-2.324507.png"
+          },
+          {
+            "ra": 150.118817,
+            "dec": 2.324347,
+            "sep_arcsec": 1.0611847413209818,
+            "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.118817-2.324347.png"
+          },
+          {
+            "ra": 150.119191,
+            "dec": 2.325494,
+            "sep_arcsec": 3.594463201123461,
+            "filename": "astrodeep_jw01727-o055_t067_nircam_clear-150.119191-2.325494.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ100047+015023",
+        "ra": 150.19858409162038,
+        "dec": 1.8397845591054762,
+        "catalogue_number": "263792",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100047%2B015023/info.json",
+        "sha256": "2aa45e8fabcb9bbc50ad48dee715eaf216303a8744eca6fff765754ffb815307",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 150.19857069491073,
+            "dec": 1.8397944520315423,
+            "sep_arcsec": 0.05993290009326777,
+            "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.19857069491073-1.8397944520315423.png"
+          },
+          {
+            "ra": 150.1981784090055,
+            "dec": 1.8394832545604725,
+            "sep_arcsec": 1.8185994504769776,
+            "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.1981784090055-1.8394832545604725.png"
+          },
+          {
+            "ra": 150.19923421406676,
+            "dec": 1.8393956524370016,
+            "sep_arcsec": 2.726205727081938,
+            "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.19923421406676-1.8393956524370016.png"
+          },
+          {
+            "ra": 150.19898677191787,
+            "dec": 1.8387892925577325,
+            "sep_arcsec": 3.864830767378861,
+            "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.19898677191787-1.8387892925577325.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ100119+014849",
+        "ra": 150.33052581051132,
+        "dec": 1.8136161881152442,
+        "catalogue_number": "297585",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100119%2B014849/info.json",
+        "sha256": "4ea6eab9697a9051f17d8923b392bc8c10a4312ce94ac71335679e1c3e69b728",
+        "release_centers_within_4arcsec": [
+          {
+            "ra": 150.3305261317461,
+            "dec": 1.813614220957787,
+            "sep_arcsec": 0.007175475440233532,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.3305261317461-1.813614220957787.png"
+          },
+          {
+            "ra": 150.33050002307868,
+            "dec": 1.8140380872867168,
+            "sep_arcsec": 1.521668670603666,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33050002307868-1.8140380872867168.png"
+          },
+          {
+            "ra": 150.33083218175227,
+            "dec": 1.813261567167655,
+            "sep_arcsec": 1.6867271950417382,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33083218175227-1.813261567167655.png"
+          },
+          {
+            "ra": 150.33019029159345,
+            "dec": 1.813157241507408,
+            "sep_arcsec": 2.0462832164850675,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33019029159345-1.813157241507408.png"
+          },
+          {
+            "ra": 150.3302219310664,
+            "dec": 1.8141681384110315,
+            "sep_arcsec": 2.2679980746843253,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.3302219310664-1.8141681384110315.png"
+          },
+          {
+            "ra": 150.33003323400865,
+            "dec": 1.8131262754874968,
+            "sep_arcsec": 2.500388639500922,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33003323400865-1.8131262754874968.png"
+          },
+          {
+            "ra": 150.33079318494316,
+            "dec": 1.8143037955332435,
+            "sep_arcsec": 2.655769108465617,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.33079318494316-1.8143037955332435.png"
+          },
+          {
+            "ra": 150.32985647679743,
+            "dec": 1.814362780188522,
+            "sep_arcsec": 3.6089141357428476,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.32985647679743-1.814362780188522.png"
+          },
+          {
+            "ra": 150.3311865512735,
+            "dec": 1.814463346936044,
+            "sep_arcsec": 3.8669747090154933,
+            "filename": "cosmos_jw01727-o152_t152_nircam_clear-150.3311865512735-1.814463346936044.png"
+          }
+        ]
+      },
+      {
+        "id": "COSJ100121+022740",
+        "ra": 150.3413630196744,
+        "dec": 2.46129705298787,
+        "catalogue_number": "110478",
+        "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/M25/COSJ100121%2B022740/info.json",
+        "sha256": "10724530563112d80e53396a386af56a7533612e9946cda71c17d201c6abdefb",
+        "release_centers_within_4arcsec": []
+      }
+    ]
+  },
+  "training_identities_verified": 0,
+  "labels_added": 0,
+  "model_fit": false,
+  "detector_scores": false,
+  "original_workflow_receipt_sha256": "2d77ee1101b6092964e36bb4b04b67efd9d8429a58fe8b86d71fb3e220e0dc56",
+  "verified_artifact_archive_sha256": "c50f4e5191ebd18d25d027ba196a742565e08758d1a7362ed3a3a81c703b81a4",
+  "additional_previous_archive_inventory": {
+    "source": "https://github.com/junovhs/gravscope/blob/3e7e87e0f1452c433665608e02c4b18241ae2722/docs/webb-author-intake-2130/archive-table-join.json",
+    "zip_only_files": [
+      "COWLS-jwst-17-10.png",
+      "COWLS-jwst-17-11.png",
+      "COWLS-jwst-17-16.png",
+      "COWLS-jwst-17-17.png",
+      "COWLS-jwst-17-18.png",
+      "COWLS-jwst-17-19.png",
+      "COWLS-jwst-17-2.png",
+      "COWLS-jwst-17-20.png",
+      "COWLS-jwst-17-23.png",
+      "COWLS-jwst-17-24.png",
+      "COWLS-jwst-17-4.png",
+      "COWLS-jwst-17-5.png",
+      "COWLS-jwst-17-6.png",
+      "COWLS-jwst-17-9.png"
+    ],
+    "labeled_zip_only_files": [
+      "COWLS-jwst-17-11.png",
+      "COWLS-jwst-17-16.png",
+      "COWLS-jwst-17-17.png",
+      "COWLS-jwst-17-19.png",
+      "COWLS-jwst-17-2.png",
+      "COWLS-jwst-17-23.png",
+      "COWLS-jwst-17-24.png",
+      "COWLS-jwst-17-4.png",
+      "COWLS-jwst-17-5.png",
+      "COWLS-jwst-17-6.png",
+      "COWLS-jwst-17-9.png"
+    ],
+    "included_in_this_coordinate_join": false
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "input_repo_blob_sha1": "31c46834387900e4b99550b9cdf98ac409b34c92",
+  "input_sha256": "145cbd4269f83457d3ef359209ca9057d29cec3fb1d2bdf50db5a55fdc33a75a",
+  "geometry_receipt_commit": "3e7e87e0f1452c433665608e02c4b18241ae2722",
+  "unit_tests_passed": 18,
+  "tests_failed": 0,
+  "documented_system_assignment_negative_control": {
+    "exit_code": 3,
+    "files": [
+      "astrodeep_jw02561-o001_t003_nircam_clear-3.543051--30.368103.png",
+      "astrodeep_jw01176-o221_t010_nircam_clear-3.540345--30.372516.png"
+    ],
+    "groups": 1,
+    "parent_conflicts": 0
+  },
+  "cutoff_metrics": {
+    "0.2": {
+      "families_with_multiple_parent_keys": 4,
+      "groups_crossing_supplied_splits": 0,
+      "isolation_groups": 31,
+      "labels_added": 0,
+      "multi_family_isolation_groups": 1,
+      "parent_keys_crossing_supplied_splits": 0,
+      "physical_identities_merged_from_proximity": 0,
+      "release_files_with_multiple_source_rows": 1,
+      "source_ids_with_edges": 52,
+      "source_ids_with_multiple_release_files": 0,
+      "total_association_edges": 52,
+      "total_catalogue_components": 151,
+      "unique_release_files": 51
+    },
+    "0.5": {
+      "families_with_multiple_parent_keys": 6,
+      "groups_crossing_supplied_splits": 0,
+      "isolation_groups": 30,
+      "labels_added": 0,
+      "multi_family_isolation_groups": 4,
+      "parent_keys_crossing_supplied_splits": 0,
+      "physical_identities_merged_from_proximity": 0,
+      "release_files_with_multiple_source_rows": 9,
+      "source_ids_with_edges": 65,
+      "source_ids_with_multiple_release_files": 4,
+      "total_association_edges": 69,
+      "total_catalogue_components": 151,
+      "unique_release_files": 58
+    },
+    "1.0": {
+      "families_with_multiple_parent_keys": 11,
+      "groups_crossing_supplied_splits": 0,
+      "isolation_groups": 28,
+      "labels_added": 0,
+      "multi_family_isolation_groups": 6,
+      "parent_keys_crossing_supplied_splits": 0,
+      "physical_identities_merged_from_proximity": 0,
+      "release_files_with_multiple_source_rows": 18,
+      "source_ids_with_edges": 78,
+      "source_ids_with_multiple_release_files": 32,
+      "total_association_edges": 112,
+      "total_catalogue_components": 151,
+      "unique_release_files": 79
+    }
+  },
+  "groups_with_multiple_families_or_parents": [
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:source-600"
+      ],
+      "files": [
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.540345--30.372516.png",
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.540405--30.375037.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.543051--30.368103.png"
+      ],
+      "parents": [
+        "jw01176-o221_t010",
+        "jw02561-o001_t003"
+      ],
+      "radius": "0.2",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1c"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-2.4",
+        "bergamini-2023-a2744-table2:table-stem-2.5"
+      ],
+      "files": [
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.597007--30.396489.png"
+      ],
+      "parents": [
+        "jw02756-o002_t001"
+      ],
+      "radius": "0.2",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "2.4b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.5b"
+        ]
+      ],
+      "unresolved_proximity_edges": 2
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-28"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.580444--30.405019.png",
+        "astrodeep_jw02756-o003_t001_nircam_clear-3.597833--30.395938.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o003_t001"
+      ],
+      "radius": "0.2",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "28a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "28b"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-53"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.579832--30.401569.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.583537--30.396675.png",
+        "astrodeep_jw02756-o003_t001_nircam_clear-3.59721--30.394332.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o003_t001"
+      ],
+      "radius": "0.2",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "53a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "53b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "53c"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-601.1"
+      ],
+      "files": [
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.542048--30.374583.png",
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.542794--30.373536.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.544294--30.368065.png"
+      ],
+      "parents": [
+        "jw01176-o221_t010",
+        "jw02561-o001_t003"
+      ],
+      "radius": "0.2",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1c"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:source-600"
+      ],
+      "files": [
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.540345--30.372516.png",
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.540405--30.375037.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.543051--30.368103.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.543081--30.367882.png"
+      ],
+      "parents": [
+        "jw01176-o221_t010",
+        "jw02561-o001_t003"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1c"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.4a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.4b"
+        ]
+      ],
+      "unresolved_proximity_edges": 2
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-2.3",
+        "bergamini-2023-a2744-table2:table-stem-2.4",
+        "bergamini-2023-a2744-table2:table-stem-2.5",
+        "bergamini-2023-a2744-table2:table-stem-2.6"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.582849--30.402829.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.597007--30.396489.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o002_t001"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "2.3b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.4a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.4b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.5a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.5b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.6b"
+        ]
+      ],
+      "unresolved_proximity_edges": 6
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-26.1",
+        "bergamini-2023-a2744-table2:table-stem-26.2",
+        "bergamini-2023-a2744-table2:table-stem-26.3"
+      ],
+      "files": [
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.593885--30.409698.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.594005--30.409585.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.600052--30.402881.png"
+      ],
+      "parents": [
+        "jw02756-o002_t001"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "26.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "26.1c"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "26.2a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "26.3a"
+        ]
+      ],
+      "unresolved_proximity_edges": 4
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-28"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.580444--30.405019.png",
+        "astrodeep_jw02756-o003_t001_nircam_clear-3.597833--30.395938.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o003_t001"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "28a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "28b"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-4.1",
+        "bergamini-2023-a2744-table2:table-stem-4.2"
+      ],
+      "files": [
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.592101--30.402617.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.595621--30.401594.png"
+      ],
+      "parents": [
+        "jw02756-o002_t001"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "4.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "4.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "4.2a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "4.2b"
+        ]
+      ],
+      "unresolved_proximity_edges": 4
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-53"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.579832--30.401569.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.583537--30.396675.png",
+        "astrodeep_jw02756-o003_t001_nircam_clear-3.59721--30.394332.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o003_t001"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "53a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "53b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "53c"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-601.1"
+      ],
+      "files": [
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.542048--30.374583.png",
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.542794--30.373536.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.544294--30.368065.png"
+      ],
+      "parents": [
+        "jw01176-o221_t010",
+        "jw02561-o001_t003"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1c"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "jades-dr4-goods-s-deepjwst:component-183348",
+        "jades-dr4-goods-s-deepjwst:component-183349"
+      ],
+      "files": [
+        "astrodeep_jw01180-o027_t028_nircam_clear-53.082948--27.855631.png",
+        "astrodeep_jw01180-o027_t028_nircam_clear-53.083052--27.855625.png"
+      ],
+      "parents": [
+        "jw01180-o027_t028"
+      ],
+      "radius": "0.5",
+      "source_ids": [
+        [
+          "jades-dr4-goods-s-deepjwst",
+          "183348"
+        ],
+        [
+          "jades-dr4-goods-s-deepjwst",
+          "183349"
+        ]
+      ],
+      "unresolved_proximity_edges": 4
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:source-600"
+      ],
+      "files": [
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.540345--30.372516.png",
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.540405--30.375037.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.543051--30.368103.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.543081--30.367882.png"
+      ],
+      "parents": [
+        "jw01176-o221_t010",
+        "jw02561-o001_t003"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.1c"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.4a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.4b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.4c"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.5a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.5b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "600.5c"
+        ]
+      ],
+      "unresolved_proximity_edges": 12
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-1.1",
+        "bergamini-2023-a2744-table2:table-stem-1.3"
+      ],
+      "files": [
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.586217--30.409953.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.586647--30.409849.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.595945--30.406784.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.597479--30.403991.png"
+      ],
+      "parents": [
+        "jw02756-o002_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "1.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "1.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "1.1c"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "1.3c"
+        ]
+      ],
+      "unresolved_proximity_edges": 3
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-2.1",
+        "bergamini-2023-a2744-table2:table-stem-2.2",
+        "bergamini-2023-a2744-table2:table-stem-2.3",
+        "bergamini-2023-a2744-table2:table-stem-2.4",
+        "bergamini-2023-a2744-table2:table-stem-2.5",
+        "bergamini-2023-a2744-table2:table-stem-2.6"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.582849--30.402829.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.583017--30.403164.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.583253--30.403333.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.597007--30.396489.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o002_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "2.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.2a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.2b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.3a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.3b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.4a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.4b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.5a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.5b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.6a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "2.6b"
+        ]
+      ],
+      "unresolved_proximity_edges": 15
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-26.1",
+        "bergamini-2023-a2744-table2:table-stem-26.2",
+        "bergamini-2023-a2744-table2:table-stem-26.3"
+      ],
+      "files": [
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.593885--30.409698.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.594005--30.409585.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.600004--30.403177.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.600052--30.402881.png"
+      ],
+      "parents": [
+        "jw02756-o002_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "26.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "26.1c"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "26.2a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "26.3a"
+        ]
+      ],
+      "unresolved_proximity_edges": 8
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-28"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.580444--30.405019.png",
+        "astrodeep_jw02756-o003_t001_nircam_clear-3.597833--30.395938.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o003_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "28a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "28b"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-3.1",
+        "bergamini-2023-a2744-table2:table-stem-3.2"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.57662--30.401807.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.58907--30.39375.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "3.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "3.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "3.1c"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "3.2a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "3.2b"
+        ]
+      ],
+      "unresolved_proximity_edges": 4
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-31"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.583577--30.403943.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.583702--30.404085.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o002_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "31b"
+        ]
+      ],
+      "unresolved_proximity_edges": 2
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-4.1",
+        "bergamini-2023-a2744-table2:table-stem-4.2"
+      ],
+      "files": [
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.592101--30.402617.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.592382--30.402514.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.595621--30.401594.png"
+      ],
+      "parents": [
+        "jw02756-o002_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "4.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "4.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "4.2a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "4.2b"
+        ]
+      ],
+      "unresolved_proximity_edges": 6
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-53"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.579832--30.401569.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.583304--30.396518.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.583537--30.396675.png",
+        "astrodeep_jw02756-o003_t001_nircam_clear-3.59721--30.394332.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o003_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "53a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "53b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "53c"
+        ]
+      ],
+      "unresolved_proximity_edges": 2
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-601.1"
+      ],
+      "files": [
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.542048--30.374583.png",
+        "astrodeep_jw01176-o221_t010_nircam_clear-3.542794--30.373536.png",
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.544294--30.368065.png"
+      ],
+      "parents": [
+        "jw01176-o221_t010",
+        "jw02561-o001_t003"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1a"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1b"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "601.1c"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "bergamini-2023-a2744-table2:table-stem-JD1"
+      ],
+      "files": [
+        "astrodeep_jw02561-o001_t003_nircam_clear-3.577717--30.408497.png",
+        "astrodeep_jw02756-o002_t001_nircam_clear-3.5925--30.401463.png"
+      ],
+      "parents": [
+        "jw02561-o001_t003",
+        "jw02756-o002_t001"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "bergamini-2023-a2744-table2",
+          "JD1A"
+        ],
+        [
+          "bergamini-2023-a2744-table2",
+          "JD1C"
+        ]
+      ],
+      "unresolved_proximity_edges": 0
+    },
+    {
+      "assigned": {},
+      "cross_split": false,
+      "family_keys": [
+        "jades-dr4-goods-s-deepjwst:component-183348",
+        "jades-dr4-goods-s-deepjwst:component-183349"
+      ],
+      "files": [
+        "astrodeep_jw01180-o027_t028_nircam_clear-53.082948--27.855631.png",
+        "astrodeep_jw01180-o027_t028_nircam_clear-53.083052--27.855625.png"
+      ],
+      "parents": [
+        "jw01180-o027_t028"
+      ],
+      "radius": "1.0",
+      "source_ids": [
+        [
+          "jades-dr4-goods-s-deepjwst",
+          "183348"
+        ],
+        [
+          "jades-dr4-goods-s-deepjwst",
+          "183349"
+        ]
+      ],
+      "unresolved_proximity_edges": 4
+    }
+  ],
+  "scaling_fixture": {
+    "components": 24000,
+    "physical_fixture_keys": 6000,
+    "edges": 47999,
+    "files": 24000,
+    "isolation_groups": 1,
+    "group_conflicts": 1,
+    "parent_conflicts": 0,
+    "wall_seconds_for_audit": 0.636,
+    "max_rss_kib": 92636,
+    "synthetic_only": true
+  },
+  "full_run_receipt_sha256": "908ecdd860b841d8a269fbf59bd604053ca3a50f1aae441bd5ece83c1ae23082",
+  "verified_archive_sha256": "7465d9fb474b2ebedbd5127bf9af74ef093c4f41a0c77e07c036dd7eb734d1e9",
+  "observed_production_split_audited": false,
+  "science_images_opened": 0,
+  "labels_added": 0,
+  "trained": false,
+  "scored": false
+}

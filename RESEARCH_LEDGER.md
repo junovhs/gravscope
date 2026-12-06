@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 9:30 a.m. PST checkpoint — verify same-system separation and trace the author seeds
+- [Source split-isolation check](docs/webb-external-labels-v1/SOURCE-SPLIT-ISOLATION.md): 18 fixtures passed. A forced train/test assignment of the published 600.1a and 600.1b images was rejected as one source-family conflict with zero parent conflicts. A 47,999-edge synthetic stress graph checked the engineering path. No production splits were evaluated or changed.
+- [Exact training figure and COWLS positions](docs/webb-external-labels-v1/DIMA-TRAINING-FIGURE-INTAKE.md): 17 official positions checked against 614,015 released centers; 63 separate cutouts within 4″ and 14 ZIP-only COWLS files to consider separately. No training-panel matches claimed. No labels, fit or full scores. No new verified owner instructions.
+
 ## 2026-12-06, 8:30 a.m. PST checkpoint — verify published Webb component identities
 - [JADES and Abell 2744 coordinates](docs/webb-external-labels-v1/PUBLISHED-JWST-COMPONENTS.md): two exact spectroscopic positions, both ambiguous at a 0.5″ cone; all 149 cluster image centroids checked, with 50 rows at 49 released centers within 0.2″. One exact release center matches two knots; this is not a set of independent test images.
 - [AGEL exact release target table](docs/webb-external-labels-v1/AGEL-MAST-METADATA.md): recovered and verified original 75-row HST name table and matched it to 614,015 Webb centers. Zero within 60″. Five separate AGEL MAST requests also found no selected products within 45″ of the printed-name positions. No labels, fit or full-release scoring. No new verified owner instructions.
