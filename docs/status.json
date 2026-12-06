@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T06:24:49.277Z",
+  "observed_at": "2026-12-06T06:31:24.342Z",
   "valid_until": "2026-12-06T07:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Find independent, traceable training controls",
+      "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "Euclid’s mixed archive is not a verified negative-label list. The CEERS arc remains unassigned without its published component region."
+      "detail": "SGAS1226 joins SGAS1723 as a four-band extended stress reserve. Compact independent test labels and verified negatives are still missing."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified four-band support for SGAS1226",
+      "detail": "All 50,176 grid points pass in every band. The extended reserve was not rendered, scored, or admitted as a blind test.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SGAS1226-NATIVE-RESERVE.md",
+      "at": "2026-12-06T06:31:24.342Z"
+    },
     {
       "title": "Checked the 144-object Euclid archive for explicit labels",
       "detail": "Full directory and 12 JSON files checked. The sampled NEG names encode sky position; no vetted Webb labels were added.",
@@ -50,12 +56,6 @@
       "detail": "27 FITS members indexed; two DAWN rows are near one CEERS system. Their component identities remain unverified. No labels added.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-DAWN-METADATA.md",
       "at": "2026-12-06T04:33:21.414Z"
-    },
-    {
-      "title": "Checked ten published spectroscopy controls against Webb",
-      "detail": "All ten DESI positions returned zero public NIRCam Level 3 matches in the 20″ cones. The repeated control returned all four expected bands. No labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DESI-FOUNDRY-II-METADATA.md",
-      "at": "2026-12-06T04:24:56.607Z"
     }
   ],
   "coordinator_active": false,

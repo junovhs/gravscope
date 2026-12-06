@@ -1,0 +1,720 @@
+{
+  "target": "SGAS1226+21 published IFU pointing center",
+  "coords": [
+    186.713733333333,
+    21.872213888889
+  ],
+  "size_arcsec": 16,
+  "grid": [
+    224,
+    224
+  ],
+  "metadata": {
+    "bytes": 689,
+    "sha256": "ae745fa96b3dd9a118b50e8422b6858c7981328133035efe81fb1621a93190e7"
+  },
+  "spectra_downloaded": 0,
+  "rendered": false,
+  "scored": false,
+  "labels_admitted": 0,
+  "four_band_coverage_full": true,
+  "checked_at": "2026-12-06T06:30:38Z",
+  "products": [
+    {
+      "basename": "jw01355-o003_t012_nircam_clear-f115w_i2d.fits",
+      "status": "native_coverage_measured",
+      "headers": [
+        {
+          "hdu": 0,
+          "header_offset": 0,
+          "data_offset": 23040,
+          "data_bytes": 0,
+          "shape": [],
+          "header_bytes": 23040,
+          "header_sha256": "c56101592465014fb5b41e7bf51ab66d59e5f130deac11e6381a62a4baff42ea",
+          "cards": {
+            "SIMPLE": "T",
+            "BITPIX": "8",
+            "NAXIS": "0",
+            "DATE": "2026-10-13T05:51:53.517",
+            "CAL_VER": "3.0.0",
+            "DATAMODL": "ImageModel",
+            "TELESCOP": "JWST",
+            "PROGRAM": "01355",
+            "OBSERVTN": "003",
+            "TARGNAME": "SGAS J122651.3+215220",
+            "INSTRUME": "NIRCAM",
+            "FILTER": "F115W",
+            "PUPIL": "CLEAR",
+            "CRDS_CTX": "jwst_1584.pmap"
+          }
+        },
+        {
+          "hdu": 1,
+          "header_offset": 23040,
+          "data_offset": 31680,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894
+          ],
+          "header_bytes": 8640,
+          "header_sha256": "6edccf2af554a2ffb936e401ecbe40e48376093d7b2b25df776a9c2ecd28deb9",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "EXTNAME": "SCI",
+            "BUNIT": "MJy/sr",
+            "PIXAR_SR": "2.29237837380953E-14",
+            "PIXAR_A2": "0.000975296282969430",
+            "RADESYS": "ICRS",
+            "WCSAXES": "2",
+            "CRPIX1": "5005.242226717916",
+            "CRPIX2": "2404.716436643125",
+            "CRVAL1": "186.71649331041476",
+            "CRVAL2": "21.854111444081305",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "CDELT1": "8.67492609891953E-06",
+            "CDELT2": "8.67492609891953E-06",
+            "PC1_1": "-0.4328942188056904",
+            "PC1_2": "-0.9014447267162924",
+            "PC2_1": "-0.9014447267162924",
+            "PC2_2": "0.4328942188056904",
+            "S_REGION": "POLYGON ICRS  186.736262357 21.849738946 186.737353882 &"
+          }
+        },
+        {
+          "hdu": 2,
+          "header_offset": 198475200,
+          "data_offset": 198478080,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "2720e8e493ff3b10381c770ebaa51f8e774a54d986f1b9e825078930c39357f7",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "EXTNAME": "ERR",
+            "BUNIT": "MJy/sr"
+          }
+        },
+        {
+          "hdu": 3,
+          "header_offset": 396921600,
+          "data_offset": 396924480,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894,
+            1
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "34a575260be3abbf1c269d3bc6dee9cf8f2475da9f06d3789086383a85acac10",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "32",
+            "NAXIS": "3",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "NAXIS3": "1",
+            "EXTNAME": "CON"
+          }
+        },
+        {
+          "hdu": 4,
+          "header_offset": 595368000,
+          "data_offset": 595370880,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "e11e287b2a912662339194839e93f157ff89d76a1f086305d7d1aceda500787c",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "EXTNAME": "WHT"
+          }
+        }
+      ],
+      "fits_range_bytes": 40320,
+      "range_attempts": 14,
+      "bucket_key": "jwst/public/jw01355/L3/t/o003/jw01355-o003_t012_nircam_clear-f115w_i2d.fits",
+      "file_bytes": 1389398400,
+      "etag": "\"24f0fd0b8a5aa087c7d0bb09353ca3f9-27\"",
+      "last_modified": "Tue, 13 Oct 2026 06:57:39 GMT",
+      "version_id": "WfrfHryFSE.tftAmu62R4DILKR_XMVaC",
+      "box_xyxy": [
+        2910,
+        3232,
+        3593,
+        3915
+      ],
+      "weight_grid": "weight in same Level 3 FITS on equal native grid, lacks own celestial axes",
+      "native_reads": [
+        {
+          "ext": "SCI",
+          "status": 206,
+          "start": 131094456,
+          "end": 158750923,
+          "bytes": 27656468,
+          "range_sha256": "cca61c9ac29c24f1146d9a54e54e0fafb9d80a07672f7833e395934f9bd64e33",
+          "cutout_file": "f115w-sci.npy",
+          "cutout_sha256": "604385e4d305f4d81138131e133db373c86c3f2d0448b4af18d7ae647ff28ca4"
+        },
+        {
+          "ext": "WHT",
+          "status": 206,
+          "start": 726433656,
+          "end": 754090123,
+          "bytes": 27656468,
+          "range_sha256": "a09692a19508b47a52b8a720828cf81e09da5f647e94b6b0eb833149cf03a535",
+          "cutout_file": "f115w-wht.npy",
+          "cutout_sha256": "97b599cafa84342a23a6843653f00520207ebcd56417b131e004eed85a39b553"
+        }
+      ],
+      "native_valid": 466489,
+      "native_total": 466489,
+      "target_valid": 50176,
+      "target_total": 50176
+    },
+    {
+      "basename": "jw01355-o003_t012_nircam_clear-f150w_i2d.fits",
+      "status": "native_coverage_measured",
+      "headers": [
+        {
+          "hdu": 0,
+          "header_offset": 0,
+          "data_offset": 23040,
+          "data_bytes": 0,
+          "shape": [],
+          "header_bytes": 23040,
+          "header_sha256": "686e2947b7bb8ef735eb70f997b002766ddaa635d642aae16bca2d9f14d07be5",
+          "cards": {
+            "SIMPLE": "T",
+            "BITPIX": "8",
+            "NAXIS": "0",
+            "DATE": "2026-10-13T05:53:44.180",
+            "CAL_VER": "3.0.0",
+            "DATAMODL": "ImageModel",
+            "TELESCOP": "JWST",
+            "PROGRAM": "01355",
+            "OBSERVTN": "003",
+            "TARGNAME": "SGAS J122651.3+215220",
+            "INSTRUME": "NIRCAM",
+            "FILTER": "F150W",
+            "PUPIL": "CLEAR",
+            "CRDS_CTX": "jwst_1584.pmap"
+          }
+        },
+        {
+          "hdu": 1,
+          "header_offset": 23040,
+          "data_offset": 31680,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894
+          ],
+          "header_bytes": 8640,
+          "header_sha256": "f29ff7708e5e3e1d2a1b2c8db1caf1e454299d6b2d8f531e85dbf665c4ce89dc",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "EXTNAME": "SCI",
+            "BUNIT": "MJy/sr",
+            "PIXAR_SR": "2.29237519466055E-14",
+            "PIXAR_A2": "0.000975294930395082",
+            "RADESYS": "ICRS",
+            "WCSAXES": "2",
+            "CRPIX1": "5005.26919059858",
+            "CRPIX2": "2404.7037545774024",
+            "CRVAL1": "186.71649299113096",
+            "CRVAL2": "21.854111243030204",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "CDELT1": "8.67492008357487E-06",
+            "CDELT2": "8.67492008357487E-06",
+            "PC1_1": "-0.4328903742241789",
+            "PC1_2": "-0.9014465729615097",
+            "PC2_1": "-0.9014465729615097",
+            "PC2_2": "0.4328903742241789",
+            "S_REGION": "POLYGON ICRS  186.736261627 21.849739855 186.737353264 &"
+          }
+        },
+        {
+          "hdu": 2,
+          "header_offset": 198475200,
+          "data_offset": 198478080,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "2720e8e493ff3b10381c770ebaa51f8e774a54d986f1b9e825078930c39357f7",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "EXTNAME": "ERR",
+            "BUNIT": "MJy/sr"
+          }
+        },
+        {
+          "hdu": 3,
+          "header_offset": 396921600,
+          "data_offset": 396924480,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894,
+            1
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "34a575260be3abbf1c269d3bc6dee9cf8f2475da9f06d3789086383a85acac10",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "32",
+            "NAXIS": "3",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "NAXIS3": "1",
+            "EXTNAME": "CON"
+          }
+        },
+        {
+          "hdu": 4,
+          "header_offset": 595368000,
+          "data_offset": 595370880,
+          "data_bytes": 198441912,
+          "shape": [
+            10137,
+            4894
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "e11e287b2a912662339194839e93f157ff89d76a1f086305d7d1aceda500787c",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "10137",
+            "NAXIS2": "4894",
+            "EXTNAME": "WHT"
+          }
+        }
+      ],
+      "fits_range_bytes": 40320,
+      "range_attempts": 14,
+      "bucket_key": "jwst/public/jw01355/L3/t/o003/jw01355-o003_t012_nircam_clear-f150w_i2d.fits",
+      "file_bytes": 1389395520,
+      "etag": "\"431566adb11cd07652bc29793d90dd25-27\"",
+      "last_modified": "Tue, 13 Oct 2026 06:57:41 GMT",
+      "version_id": "6dsYvvhfH19t2TpQS8axJrQRLhTusZRt",
+      "box_xyxy": [
+        2910,
+        3232,
+        3593,
+        3915
+      ],
+      "weight_grid": "weight in same Level 3 FITS on equal native grid, lacks own celestial axes",
+      "native_reads": [
+        {
+          "ext": "SCI",
+          "status": 206,
+          "start": 131094456,
+          "end": 158750923,
+          "bytes": 27656468,
+          "range_sha256": "a402eeb8f6cbf2342ede7dc0073ce5e5d6e540efcd6abdd19671109e880d7324",
+          "cutout_file": "f150w-sci.npy",
+          "cutout_sha256": "f0a0a2ada3034f6de7f3433ce8c243b1892674a60bc417a23af7c6a64e6f5e2e"
+        },
+        {
+          "ext": "WHT",
+          "status": 206,
+          "start": 726433656,
+          "end": 754090123,
+          "bytes": 27656468,
+          "range_sha256": "f939d16b35b9825da5025d86475c8ea9195476ace0d2f68e22ed46e2e7ebf1db",
+          "cutout_file": "f150w-wht.npy",
+          "cutout_sha256": "e75a42bfa691ebd09735564fb74eec1399e51a9767cead527e646c4228990141"
+        }
+      ],
+      "native_valid": 466489,
+      "native_total": 466489,
+      "target_valid": 50176,
+      "target_total": 50176
+    },
+    {
+      "basename": "jw01355-o003_t012_nircam_clear-f277w_i2d.fits",
+      "status": "native_coverage_measured",
+      "headers": [
+        {
+          "hdu": 0,
+          "header_offset": 0,
+          "data_offset": 23040,
+          "data_bytes": 0,
+          "shape": [],
+          "header_bytes": 23040,
+          "header_sha256": "c62c6e36b2e9996e0bb692d9523c09a1bdec235c86108f49e1417e76adeffab0",
+          "cards": {
+            "SIMPLE": "T",
+            "BITPIX": "8",
+            "NAXIS": "0",
+            "DATE": "2026-10-13T05:46:19.742",
+            "CAL_VER": "3.0.0",
+            "DATAMODL": "ImageModel",
+            "TELESCOP": "JWST",
+            "PROGRAM": "01355",
+            "OBSERVTN": "003",
+            "TARGNAME": "SGAS J122651.3+215220",
+            "INSTRUME": "NIRCAM",
+            "FILTER": "F277W",
+            "PUPIL": "CLEAR",
+            "CRDS_CTX": "jwst_1584.pmap"
+          }
+        },
+        {
+          "hdu": 1,
+          "header_offset": 23040,
+          "data_offset": 31680,
+          "data_bytes": 47272680,
+          "shape": [
+            4995,
+            2366
+          ],
+          "header_bytes": 8640,
+          "header_sha256": "425bf174166a459864b6c4e70b59eff3a008d64d5377becfe643d71c1e79f388",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "4995",
+            "NAXIS2": "2366",
+            "EXTNAME": "SCI",
+            "BUNIT": "MJy/sr",
+            "PIXAR_SR": "9.30291950465972E-14",
+            "PIXAR_A2": "0.003957942945771438",
+            "RADESYS": "ICRS",
+            "WCSAXES": "2",
+            "CRPIX1": "2473.139373639059",
+            "CRPIX2": "1166.1611571439294",
+            "CRVAL1": "186.71632140657297",
+            "CRVAL2": "21.854014983863493",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "CDELT1": "1.74756067773182E-05",
+            "CDELT2": "1.74756067773182E-05",
+            "PC1_1": "-0.44048361215002013",
+            "PC1_2": "-0.8977606515253777",
+            "PC2_1": "-0.8977606515253777",
+            "PC2_2": "0.44048361215002013",
+            "S_REGION": "POLYGON ICRS  186.736032187 21.850233893 186.737113698 &"
+          }
+        },
+        {
+          "hdu": 2,
+          "header_offset": 47306880,
+          "data_offset": 47309760,
+          "data_bytes": 47272680,
+          "shape": [
+            4995,
+            2366
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "00d9c8e409b7798053fff328e1cd7a57c86067613500d26c059f374dd4fcfad8",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "4995",
+            "NAXIS2": "2366",
+            "EXTNAME": "ERR",
+            "BUNIT": "MJy/sr"
+          }
+        },
+        {
+          "hdu": 3,
+          "header_offset": 94584960,
+          "data_offset": 94587840,
+          "data_bytes": 47272680,
+          "shape": [
+            4995,
+            2366,
+            1
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "902cb8f892a131bc80d75cc5cd5b004ad8ab3e76dcba29a9ff997753e11704ce",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "32",
+            "NAXIS": "3",
+            "NAXIS1": "4995",
+            "NAXIS2": "2366",
+            "NAXIS3": "1",
+            "EXTNAME": "CON"
+          }
+        },
+        {
+          "hdu": 4,
+          "header_offset": 141863040,
+          "data_offset": 141865920,
+          "data_bytes": 47272680,
+          "shape": [
+            4995,
+            2366
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "9a7e9a4691cb7d6abcb61e1050e3e84fc9350f989de4755304ebaebab81f12d3",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "4995",
+            "NAXIS2": "2366",
+            "EXTNAME": "WHT"
+          }
+        }
+      ],
+      "fits_range_bytes": 40320,
+      "range_attempts": 14,
+      "bucket_key": "jwst/public/jw01355/L3/t/o003/jw01355-o003_t012_nircam_clear-f277w_i2d.fits",
+      "file_bytes": 331136640,
+      "etag": "\"88e5c212aa7c9353cc493585de4225ea-7\"",
+      "last_modified": "Tue, 13 Oct 2026 06:57:39 GMT",
+      "version_id": "DPq1d_n6ZgkX650w67njCPeqo8_aU9NN",
+      "box_xyxy": [
+        1428,
+        1577,
+        1769,
+        1918
+      ],
+      "weight_grid": "weight in same Level 3 FITS on equal native grid, lacks own celestial axes",
+      "native_reads": [
+        {
+          "ext": "SCI",
+          "status": 206,
+          "start": 31545852,
+          "end": 38340415,
+          "bytes": 6794564,
+          "range_sha256": "dc72dc7fae82b39619420d1f37ac4ea46f01bda09ba1d4f6e85fc23dbbb332ef",
+          "cutout_file": "f277w-sci.npy",
+          "cutout_sha256": "82c4b20246f09a7e2ea217137d2216b811a53747370dbe259e573b3d5c3f5b9a"
+        },
+        {
+          "ext": "WHT",
+          "status": 206,
+          "start": 173380092,
+          "end": 180174655,
+          "bytes": 6794564,
+          "range_sha256": "4141b6e0943772617bea5d02466c5a81443cfb1dbcac265e4100630c930a6a63",
+          "cutout_file": "f277w-wht.npy",
+          "cutout_sha256": "f9622a595288bfc963784097ee42d77b4ad6e065178c97c744b8c5eeb1f930dd"
+        }
+      ],
+      "native_valid": 116281,
+      "native_total": 116281,
+      "target_valid": 50176,
+      "target_total": 50176
+    },
+    {
+      "basename": "jw01355-o003_t012_nircam_clear-f444w_i2d.fits",
+      "status": "native_coverage_measured",
+      "headers": [
+        {
+          "hdu": 0,
+          "header_offset": 0,
+          "data_offset": 23040,
+          "data_bytes": 0,
+          "shape": [],
+          "header_bytes": 23040,
+          "header_sha256": "c464655957f912b5e52e1b690e993716b5ae5fc9c83bde81bb82235e90f99cd5",
+          "cards": {
+            "SIMPLE": "T",
+            "BITPIX": "8",
+            "NAXIS": "0",
+            "DATE": "2026-10-13T05:47:04.906",
+            "CAL_VER": "3.0.0",
+            "DATAMODL": "ImageModel",
+            "TELESCOP": "JWST",
+            "PROGRAM": "01355",
+            "OBSERVTN": "003",
+            "TARGNAME": "SGAS J122651.3+215220",
+            "INSTRUME": "NIRCAM",
+            "FILTER": "F444W",
+            "PUPIL": "CLEAR",
+            "CRDS_CTX": "jwst_1584.pmap"
+          }
+        },
+        {
+          "hdu": 1,
+          "header_offset": 23040,
+          "data_offset": 31680,
+          "data_bytes": 47252700,
+          "shape": [
+            4995,
+            2365
+          ],
+          "header_bytes": 8640,
+          "header_sha256": "542bb03b8c1696643e72a4480aacd3e0e50ebb5ca85a057f32b461b58fd251c7",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "4995",
+            "NAXIS2": "2365",
+            "EXTNAME": "SCI",
+            "BUNIT": "MJy/sr",
+            "PIXAR_SR": "9.30422917716069E-14",
+            "PIXAR_A2": "0.003958500148167297",
+            "RADESYS": "ICRS",
+            "WCSAXES": "2",
+            "CRPIX1": "2473.002227251385",
+            "CRPIX2": "1165.9393381697757",
+            "CRVAL1": "186.71632665317344",
+            "CRVAL2": "21.854014803503837",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "CDELT1": "1.74768368490261E-05",
+            "CDELT2": "1.74768368490261E-05",
+            "PC1_1": "-0.44048055893029525",
+            "PC1_2": "-0.8977621495721763",
+            "PC2_1": "-0.8977621495721763",
+            "PC2_2": "0.44048055893029525",
+            "S_REGION": "POLYGON ICRS  186.736035084 21.850234735 186.737116578 &"
+          }
+        },
+        {
+          "hdu": 2,
+          "header_offset": 47286720,
+          "data_offset": 47289600,
+          "data_bytes": 47252700,
+          "shape": [
+            4995,
+            2365
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "5bf82ccc4dba67401d3f9fa9c03e55e5e6b7cc133ebc520802979e6eca2ca77a",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "4995",
+            "NAXIS2": "2365",
+            "EXTNAME": "ERR",
+            "BUNIT": "MJy/sr"
+          }
+        },
+        {
+          "hdu": 3,
+          "header_offset": 94544640,
+          "data_offset": 94547520,
+          "data_bytes": 47252700,
+          "shape": [
+            4995,
+            2365,
+            1
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "0efb46add28aa57b77734cf5a206332d7f202d45b71e861e6e55d19cbcc1a8cd",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "32",
+            "NAXIS": "3",
+            "NAXIS1": "4995",
+            "NAXIS2": "2365",
+            "NAXIS3": "1",
+            "EXTNAME": "CON"
+          }
+        },
+        {
+          "hdu": 4,
+          "header_offset": 141802560,
+          "data_offset": 141805440,
+          "data_bytes": 47252700,
+          "shape": [
+            4995,
+            2365
+          ],
+          "header_bytes": 2880,
+          "header_sha256": "998acd501a7098e1cbf8b49bb2811350cb14e41c805ec37593ec11ec2837836a",
+          "cards": {
+            "XTENSION": "IMAGE",
+            "BITPIX": "-32",
+            "NAXIS": "2",
+            "NAXIS1": "4995",
+            "NAXIS2": "2365",
+            "EXTNAME": "WHT"
+          }
+        }
+      ],
+      "fits_range_bytes": 40320,
+      "range_attempts": 14,
+      "bucket_key": "jwst/public/jw01355/L3/t/o003/jw01355-o003_t012_nircam_clear-f444w_i2d.fits",
+      "file_bytes": 330995520,
+      "etag": "\"a791e5092d237cc015523b2d7f53f571-7\"",
+      "last_modified": "Tue, 13 Oct 2026 06:57:41 GMT",
+      "version_id": "YEaHanldGoUGW03C2xOMbTMSoM3BQt9n",
+      "box_xyxy": [
+        1428,
+        1577,
+        1769,
+        1918
+      ],
+      "weight_grid": "weight in same Level 3 FITS on equal native grid, lacks own celestial axes",
+      "native_reads": [
+        {
+          "ext": "SCI",
+          "status": 206,
+          "start": 31545852,
+          "end": 38340415,
+          "bytes": 6794564,
+          "range_sha256": "f85511cd9e0c319d964247cd2e46c6f7f7d45be5d47e90070dd7ed5648fd8e2a",
+          "cutout_file": "f444w-sci.npy",
+          "cutout_sha256": "c0320aad8d1087addc7382c3818c70afba5e19e9369de4423406280b258356be"
+        },
+        {
+          "ext": "WHT",
+          "status": 206,
+          "start": 173319612,
+          "end": 180114175,
+          "bytes": 6794564,
+          "range_sha256": "92cda09413cfcca653f9290d19eb1c0f715618416ca020a7a7da91fc75242744",
+          "cutout_file": "f444w-wht.npy",
+          "cutout_sha256": "304e4ef6716450275e3ccb51824c8066aca0217b8c71d2aaeb941f9faf9932ef"
+        }
+      ],
+      "native_valid": 116281,
+      "native_total": 116281,
+      "target_valid": 50176,
+      "target_total": 50176
+    }
+  ]
+}
