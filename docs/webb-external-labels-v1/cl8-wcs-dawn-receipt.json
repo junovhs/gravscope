@@ -1,0 +1,897 @@
+{
+  "dawn_checked_at": "2026-12-06T05:21:11Z",
+  "dawn": [
+    {
+      "bytes": 463,
+      "content_type": "text/html; charset=utf-8",
+      "csv_columns": [
+        "ra",
+        "dec",
+        "zmin_prism",
+        "zmax_prism",
+        "z_prism",
+        "N_prism",
+        "zref_prism",
+        "file_prism",
+        "zmin_grating",
+        "zmax_grating",
+        "z_grating",
+        "N_grating",
+        "zref_grating",
+        "file_grating",
+        "z",
+        "v_prism",
+        "v_grating",
+        "root_prism",
+        "root_grating",
+        "ztype",
+        "objid",
+        "file"
+      ],
+      "final_url": "https://grizli-cutout.herokuapp.com/nirspec_file_redshift?file=egs-tpagb-lu-v4_prism-clear_5019_21909.spec.fits&output=csv",
+      "http": 200,
+      "rows": [
+        {
+          "N_grating": "0",
+          "N_prism": "1",
+          "dec": "52.88355292442",
+          "file": "egs-tpagb-lu-v4_prism-clear_5019_21909.spec.fits",
+          "file_grating": "",
+          "file_prism": "egs-tpagb-lu-v4_prism-clear_5019_21909.spec.fits",
+          "objid": "187561",
+          "ra": "214.8888793045",
+          "root_grating": "",
+          "root_prism": "",
+          "v_grating": "",
+          "v_prism": "v4",
+          "z": "1.0622490427731037",
+          "z_grating": "-1.0",
+          "z_prism": "1.0622490427731037",
+          "zmax_grating": "-1.0",
+          "zmax_prism": "1.0622490427731037",
+          "zmin_grating": "-1.0",
+          "zmin_prism": "1.0622490427731037",
+          "zref_grating": "-1.0",
+          "zref_prism": "1.0622490427731037",
+          "ztype": "P"
+        }
+      ],
+      "sha256": "b1d3450750f5d11aede49243dd964b2f7f4f305a15d5f4978ccec9a19a146eb4",
+      "tag": "5019/21909",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_file_redshift?file=egs-tpagb-lu-v4_prism-clear_5019_21909.spec.fits&output=csv"
+    },
+    {
+      "bytes": 401,
+      "content_type": "text/html; charset=utf-8",
+      "csv_columns": [
+        "ra",
+        "dec",
+        "zmin_prism",
+        "zmax_prism",
+        "z_prism",
+        "N_prism",
+        "zref_prism",
+        "file_prism",
+        "zmin_grating",
+        "zmax_grating",
+        "z_grating",
+        "N_grating",
+        "zref_grating",
+        "file_grating",
+        "z",
+        "v_prism",
+        "v_grating",
+        "root_prism",
+        "root_grating",
+        "ztype",
+        "objid",
+        "file"
+      ],
+      "final_url": "https://grizli-cutout.herokuapp.com/nirspec_file_redshift?file=capers-egs49-v4_prism-clear_6368_10240.spec.fits&output=csv",
+      "http": 200,
+      "rows": [
+        {
+          "N_grating": "0",
+          "N_prism": "1",
+          "dec": "52.8837007",
+          "file": "capers-egs49-v4_prism-clear_6368_10240.spec.fits",
+          "file_grating": "",
+          "file_prism": "capers-egs49-v4_prism-clear_6368_10240.spec.fits",
+          "objid": "134539",
+          "ra": "214.8896912",
+          "root_grating": "",
+          "root_prism": "",
+          "v_grating": "",
+          "v_prism": "v4",
+          "z": "1.05541",
+          "z_grating": "-1.0",
+          "z_prism": "1.05541",
+          "zmax_grating": "-1.0",
+          "zmax_prism": "1.05541",
+          "zmin_grating": "-1.0",
+          "zmin_prism": "1.05541",
+          "zref_grating": "-1.0",
+          "zref_prism": "1.05541",
+          "ztype": "P"
+        }
+      ],
+      "sha256": "9f17e1c7595e8e28cd2ce3f843724b1c33f8f4925e6a89f92cbc46e578be269f",
+      "tag": "6368/10240",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_file_redshift?file=capers-egs49-v4_prism-clear_6368_10240.spec.fits&output=csv"
+    },
+    {
+      "bytes": 494,
+      "content_type": "text/html; charset=utf-8",
+      "csv_columns": [
+        "ra",
+        "dec",
+        "zmin_prism",
+        "zmax_prism",
+        "z_prism",
+        "N_prism",
+        "zref_prism",
+        "file_prism",
+        "zmin_grating",
+        "zmax_grating",
+        "z_grating",
+        "N_grating",
+        "zref_grating",
+        "file_grating",
+        "z",
+        "v_prism",
+        "v_grating",
+        "root_prism",
+        "root_grating",
+        "ztype",
+        "objid",
+        "file"
+      ],
+      "final_url": "https://grizli-cutout.herokuapp.com/nirspec_file_redshift?file=rubies-uds3-v4_prism-clear_4233_50352.spec.fits&output=csv",
+      "http": 200,
+      "rows": [
+        {
+          "N_grating": "2",
+          "N_prism": "2",
+          "dec": "-5.228168799999992",
+          "file": "rubies-uds3-v4_prism-clear_4233_50352.spec.fits",
+          "file_grating": "rubies-uds2-v4_g395m-f290lp_4233_50352.spec.fits",
+          "file_prism": "rubies-uds2-v4_prism-clear_4233_50352.spec.fits",
+          "objid": "150845",
+          "ra": "34.27748799999999",
+          "root_grating": "",
+          "root_prism": "",
+          "v_grating": "v4",
+          "v_prism": "v4",
+          "z": "2.0809047",
+          "z_grating": "2.0809047",
+          "z_prism": "2.07977605",
+          "zmax_grating": "2.0809047",
+          "zmax_prism": "2.0819318",
+          "zmin_grating": "2.0809047",
+          "zmin_prism": "2.0776203",
+          "zref_grating": "2.0809047",
+          "zref_prism": "2.0776203",
+          "ztype": "G"
+        }
+      ],
+      "sha256": "595d115c72eab5df4d703ca3697657ec38fff6f4279e064a70a1c5746d1654ad",
+      "tag": "control",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_file_redshift?file=rubies-uds3-v4_prism-clear_4233_50352.spec.fits&output=csv"
+    },
+    {
+      "all_rows": 167,
+      "bytes": 49446,
+      "content_type": "text/html; charset=utf-8",
+      "csv_columns": [
+        "program",
+        "source_id",
+        "ra",
+        "dec",
+        "slitlet_id",
+        "shutter_quadrant",
+        "shutter_row",
+        "shutter_column",
+        "estimated_source_in_shutter_x",
+        "estimated_source_in_shutter_y",
+        "is_source",
+        "root",
+        "footprint",
+        "exptime",
+        "expstart",
+        "grating",
+        "filter",
+        "msametid",
+        "patt_num",
+        "msametfl",
+        "srcra",
+        "srcdec",
+        "valid"
+      ],
+      "final_url": "https://grizli-cutout.herokuapp.com/nirspec_slits?coords=214.88887500%2C52.88358333&size=6&output=csv",
+      "http": 200,
+      "matched_rows": [
+        {
+          "dec": "52.88369624681155",
+          "expstart": "60784.70922203044",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888563,52.883733),(214.888651,52.883771),(214.888785,52.883659),(214.888698,52.883621))",
+          "grating": "PRISM",
+          "is_source": "False",
+          "program": "5019",
+          "ra": "214.8886741815126",
+          "root": "jw05019007001_03101_00001_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.88357646198006",
+          "expstart": "60784.70922203044",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888707,52.883614),(214.888795,52.883651),(214.888929,52.883539),(214.888842,52.883502))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "5019",
+          "ra": "214.88881830340105",
+          "root": "jw05019007001_03101_00001_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.8834566872347",
+          "expstart": "60784.70922203044",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888851,52.883494),(214.888939,52.883531),(214.889073,52.883420),(214.888986,52.883382))",
+          "grating": "PRISM",
+          "is_source": "False",
+          "program": "5019",
+          "ra": "214.88896241098513",
+          "root": "jw05019007001_03101_00001_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.88357681765463",
+          "expstart": "60784.746032366085",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888705,52.883614),(214.888793,52.883652),(214.888927,52.883540),(214.888840,52.883502))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "5019",
+          "ra": "214.88881611209007",
+          "root": "jw05019007001_03101_00002_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.883457032822974",
+          "expstart": "60784.746032366085",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888849,52.883494),(214.888937,52.883532),(214.889071,52.883420),(214.888984,52.883382))",
+          "grating": "PRISM",
+          "is_source": "False",
+          "program": "5019",
+          "ra": "214.88896023358114",
+          "root": "jw05019007001_03101_00002_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.88333725807745",
+          "expstart": "60784.746032366085",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888993,52.883374),(214.889081,52.883412),(214.889215,52.883300),(214.889128,52.883262))",
+          "grating": "PRISM",
+          "is_source": "False",
+          "program": "5019",
+          "ra": "214.88910434076791",
+          "root": "jw05019007001_03101_00002_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.8838156858125",
+          "expstart": "60784.78301084988",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888421,52.883853),(214.888509,52.883891),(214.888643,52.883779),(214.888556,52.883741))",
+          "grating": "PRISM",
+          "is_source": "False",
+          "program": "5019",
+          "ra": "214.8885322361599",
+          "root": "jw05019007001_03101_00003_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.88369590098117",
+          "expstart": "60784.78301084988",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888565,52.883733),(214.888653,52.883771),(214.888787,52.883659),(214.888700,52.883621))",
+          "grating": "PRISM",
+          "is_source": "False",
+          "program": "5019",
+          "ra": "214.8886763584457",
+          "root": "jw05019007001_03101_00003_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.883576126235965",
+          "expstart": "60784.78301084988",
+          "exptime": "3063.667",
+          "filter": "CLEAR",
+          "footprint": "((214.888709,52.883613),(214.888797,52.883651),(214.888932,52.883539),(214.888844,52.883501))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "5019",
+          "ra": "214.88882046642712",
+          "root": "jw05019007001_03101_00003_nrs1",
+          "source_id": "21909",
+          "srcdec": "52.88355292442",
+          "srcra": "214.8888793045",
+          "valid": "True"
+        },
+        {
+          "dec": "52.8836785503477",
+          "expstart": "60758.50306360255",
+          "exptime": "948.278",
+          "filter": "CLEAR",
+          "footprint": "((214.889632,52.883745),(214.889739,52.883748),(214.889751,52.883612),(214.889644,52.883609))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "6368",
+          "ra": "214.88969166566773",
+          "root": "jw06368049001_11101_00001_nrs1",
+          "source_id": "10240",
+          "srcdec": "52.8837007",
+          "srcra": "214.8896912",
+          "valid": "True"
+        },
+        {
+          "dec": "52.88367755613005",
+          "expstart": "60758.51505173912",
+          "exptime": "948.278",
+          "filter": "CLEAR",
+          "footprint": "((214.889631,52.883744),(214.889738,52.883747),(214.889750,52.883611),(214.889643,52.883608))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "6368",
+          "ra": "214.889690420205",
+          "root": "jw06368049001_11101_00002_nrs1",
+          "source_id": "10240",
+          "srcdec": "52.8837007",
+          "srcra": "214.8896912",
+          "valid": "True"
+        },
+        {
+          "dec": "52.883679569503",
+          "expstart": "60758.52737839421",
+          "exptime": "948.278",
+          "filter": "CLEAR",
+          "footprint": "((214.889633,52.883746),(214.889740,52.883749),(214.889753,52.883613),(214.889646,52.883610))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "6368",
+          "ra": "214.88969290737586",
+          "root": "jw06368049001_11101_00003_nrs1",
+          "source_id": "10240",
+          "srcdec": "52.8837007",
+          "srcra": "214.8896912",
+          "valid": "True"
+        },
+        {
+          "dec": "52.883707904013576",
+          "expstart": "60758.54167541968",
+          "exptime": "948.278",
+          "filter": "CLEAR",
+          "footprint": "((214.889630,52.883774),(214.889737,52.883778),(214.889749,52.883641),(214.889642,52.883638))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "6368",
+          "ra": "214.88968926994798",
+          "root": "jw06368049001_13101_00001_nrs1",
+          "source_id": "10240",
+          "srcdec": "52.8837007",
+          "srcra": "214.8896912",
+          "valid": "True"
+        },
+        {
+          "dec": "52.88370690979618",
+          "expstart": "60758.55366429699",
+          "exptime": "948.278",
+          "filter": "CLEAR",
+          "footprint": "((214.889628,52.883773),(214.889735,52.883777),(214.889748,52.883640),(214.889641,52.883637))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "6368",
+          "ra": "214.88968802449222",
+          "root": "jw06368049001_13101_00002_nrs1",
+          "source_id": "10240",
+          "srcdec": "52.8837007",
+          "srcra": "214.8896912",
+          "valid": "True"
+        },
+        {
+          "dec": "52.88370892319498",
+          "expstart": "60758.56582132245",
+          "exptime": "948.278",
+          "filter": "CLEAR",
+          "footprint": "((214.889631,52.883775),(214.889738,52.883779),(214.889750,52.883642),(214.889643,52.883639))",
+          "grating": "PRISM",
+          "is_source": "True",
+          "program": "6368",
+          "ra": "214.88969051160095",
+          "root": "jw06368049001_13101_00003_nrs1",
+          "source_id": "10240",
+          "srcdec": "52.8837007",
+          "srcra": "214.8896912",
+          "valid": "True"
+        }
+      ],
+      "sha256": "876f152f8b070555bdc55b9bf6da17eef6bc5e1809cc12252ef28f8e0a6701a7",
+      "tag": "cl8_slits",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_slits?coords=214.88887500%2C52.88358333&size=6&output=csv"
+    },
+    {
+      "bytes": 395,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=260.72141667%2C65.81317222&size=6&output=csv",
+      "http": 200,
+      "raw_body_base64": "Tm90aGluZyBmb3VuZCBmb3IgCiAgICBTRUxFQ1Qgcm9vdCwgZmlsZSwgcmEsIGRlYywgc3JjaWQsIG1zYW1ldCwgc2xpdGlkLAogICAgICAgICAgIChncmF0aW5nIHx8ICdfJyB8fCBmaWx0ZXIpIGFzIGdyYXRpbmcsIGV4cHRpbWUsIHdtaW4sIHdtYXgsCiAgICAgICAgICAgc241MCwgZmx1eDUwLCBjdGltZSwgdmVyc2lvbgogICAgRlJPTSBuaXJzcGVjX2V4dHJhY3Rpb25zIG5yZQogICAgV0hFUkUgcm9vdCBsaWtlICclJXY0JyBBTkQKICAgICBwb2x5Z29uKCcoKDI2MC43MTczNSw2NS44MTE1MSksKDI2MC43MjU0OCw2NS44MTE1MSksKDI2MC43MjU0OCw2NS44MTQ4NCksKDI2MC43MTczNSw2NS44MTQ4NCkpJykgQD4gcG9pbnQobnJlLnJhLCBucmUuZGVjKSBPUkRFUiBCWSBzcmNpZCBBU0M=",
+      "sha256": "d9b70d526387ba75d6161c40bfe9a829c2bd86381c7ecc2d462bf5044fe0df51",
+      "tag": "pearls",
+      "url": "https://grizli-cutout.herokuapp.com/nirspec_extractions?coords=260.72141667%2C65.81317222&size=6&output=csv"
+    }
+  ],
+  "shutter_geometry": {
+    "points": {
+      "paper center": [
+        214.888875,
+        52.8835833333333
+      ],
+      "5019/21909": [
+        214.8888793045,
+        52.88355292442
+      ],
+      "6368/10240": [
+        214.8896912,
+        52.8837007
+      ]
+    },
+    "rows": [
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00001_nrs1",
+        "is_source": "False",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00001_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": true,
+          "5019/21909": true,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00001_nrs1",
+        "is_source": "False",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00002_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": true,
+          "5019/21909": true,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00002_nrs1",
+        "is_source": "False",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00002_nrs1",
+        "is_source": "False",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00003_nrs1",
+        "is_source": "False",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00003_nrs1",
+        "is_source": "False",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "5019/21909",
+        "root": "jw05019007001_03101_00003_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": true,
+          "5019/21909": true,
+          "6368/10240": false
+        }
+      },
+      {
+        "id": "6368/10240",
+        "root": "jw06368049001_11101_00001_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": true
+        }
+      },
+      {
+        "id": "6368/10240",
+        "root": "jw06368049001_11101_00002_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": true
+        }
+      },
+      {
+        "id": "6368/10240",
+        "root": "jw06368049001_11101_00003_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": true
+        }
+      },
+      {
+        "id": "6368/10240",
+        "root": "jw06368049001_13101_00001_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": true
+        }
+      },
+      {
+        "id": "6368/10240",
+        "root": "jw06368049001_13101_00002_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": true
+        }
+      },
+      {
+        "id": "6368/10240",
+        "root": "jw06368049001_13101_00003_nrs1",
+        "is_source": "True",
+        "valid": "True",
+        "contains": {
+          "paper center": false,
+          "5019/21909": false,
+          "6368/10240": true
+        }
+      }
+    ],
+    "counts": {
+      "5019/21909": {
+        "valid_source_shutters": 3,
+        "query_contains": {
+          "paper center": 3,
+          "5019/21909": 3,
+          "6368/10240": 0
+        }
+      },
+      "6368/10240": {
+        "valid_source_shutters": 6,
+        "query_contains": {
+          "paper center": 0,
+          "5019/21909": 0,
+          "6368/10240": 6
+        }
+      }
+    }
+  },
+  "first_archive_pass": {
+    "archive_identity_verified": true,
+    "bytes": 6909635,
+    "content_type": "application/octet-stream",
+    "failure": "AttributeError: '_Stream' object has no attribute 'seekable'",
+    "final_url": "https://zenodo.org/records/15846915/files/CEERS141933+525301.tar.gz?download=1",
+    "http": 200,
+    "sha256": "32f9d8135cb5bb32f15c2599d6f3f355f13a237d6196c281cf86b8d0d201f0ff",
+    "url": "https://zenodo.org/records/15846915/files/CEERS141933+525301.tar.gz?download=1"
+  },
+  "verified_header_pass_at": "2026-12-06T05:23:27Z",
+  "publisher_packet": {
+    "archive_identity_verified": true,
+    "bands": [
+      "F115W",
+      "F150W",
+      "F277W",
+      "F444W"
+    ],
+    "bytes": 6909635,
+    "content_type": "application/octet-stream",
+    "final_url": "https://zenodo.org/records/15846915/files/CEERS141933+525301.tar.gz?download=1",
+    "http": 200,
+    "sha256": "32f9d8135cb5bb32f15c2599d6f3f355f13a237d6196c281cf86b8d0d201f0ff",
+    "url": "https://zenodo.org/records/15846915/files/CEERS141933+525301.tar.gz?download=1"
+  },
+  "bands": [
+    {
+      "band": "F115W",
+      "bytes": 881280,
+      "hdus": [
+        {
+          "data_offset": 31680,
+          "hdu": 0,
+          "header_offset": 0,
+          "payload_bytes": 0,
+          "sha256_header": "3a49fc78acc4588e5bf333dcc5f4154eb05c5d4443e5a96291698a90053abbb0",
+          "values": {
+            "BITPIX": "8",
+            "FILTER": "F115W",
+            "NAXIS": "0"
+          }
+        },
+        {
+          "data_offset": 34560,
+          "hdu": 1,
+          "header_offset": 31680,
+          "payload_bytes": 279600,
+          "sha256_header": "84640fa67ac423d98139c79f5b300439fcd55cbcd971efb1856dd95d797c2bc5",
+          "values": {
+            "BITPIX": "-32",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        },
+        {
+          "data_offset": 319680,
+          "hdu": 2,
+          "header_offset": 316800,
+          "payload_bytes": 559200,
+          "sha256_header": "c177f3e35f3baa648f32dafcfac281c2e98686922216faf68071176dc46f79d8",
+          "values": {
+            "BITPIX": "-64",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        }
+      ],
+      "name": "CEERS141933+525301/CL8_f115w_v2.fits"
+    },
+    {
+      "band": "F150W",
+      "bytes": 881280,
+      "hdus": [
+        {
+          "data_offset": 31680,
+          "hdu": 0,
+          "header_offset": 0,
+          "payload_bytes": 0,
+          "sha256_header": "e379a9dce0adffd6b14b9ab41f15046be80761ae188f92c93337de23712249fd",
+          "values": {
+            "BITPIX": "8",
+            "FILTER": "F150W",
+            "NAXIS": "0"
+          }
+        },
+        {
+          "data_offset": 34560,
+          "hdu": 1,
+          "header_offset": 31680,
+          "payload_bytes": 279600,
+          "sha256_header": "84640fa67ac423d98139c79f5b300439fcd55cbcd971efb1856dd95d797c2bc5",
+          "values": {
+            "BITPIX": "-32",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        },
+        {
+          "data_offset": 319680,
+          "hdu": 2,
+          "header_offset": 316800,
+          "payload_bytes": 559200,
+          "sha256_header": "c177f3e35f3baa648f32dafcfac281c2e98686922216faf68071176dc46f79d8",
+          "values": {
+            "BITPIX": "-64",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        }
+      ],
+      "name": "CEERS141933+525301/CL8_f150w_v2.fits"
+    },
+    {
+      "band": "F277W",
+      "bytes": 881280,
+      "hdus": [
+        {
+          "data_offset": 31680,
+          "hdu": 0,
+          "header_offset": 0,
+          "payload_bytes": 0,
+          "sha256_header": "b1d3f0a828c8517d8bd582f0c7c4a4459a680fa31ca8cf8a6414581ba9a8f265",
+          "values": {
+            "BITPIX": "8",
+            "FILTER": "F277W",
+            "NAXIS": "0"
+          }
+        },
+        {
+          "data_offset": 34560,
+          "hdu": 1,
+          "header_offset": 31680,
+          "payload_bytes": 279600,
+          "sha256_header": "84640fa67ac423d98139c79f5b300439fcd55cbcd971efb1856dd95d797c2bc5",
+          "values": {
+            "BITPIX": "-32",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        },
+        {
+          "data_offset": 319680,
+          "hdu": 2,
+          "header_offset": 316800,
+          "payload_bytes": 559200,
+          "sha256_header": "c177f3e35f3baa648f32dafcfac281c2e98686922216faf68071176dc46f79d8",
+          "values": {
+            "BITPIX": "-64",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        }
+      ],
+      "name": "CEERS141933+525301/CL8_f277w_v2.fits"
+    },
+    {
+      "band": "F444W",
+      "bytes": 601920,
+      "hdus": [
+        {
+          "data_offset": 31680,
+          "hdu": 0,
+          "header_offset": 0,
+          "payload_bytes": 0,
+          "sha256_header": "086e5ad04f4e17ab2e3db139e546c923c9a7a36b2343036a7471702e7b06ff4a",
+          "values": {
+            "BITPIX": "8",
+            "FILTER": "F444W",
+            "NAXIS": "0"
+          }
+        },
+        {
+          "data_offset": 34560,
+          "hdu": 1,
+          "header_offset": 31680,
+          "payload_bytes": 279600,
+          "sha256_header": "84640fa67ac423d98139c79f5b300439fcd55cbcd971efb1856dd95d797c2bc5",
+          "values": {
+            "BITPIX": "-32",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        },
+        {
+          "data_offset": 319680,
+          "hdu": 2,
+          "header_offset": 316800,
+          "payload_bytes": 279600,
+          "sha256_header": "85c3303f0e2bd9b84b1b761e603a1b44ccad2214f9cdc51ac3956949942e2c43",
+          "values": {
+            "BITPIX": "-32",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "300",
+            "NAXIS2": "233",
+            "XTENSION": "IMAGE"
+          }
+        }
+      ],
+      "name": "CEERS141933+525301/CL8_f444w_v2.fits"
+    }
+  ],
+  "labels_admitted": 0,
+  "pixel_values_interpreted": 0,
+  "spectra_downloaded": 0
+}

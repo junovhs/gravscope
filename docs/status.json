@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T04:33:21.414Z",
-  "valid_until": "2026-12-06T05:50:00.000Z",
+  "observed_at": "2026-12-06T05:23:58.273Z",
+  "valid_until": "2026-12-06T06:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Check published Webb FITS and spectral crossmatches",
+      "title": "Match published CEERS components to spectra",
       "state": "queued",
-      "detail": "Three FITS packets verified. Next: check which catalog spectra, if any, belong to the exact components."
+      "detail": "DAWN shows two distinct sources. The four author cutouts lack sky coordinates, so the arc is not yet identified."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified two distinct DAWN sources",
+      "detail": "Three shutters target the paper center; six target a nearby source. None of the four author cutouts has a sky-coordinate solution. No labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CL8-WCS-DAWN.md",
+      "at": "2026-12-06T05:23:58.273Z"
+    },
     {
       "title": "Verified three published Webb packets",
       "detail": "27 FITS members indexed; two DAWN rows are near one CEERS system. Their component identities remain unverified. No labels added.",
@@ -50,12 +56,6 @@
       "detail": "24 same-association filter slots and four alternative overlaps. The current archive verified 12 of 20 names; eight timed out.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-HISTORICAL-FOOTPRINTS.md",
       "at": "2026-12-06T02:26:01.058Z"
-    },
-    {
-      "title": "Verified 24 FITS files; none provides a sky-coordinate solution",
-      "detail": "Pinned four-band inputs for all six objects. Same sky coverage and reviewed image equivalence remain unverified.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-FOUR-BAND-FITS-HEADERS.md",
-      "at": "2026-12-06T01:34:07.315Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T05:30:00.000Z",
-  "next_wake": "2026-12-06T05:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T06:30:00.000Z",
+  "next_wake": "2026-12-06T06:30:00.000Z"
 }

@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 9:30 p.m. PST — verify CEERS shutter geometry and audit the four CL8 cutouts
+- [Exact DAWN IDs, shutter geometry, and CL8 FITS extension receipts](docs/webb-external-labels-v1/CL8-WCS-DAWN.md): two distinct merged-object IDs, nine valid source shutters, and no celestial coordinate axes in any of the four author cutouts. The identical PEARLS response explicitly reports no v4 extraction in its queried box. No spectrum downloads, component associations, label admissions, fit or scores. Preserved the owner's MRC 0600−399 site commits without edits.
+
 ## 2026-12-05, 8:30 p.m. PST — resolve eight mosaic metadata timeouts and check independent spectroscopy controls
 - [Archive metadata, source code and receipts](docs/webb-external-labels-v1/ARCHIVE-CONTROL-METADATA.md): 20/20 exact current mosaic records verified; the four o146 keyword rows again list only September revisions. ESA TAP returned HTTP 503, which says nothing about version retention. Six of six DESI cones completed with zero selected public NIRCam Level 3 rows; the transport control returned the four expected mosaics. No image requests, label admission, fit, full-release scores, or new verified GitHub directives.
 - [Foundry II follow-through](docs/webb-external-labels-v1/DESI-FOUNDRY-II-METADATA.md): four additional systems and one discrepant appendix position had zero selected rows; all queries complete, repeated archive control passed. Across both papers: ten unique source systems, zero matched controls, no labels.
