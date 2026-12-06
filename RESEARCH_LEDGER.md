@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 11:30 p.m. PST — verify the COWLS comparison inventory and VENUS release scope
+- [Pinned release and full numeric receipt](docs/webb-external-labels-v1/COWLS-PRIOR-CONTROL-INVENTORY.md): all 435 object folders match 14 tier listings; all 44 lowest-tier per-target records match their public vote strings. Six are previously known unanimous-X votes; 38 include uncertainty. No per-object rejection map for the prior HST cohort was found in the checked metadata. The VENUS paper reports 1,733 systems; the team catalog and model links remain placeholders. No labels added, fit, or scores. No new verified GitHub instruction; site redesign untouched.
+
 ## 2026-12-05, 10:30 p.m. PST — check published Euclid metadata and finish the CL8 component inventory
 - [Euclid ZIP directory, sampled JSON, and CL8 receipt](docs/webb-external-labels-v1/Q1-UNSUCCESS-AND-CL8.md): 144 Euclid object folders, 12 CRC-verified JSONs from six folders, no classification in sampled JSON. No PNG/FITS payload requested. CL8's nine FITS members exhaust the deposited content and contain no separate component region; the arc remains unassigned. No grades transferred to Webb, labels admitted, model fit or scores. Kept the owner's MRC viewer changes intact.
 - [SGAS1226 extended reserve native support](docs/webb-external-labels-v1/SGAS1226-NATIVE-RESERVE.md): all 50,176 points in all four bands passed joint native SCI/WHT coverage. Used 137,965,408 FITS range bytes, not full mosaics. Five independent cone queries timed out including the control; not archive negatives. No rendering, blind admission, training, or scores.

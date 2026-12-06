@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T06:31:24.342Z",
-  "valid_until": "2026-12-06T07:50:00.000Z",
+  "observed_at": "2026-12-06T07:33:02.225Z",
+  "valid_until": "2026-12-06T08:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "SGAS1226 joins SGAS1723 as a four-band extended stress reserve. Compact independent test labels and verified negatives are still missing."
+      "detail": "COWLS inventory verified. Next: locate source-level comparison labels or validate the exact overlap of existing external votes with Webb inputs."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified the full COWLS object inventory",
+      "detail": "435 object folders match the catalog. Among 44 lowest-tier objects, only the six previously checked had unanimous non-lens votes. No new labels were admitted.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-PRIOR-CONTROL-INVENTORY.md",
+      "at": "2026-12-06T07:33:02.225Z"
+    },
     {
       "title": "Verified four-band support for SGAS1226",
       "detail": "All 50,176 grid points pass in every band. The extended reserve was not rendered, scored, or admitted as a blind test.",
@@ -50,12 +56,6 @@
       "detail": "Three shutters target the paper center; six target a nearby source. None of the four author cutouts has a sky-coordinate solution. No labels added.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CL8-WCS-DAWN.md",
       "at": "2026-12-06T05:23:58.273Z"
-    },
-    {
-      "title": "Verified three published Webb packets",
-      "detail": "27 FITS members indexed; two DAWN rows are near one CEERS system. Their component identities remain unverified. No labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/FERRAMI-DAWN-METADATA.md",
-      "at": "2026-12-06T04:33:21.414Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T07:30:00.000Z",
-  "next_wake": "2026-12-06T07:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T08:30:00.000Z",
+  "next_wake": "2026-12-06T08:30:00.000Z"
 }
