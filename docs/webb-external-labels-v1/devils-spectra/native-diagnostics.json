@@ -1,0 +1,4102 @@
+{
+  "datalink_original_receipt_sha256": "6cc98a4d73e53f928359c9d3e7ba79dbc9e7240019d256831f9906d3297ea5f6",
+  "datalink_results": [
+    [
+      "102801921",
+      {
+        "response": {
+          "url": "https://datacentral.org.au/vo/slink/links?ID=101499926242202256&DR=devils_dr1",
+          "http": 200,
+          "bytes": 2178,
+          "sha256": "5703c8756f72d5c355b7062968e0529697c955f3de063f2c894e6ccef3507242",
+          "file": "datalink-102801921.vot",
+          "query_status": [
+            [
+              "OK",
+              null
+            ]
+          ],
+          "columns": [
+            "ID",
+            "access_url",
+            "error_message",
+            "service_def",
+            "description",
+            "semantics",
+            "content_type",
+            "content_length",
+            "mjd_beg",
+            "mjd_end",
+            "dataproduct_subtype"
+          ],
+          "ucds": {
+            "ID": "meta.id;meta.main",
+            "access_url": "meta.ref.url",
+            "error_message": "meta.code.error",
+            "service_def": "meta.ref",
+            "description": "meta.note",
+            "semantics": "meta.code",
+            "content_type": "meta.code.mime",
+            "content_length": "phys.size;meta.file",
+            "mjd_beg": "time.start;obs.exposure",
+            "mjd_end": "time.end;obs.exposure",
+            "dataproduct_subtype": "meta.id"
+          },
+          "rows": [
+            {
+              "ID": "101499926242202256",
+              "access_url": "https://datacentral.org.au/services/sov/9803979/download/devils.dr1.spectra.aatdevils.spectrum_1d/spectrum_1d_devils_101499926242202256.fits",
+              "error_message": "",
+              "service_def": "",
+              "description": "FITS spectrum (original)",
+              "semantics": "#this",
+              "content_type": "application/fits",
+              "content_length": "66240",
+              "mjd_beg": null,
+              "mjd_end": null,
+              "dataproduct_subtype": ""
+            }
+          ],
+          "parsed": true
+        },
+        "checked_products": [
+          {
+            "semantics": "#this",
+            "content_type": "application/fits",
+            "product": {
+              "url": "https://datacentral.org.au/services/sov/9803979/download/devils.dr1.spectra.aatdevils.spectrum_1d/spectrum_1d_devils_101499926242202256.fits",
+              "http": 403,
+              "bytes": 4964,
+              "sha256": "efd4fd23dea539c0aeec3f691154d04d16ef0e23ef3de745e552f13a1eb09e5f",
+              "file": "102801921-0.fits"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "103087126",
+      {
+        "response": {
+          "url": "https://datacentral.org.au/vo/slink/links?ID=101498860042176144&DR=devils_dr1",
+          "http": 200,
+          "bytes": 2178,
+          "sha256": "fd6708da8dba8d5b028f1588e2ebccdfb706784858dabb06794e393f1a24dc08",
+          "file": "datalink-103087126.vot",
+          "query_status": [
+            [
+              "OK",
+              null
+            ]
+          ],
+          "columns": [
+            "ID",
+            "access_url",
+            "error_message",
+            "service_def",
+            "description",
+            "semantics",
+            "content_type",
+            "content_length",
+            "mjd_beg",
+            "mjd_end",
+            "dataproduct_subtype"
+          ],
+          "ucds": {
+            "ID": "meta.id;meta.main",
+            "access_url": "meta.ref.url",
+            "error_message": "meta.code.error",
+            "service_def": "meta.ref",
+            "description": "meta.note",
+            "semantics": "meta.code",
+            "content_type": "meta.code.mime",
+            "content_length": "phys.size;meta.file",
+            "mjd_beg": "time.start;obs.exposure",
+            "mjd_end": "time.end;obs.exposure",
+            "dataproduct_subtype": "meta.id"
+          },
+          "rows": [
+            {
+              "ID": "101498860042176144",
+              "access_url": "https://datacentral.org.au/services/sov/9595310/download/devils.dr1.spectra.aatdevils.spectrum_1d/spectrum_1d_devils_101498860042176144.fits",
+              "error_message": "",
+              "service_def": "",
+              "description": "FITS spectrum (original)",
+              "semantics": "#this",
+              "content_type": "application/fits",
+              "content_length": "66240",
+              "mjd_beg": null,
+              "mjd_end": null,
+              "dataproduct_subtype": ""
+            }
+          ],
+          "parsed": true
+        },
+        "checked_products": [
+          {
+            "semantics": "#this",
+            "content_type": "application/fits",
+            "product": {
+              "url": "https://datacentral.org.au/services/sov/9595310/download/devils.dr1.spectra.aatdevils.spectrum_1d/spectrum_1d_devils_101498860042176144.fits",
+              "http": 403,
+              "bytes": 4964,
+              "sha256": "efd4fd23dea539c0aeec3f691154d04d16ef0e23ef3de745e552f13a1eb09e5f",
+              "file": "103087126-0.fits"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      "lega-c-120120",
+      {
+        "response": {
+          "url": "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529",
+          "http": 200,
+          "bytes": 4883,
+          "sha256": "284f6ded83439f090dfa7e750c31ad2ca05d7bba825edcdba33208ee62a52d62",
+          "file": "datalink-lega-c-120120.vot",
+          "query_status": [
+            [
+              "OK",
+              null
+            ]
+          ],
+          "columns": [
+            "ID",
+            "access_url",
+            "service_def",
+            "error_message",
+            "semantics",
+            "description",
+            "content_type",
+            "content_length",
+            "eso_origfile",
+            "eso_category",
+            "eso_datalink"
+          ],
+          "ucds": {
+            "ID": "meta.id;meta.main",
+            "access_url": "meta.ref.url",
+            "service_def": "meta.ref",
+            "error_message": "meta.code.error",
+            "semantics": "meta.code",
+            "description": "meta.note",
+            "content_type": "meta.code.mime",
+            "content_length": "phys.size;meta.file",
+            "eso_origfile": "meta.id;meta.file",
+            "eso_category": "meta.code.class;meta.dataset",
+            "eso_datalink": "meta.ref.url"
+          },
+          "rows": [
+            {
+              "ID": "ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529",
+              "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-07-29T07:34:02.529",
+              "service_def": "",
+              "error_message": "",
+              "semantics": "#this",
+              "description": "Requested file",
+              "content_type": "application/x-fits-bintable",
+              "content_length": "155520",
+              "eso_origfile": "legac_M8_120120_v3.0.fits",
+              "eso_category": "SCIENCE.SPECTRUM",
+              "eso_datalink": "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529"
+            },
+            {
+              "ID": "ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529",
+              "access_url": "",
+              "service_def": "ADP.2021-07-29T07:34:02.529_soda",
+              "error_message": "",
+              "semantics": "#cutout",
+              "description": "Cutout of #this (SODA-sync)",
+              "content_type": "application/x-fits-bintable",
+              "content_length": null,
+              "eso_origfile": "",
+              "eso_category": "",
+              "eso_datalink": ""
+            },
+            {
+              "ID": "ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529",
+              "access_url": "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529&EXCLUDE=ALL&INCLUDE=progenitor",
+              "service_def": "",
+              "error_message": "",
+              "semantics": "#progenitor",
+              "description": "Link that brings to the actual list of progenitors (processing provenance)",
+              "content_type": "application/x-votable+xml",
+              "content_length": null,
+              "eso_origfile": "",
+              "eso_category": "",
+              "eso_datalink": ""
+            },
+            {
+              "ID": "ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529",
+              "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-07-29T07:34:02.745",
+              "service_def": "",
+              "error_message": "",
+              "semantics": "#derivation",
+              "description": "Science product derived from the requested file",
+              "content_type": "application/fits",
+              "content_length": "2016000",
+              "eso_origfile": "legac_DR3.fits",
+              "eso_category": "SCIENCE.CATALOG",
+              "eso_datalink": "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2021-07-29T07:34:02.745"
+            },
+            {
+              "ID": "ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529",
+              "access_url": "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2021-07-29T07:34:02.529&eso_download=data_documentation",
+              "service_def": "",
+              "error_message": "",
+              "semantics": "http://archive.eso.org/rdf/datalink/eso#data_documentation",
+              "description": "Release description of the collection the requested file belongs to",
+              "content_type": "application/pdf",
+              "content_length": "1000000",
+              "eso_origfile": "",
+              "eso_category": "",
+              "eso_datalink": ""
+            }
+          ],
+          "parsed": true
+        },
+        "checked_products": [
+          {
+            "semantics": "#this",
+            "content_type": "application/x-fits-bintable",
+            "product": {
+              "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-07-29T07:34:02.529",
+              "http": 200,
+              "bytes": 155520,
+              "sha256": "4f8d32cec5e9984af9cc0adda83ec41546a6d496321f7796eabf39f87ef648cc",
+              "file": "lega-c-120120-0.fits",
+              "hdus": [
+                {
+                  "name": "PRIMARY",
+                  "shape": null,
+                  "columns": null,
+                  "headers": {
+                    "OBJECT": "M8_120120",
+                    "RA": 149.992645,
+                    "DEC": 2.202235,
+                    "INSTRUME": "VIMOS",
+                    "TELESCOP": "ESO-VLT-U3",
+                    "ORIGIN": "ESO",
+                    "PROG_ID": "MULTI",
+                    "SPECSYS": "TOPOCENT",
+                    "WAVELMIN": 580.69,
+                    "WAVELMAX": 822.19,
+                    "SPEC_RES": 2500,
+                    "SNR": 30.3
+                  }
+                },
+                {
+                  "name": "PHASE3SPECTRA",
+                  "shape": [
+                    1
+                  ],
+                  "columns": {
+                    "WAVE": {
+                      "unit": "angstrom",
+                      "format": "6166E"
+                    },
+                    "FLUX": {
+                      "unit": "10**(-19)erg.cm**(-2).s**(-1).angstrom**(-1)",
+                      "format": "6166D"
+                    },
+                    "ERR": {
+                      "unit": "10**(-19)erg.cm**(-2).s**(-1).angstrom**(-1)",
+                      "format": "6166D"
+                    },
+                    "QUAL": {
+                      "unit": null,
+                      "format": "6166I"
+                    }
+                  },
+                  "headers": {
+                    "OBJECT": "M8_120120",
+                    "RA": 149.992645,
+                    "DEC": 2.202235,
+                    "NAXIS1": 135652,
+                    "NAXIS2": 1
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "semantics": "#derivation",
+            "content_type": "application/fits",
+            "product": {
+              "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-07-29T07:34:02.745",
+              "http": 200,
+              "bytes": 2016000,
+              "sha256": "584bc0da2265c464a7d68a2f8b5edef2707da1bcb58e9dad433e6faf9dc258ae",
+              "file": "lega-c-120120-3.fits",
+              "hdus": [
+                {
+                  "name": "PRIMARY",
+                  "shape": null,
+                  "columns": null,
+                  "headers": {
+                    "INSTRUME": "VIMOS",
+                    "TELESCOP": "ESO-VLT-U3",
+                    "ORIGIN": "ESO",
+                    "PROG_ID": "MULTI"
+                  }
+                },
+                {
+                  "name": "PHASE3CATALOG",
+                  "shape": [
+                    4081
+                  ],
+                  "columns": {
+                    "OBJECT": {
+                      "unit": null,
+                      "format": "J"
+                    },
+                    "SPECT_ID": {
+                      "unit": null,
+                      "format": "11A"
+                    },
+                    "RAJ2000": {
+                      "unit": "deg",
+                      "format": "D"
+                    },
+                    "DECJ2000": {
+                      "unit": "deg",
+                      "format": "D"
+                    },
+                    "Filename": {
+                      "unit": null,
+                      "format": "27A"
+                    },
+                    "FLAG_PRIMARY": {
+                      "unit": null,
+                      "format": "I"
+                    },
+                    "Z": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "SIGMA_STARS_PRIME": {
+                      "unit": "km/s",
+                      "format": "E"
+                    },
+                    "SIGMA_STARS_PRIME_ERR": {
+                      "unit": "km/s",
+                      "format": "E"
+                    },
+                    "SIGMA_GAS_PRIME": {
+                      "unit": "km/s",
+                      "format": "E"
+                    },
+                    "SIGMA_GAS_PRIME_ERR": {
+                      "unit": "km/s",
+                      "format": "E"
+                    },
+                    "LICK_HD_A": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HD_A_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HD_F": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HD_F_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HG_A": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HG_A_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HG_F": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HG_F_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HB": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_HB_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CN1": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CN1_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CN2": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CN2_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CA4227": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CA4227_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_G4300": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_G4300_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE4383": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE4383_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CA4455": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_CA4455_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE4531": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE4531_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_C4668": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_C4668_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5015": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5015_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_MG1": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_MG1_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_MG2": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_MG2_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_MGB": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_MGB_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5270": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5270_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5335": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5335_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5406": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_FE5406_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_D4000_N": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "LICK_D4000_N_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OII_3727_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OII_3727_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OII_3727_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OII_3727_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "NEIII_3869_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "NEIII_3869_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "NEIII_3869_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "NEIII_3869_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "HEI_3890_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "HEI_3890_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "HEI_3890_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "HEI_3890_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "Hd_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "Hd_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "Hd_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "Hd_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "Hg_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "Hg_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "Hg_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "Hg_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OIII_4363_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OIII_4363_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OIII_4363_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OIII_4363_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "Hb_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "Hb_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "Hb_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "Hb_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OIII_4959_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OIII_4959_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OIII_4959_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OIII_4959_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OIII_5007_FLUX": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OIII_5007_ERR": {
+                      "unit": "10**(-19).erg.cm**(-2).s**(-1)",
+                      "format": "E"
+                    },
+                    "OIII_5007_EW": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "OIII_5007_EW_ERR": {
+                      "unit": "angstrom",
+                      "format": "E"
+                    },
+                    "SERSIC_RE": {
+                      "unit": "arcsec",
+                      "format": "E"
+                    },
+                    "SERSIC_RE_ERR": {
+                      "unit": "arcsec",
+                      "format": "E"
+                    },
+                    "SERSIC_N": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "SERSIC_N_ERR": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "SERSIC_Q": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "SERSIC_Q_ERR": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "SERSIC_PA": {
+                      "unit": "deg",
+                      "format": "E"
+                    },
+                    "SERSIC_PA_ERR": {
+                      "unit": "deg",
+                      "format": "E"
+                    },
+                    "SERSIC_MAG": {
+                      "unit": "mag",
+                      "format": "E"
+                    },
+                    "SERSIC_MAG_ERR": {
+                      "unit": "mag",
+                      "format": "E"
+                    },
+                    "SERSIC_LIMIT": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "SIGMA_STARS_VIR": {
+                      "unit": "solMass",
+                      "format": "E"
+                    },
+                    "SIGMA_STARS_VIR_ERR": {
+                      "unit": "solMass",
+                      "format": "E"
+                    },
+                    "LOG_M_VIR": {
+                      "unit": "solMass",
+                      "format": "E"
+                    },
+                    "LOG_M_VIR_ERR": {
+                      "unit": "solMass",
+                      "format": "E"
+                    },
+                    "SN": {
+                      "unit": "pix**(-1)",
+                      "format": "E"
+                    },
+                    "SN_RF_4000": {
+                      "unit": "pix**(-1)",
+                      "format": "E"
+                    },
+                    "SN_OBS_8030": {
+                      "unit": "pix**(-1)",
+                      "format": "E"
+                    },
+                    "TCOR": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "SCOR": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "VCOR": {
+                      "unit": null,
+                      "format": "E"
+                    },
+                    "FLAG_MORPH": {
+                      "unit": null,
+                      "format": "I"
+                    },
+                    "FLAG_SPEC": {
+                      "unit": null,
+                      "format": "I"
+                    }
+                  },
+                  "headers": {
+                    "NAXIS1": 480,
+                    "NAXIS2": 4081
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "desi_original_metadata_receipt_sha256": "bbcd6bf793247f289743c5626474adcf719ec75d725701498d46ec93b7efcae7",
+  "desi_exact": [
+    [
+      "DESI-EDR",
+      {
+        "targetid": "39627841599442403",
+        "specid": "39627841599442403",
+        "sparcl_id": "764c7c10-9d14-11ee-9525-525400ad1336",
+        "ra": 149.88651570205164,
+        "dec": 2.1775118383445697,
+        "data_release": "DESI-EDR",
+        "redshift": 0.18623738470927684,
+        "redshift_err": 0.000011734049089271156,
+        "redshift_warning": 0,
+        "specprimary": true,
+        "spectype": "GALAXY",
+        "program": "bright",
+        "survey": "sv3",
+        "file": 3552,
+        "extra_files": [
+          "zpix-edr-all.fits"
+        ],
+        "file_name": "DESI-EDR-39627841599442403-0.npz",
+        "bytes": 148373,
+        "sha256": "36c339b5cba30eb35188d1a3c5bad0c9871330fb6906e41630422c52c2b778f3",
+        "pixels": 7781,
+        "valid_pixels": 7781,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-EDR",
+      {
+        "targetid": "39627841599445149",
+        "specid": "39627841599445149",
+        "sparcl_id": "a20786a9-9d37-11ee-80d1-525400ad1336",
+        "ra": 149.99262220482245,
+        "dec": 2.202243164029005,
+        "data_release": "DESI-EDR",
+        "redshift": 0.6292243156712651,
+        "redshift_err": 0.000104844487391485,
+        "redshift_warning": 0,
+        "specprimary": true,
+        "spectype": "GALAXY",
+        "program": "dark",
+        "survey": "sv3",
+        "file": 3796,
+        "extra_files": [
+          "zpix-edr-all.fits"
+        ],
+        "file_name": "DESI-EDR-39627841599445149-1.npz",
+        "bytes": 151516,
+        "sha256": "6031c6a679477ec382a8150289520a0779a733c27edf827fcbf8550a9297687b",
+        "pixels": 7781,
+        "valid_pixels": 7770,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-EDR",
+      {
+        "targetid": "39627841599442369",
+        "specid": "39627841599442369",
+        "sparcl_id": "d1c3d197-9d37-11ee-9aa8-525400ad1336",
+        "ra": 149.8853962537833,
+        "dec": 2.1771497470278045,
+        "data_release": "DESI-EDR",
+        "redshift": 0.6601942182788427,
+        "redshift_err": 0.00003072264851642422,
+        "redshift_warning": 0,
+        "specprimary": true,
+        "spectype": "GALAXY",
+        "program": "dark",
+        "survey": "sv3",
+        "file": 3796,
+        "extra_files": [
+          "zpix-edr-all.fits"
+        ],
+        "file_name": "DESI-EDR-39627841599442369-2.npz",
+        "bytes": 151114,
+        "sha256": "26638ba62cd3ccbc7e4ce2b5818a9a65e9f3cbb0619b81ba60f3dd11261db190",
+        "pixels": 7781,
+        "valid_pixels": 7781,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-DR1",
+      {
+        "targetid": "39627841599442403",
+        "specid": "39627841599442403",
+        "sparcl_id": "0a7b97b2-8b71-11ef-b319-525400f334e1",
+        "ra": 149.88651570205164,
+        "dec": 2.1775118383445697,
+        "data_release": "DESI-DR1",
+        "redshift": 0.18621598335528874,
+        "redshift_err": 0.000008816109047829936,
+        "redshift_warning": 0,
+        "specprimary": true,
+        "spectype": "GALAXY",
+        "program": "bright",
+        "survey": "main",
+        "file": 45690,
+        "extra_files": [
+          "zall-pix-iron.fits"
+        ],
+        "file_name": "DESI-DR1-39627841599442403-0.npz",
+        "bytes": 149060,
+        "sha256": "2aad3cec80cf004c817cc2267f1e72ced10556050878021584df4f577bfaa96f",
+        "pixels": 7781,
+        "valid_pixels": 7781,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-DR1",
+      {
+        "targetid": "39627841599445149",
+        "specid": "39627841599445149",
+        "sparcl_id": "852c5eae-8812-11ef-ae56-525400f334e1",
+        "ra": 149.99262220482245,
+        "dec": 2.202243164029005,
+        "data_release": "DESI-DR1",
+        "redshift": 0.629387398869658,
+        "redshift_err": 0.00009443945802824655,
+        "redshift_warning": 0,
+        "specprimary": false,
+        "spectype": "GALAXY",
+        "program": "dark",
+        "survey": "main",
+        "file": 31399,
+        "extra_files": [
+          "zall-pix-iron.fits"
+        ],
+        "file_name": "DESI-DR1-39627841599445149-1.npz",
+        "bytes": 152521,
+        "sha256": "212f4de96b75c6d4b3a755c781f97d9d076b8a7d27f1c7501311ebcb2e95a3d1",
+        "pixels": 7781,
+        "valid_pixels": 7739,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-DR1",
+      {
+        "targetid": "39627841599442403",
+        "specid": "39627841599442403",
+        "sparcl_id": "921e6b40-88f4-11ef-a176-525400f334e1",
+        "ra": 149.88651570205164,
+        "dec": 2.1775118383445697,
+        "data_release": "DESI-DR1",
+        "redshift": 0.18623785609721183,
+        "redshift_err": 0.000011777633938151911,
+        "redshift_warning": 0,
+        "specprimary": false,
+        "spectype": "GALAXY",
+        "program": "bright",
+        "survey": "sv3",
+        "file": 38166,
+        "extra_files": [
+          "zall-pix-iron.fits"
+        ],
+        "file_name": "DESI-DR1-39627841599442403-2.npz",
+        "bytes": 148404,
+        "sha256": "7d5ecf4af793b5e4920f431014674863df17101c0892ecf2cb617befcc0de2e9",
+        "pixels": 7781,
+        "valid_pixels": 7781,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-DR1",
+      {
+        "targetid": "39627841599442369",
+        "specid": "39627841599442369",
+        "sparcl_id": "d9fa0c7f-8812-11ef-a8e9-525400f334e1",
+        "ra": 149.8853962537833,
+        "dec": 2.1771497470278045,
+        "data_release": "DESI-DR1",
+        "redshift": 0.6601238580865142,
+        "redshift_err": 0.000027196537101735126,
+        "redshift_warning": 0,
+        "specprimary": false,
+        "spectype": "GALAXY",
+        "program": "dark",
+        "survey": "main",
+        "file": 31399,
+        "extra_files": [
+          "zall-pix-iron.fits"
+        ],
+        "file_name": "DESI-DR1-39627841599442369-3.npz",
+        "bytes": 151383,
+        "sha256": "d14f241446c0e7bc24f2daa2eef50e229cb259c4a5fe7773bc1d6ae97f24eddd",
+        "pixels": 7781,
+        "valid_pixels": 7718,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-DR1",
+      {
+        "targetid": "39627841599445149",
+        "specid": "39627841599445149",
+        "sparcl_id": "e75e1fca-89a4-11ef-9360-525400f334e1",
+        "ra": 149.99262220482245,
+        "dec": 2.202243164029005,
+        "data_release": "DESI-DR1",
+        "redshift": 0.6292119070746127,
+        "redshift_err": 0.00011052934076337283,
+        "redshift_warning": 0,
+        "specprimary": true,
+        "spectype": "GALAXY",
+        "program": "dark",
+        "survey": "sv3",
+        "file": 41252,
+        "extra_files": [
+          "zall-pix-iron.fits"
+        ],
+        "file_name": "DESI-DR1-39627841599445149-4.npz",
+        "bytes": 151346,
+        "sha256": "16537851416a2c2dc01bf80396514772c53de20c58e92748c1d9e9ef8f8c60d2",
+        "pixels": 7781,
+        "valid_pixels": 7770,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ],
+    [
+      "DESI-DR1",
+      {
+        "targetid": "39627841599442369",
+        "specid": "39627841599442369",
+        "sparcl_id": "fcbf2ced-89a4-11ef-94bc-525400f334e1",
+        "ra": 149.8853962537833,
+        "dec": 2.1771497470278045,
+        "data_release": "DESI-DR1",
+        "redshift": 0.6601880458696818,
+        "redshift_err": 0.00003073712702385275,
+        "redshift_warning": 0,
+        "specprimary": true,
+        "spectype": "GALAXY",
+        "program": "dark",
+        "survey": "sv3",
+        "file": 41252,
+        "extra_files": [
+          "zall-pix-iron.fits"
+        ],
+        "file_name": "DESI-DR1-39627841599442369-5.npz",
+        "bytes": 150943,
+        "sha256": "235adf4231fd31c07cc3057b86e6b3ec39cebd5da9f94e3f4a9457429229c4b3",
+        "pixels": 7781,
+        "valid_pixels": 7781,
+        "lambda_min": 3600,
+        "lambda_max": 9824.000000000524,
+        "arrays": [
+          "flux",
+          "ivar",
+          "mask",
+          "model",
+          "wave_sigma",
+          "wavelength"
+        ]
+      }
+    ]
+  ],
+  "desi_reopened_receipt_sha256": "201c159b9c30ab74e1b3a9ea8b22c20d4c7ae68bde154b4cf30a7b108b5b1a48",
+  "desi_emission_receipt_sha256": "e361aa36bdd8ca7363e622528d1318b1f36dd317b387b3bf66013f96e03fa528",
+  "desi_emission_diagnostics": [
+    {
+      "release": "DESI-EDR",
+      "source_sha256": "6031c6a679477ec382a8150289520a0779a733c27edf827fcbf8550a9297687b",
+      "targetid": "39627841599445149",
+      "reported_spectrum_redshift": 0.6292243156712651,
+      "hypotheses": {
+        "DESI_D10_EDR": {
+          "z": 0.629224315671265,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.3940908069686857,
+                "formal_sigma": 0.7708473237550566,
+                "snr": -0.5112436598325811,
+                "chi2_dof": 1.1541395983356164
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.28877833219939697,
+                "formal_sigma": 0.8877701623114607,
+                "snr": -0.3252850168420996,
+                "chi2_dof": 1.158233275639223
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.20213577271826738,
+                "formal_sigma": 1.0058754682751545,
+                "snr": -0.20095506759388795,
+                "chi2_dof": 1.1599550494021256
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.5321907671013156,
+                "formal_sigma": 0.6796498220102182,
+                "snr": -0.7830367195966313,
+                "chi2_dof": 1.0354812221928307
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.2405104458178057,
+                "formal_sigma": 0.7252782531351145,
+                "snr": -0.3316112744014678,
+                "chi2_dof": 1.0512056117842834
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.10220979679790708,
+                "formal_sigma": 0.7959761947331583,
+                "snr": -0.12840810752157195,
+                "chi2_dof": 1.0541267803853112
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.03894825618618313,
+                "formal_sigma": 0.2780135461988125,
+                "snr": -0.14009481451069483,
+                "chi2_dof": 1.234287176392839
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.1396110867447293,
+                "formal_sigma": 0.3438479412847623,
+                "snr": -0.406025658385747,
+                "chi2_dof": 1.2297487301986263
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.33419419950817786,
+                "formal_sigma": 0.440479498773952,
+                "snr": -0.7587054572083086,
+                "chi2_dof": 1.2169119447133112
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.14725470388403364,
+                "formal_sigma": 0.285292840750005,
+                "snr": 0.5161528186158351,
+                "chi2_dof": 1.0488128700663448
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.11810459918475762,
+                "formal_sigma": 0.3499117637257186,
+                "snr": 0.3375268036925302,
+                "chi2_dof": 1.0535781634711625
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.07066400006494007,
+                "formal_sigma": 0.44760958277144197,
+                "snr": 0.1578697212589,
+                "chi2_dof": 1.0563594601686794
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              }
+            ]
+          }
+        },
+        "DEVILS_AAT_DR1": {
+          "z": 0.717354688174039,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -1.4489029598359686,
+                "formal_sigma": 0.634606619672925,
+                "snr": -2.2831513490715403,
+                "chi2_dof": 1.007041118327967
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -1.6591173800876025,
+                "formal_sigma": 0.7444119665788237,
+                "snr": -2.2287623716106975,
+                "chi2_dof": 1.0134989702663737
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -1.6684096894849563,
+                "formal_sigma": 0.8494311352893011,
+                "snr": -1.964149440927575,
+                "chi2_dof": 1.0426963040245747
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.028260572821124576,
+                "formal_sigma": 0.3378346386803078,
+                "snr": -0.08365208769449925,
+                "chi2_dof": 0.829859948038233
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.01317298066602406,
+                "formal_sigma": 0.4115134807075881,
+                "snr": -0.03201105500450051,
+                "chi2_dof": 0.8300466031673941
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.019927461850537984,
+                "formal_sigma": 0.527211226473563,
+                "snr": 0.037797870853073054,
+                "chi2_dof": 0.8300339790611901
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.45873360315509587,
+                "formal_sigma": 0.2565811329484851,
+                "snr": 1.7878695829408384,
+                "chi2_dof": 1.0960738707723032
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.5536267515362031,
+                "formal_sigma": 0.3186896108068676,
+                "snr": 1.7371973630847735,
+                "chi2_dof": 1.1016558385003141
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.676603015787247,
+                "formal_sigma": 0.41420783689124846,
+                "snr": 1.6334867559854769,
+                "chi2_dof": 1.1125800790105873
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.028401794536447714,
+                "formal_sigma": 0.277065148275189,
+                "snr": -0.10250944484810569,
+                "chi2_dof": 0.7489265651107372
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.09604220422920198,
+                "formal_sigma": 0.3461401956461447,
+                "snr": 0.2774661984861905,
+                "chi2_dof": 0.7468490868288837
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.2611134830090875,
+                "formal_sigma": 0.4489407669344393,
+                "snr": 0.581621234338068,
+                "chi2_dof": 0.7386835940498035
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              }
+            ]
+          }
+        },
+        "OIII_low_alias_of_DEVILS_OII": {
+          "z": 0.2780415713815543,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.8090821550233386,
+                "formal_sigma": 1.3939025386831947,
+                "snr": 0.580443849243341,
+                "chi2_dof": 1.1958249710782816
+              },
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.8392831542886894,
+                "formal_sigma": 1.5526909929739536,
+                "snr": 0.5405345674615943,
+                "chi2_dof": 1.1970340911729718
+              },
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.8596418724812788,
+                "formal_sigma": 1.7856360395728947,
+                "snr": 0.48142054339746415,
+                "chi2_dof": 1.1986668446598847
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.06914223259075916,
+                "formal_sigma": 0.4841119877273932,
+                "snr": -0.1428228061761892,
+                "chi2_dof": 1.0393320973463807
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.15453042742254353,
+                "formal_sigma": 0.5934640007564779,
+                "snr": -0.26038719657058623,
+                "chi2_dof": 1.0378507492784477
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.4219840979443221,
+                "formal_sigma": 0.7556679866698593,
+                "snr": -0.5584252679592222,
+                "chi2_dof": 1.0302245840360278
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.00786560329709958,
+                "formal_sigma": 0.4495251392195909,
+                "snr": 0.017497582695274513,
+                "chi2_dof": 1.3225980656190832
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.23880959219124176,
+                "formal_sigma": 0.5544257373772727,
+                "snr": 0.430733236377044,
+                "chi2_dof": 1.3168097857590935
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.5921804051784864,
+                "formal_sigma": 0.7104561740284733,
+                "snr": 0.8335213723608985,
+                "chi2_dof": 1.3008964495946385
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.6006942456817271,
+                "formal_sigma": 0.42188591995660296,
+                "snr": -1.4238309866883379,
+                "chi2_dof": 1.114181123989969
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.7681873131687993,
+                "formal_sigma": 0.5213727223691753,
+                "snr": -1.4733937550051932,
+                "chi2_dof": 1.1096937965326432
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.8718726300352676,
+                "formal_sigma": 0.6691192070189842,
+                "snr": -1.3030153982869168,
+                "chi2_dof": 1.1244762974425027
+              }
+            ],
+            "Ha": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.31015802629358163,
+                "formal_sigma": 0.2641370982830567,
+                "snr": 1.174231216704015,
+                "chi2_dof": 0.9276727285220088
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.3810933775747416,
+                "formal_sigma": 0.33298561104818625,
+                "snr": 1.1444740100784525,
+                "chi2_dof": 0.9298289219762941
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.39805212083555086,
+                "formal_sigma": 0.43863727195304864,
+                "snr": 0.9074744584818547,
+                "chi2_dof": 0.9450261365684228
+              }
+            ]
+          }
+        },
+        "native_sparcl_redshift": {
+          "z": 0.6292243156712651,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.268913143847,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.39409080696860666,
+                "formal_sigma": 0.7708473237550371,
+                "snr": -0.5112436598324915,
+                "chi2_dof": 1.1541395983356189
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.268913143847,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.28877833219948135,
+                "formal_sigma": 0.8877701623113932,
+                "snr": -0.3252850168422194,
+                "chi2_dof": 1.1582332756392208
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.268913143847,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.20213577271848626,
+                "formal_sigma": 1.0058754682750723,
+                "snr": -0.200955067594122,
+                "chi2_dof": 1.1599550494021231
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.3964953283485
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.5321907671015912,
+                "formal_sigma": 0.6796498220103657,
+                "snr": -0.7830367195968668,
+                "chi2_dof": 1.0354812221928191
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.3964953283485
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.24051044581769976,
+                "formal_sigma": 0.7252782531351758,
+                "snr": -0.33161127440129373,
+                "chi2_dof": 1.0512056117842872
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.3964953283485
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.10220979679753106,
+                "formal_sigma": 0.7959761947331783,
+                "snr": -0.12840810752109633,
+                "chi2_dof": 1.0541267803853152
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902598
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.038948256186052334,
+                "formal_sigma": 0.27801354619880747,
+                "snr": -0.14009481451022693,
+                "chi2_dof": 1.234287176392843
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902598
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.13961108674461148,
+                "formal_sigma": 0.3438479412847568,
+                "snr": -0.4060256583854108,
+                "chi2_dof": 1.229748730198635
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902598
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.3341941995081126,
+                "formal_sigma": 0.4404794987739466,
+                "snr": -0.7587054572081697,
+                "chi2_dof": 1.2169119447133179
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717457
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.14725470388418832,
+                "formal_sigma": 0.28529284075000827,
+                "snr": 0.5161528186163713,
+                "chi2_dof": 1.0488128700663275
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717457
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.11810459918486996,
+                "formal_sigma": 0.3499117637257203,
+                "snr": 0.33752680369284954,
+                "chi2_dof": 1.053578163471156
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717457
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.07066400006502983,
+                "formal_sigma": 0.4476095827714426,
+                "snr": 0.15786972125910032,
+                "chi2_dof": 1.056359460168677
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898743
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898743
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898743
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "release": "DESI-DR1",
+      "source_sha256": "212f4de96b75c6d4b3a755c781f97d9d076b8a7d27f1c7501311ebcb2e95a3d1",
+      "targetid": "39627841599445149",
+      "reported_spectrum_redshift": 0.629387398869658,
+      "hypotheses": {
+        "DESI_D10_EDR": {
+          "z": 0.629224315671265,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.7425680707469338,
+                "formal_sigma": 0.9625640283808443,
+                "snr": -0.7714479752542053,
+                "chi2_dof": 1.2724330131047097
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.7261832215463933,
+                "formal_sigma": 1.1113014893510729,
+                "snr": -0.6534529364938011,
+                "chi2_dof": 1.2768575193760636
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.8260196373252445,
+                "formal_sigma": 1.2604306257371078,
+                "snr": -0.6553471650549454,
+                "chi2_dof": 1.276792278151506
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.2946201881828352,
+                "formal_sigma": 0.6849909851929328,
+                "snr": 0.4301081248534289,
+                "chi2_dof": 0.8687486613641728
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.12891823657784823,
+                "formal_sigma": 0.8199923833112834,
+                "snr": 0.15721882203009271,
+                "chi2_dof": 0.8737572626474354
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.17913497336384754,
+                "formal_sigma": 0.9987096677511151,
+                "snr": -0.17936641563430736,
+                "chi2_dof": 0.8735243078644052
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.3281536838613603,
+                "formal_sigma": 0.41152388113852106,
+                "snr": -0.7974110346974057,
+                "chi2_dof": 1.1588851099308597
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.280045029421716,
+                "formal_sigma": 0.5049201534002317,
+                "snr": -0.5546323067832363,
+                "chi2_dof": 1.169142840009906
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.2497364125710247,
+                "formal_sigma": 0.6415745736141178,
+                "snr": -0.3892554705904406,
+                "chi2_dof": 1.1740208767081284
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.33641184866748497,
+                "formal_sigma": 0.3991379268425371,
+                "snr": -0.842846109185214,
+                "chi2_dof": 0.7543031084949429
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.6244916671588607,
+                "formal_sigma": 0.49854454025946243,
+                "snr": -1.2526296383345215,
+                "chi2_dof": 0.7274690007741486
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.9411547339179794,
+                "formal_sigma": 0.6444887464769553,
+                "snr": -1.4603121296728987,
+                "chi2_dof": 0.7098617974855322
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              }
+            ]
+          }
+        },
+        "DEVILS_AAT_DR1": {
+          "z": 0.717354688174039,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 37,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 1.1269690125625438,
+                "formal_sigma": 0.8526578610884638,
+                "snr": 1.3217130387139187,
+                "chi2_dof": 1.3172812970811245
+              },
+              {
+                "status": "measured",
+                "n_valid": 37,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.4393653823056914,
+                "formal_sigma": 0.9845806354169523,
+                "snr": 0.446246215394667,
+                "chi2_dof": 1.3628045227267809
+              },
+              {
+                "status": "measured",
+                "n_valid": 37,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.09019690199898844,
+                "formal_sigma": 1.1040898855018275,
+                "snr": -0.08169344107159575,
+                "chi2_dof": 1.3684651658573674
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.6994311181200678,
+                "formal_sigma": 0.4292517351372098,
+                "snr": 1.6294194312260506,
+                "chi2_dof": 1.142326472503741
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.9098153445479605,
+                "formal_sigma": 0.549691924885755,
+                "snr": 1.6551368200234187,
+                "chi2_dof": 1.1396867784368598
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 1.2426337725548238,
+                "formal_sigma": 0.7283055738378698,
+                "snr": 1.7061983557350202,
+                "chi2_dof": 1.1343231866832453
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.5093582643884452,
+                "formal_sigma": 0.34862648940665186,
+                "snr": -1.461042920907566,
+                "chi2_dof": 1.123925548869968
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.612870684160365,
+                "formal_sigma": 0.4342391433033083,
+                "snr": -1.4113667402210348,
+                "chi2_dof": 1.1283846220365923
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.86255214275588,
+                "formal_sigma": 0.5660704970080144,
+                "snr": -1.52375392696657,
+                "chi2_dof": 1.1180761859570953
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.2649628500269754,
+                "formal_sigma": 0.4732330024785611,
+                "snr": -0.5598993490294013,
+                "chi2_dof": 1.5523898880921285
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.24469043770305415,
+                "formal_sigma": 0.5526393112286532,
+                "snr": -0.4427669779029058,
+                "chi2_dof": 1.5560600344771995
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.10456447292280596,
+                "formal_sigma": 0.667814540428788,
+                "snr": -0.15657711324414647,
+                "chi2_dof": 1.5614202283624927
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              }
+            ]
+          }
+        },
+        "OIII_low_alias_of_DEVILS_OII": {
+          "z": 0.2780415713815543,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 1.5369701880832594,
+                "formal_sigma": 1.168521101772615,
+                "snr": 1.3153123086538336,
+                "chi2_dof": 1.007877330555269
+              },
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 1.8161148321899194,
+                "formal_sigma": 1.2988242760633426,
+                "snr": 1.398276014438576,
+                "chi2_dof": 1.0017927537104594
+              },
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 2.204070011771259,
+                "formal_sigma": 1.4924854334931106,
+                "snr": 1.4767782400480178,
+                "chi2_dof": 0.9956928035016734
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.2992678747308788,
+                "formal_sigma": 0.6210166416694437,
+                "snr": 0.4818999277159047,
+                "chi2_dof": 0.7057633869452353
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.15687637047111253,
+                "formal_sigma": 0.7611452785083984,
+                "snr": 0.20610568691766715,
+                "chi2_dof": 0.7116930115125099
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.12345209379134182,
+                "formal_sigma": 0.9676444802057093,
+                "snr": 0.12758001137473282,
+                "chi2_dof": 0.7125118519774297
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.1082624860257884,
+                "formal_sigma": 0.5834905480709469,
+                "snr": 0.18554282735806152,
+                "chi2_dof": 1.2041208611230931
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.09872683719713658,
+                "formal_sigma": 0.7201185730283738,
+                "snr": 0.13709802926197626,
+                "chi2_dof": 1.2046093070967336
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.05452645394346619,
+                "formal_sigma": 0.923431068975001,
+                "snr": -0.05904767099074324,
+                "chi2_dof": 1.205087720914799
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 31,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 1.0342420981395724,
+                "formal_sigma": 0.5868218724767283,
+                "snr": 1.7624464026442495,
+                "chi2_dof": 1.285944839814593
+              },
+              {
+                "status": "measured",
+                "n_valid": 31,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.9497105794816618,
+                "formal_sigma": 0.7279238774610494,
+                "snr": 1.3046839221625617,
+                "chi2_dof": 1.3360883107233132
+              },
+              {
+                "status": "measured",
+                "n_valid": 31,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.8173271726423602,
+                "formal_sigma": 0.9400378683793573,
+                "snr": 0.8694619654540592,
+                "chi2_dof": 1.3698824545582506
+              }
+            ],
+            "Ha": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.4420737812382083,
+                "formal_sigma": 0.38112644349028957,
+                "snr": -1.159913694756453,
+                "chi2_dof": 0.7191683886956258
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.4958317922432113,
+                "formal_sigma": 0.47481485981140337,
+                "snr": -1.0442634260439023,
+                "chi2_dof": 0.7271344410803325
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.5870655561166379,
+                "formal_sigma": 0.6203818113101458,
+                "snr": -0.9462971760517135,
+                "chi2_dof": 0.7332284335043794
+              }
+            ]
+          }
+        },
+        "native_sparcl_redshift": {
+          "z": 0.629387398869658,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.876739227912,
+                  6077.411324358966
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.22622187405274163,
+                "formal_sigma": 0.9573488206322773,
+                "snr": -0.2363003632295011,
+                "chi2_dof": 1.2860543397139734
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.876739227912,
+                  6077.411324358966
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.4997787238703061,
+                "formal_sigma": 1.1075320790531358,
+                "snr": -0.4512544000509518,
+                "chi2_dof": 1.282165058874422
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.876739227912,
+                  6077.411324358966
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.7973059367074113,
+                "formal_sigma": 1.2577162309303915,
+                "snr": -0.6339314998881798,
+                "chi2_dof": 1.27694825326955
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7923.18951673551
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.155861402174166,
+                "formal_sigma": 0.8669996598492896,
+                "snr": 0.1797710072934277,
+                "chi2_dof": 0.8723558437054661
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7923.18951673551
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.14978937737544637,
+                "formal_sigma": 0.9724742696761169,
+                "snr": 0.1540291420001619,
+                "chi2_dof": 0.872624363657903
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7923.18951673551
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.062473314095052676,
+                "formal_sigma": 1.1064910114628534,
+                "snr": -0.056460751554103336,
+                "chi2_dof": 0.8732661499116297
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8082.2421676761705
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.45276605127599384,
+                "formal_sigma": 0.3985062754003272,
+                "snr": -1.1361578956847265,
+                "chi2_dof": 1.128581261768244
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8082.2421676761705
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.4271547151783168,
+                "formal_sigma": 0.493664755094992,
+                "snr": -0.865272861328986,
+                "chi2_dof": 1.1455236879986908
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8082.2421676761705
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.44307300702499114,
+                "formal_sigma": 0.6329380466452537,
+                "snr": -0.7000258704203364,
+                "chi2_dof": 1.1536068412891498
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8160.3631465149765
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.23942018630558906,
+                "formal_sigma": 0.40265975258017506,
+                "snr": -0.5945967650638667,
+                "chi2_dof": 0.7683148701108931
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8160.3631465149765
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.5572353631444995,
+                "formal_sigma": 0.4976183022499553,
+                "snr": -1.11980479943159,
+                "chi2_dof": 0.7401768239919677
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8160.3631465149765
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.9155484465208695,
+                "formal_sigma": 0.6397668144746993,
+                "snr": -1.431065859945564,
+                "chi2_dof": 0.7153647394084768
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10696.292812493746
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10696.292812493746
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10696.292812493746
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "release": "DESI-DR1",
+      "source_sha256": "16537851416a2c2dc01bf80396514772c53de20c58e92748c1d9e9ef8f8c60d2",
+      "targetid": "39627841599445149",
+      "reported_spectrum_redshift": 0.6292119070746127,
+      "hypotheses": {
+        "DESI_D10_EDR": {
+          "z": 0.629224315671265,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.5462892128050614,
+                "formal_sigma": 0.771576094043191,
+                "snr": -0.7080172869825608,
+                "chi2_dof": 1.00880492596666
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.5444529920075943,
+                "formal_sigma": 0.888796494887656,
+                "snr": -0.6125732888679014,
+                "chi2_dof": 1.0121218323990735
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.2689131438465,
+                  6076.80304441436
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.5292552796165889,
+                "formal_sigma": 1.0072175544249737,
+                "snr": -0.5254627238092011,
+                "chi2_dof": 1.0147306471391118
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.5937495732268224,
+                "formal_sigma": 0.6471612616687821,
+                "snr": -0.9174677292886301,
+                "chi2_dof": 1.034822050702385
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.3157133757470663,
+                "formal_sigma": 0.6959957398172856,
+                "snr": -0.45361394859966836,
+                "chi2_dof": 1.0546964700749428
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.396495328347
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.1380298993305439,
+                "formal_sigma": 0.7720605564341266,
+                "snr": -0.17878118261610845,
+                "chi2_dof": 1.0601278107970231
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.07553305207061141,
+                "formal_sigma": 0.2761404539406504,
+                "snr": -0.2735312808852171,
+                "chi2_dof": 1.2458768140213567
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.16057026780793093,
+                "formal_sigma": 0.3413600152427605,
+                "snr": -0.4703839367177796,
+                "chi2_dof": 1.2413005113245004
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.433226902597
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.34030087490131117,
+                "formal_sigma": 0.4370928750169786,
+                "snr": -0.7785550722786145,
+                "chi2_dof": 1.22927279405423
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.1796221906071171,
+                "formal_sigma": 0.2828967297612402,
+                "snr": 0.6349390845158056,
+                "chi2_dof": 0.9140334775537816
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.14861296137572935,
+                "formal_sigma": 0.3470605817417619,
+                "snr": 0.42820466856218237,
+                "chi2_dof": 0.9209018651433853
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.546386717456
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.10398902091972473,
+                "formal_sigma": 0.44406093724062884,
+                "snr": 0.23417736666032143,
+                "chi2_dof": 0.924918121365963
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.222234898742
+                ]
+              }
+            ]
+          }
+        },
+        "DEVILS_AAT_DR1": {
+          "z": 0.717354688174039,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -1.513471778443432,
+                "formal_sigma": 0.6321600117617813,
+                "snr": -2.3941276738234403,
+                "chi2_dof": 0.9633217201411767
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -1.8063723390526003,
+                "formal_sigma": 0.7418617884167945,
+                "snr": -2.434917618425361,
+                "chi2_dof": 0.9581381283003615
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6400.7389194559555,
+                  6405.518317553144
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -1.9033630861620658,
+                "formal_sigma": 0.8466672781661494,
+                "snr": -2.2480650135489837,
+                "chi2_dof": 0.9811651678628673
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.06689088146716919,
+                "formal_sigma": 0.33474668160025584,
+                "snr": 0.19982537585554982,
+                "chi2_dof": 0.844360878929791
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.07834998363795084,
+                "formal_sigma": 0.4079477292093437,
+                "snr": 0.192058879184849,
+                "chi2_dof": 0.8444559904223558
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8350.946295090136
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.11165031137849238,
+                "formal_sigma": 0.5225924164775978,
+                "snr": 0.2136470179399906,
+                "chi2_dof": 0.8441822893223274
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.482888729094314,
+                "formal_sigma": 0.2539832910832047,
+                "snr": 1.9012617996831929,
+                "chi2_dof": 1.0644943347312417
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.5563377045950484,
+                "formal_sigma": 0.31550676018995977,
+                "snr": 1.7633146885983981,
+                "chi2_dof": 1.0802917641033576
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8518.585872976244
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.6454097289175148,
+                "formal_sigma": 0.410249833009254,
+                "snr": 1.573211436025024,
+                "chi2_dof": 1.1001131537466995
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.039600090117777015,
+                "formal_sigma": 0.27447917013829715,
+                "snr": -0.14427357127983298,
+                "chi2_dof": 0.8705879192362874
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.11481200254837254,
+                "formal_sigma": 0.34274842578166226,
+                "snr": 0.33497455834125445,
+                "chi2_dof": 0.8677318851310976
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8600.924443500748
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.32257217680095984,
+                "formal_sigma": 0.44432168950268364,
+                "snr": 0.7259879146615721,
+                "chi2_dof": 0.8547678070842618
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  11273.763759534177
+                ]
+              }
+            ]
+          }
+        },
+        "OIII_low_alias_of_DEVILS_OII": {
+          "z": 0.2780415713815543,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.30486355311111557,
+                "formal_sigma": 1.4016944415165302,
+                "snr": 0.21749644150780512,
+                "chi2_dof": 1.089405063687637
+              },
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.23510328351427534,
+                "formal_sigma": 1.5636335577343683,
+                "snr": 0.150357020896206,
+                "chi2_dof": 1.090072562831847
+              },
+              {
+                "status": "measured",
+                "n_valid": 40,
+                "wavelengths_a": [
+                  4763.37851636362,
+                  4766.935306056775
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.30570093884831107,
+                "formal_sigma": 1.7984750514132832,
+                "snr": 0.16997785908016028,
+                "chi2_dof": 1.08990269151172
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.06811149455598563,
+                "formal_sigma": 0.48417207156189496,
+                "snr": -0.14067621524774065,
+                "chi2_dof": 1.1607669092217212
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.139096486839608,
+                "formal_sigma": 0.5934990573637188,
+                "snr": -0.23436682015547736,
+                "chi2_dof": 1.1596688464450535
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6214.707188325657
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.37129933599783155,
+                "formal_sigma": 0.7556925050715503,
+                "snr": -0.49133653371707886,
+                "chi2_dof": 1.1538412282270747
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.05880469093987151,
+                "formal_sigma": 0.44772280624391153,
+                "snr": 0.13134173671697158,
+                "chi2_dof": 1.3078589021206617
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.30156319057858183,
+                "formal_sigma": 0.5520674651270467,
+                "snr": 0.5462433663052094,
+                "chi2_dof": 1.2990735532635176
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6339.463216316067
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.6370522215678917,
+                "formal_sigma": 0.7073498463172551,
+                "snr": 0.9006183077364605,
+                "chi2_dof": 1.2830506932323413
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.6079828239461531,
+                "formal_sigma": 0.4202678949024296,
+                "snr": -1.4466554103241787,
+                "chi2_dof": 1.0929595658620403
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.8320759318755838,
+                "formal_sigma": 0.5194009934008413,
+                "snr": -1.6019914140469105,
+                "chi2_dof": 1.0781606716601717
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  6400.7389194559555
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -1.0674067211870581,
+                "formal_sigma": 0.6666715673712256,
+                "snr": -1.6010983120158917,
+                "chi2_dof": 1.078250068095793
+              }
+            ],
+            "Ha": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.3391274354062489,
+                "formal_sigma": 0.2614347120312577,
+                "snr": 1.2971783003540178,
+                "chi2_dof": 1.004370392643728
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.4307329444205358,
+                "formal_sigma": 0.32945754160239216,
+                "snr": 1.3074004690424372,
+                "chi2_dof": 1.003538378783008
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8389.844479907064
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.47003878553220235,
+                "formal_sigma": 0.43381987091328106,
+                "snr": 1.0834883716660395,
+                "chi2_dof": 1.0202680329991596
+              }
+            ]
+          }
+        },
+        "native_sparcl_redshift": {
+          "z": 0.6292119070746127,
+          "lines": {
+            "OII_doublet": [
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.222665162532,
+                  6076.756761899921
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.5495299438563568,
+                "formal_sigma": 0.7713605893742446,
+                "snr": -0.712416412539504,
+                "chi2_dof": 1.0086404873827255
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.222665162532,
+                  6076.756761899921
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.5333634198034429,
+                "formal_sigma": 0.8888443917678283,
+                "snr": -0.6000638860336769,
+                "chi2_dof": 1.0125210262651947
+              },
+              {
+                "status": "measured",
+                "n_valid": 41,
+                "wavelengths_a": [
+                  6072.222665162532,
+                  6076.756761899921
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.5084992593774789,
+                "formal_sigma": 1.007465041369203,
+                "snr": -0.5047314184583508,
+                "chi2_dof": 1.0152926805426383
+              }
+            ],
+            "Hb": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.336156293578
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.58155113375141,
+                "formal_sigma": 0.6424340685412621,
+                "snr": -0.9052308434885848,
+                "chi2_dof": 1.0355190555237281
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.336156293578
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.31706510850127184,
+                "formal_sigma": 0.6939526799012339,
+                "snr": -0.4568973039291351,
+                "chi2_dof": 1.0546030472007704
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  7922.336156293578
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.1480513026825737,
+                "formal_sigma": 0.7713037127613087,
+                "snr": -0.19194942307815696,
+                "chi2_dof": 1.0599752523669477
+              }
+            ],
+            "OIII_4960": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.371676602666
+                ],
+                "sigma_template_a": 1.25,
+                "flux": -0.08556357463128997,
+                "formal_sigma": 0.2765214408005391,
+                "snr": -0.309428355297081,
+                "chi2_dof": 1.2452228594763834
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.371676602666
+                ],
+                "sigma_template_a": 1.75,
+                "flux": -0.16962665286586862,
+                "formal_sigma": 0.3417621990915501,
+                "snr": -0.49632947504656477,
+                "chi2_dof": 1.2405167019533163
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8081.371676602666
+                ],
+                "sigma_template_a": 2.5,
+                "flux": -0.34564096856370163,
+                "formal_sigma": 0.43747946299424445,
+                "snr": -0.7900735869931543,
+                "chi2_dof": 1.2287081605450594
+              }
+            ],
+            "OIII_5008": [
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.484241487358
+                ],
+                "sigma_template_a": 1.25,
+                "flux": 0.16839275123783182,
+                "formal_sigma": 0.28265682512953905,
+                "snr": 0.5957498148529015,
+                "chi2_dof": 0.9155406587771722
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.484241487358
+                ],
+                "sigma_template_a": 1.75,
+                "flux": 0.14140416691092614,
+                "formal_sigma": 0.346931488549685,
+                "snr": 0.4075852771452173,
+                "chi2_dof": 0.9214404113944137
+              },
+              {
+                "status": "measured",
+                "n_valid": 35,
+                "wavelengths_a": [
+                  8159.484241487358
+                ],
+                "sigma_template_a": 2.5,
+                "flux": 0.09963283540457266,
+                "formal_sigma": 0.44401121247611625,
+                "snr": 0.22439261127877935,
+                "chi2_dof": 0.925058339961571
+              }
+            ],
+            "Ha": [
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.140777301072
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.140777301072
+                ]
+              },
+              {
+                "status": "insufficient wavelength/valid coverage",
+                "n_valid": 0,
+                "wavelengths_a": [
+                  10695.140777301072
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "verified_absorption_summary": {
+    "job": 146291540239,
+    "lega": [
+      {
+        "OBJECT": 120120,
+        "SPECT_ID": "M8_120120",
+        "RAJ2000": 149.99264526367188,
+        "DECJ2000": 2.202234983444214,
+        "Filename": "legac_M8_120120_v3.0.fits",
+        "FLAG_PRIMARY": 1,
+        "Z": 0.6290000081062317,
+        "SIGMA_STARS_PRIME": 235.10000610351562,
+        "SIGMA_STARS_PRIME_ERR": 6.800000190734863,
+        "SIGMA_GAS_PRIME": 218.5,
+        "SIGMA_GAS_PRIME_ERR": 17.399999618530273,
+        "FLAG_MORPH": 0,
+        "FLAG_SPEC": 0,
+        "SN": 30.299999237060547,
+        "SN_RF_4000": 29.700000762939453,
+        "OII_3727_FLUX": 273.056396484375,
+        "OII_3727_ERR": 18.278900146484375,
+        "OIII_4959_FLUX": 46.26810073852539,
+        "OIII_4959_ERR": 16.38559913635254,
+        "OIII_5007_FLUX": 134.20919799804688,
+        "OIII_5007_ERR": 17.703699111938477,
+        "LICK_D4000_N": 1.8768999576568604,
+        "LICK_D4000_N_ERR": 0.031300000846385956,
+        "LICK_HD_A": -1.40339994430542,
+        "LICK_HD_A_ERR": 0.28850001096725464,
+        "LICK_HG_A": -3.678800106048584,
+        "LICK_HG_A_ERR": 0.31630000472068787,
+        "LICK_G4300": 4.838399887084961,
+        "LICK_G4300_ERR": 0.2685000002384186,
+        "LICK_HB": 1.6944999694824219,
+        "LICK_HB_ERR": 0.36340001225471497
+      }
+    ],
+    "abs": {
+      "pixels": 6166,
+      "usable": 4005,
+      "wavelength_limits": [
+        5800.2998046875,
+        9499.2998046875
+      ],
+      "fits_sha256": "4f8d32cec5e9984af9cc0adda83ec41546a6d496321f7796eabf39f87ef648cc",
+      "fits_specreference": "TOPOCENT",
+      "tests": {
+        "LEGA_C_catalogue": {
+          "Ca_K_3935": {
+            "0": [
+              -11.233673418724958,
+              -13.371674750649126,
+              -14.427302470165774
+            ],
+            "2": [
+              -7.157234156286928,
+              -9.975843724931995,
+              -11.344618639079384
+            ],
+            "-2": [
+              -13.621486887478467,
+              -15.527721556571205,
+              -16.22150175298032
+            ]
+          },
+          "Ca_H_3970": {
+            "0": [
+              -13.459618290183274,
+              -16.760015241763703,
+              -18.075592014621634
+            ],
+            "2": [
+              -10.819418728933751,
+              -13.406106700414867,
+              -14.529007328665639
+            ],
+            "-2": [
+              -15.210057760082968,
+              -18.231361387615824,
+              -19.329948977653643
+            ]
+          },
+          "G_4306": {
+            "0": [
+              -8.764843136059678,
+              -9.942024416395723,
+              -10.611081780232261
+            ],
+            "2": [
+              -12.839639971536469,
+              -13.995535725824862,
+              -14.371509073774247
+            ],
+            "-2": [
+              -4.065724079881274,
+              -6.677654047630997,
+              -8.242853978106274
+            ]
+          },
+          "H_delta_4103": {
+            "0": [
+              -8.26368538322409,
+              -10.028267762692668,
+              -10.802872321747703
+            ],
+            "2": [
+              -3.940875482093772,
+              -5.24682927763992,
+              -6.01866659665504
+            ],
+            "-2": [
+              -11.119658769662252,
+              -12.887548629347751,
+              -13.373338957519117
+            ]
+          },
+          "H_gamma_4342": {
+            "0": [
+              -7.443142987670476,
+              -8.698778061846454,
+              -9.077581021144642
+            ],
+            "2": [
+              -2.9467286954976286,
+              -4.415977098389581,
+              -5.056347270935939
+            ],
+            "-2": [
+              -9.947405813741268,
+              -10.425885552623797,
+              -10.164484647703624
+            ]
+          }
+        },
+        "AAT_DR1": {
+          "Ca_K_3935": {
+            "0": [
+              -0.20225956847475846,
+              -1.6399951342892847,
+              -2.42138153493903
+            ],
+            "2": [
+              -0.5426189530783961,
+              -1.0783142675285449,
+              -1.628171392962554
+            ],
+            "-2": [
+              -1.5544516933787793,
+              -2.5734710317324976,
+              -3.094813934021411
+            ]
+          },
+          "Ca_H_3970": {
+            "0": [
+              2.0048262550513662,
+              2.4941727686527053,
+              2.6548876029387496
+            ],
+            "2": [
+              1.9921553086408896,
+              2.2836949110801132,
+              2.2910517917298723
+            ],
+            "-2": [
+              1.5254261876803255,
+              1.9073526098366154,
+              2.0958047594138045
+            ]
+          },
+          "G_4306": {
+            "0": [
+              4.7187632050567965,
+              5.301409018534247,
+              5.392209708360012
+            ],
+            "2": [
+              4.049661648176996,
+              4.755353946440875,
+              5.054445653337396
+            ],
+            "-2": [
+              3.9294639284251947,
+              3.8740619482712444,
+              3.5296446178614818
+            ]
+          },
+          "H_delta_4103": {
+            "0": [
+              -8.33900320714996,
+              -9.516614425016577,
+              -9.826034295638786
+            ],
+            "2": [
+              -5.06882834585037,
+              -5.950186840421595,
+              -6.319358868777462
+            ],
+            "-2": [
+              -10.033831993052633,
+              -11.594187751641725,
+              -11.900087457510852
+            ]
+          },
+          "H_gamma_4342": {
+            "0": [
+              0.7972940242990931,
+              1.090158960562779,
+              1.300723699937522
+            ],
+            "2": [
+              -0.3047062841069342,
+              -0.6561005816162444,
+              -0.9007325353571164
+            ],
+            "-2": [
+              1.8654725548278412,
+              2.8316872316980968,
+              3.411446349189646
+            ]
+          }
+        },
+        "AAT_OIII_low_alias": {
+          "Ca_K_3935": {
+            "0": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "-2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ]
+          },
+          "Ca_H_3970": {
+            "0": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "-2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ]
+          },
+          "G_4306": {
+            "0": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "-2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ]
+          },
+          "H_delta_4103": {
+            "0": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "-2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ]
+          },
+          "H_gamma_4342": {
+            "0": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ],
+            "-2": [
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage",
+              "insufficient wavelength/valid coverage"
+            ]
+          }
+        }
+      }
+    },
+    "desi": [
+      {
+        "release": "DESI-EDR",
+        "survey": "sv3",
+        "sha256": "6031c6a679477ec382a8150289520a0779a733c27edf827fcbf8550a9297687b",
+        "z": 0.6292243156712651,
+        "tests": {
+          "LEGA_C_catalogue": {
+            "Ca_K_3935": {
+              "0": [
+                -0.16583951264377836,
+                -1.0454211173146617,
+                -1.6630222238058456
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                -1.3450551015923324,
+                -1.7994843746521394,
+                -1.9459009056970238
+              ]
+            },
+            "G_4306": {
+              "0": [
+                1.9028321631933451,
+                1.8829107515224068,
+                1.6108568347720877
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                -0.8938175375441423,
+                -0.9764957449807949,
+                -0.9987138953604795
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                -2.894924027304104,
+                -3.2547919453802696,
+                -3.2479455762819827
+              ]
+            }
+          },
+          "AAT_DR1": {
+            "Ca_K_3935": {
+              "0": [
+                -0.2950884019509879,
+                -0.6092580257913277,
+                -0.8111838042482122
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                -0.07569206394688337,
+                -0.09174722093700476,
+                0.01425138763189316
+              ]
+            },
+            "G_4306": {
+              "0": [
+                2.2058870740620846,
+                2.0148086026503154,
+                1.606766724706391
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                0.04665548311692589,
+                0.3237152743146766,
+                0.5674852231077068
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                0.3382488099896805,
+                0.2632586639484401,
+                0.19747975811576612
+              ]
+            }
+          },
+          "AAT_OIII_low_alias": {
+            "Ca_K_3935": {
+              "0": [
+                0.5150762333605128,
+                0.6923951091383077,
+                0.8762077117451416
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                0.7095780976992577,
+                1.0437752215538443,
+                1.1916256852071287
+              ]
+            },
+            "G_4306": {
+              "0": [
+                0.23615584879897059,
+                0.08151596883845154,
+                -0.11394689616319324
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                -0.7959614204955745,
+                -0.4615454671825507,
+                -0.38540938270100267
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                0.4212273132437272,
+                0.43062740293892066,
+                0.45605498398294064
+              ]
+            }
+          }
+        }
+      },
+      {
+        "release": "DESI-DR1",
+        "survey": "main",
+        "sha256": "212f4de96b75c6d4b3a755c781f97d9d076b8a7d27f1c7501311ebcb2e95a3d1",
+        "z": 0.629387398869658,
+        "tests": {
+          "LEGA_C_catalogue": {
+            "Ca_K_3935": {
+              "0": [
+                -0.5571406126615069,
+                -1.2148104086344522,
+                -1.7824544634757364
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                -1.8910395491503076,
+                -2.455533412922153,
+                -2.841311127689296
+              ]
+            },
+            "G_4306": {
+              "0": [
+                0.3234881711408843,
+                -0.37145473332915063,
+                -0.502280580231587
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                0.481961127909547,
+                0.8167349337254544,
+                0.8030587823246452
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                -2.120248370804099,
+                -1.8987369948977413,
+                -1.632280509330457
+              ]
+            }
+          },
+          "AAT_DR1": {
+            "Ca_K_3935": {
+              "0": [
+                -0.28076738325063544,
+                -0.06683523821967227,
+                0.04991868652376684
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                1.4853796288570345,
+                1.2742662853830702,
+                1.081386074043512
+              ]
+            },
+            "G_4306": {
+              "0": [
+                0.5419035161783438,
+                0.27027621860414225,
+                0.04427002627976409
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                -0.23116679984031385,
+                -0.6752849668829867,
+                -0.6639293684289937
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                1.2435570654334656,
+                1.4221510864598934,
+                1.604151180091405
+              ]
+            }
+          },
+          "AAT_OIII_low_alias": {
+            "Ca_K_3935": {
+              "0": [
+                2.0042203028890277,
+                2.4470547513486793,
+                2.551157235746963
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                -0.08566715366579285,
+                -0.526216769655699,
+                -0.7092787797029904
+              ]
+            },
+            "G_4306": {
+              "0": [
+                0.07358846460170397,
+                0.4599013907465398,
+                0.6022103022637038
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                -0.3640277142672927,
+                -0.23314881080651936,
+                -0.2933626973266056
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                -0.8599085641543597,
+                -0.4863074254919824,
+                -0.2696131920443923
+              ]
+            }
+          }
+        }
+      },
+      {
+        "release": "DESI-DR1",
+        "survey": "sv3",
+        "sha256": "16537851416a2c2dc01bf80396514772c53de20c58e92748c1d9e9ef8f8c60d2",
+        "z": 0.6292119070746127,
+        "tests": {
+          "LEGA_C_catalogue": {
+            "Ca_K_3935": {
+              "0": [
+                0.21013212728871566,
+                -0.5516717698986578,
+                -1.1227895207843304
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                -1.2443135805301695,
+                -1.7408403927825213,
+                -1.883050655029321
+              ]
+            },
+            "G_4306": {
+              "0": [
+                1.3384170314258312,
+                1.1456807300017218,
+                0.8953718062457849
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                -0.9578957718714626,
+                -0.8429719064456174,
+                -0.7765355166052988
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                -2.58787748970384,
+                -2.997957166145963,
+                -3.077870832604065
+              ]
+            }
+          },
+          "AAT_DR1": {
+            "Ca_K_3935": {
+              "0": [
+                -0.3598732870622211,
+                -0.6766042506169245,
+                -0.8968383983919185
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                -0.2348970485315053,
+                -0.1588662650300782,
+                -0.017450297642662132
+              ]
+            },
+            "G_4306": {
+              "0": [
+                2.3289365240799995,
+                1.9753612409168446,
+                1.4936668456097668
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                0.2138865672270393,
+                0.4727355026033237,
+                0.7386555270484609
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                -0.019601827605989237,
+                -0.0634018127599154,
+                -0.09741030969370798
+              ]
+            }
+          },
+          "AAT_OIII_low_alias": {
+            "Ca_K_3935": {
+              "0": [
+                0.30178383383673046,
+                0.6875269331118471,
+                0.9434920983794651
+              ]
+            },
+            "Ca_H_3970": {
+              "0": [
+                0.9895536343033892,
+                1.279360430674746,
+                1.3896615873923281
+              ]
+            },
+            "G_4306": {
+              "0": [
+                0.8802504910836647,
+                0.4356897714185301,
+                0.09187670475650345
+              ]
+            },
+            "H_delta_4103": {
+              "0": [
+                -0.8177155052068292,
+                -0.5426438999064347,
+                -0.42190500718218626
+              ]
+            },
+            "H_gamma_4342": {
+              "0": [
+                0.5942097441572689,
+                0.7370147561551782,
+                0.7931442134610007
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "denials": {
+      "102801921": {
+        "title": "\n    \n        Download product &middot; DC \n    \n",
+        "response_text": "window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'UA-50431285-2'); Download product · DC window.jQuery || document.write(' ') 403 Forbidden You do not have access to this page Back to Data Central • Documentation • Conta",
+        "html": true,
+        "on_disk_is_calibrated_spectrum": false
+      },
+      "103087126": {
+        "title": "\n    \n        Download product &middot; DC \n    \n",
+        "response_text": "window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'UA-50431285-2'); Download product · DC window.jQuery || document.write(' ') 403 Forbidden You do not have access to this page Back to Data Central • Documentation • Conta",
+        "html": true,
+        "on_disk_is_calibrated_spectrum": false
+      }
+    },
+    "sha": "49a331b3fcc20f1cbe0436af0cb83dd0db0c1121cc124c1fb46609de381bcd29"
+  }
+}

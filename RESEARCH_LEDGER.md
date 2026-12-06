@@ -7,6 +7,9 @@ Updated 2026-12-06 UTC · public astronomical data only · evidence is not disco
 ### In-field DEVILS COSMOS follow-through
 - [DEVILS input provenance](docs/webb-external-labels-v1/DEVILS-WEBB-PROVENANCE.md): joined all 57 published blended-spectrum positions to the Webb release. Ten positions have a center within 2″, including two author-identified occulting pairs. Eleven selected original PNGs verified by SHA-256, CRC and full RGB decode. Exact component correspondence and physical labels are unverified. Zero labels, splits, fit or scores.
 
+### DEVILS spectroscopic follow-through
+- [Exact archive crosswalk and spectrum checks](docs/webb-external-labels-v1/DEVILS-REDSHIFT-CROSSWALK.md): verified both DEVILS UIDs and original ESO/LEGA-C and DESI spectra. LEGA-C confirms z=0.629 at the conflicting DEVILS z=0.717 aperture. The other matched DEVILS spectrum remains at z=0.4396 without an independently assigned component. The two calibrated AAT files are access denied. Neither system enters training; no labels, fit, or scoring.
+
 ## 2026-12-06, 1:30 p.m. PST checkpoint — cross-check published model evidence
 - [COWLS I model and release bytes](docs/webb-external-labels-v1/COWLS-HIGH-TIER-RELEASE-EVIDENCE.md): 22 published positions, 17 model text packages verified, 14 nearby original author PNGs decoded and hashed, including 10 with COWLS fits. Two S10 entries lie 2.305″ and 3.604″ from Dima Grade A centers, unresolved as physical associations. No scientific labels, splits, fit or scores. Verified owner Lightfield edits preserved; no new owner research instructions.
 
