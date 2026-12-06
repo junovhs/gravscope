@@ -1,0 +1,385 @@
+{
+  "exact_original_receipt_sha256": "371dcec24a82abd5802dff6957ab78856198b9d06eb055dec7b5cf807f72be52",
+  "tolerances": {
+    "angle_deg": 1.5,
+    "center_arcsec": 0.06,
+    "scale_ratio": 0.02,
+    "parity_required": true
+  },
+  "reference_field_count": 1,
+  "rows": [
+    {
+      "band": "F115W",
+      "case": 0,
+      "truth_angle_scale_dx_dy_parity": [
+        23.7,
+        1.024,
+        0.15,
+        -0.33,
+        1
+      ],
+      "result": {
+        "fit_objective": 0.9956367654625794,
+        "heldout_hp": 0.9978895330630771,
+        "heldout_n": 1134,
+        "params": [
+          23.75,
+          1.025,
+          0.15,
+          -0.33125,
+          1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.05000000000001137,
+        "scale_error": 0.0009999999999998899,
+        "center_error_arcsec": 0.0012499999999999734,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8"
+    },
+    {
+      "band": "F115W",
+      "case": 1,
+      "truth_angle_scale_dx_dy_parity": [
+        -61.4,
+        0.963,
+        -0.43,
+        0.27,
+        -1
+      ],
+      "result": {
+        "fit_objective": 0.9955940963808145,
+        "heldout_hp": 0.99558499604281,
+        "heldout_n": 1134,
+        "params": [
+          -61.25,
+          0.9625,
+          -0.43125,
+          0.26875,
+          -1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.15000000000000568,
+        "scale_error": 0.0004999999999999449,
+        "center_error_arcsec": 0.0017677669529664096,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8"
+    },
+    {
+      "band": "F115W",
+      "case": 2,
+      "truth_angle_scale_dx_dy_parity": [
+        97.8,
+        1.051,
+        0.39,
+        0.18,
+        1
+      ],
+      "result": {
+        "fit_objective": 0.9963280702293572,
+        "heldout_hp": 0.9952865768759702,
+        "heldout_n": 1134,
+        "params": [
+          97.8125,
+          1.05,
+          0.3875,
+          0.18125,
+          1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.012499999999988631,
+        "scale_error": 0.0009999999999998899,
+        "center_error_arcsec": 0.0027950849718747397,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8"
+    },
+    {
+      "band": "F115W",
+      "case": 3,
+      "truth_angle_scale_dx_dy_parity": [
+        138.2,
+        0.942,
+        -0.19,
+        -0.46,
+        -1
+      ],
+      "result": {
+        "fit_objective": 0.9940936891059532,
+        "heldout_hp": 0.9831246190410513,
+        "heldout_n": 1134,
+        "params": [
+          138.125,
+          0.940625,
+          -0.19375,
+          -0.45625,
+          -1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.07499999999998863,
+        "scale_error": 0.001374999999999904,
+        "center_error_arcsec": 0.005303300858899131,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8"
+    },
+    {
+      "band": "F115W",
+      "case": 4,
+      "truth_angle_scale_dx_dy_parity": [
+        -143.7,
+        1.071,
+        0.25,
+        -0.37,
+        -1
+      ],
+      "result": {
+        "fit_objective": 0.9948043825755547,
+        "heldout_hp": 0.999249595348888,
+        "heldout_n": 1134,
+        "params": [
+          -143.75,
+          1.071875,
+          0.25,
+          -0.36875,
+          -1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.05000000000001137,
+        "scale_error": 0.0008749999999999591,
+        "center_error_arcsec": 0.0012499999999999734,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8"
+    },
+    {
+      "band": "F115W",
+      "case": 5,
+      "truth_angle_scale_dx_dy_parity": [
+        170.1,
+        0.989,
+        -0.29,
+        0.28,
+        1
+      ],
+      "result": {
+        "fit_objective": 0.9952540068083029,
+        "heldout_hp": 0.9876758266560924,
+        "heldout_n": 1134,
+        "params": [
+          170,
+          0.9875,
+          -0.29375,
+          0.28125,
+          1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.09999999999999432,
+        "scale_error": 0.0014999999999999458,
+        "center_error_arcsec": 0.003952847075210496,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "5119744902ff7d4be2d7b5b1771b24c23625aa187265321f274725c0ebf1e3a8"
+    },
+    {
+      "band": "F277W",
+      "case": 6,
+      "truth_angle_scale_dx_dy_parity": [
+        -17.3,
+        1.028,
+        0.21,
+        0.37,
+        -1
+      ],
+      "result": {
+        "fit_objective": 0.995983471776056,
+        "heldout_hp": 0.9922586294232942,
+        "heldout_n": 1134,
+        "params": [
+          -17.1875,
+          1.028125,
+          0.20625,
+          0.375,
+          -1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.11250000000001137,
+        "scale_error": 0.00012499999999993072,
+        "center_error_arcsec": 0.0062500000000000056,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    },
+    {
+      "band": "F277W",
+      "case": 7,
+      "truth_angle_scale_dx_dy_parity": [
+        38.2,
+        0.958,
+        -0.42,
+        -0.13,
+        1
+      ],
+      "result": {
+        "fit_objective": 0.9978722938435147,
+        "heldout_hp": 0.9897040986497546,
+        "heldout_n": 1134,
+        "params": [
+          38.125,
+          0.959375,
+          -0.41875,
+          -0.13125,
+          1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.07499999999998863,
+        "scale_error": 0.001375000000000015,
+        "center_error_arcsec": 0.0017677669529663508,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    },
+    {
+      "band": "F277W",
+      "case": 8,
+      "truth_angle_scale_dx_dy_parity": [
+        71.8,
+        1.061,
+        -0.11,
+        0.39,
+        1
+      ],
+      "result": {
+        "fit_objective": 0.9941096173926737,
+        "heldout_hp": 0.9983367508748022,
+        "heldout_n": 1134,
+        "params": [
+          71.875,
+          1.0625,
+          -0.1125,
+          0.39375,
+          1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.07499999999998863,
+        "scale_error": 0.0015000000000000568,
+        "center_error_arcsec": 0.004506939094329967,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    },
+    {
+      "band": "F277W",
+      "case": 9,
+      "truth_angle_scale_dx_dy_parity": [
+        -112.4,
+        0.939,
+        0.37,
+        -0.26,
+        -1
+      ],
+      "result": {
+        "fit_objective": 0.996837318598129,
+        "heldout_hp": 0.9977394679481116,
+        "heldout_n": 1134,
+        "params": [
+          -112.5,
+          0.940625,
+          0.36875,
+          -0.25625,
+          -1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.09999999999999432,
+        "scale_error": 0.0016250000000000986,
+        "center_error_arcsec": 0.003952847075210496,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    },
+    {
+      "band": "F277W",
+      "case": 10,
+      "truth_angle_scale_dx_dy_parity": [
+        146.3,
+        1.077,
+        -0.18,
+        -0.2,
+        1
+      ],
+      "result": {
+        "fit_objective": 0.9932073541595654,
+        "heldout_hp": 0.9918187604023218,
+        "heldout_n": 1134,
+        "params": [
+          146.25,
+          1.075,
+          -0.18125,
+          -0.2,
+          1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.05000000000001137,
+        "scale_error": 0.0020000000000000018,
+        "center_error_arcsec": 0.0012500000000000011,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    },
+    {
+      "band": "F277W",
+      "case": 11,
+      "truth_angle_scale_dx_dy_parity": [
+        -162.9,
+        0.983,
+        0.3,
+        0.31,
+        -1
+      ],
+      "result": {
+        "fit_objective": 0.9973030209723308,
+        "heldout_hp": 0.9834954822422921,
+        "heldout_n": 1134,
+        "params": [
+          -162.8125,
+          0.98125,
+          0.3,
+          0.3125,
+          -1
+        ]
+      },
+      "errors": {
+        "angle_error_deg": 0.08750000000000568,
+        "scale_error": 0.0017500000000000293,
+        "center_error_arcsec": 0.0025000000000000022,
+        "correct_parity": true,
+        "passed": true
+      },
+      "input_sha256": "02dec1ae38048a5b58c1cf69c458c5099816b6053613ca3130333cea43dea87f"
+    }
+  ],
+  "labels_admitted": 0
+}

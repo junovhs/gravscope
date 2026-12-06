@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 4:30 a.m. PST — test a new coordinate solver on twelve fixed transforms
+- [Exact coordinate controls and code](docs/webb-external-labels-v1/WEBB-PROFILED-SHIFT-BENCHMARK.md): 12/12 injected transforms passed the frozen angle, scale, parity and offset tolerances on two bands from one separate Webb field. Worst offset error 0.00625″ in the fixtures. No real COWLS alignment, labels, model training or scores. No new verified owner instructions.
+
 ## 2026-12-06, 3:30 a.m. PST — benchmark Webb alignment on eight known transforms
 - [Coordinate benchmark and exact-geometry controls](docs/webb-external-labels-v1/COWLS-OFFSET-RECOVERY-BENCHMARK.md): previous optimizer recovered 0/8 controls; multilevel search recovered 2/8 at the frozen angle, scale and shift tolerances. The correct injected geometry had strong held-out signal in every case, so neither optimizer is cleared for reuse. No COWLS re-fit, labels, lens-model training or scoring. No new verified owner instructions.
 
