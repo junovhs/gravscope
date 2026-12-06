@@ -1,0 +1,150 @@
+{
+  "arxiv": {
+    "content_type": "application/gzip",
+    "final_url": "https://arxiv.org/src/2605.03442v1",
+    "member_names": [
+      "00README.json",
+      "aa.bst",
+      "aa.cls",
+      "ccdf.pdf",
+      "jwst_workflow_diagram_edited_v2.pdf",
+      "mosaic_A.pdf",
+      "mosaic_B.pdf",
+      "mosaic_COWLS.pdf",
+      "mosaic_C_part1.pdf",
+      "mosaic_C_part2.pdf",
+      "paper_main_p.tex",
+      "redshifts_hist.pdf",
+      "references.bib",
+      "violin_redshifts_identified.pdf"
+    ],
+    "reproduction_urls": [
+      "https://github.com/esa/AnomalyMatch",
+      "https://zenodo.org/uploads/19147582"
+    ],
+    "sha256": "e59de4e27330f39412b0aec5698eea265b379042b658526579afc6d329bf0d4e",
+    "size": 29292372,
+    "status": 200,
+    "text_names": [
+      "00README.json",
+      "paper_main_p.tex",
+      "references.bib"
+    ],
+    "total_member_bytes": 30128566,
+    "url": "https://arxiv.org/src/2605.03442v1"
+  },
+  "catalog": {
+    "content_type": "text/plain; charset=utf-8",
+    "final_url": "https://zenodo.org/records/19147582/files/lenses_confirmed.csv",
+    "label_counts": {
+      "anomaly": 69
+    },
+    "rows": 69,
+    "sha256": "763b6a3d527398f0ea06d857fd0b017e4436f18a4c8de6c60884776148b85287",
+    "size": 25464,
+    "status": 200,
+    "url": "https://zenodo.org/records/19147582/files/lenses_confirmed.csv",
+    "voted_class_counts": {
+      "Class A.": 27,
+      "Class B.": 16,
+      "Class C.": 26
+    }
+  },
+  "zenodo": {
+    "content_type": "application/json",
+    "final_url": "https://zenodo.org/api/records/19147582",
+    "record": {
+      "conceptrecid": "19147581",
+      "doi": "10.5281/zenodo.19147582",
+      "files": [
+        {
+          "checksum": "md5:d2af34ae4117351ac0cca23a215f1492",
+          "key": "all_cutouts_df.parquet",
+          "size": 18399702
+        },
+        {
+          "checksum": "md5:ef36332aa8633965dac8da8040e1a39a",
+          "key": "galaxy-lens-class-voting-classifications.csv",
+          "size": 262560
+        },
+        {
+          "checksum": "md5:842d07cd0e0cc7710254e2bb321a67ff",
+          "key": "COSMOS_cat.csv",
+          "size": 33716286
+        },
+        {
+          "checksum": "md5:d140bcb70861f1f3f6780de8cfa2e162",
+          "key": "lenses_confirmed.csv",
+          "size": 25464
+        },
+        {
+          "checksum": "md5:657652485927acf5ba29c07372c4f876",
+          "key": "astrodeep_footprint_matches.parquet",
+          "size": 10240394
+        },
+        {
+          "checksum": "md5:76c6bc6967a7fc28e9e64c19e194b594",
+          "key": "cosmos_footprint_matches.parquet",
+          "size": 7777891
+        },
+        {
+          "checksum": "md5:3013b47cec859aa746f5b2cc973e8f8b",
+          "key": "jwst_stage3_footprints.parquet",
+          "size": 357891
+        },
+        {
+          "checksum": "md5:4c43d1b50c308eb9ff18a00882977ffa",
+          "key": "training_images.zip",
+          "size": 40792004415
+        },
+        {
+          "checksum": "md5:857de27c54b9d4af72eaad2fa2a8f757",
+          "key": "all_COSMOS_photoz_df.csv",
+          "size": 153092096
+        },
+        {
+          "checksum": "md5:e55def4ac4d0cc83e3780c4a1d097759",
+          "key": "ASTRODEEP_cat.csv",
+          "size": 199896162
+        },
+        {
+          "checksum": "md5:7325d689963753161df465634638e08b",
+          "key": "all_ASTRODEEP_photoz_df.csv",
+          "size": 30966567
+        }
+      ],
+      "id": 19147582,
+      "links": {
+        "latest": "https://zenodo.org/api/records/19147582/versions/latest",
+        "latest_html": "https://zenodo.org/records/19147582/latest",
+        "self": "https://zenodo.org/api/records/19147582",
+        "versions": "https://zenodo.org/api/records/19147582/versions"
+      },
+      "related": [
+        {
+          "identifier": "arXiv:2503.08777",
+          "relation": "cites",
+          "resource_type": "publication-article",
+          "scheme": "arxiv"
+        }
+      ],
+      "version": null
+    },
+    "sha256": "f98228675c5124f864992f64eab30b52ea9d0a946af6b1e06d3215b4a1ba521a",
+    "size": 6518,
+    "status": 200,
+    "url": "https://zenodo.org/api/records/19147582"
+  },
+  "zenodo_versions": {
+    "content_type": "application/json",
+    "final_url": "https://zenodo.org/api/records/19147582/versions",
+    "ids": [
+      19147582
+    ],
+    "sha256": "8265f999ecb09228b9d87eaf14ff5d2ea80df722556d7cf1eab7d55438bf5ebf",
+    "size": 6653,
+    "status": 200,
+    "total": 1,
+    "url": "https://zenodo.org/api/records/19147582/versions"
+  }
+}

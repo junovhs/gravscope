@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T18:25:49.265Z",
-  "valid_until": "2026-12-06T19:50:00.000Z",
+  "observed_at": "2026-12-06T19:23:21.938Z",
+  "valid_until": "2026-12-06T20:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify the original Webb training inputs",
+      "title": "Prepare reproducible Webb training inputs",
       "state": "queued",
-      "detail": "Mapped all eleven published positive panels to archived files and author IDs. Checking public release records for the missing nominal labels, training manifest and weights."
+      "detail": "Audited the paper source and official release. Next: build a reproducible unlabeled input manifest from the verified Homebox archive without assigning negative labels or opening blind-test inputs."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked the published Webb training release",
+      "detail": "14 arXiv source files, 11 Zenodo files and 69 lens labels checked. The original 400 nominal labels and lens-trained weights were not in either release inventory.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-PUBLIC-ARTIFACT-INVENTORY.md",
+      "at": "2026-12-06T19:23:21.938Z"
+    },
     {
       "title": "Mapped all 11 published Webb training panels",
       "detail": "Each archive match ranked first on the outer image area and agrees with an author source ID. Keep these systems out of blind tests; exact training bytes remain unverified.",
@@ -49,12 +55,6 @@
       "title": "Checked 149 cluster images against the Webb release",
       "detail": "50 rows matched 49 centers within 0.2″. Two nearby JADES spectra each matched the other's 0.5″ search radius, so distance alone is not enough.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PUBLISHED-JWST-COMPONENTS.md",
-      "at": "2026-12-06T16:28:14.541Z"
-    },
-    {
-      "title": "Matched all 75 AGEL Hubble targets against Webb",
-      "detail": "No released Webb center within 60″. None of the five separate positions queried in MAST returned a public Level 3 NIRCam image.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/AGEL-MAST-METADATA.md",
       "at": "2026-12-06T16:28:14.541Z"
     }
   ],
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T19:30:00.000Z",
-  "next_wake": "2026-12-06T19:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T20:30:00.000Z",
+  "next_wake": "2026-12-06T20:30:00.000Z"
 }
