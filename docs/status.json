@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T21:37:20.773Z",
+  "observed_at": "2026-12-06T22:18:43.536Z",
   "valid_until": "2026-12-06T22:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -18,7 +18,7 @@
     {
       "title": "Verify external labels on exact Webb inputs",
       "state": "queued",
-      "detail": "The 24-position spectroscopy check found two offset redshift neighbors but no identified lensed component. Next: verify associations or add separately documented labels."
+      "detail": "Both 16″ reserves miss published counterimages even though all component positions have Webb pixels. Keep these partial-system controls separate from independent tests."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified Webb pixels at 38 published lens positions",
+      "detail": "All 152 coordinate–band checks passed. Both existing 16″ reserve windows miss a published counterimage; neither reserve was admitted to testing.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SGAS-COMPONENT-COVERAGE.md",
+      "at": "2026-12-06T22:18:43.536Z"
+    },
     {
       "title": "Checked public Webb spectroscopy at 24 COSMOS positions",
       "detail": "The live and frozen archives found offset redshift neighbors at two positions; neither is tied to a modeled lensed image.",
@@ -50,12 +56,6 @@
       "detail": "320 of 20,000 COSMOS cutouts have an ASTRODEEP center within 10″. All 20,000 match one exact published mosaic path; full cutout footprints and split eligibility are unverified.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-POOL-CROSS-CATALOGUE.md",
       "at": "2026-12-06T20:28:08.486Z"
-    },
-    {
-      "title": "Verified 20,000 original Webb cutouts",
-      "detail": "Each exact COSMOS PNG was decoded and hashed. The reproducible pool has no labels or split assignments; no model was fit.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-UNASSIGNED-20000.md",
-      "at": "2026-12-06T19:38:07.702Z"
     }
   ],
   "coordinator_active": false,
