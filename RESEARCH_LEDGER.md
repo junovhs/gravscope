@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 8:30 a.m. PST checkpoint — verify published Webb component identities
+- [JADES and Abell 2744 coordinates](docs/webb-external-labels-v1/PUBLISHED-JWST-COMPONENTS.md): two exact spectroscopic positions, both ambiguous at a 0.5″ cone; all 149 cluster image centroids checked, with 50 rows at 49 released centers within 0.2″. One exact release center matches two knots; this is not a set of independent test images.
+- [AGEL exact release target table](docs/webb-external-labels-v1/AGEL-MAST-METADATA.md): recovered and verified original 75-row HST name table and matched it to 614,015 Webb centers. Zero within 60″. Five separate AGEL MAST requests also found no selected products within 45″ of the printed-name positions. No labels, fit or full-release scoring. No new verified owner instructions.
+
 ## 2026-12-06, 7:30 a.m. PST checkpoint — test cross-survey controls at full catalogue scale
 - [Full Euclid-to-Webb coordinate match](docs/webb-external-labels-v1/ECLIPSE-DIMA-CATALOGUE-JOIN.md): all 26,662 expert-graded Euclid DR1 objects against 614,015 released Webb centers. Zero associations within 60″, including all 2,580 grade-X objects. This is a catalogue join, not image scoring or an archive footprint check.
 - [Webb brightness-transform check](docs/webb-external-labels-v1/DIMA-MTF-GEOMETRY.md): nine tested configurations, one outside certified coverage. Two of four applicable same-object rows beat their wrong-object swaps; all five successful matched widths reached a search bound. Park this geometry proxy. No labels, model fit, or scoring. No new verified owner instructions.

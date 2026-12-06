@@ -1,0 +1,1075 @@
+{
+  "discovery_docs": {
+    "survey_page": {
+      "site": "https://sites.google.com/view/agelsurvey/research/the-agel-data",
+      "sha256": "5c3901bf90cf3ff792cffd9bf535850998239d42f094e5db195c3c892e851dbb",
+      "bytes": 148749,
+      "linked_embeds": [
+        {
+          "url": "https://731394551-atari-embeds.googleusercontent.com/embeds/d9ee473f756ca21cfc44f2d76befc07d/inner-frame-minified.html",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/lensing-workshop-2025",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/our-team",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/research",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/research/publications",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/research/the-agel-data",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/resources",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/resources/external-resources",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/resources/the-agel-toolbox",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/resources/visualizations",
+          "attributes": [
+            "data-url"
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/agelsurvey/the-agel-survey",
+          "attributes": [
+            "data-url"
+          ]
+        }
+      ]
+    },
+    "docs": [
+      {
+        "file": "README.md",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/13147064",
+        "sha256": "53687b1e4da1a0c47ba19495e056e58245327a0f290be9d28f67d75a8fbc636d",
+        "size": 418,
+        "md5": "07be9a8034673410d75655a6c6439949",
+        "mentions_AGEL_HST_objnames_csv": false
+      },
+      {
+        "file": "README.txt",
+        "url": "https://dataverse.harvard.edu/api/access/datafile/13146545",
+        "sha256": "533299ba39ee93fa203bea8d26b83e01fe27ce92d9765ebe19f97b8fb4f1ab06",
+        "size": 1010,
+        "md5": "48c7f2905c3a65babe65992cd41be9dc",
+        "mentions_AGEL_HST_objnames_csv": true
+      }
+    ],
+    "artifact_archive_sha256": "cf78e0707540067db0395ad5654f2a74c45014f541280e95e946a02afa0bdc6c",
+    "source_receipt_sha256": "517df2d3e89329794a78182534bab49093030a3d00e932512df96f24fb17c474",
+    "image_requests": 0
+  },
+  "release_inventory": {
+    "inventory": {
+      "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FATFVNA",
+      "sha256": "2e31db81aab10660140fadc5fe787edee12d5af6515a1ca535f9965ab2664d33",
+      "listed_files": 1060,
+      "tabular_and_objname_matches": [
+        {
+          "id": 13146367,
+          "size": 173,
+          "filename": "AGEL_HST_objnames.gsheet",
+          "original_filename": null,
+          "content_type": "application/octet-stream"
+        },
+        {
+          "id": 13146457,
+          "size": 4332,
+          "filename": "AGEL_HST_objnames.tab",
+          "original_filename": "AGEL_HST_objnames.csv",
+          "content_type": "text/tab-separated-values"
+        }
+      ]
+    },
+    "embed": {
+      "url": "https://731394551-atari-embeds.googleusercontent.com/embeds/d9ee473f756ca21cfc44f2d76befc07d/inner-frame-minified.html",
+      "sha256": "407eafc38f59ccc44ec130fa02d3be279e4c80d19e7483098fdb821bc86fbe1a",
+      "bytes": 127528,
+      "explicit_link_paths": [],
+      "source_table_name_mentioned": false
+    },
+    "artifact_archive_sha256": "b22f24cf7be15cb6e410b650fab96d784a3d80a6b38dee9f72427a1c800322e7",
+    "source_receipt_sha256": "ec1d4adb9166d4d819492e20e47abd519987d956f593d63bb4b413ca599d1b24",
+    "image_requests": 0
+  },
+  "source_table_join": {
+    "eclipse": false,
+    "source_url": "https://dataverse.harvard.edu/api/access/datafile/13146457?format=original",
+    "source_sha256": "cca1c41d7f54a67864e8d5a905e5fd4ce6fbe5cbc727ac5af1a0705466939d1e",
+    "source_md5": "ff59a1aeae0116e61d5ddcb8f9f8b83c",
+    "release_metadata_sha256": "2e31db81aab10660140fadc5fe787edee12d5af6515a1ca535f9965ab2664d33",
+    "source_fields": [
+      "AGEL objname",
+      "HST objnames",
+      "RAJ2000",
+      "DECJ2000"
+    ],
+    "source_rows": 75,
+    "check_attempts": [
+      {
+        "url": "https://dataverse.harvard.edu/api/access/datafile/13146457",
+        "bytes": 4332,
+        "md5": "8482b2fa8e61b75472a6ec0d769f2b18"
+      },
+      {
+        "url": "https://dataverse.harvard.edu/api/access/datafile/13146457?format=original",
+        "bytes": 4106,
+        "md5": "ff59a1aeae0116e61d5ddcb8f9f8b83c"
+      }
+    ],
+    "label_metadata_columns": [],
+    "new_labels": 0,
+    "images_opened": 0,
+    "webb_url": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+    "webb_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "webb_rows": 614015,
+    "sweep": {
+      "1": 0,
+      "10": 0,
+      "60": 0,
+      "0.2": 0,
+      "0.5": 0
+    },
+    "minimum_offset_arcsec": 10977.627514384925,
+    "targets": [
+      {
+        "source_row": {
+          "AGEL objname": "AGEL040823-532714A",
+          "HST objnames": "DESJ0408-5327",
+          "RAJ2000": "62.094394",
+          "DECJ2000": "-53.453936"
+        },
+        "ra_deg": 62.094394,
+        "dec_deg": -53.453936,
+        "nearest_webb_file": "astrodeep_jw01180-o136_t029_nircam_clear-53.113582--27.924188.png",
+        "sep_arcsec": 94947.27471879116
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL221912-434835A",
+          "HST objnames": "DESJ2219-4348",
+          "RAJ2000": "334.80166",
+          "DECJ2000": "-43.809752"
+        },
+        "ra_deg": 334.80166,
+        "dec_deg": -43.809752,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.442689--30.327974.png",
+        "sep_arcsec": 94800.29217440929
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL000316-334804A",
+          "HST objnames": "DESJ0003-3348",
+          "RAJ2000": "0.818255",
+          "DECJ2000": "-33.8012"
+        },
+        "ra_deg": 0.818255,
+        "dec_deg": -33.8012,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.615079--30.460228.png",
+        "sep_arcsec": 14741.497345392738
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL000645-442950A",
+          "HST objnames": "DESJ0006-4429",
+          "RAJ2000": "1.68592",
+          "DECJ2000": "-44.49735"
+        },
+        "ra_deg": 1.68592,
+        "dec_deg": -44.49735,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.616645--30.460626.png",
+        "sep_arcsec": 50828.19359005964
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL000729-443446A",
+          "HST objnames": "DESJ0007-4434",
+          "RAJ2000": "1.87201",
+          "DECJ2000": "-44.57949"
+        },
+        "ra_deg": 1.87201,
+        "dec_deg": -44.57949,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.616645--30.460626.png",
+        "sep_arcsec": 51068.011474266656
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL001310+004004A",
+          "HST objnames": "DESJ0013+0040",
+          "RAJ2000": "3.29016",
+          "DECJ2000": "0.66767"
+        },
+        "ra_deg": 3.29016,
+        "dec_deg": 0.66767,
+        "nearest_webb_file": "astrodeep_jw01324-o001_t001_nircam_clear-3.505301--30.291293.png",
+        "sep_arcsec": 111454.70735775687
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL004257-371858A",
+          "HST objnames": "DESJ0042-3718",
+          "RAJ2000": "10.73881",
+          "DECJ2000": "-37.31623"
+        },
+        "ra_deg": 10.73881,
+        "dec_deg": -37.31623,
+        "nearest_webb_file": "astrodeep_jw02756-o002_t001_nircam_clear-3.652663--30.443369.png",
+        "sep_arcsec": 32546.51863862404
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL010158-491738A",
+          "HST objnames": "DESJ0101-4917",
+          "RAJ2000": "15.491818",
+          "DECJ2000": "-49.293942"
+        },
+        "ra_deg": 15.491818,
+        "dec_deg": -49.293942,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.618336--30.460675.png",
+        "sep_arcsec": 75107.10559129962
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL010238+015857A",
+          "HST objnames": "DESJ0102+0158",
+          "RAJ2000": "15.65959",
+          "DECJ2000": "1.98243"
+        },
+        "ra_deg": 15.65959,
+        "dec_deg": 1.98243,
+        "nearest_webb_file": "astrodeep_jw01837-o002_t002_nircam_clear-34.199886--5.08852.png",
+        "sep_arcsec": 71371.61334689404
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL012429-291856A",
+          "HST objnames": "DESJ0124-2918",
+          "RAJ2000": "21.11886",
+          "DECJ2000": "-29.31561"
+        },
+        "ra_deg": 21.11886,
+        "dec_deg": -29.31561,
+        "nearest_webb_file": "astrodeep_jw02756-o003_t001_nircam_clear-3.672474--30.413603.png",
+        "sep_arcsec": 54555.70297046843
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL013355-643413A",
+          "HST objnames": "DESJ0133-6434",
+          "RAJ2000": "23.47773",
+          "DECJ2000": "-64.57028"
+        },
+        "ra_deg": 23.47773,
+        "dec_deg": -64.57028,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.618336--30.460675.png",
+        "sep_arcsec": 130671.03485290354
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL014106-171324A",
+          "HST objnames": "DESJ0141-1713",
+          "RAJ2000": "25.27558",
+          "DECJ2000": "-17.22326"
+        },
+        "ra_deg": 25.27558,
+        "dec_deg": -17.22326,
+        "nearest_webb_file": "astrodeep_jw01837-c1002_t001_nircam_clear-34.244779--5.326273.png",
+        "sep_arcsec": 53225.49009940995
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL014253-183116A",
+          "HST objnames": "DESJ0142-1831",
+          "RAJ2000": "25.720295",
+          "DECJ2000": "-18.521051"
+        },
+        "ra_deg": 25.720295,
+        "dec_deg": -18.521051,
+        "nearest_webb_file": "astrodeep_jw01837-c1002_t001_nircam_clear-34.244779--5.326273.png",
+        "sep_arcsec": 56154.50700490206
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL020613-011417A",
+          "HST objnames": "DESJ0206-0114",
+          "RAJ2000": "31.55611",
+          "DECJ2000": "-1.23817"
+        },
+        "ra_deg": 31.55611,
+        "dec_deg": -1.23817,
+        "nearest_webb_file": "astrodeep_jw01837-o002_t002_nircam_clear-34.199886--5.08852.png",
+        "sep_arcsec": 16805.02674807374
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL021225-085211A",
+          "HST objnames": "DESJ0212-0852",
+          "RAJ2000": "33.10507",
+          "DECJ2000": "-8.869672"
+        },
+        "ra_deg": 33.10507,
+        "dec_deg": -8.869672,
+        "nearest_webb_file": "astrodeep_jw01837-c1002_t001_nircam_clear-34.244779--5.326273.png",
+        "sep_arcsec": 13390.041511169275
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL021408-020629A",
+          "HST objnames": "DCLS0214-0206",
+          "RAJ2000": "33.53336769",
+          "DECJ2000": "-2.10794212"
+        },
+        "ra_deg": 33.53336769,
+        "dec_deg": -2.10794212,
+        "nearest_webb_file": "astrodeep_jw01837-o002_t002_nircam_clear-34.230826--5.076789.png",
+        "sep_arcsec": 10977.627514384925
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL022709-471856A",
+          "HST objnames": "DESJ0227-4718",
+          "RAJ2000": "36.787341",
+          "DECJ2000": "-47.315499"
+        },
+        "ra_deg": 36.787341,
+        "dec_deg": -47.315499,
+        "nearest_webb_file": "astrodeep_jw01286-o005_t010_nircam_clear-53.036107--27.911818.png",
+        "sep_arcsec": 83448.90274432345
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL024229-294305A",
+          "HST objnames": "DESJ0242-2943",
+          "RAJ2000": "40.62048",
+          "DECJ2000": "-29.71815"
+        },
+        "ra_deg": 40.62048,
+        "dec_deg": -29.71815,
+        "nearest_webb_file": "astrodeep_jw01180-o026_t028_nircam_clear-53.007232--27.87174.png",
+        "sep_arcsec": 39619.07172230087
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL025029-410418A",
+          "HST objnames": "DESJ0250-4104",
+          "RAJ2000": "42.620816",
+          "DECJ2000": "-41.071699"
+        },
+        "ra_deg": 42.620816,
+        "dec_deg": -41.071699,
+        "nearest_webb_file": "astrodeep_jw01286-o005_t010_nircam_clear-53.036107--27.911818.png",
+        "sep_arcsec": 56466.45653190868
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL025220-473238A",
+          "HST objnames": "DESJ0252-4732",
+          "RAJ2000": "43.082837",
+          "DECJ2000": "-47.543816"
+        },
+        "ra_deg": 43.082837,
+        "dec_deg": -47.543816,
+        "nearest_webb_file": "astrodeep_jw01286-o005_t010_nircam_clear-53.036107--27.911818.png",
+        "sep_arcsec": 75995.20432094844
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL030022-500129A",
+          "HST objnames": "DESJ0300-5001",
+          "RAJ2000": "45.09019",
+          "DECJ2000": "-50.02469"
+        },
+        "ra_deg": 45.09019,
+        "dec_deg": -50.02469,
+        "nearest_webb_file": "astrodeep_jw01286-o005_t010_nircam_clear-53.036107--27.911818.png",
+        "sep_arcsec": 82541.71484339268
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL032216-523440A",
+          "HST objnames": "DESJ0322-5234",
+          "RAJ2000": "50.56837",
+          "DECJ2000": "-52.5779"
+        },
+        "ra_deg": 50.56837,
+        "dec_deg": -52.5779,
+        "nearest_webb_file": "astrodeep_jw01180-o136_t029_nircam_clear-53.113582--27.924188.png",
+        "sep_arcsec": 89014.92176626832
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL032904-565658A",
+          "HST objnames": "DESJ0329-5656",
+          "RAJ2000": "52.26624",
+          "DECJ2000": "-56.94944"
+        },
+        "ra_deg": 52.26624,
+        "dec_deg": -56.94944,
+        "nearest_webb_file": "astrodeep_jw01180-o136_t029_nircam_clear-53.113582--27.924188.png",
+        "sep_arcsec": 104513.30672900112
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL033203-132510A",
+          "HST objnames": "DCLS0332-1325",
+          "RAJ2000": "53.010641",
+          "DECJ2000": "-13.419497"
+        },
+        "ra_deg": 53.010641,
+        "dec_deg": -13.419497,
+        "nearest_webb_file": "astrodeep_jw01180-o016_t013_nircam_clear-53.155037--27.723204.png",
+        "sep_arcsec": 51495.62799371961
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL034131-513045A",
+          "HST objnames": "DESJ0341-5130",
+          "RAJ2000": "55.37833",
+          "DECJ2000": "-51.51241"
+        },
+        "ra_deg": 55.37833,
+        "dec_deg": -51.51241,
+        "nearest_webb_file": "astrodeep_jw01180-o136_t029_nircam_clear-53.113582--27.924188.png",
+        "sep_arcsec": 85138.72389892027
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL035346-170639A",
+          "HST objnames": "DCLS0353-1706",
+          "RAJ2000": "58.44268",
+          "DECJ2000": "-17.1109"
+        },
+        "ra_deg": 58.44268,
+        "dec_deg": -17.1109,
+        "nearest_webb_file": "astrodeep_jw01176-o131_t016_nircam_clear-53.194374--27.731117.png",
+        "sep_arcsec": 42017.1589561208
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL035606-560729A",
+          "HST objnames": "DESJ0356-5607",
+          "RAJ2000": "59.026",
+          "DECJ2000": "-56.12484"
+        },
+        "ra_deg": 59.026,
+        "dec_deg": -56.12484,
+        "nearest_webb_file": "astrodeep_jw01180-o136_t029_nircam_clear-53.113582--27.924188.png",
+        "sep_arcsec": 102659.9923047416
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL041645-552500A",
+          "HST objnames": "DESJ0416-5525",
+          "RAJ2000": "64.18671",
+          "DECJ2000": "-55.41675"
+        },
+        "ra_deg": 64.18671,
+        "dec_deg": -55.41675,
+        "nearest_webb_file": "astrodeep_jw01180-o136_t029_nircam_clear-53.113582--27.924188.png",
+        "sep_arcsec": 103067.24284833833
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL042439-331742A",
+          "HST objnames": "DESJ0424-3317",
+          "RAJ2000": "66.161186",
+          "DECJ2000": "-33.294911"
+        },
+        "ra_deg": 66.161186,
+        "dec_deg": -33.294911,
+        "nearest_webb_file": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+        "sep_arcsec": 44367.91575994163
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL042816-321800A",
+          "HST objnames": "DESJ0428-3218",
+          "RAJ2000": "67.06771",
+          "DECJ2000": "-32.30001"
+        },
+        "ra_deg": 67.06771,
+        "dec_deg": -32.30001,
+        "nearest_webb_file": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+        "sep_arcsec": 45741.87878182573
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL043806-322852A",
+          "HST objnames": "DESJ0438-3228",
+          "RAJ2000": "69.52573",
+          "DECJ2000": "-32.48116"
+        },
+        "ra_deg": 69.52573,
+        "dec_deg": -32.48116,
+        "nearest_webb_file": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+        "sep_arcsec": 53119.95531774959
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL053724-464702A",
+          "HST objnames": "DESJ0537-4647",
+          "RAJ2000": "84.35163",
+          "DECJ2000": "-46.78401"
+        },
+        "ra_deg": 84.35163,
+        "dec_deg": -46.78401,
+        "nearest_webb_file": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+        "sep_arcsec": 110775.2063591749
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL053746-471120A",
+          "HST objnames": "DESJ0537-4711",
+          "RAJ2000": "84.44091",
+          "DECJ2000": "-47.18897"
+        },
+        "ra_deg": 84.44091,
+        "dec_deg": -47.18897,
+        "nearest_webb_file": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+        "sep_arcsec": 111636.09414260268
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL060357-355806A",
+          "HST objnames": "DESJ0603-3558",
+          "RAJ2000": "90.98543",
+          "DECJ2000": "-35.96826"
+        },
+        "ra_deg": 90.98543,
+        "dec_deg": -35.96826,
+        "nearest_webb_file": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+        "sep_arcsec": 118034.27642283477
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL085413-042409A",
+          "HST objnames": "DCLS0854-0424",
+          "RAJ2000": "133.5530834",
+          "DECJ2000": "-4.40257156"
+        },
+        "ra_deg": 133.5530834,
+        "dec_deg": -4.40257156,
+        "nearest_webb_file": "cosmos_jw01727-o116_t008_nircam_clear-149.66412142262124-1.962223865022735.png",
+        "sep_arcsec": 62321.61591634124
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL090115+095624A",
+          "HST objnames": "DESI-135.3125+09.9401",
+          "RAJ2000": "135.3125",
+          "DECJ2000": "9.9401"
+        },
+        "ra_deg": 135.3125,
+        "dec_deg": 9.9401,
+        "nearest_webb_file": "cosmos_jw01727-o001_t001_nircam_clear-149.89317223732203-2.6054592640913485.png",
+        "sep_arcsec": 58442.49688423216
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL094412+322039A",
+          "HST objnames": "DCLS0944+3220",
+          "RAJ2000": "146.0493047",
+          "DECJ2000": "32.34410368"
+        },
+        "ra_deg": 146.0493047,
+        "dec_deg": 32.34410368,
+        "nearest_webb_file": "cosmos_jw01727-o001_t001_nircam_clear-149.89682977613944-2.6080501743774684.png",
+        "sep_arcsec": 107838.18702310878
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL105100-055628A",
+          "HST objnames": "DLS432021848",
+          "RAJ2000": "162.7507626",
+          "DECJ2000": "-5.9410791"
+        },
+        "ra_deg": 162.7507626,
+        "dec_deg": -5.9410791,
+        "nearest_webb_file": "cosmos_jw01727-o152_t152_nircam_clear-150.31427489615126-1.7282919209225616.png",
+        "sep_arcsec": 52545.68403591308
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL131330-064211A",
+          "HST objnames": "DCLS1313-0642",
+          "RAJ2000": "198.3752055",
+          "DECJ2000": "-6.70316674"
+        },
+        "ra_deg": 198.3752055,
+        "dec_deg": -6.70316674,
+        "nearest_webb_file": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "sep_arcsec": 175127.01704180532
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL132227-050135A",
+          "HST objnames": "DCLS1322-0501",
+          "RAJ2000": "200.6132751",
+          "DECJ2000": "-5.02625129"
+        },
+        "ra_deg": 200.6132751,
+        "dec_deg": -5.02625129,
+        "nearest_webb_file": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "sep_arcsec": 182249.36110016194
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL132304+034319A",
+          "HST objnames": "DCLS1323+0343",
+          "RAJ2000": "200.7671833",
+          "DECJ2000": "3.72206752"
+        },
+        "ra_deg": 200.7671833,
+        "dec_deg": 3.72206752,
+        "nearest_webb_file": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "sep_arcsec": 181019.0425124473
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL132557+263659A",
+          "HST objnames": "DCLS1325+2636",
+          "RAJ2000": "201.485484",
+          "DECJ2000": "26.61628343"
+        },
+        "ra_deg": 201.485484,
+        "dec_deg": 26.61628343,
+        "nearest_webb_file": "astrodeep_jw01345-c1002_t024_nircam_clear-214.832794-52.789728.png",
+        "sep_arcsec": 100838.90331058826
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL140839+253104A",
+          "HST objnames": "DCLS1408+2531",
+          "RAJ2000": "212.1614436",
+          "DECJ2000": "25.51779418"
+        },
+        "ra_deg": 212.1614436,
+        "dec_deg": 25.51779418,
+        "nearest_webb_file": "astrodeep_jw01345-o004_t024_nircam_clear-214.834163-52.789583.png",
+        "sep_arcsec": 98445.34814150304
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL142719-064515A",
+          "HST objnames": "DCLS1427-0645",
+          "RAJ2000": "216.8279587",
+          "DECJ2000": "-6.75412601"
+        },
+        "ra_deg": 216.8279587,
+        "dec_deg": -6.75412601,
+        "nearest_webb_file": "astrodeep_jw01345-o004_t024_nircam_clear-214.834163-52.789583.png",
+        "sep_arcsec": 214444.33759263324
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL144431+241843A",
+          "HST objnames": "DCLS1444+2418",
+          "RAJ2000": "221.1301404",
+          "DECJ2000": "24.31194068"
+        },
+        "ra_deg": 221.1301404,
+        "dec_deg": 24.31194068,
+        "nearest_webb_file": "astrodeep_jw06368-o053_t056_nircam_clear-214.928016-52.800178.png",
+        "sep_arcsec": 103943.6642497241
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL144640-000350A",
+          "HST objnames": "DCLS1446-0003",
+          "RAJ2000": "221.667182",
+          "DECJ2000": "-0.06400178"
+        },
+        "ra_deg": 221.667182,
+        "dec_deg": -0.06400178,
+        "nearest_webb_file": "astrodeep_jw01345-o004_t024_nircam_clear-214.834163-52.789583.png",
+        "sep_arcsec": 191382.18164461263
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL144743-065709A",
+          "HST objnames": "DCLS1447-0657",
+          "RAJ2000": "221.9278283",
+          "DECJ2000": "-6.95262727"
+        },
+        "ra_deg": 221.9278283,
+        "dec_deg": -6.95262727,
+        "nearest_webb_file": "astrodeep_jw01345-o004_t024_nircam_clear-214.834163-52.789583.png",
+        "sep_arcsec": 216167.51583751524
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL144802-081249A",
+          "HST objnames": "DCLS1448-0812",
+          "RAJ2000": "222.0079344",
+          "DECJ2000": "-8.21374004"
+        },
+        "ra_deg": 222.0079344,
+        "dec_deg": -8.21374004,
+        "nearest_webb_file": "astrodeep_jw01345-o004_t024_nircam_clear-214.834163-52.789583.png",
+        "sep_arcsec": 220715.2705181936
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL150745+052256A",
+          "HST objnames": "DCLS1507+0522",
+          "RAJ2000": "226.9381065",
+          "DECJ2000": "5.38230017"
+        },
+        "ra_deg": 226.9381065,
+        "dec_deg": 5.38230017,
+        "nearest_webb_file": "astrodeep_jw06368-o053_t056_nircam_clear-214.928016-52.800178.png",
+        "sep_arcsec": 174365.6458984909
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL172703+110008A",
+          "HST objnames": "DCLS1727+1100",
+          "RAJ2000": "261.7636919",
+          "DECJ2000": "11.00210541"
+        },
+        "ra_deg": 261.7636919,
+        "dec_deg": 11.00210541,
+        "nearest_webb_file": "astrodeep_jw06368-o044_t056_nircam_clear-215.170298-52.965043.png",
+        "sep_arcsec": 201741.71784543328
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL201419-575701A",
+          "HST objnames": "DESJ2014-5757",
+          "RAJ2000": "303.58076",
+          "DECJ2000": "-57.950411"
+        },
+        "ra_deg": 303.58076,
+        "dec_deg": -57.950411,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.615079--30.460228.png",
+        "sep_arcsec": 175828.89989012643
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL203911-545945A",
+          "HST objnames": "DESJ2039-5459",
+          "RAJ2000": "309.79778",
+          "DECJ2000": "-54.99594"
+        },
+        "ra_deg": 309.79778,
+        "dec_deg": -54.99594,
+        "nearest_webb_file": "astrodeep_jw01324-o001_t001_nircam_clear-3.496954--30.380557.png",
+        "sep_arcsec": 161963.69420727994
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL204555+003148A",
+          "HST objnames": "DCLS2045+0031",
+          "RAJ2000": "311.477114",
+          "DECJ2000": "0.52998459"
+        },
+        "ra_deg": 311.477114,
+        "dec_deg": 0.52998459,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "sep_arcsec": 209477.85464325052
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL205616-423857A",
+          "HST objnames": "DESJ2056-4238",
+          "RAJ2000": "314.0659",
+          "DECJ2000": "-42.64923"
+        },
+        "ra_deg": 314.0659,
+        "dec_deg": -42.64923,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.44245--30.327658.png",
+        "sep_arcsec": 147366.24479536468
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL211005-563931A",
+          "HST objnames": "DESJ2110-5639",
+          "RAJ2000": "317.52247",
+          "DECJ2000": "-56.65849"
+        },
+        "ra_deg": 317.52247,
+        "dec_deg": -56.65849,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.615079--30.460228.png",
+        "sep_arcsec": 148431.40991850107
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL211243+000921A",
+          "HST objnames": "DESJ2112+0009",
+          "RAJ2000": "318.17974",
+          "DECJ2000": "0.15577"
+        },
+        "ra_deg": 318.17974,
+        "dec_deg": 0.15577,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "sep_arcsec": 189674.68346038923
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL211515+101153A",
+          "HST objnames": "DCLS2115+1011",
+          "RAJ2000": "318.8128574",
+          "DECJ2000": "10.19808713"
+        },
+        "ra_deg": 318.8128574,
+        "dec_deg": 10.19808713,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "sep_arcsec": 212367.8721838003
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL211627-594702A",
+          "HST objnames": "DESJ2116-5947",
+          "RAJ2000": "319.11382",
+          "DECJ2000": "-59.78382"
+        },
+        "ra_deg": 319.11382,
+        "dec_deg": -59.78382,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.615079--30.460228.png",
+        "sep_arcsec": 149862.56226628184
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL212326+015312A",
+          "HST objnames": "CSWA157",
+          "RAJ2000": "320.8584",
+          "DECJ2000": "1.8867"
+        },
+        "ra_deg": 320.8584,
+        "dec_deg": 1.8867,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "sep_arcsec": 186440.12546951073
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL212447-412816A",
+          "HST objnames": "DESJ2124-4128",
+          "RAJ2000": "321.196616",
+          "DECJ2000": "-41.471039"
+        },
+        "ra_deg": 321.196616,
+        "dec_deg": -41.471039,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.44245--30.327658.png",
+        "sep_arcsec": 128137.62621112388
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL212512-650427A",
+          "HST objnames": "DESJ2125-6504",
+          "RAJ2000": "321.300117",
+          "DECJ2000": "-65.074076"
+        },
+        "ra_deg": 321.300117,
+        "dec_deg": -65.074076,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.615079--30.460228.png",
+        "sep_arcsec": 155706.683435964
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL213758-012924A",
+          "HST objnames": "DESJ2137-0129",
+          "RAJ2000": "324.49176",
+          "DECJ2000": "-1.48996"
+        },
+        "ra_deg": 324.49176,
+        "dec_deg": -1.48996,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "sep_arcsec": 168587.38270659273
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL214915-001252A",
+          "HST objnames": "DESJ2149-0012",
+          "RAJ2000": "327.3138",
+          "DECJ2000": "-0.21431"
+        },
+        "ra_deg": 327.3138,
+        "dec_deg": -0.21431,
+        "nearest_webb_file": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "sep_arcsec": 164336.8282706684
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL222609+004142A",
+          "HST objnames": "DESJ2226+0041",
+          "RAJ2000": "336.53876",
+          "DECJ2000": "0.69504"
+        },
+        "ra_deg": 336.53876,
+        "dec_deg": 0.69504,
+        "nearest_webb_file": "astrodeep_jw01324-o001_t001_nircam_clear-3.468642--30.300879.png",
+        "sep_arcsec": 144786.9941260795
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL230305-511502A",
+          "HST objnames": "DESJ2303-5115",
+          "RAJ2000": "345.76962",
+          "DECJ2000": "-51.2505"
+        },
+        "ra_deg": 345.76962,
+        "dec_deg": -51.2505,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.615079--30.460228.png",
+        "sep_arcsec": 88712.84917415021
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL232128-463049A",
+          "HST objnames": "DESJ2321-4630",
+          "RAJ2000": "350.368208",
+          "DECJ2000": "-46.513706"
+        },
+        "ra_deg": 350.368208,
+        "dec_deg": -46.513706,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.615079--30.460228.png",
+        "sep_arcsec": 68588.89395979383
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL233459-640407A",
+          "HST objnames": "DESJ2334-6404",
+          "RAJ2000": "353.74665",
+          "DECJ2000": "-64.0686"
+        },
+        "ra_deg": 353.74665,
+        "dec_deg": -64.0686,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.616645--30.460626.png",
+        "sep_arcsec": 123052.21860952878
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL233552-515218A",
+          "HST objnames": "DESJ2335-5152",
+          "RAJ2000": "353.966362",
+          "DECJ2000": "-51.871614"
+        },
+        "ra_deg": 353.966362,
+        "dec_deg": -51.871614,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.616645--30.460626.png",
+        "sep_arcsec": 81228.66630108247
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL233610-020735A",
+          "HST objnames": "PS1J2336",
+          "RAJ2000": "354.0428",
+          "DECJ2000": "-2.1264"
+        },
+        "ra_deg": 354.0428,
+        "dec_deg": -2.1264,
+        "nearest_webb_file": "astrodeep_jw01324-o001_t001_nircam_clear-3.468642--30.300879.png",
+        "sep_arcsec": 106405.46163354124
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL234930-511339A",
+          "HST objnames": "DESJ2349-5113",
+          "RAJ2000": "357.37523",
+          "DECJ2000": "-51.22751"
+        },
+        "ra_deg": 357.37523,
+        "dec_deg": -51.22751,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.616645--30.460626.png",
+        "sep_arcsec": 76600.47967596838
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL010520+014457A",
+          "HST objnames": "DESJ0105+0144",
+          "RAJ2000": "16.33185",
+          "DECJ2000": "1.74904"
+        },
+        "ra_deg": 16.33185,
+        "dec_deg": 1.74904,
+        "nearest_webb_file": "astrodeep_jw01837-o002_t002_nircam_clear-34.199886--5.08852.png",
+        "sep_arcsec": 68812.32066420265
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL024303-000600A",
+          "HST objnames": "DESJ0243-0006",
+          "RAJ2000": "40.76267",
+          "DECJ2000": "-0.10005"
+        },
+        "ra_deg": 40.76267,
+        "dec_deg": -0.10005,
+        "nearest_webb_file": "astrodeep_jw01837-o002_t002_nircam_clear-34.493643--5.075665.png",
+        "sep_arcsec": 28789.29637572521
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL224400+124540A",
+          "HST objnames": "DCLS2244+1245",
+          "RAJ2000": "341.0011348",
+          "DECJ2000": "12.76099848"
+        },
+        "ra_deg": 341.0011348,
+        "dec_deg": 12.76099848,
+        "nearest_webb_file": "astrodeep_jw01324-o001_t001_nircam_clear-3.468642--30.300879.png",
+        "sep_arcsec": 173473.30897608984
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL224405+275916A",
+          "HST objnames": "CSWA129",
+          "RAJ2000": "341.0206",
+          "DECJ2000": "27.9877"
+        },
+        "ra_deg": 341.0206,
+        "dec_deg": 27.9877,
+        "nearest_webb_file": "astrodeep_jw01837-o002_t002_nircam_clear-34.199886--5.08852.png",
+        "sep_arcsec": 219433.88871750192
+      },
+      {
+        "source_row": {
+          "AGEL objname": "AGEL001030-431515A",
+          "HST objnames": "DESJ0010-4315",
+          "RAJ2000": "2.626778",
+          "DECJ2000": "-43.254127"
+        },
+        "ra_deg": 2.626778,
+        "dec_deg": -43.254127,
+        "nearest_webb_file": "astrodeep_jw02561-o002_t001_nircam_clear-3.616645--30.460626.png",
+        "sep_arcsec": 46143.791470057506
+      }
+    ],
+    "artifact_archive_sha256": "c909bb83dbdabd78f0094011047dfdd73355cba1f082e40909510c34ff3dfbcc",
+    "source_receipt_sha256": "a105ac1c9a0d109ae4edaccfe28098cd4a8252e906cf0c567f86cf9eb21741c6"
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "checked_at": "2026-12-06T16:20:04.897176+00:00",
+  "control_pass": true,
+  "dataverse_inventory": {
+    "listed_files": 1060,
+    "possible_table_files": [
+      {
+        "checksum": {
+          "type": "MD5",
+          "value": "07be9a8034673410d75655a6c6439949"
+        },
+        "contentType": "text/markdown",
+        "filename": "README.md",
+        "filesize": 418,
+        "id": 13147064
+      },
+      {
+        "checksum": {
+          "type": "MD5",
+          "value": "48c7f2905c3a65babe65992cd41be9dc"
+        },
+        "contentType": "text/plain",
+        "filename": "README.txt",
+        "filesize": 1010,
+        "id": 13146545
+      }
+    ],
+    "sha256": "2e31db81aab10660140fadc5fe787edee12d5af6515a1ca535f9965ab2664d33",
+    "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi%3A10.7910%2FDVN%2FATFVNA",
+    "version": [
+      1,
+      0
+    ]
+  },
+  "image_requests": 0,
+  "paper_pdf_metadata": {
+    "failure": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "premise_preprint": "https://arxiv.org/html/2503.08041v1",
+  "targets": [
+    {
+      "bytes": 10080,
+      "complete": true,
+      "dec_deg": "+1.786761045468943",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "http_status": 200,
+      "matches": [
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f277w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F277W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f277w",
+          "obsid": 127234100,
+          "s_region": "POLYGON 150.238335601 1.859975947 150.23832657 1.859942154 150.239931197 1.85948882 150.232305434 1.830953599 150.23077237 1.825238505 150.230712969 1.825253753 150.22717113 1.811999925 150.226586775 1.812149928 150.217469154 1.778443784 150.217444988 1.778449954 150.213862712 1.765206561 150.179091139 1.77408434 150.179109743 1.774155189 150.177497582 1.774566783 150.186706116 1.809634141 150.186824446 1.809600924 150.190310523 1.822876026 150.190844887 1.822726023 150.194146076 1.834717554 150.194107835 1.83472737 150.203744102 1.869730083 150.204989859 1.869396279"
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o144_t120_nircam_clear-f115w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F115W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o144_t120_nircam_clear-f115w",
+          "obsid": 126730992,
+          "s_region": "POLYGON 150.152093766 1.823271476 150.156092109 1.836393213 150.156686719 1.836202904 150.161310056 1.851192463 150.161333379 1.851185279 150.161720878 1.852441602 150.161651911 1.852463363 150.163271197 1.857467926 150.16537619 1.864292524 150.165470038 1.864263615 150.165874626 1.865514019 150.165718049 1.865563424 150.171207079 1.882527509 150.17124508 1.882516245 150.188106174 1.876938899 150.188099769 1.876918949 150.189175194 1.876563211 150.189220991 1.876707861 150.205906002 1.871376394 150.205894634 1.871340202 150.207475163 1.870835156 150.207320236 1.870313084 150.203369704 1.857735309 150.203414509 1.857720992 150.201275477 1.85091063 150.196928367 1.836247665 150.196761231 1.836296539 150.192859637 1.823136108 150.192265038 1.823309979 150.188609534 1.811571553 150.188622691 1.811567413 150.186612919 1.80511364 150.182074174 1.790139495 150.181987578 1.790165226 150.178005646 1.777027908 150.161195573 1.782022812 150.161219693 1.78210306 150.160129683 1.782426938 150.160073738 1.782239853 150.14295619 1.78718392 150.142983634 1.787276494 150.141381206 1.787739316 150.146454074 1.804850769 150.146621288 1.804799963 150.147000515 1.806079139 150.146799505 1.806140408 150.152026071 1.823293142"
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f150w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F150W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f150w",
+          "obsid": 127234104,
+          "s_region": "POLYGON 150.186463718 1.810057325 150.190003733 1.823319778 150.19060377 1.82315059 150.194698167 1.838283844 150.194722232 1.838277341 150.195065522 1.83954617 150.194995948 1.839565484 150.196438595 1.844621146 150.198307012 1.851526906 150.19840187 1.851501273 150.198762422 1.852764788 150.198604795 1.852808546 150.203496717 1.869951737 150.203628306 1.869917677 150.220581584 1.864958462 150.220576757 1.864941402 150.221663403 1.864623525 150.221703242 1.864766544 150.238564955 1.860020263 150.238555689 1.859986704 150.240161641 1.859534643 150.240160381 1.859529778 150.236509003 1.846305027 150.236551257 1.846293133 150.234692583 1.839561177 150.230820882 1.824602127 150.230649038 1.824645938 150.227210605 1.811360608 150.226612771 1.811513021 150.223369594 1.799654145 150.223379912 1.79965129 150.221716125 1.793567459 150.21758572 1.778004039 150.217495997 1.778027325 150.21397569 1.764762477 150.197001758 1.769167704 150.197018986 1.769233235 150.195918294 1.769518891 150.195873039 1.769345757 150.17859369 1.773689662 150.178613857 1.773767575 150.176998226 1.774173725 150.181470323 1.791451372 150.181639599 1.791406327 150.181973936 1.792698013 150.181770741 1.792752273 150.186394943 1.810076717"
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o144_t120_nircam_clear-f277w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F277W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o144_t120_nircam_clear-f277w",
+          "obsid": 126724716,
+          "s_region": "POLYGON 150.205673405 1.87133537 150.205663766 1.871303769 150.207251889 1.870794642 150.200866551 1.849861136 150.196895625 1.836886665 150.19684606 1.836901249 150.192841958 1.823773864 150.192260856 1.823944848 150.181973387 1.79058247 150.181951762 1.790588803 150.177907619 1.777473259 150.143466917 1.787558613 150.143489362 1.787633359 150.141883278 1.788103656 150.152310817 1.82282847 150.152434447 1.822789064 150.156381655 1.835933381 150.156903929 1.83576691 150.16062182 1.847635767 150.160590509 1.847644979 150.171447533 1.882303748 150.17168195 1.882232083"
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f115w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F115W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f115w",
+          "obsid": 127234098,
+          "s_region": "POLYGON 150.186463986 1.810057926 150.190001487 1.823310474 150.190600044 1.823141681 150.194697266 1.838284062 150.19472318 1.838277059 150.195066573 1.839546148 150.194994538 1.839566143 150.196486872 1.844795176 150.198305603 1.851516652 150.198398026 1.851491677 150.198758711 1.852755479 150.198602879 1.852798732 150.203495906 1.869943187 150.20355817 1.869927071 150.220579928 1.864948238 150.2205779 1.864941069 150.221665062 1.864623069 150.221702156 1.864756221 150.238563041 1.860010048 150.238556536 1.859986491 150.240159655 1.859535218 150.240133447 1.859434076 150.236508333 1.846305231 150.23655882 1.846291019 150.234568556 1.839082906 150.230820414 1.824602814 150.230656987 1.824644473 150.227218144 1.81135904 150.226612559 1.81151341 150.223369208 1.799654699 150.223387763 1.799649564 150.221413651 1.792431494 150.217585358 1.778004576 150.217503242 1.778025889 150.213983305 1.764760768 150.197009208 1.769166225 150.197026456 1.769231837 150.1959258 1.769517495 150.195880456 1.769344007 150.178600855 1.773687933 150.178621061 1.773765997 150.176996475 1.774174393 150.181468697 1.791452357 150.181639882 1.791406803 150.181974216 1.792698455 150.18176889 1.792753289 150.186393261 1.81007787"
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f444w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F444W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f444w",
+          "obsid": 127234096,
+          "s_region": "POLYGON 150.238327702 1.859971431 150.238319988 1.859942569 150.239925354 1.859489001 150.232351177 1.831149154 150.230765564 1.825238179 150.230705051 1.825253714 150.227162309 1.81199757 150.226583885 1.812146058 150.217467269 1.778441442 150.21744147 1.778448029 150.213858776 1.765202198 150.179086797 1.774080084 150.179106357 1.774154576 150.177488772 1.774567557 150.186697008 1.809635758 150.186821657 1.809600765 150.190305936 1.822869878 150.190829464 1.822722909 150.194130994 1.834714525 150.194098621 1.834722835 150.203737936 1.869733511 150.204435992 1.869546464"
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o144_t120_nircam_clear-f150w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F150W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o144_t120_nircam_clear-f150w",
+          "obsid": 126804029,
+          "s_region": "POLYGON 150.152088409 1.823261828 150.156088414 1.836389392 150.156675172 1.836201618 150.161296616 1.85118612 150.161327451 1.851176621 150.16171482 1.852432625 150.161638967 1.852456562 150.163421517 1.857966392 150.165371725 1.864289672 150.165458592 1.864262913 150.165863059 1.865513099 150.165714077 1.865560114 150.171202586 1.882524844 150.171248801 1.882511146 150.18810197 1.876935981 150.188096926 1.876920271 150.189171785 1.876564701 150.18921622 1.87670506 150.205902048 1.871373435 150.205892034 1.87134155 150.207481695 1.870833609 150.207444528 1.87070836 150.203371603 1.857739855 150.203403852 1.85772955 150.201498561 1.851663056 150.196928903 1.836247492 150.196748876 1.83630014 150.192848973 1.823144122 150.192266774 1.823314387 150.188611717 1.811575598 150.187121456 1.806789785 150.187122184 1.80678956 150.182074978 1.790139357 150.181975888 1.790168799 150.177994896 1.777036071 150.161184982 1.782030745 150.161204767 1.782096564 150.16011474 1.782420438 150.160063188 1.782248056 150.142945893 1.787192098 150.142969057 1.787270236 150.141368494 1.787732528 150.146441255 1.80484366 150.146615908 1.804790594 150.146995139 1.806069795 150.146786912 1.806133259 150.152013333 1.823285854"
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o144_t120_nircam_clear-f444w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F444W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o144_t120_nircam_clear-f444w",
+          "obsid": 126720876,
+          "s_region": "POLYGON 150.205664122 1.871336602 150.205654711 1.871305753 150.207245872 1.870795641 150.198658133 1.842643004 150.196895923 1.836885041 150.196833969 1.83690327 150.192829075 1.823774242 150.192258221 1.823942218 150.181971879 1.790580606 150.181943982 1.790588775 150.177899533 1.777471464 150.143458432 1.787556952 150.143481419 1.787633508 150.141881411 1.78810203 150.15230874 1.822827679 150.152428823 1.822789401 150.156375583 1.835932926 150.156897001 1.83576672 150.160615325 1.847635864 150.160579883 1.847646292 150.171433927 1.88229264 150.17262678 1.881927974"
+        }
+      ],
+      "paging": {
+        "page": 1,
+        "pageSize": 100,
+        "pagesFiltered": 1,
+        "rows": 8,
+        "rowsFiltered": 8,
+        "rowsTotal": 8
+      },
+      "params": {
+        "format": "json",
+        "page": 1,
+        "pagesize": 100,
+        "params": {
+          "columns": "obs_id,obsid,dataURL,s_region,instrument_name,filters,calib_level,obs_collection,dataRights,dataproduct_type",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "image"
+              ]
+            },
+            {
+              "paramName": "calib_level",
+              "values": [
+                3
+              ]
+            }
+          ],
+          "position": "150.18916031153847, +1.786761045468943, 0.0125"
+        },
+        "service": "Mast.Caom.Filtered.Position"
+      },
+      "ra_deg": "150.18916031153847",
+      "returned": 8,
+      "returned_instruments": [
+        "NIRCAM/IMAGE"
+      ],
+      "service_status": "COMPLETE",
+      "sha256": "5b217792aa774f27cbb75d84fd7cbd75fd2b80d1e287eaaee825a33d895218a5",
+      "target": "coverage-control-o146"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "+10.1980555556",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "params": {
+        "format": "json",
+        "page": 1,
+        "pagesize": 100,
+        "params": {
+          "columns": "obs_id,obsid,dataURL,s_region,instrument_name,filters,calib_level,obs_collection,dataRights,dataproduct_type",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "image"
+              ]
+            },
+            {
+              "paramName": "calib_level",
+              "values": [
+                3
+              ]
+            }
+          ],
+          "position": "318.8125000000, +10.1980555556, 0.0125"
+        },
+        "service": "Mast.Caom.Filtered.Position"
+      },
+      "ra_deg": "318.8125000000",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "AGEL211515+101153A"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "+12.7611111111",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "params": {
+        "format": "json",
+        "page": 1,
+        "pagesize": 100,
+        "params": {
+          "columns": "obs_id,obsid,dataURL,s_region,instrument_name,filters,calib_level,obs_collection,dataRights,dataproduct_type",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "image"
+              ]
+            },
+            {
+              "paramName": "calib_level",
+              "values": [
+                3
+              ]
+            }
+          ],
+          "position": "341.0000000000, +12.7611111111, 0.0125"
+        },
+        "service": "Mast.Caom.Filtered.Position"
+      },
+      "ra_deg": "341.0000000000",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "AGEL224400+124540A"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "-6.7030555556",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "params": {
+        "format": "json",
+        "page": 1,
+        "pagesize": 100,
+        "params": {
+          "columns": "obs_id,obsid,dataURL,s_region,instrument_name,filters,calib_level,obs_collection,dataRights,dataproduct_type",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "image"
+              ]
+            },
+            {
+              "paramName": "calib_level",
+              "values": [
+                3
+              ]
+            }
+          ],
+          "position": "198.3750000000, -6.7030555556, 0.0125"
+        },
+        "service": "Mast.Caom.Filtered.Position"
+      },
+      "ra_deg": "198.3750000000",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "AGEL131330-064211A"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "+26.6163888889",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "params": {
+        "format": "json",
+        "page": 1,
+        "pagesize": 100,
+        "params": {
+          "columns": "obs_id,obsid,dataURL,s_region,instrument_name,filters,calib_level,obs_collection,dataRights,dataproduct_type",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "image"
+              ]
+            },
+            {
+              "paramName": "calib_level",
+              "values": [
+                3
+              ]
+            }
+          ],
+          "position": "201.4875000000, +26.6163888889, 0.0125"
+        },
+        "service": "Mast.Caom.Filtered.Position"
+      },
+      "ra_deg": "201.4875000000",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "AGEL132557+263659A"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "-59.5425000000",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "params": {
+        "format": "json",
+        "page": 1,
+        "pagesize": 100,
+        "params": {
+          "columns": "obs_id,obsid,dataURL,s_region,instrument_name,filters,calib_level,obs_collection,dataRights,dataproduct_type",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "dataproduct_type",
+              "values": [
+                "image"
+              ]
+            },
+            {
+              "paramName": "calib_level",
+              "values": [
+                3
+              ]
+            }
+          ],
+          "position": "50.8541666667, -59.5425000000, 0.0125"
+        },
+        "service": "Mast.Caom.Filtered.Position"
+      },
+      "ra_deg": "50.8541666667",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "AGEL032325-593233A"
+    }
+  ],
+  "labelling": {
+    "added": 0
+  },
+  "workflow_receipt_sha256": "45a79efe668cb3be599ad33d253194bf65b119f535fa0450f3089fbb644975c1",
+  "artifact_archive_sha256": "b6edc30f8191b41723dabf1dc1a7164b67e94dacef3ecf5072ddffea24e5efb6",
+  "scope_by_designation": {
+    "AGEL211515+101153A": "v1 explicit impostor",
+    "AGEL224400+124540A": "v1 explicit impostor",
+    "AGEL131330-064211A": "v1 explicit impostor",
+    "AGEL132557+263659A": "v1 explicit impostor; preserve as v1 evidence",
+    "AGEL032325-593233A": "journal Table 2 designation; local final PDF fetch unverified"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T15:26:49.051Z",
-  "valid_until": "2026-12-06T16:50:00.000Z",
+  "observed_at": "2026-12-06T16:28:14.541Z",
+  "valid_until": "2026-12-06T17:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Build verifiable positive and negative controls",
       "state": "queued",
-      "detail": "Finished the full Euclid-to-Webb catalogue join. Next, check external spectroscopy and released Webb image identifiers for compatible controls."
+      "detail": "Crossmatched the full Abell 2744 image table and exact JADES components. Next, automate the checks that keep shared centers and related knots out of separate dataset splits."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,18 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked 149 cluster images against the Webb release",
+      "detail": "50 rows matched 49 centers within 0.2″. Two nearby JADES spectra each matched the other's 0.5″ search radius, so distance alone is not enough.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PUBLISHED-JWST-COMPONENTS.md",
+      "at": "2026-12-06T16:28:14.541Z"
+    },
+    {
+      "title": "Matched all 75 AGEL Hubble targets against Webb",
+      "detail": "No released Webb center within 60″. None of the five separate positions queried in MAST returned a public Level 3 NIRCam image.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/AGEL-MAST-METADATA.md",
+      "at": "2026-12-06T16:28:14.541Z"
+    },
     {
       "title": "Checked 26,662 Euclid objects against all released Webb centers",
       "detail": "No match within 60″ among 614,015 Webb cutout centers, including for all 2,580 grade-X Euclid objects.",
@@ -44,18 +56,6 @@
       "detail": "Two of four comparable matches beat the wrong-source controls. This proxy did not establish the original image footprints.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-ORIGINAL-RGB-GEOMETRY.md",
       "at": "2026-12-06T14:37:01.391Z"
-    },
-    {
-      "title": "Verified 12 matched filter alignments",
-      "detail": "All matched alignments beat fixed shifted controls. Filter positions disagree by up to 0.210″; no labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-PROFILED-REAL-REGISTRATION.md",
-      "at": "2026-12-06T13:38:23.923Z"
-    },
-    {
-      "title": "Recovered 12 of 12 known coordinate transforms",
-      "detail": "Validated the alignment software on two bands from one Webb field. This did not align COWLS images or add labels.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/WEBB-PROFILED-SHIFT-BENCHMARK.md",
-      "at": "2026-12-06T12:37:17.371Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T16:30:00.000Z",
-  "next_wake": "2026-12-06T16:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T17:30:00.000Z",
+  "next_wake": "2026-12-06T17:30:00.000Z"
 }
