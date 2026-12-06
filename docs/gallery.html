@@ -4,22 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Portraits and field previews made from public Euclid and James Webb observations.">
-<title>Gallery · Gravscope</title>
+<meta name="description" content="Browse and download high-resolution astronomical portraits and field previews built from public Euclid, JWST, MeerKAT and Chandra data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravscope">
+<meta property="og:title" content="Gallery &amp; Downloads · Gravscope">
+<meta property="og:description" content="Browse and download high-resolution astronomical portraits and field previews built from public Euclid, JWST, MeerKAT and Chandra data.">
+<meta property="og:url" content="https://junovhs.github.io/gravscope/gallery.html">
+<meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/eso-300-014-768.webp">
+<meta name="twitter:card" content="summary_large_image">
+<title>Gallery &amp; Downloads · Gravscope</title>
 <link rel="stylesheet" href="status.css?v=20261203-8">
+<link rel="stylesheet" href="site.css?v=20261205-1">
 </head>
 <body>
 <!-- Inline stroke icons adapted from Lucide (ISC; portions Feather, MIT). -->
-<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs><symbol id="icon-external" viewBox="0 0 24 24"><path d="M15 3h6v6m0-6-9 9"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></symbol></defs></svg>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol></defs></svg>
 <header class="site-header">
  <div class="topbar">
-  <a class="brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">JWST &amp; Euclid Open Search</span></a>
+  <a class="brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">Open Astronomy</span></a>
   <nav class="links" aria-label="Primary navigation">
+   <a href="./#releases">Releases</a>
    <a href="case-studies.html">Cosmic 100</a>
+   <a href="live-search.html">Lens Search</a>
    <a href="gallery.html" aria-current="page">Gallery</a>
-   <a href="live-search.html">Live Search</a>
-   <a href="how-it-works.html">How It Works</a>
-   <a href="https://github.com/junovhs/gravscope">GitHub<svg class="icon external" aria-hidden="true"><use href="#icon-external"></use></svg></a>
+   <a href="about.html">About</a>
+   <a href="https://github.com/junovhs/gravscope">GitHub</a>
   </nav>
  </div>
 </header>
@@ -112,8 +121,20 @@
 </main>
 
 <footer class="site-footer">
- <svg class="icon" aria-hidden="true" style="margin-top:.15rem"><use href="#icon-info"></use></svg>
- <p>Built on public JWST/BEACON DR2 and ESA Euclid DR1 observations. Research checkpoints post hourly on <code>main</code> (Pacific time). Display composites are for viewing; candidates are never presented as confirmed lenses.</p>
+ <div class="footer-inner">
+  <div>
+   <a class="footer-brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE</a>
+   <p class="footer-note">Built on public JWST, ESA Euclid, DECam, MeerKAT and Chandra archives. No AI upscaling; display composites are for viewing and candidates are never presented as confirmed lenses.</p>
+  </div>
+  <nav class="footer-links" aria-label="Footer navigation">
+   <a href="./#releases">Releases</a>
+   <a href="case-studies.html">Cosmic 100</a>
+   <a href="live-search.html">Lens Search</a>
+   <a href="gallery.html">Gallery</a>
+   <a href="about.html">About</a>
+   <a href="https://github.com/junovhs/gravscope">GitHub</a>
+  </nav>
+ </div>
 </footer>
 <dialog id="lightbox" class="lightbox" aria-label="Full-size image viewer">
  <button class="lb-close" id="lb-close" aria-label="Close">✕</button>

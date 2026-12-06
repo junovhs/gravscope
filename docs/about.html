@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Editorial and scientific standards behind Gravscope: two strictly separated tracks, real public FITS data, no AI upscaling, and open provenance.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravscope">
+<meta property="og:title" content="About &amp; Standards · Gravscope">
+<meta property="og:description" content="Editorial and scientific standards behind Gravscope: two strictly separated tracks, real public FITS data, no AI upscaling, and open provenance.">
+<meta property="og:url" content="https://junovhs.github.io/gravscope/about.html">
+<meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/abell-3376/radio-1536.webp">
+<meta name="twitter:card" content="summary_large_image">
+<title>About &amp; Standards · Gravscope</title>
+<link rel="stylesheet" href="status.css?v=20261203-8">
+<link rel="stylesheet" href="site.css?v=20261205-1">
+</head>
+<body>
+<header class="site-header">
+ <div class="topbar">
+  <a class="brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">Open Astronomy</span></a>
+  <nav class="links" aria-label="Primary navigation">
+   <a href="./#releases">Releases</a>
+   <a href="case-studies.html">Cosmic 100</a>
+   <a href="live-search.html">Lens Search</a>
+   <a href="gallery.html">Gallery</a>
+   <a href="about.html" aria-current="page">About</a>
+   <a href="https://github.com/junovhs/gravscope">GitHub</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="page-hero" aria-labelledby="about-title">
+ <div class="wrap">
+  <p class="gs-eyebrow">ABOUT &amp; STANDARDS</p>
+  <h1 id="about-title">Open astronomy, backed by receipts.</h1>
+  <p class="lede">Gravscope turns public telescope archives into reproducible science and high-resolution visual storytelling—with strict separation between research claims and editorial imagery.</p>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="mission-heading">
+ <div class="wrap">
+  <div class="prose-col">
+   <h2 id="mission-heading">Mission &amp; the two-track rule</h2>
+   <p>Gravscope is an independent open-astronomy project by Spencer Nunamaker built directly on public space- and ground-based telescope archives. All work runs under two strictly separated tracks so that visual appeal is never mistaken for a scientific claim:</p>
+   <p><strong>1. The Natural Telescope Search</strong> (<a href="live-search.html">Lens Search</a>) is an autonomous, method-agnostic search for scientifically useful gravitational lenses in JWST and ESA Euclid archives. Its goal is genuine discovery—natural telescopes that magnify distant galaxies or transients—governed by independent validation, sensitivity audits, and open negative results.</p>
+   <p><strong>2. The Cosmic 100</strong> (<a href="case-studies.html">Cosmic 100</a>) is an independent visual-storytelling aspiration to document 100 extraordinary cosmic phenomena using real astronomical observations. Visual beauty is never confused with a lens discovery, and Sidequest releases never substitute for lens-search evidence.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" aria-labelledby="standards-heading">
+ <div class="wrap">
+  <div class="band-head">
+   <div>
+    <p class="gs-eyebrow gold">EDITORIAL &amp; SCIENTIFIC STANDARDS</p>
+    <h2 id="standards-heading" class="section-title-serif">Four rules every release must pass</h2>
+   </div>
+  </div>
+  <div class="standards-grid">
+   <article class="standard-card">
+    <h3>Real Public Data Only</h3>
+    <p>Every image and measurement is built directly from public FITS archives (MAST/JWST, ESA/IRSA Euclid, NOIRLab/DECam, SARAO/MeerKAT, and NASA/Chandra). Zero AI upscaling, zero generative fill, and zero hallucinated detail.</p>
+   </article>
+   <article class="standard-card">
+    <h3>Mandatory Prior-Art Gate</h3>
+    <p>Before any Cosmic 100 production begins, existing literature and imagery are audited under <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/PRIOR_ART.md"><code>sidequest/PRIOR_ART.md</code></a> so every release adds genuine detail, multi-wavelength reveal, or time coverage while crediting earlier work.</p>
+   </article>
+   <article class="standard-card">
+    <h3>Candidates Are Not Discoveries</h3>
+    <p>In the Lens Search, lens evidence and scientific utility are tracked separately. Every candidate must survive withheld-image modeling, empirical PSF checks, and non-lens competitors before it is ever called a discovery.</p>
+   </article>
+   <article class="standard-card">
+    <h3>Open Provenance &amp; Reproduction</h3>
+    <p>Every published release and hourly research checkpoint links to raw source catalogs, processing scripts, and machine-readable JSON receipts on GitHub so anyone can inspect or reproduce the result.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" aria-labelledby="follow-heading">
+ <div class="wrap">
+  <div class="prose-col">
+   <h2 id="follow-heading">Attribution, sources &amp; follow along</h2>
+   <p>Gravscope relies on the open-data policies of NASA, ESA, CSA, STScI, IPAC/IRSA, NSF NOIRLab, SARAO, and the Chandra X-ray Center, as well as the astronomers and teams who designed, calibrated, and published these observations. Individual observatory and literature credits appear on every release page.</p>
+   <p>All code, receipts, and research logs are public on <a href="https://github.com/junovhs/gravscope">GitHub</a>:</p>
+   <ul>
+    <li><a href="https://github.com/junovhs/gravscope/blob/main/docs/natural-telescope-strategy.md">Natural Telescope Strategy (<code>docs/natural-telescope-strategy.md</code>)</a> — mission, evidence gate, and utility framework for the gravitational lens search.</li>
+    <li><a href="https://github.com/junovhs/gravscope/blob/main/sidequest/PRIOR_ART.md">Mandatory Prior-Art &amp; Newest-Data Gate (<code>sidequest/PRIOR_ART.md</code>)</a> — pre-production audit required before any Cosmic 100 release.</li>
+    <li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research Ledger (<code>RESEARCH_LEDGER.md</code>)</a> — running record of surveyed fields, parked candidates, negative results, and verification receipts.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="site-footer">
+ <div class="footer-inner">
+  <div>
+   <a class="footer-brand" href="./"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE</a>
+   <p class="footer-note">Built on public JWST, ESA Euclid, DECam, MeerKAT and Chandra archives. No AI upscaling; display composites are for viewing and candidates are never presented as confirmed lenses.</p>
+  </div>
+  <nav class="footer-links" aria-label="Footer navigation">
+   <a href="./#releases">Releases</a>
+   <a href="case-studies.html">Cosmic 100</a>
+   <a href="live-search.html">Lens Search</a>
+   <a href="gallery.html">Gallery</a>
+   <a href="about.html">About</a>
+   <a href="https://github.com/junovhs/gravscope">GitHub</a>
+  </nav>
+ </div>
+</footer>
+</body>
+</html>
