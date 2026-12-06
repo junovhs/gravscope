@@ -1,0 +1,1026 @@
+{
+  "exact_original_receipt_sha256": "6b2a66b016fdb1f2840f542a1db9c653a0cbf94145812626edde703b57b1dd3b",
+  "rows": [
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F115W",
+      "same_object": true,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.8568016565937434,
+      "heldout_hp": 0.7871043218261812,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1,
+        0.05625,
+        0.10625,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": 0.05576193481811717,
+          "heldout_n": 993
+        },
+        "x-3": {
+          "heldout_hp": 0.022600238752120087,
+          "heldout_n": 987
+        },
+        "y+3": {
+          "heldout_hp": -0.02058254896991055,
+          "heldout_n": 971
+        },
+        "y-3": {
+          "heldout_hp": -0.02169321831352662,
+          "heldout_n": 986
+        }
+      },
+      "other_band_locked": {
+        "F150W": {
+          "heldout_hp": 0.31728103239946964,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.04506939094329985,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.15871304832867889,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.12295885250131179,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.10591947857621874,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.20817617215835718,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F115W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.9701412165126875,
+      "heldout_hp": 0.9438712689112153,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1,
+        0.16875,
+        0.06875,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.015764017296521837,
+          "heldout_n": 969
+        },
+        "x-3": {
+          "heldout_hp": -0.029035046030877767,
+          "heldout_n": 1010
+        },
+        "y+3": {
+          "heldout_hp": -0.018131183327676468,
+          "heldout_n": 965
+        },
+        "y-3": {
+          "heldout_hp": 0.0058293490957894165,
+          "heldout_n": 991
+        }
+      },
+      "other_band_locked": {
+        "F150W": {
+          "heldout_hp": 0.9181021244872258,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.024868479654048915,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.5250841391223295,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.08174428728333127,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.793371647268385,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.04454754624627157,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F115W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.017857550179420974,
+        -0.03611693526829838
+      ],
+      "fit_objective": 0.7990626821421886,
+      "heldout_hp": 0.7440383456143389,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1,
+        -0.00625,
+        0.0375,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.004061580548511789,
+          "heldout_n": 987
+        },
+        "x-3": {
+          "heldout_hp": -0.04662240838536882,
+          "heldout_n": 993
+        },
+        "y+3": {
+          "heldout_hp": -0.0638194400411302,
+          "heldout_n": 977
+        },
+        "y-3": {
+          "heldout_hp": -0.02459840745713375,
+          "heldout_n": 980
+        }
+      },
+      "other_band_locked": {
+        "F150W": {
+          "heldout_hp": 0.7003240976373648,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.013975424859373801,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.35625503598188785,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.055901699437494824,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.719270550824158,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.013975424859373699,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F115W",
+      "same_object": false,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.4966429220128454,
+      "heldout_hp": -0.045664526600016284,
+      "heldout_n": 1134,
+      "params": [
+        -127.5,
+        0.925,
+        -0.3625,
+        -0.3625,
+        1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.03956944406009026,
+          "heldout_n": 965
+        },
+        "x-3": {
+          "heldout_hp": -0.002212086255390734,
+          "heldout_n": 835
+        },
+        "y+3": {
+          "heldout_hp": -0.03188114416314847,
+          "heldout_n": 967
+        },
+        "y-3": {
+          "heldout_hp": -0.08929536270323249,
+          "heldout_n": 833
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F115W",
+      "same_object": false,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.5342413064381064,
+      "heldout_hp": 0.019034147606276614,
+      "heldout_n": 1134,
+      "params": [
+        82.5,
+        1.040625,
+        -0.49375,
+        0.26875,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.025685938874581097,
+          "heldout_n": 1054
+        },
+        "x-3": {
+          "heldout_hp": 0.07146679818017114,
+          "heldout_n": 933
+        },
+        "y+3": {
+          "heldout_hp": 0.008486286621173993,
+          "heldout_n": 968
+        },
+        "y-3": {
+          "heldout_hp": 0.04889487559372195,
+          "heldout_n": 1015
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F150W",
+      "same_object": true,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.9585129792586344,
+      "heldout_hp": 0.8512044524564947,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1,
+        0.03125,
+        0.06875,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.021482894680539766,
+          "heldout_n": 993
+        },
+        "x-3": {
+          "heldout_hp": 0.019098577619091943,
+          "heldout_n": 986
+        },
+        "y+3": {
+          "heldout_hp": -0.07336731072192537,
+          "heldout_n": 976
+        },
+        "y-3": {
+          "heldout_hp": 0.022118180109084264,
+          "heldout_n": 981
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.4765253386207958,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.04506939094329985,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.2777140686171596,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.10581842866238605,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.20488804574439143,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.2096561089822444,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F150W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.9885456272122373,
+      "heldout_hp": 0.9853315343939621,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        0.996875,
+        0.16875,
+        0.05,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.016338160381155348,
+          "heldout_n": 964
+        },
+        "x-3": {
+          "heldout_hp": -0.013613590317414607,
+          "heldout_n": 1010
+        },
+        "y+3": {
+          "heldout_hp": -0.010215794862911309,
+          "heldout_n": 965
+        },
+        "y-3": {
+          "heldout_hp": 0.07091087680594593,
+          "heldout_n": 984
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.9722061417213035,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.024868479654048915,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.8497205562421398,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.0876697648630665,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.9392087521654726,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.05430277964116938,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F150W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.017857550179420974,
+        -0.03611693526829838
+      ],
+      "fit_objective": 0.9191568405792785,
+      "heldout_hp": 0.914911015986972,
+      "heldout_n": 1128,
+      "params": [
+        -20,
+        1,
+        0.00625,
+        0.03125,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": 0.011829652560116949,
+          "heldout_n": 981
+        },
+        "x-3": {
+          "heldout_hp": -0.017019482426352754,
+          "heldout_n": 995
+        },
+        "y+3": {
+          "heldout_hp": -0.02313923029905266,
+          "heldout_n": 971
+        },
+        "y-3": {
+          "heldout_hp": -0.04470822939001086,
+          "heldout_n": 980
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.8716737562675432,
+          "heldout_n": 1128,
+          "geometry_disagreement_arcsec": 0.013975424859373801,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.6068129847839382,
+          "heldout_n": 1128,
+          "geometry_disagreement_arcsec": 0.04192627457812106,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.7780645979129392,
+          "heldout_n": 1128,
+          "geometry_disagreement_arcsec": 0.024999999999999998,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F150W",
+      "same_object": false,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.6914559056308073,
+      "heldout_hp": 0.03233721382102102,
+      "heldout_n": 1134,
+      "params": [
+        168.4375,
+        1.053125,
+        0.55625,
+        -0.14375,
+        1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": 0.019214529725672103,
+          "heldout_n": 949
+        },
+        "x-3": {
+          "heldout_hp": 0.006461309692249914,
+          "heldout_n": 1057
+        },
+        "y+3": {
+          "heldout_hp": 0.014878259200170753,
+          "heldout_n": 1045
+        },
+        "y-3": {
+          "heldout_hp": -0.2870120982072688,
+          "heldout_n": 978
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F150W",
+      "same_object": false,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.6587739877714301,
+      "heldout_hp": -0.018957280448294124,
+      "heldout_n": 1134,
+      "params": [
+        169.6875,
+        0.934375,
+        -0.35625,
+        -0.08125,
+        1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": 0.024596549862661247,
+          "heldout_n": 958
+        },
+        "x-3": {
+          "heldout_hp": -0.0035033183339009564,
+          "heldout_n": 867
+        },
+        "y+3": {
+          "heldout_hp": 0.0024115018868637724,
+          "heldout_n": 926
+        },
+        "y-3": {
+          "heldout_hp": 0.22384973440240227,
+          "heldout_n": 915
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F277W",
+      "same_object": true,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.9990177404301489,
+      "heldout_hp": 0.9837015422518713,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1.003125,
+        0.1,
+        -0.00625,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.011070802095329336,
+          "heldout_n": 984
+        },
+        "x-3": {
+          "heldout_hp": -0.02225314984625212,
+          "heldout_n": 1003
+        },
+        "y+3": {
+          "heldout_hp": 0.004805831007164622,
+          "heldout_n": 985
+        },
+        "y-3": {
+          "heldout_hp": 0.025408937457034486,
+          "heldout_n": 977
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.8085742706410991,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.12295885250131179,
+          "parity_agrees": true
+        },
+        "F150W": {
+          "heldout_hp": 0.8191235552767256,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.10581842866238605,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.9023954929862098,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.1154315884471947,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F277W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.9980525207756755,
+      "heldout_hp": 0.9976019516918004,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1.003125,
+        0.0875,
+        0.06875,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.015641984472019473,
+          "heldout_n": 982
+        },
+        "x-3": {
+          "heldout_hp": -0.019668950199351908,
+          "heldout_n": 1004
+        },
+        "y+3": {
+          "heldout_hp": -0.008692037698931796,
+          "heldout_n": 971
+        },
+        "y-3": {
+          "heldout_hp": 0.08477720951525436,
+          "heldout_n": 991
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.9201810802850163,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.08174428728333127,
+          "parity_agrees": true
+        },
+        "F150W": {
+          "heldout_hp": 0.9301369261505419,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.0876697648630665,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.9773249438405844,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.037383177570093476,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F277W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.017857550179420974,
+        -0.03611693526829838
+      ],
+      "fit_objective": 0.9914356957261359,
+      "heldout_hp": 0.9899179189788985,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1,
+        0.04375,
+        0.0125,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.03315171684949817,
+          "heldout_n": 982
+        },
+        "x-3": {
+          "heldout_hp": -0.014011839355857328,
+          "heldout_n": 1000
+        },
+        "y+3": {
+          "heldout_hp": -0.021206130552093538,
+          "heldout_n": 979
+        },
+        "y-3": {
+          "heldout_hp": -0.043056970506219254,
+          "heldout_n": 979
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.9379842491425715,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.055901699437494824,
+          "parity_agrees": true
+        },
+        "F150W": {
+          "heldout_hp": 0.9632915367954543,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.04192627457812106,
+          "parity_agrees": true
+        },
+        "F444W": {
+          "heldout_hp": 0.8953650048907741,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.06525191568069093,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F277W",
+      "same_object": false,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.7195770659273399,
+      "heldout_hp": 0.03139229385715958,
+      "heldout_n": 1134,
+      "params": [
+        -168.125,
+        1.0625,
+        -0.6,
+        -0.29375,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": 0.0029159558301283675,
+          "heldout_n": 1083
+        },
+        "x-3": {
+          "heldout_hp": 0.009029608263478001,
+          "heldout_n": 918
+        },
+        "y+3": {
+          "heldout_hp": 0.004352954276735694,
+          "heldout_n": 1041
+        },
+        "y-3": {
+          "heldout_hp": 0.0140573956532913,
+          "heldout_n": 994
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F277W",
+      "same_object": false,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.9153231666205486,
+      "heldout_hp": 0.016812655979465786,
+      "heldout_n": 1134,
+      "params": [
+        -148.125,
+        0.93125,
+        -0.075,
+        -0.575,
+        1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.02594321847777919,
+          "heldout_n": 922
+        },
+        "x-3": {
+          "heldout_hp": -0.07810004931544001,
+          "heldout_n": 895
+        },
+        "y+3": {
+          "heldout_hp": -0.027632773311961158,
+          "heldout_n": 1007
+        },
+        "y-3": {
+          "heldout_hp": -0.0386957188758913,
+          "heldout_n": 822
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100051+015724",
+      "band": "F444W",
+      "same_object": true,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.9986459820915349,
+      "heldout_hp": 0.9478068991156144,
+      "heldout_n": 1134,
+      "params": [
+        -20.3125,
+        1.021875,
+        0.18125,
+        -0.0125,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.013778915076927061,
+          "heldout_n": 989
+        },
+        "x-3": {
+          "heldout_hp": -0.011930960923419477,
+          "heldout_n": 1025
+        },
+        "y+3": {
+          "heldout_hp": 0.011946468318176428,
+          "heldout_n": 994
+        },
+        "y-3": {
+          "heldout_hp": 0.004447698228801915,
+          "heldout_n": 994
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.7658931595637236,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.20817617215835718,
+          "parity_agrees": true
+        },
+        "F150W": {
+          "heldout_hp": 0.7780879017429561,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.2096561089822444,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.9259360948600565,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.1154315884471947,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100048+015412",
+      "band": "F444W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.9937173141141907,
+      "heldout_hp": 0.994461902755221,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1.003125,
+        0.125,
+        0.06875,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.011819463663178702,
+          "heldout_n": 977
+        },
+        "x-3": {
+          "heldout_hp": -0.021671585509406923,
+          "heldout_n": 1008
+        },
+        "y+3": {
+          "heldout_hp": -0.007652887710569453,
+          "heldout_n": 970
+        },
+        "y-3": {
+          "heldout_hp": 0.14030462545678452,
+          "heldout_n": 993
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.9408762773800604,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.04454754624627157,
+          "parity_agrees": true
+        },
+        "F150W": {
+          "heldout_hp": 0.9480288610678,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.05430277964116938,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.741774491072249,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.037383177570093476,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100045+014712",
+      "reference": "COSJ100045+014712",
+      "band": "F444W",
+      "same_object": true,
+      "bias_arcsec": [
+        0.017857550179420974,
+        -0.03611693526829838
+      ],
+      "fit_objective": 0.9813310835710617,
+      "heldout_hp": 0.9775103229945377,
+      "heldout_n": 1134,
+      "params": [
+        -20,
+        1,
+        -0.01875,
+        0.03125,
+        -1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.020663677812740325,
+          "heldout_n": 990
+        },
+        "x-3": {
+          "heldout_hp": -0.005977870447493761,
+          "heldout_n": 992
+        },
+        "y+3": {
+          "heldout_hp": -0.030120630371171818,
+          "heldout_n": 979
+        },
+        "y-3": {
+          "heldout_hp": -0.03643549700817705,
+          "heldout_n": 978
+        }
+      },
+      "other_band_locked": {
+        "F115W": {
+          "heldout_hp": 0.965422560341251,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.013975424859373699,
+          "parity_agrees": true
+        },
+        "F150W": {
+          "heldout_hp": 0.9478669188919933,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.024999999999999998,
+          "parity_agrees": true
+        },
+        "F277W": {
+          "heldout_hp": 0.8592122425016138,
+          "heldout_n": 1134,
+          "geometry_disagreement_arcsec": 0.06525191568069093,
+          "parity_agrees": true
+        }
+      }
+    },
+    {
+      "source": "COSJ100051+015724",
+      "reference": "COSJ100048+015412",
+      "band": "F444W",
+      "same_object": false,
+      "bias_arcsec": [
+        -0.05497026168006527,
+        -0.046082358297316536
+      ],
+      "fit_objective": 0.274716163237957,
+      "heldout_hp": 0.009681953703295396,
+      "heldout_n": 1134,
+      "params": [
+        168.4375,
+        1.0375,
+        0.66875,
+        0.0625,
+        1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.0005537385849985023,
+          "heldout_n": 914
+        },
+        "x-3": {
+          "heldout_hp": -0.005099762426931652,
+          "heldout_n": 1062
+        },
+        "y+3": {
+          "heldout_hp": -0.0008195772822581055,
+          "heldout_n": 1017
+        },
+        "y-3": {
+          "heldout_hp": -0.4013231636724494,
+          "heldout_n": 989
+        }
+      }
+    },
+    {
+      "source": "COSJ100048+015412",
+      "reference": "COSJ100051+015724",
+      "band": "F444W",
+      "same_object": false,
+      "bias_arcsec": [
+        0.0048203516823028016,
+        -0.026235425878450094
+      ],
+      "fit_objective": 0.5411321550769602,
+      "heldout_hp": 0.022763577846264843,
+      "heldout_n": 1134,
+      "params": [
+        -161.5625,
+        0.928125,
+        -0.09375,
+        -0.40625,
+        1
+      ],
+      "heldout_ref_total": 1134,
+      "offset_controls": {
+        "x+3": {
+          "heldout_hp": -0.016761488724214194,
+          "heldout_n": 921
+        },
+        "x-3": {
+          "heldout_hp": -0.009731681145907738,
+          "heldout_n": 899
+        },
+        "y+3": {
+          "heldout_hp": -0.034969325520914585,
+          "heldout_n": 975
+        },
+        "y-3": {
+          "heldout_hp": -0.038872226040077756,
+          "heldout_n": 852
+        }
+      }
+    }
+  ],
+  "labels_added": 0
+}

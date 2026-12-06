@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 5:30 a.m. PST — verify actual COWLS coordinate matches against Webb
+- [Twelve aligned bands and controls](docs/webb-external-labels-v1/COWLS-PROFILED-REAL-REGISTRATION.md): 12/12 matched fits beat all four fixed shifts, and all eight applicable fits beat their same-pointing swap. All twelve agree in parity; band-to-band mapping differences reach 0.210″. No original Dima imagery analyzed, labels transferred, model fit or scoring. No new verified owner instructions.
+
 ## 2026-12-06, 4:30 a.m. PST — test a new coordinate solver on twelve fixed transforms
 - [Exact coordinate controls and code](docs/webb-external-labels-v1/WEBB-PROFILED-SHIFT-BENCHMARK.md): 12/12 injected transforms passed the frozen angle, scale, parity and offset tolerances on two bands from one separate Webb field. Worst offset error 0.00625″ in the fixtures. No real COWLS alignment, labels, model training or scores. No new verified owner instructions.
 
