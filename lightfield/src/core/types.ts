@@ -98,6 +98,11 @@ export interface LayerState {
   id: string;
   plane: FitsPlane;
   alignedValues: Float32Array;
+  previewValues: Float32Array;
+  previewWidth: number;
+  previewHeight: number;
+  mask?: Float32Array;             // previewWidth * previewHeight, 1 = show, 0 = hide
+  maskInverted?: boolean;
   stats: LayerStats;
   alignment: AlignmentReport;
   visible: boolean;
@@ -126,10 +131,24 @@ export interface GradeParams {
   warmth: number;         // -50 .. +50
   tint: number;           // -50 .. +50
   scnrGreen: number;      // 0 .. 100 (green cast taming for SHO)
+  // Universal overlay controls (automatically exposed in tabs when those layer kinds exist)
+  thermalFloor: number;       // -2 .. 5
+  thermalGamma: number;       // 45 .. 180
+  thermalSaturation: number;  // 0 .. 160
+  thermalCore: number;        // 0 .. 100
+  radioFloor: number;         // -2 .. 5
+  radioGamma: number;         // 45 .. 180
+  radioSaturation: number;    // 0 .. 160
+  radioSpine: number;         // -45 .. 70
+  xrayFloor: number;          // -2 .. 5
+  xrayGamma: number;          // 45 .. 180
+  xraySaturation: number;     // 0 .. 160
+  xrayContrast: number;       // -50 .. 50
 }
 
 export interface CreditConfig {
   enabled: boolean;
+  showPreview?: boolean;
   title: string;
   subtitle: string;
   dataCredit: string;

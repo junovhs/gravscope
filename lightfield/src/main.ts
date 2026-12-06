@@ -16,7 +16,7 @@ import {
   type StoredProjectBundle,
 } from "./core/project-bundle";
 import { createProjectStore } from "./core/project-store";
-import { autoBalanceLayers, computeLayerStats, DEFAULT_GRADE } from "./core/stretch";
+import { autoBalanceLayers, buildPreviewPlane, computeLayerStats, DEFAULT_GRADE } from "./core/stretch";
 import type { BlendMode, CreditConfig, FitsPlane, GradeParams, LayerState, PaletteId, StudioRecipe } from "./core/types";
 import { pixelToSky, reprojectPlaneToReference } from "./core/wcs";
 
@@ -34,17 +34,43 @@ interface Snapshot {
   }>;
 }
 
-const SLIDER_SPECS: Array<{ key: keyof GradeParams; label: string; min: number; max: number; step: number; unit?: string }> = [
+type SliderSpec = { key: keyof GradeParams; label: string; min: number; max: number; step: number; unit?: string };
+
+const TONE_SLIDERS: SliderSpec[] = [
   { key: "exposure", label: "Exposure", min: -2, max: 2, step: 0.05, unit: " EV" },
   { key: "sky", label: "Sky Black Point", min: -1, max: 2.5, step: 0.05, unit: " σ" },
   { key: "faintDetail", label: "Faint Detail (asinh)", min: 0, max: 100, step: 1 },
   { key: "midtones", label: "Midtones", min: -50, max: 50, step: 1 },
   { key: "contrast", label: "Contrast", min: -50, max: 50, step: 1 },
   { key: "highlights", label: "Highlight Roll-off", min: 0, max: 100, step: 1 },
+];
+
+const COLOR_SLIDERS: SliderSpec[] = [
   { key: "saturation", label: "Saturation", min: 0, max: 180, step: 1, unit: "%" },
   { key: "warmth", label: "Warmth", min: -50, max: 50, step: 1 },
   { key: "tint", label: "Tint", min: -50, max: 50, step: 1 },
   { key: "scnrGreen", label: "SCNR Green Tame", min: 0, max: 100, step: 1, unit: "%" },
+];
+
+const THERMAL_SLIDERS: SliderSpec[] = [
+  { key: "thermalFloor", label: "Thermal Floor", min: -2, max: 5, step: 0.1, unit: " σ" },
+  { key: "thermalGamma", label: "Thermal Gamma", min: 45, max: 180, step: 1 },
+  { key: "thermalSaturation", label: "Thermal Saturation", min: 0, max: 160, step: 1, unit: "%" },
+  { key: "thermalCore", label: "Lava Core Glow", min: 0, max: 100, step: 1 },
+];
+
+const RADIO_SLIDERS: SliderSpec[] = [
+  { key: "radioFloor", label: "Radio Floor", min: -2, max: 5, step: 0.1, unit: " σ" },
+  { key: "radioGamma", label: "Radio Gamma", min: 45, max: 180, step: 1 },
+  { key: "radioSaturation", label: "Radio Saturation", min: 0, max: 160, step: 1, unit: "%" },
+  { key: "radioSpine", label: "Jet Spine Contrast", min: -45, max: 70, step: 1 },
+];
+
+const XRAY_SLIDERS: SliderSpec[] = [
+  { key: "xrayFloor", label: "X-ray Floor", min: -2, max: 5, step: 0.1, unit: " σ" },
+  { key: "xrayGamma", label: "X-ray Gamma", min: 45, max: 180, step: 1 },
+  { key: "xraySaturation", label: "X-ray Saturation", min: 0, max: 160, step: 1, unit: "%" },
+  { key: "xrayContrast", label: "Gas Contrast", min: -50, max: 50, step: 1 },
 ];
 
 const $ = <T extends HTMLElement>(id: string): T => document.getElementById(id) as T;
@@ -67,10 +93,15 @@ let referenceIndex = 0;
 let projectSaveTimer: number | null = null;
 let layers: LayerState[] = [];
 let grade: GradeParams = { ...DEFAULT_GRADE };
-let credit: CreditConfig = { enabled: true, title: "", subtitle: "", dataCredit: "", processor: "Processed in Lightfield" };
+let credit: CreditConfig = { enabled: true, showPreview: true, title: "", subtitle: "", dataCredit: "", processor: "Processed in Lightfield" };
 let compareLinear = false;
 let histLog = true;
 let lastHistogram: Uint32Array = new Uint32Array(256);
+let activePanel = "tone";
+let maskBrushLayerId: string | null = null;
+let paintingMask = false;
+let draggedLayerId: string | null = null;
+let rafPending = false;
 
 const undoStack: Snapshot[] = [];
 const redoStack: Snapshot[] = [];
@@ -142,11 +173,15 @@ function alignAndBuildLayers(newPlanes: FitsPlane[], refIdx: number, palette: Pa
 
   layers = planes.map((plane) => {
     const { values, report } = reprojectPlaneToReference(plane, ref);
+    const prev = buildPreviewPlane(values, ref.width, ref.height, 860);
     const stats = computeLayerStats(values);
     return {
       id: plane.id,
       plane,
       alignedValues: values,
+      previewValues: prev.values,
+      previewWidth: prev.width,
+      previewHeight: prev.height,
       stats,
       alignment: report,
       visible: true,
@@ -159,6 +194,8 @@ function alignAndBuildLayers(newPlanes: FitsPlane[], refIdx: number, palette: Pa
       blendMode: "screen",
     };
   });
+  // Put overlay/emission layers on TOP of base optical layers by default (index 0 = top)
+  layers.reverse();
 
   grade = { ...DEFAULT_GRADE, palette };
   applyPaletteToLayers(layers, palette);
@@ -198,22 +235,41 @@ function drawHistogram(hist: Uint32Array): void {
   }
 }
 
+function scheduleRender(): void {
+  if (rafPending) return;
+  rafPending = true;
+  requestAnimationFrame(() => {
+    rafPending = false;
+    renderFrame();
+  });
+}
+
 function renderFrame(): void {
   const ref = planes[referenceIndex];
-  if (!ref) return;
+  const firstLayer = layers[0];
+  if (!ref || !firstLayer) return;
 
-  if (canvas.width !== ref.width || canvas.height !== ref.height) {
-    canvas.width = ref.width;
-    canvas.height = ref.height;
+  const pw = firstLayer.previewWidth;
+  const ph = firstLayer.previewHeight;
+  if (canvas.width !== pw || canvas.height !== ph) {
+    canvas.width = pw;
+    canvas.height = ph;
   }
 
-  const { rgba, histogram } = renderComposite(layers, ref.width, ref.height, grade, compareLinear);
-  const img = new ImageData(new Uint8ClampedArray(rgba), ref.width, ref.height);
+  const { rgba, histogram } = renderComposite(layers, pw, ph, grade, compareLinear, true);
+  const img = new ImageData(new Uint8ClampedArray(rgba), pw, ph);
   ctx.putImageData(img, 0, 0);
+
+  // Live Credit / Signature preview directly on canvas
+  if (credit.showPreview !== false) {
+    drawCreditBar(ctx, pw, ph, { ...credit, enabled: true });
+  }
+
   drawHistogram(histogram);
 
   const wcsCount = layers.filter((l) => l.alignment.status === "wcs-aligned").length;
-  $("status-readout").textContent = `${ref.width} × ${ref.height} px · ${layers.length} layer${layers.length === 1 ? "" : "s"}${wcsCount > 0 ? ` · ${wcsCount} auto-aligned via TAN WCS` : ""}`;
+  const previewNote = pw < ref.width ? ` (preview ${pw}×${ph}, exports native ${ref.width}×${ref.height})` : "";
+  $("status-readout").textContent = `${ref.width} × ${ref.height} px${previewNote} · ${layers.length} layer${layers.length === 1 ? "" : "s"}${wcsCount > 0 ? ` · ${wcsCount} auto-aligned via TAN WCS` : ""}`;
   scheduleProjectGradeSave();
 }
 
@@ -231,8 +287,71 @@ function scheduleProjectGradeSave(): void {
   }, 350);
 }
 
+function moveLayer(fromIdx: number, toIdx: number): void {
+  if (toIdx < 0 || toIdx >= layers.length || fromIdx === toIdx) return;
+  pushUndo();
+  const [moved] = layers.splice(fromIdx, 1);
+  layers.splice(toIdx, 0, moved);
+  syncUI();
+  scheduleRender();
+}
+
+function setActivePanel(panel: string): void {
+  activePanel = panel;
+  document.querySelectorAll<HTMLButtonElement>(".inst-tab").forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.panel === panel));
+  });
+  for (const name of ["tone", "color", "thermal", "radio", "xray", "credit"]) {
+    $(`panel-${name}`).hidden = name !== panel;
+  }
+}
+
+function populateSliders(containerId: string, specs: SliderSpec[]): void {
+  const box = $(containerId);
+  box.innerHTML = "";
+  for (const spec of specs) {
+    const row = document.createElement("div");
+    row.className = "slider-row";
+    const val = Number(grade[spec.key]);
+    row.innerHTML = `
+      <div class="slider-head">
+        <span>${spec.label}</span>
+        <output>${val}${spec.unit ?? ""}</output>
+      </div>
+      <input type="range" min="${spec.min}" max="${spec.max}" step="${spec.step}" value="${val}" />
+    `;
+    const input = row.querySelector("input")!;
+    const out = row.querySelector("output")!;
+    input.addEventListener("pointerdown", () => pushUndo());
+    input.addEventListener("input", () => {
+      const n = Number(input.value);
+      (grade as unknown as Record<string, number>)[spec.key] = n;
+      out.textContent = `${n}${spec.unit ?? ""}`;
+      scheduleRender();
+    });
+    box.appendChild(row);
+  }
+}
+
 function syncUI(): void {
   syncUndoButtons();
+
+  // Dynamic instrument tabs: show Thermal / Radio / X-ray whenever ANY project has those layers
+  const hasThermal = layers.some((l) => l.overlayKind === "thermal" || l.colormap === "thermal-fire");
+  const hasRadio = layers.some((l) => l.overlayKind === "radio" || l.role === "radio");
+  const hasXray = layers.some((l) => l.overlayKind === "xray" || l.role === "xray");
+
+  const tabThermal = document.querySelector<HTMLButtonElement>('.inst-tab[data-panel="thermal"]')!;
+  const tabRadio = document.querySelector<HTMLButtonElement>('.inst-tab[data-panel="radio"]')!;
+  const tabXray = document.querySelector<HTMLButtonElement>('.inst-tab[data-panel="xray"]')!;
+  tabThermal.hidden = !hasThermal;
+  tabRadio.hidden = !hasRadio;
+  tabXray.hidden = !hasXray;
+
+  if ((activePanel === "thermal" && !hasThermal) || (activePanel === "radio" && !hasRadio) || (activePanel === "xray" && !hasXray)) {
+    activePanel = "tone";
+  }
+  setActivePanel(activePanel);
 
   // Palettes
   const pGrid = $("palette-grid");
@@ -249,17 +368,18 @@ function syncUI(): void {
       grade.palette = p.id;
       applyPaletteToLayers(layers, p.id);
       syncUI();
-      renderFrame();
+      scheduleRender();
     });
     pGrid.appendChild(btn);
   }
 
-  // Layers
+  // Layers (index 0 = TOP layer, drag or ↑/↓ to reorder)
   const list = $("layer-list");
   list.innerHTML = "";
   layers.forEach((layer, idx) => {
     const item = document.createElement("div");
     item.className = "layer-item";
+    item.draggable = true;
 
     const badgeClass = layer.alignment.status === "no-overlap" || layer.alignment.status === "pixel-grid" ? "layer-badge warn" : "layer-badge";
     const badgeLabel =
@@ -271,18 +391,23 @@ function syncUI(): void {
         ? "NO OVERLAP"
         : "PIXEL";
 
+    const isMaskActive = maskBrushLayerId === layer.id;
+
     item.innerHTML = `
       <div class="layer-top">
         <input type="checkbox" class="l-vis" ${layer.visible ? "checked" : ""} title="Toggle layer visibility" />
         <input type="color" class="layer-swatch" value="${rgbToHex(layer.color)}" title="Layer tint color" />
         <span class="layer-name" title="${layer.plane.fileName}">${layer.plane.label}</span>
-        <span class="${badgeClass}" title="${layer.alignment.detail}">${badgeLabel}</span>
+        <span class="layer-order-btns">
+          <button type="button" class="quiet-btn l-up" ${idx === 0 ? "disabled" : ""} title="Move layer up (toward top)">↑</button>
+          <button type="button" class="quiet-btn l-down" ${idx === layers.length - 1 ? "disabled" : ""} title="Move layer down">↓</button>
+        </span>
       </div>
       <div class="layer-meta">
-        <span>${layer.role.toUpperCase()} · ${layer.plane.nativeWidth}×${layer.plane.nativeHeight}</span>
+        <span>${layer.role.toUpperCase()} · ${layer.plane.nativeWidth}×${layer.plane.nativeHeight} <span class="${badgeClass}" title="${layer.alignment.detail}">${badgeLabel}</span></span>
         <span>
-          <button type="button" class="quiet-btn l-solo">${layer.solo ? "Unsolo" : "Solo"}</button>
-          ${idx !== referenceIndex ? `<button type="button" class="quiet-btn l-ref">Set Ref</button>` : ""}
+          <button type="button" class="quiet-btn l-solo" aria-pressed="${layer.solo}">${layer.solo ? "Unsolo" : "Solo"}</button>
+          ${layer.plane.id !== planes[referenceIndex]?.id ? `<button type="button" class="quiet-btn l-ref">Set Ref</button>` : ""}
         </span>
       </div>
       <div class="layer-controls">
@@ -307,43 +432,74 @@ function syncUI(): void {
           </label>
         ` : ""}
       </div>
+      <div class="mask-bar">
+        <button type="button" class="quiet-btn l-mask" aria-pressed="${isMaskActive}" title="Drag on canvas to hide areas (Shift+drag to reveal)">${isMaskActive ? "Done masking" : "Mask brush"}</button>
+        ${layer.mask ? `<button type="button" class="quiet-btn l-mask-inv">Invert mask</button><button type="button" class="quiet-btn l-mask-clr">Clear mask</button>` : ""}
+      </div>
     `;
+
+    // Drag & drop reorder
+    item.addEventListener("dragstart", () => {
+      draggedLayerId = layer.id;
+      item.classList.add("dragging");
+    });
+    item.addEventListener("dragend", () => {
+      draggedLayerId = null;
+      item.classList.remove("dragging");
+    });
+    item.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      if (draggedLayerId && draggedLayerId !== layer.id) item.classList.add("drag-over");
+    });
+    item.addEventListener("dragleave", () => item.classList.remove("drag-over"));
+    item.addEventListener("drop", (e) => {
+      e.preventDefault();
+      item.classList.remove("drag-over");
+      if (!draggedLayerId || draggedLayerId === layer.id) return;
+      const fromIdx = layers.findIndex((l) => l.id === draggedLayerId);
+      const toIdx = layers.findIndex((l) => l.id === layer.id);
+      if (fromIdx >= 0 && toIdx >= 0) moveLayer(fromIdx, toIdx);
+    });
+
+    item.querySelector<HTMLButtonElement>(".l-up")!.addEventListener("click", () => moveLayer(idx, idx - 1));
+    item.querySelector<HTMLButtonElement>(".l-down")!.addEventListener("click", () => moveLayer(idx, idx + 1));
 
     item.querySelector<HTMLInputElement>(".l-vis")!.addEventListener("change", (e) => {
       pushUndo();
       layer.visible = (e.target as HTMLInputElement).checked;
-      renderFrame();
+      scheduleRender();
     });
     item.querySelector<HTMLInputElement>(".layer-swatch")!.addEventListener("input", (e) => {
       layer.color = hexToRgb((e.target as HTMLInputElement).value);
-      renderFrame();
+      scheduleRender();
     });
     item.querySelector<HTMLButtonElement>(".l-solo")!.addEventListener("click", () => {
       pushUndo();
       layer.solo = !layer.solo;
       syncUI();
-      renderFrame();
+      scheduleRender();
     });
     const refBtn = item.querySelector<HTMLButtonElement>(".l-ref");
     if (refBtn) {
       refBtn.addEventListener("click", () => {
-        alignAndBuildLayers(planes, idx, grade.palette);
+        const pIdx = planes.findIndex((p) => p.id === layer.plane.id);
+        if (pIdx >= 0) alignAndBuildLayers(planes, pIdx, grade.palette);
       });
     }
     item.querySelector<HTMLInputElement>(".l-op")!.addEventListener("input", (e) => {
       layer.opacity = Number((e.target as HTMLInputElement).value);
-      renderFrame();
+      scheduleRender();
     });
     item.querySelector<HTMLSelectElement>(".l-blend")!.addEventListener("change", (e) => {
       pushUndo();
       layer.blendMode = (e.target as HTMLSelectElement).value as BlendMode;
-      renderFrame();
+      scheduleRender();
     });
     const floorInput = item.querySelector<HTMLInputElement>(".l-floor");
     if (floorInput) {
       floorInput.addEventListener("input", (e) => {
         layer.blackOffset = Number((e.target as HTMLInputElement).value);
-        renderFrame();
+        scheduleRender();
       });
     }
     const rampSelect = item.querySelector<HTMLSelectElement>(".l-ramp");
@@ -354,40 +510,44 @@ function syncUI(): void {
         layer.colormap = ramp;
         layer.color = colormapToRgb(ramp, layer.overlayKind ?? "other");
         syncUI();
-        renderFrame();
+        scheduleRender();
+      });
+    }
+
+    item.querySelector<HTMLButtonElement>(".l-mask")!.addEventListener("click", () => {
+      maskBrushLayerId = maskBrushLayerId === layer.id ? null : layer.id;
+      canvas.classList.toggle("mask-cursor", Boolean(maskBrushLayerId));
+      syncUI();
+    });
+    const invBtn = item.querySelector<HTMLButtonElement>(".l-mask-inv");
+    if (invBtn) {
+      invBtn.addEventListener("click", () => {
+        layer.maskInverted = !layer.maskInverted;
+        scheduleRender();
+      });
+    }
+    const clrBtn = item.querySelector<HTMLButtonElement>(".l-mask-clr");
+    if (clrBtn) {
+      clrBtn.addEventListener("click", () => {
+        layer.mask = undefined;
+        layer.maskInverted = false;
+        syncUI();
+        scheduleRender();
       });
     }
 
     list.appendChild(item);
   });
 
-  // Sliders
-  const sliderBox = $("sliders");
-  sliderBox.innerHTML = "";
-  for (const spec of SLIDER_SPECS) {
-    const row = document.createElement("div");
-    row.className = "slider-row";
-    const val = Number(grade[spec.key]);
-    row.innerHTML = `
-      <div class="slider-head">
-        <span>${spec.label}</span>
-        <output>${val}${spec.unit ?? ""}</output>
-      </div>
-      <input type="range" min="${spec.min}" max="${spec.max}" step="${spec.step}" value="${val}" />
-    `;
-    const input = row.querySelector("input")!;
-    const out = row.querySelector("output")!;
-    input.addEventListener("pointerdown", () => pushUndo());
-    input.addEventListener("input", () => {
-      const n = Number(input.value);
-      (grade as unknown as Record<string, number>)[spec.key] = n;
-      out.textContent = `${n}${spec.unit ?? ""}`;
-      renderFrame();
-    });
-    sliderBox.appendChild(row);
-  }
+  // Tabbed Sliders
+  populateSliders("sliders-tone", TONE_SLIDERS);
+  populateSliders("sliders-color", COLOR_SLIDERS);
+  if (hasThermal) populateSliders("sliders-thermal", THERMAL_SLIDERS);
+  if (hasRadio) populateSliders("sliders-radio", RADIO_SLIDERS);
+  if (hasXray) populateSliders("sliders-xray", XRAY_SLIDERS);
 
   // Credit fields
+  $<HTMLInputElement>("credit-preview").checked = credit.showPreview !== false;
   $<HTMLInputElement>("credit-enabled").checked = credit.enabled;
   $<HTMLInputElement>("credit-title").value = credit.title;
   $<HTMLInputElement>("credit-subtitle").value = credit.subtitle;
@@ -566,74 +726,96 @@ async function loadStoredProject(bundle: StoredProjectBundle): Promise<void> {
   activePresetId = undefined;
 
   const ref = planes[0];
-  const baseLayers: LayerState[] = [
-    { plane: rPlane, color: [1, 0, 0] as [number, number, number], opacity: 1 },
-    { plane: gPlane, color: [0, 1, 0] as [number, number, number], opacity: 1 },
-    { plane: bPlane, color: [0, 0, 1] as [number, number, number], opacity: 1 },
-  ].map(({ plane, color, opacity }) => {
+  const makeBundleLayer = (
+    plane: FitsPlane,
+    opts: Omit<LayerState, "id" | "plane" | "alignedValues" | "previewValues" | "previewWidth" | "previewHeight" | "stats" | "alignment"> & { id?: string }
+  ): LayerState => {
     const { values, report } = reprojectPlaneToReference(plane, ref);
+    const prev = buildPreviewPlane(values, ref.width, ref.height, 860);
     return {
-      id: plane.id,
+      id: opts.id ?? plane.id,
       plane,
       alignedValues: values,
+      previewValues: prev.values,
+      previewWidth: prev.width,
+      previewHeight: prev.height,
       stats: computeLayerStats(values),
       alignment: report,
-      visible: true,
-      solo: false,
-      role: plane.role,
-      color,
-      opacity,
-      gain: 1,
-      blackOffset: 0,
-      blendMode: "add" as BlendMode,
+      visible: opts.visible,
+      solo: opts.solo,
+      role: opts.role,
+      isOverlay: opts.isOverlay,
+      overlayKind: opts.overlayKind,
+      colormap: opts.colormap,
+      color: opts.color,
+      opacity: opts.opacity,
+      gain: opts.gain,
+      blackOffset: opts.blackOffset,
+      blendMode: opts.blendMode,
     };
-  });
+  };
+
+  // Place OVERLAYS AT THE TOP OF THE STACK (index 0, 1, ...) so JIRAM thermal / MeerKAT / Chandra
+  // always draw cleanly ON TOP of the base RGB layers below them!
+  const stackedLayers: LayerState[] = [];
+  for (const { plane, cfg } of overlayPlanes) {
+    const defaultBlend: BlendMode = cfg.kind === "thermal" && cfg.blend === "screen" ? "normal-key" : asBlendMode(cfg.blend);
+    stackedLayers.push(
+      makeBundleLayer(plane, {
+        id: cfg.id,
+        visible: cfg.enabled ?? true,
+        solo: false,
+        role: overlayKindToBandRole(cfg.kind),
+        isOverlay: true,
+        overlayKind: cfg.kind,
+        colormap: cfg.colormap ?? (cfg.kind === "radio" ? "cyan-ice" : cfg.kind === "xray" ? "crimson-xray" : cfg.kind === "thermal" ? "thermal-fire" : "neutral"),
+        color: colormapToRgb(cfg.colormap, cfg.kind),
+        opacity: cfg.opacity ?? 0.85,
+        gain: 1,
+        blackOffset: cfg.floor ?? 1.0,
+        blendMode: defaultBlend,
+      })
+    );
+  }
 
   if (detailPlane) {
-    const { values, report } = reprojectPlaneToReference(detailPlane, ref);
-    baseLayers.push({
-      id: detailPlane.id,
-      plane: detailPlane,
-      alignedValues: values,
-      stats: computeLayerStats(values),
-      alignment: report,
-      visible: true,
-      solo: false,
-      role: "luminance",
-      isOverlay: true,
-      overlayKind: "detail",
-      colormap: "neutral",
-      color: [0.96, 0.95, 0.92],
-      opacity: 0.35,
-      gain: 1,
-      blackOffset: 0,
-      blendMode: "screen",
-    });
+    stackedLayers.push(
+      makeBundleLayer(detailPlane, {
+        visible: true,
+        solo: false,
+        role: "luminance",
+        isOverlay: true,
+        overlayKind: "detail",
+        colormap: "neutral",
+        color: [0.96, 0.95, 0.92],
+        opacity: 0.35,
+        gain: 1,
+        blackOffset: 0,
+        blendMode: "screen",
+      })
+    );
   }
 
-  for (const { plane, cfg } of overlayPlanes) {
-    const { values, report } = reprojectPlaneToReference(plane, ref);
-    baseLayers.push({
-      id: cfg.id,
-      plane,
-      alignedValues: values,
-      stats: computeLayerStats(values),
-      alignment: report,
-      visible: cfg.enabled ?? true,
-      solo: false,
-      role: overlayKindToBandRole(cfg.kind),
-      isOverlay: true,
-      overlayKind: cfg.kind,
-      colormap: cfg.colormap ?? (cfg.kind === "radio" ? "cyan-ice" : cfg.kind === "xray" ? "crimson-xray" : "neutral"),
-      color: colormapToRgb(cfg.colormap, cfg.kind),
-      opacity: cfg.opacity ?? 0.85,
-      gain: 1,
-      blackOffset: cfg.floor ?? 1.0,
-      blendMode: asBlendMode(cfg.blend),
-    });
+  for (const { plane, color } of [
+    { plane: rPlane, color: [1, 0, 0] as [number, number, number] },
+    { plane: gPlane, color: [0, 1, 0] as [number, number, number] },
+    { plane: bPlane, color: [0, 0, 1] as [number, number, number] },
+  ]) {
+    stackedLayers.push(
+      makeBundleLayer(plane, {
+        visible: true,
+        solo: false,
+        role: plane.role,
+        color,
+        opacity: 1,
+        gain: 1,
+        blackOffset: 0,
+        blendMode: "add",
+      })
+    );
   }
 
-  layers = baseLayers;
+  layers = stackedLayers;
   const autoStretch = manifest.defaultGrade?.autoStretch ?? true;
   grade = {
     ...DEFAULT_GRADE,
@@ -641,7 +823,7 @@ async function loadStoredProject(bundle: StoredProjectBundle): Promise<void> {
     ...manifest.defaultGrade,
     autoStretch,
   };
-  credit = manifestCreditToConfig(manifest);
+  credit = { ...manifestCreditToConfig(manifest), showPreview: true };
   undoStack.length = 0;
   redoStack.length = 0;
 
@@ -817,11 +999,14 @@ async function handleFiles(fileList: FileList | File[]): Promise<void> {
 async function exportPng(): Promise<void> {
   const ref = planes[referenceIndex];
   if (!ref) return;
+  $("status-readout").textContent = `Rendering full native ${ref.width} × ${ref.height} PNG…`;
   const outCanvas = document.createElement("canvas");
   outCanvas.width = ref.width;
   outCanvas.height = ref.height;
   const outCtx = outCanvas.getContext("2d")!;
-  outCtx.drawImage(canvas, 0, 0);
+  // Full native resolution render (usePreview = false)
+  const { rgba } = renderComposite(layers, ref.width, ref.height, grade, false, false);
+  outCtx.putImageData(new ImageData(new Uint8ClampedArray(rgba), ref.width, ref.height), 0, 0);
   drawCreditBar(outCtx, outCanvas.width, outCanvas.height, credit);
 
   const blob = await new Promise<Blob | null>((resolve) => outCanvas.toBlob(resolve, "image/png"));
@@ -942,20 +1127,80 @@ $<HTMLInputElement>("hist-log").addEventListener("change", (e) => {
 $("btn-export").addEventListener("click", () => { void exportPng(); });
 $("btn-recipe").addEventListener("click", exportRecipe);
 
+document.querySelectorAll<HTMLButtonElement>(".inst-tab").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    if (btn.dataset.panel) setActivePanel(btn.dataset.panel);
+  });
+});
+
+$<HTMLInputElement>("credit-preview").addEventListener("change", (e) => {
+  credit.showPreview = (e.target as HTMLInputElement).checked;
+  scheduleRender();
+});
 $<HTMLInputElement>("credit-enabled").addEventListener("change", (e) => {
   credit.enabled = (e.target as HTMLInputElement).checked;
 });
 $<HTMLInputElement>("credit-title").addEventListener("input", (e) => {
   credit.title = (e.target as HTMLInputElement).value;
+  scheduleRender();
 });
 $<HTMLInputElement>("credit-subtitle").addEventListener("input", (e) => {
   credit.subtitle = (e.target as HTMLInputElement).value;
+  scheduleRender();
 });
 $<HTMLInputElement>("credit-data").addEventListener("input", (e) => {
   credit.dataCredit = (e.target as HTMLInputElement).value;
+  scheduleRender();
 });
 $<HTMLInputElement>("credit-processor").addEventListener("input", (e) => {
   credit.processor = (e.target as HTMLInputElement).value;
+  scheduleRender();
+});
+
+// Per-layer interactive mask brush painting on canvas (drag to hide, Shift+drag to reveal)
+function dabMask(e: PointerEvent): void {
+  if (!maskBrushLayerId) return;
+  const layer = layers.find((l) => l.id === maskBrushLayerId);
+  if (!layer) return;
+  const rect = canvas.getBoundingClientRect();
+  const cx = ((e.clientX - rect.left) / rect.width) * layer.previewWidth;
+  const cy = ((e.clientY - rect.top) / rect.height) * layer.previewHeight;
+  const fy = layer.previewHeight - 1 - cy;
+  if (!layer.mask) {
+    layer.mask = new Float32Array(layer.previewWidth * layer.previewHeight).fill(1);
+    syncUI();
+  }
+  const radius = Math.max(10, Math.round(Math.min(layer.previewWidth, layer.previewHeight) * 0.045));
+  const reveal = e.shiftKey;
+  const x0 = Math.max(0, Math.floor(cx - radius));
+  const x1 = Math.min(layer.previewWidth - 1, Math.ceil(cx + radius));
+  const y0 = Math.max(0, Math.floor(fy - radius));
+  const y1 = Math.min(layer.previewHeight - 1, Math.ceil(fy + radius));
+  for (let y = y0; y <= y1; y++) {
+    for (let x = x0; x <= x1; x++) {
+      const dist = Math.hypot(x - cx, y - fy);
+      if (dist > radius) continue;
+      const falloff = 1 - dist / radius;
+      const idx = y * layer.previewWidth + x;
+      layer.mask[idx] = reveal
+        ? Math.min(1, layer.mask[idx] + falloff * 0.5)
+        : Math.max(0, layer.mask[idx] - falloff * 0.5);
+    }
+  }
+  scheduleRender();
+}
+
+canvas.addEventListener("pointerdown", (e) => {
+  if (!maskBrushLayerId) return;
+  paintingMask = true;
+  canvas.setPointerCapture(e.pointerId);
+  dabMask(e);
+});
+canvas.addEventListener("pointermove", (e) => {
+  if (paintingMask) dabMask(e);
+});
+canvas.addEventListener("pointerup", () => {
+  paintingMask = false;
 });
 $("btn-copy-credit").addEventListener("click", async () => {
   const text = buildAttributionText(credit, layers);

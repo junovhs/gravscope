@@ -149,6 +149,9 @@ describe("Lightfield Project Bundle (lightfield.project.v1)", () => {
         id: plane.id,
         plane,
         alignedValues: values,
+        previewValues: values,
+        previewWidth: rPlane.width,
+        previewHeight: rPlane.height,
         stats: computeLayerStats(values),
         alignment: report,
         visible,
@@ -164,10 +167,11 @@ describe("Lightfield Project Bundle (lightfield.project.v1)", () => {
 
     radioPlane.role = overlayKindToBandRole(radioCfg.kind);
     const layers: LayerState[] = [
+      // Index 0 = TOP layer (radio overlay sits on top of base R/G/B below it)
+      makeLayer(radioPlane, colormapToRgb(radioCfg.colormap, radioCfg.kind), asBlendMode(radioCfg.blend), true, radioCfg.opacity ?? 0.9),
       makeLayer(rPlane, [1, 0, 0], "add", true, 1),
       makeLayer(gPlane, [0, 1, 0], "add", true, 1),
       makeLayer(bPlane, [0, 0, 1], "add", true, 1),
-      makeLayer(radioPlane, colormapToRgb(radioCfg.colormap, radioCfg.kind), asBlendMode(radioCfg.blend), true, radioCfg.opacity ?? 0.9),
     ];
 
     const grade: GradeParams = {
@@ -188,7 +192,7 @@ describe("Lightfield Project Bundle (lightfield.project.v1)", () => {
     expect(withRadio.rgba[pxIdx + 2]).toBeGreaterThan(withRadio.rgba[bgIdx + 2] + 60);
 
     // Toggle overlay OFF -> center pixel returns to neutral base
-    layers[3].visible = false;
+    layers[0].visible = false;
     const withoutRadio = renderComposite(layers, w, h, grade);
     expect(withoutRadio.rgba[pxIdx + 2]).toBe(withoutRadio.rgba[bgIdx + 2]);
 
