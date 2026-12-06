@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T04:22:39.452Z",
+  "observed_at": "2026-12-06T04:24:56.607Z",
   "valid_until": "2026-12-06T05:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -18,7 +18,7 @@
     {
       "title": "Check archival coverage for published spectroscopy controls",
       "state": "queued",
-      "detail": "First six DESI systems have no matching public NIRCam Level 3 record within 20″. Next: check other published sources with existing Webb coverage."
+      "detail": "Ten published DESI systems lack a matching public NIRCam Level 3 record within the queried 20″ cones. Next: check other published sources with existing Webb coverage."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -28,10 +28,10 @@
   ],
   "results": [
     {
-      "title": "Checked six published spectroscopy controls against Webb",
-      "detail": "All six returned zero public NIRCam Level 3 matches; the known control returned all four expected bands. All 20 current mosaic records verified separately. No labels added.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/ARCHIVE-CONTROL-METADATA.md",
-      "at": "2026-12-06T04:22:39.452Z"
+      "title": "Checked ten published spectroscopy controls against Webb",
+      "detail": "All ten DESI positions returned zero public NIRCam Level 3 matches in the 20″ cones. The repeated control returned all four expected bands. No labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DESI-FOUNDRY-II-METADATA.md",
+      "at": "2026-12-06T04:24:56.607Z"
     },
     {
       "title": "The current Webb mosaics aren’t the versions used in the paper",
