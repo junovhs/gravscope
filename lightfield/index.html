@@ -53,6 +53,17 @@
         </div>
       </div>
 
+      <div id="reconnect-banner" class="reconnect-banner" hidden role="alert">
+        <div class="reconnect-copy">
+          <strong id="reconnect-title">Preset disconnected</strong>
+          <p id="reconnect-detail"></p>
+        </div>
+        <div class="reconnect-actions">
+          <button id="btn-reconnect" class="btn primary" type="button">Reconnect Files…</button>
+          <button id="btn-reconnect-dismiss" class="quiet-btn" type="button" aria-label="Dismiss">✕</button>
+        </div>
+      </div>
+
       <div id="drop-stage" class="stage">
         <div id="canvas-wrap" class="canvas-wrap fit">
           <canvas id="render-canvas" aria-label="Rendered astronomical composite"></canvas>

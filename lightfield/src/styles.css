@@ -113,6 +113,21 @@ select, input[type="text"] {
   place-items: center;
 }
 
+.reconnect-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 10px 14px;
+  border-radius: 7px;
+  border: 1px solid rgba(228, 169, 90, 0.45);
+  background: rgba(228, 169, 90, 0.1);
+}
+.reconnect-copy strong { display: block; font-size: 12px; color: var(--accent); }
+.reconnect-copy p { margin: 2px 0 0; font-size: 11.5px; color: var(--sub); }
+.reconnect-actions { display: flex; align-items: center; gap: 6px; }
+
 .canvas-wrap.fit { width: 100%; height: 100%; display: grid; place-items: center; padding: 12px; }
 .canvas-wrap.fit canvas { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
 .canvas-wrap.actual { padding: 16px; }

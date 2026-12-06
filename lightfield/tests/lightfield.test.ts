@@ -4,6 +4,7 @@ import { DEMO_DATASETS } from "../src/core/demos";
 import { encodeFits2D, parseFitsBuffer } from "../src/core/fits";
 import { applyPaletteToLayers, renderComposite } from "../src/core/palettes";
 import { embedRecipeInPng, extractRecipeFromPng, isPng } from "../src/core/png-recipe";
+import { isPresetConnected, loadSavedPresets, savePresetFromRecipe, type StorageLike } from "../src/core/preset-store";
 import { autoBalanceLayers, computeLayerStats, DEFAULT_GRADE, stretchPixel } from "../src/core/stretch";
 import type { LayerState, StudioRecipe } from "../src/core/types";
 import { pixelToSky, reprojectPlaneToReference, skyToPixel } from "../src/core/wcs";
@@ -223,5 +224,58 @@ describe("PNG Embedded Recipe Metadata (iTXt)", () => {
     const reEmbedded = embedRecipeInPng(withRecipe, updated);
     expect(extractRecipeFromPng(reEmbedded)).toEqual(updated);
     expect(Math.abs(reEmbedded.length - withRecipe.length)).toBeLessThan(10);
+  });
+});
+
+describe("Browser Preset Persistence & Reconnect Detection", () => {
+  it("persists loaded grades, deduplicates updates, and detects disconnected vs connected FITS layers", () => {
+    const store = new Map<string, string>();
+    const storage: StorageLike = {
+      getItem: (k) => store.get(k) ?? null,
+      setItem: (k, v) => { store.set(k, v); },
+    };
+
+    const customRecipe: StudioRecipe = {
+      version: 1,
+      savedAt: "2026-12-06T21:25:00.000Z",
+      grade: { ...DEFAULT_GRADE, palette: "sho", exposure: 0.6 },
+      credit: {
+        enabled: true,
+        title: "Rosette SHO",
+        subtitle: "Narrowband",
+        dataCredit: "Local Mono FITS",
+        processor: "User",
+      },
+      layers: [
+        {
+          fileName: "rosette_ha.fits",
+          label: "Halpha",
+          role: "ha",
+          visible: true,
+          opacity: 1,
+          gain: 1,
+          blackOffset: 0,
+          blendMode: "screen",
+          color: [0.35, 0.96, 0.32],
+        },
+      ],
+    };
+
+    const saved = savePresetFromRecipe(customRecipe, "rosette-sho.png", storage);
+    expect(loadSavedPresets(storage)).toHaveLength(1);
+
+    // Updating the same title replaces in-place rather than duplicating
+    savePresetFromRecipe({ ...customRecipe, grade: { ...customRecipe.grade, exposure: 0.9 } }, "rosette-sho.png", storage);
+    const reloaded = loadSavedPresets(storage);
+    expect(reloaded).toHaveLength(1);
+    expect(reloaded[0].recipe.grade.exposure).toBe(0.9);
+
+    // Disconnected when different FITS files are loaded
+    const otherPlanes = DEMO_DATASETS[0].buildPlanes();
+    expect(isPresetConnected(saved, otherPlanes)).toBe(false);
+
+    // Connected when the matching FITS filename is present
+    const matchingPlane = parseFitsBuffer(encodeFits2D(16, 16, new Float32Array(256)), "rosette_ha.fits");
+    expect(isPresetConnected(saved, [matchingPlane])).toBe(true);
   });
 });
