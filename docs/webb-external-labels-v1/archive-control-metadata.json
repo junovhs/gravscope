@@ -1,0 +1,241 @@
+{
+  "checked_at": "2026-12-06T04:22:13Z",
+  "image_requests": 0,
+  "labels_admitted": 0,
+  "targets": [
+    {
+      "bytes": 5304,
+      "complete": true,
+      "dec_deg": "+1.786761045468943",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "expected_control_pass": true,
+      "http_status": 200,
+      "matches": [
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f150w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F150W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f150w",
+          "obsid": 127234104
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f444w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F444W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f444w",
+          "obsid": 127234096
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f277w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F277W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f277w",
+          "obsid": 127234100
+        },
+        {
+          "calib_level": 3,
+          "dataRights": "PUBLIC",
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f115w_i2d.fits",
+          "dataproduct_type": "image",
+          "filters": "F115W",
+          "instrument_name": "NIRCAM/IMAGE",
+          "obs_collection": "JWST",
+          "obs_id": "jw01727-o146_t128_nircam_clear-f115w",
+          "obsid": 127234098
+        }
+      ],
+      "paging": {
+        "page": 1,
+        "pageSize": 100,
+        "pagesFiltered": 1,
+        "rows": 4,
+        "rowsFiltered": 4,
+        "rowsTotal": 4
+      },
+      "ra_deg": "150.18916031153847",
+      "returned": 4,
+      "returned_instruments": [
+        "NIRCAM/IMAGE"
+      ],
+      "service_status": "COMPLETE",
+      "sha256": "fad9d07863470c9557e05c717c8bde77975e134eaaf9f445de9841265c51a3be",
+      "target": "coverage-control-o146"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "-2.3681",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "expected_control_pass": true,
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "ra_deg": "180.2707",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "DESI-180.2707-02.3681"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "+12.6693",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "expected_control_pass": true,
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "ra_deg": "189.9885",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "DESI-189.9885+12.6693"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "+2.3993",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "expected_control_pass": true,
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "ra_deg": "252.2720",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "DESI-252.2720+02.3993"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "-10.6762",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "expected_control_pass": true,
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "ra_deg": "311.4249",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "DESI-311.4249-10.6762"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "-13.2491",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "expected_control_pass": true,
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "ra_deg": "333.3655",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "DESI-333.3655-13.2491"
+    },
+    {
+      "bytes": 522,
+      "complete": true,
+      "dec_deg": "-0.0128",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "expected_control_pass": true,
+      "http_status": 200,
+      "matches": [],
+      "paging": {
+        "page": 0,
+        "pageSize": 0,
+        "pagesFiltered": 0,
+        "rows": 0,
+        "rowsFiltered": 0,
+        "rowsTotal": 0
+      },
+      "ra_deg": "340.2304",
+      "returned": 0,
+      "returned_instruments": [],
+      "service_status": "COMPLETE",
+      "sha256": "e815ddd1984b0c1385b4d8f813e9de5a00c8509822e7c29c1360489343f1e1f9",
+      "target": "DESI-340.2310-00.0123"
+    }
+  ],
+  "esa": {
+    "schema": {
+      "bytes": 299,
+      "endpoint": "https://jwst.esac.esa.int/server/tap/sync",
+      "http_status": 503,
+      "sha256": "5764fed31b533e202f88d735a531f70a4ee3f66bb856afa4277872a758e6b578"
+    },
+    "exact": {
+      "bytes": 299,
+      "endpoint": "https://jwst.esac.esa.int/server/tap/sync",
+      "http_status": 503,
+      "sha256": "5764fed31b533e202f88d735a531f70a4ee3f66bb856afa4277872a758e6b578"
+    }
+  },
+  "summary": {
+    "targets": 7,
+    "pass": true,
+    "control": [
+      "jw01727-o146_t128_nircam_clear-f150w",
+      "jw01727-o146_t128_nircam_clear-f444w",
+      "jw01727-o146_t128_nircam_clear-f277w",
+      "jw01727-o146_t128_nircam_clear-f115w"
+    ],
+    "nbytes": 9034,
+    "empty": 6
+  }
+}

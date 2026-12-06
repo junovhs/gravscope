@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T03:27:26.793Z",
-  "valid_until": "2026-12-06T04:50:00.000Z",
+  "observed_at": "2026-12-06T04:22:39.452Z",
+  "valid_until": "2026-12-06T05:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,17 +16,23 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Check whether the original Webb processing is recoverable",
+      "title": "Check archival coverage for published spectroscopy controls",
       "state": "queued",
-      "detail": "Current public files postdate the paper; all four public version lists show only the newer files."
+      "detail": "First six DESI systems have no matching public NIRCam Level 3 record within 20″. Next: check other published sources with existing Webb coverage."
     },
     {
       "title": "Verify independent labels and sky separation",
       "state": "blocked",
-      "detail": "10 documented training positives, zero verified training negatives, zero independently labeled test examples. No fit or scoring."
+      "detail": "10 documented training positives, zero verified training negatives, zero independently labeled test examples. No fit or full-release scoring."
     }
   ],
   "results": [
+    {
+      "title": "Checked six published spectroscopy controls against Webb",
+      "detail": "All six returned zero public NIRCam Level 3 matches; the known control returned all four expected bands. All 20 current mosaic records verified separately. No labels added.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/ARCHIVE-CONTROL-METADATA.md",
+      "at": "2026-12-06T04:22:39.452Z"
+    },
     {
       "title": "The current Webb mosaics aren’t the versions used in the paper",
       "detail": "All four were processed in September; the May paper used earlier files. Public version lists expose no older entries for these keys.",
@@ -50,12 +56,6 @@
       "detail": "Homebox saved 6/6 originals, with verified block, ZIP and PNG checks. No labels transferred.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-EXACT-DIMA-PNGS.md",
       "at": "2026-12-06T00:34:14.683Z"
-    },
-    {
-      "title": "Found a catalog ID mismatch and recovered six current IDs",
-      "detail": "All six printed COWLS numbers resolve to other objects in the current catalog. Coordinate queries found one current source per Webb center. No labels transferred.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-COSMOS2025-ID-CHECK.md",
-      "at": "2026-12-05T23:33:51.644Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T04:30:00.000Z",
-  "next_wake": "2026-12-06T04:30:00.000Z"
+  "next_checkpoint_at": "2026-12-06T05:30:00.000Z",
+  "next_wake": "2026-12-06T05:30:00.000Z"
 }

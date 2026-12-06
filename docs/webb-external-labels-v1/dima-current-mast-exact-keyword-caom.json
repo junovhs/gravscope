@@ -1,0 +1,415 @@
+{
+  "keyword": {
+    "query": {
+      "service": "Mast.Jwst.Filtered.Nircam",
+      "format": "json",
+      "pagesize": 100,
+      "page": 1,
+      "params": {
+        "columns": "filename,date,date_mjd,cal_ver,crds_ctx,productLevel,ArchiveFileID,isStale,isRestricted",
+        "filters": [
+          {
+            "paramName": "filename",
+            "values": [
+              "jw01727-o146_t128_nircam_clear-f115w_i2d.fits",
+              "jw01727-o146_t128_nircam_clear-f150w_i2d.fits",
+              "jw01727-o146_t128_nircam_clear-f277w_i2d.fits",
+              "jw01727-o146_t128_nircam_clear-f444w_i2d.fits"
+            ]
+          }
+        ]
+      }
+    },
+    "metadata_http": [
+      {
+        "http_status": 200,
+        "bytes": 1481,
+        "response_sha256": "8f0c5fa4f7335a1bc5e5ac2f0931d6e5f4c2fd0ddb6cce06ea3a658c756878e4",
+        "service_status": "COMPLETE"
+      }
+    ],
+    "matches": {
+      "jw01727-o146_t128_nircam_clear-f115w_i2d.fits": [
+        {
+          "filename": "jw01727-o146_t128_nircam_clear-f115w_i2d.fits",
+          "date": "/Date(1789400822691)/",
+          "date_mjd": 61297.657670023145,
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "productLevel": "3",
+          "ArchiveFileID": 251965232,
+          "isStale": false,
+          "isRestricted": false
+        }
+      ],
+      "jw01727-o146_t128_nircam_clear-f150w_i2d.fits": [
+        {
+          "filename": "jw01727-o146_t128_nircam_clear-f150w_i2d.fits",
+          "date": "/Date(1789400767147)/",
+          "date_mjd": 61297.657027152774,
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "productLevel": "3",
+          "ArchiveFileID": 251965244,
+          "isStale": false,
+          "isRestricted": false
+        }
+      ],
+      "jw01727-o146_t128_nircam_clear-f277w_i2d.fits": [
+        {
+          "filename": "jw01727-o146_t128_nircam_clear-f277w_i2d.fits",
+          "date": "/Date(1789400368364)/",
+          "date_mjd": 61297.6524116088,
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "productLevel": "3",
+          "ArchiveFileID": 251965243,
+          "isStale": false,
+          "isRestricted": false
+        }
+      ],
+      "jw01727-o146_t128_nircam_clear-f444w_i2d.fits": [
+        {
+          "filename": "jw01727-o146_t128_nircam_clear-f444w_i2d.fits",
+          "date": "/Date(1789400345485)/",
+          "date_mjd": 61297.6521468287,
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "productLevel": "3",
+          "ArchiveFileID": 251965227,
+          "isStale": false,
+          "isRestricted": false
+        }
+      ]
+    },
+    "unexpected_rows": 0,
+    "terminal": true,
+    "paging": {
+      "page": 1,
+      "pageSize": 100,
+      "pagesFiltered": 1,
+      "rows": 4,
+      "rowsFiltered": 4,
+      "rowsTotal": 4
+    },
+    "returned_rows": 4
+  },
+  "caom": {
+    "query": {
+      "service": "Mast.Caom.Filtered",
+      "format": "json",
+      "pagesize": 100,
+      "page": 1,
+      "params": {
+        "columns": "obs_id,obsid,dataURL,dataRights,calib_level,obs_collection",
+        "filters": [
+          {
+            "paramName": "obs_id",
+            "values": [
+              "jw01727-o116_t008_nircam_clear-f115w",
+              "jw01727-o116_t008_nircam_clear-f444w",
+              "jw01727-o131_t071_nircam_clear-f150w",
+              "jw01727-o140_t104_nircam_clear-f115w",
+              "jw01727-o140_t104_nircam_clear-f150w",
+              "jw01727-o140_t104_nircam_clear-f277w",
+              "jw01727-o140_t104_nircam_clear-f444w",
+              "jw01727-o143_t119_nircam_clear-f277w",
+              "jw01727-o146_t128_nircam_clear-f115w"
+            ]
+          }
+        ]
+      }
+    },
+    "metadata_http": [
+      {
+        "http_status": 200,
+        "bytes": 2219,
+        "response_sha256": "7a8b354080d40db7111ab058fff18bf70c077cc0d0b3de4f954fc9356719c719",
+        "service_status": "COMPLETE"
+      }
+    ],
+    "matches": {
+      "jw01727-o116_t008_nircam_clear-f115w": [
+        {
+          "obs_id": "jw01727-o116_t008_nircam_clear-f115w",
+          "obsid": 126650230,
+          "dataURL": "mast:JWST/product/jw01727-o116_t008_nircam_clear-f115w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o116_t008_nircam_clear-f444w": [
+        {
+          "obs_id": "jw01727-o116_t008_nircam_clear-f444w",
+          "obsid": 126650225,
+          "dataURL": "mast:JWST/product/jw01727-o116_t008_nircam_clear-f444w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o131_t071_nircam_clear-f150w": [
+        {
+          "obs_id": "jw01727-o131_t071_nircam_clear-f150w",
+          "obsid": 126748782,
+          "dataURL": "mast:JWST/product/jw01727-o131_t071_nircam_clear-f150w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o140_t104_nircam_clear-f115w": [
+        {
+          "obs_id": "jw01727-o140_t104_nircam_clear-f115w",
+          "obsid": 126651525,
+          "dataURL": "mast:JWST/product/jw01727-o140_t104_nircam_clear-f115w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o140_t104_nircam_clear-f150w": [
+        {
+          "obs_id": "jw01727-o140_t104_nircam_clear-f150w",
+          "obsid": 126651218,
+          "dataURL": "mast:JWST/product/jw01727-o140_t104_nircam_clear-f150w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o140_t104_nircam_clear-f277w": [
+        {
+          "obs_id": "jw01727-o140_t104_nircam_clear-f277w",
+          "obsid": 126651213,
+          "dataURL": "mast:JWST/product/jw01727-o140_t104_nircam_clear-f277w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o140_t104_nircam_clear-f444w": [
+        {
+          "obs_id": "jw01727-o140_t104_nircam_clear-f444w",
+          "obsid": 126651210,
+          "dataURL": "mast:JWST/product/jw01727-o140_t104_nircam_clear-f444w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o143_t119_nircam_clear-f277w": [
+        {
+          "obs_id": "jw01727-o143_t119_nircam_clear-f277w",
+          "obsid": 126727791,
+          "dataURL": "mast:JWST/product/jw01727-o143_t119_nircam_clear-f277w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ],
+      "jw01727-o146_t128_nircam_clear-f115w": [
+        {
+          "obs_id": "jw01727-o146_t128_nircam_clear-f115w",
+          "obsid": 127234098,
+          "dataURL": "mast:JWST/product/jw01727-o146_t128_nircam_clear-f115w_i2d.fits",
+          "dataRights": "PUBLIC",
+          "calib_level": 3,
+          "obs_collection": "JWST"
+        }
+      ]
+    },
+    "unexpected_rows": 0,
+    "terminal": true,
+    "paging": {
+      "page": 1,
+      "pageSize": 100,
+      "pagesFiltered": 1,
+      "rows": 9,
+      "rowsFiltered": 9,
+      "rowsTotal": 9
+    },
+    "returned_rows": 9
+  },
+  "caom_control": "jw01727-o146_t128_nircam_clear-f115w",
+  "image_requests": 0,
+  "labels_admitted": 0,
+  "combined_verification": {
+    "mode": "current public Level 3 mosaic metadata only",
+    "first_pass": "dima-current-mast-first-pass.json",
+    "unique_exact_products": 20,
+    "verified_first_pass": 12,
+    "recovered_after_transport_timeout": 8,
+    "repeat_control": 1,
+    "associations": [
+      "jw01727-o116_t008",
+      "jw01727-o131_t071",
+      "jw01727-o140_t104",
+      "jw01727-o143_t119",
+      "jw01727-o146_t128"
+    ],
+    "rows": [
+      {
+        "expected_obs_id": "jw01727-o116_t008_nircam_clear-f115w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o116_t008_nircam_clear-f150w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o116_t008_nircam_clear-f277w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o116_t008_nircam_clear-f444w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o131_t071_nircam_clear-f115w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o131_t071_nircam_clear-f150w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o131_t071_nircam_clear-f277w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o131_t071_nircam_clear-f444w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o140_t104_nircam_clear-f115w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o140_t104_nircam_clear-f150w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o140_t104_nircam_clear-f277w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o140_t104_nircam_clear-f444w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o143_t119_nircam_clear-f115w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o143_t119_nircam_clear-f150w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o143_t119_nircam_clear-f277w",
+        "http_status": null,
+        "verified": false,
+        "failure": "TimeoutError",
+        "verified_current": true,
+        "verification_pass": "follow_up"
+      },
+      {
+        "expected_obs_id": "jw01727-o143_t119_nircam_clear-f444w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o146_t128_nircam_clear-f115w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o146_t128_nircam_clear-f150w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o146_t128_nircam_clear-f277w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      },
+      {
+        "expected_obs_id": "jw01727-o146_t128_nircam_clear-f444w",
+        "http_status": 200,
+        "verified": true,
+        "failure": null,
+        "verified_current": true,
+        "verification_pass": "first"
+      }
+    ]
+  }
+}
