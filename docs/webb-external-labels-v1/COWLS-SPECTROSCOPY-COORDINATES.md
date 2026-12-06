@@ -22,8 +22,8 @@ Three LensFlow rows explicitly reference the same Faure identification, so their
 
 The live service returned six extraction rows at two of the 24 query positions. The other 22 responses were HTTP 200 HTML explicitly saying “Nothing found,” not valid empty CSVs. Checked the full [frozen DAWN v4.4 merged release](https://zenodo.org/records/15472354) independently: 80,367 rows and the same two query positions with matches. The entire 133,004,545-byte compressed table matched its publisher MD5. No extraction was within 4″ of any queried position in either source.
 
-- **COSJ100022+021801:** one CAPERS Grade 3 Prism extraction, 4.502″ away, (z=0.3600464365).
-- **COSJ100028+021731:** three BLUE JAY Grade 3 rows for source 11038 in the frozen release, 4.714″ away, (z_mathrm{best}=3.0045166). The live archive also showed one additional BLUE JAY extraction for 11038 and one MOM extraction with a different source ID 4.753″ from the COWLS center; live reported values span 3.00419 to 3.00554. These are extraction positions, not five independent source galaxies or a verified redshift for a lensed component.
+- **COSJ100022+021801:** one CAPERS Grade 3 Prism extraction, 4.502″ away, `z = 0.3600464365`.
+- **COSJ100028+021731:** three BLUE JAY Grade 3 rows for source 11038 in the frozen release, 4.714″ away, `z_best = 3.0045166`. The live archive also showed one additional BLUE JAY extraction for 11038 and one MOM extraction with a different source ID 4.753″ from the COWLS center; live reported values span 3.00419 to 3.00554. These are extraction positions, not five independent source galaxies or a verified redshift for a lensed component.
 
 The [archive’s Grade 3](https://dawn-cph.github.io/dja/blog/2025/05/01/nirspec-merged-table-v4/#usage-notes) denotes a robust redshift for the extracted spectrum. An offset measurement alone cannot establish that the spectrum belongs to the modeled background galaxy. No train/test admission or model fit was made. Current label counts are 10 documented training positives, zero verified training negatives, and zero independent labeled final tests.
 
