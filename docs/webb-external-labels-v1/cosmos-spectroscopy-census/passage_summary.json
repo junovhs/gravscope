@@ -1,0 +1,62 @@
+{
+  "receipt_sha256": "14d84ecf7e1adbd49ee85be1bb21a2b4cd770f998121b02cbefc4e2483fab227",
+  "passage_url": "https://raw.githubusercontent.com/huber458/Passage-in-Cosmos-Linelist-Catalog/4dad9030d384177d3b7052b772c927e11b3ae79f/passage_cosmos_redshift_catalog_v3_public.dat",
+  "pin_commit": "4dad9030d384177d3b7052b772c927e11b3ae79f",
+  "git_blob_sha1": "1a0f465926a5d7b8477fd7797e54995969538549",
+  "passage_bytes": 422096,
+  "passage_sha256": "f3cdff1c599ea4f1ec8e9d7630f8f88991eba7e7c7a39a91492275b68df38592",
+  "dima_url": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+  "dima_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "dima_centers": 614015,
+  "fields": {
+    "Par003": 47,
+    "Par005": 155,
+    "Par006": 169,
+    "Par017": 68,
+    "Par020": 176,
+    "Par023": 150,
+    "Par024": 119,
+    "Par025": 143,
+    "Par026": 152,
+    "Par028": 285,
+    "Par029": 123,
+    "Par049": 117,
+    "Par051": 65,
+    "Par052": 331,
+    "Par053": 83
+  },
+  "author_flags": {
+    "4.0": 379,
+    "3.0": 110,
+    "1.5": 411,
+    "1.0": 858,
+    "2.0": 425
+  },
+  "redshift_adjusted_rows": 108,
+  "flag1_redshift_adjusted_rows": 0,
+  "all": {
+    "total": 2183,
+    "nearest_release_within": {
+      "1": 891,
+      "2": 933,
+      "10": 1020,
+      "60": 1285,
+      "0.1": 850,
+      "0.25": 866
+    }
+  },
+  "flag1": {
+    "total": 858,
+    "nearest_release_within": {
+      "1": 426,
+      "2": 435,
+      "10": 468,
+      "60": 572,
+      "0.1": 412,
+      "0.25": 421
+    }
+  },
+  "labels_added": 0,
+  "scored": false,
+  "images_opened": 0
+}

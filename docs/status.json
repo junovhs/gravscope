@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T23:23:02.968Z",
-  "valid_until": "2026-12-06T23:50:00.000Z",
+  "observed_at": "2026-12-06T23:31:14.345Z",
+  "valid_until": "2026-12-07T00:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Resolve published COSMOS comparison components",
+      "title": "Crossmatch spectroscopy with exact Webb inputs",
       "state": "queued",
-      "detail": "A redshift conflict persists in overlapping apertures. The exact AAT files were access denied; the two pairs remain outside training."
+      "detail": "Catalog joins complete. Reconcile source identifiers and documented component identities before any label transfer."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Completed two COSMOS spectroscopic catalog checks",
+      "detail": "All 57 DEVILS positions and all 2,183 PASSAGE sources checked. No qualifying two-redshift DEVILS pair among 10 positions near released Webb cutouts. 421 PASSAGE flag-1 coordinate matches within 0.25″ are not lens labels.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COSMOS-SPECTROSCOPY-CENSUS.md",
+      "at": "2026-12-06T23:31:14.345Z"
+    },
     {
       "title": "Verified a spectroscopic conflict in a Webb comparison system",
       "detail": "LEGA-C and DESI support z≈0.629 for one aperture. DEVILS reports z≈0.717 at nearly the same position; the component identities are unresolved.",
@@ -50,12 +56,6 @@
       "detail": "All 152 coordinate–band checks passed. Both existing 16″ reserve windows miss a published counterimage; neither reserve was admitted to testing.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SGAS-COMPONENT-COVERAGE.md",
       "at": "2026-12-06T22:18:43.536Z"
-    },
-    {
-      "title": "Checked public Webb spectroscopy at 24 COSMOS positions",
-      "detail": "The live and frozen archives found offset redshift neighbors at two positions; neither is tied to a modeled lensed image.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-SPECTROSCOPY-COORDINATES.md",
-      "at": "2026-12-06T21:37:20.773Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-06T23:30:00.000Z",
-  "next_wake": "2026-12-06T23:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T00:30:00.000Z",
+  "next_wake": "2026-12-07T00:30:00.000Z"
 }

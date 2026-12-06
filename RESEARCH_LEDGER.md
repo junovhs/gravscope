@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 3:30 p.m. PST checkpoint — complete two COSMOS spectroscopic joins
+- [Results and reproducible receipts](docs/webb-external-labels-v1/COSMOS-SPECTROSCOPY-CENSUS.md). Checked all 57 published DEVILS D10 positions against live DEVILS and both full COSMOS spec-z tables. Six meet the two-row screen, two reproduce both printed redshifts, and none of the ten near an exact Webb-release center passes.
+- Checked all 2,183 PASSAGE catalog rows against all 614,015 Webb input centers. 421 author flag-1 rows within 0.25″; no PASSAGE row within 15″ of any DEVILS position. These are redshift-coordinate associations, not lens classifications.
+- No labels added, no fit, no full-release scoring. No new verified owner instructions on the repo. Next checkpoint 4:30 p.m. PST.
+
 ## 2026-12-06, 2:30 p.m. PST checkpoint — verify externally documented comparison systems
 - [BELLS published exclusions](docs/webb-external-labels-v1/BELLS-WEBB-OVERLAP.md): verified the exact positions and source scope of eight BELLS and three BELLS GALLERY Grade X entries. All 614,015 cutout centers and 3,663 release footprints checked; zero hits for these 11 systems. The current MAST query failed its known-coverage control and remains unverified. An in-field DEVILS COSMOS metadata join is running on Homebox. No new owner research messages, labels, splits, fit, or scoring.
 
