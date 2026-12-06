@@ -1,5 +1,5 @@
 /* Gravscope Deep Dives — Flat NASA / STScI Editorial Layout (extends ../status.css) */
-main { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 2rem; }
+.dd-body { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 2rem; }
 
 .dd-crumb { display: inline-flex; align-items: center; gap: .4rem; color: var(--muted); font-size: .84rem; text-decoration: none; margin-bottom: 1rem; }
 .dd-crumb:hover { color: var(--text); }

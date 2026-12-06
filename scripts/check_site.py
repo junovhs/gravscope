@@ -68,7 +68,7 @@ def check_local_ref(docs_dir: Path, page_path: Path, ref: str) -> str | None:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default="docs", help="Path to docs directory")
-    parser.add_argument("--strict-redesign", action="store_true", help="Require unified site.css, nav, and OG/Twitter cards on all public pages")
+    parser.add_argument("--strict-redesign", action="store_true", help="Require unified gs.css, nav, and OG/Twitter cards on all public pages")
     args = parser.parse_args()
 
     docs_dir = Path(args.root).resolve()
@@ -95,8 +95,8 @@ def main() -> int:
                 errors.append(f"{rel}: {err}")
 
         if args.strict_redesign and rel != "how-it-works.html":
-            if not any("site.css" in s for s in insp.stylesheets):
-                errors.append(f"{rel}: missing site.css stylesheet")
+            if not any("gs.css" in s for s in insp.stylesheets):
+                errors.append(f"{rel}: missing gs.css stylesheet")
             for req_meta in ("og:title", "og:description", "og:image", "og:url", "twitter:card"):
                 if not insp.meta.get(req_meta):
                     errors.append(f"{rel}: missing meta {req_meta}")

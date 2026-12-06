@@ -3,107 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07080b">
+<title>MRC 0600-399 · Two black hole jets that turn sideways · Project Lookback</title>
 <meta name="description" content="See where two black hole jets turn 90° in Abell 3376. Reveal MeerKAT radio and Chandra X-rays over a new Euclid DR1 portrait of MRC 0600-399.">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Gravscope">
-<meta property="og:title" content="MRC 0600-399 · Where two jets turn sideways · Gravscope">
-<meta property="og:description" content="Two black hole jets turn nearly 90° in Abell 3376. Reveal MeerKAT radio and Chandra X-rays over a Euclid DR1 portrait.">
 <link rel="canonical" href="https://junovhs.github.io/gravscope/deep-dives/mrc-0600-399.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Project Lookback">
+<meta property="og:title" content="MRC 0600-399 · Two black hole jets that turn sideways">
+<meta property="og:description" content="Two black hole jets turn nearly 90° in Abell 3376. Reveal MeerKAT radio and Chandra X-rays over a Euclid DR1 portrait.">
 <meta property="og:url" content="https://junovhs.github.io/gravscope/deep-dives/mrc-0600-399.html">
 <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MRC 0600-399 · Where two jets turn sideways · Gravscope">
+<meta name="twitter:title" content="MRC 0600-399 · Two black hole jets that turn sideways">
 <meta name="twitter:description" content="Two black hole jets turn nearly 90° in Abell 3376. Reveal MeerKAT radio and Chandra X-rays over a Euclid DR1 portrait.">
 <meta name="twitter:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp">
-<title>MRC 0600-399 · Where two jets turn sideways · Gravscope</title>
-<link rel="stylesheet" href="../status.css?v=20261203-8">
-<link rel="stylesheet" href="../site.css?v=20261205-1">
-<link rel="stylesheet" href="abell-3376.css">
-<link rel="stylesheet" href="mrc-0600-399.css?v=field-guide">
-<script defer src="vendor/openseadragon-6.1.1.min.js"></script>
-<script defer src="mrc-0600-399.js?v=field-guide"></script>
+<link rel="stylesheet" href="../gs.css?v=20261206f">
 </head>
-<body class="abell mrc">
-<header class="site-header">
- <div class="topbar">
-  <a class="brand" href="../"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE<span class="brand-sub">Open Astronomy</span></a>
-  <nav class="links" aria-label="Primary navigation">
-   <a href="../#releases" aria-current="page">Releases</a>
-   <a href="../case-studies.html">Cosmic 100</a>
-   <a href="../live-search.html">Lens Search</a>
-   <a href="../gallery.html">Gallery</a>
-   <a href="../about.html">About</a>
-   <a href="https://github.com/junovhs/gravscope">GitHub</a>
-  </nav>
+<body class="gs">
+<!-- gs:mast:start story -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+ <div class="mast-inner">
+  <a class="wordmark" href="../" aria-label="Project Lookback home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
+  <nav class="links" aria-label="Primary"><a href="../case-studies.html">Cosmic 100</a><a href="../live-search.html">Lens Search</a><a href="../gallery.html">Images</a><a href="../about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
  </div>
 </header>
-<main>
-<article>
- <header class="abell-intro">
-  <p class="abell-eyebrow">MRC 0600-399 <span aria-hidden="true">/</span> Abell 3376 <span aria-hidden="true">/</span> Columba</p>
-  <h1>Where two jets<br> turn sideways</h1>
-  <p>Two jets shoot out of a giant galaxy in opposite directions. Then both turn nearly 90° and head east. Explore the radio jets and the hot gas that holds the clue to their sudden turn, then peel back both layers to see the galaxy in Euclid’s sharp portrait.</p>
- </header>
+<!-- gs:mast:end -->
 
- <section class="abell-wide" aria-labelledby="explorer-title">
-  <h2 id="explorer-title" class="abell-sr">Explore MRC 0600-399</h2>
-  <figure class="abell-viewer">
-   <div class="abell-sky">
-    <img id="sky-fallback" src="assets/mrc-0600-399/complete-1536.webp" srcset="assets/mrc-0600-399/complete-768.webp 768w, assets/mrc-0600-399/complete-1536.webp 1536w" sizes="(max-width: 1440px) 94vw, 1368px" width="1536" height="864" alt="Two blue radio jets bend left from a bright elliptical galaxy. Crimson X-ray emission extends to the right across a field of galaxies.">
-    <div id="sky-viewer" role="region" aria-label="Zoomable portrait of MRC 0600-399" aria-busy="true" hidden></div>
-   </div>
-   <div class="abell-controls" id="sky-controls" hidden>
-    <div class="abell-radio" role="group" aria-label="Image layers">
-     <button id="optical-only" type="button" aria-pressed="false">Optical + IR only</button>
-     <button id="radio-toggle" type="button" aria-pressed="true">MeerKAT radio</button>
-     <button id="xray-toggle" type="button" aria-pressed="true">Chandra X-ray</button>
-    </div>
-    <label class="abell-range mrc-reveal">
-     <span>Optical + IR</span>
-     <input id="layer-reveal" type="range" min="0" max="100" value="100" aria-label="Reveal selected radio and X-ray views" aria-valuetext="100% radio and X-ray reveal">
-     <span>Selected layers</span>
-    </label>
-    <div class="abell-zoom" role="group" aria-label="Zoom controls">
-     <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
-     <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-     <button type="button" id="zoom-reset">Full frame</button>
+<main id="main">
+<header class="wrap story-head">
+ <span class="kicker">MRC 0600-399 · Abell 3376 · Columba</span>
+ <h1>Two black hole jets that turn sideways</h1>
+ <p class="lede">A giant galaxy fires jets in opposite directions, and both turn nearly 90° to head the same way. Peel back the radio and X-ray layers to see what they ran into.</p>
+</header>
+
+<section class="viewer" data-viewer aria-label="Interactive image">
+ <div class="viewer-stage">
+  <img class="viewer-fallback" src="assets/mrc-0600-399/complete-1536.webp" alt="Two blue radio jets bend left from a bright elliptical galaxy. Crimson X-ray emission extends to the right across a field of galaxies." fetchpriority="high">
+  <div class="viewer-osd" hidden></div>
+ </div>
+ <div class="wrap viewer-bar">
+  <div class="viewer-layers" role="group" aria-label="Image layers" hidden></div>
+  <div class="viewer-actions">
+   <span class="dl-status" aria-live="polite" hidden></span>
+   <div class="viewer-zoom" role="group" aria-label="Zoom"><button class="pill" type="button" data-zoom="out" aria-label="Zoom out">−</button><button class="pill" type="button" data-zoom="in" aria-label="Zoom in">+</button><button class="pill" type="button" data-zoom="home">Full frame</button></div>
+   <div class="dl">
+    <button class="btn gold" type="button" aria-expanded="false" aria-haspopup="true">Download</button>
+    <div class="dl-menu" hidden>
+     <p>Full frame, as set in the viewer: <span class="dl-view"></span></p>
+      <a data-size="full" data-dims="6000x3375" href="assets/mrc-0600-399/downloads/mrc-0600-399-complete.png" download>Full resolution <span>6,000 × 3,375 · PNG</span></a>
+      <a data-size="4k" data-dims="3840x2160" href="assets/mrc-0600-399/downloads/mrc-0600-399-complete-4k.jpg" download>4K <span>3,840 × 2,160 · JPEG</span></a>
+      <a data-size="hd" data-dims="1920x1080" href="assets/mrc-0600-399/downloads/mrc-0600-399-complete-hd.jpg" download>HD <span>1,920 × 1,080 · JPEG</span></a>
     </div>
    </div>
-   <figcaption>
-    <span id="view-caption" aria-live="polite">Blue traces the radio jets as they turn toward the left of the frame. Crimson shows hot gas trailing toward the right.</span>
-    <span id="view-instructions" hidden>Use the slider to reveal the selected layers. Drag to pan and scroll or pinch to zoom.</span>
-    <small class="mrc-credit">MRC 0600-399 · Abell 3376 · Data: ESA/Euclid, NOIRLab/DECam, SARAO/MeerKAT, NASA/Chandra · Processing: Spencer Nunamaker / Gravscope</small>
-   </figcaption>
-  </figure>
-  <div class="abell-bookmarks" id="mrc-bookmarks" role="group" aria-label="Zoom to a galaxy" hidden>
-   <button type="button" data-target="MRC host" data-view="complete" data-width="2400" aria-pressed="false">MRC 0600-399</button>
-   <button type="button" data-target="Galaxy B candidate" data-guide="galaxy-b" data-view="radio" data-width="1600" aria-pressed="false">Galaxy B</button>
-   <button type="button" data-target="1 spiral" data-guide="western-spiral" data-view="xray" data-width="1050" aria-pressed="false">Western spiral</button>
-   <button type="button" data-target="2 upper left" data-guide="upper-elliptical" data-view="radio" data-width="1450" aria-pressed="false">Upper-left elliptical</button>
-   <button type="button" data-target="3 lower left" data-guide="lower-elliptical" data-view="radio" data-width="1450" aria-pressed="false">Lower-left elliptical</button>
-   <button type="button" data-target="4 compact radio" data-guide="background-source" data-view="radio" data-width="1050" aria-pressed="false">Source above the arc</button>
   </div>
-  <div class="mrc-feature" id="mrc-feature" aria-live="polite" hidden></div>
-  <div class="mrc-downloads">
-   <p id="download-title">Full-resolution downloads · 6,000 × 3,375 PNG</p>
-   <div class="abell-downloads" role="group" aria-labelledby="download-title">
-    <a href="assets/mrc-0600-399/downloads/mrc-0600-399-native-clean.png" download>Optical + IR</a>
-    <a href="assets/mrc-0600-399/downloads/mrc-0600-399-radio.png" download>Optical + IR + radio</a>
-    <a href="assets/mrc-0600-399/downloads/mrc-0600-399-xray.png" download>Optical + IR + X-ray</a>
-    <a href="assets/mrc-0600-399/downloads/mrc-0600-399-complete.png" download>Full composite</a>
-   </div>
-  </div>
-  <dl class="mrc-facts">
-   <div><dt>Host galaxy</dt><dd>MRC 0600-399</dd><dd>Abell 3376, Columba</dd></div>
-   <div><dt>Distance</dt><dd>About 659 million light-years</dd><dd>Luminosity distance · 202 Mpc</dd></div>
-   <div><dt>Beyond the bends</dt><dd>Northern jet · ~326,000 ly</dd><dd>Southern jet · ~163,000 ly</dd></div>
-   <div><dt>Field of view</dt><dd>10′ × 5.625′</dd><dd>6,000 × 3,375 pixels</dd></div>
-  </dl>
- </section>
+ </div>
+ <div class="wrap viewer-marks" role="group" aria-label="Jump to a feature" hidden></div>
+ <p class="wrap viewer-note" aria-live="polite" hidden></p>
+</section>
 
- <div class="abell-story">
-  <section aria-labelledby="portrait-title">
+<div class="wrap">
+ <dl class="quick">
+  <div><dt>Distance</dt><dd>659 million light-years</dd><dd>Luminosity distance 202 Mpc</dd></div>
+  <div><dt>Northern jet</dt><dd>326,000 light-years</dd><dd>Beyond the bend, in projection</dd></div>
+  <div><dt>Field of view</dt><dd>10′ × 5.6′</dd><dd>6,000 × 3,375 pixels</dd></div>
+  <div><dt>Data</dt><dd>Four observatories</dd><dd>Euclid, DECam, MeerKAT, Chandra</dd></div>
+ </dl>
+ <p class="credit-line">Data: ESA/Euclid, NOIRLab/DECam, SARAO/MeerKAT, NASA/Chandra. Processing: Spencer Nunamaker / Project Lookback.</p>
+</div>
+
+<article class="story-body">
+<section>
    <h2 id="portrait-title">The galaxy comes into focus</h2>
    <p>Start with optical and infrared light. The golden elliptical just right of center is MRC 0600-399, the second-brightest galaxy in Abell 3376. The 2021 <i>Nature</i> discovery composite and the 2010 Chandra press image both used Digitized Sky Survey photographic plates for the starlight. In those plates, a blur of roughly 2″–3″ spans about 1.8–2.7 kiloparsecs at the galaxy. The core also saturated in Durret and colleagues’ deep ground-based B-band survey. <a href="https://arxiv.org/html/2106.13049v1">2021 discovery composite</a> · <a href="https://chandra.harvard.edu/photo/2010/a3376/">2010 Chandra image</a> · <a href="https://arxiv.org/html/1310.7493">Durret and colleagues, 2013</a></p>
    <p>ESA released Euclid DR1 Foundation on November 12, 2026. Its sharper visible-light images let you pick out the host’s core and nearby galaxies as you bring the radio and X-ray signals into view. Among the published images we reviewed, this is the first dedicated portrait of the cold-front interaction zone to combine space-based Euclid optical imaging with Chandra X-rays and MeerKAT radio data. Our <a href="abell-3376.html">60′ × 33.75′ Abell 3376 mosaic</a> puts the same galaxy in the wider collision and traces the outer radio relics with Euclid, DECam and MeerKAT. <a href="https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html">Euclid release overview</a></p>
@@ -113,66 +83,66 @@
    </details>
   </section>
 
-  <section aria-labelledby="jets-title">
+  <section>
    <h2 id="jets-title">A right-angle turn into the wind</h2>
-   <p>Switch on MeerKAT and follow the blue jets above and below the galaxy. Both turn east, to the left in this rotated view, in the direction the subcluster is moving. Gas drag usually sweeps radio tails backward. Here the northern jet stays narrow for about 100 kiloparsecs beyond the bend, roughly 326,000 light-years in projection. The southern jet continues for about 50 kiloparsecs, or 163,000 light-years. Fainter strands curl westward at the bends, giving the two structures their “double scythe” shape. <a href="https://www.nature.com/articles/s41586-021-03434-1">Chibueze and colleagues, 2021</a></p>
+   <p>Switch on MeerKAT in the viewer and follow the blue jets above and below the galaxy. Both turn east, to the left in this rotated view, in the direction the subcluster is moving. Gas drag usually sweeps radio tails backward. Here the northern jet stays narrow for about 100 kiloparsecs beyond the bend, roughly 326,000 light-years in projection. The southern jet continues for about 50 kiloparsecs, or 163,000 light-years. Fainter strands curl westward at the bends, giving the two structures their “double scythe” shape. <a href="https://www.nature.com/articles/s41586-021-03434-1">Chibueze and colleagues, 2021</a></p>
    <p><a href="#field-guide">Meet the galaxies around the jets</a>.</p>
   </section>
 
-  <section id="field-guide" aria-labelledby="field-guide-title">
+  <section id="field-guide">
    <h2 id="field-guide-title">Field Guide to the Neighbors</h2>
    <p>Match the optical nuclei to the radio and X-ray views, then use the catalog redshifts to see which galaxies share the cluster. Directions are on the sky. East is toward the left of the portrait.</p>
-   <ul class="mrc-neighbors">
+   <ul class="neighbors">
     <li id="galaxy-b">
-     <div><h3>Galaxy B</h3><p class="mrc-neighbor-id">2MASX J06021728−3956347<br>PGC 18303</p></div>
+     <div><h3>Galaxy B</h3><p class="ids">2MASX J06021728−3956347<br>PGC 18303</p></div>
      <div>
-      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.048003 · Abell 3376 member</p>
-      <p class="mrc-neighbor-note">This D-type elliptical powers the gently curved blue plume at lower left, a side-by-side comparison with the host’s abrupt 90° bends. It sits 16.6″ east of PGC 18301 and recedes about 691 km/s faster than MRC 0600-399 along our line of sight. Its VIS center is RA 90.57200°, Dec −39.94287°.</p>
-      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06021728-3956347">Galaxy B in NED</a> · <a href="https://arxiv.org/html/2106.13049v1">Published MeerKAT identification</a> · <a href="https://arxiv.org/html/2508.13454v2">Polarization comparison</a></p>
+      <p class="z"><strong>Spectroscopic</strong> <i>z</i> = 0.048003 · Abell 3376 member</p>
+      <p>This D-type elliptical powers the gently curved blue plume at lower left, a side-by-side comparison with the host’s abrupt 90° bends. It sits 16.6″ east of PGC 18301 and recedes about 691 km/s faster than MRC 0600-399 along our line of sight. Its VIS center is RA 90.57200°, Dec −39.94287°.</p>
+      <p class="src"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06021728-3956347">Galaxy B in NED</a> · <a href="https://arxiv.org/html/2106.13049v1">Published MeerKAT identification</a> · <a href="https://arxiv.org/html/2508.13454v2">Polarization comparison</a></p>
      </div>
     </li>
     <li id="western-spiral">
-     <div><h3>Western face-on spiral</h3><p class="mrc-neighbor-id">PGC 75493<br>2MASX J06020094−3957277</p></div>
+     <div><h3>Western face-on spiral</h3><p class="ids">PGC 75493<br>2MASX J06020094−3957277</p></div>
      <div>
-      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.04923 ± 0.00033 (OmegaWINGS) · Abell 3376 member</p>
-      <p class="mrc-neighbor-note">Euclid shows clumpy, mildly asymmetric spiral arms against the projected X-ray wake, 104.8″ west-southwest of the host. The spiral recedes about 1,040 km/s faster along our line of sight. Ram-pressure stripping remains unconfirmed. Spatially resolved Hα spectroscopy could test for displaced gas. JW108 is a separate galaxy roughly 16′ west of MRC 0600-399 near BCG1.</p>
-      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06020094-3957277">Western spiral in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FA%2BA%2F599%2FA81%2Ftable4&amp;-c=90.50394%20-39.95772&amp;-c.rs=3">OmegaWINGS in VizieR</a> · <a href="https://doi.org/10.1051/0004-6361/202450302">JW108 in the UV survey</a></p>
+      <p class="z"><strong>Spectroscopic</strong> <i>z</i> = 0.04923 ± 0.00033 (OmegaWINGS) · Abell 3376 member</p>
+      <p>Euclid shows clumpy, mildly asymmetric spiral arms against the projected X-ray wake, 104.8″ west-southwest of the host. The spiral recedes about 1,040 km/s faster along our line of sight. Ram-pressure stripping remains unconfirmed. Spatially resolved Hα spectroscopy could test for displaced gas. JW108 is a separate galaxy roughly 16′ west of MRC 0600-399 near BCG1.</p>
+      <p class="src"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06020094-3957277">Western spiral in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FA%2BA%2F599%2FA81%2Ftable4&amp;-c=90.50394%20-39.95772&amp;-c.rs=3">OmegaWINGS in VizieR</a> · <a href="https://doi.org/10.1051/0004-6361/202450302">JW108 in the UV survey</a></p>
      </div>
     </li>
     <li id="upper-elliptical">
-     <div><h3>Upper-left elliptical</h3><p class="mrc-neighbor-id">PGC 18302<br>2MASX J06021711−3955507</p></div>
+     <div><h3>Upper-left elliptical</h3><p class="ids">PGC 18302<br>2MASX J06021711−3955507</p></div>
      <div>
-      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.04351 ± 0.00010 (NFPS) · Abell 3376 member</p>
-      <p class="mrc-neighbor-note">This galaxy is 109.5″ northeast of the host and recedes about 600 km/s more slowly along our line of sight. It appears near the tip of the northern jet’s 100-kiloparsec run. The proximity is in projection, with no established physical interaction.</p>
-      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06021711-3955507">Upper-left elliptical in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FAJ%2F128%2F1558%2Ftable5&amp;-c=90.57130%20-39.93073&amp;-c.rs=3">NFPS in VizieR</a></p>
+      <p class="z"><strong>Spectroscopic</strong> <i>z</i> = 0.04351 ± 0.00010 (NFPS) · Abell 3376 member</p>
+      <p>This galaxy is 109.5″ northeast of the host and recedes about 600 km/s more slowly along our line of sight. It appears near the tip of the northern jet’s 100-kiloparsec run. The proximity is in projection, with no established physical interaction.</p>
+      <p class="src"><a href="https://ned.ipac.caltech.edu/byname?objname=2MASX%20J06021711-3955507">Upper-left elliptical in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FAJ%2F128%2F1558%2Ftable5&amp;-c=90.57130%20-39.93073&amp;-c.rs=3">NFPS in VizieR</a></p>
      </div>
     </li>
     <li id="lower-elliptical">
-     <div><h3>Lower-left elliptical</h3><p class="mrc-neighbor-id">PGC 18301<br>6dFGS gJ060215.9−395637</p></div>
+     <div><h3>Lower-left elliptical</h3><p class="ids">PGC 18301<br>6dFGS gJ060215.9−395637</p></div>
      <div>
-      <p class="mrc-neighbor-redshift"><strong>Spectroscopic</strong> <i>z</i> = 0.04696 ± 0.00010 (NFPS) · Abell 3376 member</p>
-      <p class="mrc-neighbor-note">At 73.9″ east-northeast of the host, this galaxy sits beside Galaxy B in the lower-left bend region. In the rotated frame, look just to the right of Galaxy B for its separate optical nucleus.</p>
-      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=WISEA%20J060215.84-395636.5">Lower-left elliptical in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FAJ%2F128%2F1558%2Ftable5&amp;-c=90.56599%20-39.94350&amp;-c.rs=3">NFPS in VizieR</a></p>
+      <p class="z"><strong>Spectroscopic</strong> <i>z</i> = 0.04696 ± 0.00010 (NFPS) · Abell 3376 member</p>
+      <p>At 73.9″ east-northeast of the host, this galaxy sits beside Galaxy B in the lower-left bend region. In the rotated frame, look just to the right of Galaxy B for its separate optical nucleus.</p>
+      <p class="src"><a href="https://ned.ipac.caltech.edu/byname?objname=WISEA%20J060215.84-395636.5">Lower-left elliptical in NED</a> · <a href="https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FAJ%2F128%2F1558%2Ftable5&amp;-c=90.56599%20-39.94350&amp;-c.rs=3">NFPS in VizieR</a></p>
      </div>
     </li>
     <li id="background-source">
-     <div><h3>Radio source above the arc</h3><p class="mrc-neighbor-id">WISEA J060206.69−395514.1</p></div>
+     <div><h3>Radio source above the arc</h3><p class="ids">WISEA J060206.69−395514.1</p></div>
      <div>
-      <p class="mrc-neighbor-redshift"><strong>Photometric</strong> <i>z</i> = 0.578 (68% interval 0.568–0.601, Legacy Survey DR10) · Likely background. No published spectroscopic redshift was found.</p>
-      <p class="mrc-neighbor-note">The compact optical nucleus is 0.44″ from a MeerKAT peak and 111.3″ north-northwest of the host. The estimated redshift favors a background radio galaxy. Its light would have traveled about 5.6 billion years, roughly nine times as long as light from Abell 3376.</p>
-      <p class="mrc-neighbor-sources"><a href="https://ned.ipac.caltech.edu/byname?objname=WISEA%20J060206.69-395514.1">Compact source in NED</a> · <a href="https://datalab.noirlab.edu/data/legacy-surveys">Legacy Survey photo-z documentation</a></p>
+      <p class="z"><strong>Photometric</strong> <i>z</i> = 0.578 (68% interval 0.568–0.601, Legacy Survey DR10) · Likely background. No published spectroscopic redshift was found.</p>
+      <p>The compact optical nucleus is 0.44″ from a MeerKAT peak and 111.3″ north-northwest of the host. The estimated redshift favors a background radio galaxy. Its light would have traveled about 5.6 billion years, roughly nine times as long as light from Abell 3376.</p>
+      <p class="src"><a href="https://ned.ipac.caltech.edu/byname?objname=WISEA%20J060206.69-395514.1">Compact source in NED</a> · <a href="https://datalab.noirlab.edu/data/legacy-surveys">Legacy Survey photo-z documentation</a></p>
      </div>
     </li>
    </ul>
    <details><summary>Inspect the western spiral up close</summary>
-    <figure class="mrc-spiral-detail">
+    <figure>
      <a href="assets/mrc-0600-399/western-spiral-inspection.png"><img src="assets/mrc-0600-399/western-spiral-inspection.png" alt="Three views of the spiral show bright knots along mildly asymmetric arms, with no clear one-sided tail." width="1496" height="563" loading="lazy"></a>
      <figcaption>Euclid VIS, sharpened VIS, and stretched optical + IR show the same 32″ field. The strongest knots follow the arms. The display provides a close look at the stellar morphology.</figcaption>
     </figure>
    </details>
   </section>
 
-  <section aria-labelledby="front-title">
+  <section>
    <h2 id="front-title">A magnetic field along the cold front</h2>
    <p>Now add Chandra. The crimson glow comes from hot gas, with a comet-like tail trailing west to the right of the frame. A cooler, denser pocket of gas is pushing east through hotter plasma. The two meet at a cold front, where the temperature and density change abruptly while pressure stays nearly even. A shock would also produce a pressure jump. As gas moves past the front, magnetic fields can pile up and run along it. That gives the jets a way to turn together. <a href="https://arxiv.org/html/1806.07817">Urdampilleta and colleagues, 2018</a> · <a href="https://arxiv.org/html/2106.13049v1">Chibueze and colleagues’ magnetic-field model</a></p>
    <details><summary>Cold-front measurements and the magnetic model</summary>
@@ -185,7 +155,7 @@
    </details>
   </section>
 
-  <section aria-labelledby="electrons-title">
+  <section>
    <h2 id="electrons-title">Where the electrons get a second wind</h2>
    <p>As the electrons stream away from the galaxy, they lose energy and the jet fades faster at higher radio frequencies. Near the northern bend, the jet brightens and that steepening eases. Together those changes are strong evidence that electrons gain energy locally. Magnetic reconnection, in which field lines rearrange and release energy, is one explanation. Turbulence and transport along narrow bundles of magnetic field lines could also play a role. <a href="https://arxiv.org/html/2106.13049v1">MeerKAT spectrum and reconnection model</a> · <a href="https://arxiv.org/abs/2305.04795">Ohmura and colleagues’ jet simulations</a> · <a href="https://arxiv.org/abs/2606.29670">Akahori and colleagues, 2026</a></p>
    <p>In October 2025, Sakemi and colleagues published a new test. They tracked how the polarization of the radio waves rotated with wavelength, a way to probe magnetic fields and plasma along the line of sight. Their Faraday-depth map found a sharp gap at the northern jet tip and linked its emission to the field along the cold front. The bend shows where to look, and the polarization reveals a connection the portrait alone can’t show. <a href="https://arxiv.org/html/2508.13454v2">Sakemi and colleagues, <i>ApJ</i> 992, 14</a></p>
@@ -194,7 +164,7 @@
    </details>
   </section>
 
-  <section aria-labelledby="methods-title">
+  <section>
    <h2 id="methods-title">Making the portrait</h2>
    <p>Euclid and DECam provide the starlight, MeerKAT traces the jets in blue and Chandra shows the hot gas in crimson. Chandra’s sub-arcsecond imaging near the telescope’s aim point gives us a compact source to check the alignment at the nucleus. The diffuse gas is displayed as a smooth veil so its larger shape is easier to follow. Turn the overlays off and on to see how the jet bends and the gas sit around the same galaxy.</p>
    <details><summary>Image data, alignment and processing</summary>
@@ -208,63 +178,194 @@
     </dl>
    </details>
    <p>Look back at the two turns. The jets begin at a single galaxy, but their shape tells us about the gas and magnetic fields of an entire cluster merger. <a href="abell-3376.html">Explore the wider Abell 3376 collision</a>.</p>
-   <p class="abell-credit">The South African Radio Astronomy Observatory and the MGCLS team provided the radio products from MeerKAT, operated by SARAO, a facility of South Africa’s National Research Foundation under the Department of Science and Innovation. <a href="https://arxiv.org/abs/2111.05673">Knowles and colleagues’ survey paper</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">MGCLS data license</a></p>
+   <p class="credit-line">The South African Radio Astronomy Observatory and the MGCLS team provided the radio products from MeerKAT, operated by SARAO, a facility of South Africa’s National Research Foundation under the Department of Science and Innovation. <a href="https://arxiv.org/abs/2111.05673">Knowles and colleagues’ survey paper</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">MGCLS data license</a></p>
   </section>
- </div>
- </article>
- <section class="more-releases" aria-labelledby="more-releases-title">
-  <div class="wrap">
-   <div class="more-releases-head">
-    <h2 id="more-releases-title">More Releases from Gravscope</h2>
-    <a class="text-link" href="../#releases">All releases →</a>
-   </div>
-   <div class="release-grid compact">
-    <article class="release-card">
-     <a class="release-thumb" href="abell-3376.html"><img src="assets/abell-3376/radio-768.webp" alt="Euclid, DECam and MeerKAT radio composite of the Abell 3376 galaxy cluster merger showing giant blue radio relics" loading="lazy"></a>
-     <div class="release-body">
-      <div class="release-kicker"><span>EUCLID · DECAM · MEERKAT</span><span class="release-tag">60′ × 33.75′ Mosaic</span></div>
-      <h3><a href="abell-3376.html">Abell 3376 · A collision written in radio waves</a></h3>
-      <p>Zoom across 36,000 × 20,250 pixels of two colliding galaxy clusters, giant radio relics, and individual galaxies at Euclid VIS resolution.</p>
-      <div class="release-actions"><a href="abell-3376.html">Explore release →</a></div>
-     </div>
-    </article>
-    <article class="release-card">
-     <a class="release-thumb" href="eso-300-014.html"><img src="assets/eso-300-014-768.webp" alt="Euclid and DECam 8K portrait of blue Magellanic spiral galaxy ESO 300-014" loading="lazy"></a>
-     <div class="release-body">
-      <div class="release-kicker"><span>EUCLID · DECAM</span><span class="release-tag">8K Comparison</span></div>
-      <h3><a href="eso-300-014.html">ESO 300-014 · From a faint blue glow to 8K detail</a></h3>
-      <p>Fade directly between an archival Digitized Sky Survey plate and Gravscope’s 8K Euclid + DECam portrait of a nearby Magellanic spiral.</p>
-      <div class="release-actions"><a href="eso-300-014.html">Explore release →</a></div>
-     </div>
-    </article>
-    <article class="release-card">
-     <a class="release-thumb" href="26948.html"><img src="assets/26948-8band-rgb.jpg" alt="Eight-band JWST/NIRCam portrait of barred spiral galaxy WISEA J132854.01+470717.8 (BEACON 26948)" loading="lazy"></a>
-     <div class="release-body">
-      <div class="release-kicker"><span>JWST / NIRCAM</span><span class="release-tag">8-Band Analysis</span></div>
-      <h3><a href="26948.html">WISEA J132854.01+470717.8 (BEACON 26948)</a></h3>
-      <p>Eight infrared Webb filters reveal a massive barred spiral seen 6.4 billion years ago and its bright blue northern knot (not a confirmed lens).</p>
-      <div class="release-actions"><a href="26948.html">Explore release →</a></div>
-     </div>
-    </article>
-   </div>
+</article>
+
+<section class="more" aria-labelledby="more-title">
+ <div class="wrap">
+  <div class="section-head"><h2 id="more-title">More from Project Lookback</h2><a class="link" href="../gallery.html">All images</a></div>
+  <div class="tiles">
+  <a class="tile" href="abell-3376.html"><img src="assets/abell-3376/radio-768.webp" alt="" loading="lazy"><div class="tile-body"><span class="kicker">Abell 3376</span><h3>A collision written in radio waves</h3></div></a>
+  <a class="tile" href="eso-300-014.html"><img src="assets/eso-300-014-768.webp" alt="" loading="lazy"><div class="tile-body"><span class="kicker">ESO 300-014</span><h3>A faint blue glow, now in 8K detail</h3></div></a>
+  <a class="tile" href="26948.html"><img src="assets/26948-8band-rgb.jpg" alt="" loading="lazy"><div class="tile-body"><span class="kicker">WISEA J132854.01+470717.8</span><h3>A spiral galaxy from before Earth existed</h3></div></a>
   </div>
- </section>
+ </div>
+</section>
 </main>
-<footer class="site-footer">
- <div class="footer-inner">
-  <div>
-   <a class="footer-brand" href="../"><span class="brand-dot" aria-hidden="true"></span>GRAVSCOPE</a>
-   <p class="footer-note">Open astronomy built on public JWST/BEACON DR2, ESA Euclid DR1, DECam, MeerKAT, and Chandra observations. Display composites are for visual exploration; candidates are never presented as confirmed gravitational lenses.</p>
-  </div>
-  <nav class="footer-links" aria-label="Footer navigation">
-   <a href="../#releases">Releases</a>
-   <a href="../case-studies.html">Cosmic 100</a>
-   <a href="../live-search.html">Lens Search</a>
-   <a href="../gallery.html">Gallery</a>
-   <a href="../about.html">About</a>
-   <a href="https://github.com/junovhs/gravscope">GitHub</a>
-  </nav>
- </div>
+
+<!-- gs:foot:start -->
+<footer class="foot">
+<div class="foot-inner">
+ <div><a class="wordmark" href="../"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
+  <p>Project Lookback is an independent science project built on public data from JWST, Euclid, DECam, MeerKAT and Chandra. It is not affiliated with NASA, ESA or any observatory.</p></div>
+ <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="../case-studies.html">The Cosmic 100</a></li><li><a href="../live-search.html">Lens Search</a></li><li><a href="../gallery.html">Images</a></li><li><a href="../about.html">About</a></li></ul></nav>
+ <nav aria-label="Open records"><h2>Open records</h2><ul><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="../status.json">Live status feed</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
+</div>
 </footer>
+<!-- gs:foot:end -->
+<script type="application/json" id="viewer-config">
+{
+ "base": "assets/mrc-0600-399/optical.dzi",
+ "states": {
+  "radio": "assets/mrc-0600-399/radio.dzi",
+  "xray": "assets/mrc-0600-399/xray.dzi",
+  "complete": "assets/mrc-0600-399/complete.dzi"
+ },
+ "layers": [
+  {
+   "id": "radio",
+   "label": "MeerKAT radio"
+  },
+  {
+   "id": "xray",
+   "label": "Chandra X-ray"
+  }
+ ],
+ "stateFor": {
+  "radio": "radio",
+  "xray": "xray",
+  "radio+xray": "complete"
+ },
+ "initial": {
+  "layers": [
+   "radio",
+   "xray"
+  ],
+  "amount": 100
+ },
+ "slider": {
+  "from": "Optical",
+  "to": "Layers",
+  "label": "Reveal the radio and X-ray layers"
+ },
+ "captions": {
+  "base": "Optical and infrared light from Euclid and DECam. The golden elliptical just right of center is MRC 0600-399.",
+  "radio": "Blue is MeerKAT radio. Both jets leave the galaxy and turn toward the left of the frame.",
+  "xray": "Crimson is Chandra X-ray light from hot cluster gas, trailing toward the right.",
+  "complete": "Blue traces the radio jets as they turn left. Crimson shows the hot gas trailing to the right."
+ },
+ "rectWidth": 6000,
+ "marks": [
+  {
+   "label": "MRC 0600-399",
+   "rect": [
+    3484.9,
+    1729.7,
+    2400,
+    1350.0
+   ],
+   "layers": [
+    "radio",
+    "xray"
+   ],
+   "note": "The golden elliptical anchors both jets. Follow them up and down from the nucleus to see where each turns east."
+  },
+  {
+   "label": "Galaxy B",
+   "rect": [
+    2581.4,
+    1766.2,
+    1600,
+    900.0
+   ],
+   "layers": [
+    "radio"
+   ],
+   "note": "This cluster elliptical powers the gently curved blue plume at lower left, a contrast with the host’s abrupt 90° bends.",
+   "link": "#galaxy-b"
+  },
+  {
+   "label": "Western spiral",
+   "rect": [
+    4532.3,
+    1682.6,
+    1050,
+    590.6
+   ],
+   "layers": [
+    "xray"
+   ],
+   "note": "A face-on cluster spiral with clumpy arms, seen against the X-ray wake.",
+   "link": "#western-spiral"
+  },
+  {
+   "label": "Upper-left elliptical",
+   "rect": [
+    2461.9,
+    1345.1,
+    1450,
+    815.6
+   ],
+   "layers": [
+    "radio"
+   ],
+   "note": "A cluster member near the tip of the northern jet’s 100-kiloparsec run.",
+   "link": "#upper-elliptical"
+  },
+  {
+   "label": "Lower-left elliptical",
+   "rect": [
+    2745.8,
+    1735.4,
+    1450,
+    815.6
+   ],
+   "layers": [
+    "radio"
+   ],
+   "note": "A cluster member beside Galaxy B in the lower-left bend region.",
+   "link": "#lower-elliptical"
+  },
+  {
+   "label": "Source above the arc",
+   "rect": [
+    3484.4,
+    620.6,
+    1050,
+    590.6
+   ],
+   "layers": [
+    "radio"
+   ],
+   "note": "A compact radio source whose light likely left its galaxy about 5.6 billion years ago.",
+   "link": "#background-source"
+  }
+ ],
+ "downloads": {
+  "name": "mrc-0600-399",
+  "files": {
+   "base": {
+    "full": "assets/mrc-0600-399/downloads/mrc-0600-399-native-clean.png",
+    "4k": "assets/mrc-0600-399/downloads/mrc-0600-399-native-clean-4k.jpg",
+    "hd": "assets/mrc-0600-399/downloads/mrc-0600-399-native-clean-hd.jpg"
+   },
+   "radio": {
+    "full": "assets/mrc-0600-399/downloads/mrc-0600-399-radio.png",
+    "4k": "assets/mrc-0600-399/downloads/mrc-0600-399-radio-4k.jpg",
+    "hd": "assets/mrc-0600-399/downloads/mrc-0600-399-radio-hd.jpg"
+   },
+   "xray": {
+    "full": "assets/mrc-0600-399/downloads/mrc-0600-399-xray.png",
+    "4k": "assets/mrc-0600-399/downloads/mrc-0600-399-xray-4k.jpg",
+    "hd": "assets/mrc-0600-399/downloads/mrc-0600-399-xray-hd.jpg"
+   },
+   "complete": {
+    "full": "assets/mrc-0600-399/downloads/mrc-0600-399-complete.png",
+    "4k": "assets/mrc-0600-399/downloads/mrc-0600-399-complete-4k.jpg",
+    "hd": "assets/mrc-0600-399/downloads/mrc-0600-399-complete-hd.jpg"
+   }
+  }
+ },
+ "downloadLabels": {
+  "base": "Optical + infrared",
+  "radio": "Optical + radio",
+  "xray": "Optical + X-ray",
+  "complete": "All layers"
+ }
+}
+</script>
+<script src="vendor/openseadragon-6.1.1.min.js" defer></script>
+<script src="../story-viewer.js?v=20261206f" defer></script>
 </body>
 </html>
