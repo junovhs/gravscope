@@ -100,6 +100,36 @@
       "source_sha256": "5eca2bad2b54b3f8b9ab14933c9fa8a2c6ea9dc4490d4a0f8bd49ea3760bd706"
     },
     {
+      "source": "docs/deep-dives/assets/wisea-j060207/legacy-30.jpg",
+      "report": "docs/deep-dives/assets/wisea-j060207/prior-art.md",
+      "field": null,
+      "title": "Earlier 30″ DECam view",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/f5deda7f1dec569b08ca.webp",
+      "source_sha256": "e6620ad49dcac7fd9c28909b9255ba755bd1f53f8979512ec9ba82f690e7c0bd"
+    },
+    {
+      "source": "docs/deep-dives/assets/wisea-j060207/vis-30.webp",
+      "report": "docs/deep-dives/assets/wisea-j060207/prior-art.md",
+      "field": null,
+      "title": "30″ Euclid VIS view",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/5019a025f0d225dd72ab.webp",
+      "source_sha256": "515f72ee57dc28254f7454bd750729861533fb19896d817bc6f56a94c1c18cc5"
+    },
+    {
+      "source": "docs/deep-dives/assets/wisea-j060207/portrait-90.webp",
+      "report": "docs/deep-dives/assets/wisea-j060207/prior-art.md",
+      "field": null,
+      "title": "90″ optical + infrared portrait",
+      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
+      "type": "analysis",
+      "asset": "images/e786fc28ab81acec02ca.webp",
+      "source_sha256": "64e0550fd2c90da8a99ccf2fa50b6e86f32f331fdbdd0b80d819b98f21cee04f"
+    },
+    {
       "source": "docs/external-anomalymatch-1730/external-review.jpg",
       "report": "docs/external-anomalymatch-1730/README.md",
       "field": null,
