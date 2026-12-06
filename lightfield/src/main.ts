@@ -3,6 +3,7 @@ import { DEMO_DATASETS } from "./core/demos";
 import { parseFitsFile } from "./core/fits";
 import { applyPaletteToLayers, PALETTES, renderComposite } from "./core/palettes";
 import { embedRecipeInPng, extractRecipeFromPng, parseRecipeJson } from "./core/png-recipe";
+import { isPresetConnected, loadSavedPresets, savePresetFromRecipe, type SavedPreset } from "./core/preset-store";
 import { autoBalanceLayers, computeLayerStats, DEFAULT_GRADE } from "./core/stretch";
 import type { BlendMode, CreditConfig, FitsPlane, GradeParams, LayerState, PaletteId, StudioRecipe } from "./core/types";
 import { pixelToSky, reprojectPlaneToReference } from "./core/wcs";
@@ -43,6 +44,9 @@ const histCtx = histCanvas.getContext("2d")!;
 
 let planes: FitsPlane[] = [];
 let activeDemoId: string | undefined = DEMO_DATASETS[0].id;
+let activePresetId: string | undefined;
+let pendingReconnectPreset: SavedPreset | null = null;
+let savedPresets: SavedPreset[] = loadSavedPresets();
 let referenceIndex = 0;
 let layers: LayerState[] = [];
 let grade: GradeParams = { ...DEFAULT_GRADE };
@@ -380,16 +384,95 @@ function applyRecipe(recipe: StudioRecipe, sourceLabel: string): void {
   $("status-readout").textContent = `Loaded grade from ${sourceLabel}${sourceFiles ? ` (${sourceFiles})` : ""}`;
 }
 
-function loadDemo(id: string): void {
+function showReconnectPrompt(preset: SavedPreset): void {
+  pendingReconnectPreset = preset;
+  const needed = preset.recipe.layers
+    .map((l) => l.fileName || l.label)
+    .filter(Boolean)
+    .join(", ");
+  $("reconnect-title").textContent = `Reconnect "${preset.name}"`;
+  $("reconnect-detail").textContent = needed
+    ? `Source FITS files (${needed}) are not loaded in this browser session. Drop or select the original image with metadata, or the tile grade + original FITS files to reconnect.`
+    : `Original image data is not loaded in this browser session. Drop or select the original image with metadata, or the tile grade + FITS files to reconnect.`;
+  $("reconnect-banner").hidden = false;
+}
+
+function hideReconnectPrompt(): void {
+  pendingReconnectPreset = null;
+  $("reconnect-banner").hidden = true;
+}
+
+function refreshObservationDropdown(): void {
+  demoSelect.innerHTML = "";
+  const demoGroup = document.createElement("optgroup");
+  demoGroup.label = "Demo Observations";
+  for (const d of DEMO_DATASETS) {
+    const opt = document.createElement("option");
+    opt.value = d.id;
+    opt.textContent = d.name;
+    demoGroup.appendChild(opt);
+  }
+  demoSelect.appendChild(demoGroup);
+
+  if (savedPresets.length > 0) {
+    const savedGroup = document.createElement("optgroup");
+    savedGroup.label = "Saved Presets (Browser)";
+    for (const p of savedPresets) {
+      const opt = document.createElement("option");
+      opt.value = p.id;
+      opt.textContent = `★ ${p.name}`;
+      savedGroup.appendChild(opt);
+    }
+    demoSelect.appendChild(savedGroup);
+  }
+
+  if (activePresetId && savedPresets.some((p) => p.id === activePresetId)) {
+    demoSelect.value = activePresetId;
+  } else if (activeDemoId) {
+    demoSelect.value = activeDemoId;
+  }
+}
+
+function selectSavedPreset(presetId: string): void {
+  const preset = savedPresets.find((p) => p.id === presetId);
+  if (!preset) return;
+  activePresetId = preset.id;
+
+  if (preset.recipe.demoId) {
+    hideReconnectPrompt();
+    loadDemo(preset.recipe.demoId, false);
+    applyRecipe(preset.recipe, `saved preset "${preset.name}"`);
+    refreshObservationDropdown();
+    return;
+  }
+
+  if (isPresetConnected(preset, planes)) {
+    hideReconnectPrompt();
+    applyRecipe(preset.recipe, `saved preset "${preset.name}"`);
+    refreshObservationDropdown();
+    return;
+  }
+
+  // Disconnected: apply grade/credit values and ask user to reconnect the original FITS or image+metadata
+  applyRecipe(preset.recipe, `saved preset "${preset.name}" (disconnected)`);
+  showReconnectPrompt(preset);
+  refreshObservationDropdown();
+}
+
+function loadDemo(id: string, clearPreset = true): void {
   const demo = DEMO_DATASETS.find((d) => d.id === id) ?? DEMO_DATASETS[0];
   activeDemoId = demo.id;
-  demoSelect.value = demo.id;
+  if (clearPreset) {
+    activePresetId = undefined;
+    hideReconnectPrompt();
+  }
   $("stage-title").textContent = demo.name;
   $("stage-subtitle").textContent = demo.subtitle;
   const demoPlanes = demo.buildPlanes();
   alignAndBuildLayers(demoPlanes, 0, demo.recommendedPalette);
   credit.title = demo.creditTitle;
   credit.dataCredit = demo.creditData;
+  refreshObservationDropdown();
   syncUI();
 }
 
@@ -434,16 +517,35 @@ async function handleFiles(fileList: FileList | File[]): Promise<void> {
       activeDemoId = undefined;
       const hasNb = parsed.some((p) => p.role === "ha" || p.role === "oiii" || p.role === "sii");
       const hasMulti = parsed.some((p) => p.role === "radio" || p.role === "xray");
-      const chosenPalette: PaletteId = loadedRecipe?.recipe.grade.palette ?? (hasMulti ? "observatory" : hasNb ? "sho" : "natural");
+      const chosenPalette: PaletteId =
+        loadedRecipe?.recipe.grade.palette ??
+        pendingReconnectPreset?.recipe.grade.palette ??
+        (hasMulti ? "observatory" : hasNb ? "sho" : "natural");
       $("stage-title").textContent = parsed[0].metadata.object || "Imported FITS Stack";
       $("stage-subtitle").textContent = `${parsed.length} FITS file${parsed.length === 1 ? "" : "s"} loaded in-browser`;
       alignAndBuildLayers(parsed, 0, chosenPalette);
     } else if (loadedRecipe?.recipe.demoId && loadedRecipe.recipe.demoId !== activeDemoId) {
-      loadDemo(loadedRecipe.recipe.demoId);
+      loadDemo(loadedRecipe.recipe.demoId, false);
     }
 
     if (loadedRecipe) {
+      const saved = savePresetFromRecipe(loadedRecipe.recipe, loadedRecipe.from);
+      savedPresets = loadSavedPresets();
+      activePresetId = saved.id;
       applyRecipe(loadedRecipe.recipe, loadedRecipe.from);
+      if (isPresetConnected(saved, planes)) {
+        hideReconnectPrompt();
+      } else {
+        showReconnectPrompt(saved);
+      }
+      refreshObservationDropdown();
+    } else if (pendingReconnectPreset && fitsFiles.length > 0) {
+      const target = pendingReconnectPreset;
+      applyRecipe(target.recipe, `reconnected preset "${target.name}"`);
+      if (isPresetConnected(target, planes)) {
+        hideReconnectPrompt();
+      }
+      refreshObservationDropdown();
     }
   } catch (err) {
     $("status-readout").textContent = `Import error: ${err instanceof Error ? err.message : String(err)}`;
@@ -487,13 +589,19 @@ function exportRecipe(): void {
 
 // Wire controls
 const demoSelect = $<HTMLSelectElement>("demo-select");
-for (const d of DEMO_DATASETS) {
-  const opt = document.createElement("option");
-  opt.value = d.id;
-  opt.textContent = d.name;
-  demoSelect.appendChild(opt);
-}
-demoSelect.addEventListener("change", () => loadDemo(demoSelect.value));
+refreshObservationDropdown();
+demoSelect.addEventListener("change", () => {
+  if (demoSelect.value.startsWith("preset:")) {
+    selectSavedPreset(demoSelect.value);
+  } else {
+    loadDemo(demoSelect.value);
+  }
+});
+
+$("btn-reconnect").addEventListener("click", () => {
+  $<HTMLInputElement>("fits-input").click();
+});
+$("btn-reconnect-dismiss").addEventListener("click", hideReconnectPrompt);
 
 $<HTMLInputElement>("fits-input").addEventListener("change", (e) => {
   const files = (e.target as HTMLInputElement).files;
