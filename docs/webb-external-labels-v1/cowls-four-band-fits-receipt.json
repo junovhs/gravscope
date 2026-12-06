@@ -1,0 +1,985 @@
+{
+  "source_repository": "Jammy2211/COWLS_COSMOS_Web_Lens_Survey",
+  "source_commit": "c93d2889b82feabfe55f4c238ec782973aaa9e33",
+  "source_tree_sha1": "286e30f682cc938222f15c3f18a2edd379a24188",
+  "files_verified": 24,
+  "bytes_rehashed": 21150720,
+  "files_with_explicit_pixel_scale": 5,
+  "files_with_wcs_cards": 0,
+  "registration_run": false,
+  "labels_admitted": 0,
+  "science_fits": [
+    {
+      "path": "S00/COSJ100051+015724/F115W/data.fits",
+      "git_blob_sha1": "893af9c473cf0829b84520bfcdfae30ea928bc41",
+      "bytes": 1408320,
+      "filter": "F115W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "893af9c473cf0829b84520bfcdfae30ea928bc41",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100051+015724/F150W/data.fits",
+      "git_blob_sha1": "3c29ef02a8a8b38ebbcb078c14ab5588a1fd81e5",
+      "bytes": 1408320,
+      "filter": "F150W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "3c29ef02a8a8b38ebbcb078c14ab5588a1fd81e5",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100051+015724/F277W/data.fits",
+      "git_blob_sha1": "3f5681f81cef8be45eff3848a49896c4e51c9837",
+      "bytes": 354240,
+      "filter": "F277W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "3f5681f81cef8be45eff3848a49896c4e51c9837",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100051+015724/F444W/data.fits",
+      "git_blob_sha1": "01e4d9c4d98f56b0cdbc275b86ec9cf6028639f3",
+      "bytes": 354240,
+      "filter": "F444W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "01e4d9c4d98f56b0cdbc275b86ec9cf6028639f3",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100048+015412/F115W/data.fits",
+      "git_blob_sha1": "e6c39ea413490ebb386972f2187c67d226533829",
+      "bytes": 1408320,
+      "filter": "F115W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "e6c39ea413490ebb386972f2187c67d226533829",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100048+015412/F150W/data.fits",
+      "git_blob_sha1": "bb4ec24ac8cb7a6a9a5e218f78445bc825db5a19",
+      "bytes": 1408320,
+      "filter": "F150W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "bb4ec24ac8cb7a6a9a5e218f78445bc825db5a19",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100048+015412/F277W/data.fits",
+      "git_blob_sha1": "0c9030a67fcf959dff2f2a88a77361f7f25bad85",
+      "bytes": 354240,
+      "filter": "F277W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "0c9030a67fcf959dff2f2a88a77361f7f25bad85",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100048+015412/F444W/data.fits",
+      "git_blob_sha1": "02f52bef4a9d65999aaf28a11768b59fe928a834",
+      "bytes": 354240,
+      "filter": "F444W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "02f52bef4a9d65999aaf28a11768b59fe928a834",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100045+014712/F115W/data.fits",
+      "git_blob_sha1": "a39155e3b3922b8a1e1f3da0f3ccafbb0ba0e850",
+      "bytes": 1408320,
+      "filter": "F115W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "a39155e3b3922b8a1e1f3da0f3ccafbb0ba0e850",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100045+014712/F150W/data.fits",
+      "git_blob_sha1": "d347ad78a82eeade811470fa5ecff14b03a0d7f3",
+      "bytes": 1408320,
+      "filter": "F150W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "d347ad78a82eeade811470fa5ecff14b03a0d7f3",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100045+014712/F277W/data.fits",
+      "git_blob_sha1": "b132e683a815d159d3e569f542daa5a0a45c7544",
+      "bytes": 354240,
+      "filter": "F277W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "b132e683a815d159d3e569f542daa5a0a45c7544",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100045+014712/F444W/data.fits",
+      "git_blob_sha1": "8654385169c16daba712d0bd5023bdcc02a93ac9",
+      "bytes": 354240,
+      "filter": "F444W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "8654385169c16daba712d0bd5023bdcc02a93ac9",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100021+014915/F115W/data.fits",
+      "git_blob_sha1": "467d473550a90fb17e6e3359f9629913593e4c25",
+      "bytes": 1408320,
+      "filter": "F115W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "467d473550a90fb17e6e3359f9629913593e4c25",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": "=                 0.03 / ['']",
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "PIXSCALE"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100021+014915/F150W/data.fits",
+      "git_blob_sha1": "0cfb74995fc89babc159118acf8a70c491470c6e",
+      "bytes": 1408320,
+      "filter": "F150W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "0cfb74995fc89babc159118acf8a70c491470c6e",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100021+014915/F277W/data.fits",
+      "git_blob_sha1": "da6eb3e87b36cbd9490dbe7611452adbaffe2182",
+      "bytes": 354240,
+      "filter": "F277W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "da6eb3e87b36cbd9490dbe7611452adbaffe2182",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ100021+014915/F444W/data.fits",
+      "git_blob_sha1": "fd0213969db5d07bb9fd50b785f826b1b0a89a59",
+      "bytes": 354240,
+      "filter": "F444W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "fd0213969db5d07bb9fd50b785f826b1b0a89a59",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095959+020105/F115W/data.fits",
+      "git_blob_sha1": "9bbc3c8a2b0e914e53222559d198889e21e57579",
+      "bytes": 1408320,
+      "filter": "F115W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "9bbc3c8a2b0e914e53222559d198889e21e57579",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095959+020105/F150W/data.fits",
+      "git_blob_sha1": "939cab020947bf36f1e4e69d2f47ea7e253bcb48",
+      "bytes": 1408320,
+      "filter": "F150W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "939cab020947bf36f1e4e69d2f47ea7e253bcb48",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095959+020105/F277W/data.fits",
+      "git_blob_sha1": "e81ad5d71309498783eb4aa9f98659dcadf15b7f",
+      "bytes": 354240,
+      "filter": "F277W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "e81ad5d71309498783eb4aa9f98659dcadf15b7f",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095959+020105/F444W/data.fits",
+      "git_blob_sha1": "97be79f084eac5cfaa82d8392905769727564d5e",
+      "bytes": 354240,
+      "filter": "F444W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "97be79f084eac5cfaa82d8392905769727564d5e",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": null,
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "EXTEND"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095846+020304/F115W/data.fits",
+      "git_blob_sha1": "345ac976e00dc86be2500217b417547978ee94dd",
+      "bytes": 1408320,
+      "filter": "F115W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "345ac976e00dc86be2500217b417547978ee94dd",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": "=                 0.03 / ['']",
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "PIXSCALE"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095846+020304/F150W/data.fits",
+      "git_blob_sha1": "c8c2ccee72ca1984ee8cbb6b894cc585967f651a",
+      "bytes": 1408320,
+      "filter": "F150W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "c8c2ccee72ca1984ee8cbb6b894cc585967f651a",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            419,
+            419
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 1404488,
+          "extname": null,
+          "object": null,
+          "scale_card": "=                 0.03 / ['']",
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "PIXSCALE"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095846+020304/F277W/data.fits",
+      "git_blob_sha1": "a1781ed9d78aedf659e83edc6db9a5767f1f04de",
+      "bytes": 354240,
+      "filter": "F277W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "a1781ed9d78aedf659e83edc6db9a5767f1f04de",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": "=                 0.06 / ['']",
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "PIXSCALE"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "S00/COSJ095846+020304/F444W/data.fits",
+      "git_blob_sha1": "45a2732e5471afbc4e118da5234d0529a9dde960",
+      "bytes": 354240,
+      "filter": "F444W",
+      "verified_bytes": true,
+      "computed_git_blob_sha1": "45a2732e5471afbc4e118da5234d0529a9dde960",
+      "hdus": [
+        {
+          "hdu": 0,
+          "shape": [
+            209,
+            209
+          ],
+          "bitpix": -64,
+          "data_start": 2880,
+          "data_length": 349448,
+          "extname": null,
+          "object": null,
+          "scale_card": "=                 0.06 / ['']",
+          "wcs_cards": {},
+          "all_keyword_names": [
+            "SIMPLE",
+            "BITPIX",
+            "NAXIS",
+            "NAXIS1",
+            "NAXIS2",
+            "PIXSCALE"
+          ]
+        }
+      ]
+    }
+  ],
+  "noise_map_index_unread": [
+    {
+      "path": "S00/COSJ100051+015724/F115W/noise_map.fits",
+      "git_blob_sha1": "4542ae1a23efe828f04f47ed6c80bd611438ef2d",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100051+015724/F150W/noise_map.fits",
+      "git_blob_sha1": "167d9de6f260badc37789b68d31fe7c16f4c1439",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100051+015724/F277W/noise_map.fits",
+      "git_blob_sha1": "878f416571144811e1021b17662abc86e35fe082",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ100051+015724/F444W/noise_map.fits",
+      "git_blob_sha1": "2b90d76adb56533dc31c6106402a635824d8603d",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ100048+015412/F115W/noise_map.fits",
+      "git_blob_sha1": "019fd0d8e714e809298bfda1b625a8bc78110555",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100048+015412/F150W/noise_map.fits",
+      "git_blob_sha1": "aaa56ec733a96ef40664f708f3080df762d48f39",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100048+015412/F277W/noise_map.fits",
+      "git_blob_sha1": "f579c2a74ded8a0f95d52d302a0d9f94357b95de",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ100048+015412/F444W/noise_map.fits",
+      "git_blob_sha1": "1e23478427f458afa78fea2f87f20a1de26d0f0b",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ100045+014712/F115W/noise_map.fits",
+      "git_blob_sha1": "edcf424294e8080c5d2205ea0e842628cf266c47",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100045+014712/F150W/noise_map.fits",
+      "git_blob_sha1": "46998f4224e669f45ffc619a949b5ed6f36996fc",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100045+014712/F277W/noise_map.fits",
+      "git_blob_sha1": "5ea22a25f611685a3fadfa68f6fdb8cf5c3502a1",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ100045+014712/F444W/noise_map.fits",
+      "git_blob_sha1": "1eb21837958844a37c6a670186b94d19dea85aec",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ100021+014915/F115W/noise_map.fits",
+      "git_blob_sha1": "b83973a459ca8b6143492e0704577ca4f54b1361",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100021+014915/F150W/noise_map.fits",
+      "git_blob_sha1": "10c014af213fa444c43485bda6c5647a0436a3a3",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ100021+014915/F277W/noise_map.fits",
+      "git_blob_sha1": "3da3e8ec35c8b17bc3f124001f14dbdf7c4aa1d5",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ100021+014915/F444W/noise_map.fits",
+      "git_blob_sha1": "4596ded81fa042d69f5280f9b3f11f9267c3b3ab",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ095959+020105/F115W/noise_map.fits",
+      "git_blob_sha1": "08c2bde3fffe7dafef9f954adf612ea540a39c00",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ095959+020105/F150W/noise_map.fits",
+      "git_blob_sha1": "ca2bc9d54140d68a549b3c5a0beaa880310da84e",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ095959+020105/F277W/noise_map.fits",
+      "git_blob_sha1": "75ea4a4de0c2b277d78a056cdb7f9c17c947794c",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ095959+020105/F444W/noise_map.fits",
+      "git_blob_sha1": "a4c2be0800e39476f696369a5d830e11c53ff83a",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ095846+020304/F115W/noise_map.fits",
+      "git_blob_sha1": "d60a70cbf9120a702a54f436ff19b55a6ad32ab6",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ095846+020304/F150W/noise_map.fits",
+      "git_blob_sha1": "ae3b2500a48ca171087f52d4d152037d7577a471",
+      "bytes": 1408320
+    },
+    {
+      "path": "S00/COSJ095846+020304/F277W/noise_map.fits",
+      "git_blob_sha1": "e67b210a5c77d807e049c827c10b60e3f9c699a6",
+      "bytes": 354240
+    },
+    {
+      "path": "S00/COSJ095846+020304/F444W/noise_map.fits",
+      "git_blob_sha1": "212c0a45d6c52a00bc17c6cb8c15e05ceb865da3",
+      "bytes": 354240
+    }
+  ],
+  "planning_ratios": [
+    {
+      "cowls_code": "COSJ100051+015724",
+      "scenarios": [
+        {
+          "assumed_dima_input_scale_arcsec": 0.03,
+          "ratio": 0.41617469310228195
+        },
+        {
+          "assumed_dima_input_scale_arcsec": 0.06,
+          "ratio": 0.8323493862045639
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ100048+015412",
+      "scenarios": [
+        {
+          "assumed_dima_input_scale_arcsec": 0.03,
+          "ratio": 0.2909815744936312
+        },
+        {
+          "assumed_dima_input_scale_arcsec": 0.06,
+          "ratio": 0.5819631489872624
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ100045+014712",
+      "scenarios": [
+        {
+          "assumed_dima_input_scale_arcsec": 0.03,
+          "ratio": 0.6786739063347347
+        },
+        {
+          "assumed_dima_input_scale_arcsec": 0.06,
+          "ratio": 1.3573478126694694
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ100021+014915",
+      "scenarios": [
+        {
+          "assumed_dima_input_scale_arcsec": 0.03,
+          "ratio": 0.36973717076612916
+        },
+        {
+          "assumed_dima_input_scale_arcsec": 0.06,
+          "ratio": 0.7394743415322583
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ095959+020105",
+      "scenarios": [
+        {
+          "assumed_dima_input_scale_arcsec": 0.03,
+          "ratio": 0.2751748611771942
+        },
+        {
+          "assumed_dima_input_scale_arcsec": 0.06,
+          "ratio": 0.5503497223543884
+        }
+      ]
+    },
+    {
+      "cowls_code": "COSJ095846+020304",
+      "scenarios": [
+        {
+          "assumed_dima_input_scale_arcsec": 0.03,
+          "ratio": 0.5095655041208746
+        },
+        {
+          "assumed_dima_input_scale_arcsec": 0.06,
+          "ratio": 1.0191310082417493
+        }
+      ]
+    }
+  ],
+  "provenance_limitation": "Source bits were rehashed in the GitHub retrieval path and FITS HDU headers parsed; arrays were not saved or interpreted. No celestial WCS in these science-stamp headers. Available COSMOS-Web DR1 tiles are an astrometric reference, not established identical ESA Level 3 parents. Filename association is not a verified four-band parent product manifest.",
+  "reproduction_self_test": "PASS: known SHA-1 vector, primary and extension HDUs, truncation and wrong blob identity."
+}

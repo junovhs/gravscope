@@ -1,0 +1,13 @@
+# Four-band COWLS FITS: exact inputs, no celestial WCS
+
+Six objects, four filters each. Retrieved and independently recomputed the Git blob SHA-1 for all 24 pinned science FITS inputs from the [COWLS release](https://github.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/tree/c93d2889b82feabfe55f4c238ec782973aaa9e33/S00), totaling 21,150,720 bytes. The [receipt](cowls-four-band-fits-receipt.json) records the exact source path, digest and HDU structure. The verifier checked FITS header and payload boundaries without interpreting the pixel values.
+
+- All 12 short-band arrays are 419 × 419. All 12 long-band arrays are 209 × 209. All have one 64-bit floating-point image HDU.
+- **0/24 contain celestial WCS cards.** Five have explicit PIXSCALE cards, and none of those cards fixes celestial position or orientation. All 24 corresponding noise-map files are indexed but uninspected; they are not verified coverage masks.
+- The [Dima source paper](https://arxiv.org/html/2605.03442v1#S2.SS2) describes selecting JWST Level 3 products on ESA Datalabs. [COSMOS-Web DR1](https://cosmos2025.iap.fr/nircam.html) publishes 30 and 60 mas reference tiles with SCI/ERR/WHT products; that does not identify them as the exact Level 3 cutout parents. A6, A8 and A9 are catalog tile references here, not Dima observation/target identifiers.
+- The [documented RGB recipe](https://arxiv.org/html/2605.03442v1#S3.SS1) mixes normalized bands as R = .7 F115W + .3 F150W, G = .5 F150W + .5 F277W and B = .3 F277W + .7 F444W. The paper describes JPEG; the exact preserved releases are PNG. The equations are useful for a forward comparison but not proof of the exact code or release rendering.
+- The 0.60 lower scale bound from the prior vote comparison would miss five nominal ratios at 0.03″ input sampling and two at 0.06″, for Dima width relative to nominal full COWLS width. These are planning scenarios, not fitted angular scales.
+
+Next, identify archival per-band mosaic filenames and native WCS/weight coverage without substituting a different product as an exact parent. If the geometry is supported, freeze a common-sky comparison before scoring: one protocol for all 36 pairings, the same withheld regions per target row, and registration controls including both directions of the same nominal-parent swap (COSJ100051+015724 and COSJ100048+015412). Do not stretch each entire field to the same size and call it a footprint match. Preserve matched and mismatched results even when inconclusive.
+
+No image registration, determined reviewed footprint, scientific label transfer, training, or lens scoring. All six remain training-side only.

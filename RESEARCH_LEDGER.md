@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-05, 5:30 p.m. PST — verify original four-band COWLS FITS inputs
+- [Four-band header audit](docs/webb-external-labels-v1/COWLS-FOUR-BAND-FITS-HEADERS.md): 24/24 exact Git blob checksums, 21,150,720 original bytes. None has celestial WCS and five have an explicit pixel scale. No pretense of common sky coverage or review equivalence, no labels, fit, scores or new verified GitHub directive.
+
 ## 2026-12-05, 4:30 p.m. PST — recover six exact publisher PNGs for input comparison
 - [Exact PNG acquisition and checksums](docs/webb-external-labels-v1/COWLS-EXACT-DIMA-PNGS.md): Homebox recovered 6/6 unchanged PNGs (488,863 bytes) with ZIP, PNG and source-block checks. All six are from training-side COSMOS. Same reviewed coverage not established; no label admission, fit, scores or new verified GitHub directive.
 
