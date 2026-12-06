@@ -1,0 +1,11 @@
+.mrc #sky-viewer[aria-busy=true] { opacity: 0; }
+.mrc #view-instructions { display: block; }
+.mrc-credit { display: block; margin-top: .4rem; color: #9fafc2; font-size: .78rem; }
+.mrc-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: 24px 0 0; border: 1px solid #333c4b; border-radius: 10px; overflow: hidden; background: #333c4b; }
+.mrc-facts div { padding: clamp(12px, 2vw, 22px); background: #131a25; }
+.mrc-facts dt { margin-bottom: .4em; color: #a8c8ed; font-size: .78rem; }
+.mrc-facts dd { margin: 0; color: #f1f0ed; font-size: .94rem; }
+.mrc-facts dd + dd { margin-top: .2em; color: #b3c0d1; font-size: .8rem; }
+@media (max-width: 680px) {
+ .mrc-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

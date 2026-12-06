@@ -1,0 +1,30 @@
+{
+  "target": "MRC 0600-399",
+  "width": 6000,
+  "height": 3375,
+  "scaleArcsecPerPixel": 0.1,
+  "positionAngleDeg": 71.6524,
+  "displayEncoding": "WebP, quality 92 for tiles. Full-resolution tiles retain the supplied pixel grid. Lower zoom levels are downsampled.",
+  "views": {
+    "optical": {
+      "dzi": "optical.dzi",
+      "source": "mrc-0600-399-native-clean.png",
+      "sourceSha256": "2d3910383b26460b528406a88c7775b686da7d8522119b2be1f5adfbc737dac0"
+    },
+    "radio": {
+      "dzi": "radio.dzi",
+      "source": "mrc-0600-399-radio.png",
+      "sourceSha256": "687d1dd55561a49099b491ed521955fcc0677d94260514b0c3935eb69aca3ccd"
+    },
+    "xray": {
+      "dzi": "xray.dzi",
+      "source": "mrc-0600-399-xray.png",
+      "sourceSha256": "16535daceeb7cff5d5a5292669dc3fa17eff9f5c3a8b68c49eec09950a2b875b"
+    },
+    "complete": {
+      "dzi": "complete.dzi",
+      "source": "mrc-0600-399-complete.png",
+      "sourceSha256": "9eeb73c9f685745c3ad4ea645f5d8f585d1d8811c99d103b28bf23fcb62390fb"
+    }
+  }
+}
