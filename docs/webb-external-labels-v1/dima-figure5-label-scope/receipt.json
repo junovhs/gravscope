@@ -1,0 +1,164 @@
+{
+  "figure": {
+    "blocks": {
+      "6": {
+        "grid_col": 1,
+        "grid_row": 1,
+        "text_strip_sha256": "0e654af45249d9479aedef4545e6b1b485b2abd515defe7109c3855368240ba6"
+      },
+      "7": {
+        "grid_col": 2,
+        "grid_row": 1,
+        "text_strip_sha256": "cee5d7b80a13368b3372d25f99dc13a98f0c33b2f64312dd324fd47d7248ddb0"
+      },
+      "8": {
+        "grid_col": 3,
+        "grid_row": 1,
+        "text_strip_sha256": "6c1b6b1d0d0de70fe8f2d02f8ef59bdb1d5048a054a495b0741ddb11004a61f9"
+      },
+      "9": {
+        "grid_col": 0,
+        "grid_row": 2,
+        "text_strip_sha256": "5c0cd3eea39ea308c3c55754ad62ad3fa0a5e4b3a5027e674a828d95443c6df0"
+      },
+      "14": {
+        "grid_col": 1,
+        "grid_row": 3,
+        "text_strip_sha256": "3e4852110fef360721d021a4e59a3f45dc51e9aeaa0147b7c8e47afe6a6fa255"
+      }
+    },
+    "bytes": 2043183,
+    "height": 960,
+    "sha256": "35b37b0ded06a34268d3957ee76dfdb279f4c2564f754798d52c950d6d6b9462",
+    "url": "https://arxiv.org/html/2605.03442v1/mosaic_B.png",
+    "width": 960
+  },
+  "coordinates": [
+    {
+      "panel": 6,
+      "ra": "3.584620",
+      "dec": "-30.421733",
+      "paper_row": 20,
+      "paper_id": "ABELL2744_4459",
+      "release_author_row": 19,
+      "filename": "astrodeep_jw02561-o001_t003_nircam_clear-3.58462--30.421733.png",
+      "archived_exact_name": true,
+      "staged_exact_name": false,
+      "paper_grade": "B"
+    },
+    {
+      "panel": 7,
+      "ra": "3.588142",
+      "dec": "-30.395060",
+      "paper_row": 30,
+      "paper_id": "ABELL2744_11690",
+      "release_author_row": 22,
+      "filename": "astrodeep_jw02561-o001_t003_nircam_clear-3.588142--30.39506.png",
+      "archived_exact_name": true,
+      "staged_exact_name": false,
+      "paper_grade": "B"
+    },
+    {
+      "panel": 8,
+      "ra": "3.620714",
+      "dec": "-30.369540",
+      "paper_row": 24,
+      "paper_id": "ABELL2744_19792",
+      "release_author_row": 4,
+      "filename": "astrodeep_jw02561-o003_t006_nircam_clear-3.620714--30.36954.png",
+      "archived_exact_name": true,
+      "staged_exact_name": false,
+      "paper_grade": "B"
+    },
+    {
+      "panel": 9,
+      "ra": "34.318519",
+      "dec": "-5.237388",
+      "paper_row": 17,
+      "paper_id": "PRIMER-UDS_44433",
+      "release_author_row": 15,
+      "filename": "astrodeep_jw01837-c1002_t028_nircam_clear-34.318519--5.237388.png",
+      "archived_exact_name": true,
+      "staged_exact_name": false,
+      "paper_grade": "B"
+    },
+    {
+      "panel": 14,
+      "ra": "150.304627",
+      "dec": "2.055907",
+      "paper_row": 31,
+      "paper_id": null,
+      "release_author_row": 52,
+      "filename": "MANUAL_jw01727-o107_t125_nircam_clear-150.3046266-2.0559068.png",
+      "archived_exact_name": false,
+      "staged_exact_name": false,
+      "paper_grade": "B"
+    }
+  ],
+  "abell2744": {
+    "rows": 149,
+    "counts": {
+      "within_1arcsec": 0,
+      "within_3arcsec": 1,
+      "within_5arcsec": 3
+    },
+    "nearest5": [
+      {
+        "id": "18.1b",
+        "ra": 3.588367,
+        "dec": -30.39561,
+        "z": 5.662,
+        "qf": 3,
+        "offset_arcsec": 2.0996521116369014
+      },
+      {
+        "id": "8.1b",
+        "ra": 3.588821,
+        "dec": -30.394182,
+        "z": 3.977,
+        "qf": 2,
+        "offset_arcsec": 3.7994993059805795
+      },
+      {
+        "id": "3.3b",
+        "ra": 3.588629,
+        "dec": -30.393765,
+        "z": 3.98,
+        "qf": 3,
+        "offset_arcsec": 4.901135621277651
+      },
+      {
+        "id": "3.1b",
+        "ra": 3.588797,
+        "dec": -30.393777,
+        "z": 3.98,
+        "qf": 3,
+        "offset_arcsec": 5.046796814419049
+      },
+      {
+        "id": "3.2b",
+        "ra": 3.588955,
+        "dec": -30.393795,
+        "z": 3.98,
+        "qf": 3,
+        "offset_arcsec": 5.206943811720629
+      }
+    ]
+  },
+  "inputs": {
+    "repository_commit": "e69b46e917b751dd0eea4723720b2ec213e8f2bf",
+    "git_blob_by_path": {
+      "docs/webb-external-labels-v1/dima-table2-flag-receipt.json": "7a8c2e6ca8b99621729fb0a13df44600b33099ac",
+      "docs/webb-author-intake-2130/author-crossmatch.csv": "d568cd75b450a49ec84151b14cddc236bb5fc175",
+      "docs/webb-author-intake-2130/archive-table-join.json": "6999ad472c541f6cd7abdda112579620e7ed8123",
+      "docs/webb-lens-corpus-v0.3/pack/joined-staged.jsonl": "921de4ce82bf1eb5eecd9cc1700136dc8d08b47c",
+      "docs/webb-external-labels-v1/published-jwst-components.json": "31c46834387900e4b99550b9cdf98ac409b34c92"
+    }
+  },
+  "paper": "https://arxiv.org/html/2605.03442v1#S4",
+  "arc_secure_redshift": null,
+  "release_images_opened": 0,
+  "labels_added": 0,
+  "split_changes": 0,
+  "model_fit": false
+}
