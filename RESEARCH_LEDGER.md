@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 4:27 pm PST follow-through — verify PASSAGE / Webb source identities
+- [Coordinate and catalogue receipt](docs/webb-external-labels-v1/PASSAGE-SOURCE-IDENTITY.md): verified 424 edges for 421 PASSAGE sources against the pinned Webb metadata. All 183 ASTRODEEP edges have one exact coordinate match in the 123,094-row PRIMER-COSMOS photometry catalog. The three double matches each represent two distinct ASTRODEEP IDs; both edges are retained.
+- The COSMOS-Web mirror's known ID control passed. Batched requests timed out instead of establishing missing sources; a projected lookup is the fallback. No pixels or labels changed.
+
 ## 2026-12-06, 3:30 p.m. PST checkpoint — complete two COSMOS spectroscopic joins
 - [Results and reproducible receipts](docs/webb-external-labels-v1/COSMOS-SPECTROSCOPY-CENSUS.md). Checked all 57 published DEVILS D10 positions against live DEVILS and both full COSMOS spec-z tables. Six meet the two-row screen, two reproduce both printed redshifts, and none of the ten near an exact Webb-release center passes.
 - Checked all 2,183 PASSAGE catalog rows against all 614,015 Webb input centers. 421 author flag-1 rows within 0.25″; no PASSAGE row within 15″ of any DEVILS position. These are redshift-coordinate associations, not lens classifications.

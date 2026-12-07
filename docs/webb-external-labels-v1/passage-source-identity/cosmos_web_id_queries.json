@@ -1,0 +1,278 @@
+{
+  "receipt_sha256": "6131a9f8cbc5343959026d7b3ebeb2732c54e4a4ddd766af85fe4db52b65e869",
+  "passage_rows": 421,
+  "candidate_edges": 424,
+  "positive_catalog_ids": 418,
+  "resolved_exact_ids": 0,
+  "dima_columns": [
+    "file_path",
+    "RA",
+    "DEC",
+    "CATALOGUE",
+    "zphot",
+    "flag",
+    "__index_level_0__"
+  ],
+  "dima_receipt": {
+    "name": "dima",
+    "http": 200,
+    "url": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+    "bytes": 18399702,
+    "sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b"
+  },
+  "sample_response": [
+    {
+      "receipt": {
+        "name": "cos_control_cf",
+        "http": 200,
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.307188+%2B1.872805&-c.rs=1",
+        "bytes": 2160,
+        "sha256": "12beec1f122344a2ba33a9b9621afbd20687634a43a5cd828e2adf9a34250251",
+        "n_parsed": 1,
+        "schema_lines": [
+          "#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved",
+          "#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA339%2Fphot&-out=Id%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.307188+%2B1.872805&-c.rs=1\t  Full request URL",
+          "#INFO\tserver_software=VizieR/7.6.1\t  Software version",
+          "#INFO\tpublisher=CDS\t  Data centre that produced the VOTable",
+          "#INFO\t-c=150.307188+01.872805,rs=1.\t",
+          "#INFO\tivoid=ivo://cds.vizier/j/a+a/704/a339\t    IVOID of underlying data collection",
+          "#INFO\tdata_ivoid=ivo://cds.vizier/j/a+a/704/a339\t    IVOID of underlying data collection",
+          "#INFO\tcreator=Shuntov M.\t    First author or institution",
+          "#INFO\tcites=bibcode:2025A&A...704A.339S\t    Article or Data origin sources",
+          "#INFO\tjournal=A&A\t    Journal name",
+          "#INFO\toriginal_date=2025\t    Year of the article publication",
+          "#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/704/A339\t    Dataset landing page",
+          "#INFO\tcitation=doi:10.26093/cds/vizier/bc-p0/lddj\t    Dataset identifier that can be used for citation",
+          "#INFO\tpublication_date=2026-09-14\t    Date of first publication in the data centre",
+          "#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI",
+          "#Table\tJ_A_A_704_A339_phot:",
+          "#Column\tId\t(I6)\tUnique ID of the source (id)\t[ucd=meta.id;meta.main]",
+          "#Column\tRAJ2000\t(F12.8)\tRight ascension (J2000) in the detection catalog (ra)\t[ucd=pos.eq.ra;meta.main]",
+          "#Column\tDEJ2000\t(F12.8)\tDeclination ascension (J2000) in the detection catalog (dec)\t[ucd=pos.eq.dec;meta.main]"
+        ]
+      },
+      "rows": [
+        {
+          "id": 365881,
+          "ra": 150.30718759,
+          "dec": 1.87280505
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "name": "cos_control_fr",
+        "http": 404,
+        "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv",
+        "n_parsed": 0,
+        "schema_lines": []
+      },
+      "rows": []
+    },
+    {
+      "receipt": {
+        "name": "ast_fixture_1048",
+        "http": 200,
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F691%2FA240%2Fprimerco&-out=ID%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.13807+2.42896&-c.rs=0.6",
+        "bytes": 2138,
+        "sha256": "64fd1d653445f41bdcd54816b4788f00c3807a5640301a64dc7fe58734df5b6b",
+        "n_parsed": 2,
+        "schema_lines": [
+          "#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved",
+          "#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F691%2FA240%2Fprimerco&-out=ID%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.13807+2.42896&-c.rs=0.6\t  Full request URL",
+          "#INFO\tserver_software=VizieR/7.6.1\t  Software version",
+          "#INFO\tpublisher=CDS\t  Data centre that produced the VOTable",
+          "#INFO\t-c=150.138070+02.428960,rs=0.6\t",
+          "#INFO\tivoid=ivo://cds.vizier/j/a+a/691/a240\t    IVOID of underlying data collection",
+          "#INFO\tdata_ivoid=ivo://cds.vizier/j/a+a/691/a240\t    IVOID of underlying data collection",
+          "#INFO\tcreator=Merlin E.\t    First author or institution",
+          "#INFO\tcites=bibcode:2024A&A...691A.240M\t    Article or Data origin sources",
+          "#INFO\tjournal=A&A\t    Journal name",
+          "#INFO\toriginal_date=2024\t    Year of the article publication",
+          "#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/691/A240\t    Dataset landing page",
+          "#INFO\tcitation=doi:10.26093/cds/vizier.36910240\t    Dataset identifier that can be used for citation",
+          "#INFO\tpublication_date=2025-03-20\t    Date of first publication in the data centre",
+          "#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI",
+          "#Table\tJ_A_A_691_A240_primerco:",
+          "#Column\tID\t(I6)\tObject ID within the catalog\t[ucd=meta.id;meta.main]",
+          "#Column\tRAJ2000\t(F10.6)\tRight ascension (J2000)\t[ucd=pos.eq.ra;meta.main]",
+          "#Column\tDEJ2000\t(F10.6)\tDeclination (J2000)\t[ucd=pos.eq.dec;meta.main]"
+        ]
+      },
+      "rows": [
+        {
+          "id": 107925,
+          "ra": 150.138077,
+          "dec": 2.428903
+        },
+        {
+          "id": 108196,
+          "ra": 150.13808,
+          "dec": 2.429003
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "name": "ast_fixture_1234",
+        "http": 200,
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F691%2FA240%2Fprimerco&-out=ID%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.100666+2.40975&-c.rs=0.6",
+        "bytes": 2139,
+        "sha256": "1fc6f545511676fcb4afa39d5fc6522d1dca11e925592c048f680a3a0b56c73c",
+        "n_parsed": 2,
+        "schema_lines": [
+          "#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved",
+          "#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F691%2FA240%2Fprimerco&-out=ID%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.100666+2.40975&-c.rs=0.6\t  Full request URL",
+          "#INFO\tserver_software=VizieR/7.6.1\t  Software version",
+          "#INFO\tpublisher=CDS\t  Data centre that produced the VOTable",
+          "#INFO\t-c=150.100666+02.409750,rs=0.6\t",
+          "#INFO\tivoid=ivo://cds.vizier/j/a+a/691/a240\t    IVOID of underlying data collection",
+          "#INFO\tdata_ivoid=ivo://cds.vizier/j/a+a/691/a240\t    IVOID of underlying data collection",
+          "#INFO\tcreator=Merlin E.\t    First author or institution",
+          "#INFO\tcites=bibcode:2024A&A...691A.240M\t    Article or Data origin sources",
+          "#INFO\tjournal=A&A\t    Journal name",
+          "#INFO\toriginal_date=2024\t    Year of the article publication",
+          "#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/691/A240\t    Dataset landing page",
+          "#INFO\tcitation=doi:10.26093/cds/vizier.36910240\t    Dataset identifier that can be used for citation",
+          "#INFO\tpublication_date=2025-03-20\t    Date of first publication in the data centre",
+          "#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI",
+          "#Table\tJ_A_A_691_A240_primerco:",
+          "#Column\tID\t(I6)\tObject ID within the catalog\t[ucd=meta.id;meta.main]",
+          "#Column\tRAJ2000\t(F10.6)\tRight ascension (J2000)\t[ucd=pos.eq.ra;meta.main]",
+          "#Column\tDEJ2000\t(F10.6)\tDeclination (J2000)\t[ucd=pos.eq.dec;meta.main]"
+        ]
+      },
+      "rows": [
+        {
+          "id": 100941,
+          "ra": 150.100629,
+          "dec": 2.409733
+        },
+        {
+          "id": 100922,
+          "ra": 150.100675,
+          "dec": 2.409759
+        }
+      ]
+    },
+    {
+      "receipt": {
+        "name": "ast_fixture_1364",
+        "http": 200,
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F691%2FA240%2Fprimerco&-out=ID%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.101244+2.424761&-c.rs=0.6",
+        "bytes": 2140,
+        "sha256": "68749275433dbfdc6b7b8487b4f463934c00c8f9ca4d1e38206e2e5e13fc5a93",
+        "n_parsed": 2,
+        "schema_lines": [
+          "#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved",
+          "#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F691%2FA240%2Fprimerco&-out=ID%2CRAJ2000%2CDEJ2000&-out.max=2000&-c=150.101244+2.424761&-c.rs=0.6\t  Full request URL",
+          "#INFO\tserver_software=VizieR/7.6.1\t  Software version",
+          "#INFO\tpublisher=CDS\t  Data centre that produced the VOTable",
+          "#INFO\t-c=150.101244+02.424761,rs=0.6\t",
+          "#INFO\tivoid=ivo://cds.vizier/j/a+a/691/a240\t    IVOID of underlying data collection",
+          "#INFO\tdata_ivoid=ivo://cds.vizier/j/a+a/691/a240\t    IVOID of underlying data collection",
+          "#INFO\tcreator=Merlin E.\t    First author or institution",
+          "#INFO\tcites=bibcode:2024A&A...691A.240M\t    Article or Data origin sources",
+          "#INFO\tjournal=A&A\t    Journal name",
+          "#INFO\toriginal_date=2024\t    Year of the article publication",
+          "#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/691/A240\t    Dataset landing page",
+          "#INFO\tcitation=doi:10.26093/cds/vizier.36910240\t    Dataset identifier that can be used for citation",
+          "#INFO\tpublication_date=2025-03-20\t    Date of first publication in the data centre",
+          "#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI",
+          "#Table\tJ_A_A_691_A240_primerco:",
+          "#Column\tID\t(I6)\tObject ID within the catalog\t[ucd=meta.id;meta.main]",
+          "#Column\tRAJ2000\t(F10.6)\tRight ascension (J2000)\t[ucd=pos.eq.ra;meta.main]",
+          "#Column\tDEJ2000\t(F10.6)\tDeclination (J2000)\t[ucd=pos.eq.dec;meta.main]"
+        ]
+      },
+      "rows": [
+        {
+          "id": 106608,
+          "ra": 150.101252,
+          "dec": 2.424729
+        },
+        {
+          "id": 106679,
+          "ra": 150.101254,
+          "dec": 2.424807
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "name": "cos_Id_0",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_1",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_2",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_3",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_4",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_5",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_6",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_7",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    },
+    {
+      "name": "cos_Id_8",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+      "n_parsed": 0,
+      "schema_lines": []
+    }
+  ],
+  "images_opened": 0,
+  "labels_added": 0
+}

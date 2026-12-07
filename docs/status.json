@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-06T23:31:14.345Z",
+  "observed_at": "2026-12-07T00:27:19.102Z",
   "valid_until": "2026-12-07T00:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Crossmatch spectroscopy with exact Webb inputs",
-      "state": "queued",
-      "detail": "Catalog joins complete. Reconcile source identifiers and documented component identities before any label transfer."
+      "title": "Verify source identities in Webb training inputs",
+      "state": "working",
+      "detail": "All 183 ASTRODEEP edges verified. COSMOS-Web projected ID check running on the research computer."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified 183 ASTRODEEP source IDs at exact Webb coordinates",
+      "detail": "All three double matches point to two distinct photometry IDs. Neither edge has been promoted to a lens label.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PASSAGE-SOURCE-IDENTITY.md",
+      "at": "2026-12-07T00:27:19.102Z"
+    },
     {
       "title": "Completed two COSMOS spectroscopic catalog checks",
       "detail": "All 57 DEVILS positions and all 2,183 PASSAGE sources checked. No qualifying two-redshift DEVILS pair among 10 positions near released Webb cutouts. 421 PASSAGE flag-1 coordinate matches within 0.25″ are not lens labels.",
@@ -50,12 +56,6 @@
       "detail": "None match a released cutout or observation footprint. The separate current-archive query did not pass its control.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BELLS-WEBB-OVERLAP.md",
       "at": "2026-12-06T22:35:49.744Z"
-    },
-    {
-      "title": "Verified Webb pixels at 38 published lens positions",
-      "detail": "All 152 coordinate–band checks passed. Both existing 16″ reserve windows miss a published counterimage; neither reserve was admitted to testing.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SGAS-COMPONENT-COVERAGE.md",
-      "at": "2026-12-06T22:18:43.536Z"
     }
   ],
   "coordinator_active": false,
