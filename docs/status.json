@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T16:31:16.590Z",
+  "observed_at": "2026-12-07T17:17:06.638Z",
   "valid_until": "2026-12-07T17:50:00.000Z",
-  "state": "queued",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,17 +16,23 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify published labels and prior overlap",
-      "state": "queued",
-      "detail": "Six source-level VLT/MUSE non-lens dispositions verified. None matches the released Webb cutouts or calibrated archive footprints at its system center."
+      "title": "Score the full Webb release on Linux",
+      "state": "working",
+      "detail": "One verified fitted checkpoint. Running the first batch toward 614,014 scorable PNGs and one documented source defect."
     },
     {
-      "title": "Verify independent labels and sky separation",
-      "state": "blocked",
-      "detail": "10 documented training positives, zero verified training negatives, zero independently labeled test examples. No fit or full-release scoring."
+      "title": "Compile the owner’s rank-only contact sheets",
+      "state": "queued",
+      "detail": "75 original-data cutouts, after published and prior-use exclusions. Small control tests do not validate lens probabilities."
     }
   ],
   "results": [
+    {
+      "title": "Fitted the 24-step ESA model; started full-release scoring",
+      "detail": "Exact-release controls: 3 of 4 ranked top two. Long-wave transfer: 1 of 6. The score queue is exploratory.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v1/PROTOCOL.md",
+      "at": "2026-12-07T17:17:06.638Z"
+    },
     {
       "title": "Checked six published MUSE non-lenses for matching Webb data",
       "detail": "Zero release cutouts or calibrated footprints at their system centers. One inconsistent arc coordinate was held out.",
@@ -50,16 +56,10 @@
       "detail": "The archive footprints cover all 135 gold positions across 27 galaxies. No native pixel or mask data was opened.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-PUBLIC-FOOTPRINTS.md",
       "at": "2026-12-07T13:33:59.424Z"
-    },
-    {
-      "title": "Verified 199 explicit Bullet Cluster grades from CDS",
-      "detail": "All coordinates and 53 printed grades match. The 135 gold entries span 27 galaxies; no model labels changed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-CDS-GRADES.md",
-      "at": "2026-12-07T12:30:24.885Z"
     }
   ],
-  "coordinator_active": false,
-  "completed_agents": 57,
+  "coordinator_active": true,
+  "completed_agents": 62,
   "agents": [
     {
       "id": "jwst",
@@ -298,6 +298,41 @@
       "assignment": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate.",
       "state": "finished",
       "changed_at": "2026-12-04T22:31:37.161Z"
+    },
+    {
+      "id": "prod-v1-0",
+      "title": "Verify published control inputs",
+      "assignment": "Pinned same-release and long-wave control cohorts.",
+      "state": "finished",
+      "changed_at": "2026-12-07T17:15:48.483Z"
+    },
+    {
+      "id": "prod-v1-1",
+      "title": "Verify background exclusions",
+      "assignment": "Reconciled the 20,000-item cohort, 30″ buffer and exposure hashes.",
+      "state": "finished",
+      "changed_at": "2026-12-07T17:15:48.483Z"
+    },
+    {
+      "id": "prod-v1-2",
+      "title": "Verify upstream ESA workflow",
+      "assignment": "Checked short-fit settings and full-release inference paths.",
+      "state": "finished",
+      "changed_at": "2026-12-07T17:15:48.483Z"
+    },
+    {
+      "id": "prod-v1-3",
+      "title": "Implement bounded Homebox scoring",
+      "assignment": "Built content-pinned score checkpoints and full-row verification.",
+      "state": "finished",
+      "changed_at": "2026-12-07T17:15:48.483Z"
+    },
+    {
+      "id": "prod-v1-4",
+      "title": "Implement the score-only review sheet",
+      "assignment": "Built exact-pixel verification, rank layout and exclusion receipts.",
+      "state": "finished",
+      "changed_at": "2026-12-07T17:15:48.483Z"
     }
   ],
   "agent_events": [
@@ -596,8 +631,42 @@
       "agent": "Native four-band lookalike review",
       "event": "Finished",
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
+    },
+    {
+      "at": "2026-12-07T17:15:48.483Z",
+      "agent": "Verify published control inputs",
+      "event": "Finished",
+      "detail": "Pinned same-release and long-wave control cohorts."
+    },
+    {
+      "at": "2026-12-07T17:15:48.483Z",
+      "agent": "Verify background exclusions",
+      "event": "Finished",
+      "detail": "Reconciled the 20,000-item cohort, 30″ buffer and exposure hashes."
+    },
+    {
+      "at": "2026-12-07T17:15:48.483Z",
+      "agent": "Verify upstream ESA workflow",
+      "event": "Finished",
+      "detail": "Checked short-fit settings and full-release inference paths."
+    },
+    {
+      "at": "2026-12-07T17:15:48.483Z",
+      "agent": "Implement bounded Homebox scoring",
+      "event": "Finished",
+      "detail": "Built content-pinned score checkpoints and full-row verification."
+    },
+    {
+      "at": "2026-12-07T17:15:48.483Z",
+      "agent": "Implement the score-only review sheet",
+      "event": "Finished",
+      "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
   "next_checkpoint_at": "2026-12-07T17:30:00.000Z",
-  "next_wake": "2026-12-07T17:30:00.000Z"
+  "next_wake": "2026-12-07T17:30:00.000Z",
+  "coordinator": {
+    "state": "working",
+    "valid_until": "2026-12-07T17:30:00.000Z"
+  }
 }

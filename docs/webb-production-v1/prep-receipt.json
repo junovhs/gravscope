@@ -1,0 +1,25 @@
+{
+  "anchors": 33638,
+  "eligible": 16898,
+  "exclusion_counts": {
+    "COWLS30": 2824,
+    "prior_hash": 5,
+    "published_anchor30": 3098
+  },
+  "lenscat_rows": 32838,
+  "negatives_are_physical_verdicts": false,
+  "pool_rows": 20000,
+  "science_image_visual_reviews": 0,
+  "screen_counts": {
+    "elongated_bright_structure": 74,
+    "multiple_bright_structures": 5,
+    "pass": 320,
+    "too_close_to_selected": 10
+  },
+  "seed": "gravscope-production-v1/background-frozen-2026-12-07",
+  "train_manifest_sha256": "565669c49baafb2871a8c833a70670d769cda257574f1adabf017db8ca292146",
+  "training_background_proxies": 64,
+  "training_positives": 10,
+  "training_unlabeled": 256,
+  "union_excluded": 3102
+}

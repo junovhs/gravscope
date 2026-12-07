@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 9:17 am PST — verified the fit and dispatched full-release scoring
+- [Production protocol and ranks](docs/webb-production-v1/PROTOCOL.md): froze 10 documented positives, 64 catalog-excluded background proxies and 256 unlabeled originals. The 24-step ESA fit verified; 116 fixed control inputs scored. Exact-release references top two 3/4, legacy long-wave references top two 1/6. The legacy criterion missed; continue with an exploratory rank-only queue, not a validated lens detector.
+- Started Linux scoring on the exact checkpoint; no claim yet about the complete ranking or the planned 75-row contact sheet. Preserved the newly published gallery and Spotlight edits.
+
 ## 2026-12-07, 8:30 a.m. PST checkpoint — check six MUSE non-lens systems against Webb
 - [VLT/MUSE Table 3 coverage audit](docs/webb-external-labels-v1/LIN-MUSE-WEBB-COVERAGE.md): six published target IDs and 14 usable component coordinates were tested against all 614,015 released Webb centers. Zero matches within 60″. Valid exact CADC footprint responses return zero products at all six target-ID positions; both COSMOS controls pass.
 - Retained, but excluded, the incompatible printed coordinates for the arc of DESI-311.4249−10.6762 (13.0757° off its target in the final table). No label transfer, fit, test-set or scoring change; no new verified GitHub instructions. Next checkpoint 9:30 a.m. PST.
