@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 9:30 p.m. PST checkpoint — verify which cohort images have documented prior use
+- [Exact exposure audit](docs/webb-external-labels-v1/COWLS-POOL-EXPOSURE.md): matched 20,000 pinned cohort hashes against 201 distinct originals in six historical inventories. Five are identical by hash and filename, including archive index 574251 from the historical geometry exercise and four earlier comparison inputs. Four are outside the 3″ COWLS match list; no receipt match is not proof of independence.
+- The 41 nearby cohort files have 42 published COWLS coordinate associations, ten within 0.25″. Preserved both associations for index 513234. No case label was inferred or transferred.
+- No new image pixels opened, files removed, changes to labels or splits, model fit or full-release scoring. No new verified GitHub owner instructions at publication. Next checkpoint 10:30 p.m. PST.
+
 ## 2026-12-06, 8:30 p.m. PST checkpoint — audit the 20,000-file pool against the complete COWLS catalogue
 - [COWLS pool audit](docs/webb-external-labels-v1/COWLS-POOL-MEMBERSHIP.md): the original 170 anchor rows were replayed at their pinned contents; zero cohort files fell within 30″. Across all 440 corrected COWLS codes, 41 files have centers within 3″ and 2,824 within 30″. Two independent calculations agreed at all four tested radii.
 - The two COWLS codes with proven four-band native reuse have zero of eight 3″ Dima neighbors in the cohort. The separate close pair with unresolved native overlap has one shared neighbor in the cohort. The complete PASSAGE join finds one nearby Dima index and it is absent from the cohort.

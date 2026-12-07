@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T04:19:20.713Z",
-  "valid_until": "2026-12-07T05:50:00.000Z",
+  "observed_at": "2026-12-07T05:18:33.188Z",
+  "valid_until": "2026-12-07T06:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Measure which pool files are near published lens-search targets",
+      "title": "Keep known prior project inputs out of untouched tests",
       "state": "queued",
-      "detail": "The full COWLS catalogue flags 2,824 of 20,000 files within 30″. The flag manifest is saved; no files or splits changed."
+      "detail": "Recorded five exact prior-use PNGs. Four are outside the 3″ catalogue match list. No pool or split assignments changed."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified five exact prior-use images in the 20,000-file pool",
+      "detail": "Six historical inventories yielded five identical image hashes. Four were outside the catalogue's 3″ match list. No labels or splits changed.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-POOL-EXPOSURE.md",
+      "at": "2026-12-07T05:18:33.188Z"
+    },
     {
       "title": "Verified the broader COWLS buffer on 20,000 exact Webb index entries",
       "detail": "The original buffer still passes. The broader catalogue finds 41 files within 3″ and 2,824 within 30″. No images opened or labels changed.",
@@ -50,12 +56,6 @@
       "detail": "670 distinct archive products include pipeline source catalogues and segmentation, not the named Grizli source extraction.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/LI-PAR028-COMPONENTS.md",
       "at": "2026-12-07T01:29:19.180Z"
-    },
-    {
-      "title": "Checked 24 published Par028 source coordinates",
-      "detail": "17 have a Webb cutout center within 0.25″. Confirmed nine public observations in the paper’s archive DOI. No component labels changed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/LI-PAR028-COMPONENTS.md",
-      "at": "2026-12-07T01:26:57.441Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T05:30:00.000Z",
-  "next_wake": "2026-12-07T05:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T06:30:00.000Z",
+  "next_wake": "2026-12-07T06:30:00.000Z"
 }

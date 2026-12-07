@@ -1,0 +1,206 @@
+{
+  "associations_sha256": "2dd2982e9f56d5dd3c1beab77056eaf6822c2a607fc13fc153fad5638933b7d3",
+  "catalogue_associations": 42,
+  "catalogue_codes": 36,
+  "catalogue_files_with_at_least_one_AB": 27,
+  "catalogue_files_with_unanimous_X": 5,
+  "exact_nearest_files": 12,
+  "files_with_multiple_codes": [
+    "cosmos_jw01727-o129_t063_nircam_clear-149.97063802950882-2.054205850008679.png"
+  ],
+  "historical_distinct_filenames": 201,
+  "historical_distinct_sha256": 201,
+  "historical_input_rows": 246,
+  "historical_inputs": {
+    "webb-author-intake-2130/image-receipts.json": {
+      "identical_filenames": 0,
+      "identical_sha256": 0,
+      "rows": 12
+    },
+    "webb-external-labels-v1/cowls-exact-dima-png-receipt.json": {
+      "identical_filenames": 1,
+      "identical_sha256": 1,
+      "rows": 6
+    },
+    "webb-lens-corpus-v0.2/comparison/comparison-manifest.csv": {
+      "identical_filenames": 0,
+      "identical_sha256": 0,
+      "rows": 60
+    },
+    "webb-lens-corpus-v0.2/unlabeled/previous-originals-reverified.json": {
+      "identical_filenames": 0,
+      "identical_sha256": 0,
+      "rows": 36
+    },
+    "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv": {
+      "identical_filenames": 4,
+      "identical_sha256": 4,
+      "rows": 48
+    },
+    "webb-lens-corpus-v0.3/pack/joined-staged.jsonl": {
+      "identical_filenames": 0,
+      "identical_sha256": 0,
+      "rows": 84
+    }
+  },
+  "identical_pool_filenames": 5,
+  "identical_pool_sha256": 5,
+  "labels_added": 0,
+  "matches": [
+    {
+      "exact_same_filename": true,
+      "historical_filename": "cosmos_jw01727-o104_t110_nircam_clear-150.19895240176828-2.054460595592973.png",
+      "matched_named_reference_geometry": false,
+      "metadata_row": null,
+      "pool_filename": "cosmos_jw01727-o104_t110_nircam_clear-150.19895240176828-2.054460595592973.png",
+      "pool_rank": 3400,
+      "receipt": "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+      "receipt_blob": "ad70c12d4ff17303e52370d7f5f700909f87f722",
+      "sha256": "bf35f1e3f0888d909c68d5dac2780748336b612d5d72ed1f45ef81f8de51afb3",
+      "within_cowls_3_arcsec": false
+    },
+    {
+      "exact_same_filename": true,
+      "historical_filename": "cosmos_jw01727-o146_t128_nircam_clear-150.18916031153847-1.786761045468943.png",
+      "matched_named_reference_geometry": true,
+      "metadata_row": 574251,
+      "pool_filename": "cosmos_jw01727-o146_t128_nircam_clear-150.18916031153847-1.786761045468943.png",
+      "pool_rank": 9954,
+      "receipt": "webb-external-labels-v1/cowls-exact-dima-png-receipt.json",
+      "receipt_blob": "8f7d78b56affbf8989d0faedc13421347763adcb",
+      "sha256": "3f0fcaaa938860e5daefa3773fa7ba41328fa0e535a6d768247bcee2a00c552f",
+      "within_cowls_3_arcsec": true
+    },
+    {
+      "exact_same_filename": true,
+      "historical_filename": "cosmos_jw01727-o092_t062_nircam_clear-150.01651503783202-2.0994867800014734.png",
+      "matched_named_reference_geometry": false,
+      "metadata_row": null,
+      "pool_filename": "cosmos_jw01727-o092_t062_nircam_clear-150.01651503783202-2.0994867800014734.png",
+      "pool_rank": 17812,
+      "receipt": "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+      "receipt_blob": "ad70c12d4ff17303e52370d7f5f700909f87f722",
+      "sha256": "bc132ebb400ec46ca91c1e1221fca89f9c971d4e19fedb6b500aed78ed031fc1",
+      "within_cowls_3_arcsec": false
+    },
+    {
+      "exact_same_filename": true,
+      "historical_filename": "cosmos_jw01727-o132_t072_nircam_clear-149.95604925823056-1.903844073464659.png",
+      "matched_named_reference_geometry": false,
+      "metadata_row": null,
+      "pool_filename": "cosmos_jw01727-o132_t072_nircam_clear-149.95604925823056-1.903844073464659.png",
+      "pool_rank": 18802,
+      "receipt": "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+      "receipt_blob": "ad70c12d4ff17303e52370d7f5f700909f87f722",
+      "sha256": "a6062a88ba134f7c69bc2030e8da4fad20aee9430e85d53b9d61a9c438de78fc",
+      "within_cowls_3_arcsec": false
+    },
+    {
+      "exact_same_filename": true,
+      "historical_filename": "cosmos_jw01727-o151_t151_nircam_clear-150.3610087120398-1.8729200090772264.png",
+      "matched_named_reference_geometry": false,
+      "metadata_row": null,
+      "pool_filename": "cosmos_jw01727-o151_t151_nircam_clear-150.3610087120398-1.8729200090772264.png",
+      "pool_rank": 19578,
+      "receipt": "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+      "receipt_blob": "ad70c12d4ff17303e52370d7f5f700909f87f722",
+      "sha256": "3a5f062cba93bc211c0150a64d1dd2d9f3dcf724cdcbc9a23a1a5c0434310395",
+      "within_cowls_3_arcsec": false
+    }
+  ],
+  "pixels_opened": 0,
+  "pool_rows": 20000,
+  "split_assignments_changed": 0,
+  "within_0p25_arcsec": [
+    {
+      "ballot": "UUXXXX",
+      "code": "COSJ095941+023210",
+      "filename": "cosmos_jw01727-o004_t010_nircam_clear-149.92299167684467-2.536188725626212.png",
+      "index": 315454,
+      "nearest": true,
+      "sep_arcsec": 0.014889408080145047,
+      "tier": "S00"
+    },
+    {
+      "ballot": "AAAABX",
+      "code": "COSJ095917+021725",
+      "filename": "cosmos_jw01727-o079_t013_nircam_clear-149.82191493138131-2.290473925580991.png",
+      "index": 328783,
+      "nearest": true,
+      "sep_arcsec": 0.010196570828142373,
+      "tier": "S09"
+    },
+    {
+      "ballot": "ABBUXX",
+      "code": "COSJ095926+021023",
+      "filename": "cosmos_jw01727-o084_t030_nircam_clear-149.86182569742184-2.1730852249598547.png",
+      "index": 342951,
+      "nearest": true,
+      "sep_arcsec": 0.01196500523104219,
+      "tier": "S04"
+    },
+    {
+      "ballot": "AXXXXX",
+      "code": "COSJ100044+020652",
+      "filename": "cosmos_jw01727-o101_t101_nircam_clear-150.18407906677928-2.1147188916854898.png",
+      "index": 404851,
+      "nearest": true,
+      "sep_arcsec": 0.14670094718447804,
+      "tier": "S02"
+    },
+    {
+      "ballot": "UUXXXX",
+      "code": "COSJ095920+020558",
+      "filename": "cosmos_jw01727-o121_t031_nircam_clear-149.8344874001625-2.099578909490436.png",
+      "index": 482163,
+      "nearest": true,
+      "sep_arcsec": 0.010749735599376623,
+      "tier": "S00"
+    },
+    {
+      "ballot": "BUXXXX",
+      "code": "COSJ095927+020315",
+      "filename": "cosmos_jw01727-o123_t039_nircam_clear-149.86298259294136-2.0542497311994707.png",
+      "index": 490059,
+      "nearest": true,
+      "sep_arcsec": 0.2009293639717384,
+      "tier": "S01"
+    },
+    {
+      "ballot": "BXXXXX",
+      "code": "COSJ100043+015638",
+      "filename": "cosmos_jw01727-o141_t111_nircam_clear-150.18325265732636-1.9440052243593464.png",
+      "index": 557024,
+      "nearest": true,
+      "sep_arcsec": 0.02108198412078846,
+      "tier": "S01"
+    },
+    {
+      "ballot": "ABBBUX",
+      "code": "COSJ100038+015132",
+      "filename": "cosmos_jw01727-o142_t112_nircam_clear-150.15892052114427-1.8589989307579404.png",
+      "index": 560475,
+      "nearest": true,
+      "sep_arcsec": 0.010816975567545227,
+      "tier": "S05"
+    },
+    {
+      "ballot": "BUUUUX",
+      "code": "COSJ100036+015220",
+      "filename": "cosmos_jw01727-o142_t112_nircam_clear-150.1520569910838-1.8723482576936208.png",
+      "index": 560476,
+      "nearest": true,
+      "sep_arcsec": 0.09560979114222383,
+      "tier": "S01"
+    },
+    {
+      "ballot": "XXXXXX",
+      "code": "COSJ100045+014712",
+      "filename": "cosmos_jw01727-o146_t128_nircam_clear-150.18916031153847-1.786761045468943.png",
+      "index": 574251,
+      "nearest": true,
+      "sep_arcsec": 0.040290508947642904,
+      "tier": "S00"
+    }
+  ]
+}
