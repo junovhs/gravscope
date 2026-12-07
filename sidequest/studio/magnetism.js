@@ -106,7 +106,17 @@ function getRibbonData(geometry) {
       sinPlane[i] = Math.min(1, Math.max(0, Math.abs(dy) / len));
     }
 
-    return { pts, dist, total, nx, ny, sinPlane };
+    let sumW = 0, maxW = 0;
+    for (let i = 0; i < m; i++) {
+      const wv = pts[i][2];
+      sumW += wv;
+      if (wv > maxW) maxW = wv;
+    }
+    const meanW = sumW / m;
+    // Blend peak & mean intensity so threshold smoothly peels away fainter dust regions
+    const intensityScore = 0.65 * maxW + 0.35 * meanW;
+
+    return { pts, dist, total, nx, ny, sinPlane, meanW, maxW, intensityScore };
   });
   geometry._ribbonCache = cache;
   return cache;
@@ -189,6 +199,8 @@ export function drawMagnetism(context, geometry, settings, width, height) {
   const thickness = Math.max(0.5, Number(settings.magneticThickness) || 4.0);
   const glow = Math.max(0, Math.min(1, (settings.magneticGlow ?? 65) / 100));
   const taperAmount = Math.max(0, Math.min(1, (settings.magneticTaper ?? 65) / 100));
+  const threshold = Math.max(0, Math.min(0.98, (settings.magneticThreshold ?? 0) / 100));
+  const density = Math.max(0.05, Math.min(1, (settings.magneticDensity ?? 100) / 100));
   const useIntensity = settings.magneticIntensityShading !== false;
   const dashed = Boolean(settings.magneticDashed);
   const dashLen = Number(settings.magneticDashLength) || 28;
@@ -218,6 +230,18 @@ export function drawMagnetism(context, geometry, settings, width, height) {
   };
 
   const ribbons = getRibbonData(geometry);
+  // Filter ribbons by real FIREPLACE polarized-intensity threshold + spatially-even density thinning
+  const activeRibbons = [];
+  for (let pIdx = 0; pIdx < ribbons.length; pIdx++) {
+    const ribbon = ribbons[pIdx];
+    if (!ribbon) continue;
+    if (threshold > 0 && ribbon.intensityScore < threshold) continue;
+    // Golden-ratio quasi-random selection gives spatially uniform thinning as density slides 100% -> 10%
+    if (density < 0.999 && ((pIdx * 0.61803398875) % 1) > density) continue;
+    activeRibbons.push(ribbon);
+  }
+  if (activeRibbons.length === 0) return;
+
   const scaleFactor = width / geometry.width;
   const STOPS = [0.0, 0.07, 0.15, 0.28, 0.42, 0.58, 0.72, 0.85, 0.93, 1.0];
   const ALPHA_TAPER_ZONE = 0.14;
@@ -263,8 +287,8 @@ export function drawMagnetism(context, geometry, settings, width, height) {
     context.setLineDash(useDash ? [dashLen, dashLen * 0.65] : []);
     context.lineWidth = thickness * widthScale;
 
-    for (let pIdx = 0; pIdx < ribbons.length; pIdx++) {
-      const ribbon = ribbons[pIdx];
+    for (let pIdx = 0; pIdx < activeRibbons.length; pIdx++) {
+      const ribbon = activeRibbons[pIdx];
       if (!ribbon) continue;
 
       if (blurPx > 0) {
@@ -310,8 +334,8 @@ export function drawMagnetism(context, geometry, settings, width, height) {
     context.shadowBlur = 0;
     context.setLineDash([]);
     context.lineWidth = Math.max(1.5, thickness * 0.85);
-    for (let pIdx = 0; pIdx < ribbons.length; pIdx++) {
-      const ribbon = ribbons[pIdx];
+    for (let pIdx = 0; pIdx < activeRibbons.length; pIdx++) {
+      const ribbon = activeRibbons[pIdx];
       if (!ribbon || ribbon.pts.length < 6) continue;
       const pts = ribbon.pts;
       for (const sign of [-1, 1]) {

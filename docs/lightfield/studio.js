@@ -61,6 +61,8 @@ const definitions = {
     ["magneticThickness", "Line thickness", 1, 24, 4.0, "Set core filament thickness in pixels on the 8K source grid."],
     ["magneticTaper", "Taper", 0, 100, 65, "Physically narrow filament ends into organic needle points."],
     ["magneticGlow", "Glow", 0, 100, 65, "Adjust additive Gaussian energy halo around the magnetic filaments."],
+    ["magneticThreshold", "Intensity threshold", 0, 95, 0, "Hide fainter filaments below this real FIREPLACE polarized-intensity level."],
+    ["magneticDensity", "Line density", 10, 100, 100, "Thin out how many magnetic streamlines are shown across the field."],
     ["magneticDashLength", "Dash length", 6, 160, 28, "Set the length of dashes in source pixels."],
   ],
   xray: [
@@ -462,7 +464,7 @@ document.addEventListener("click",event=>{
 });
 
 function syncControls(settings) {
-  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticTaper:"%", magneticGlow:"%", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
+  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticTaper:"%", magneticGlow:"%", magneticThreshold:"%", magneticDensity:"%", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
   for (const [id, value] of Object.entries(settings)) {
     const output = byId(id + "-value");
     if (output) output.value = id === "exposure" ? (value / 10).toFixed(1) + " EV"

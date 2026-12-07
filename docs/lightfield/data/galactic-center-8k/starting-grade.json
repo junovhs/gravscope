@@ -17,6 +17,8 @@
     "magneticThickness": 4.0,
     "magneticTaper": 65,
     "magneticGlow": 65,
+    "magneticThreshold": 0,
+    "magneticDensity": 100,
     "magneticColorMode": "intensity",
     "magneticColor": "#ffdca8",
     "magneticIntLow": "#b86b2a",
