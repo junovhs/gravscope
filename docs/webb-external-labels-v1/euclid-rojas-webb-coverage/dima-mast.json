@@ -1,0 +1,252 @@
+{
+  "retry": {
+    "images_opened": 0,
+    "known_webb_control_cone_public_nircam": false,
+    "known_webb_control_point_covering_nircam": false,
+    "new_science_labels": 0,
+    "observations_are_archive_metadata_only": true,
+    "release_metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "release_rows": 614015,
+    "reported_expert_rejections_with_release_center_within_10arcsec": 0,
+    "rows": [
+      {
+        "centers_within_10arcsec": 0,
+        "cone": {
+          "error": "The read operation timed out",
+          "id": "EUCLJ180843.14+660735.6",
+          "radius_deg": 0.15,
+          "status": "query_error"
+        },
+        "dec": "66.126567",
+        "grade_score": "0.95",
+        "id": "EUCLJ180843.14+660735.6",
+        "mast": {
+          "adql": "SELECT TOP 5000 obs_id,obs_collection,instrument_name,dataproduct_type,calib_level FROM ivoa.obscore WHERE obs_collection='JWST' AND CONTAINS(POINT('ICRS',272.179785,66.126567),s_region)=1",
+          "error": "The read operation timed out",
+          "id": "EUCLJ180843.14+660735.6",
+          "status": "query_error"
+        },
+        "model_and_expert_decision": "Y/N",
+        "nearest_release": {
+          "catalogue": "astrodeep",
+          "dec": 52.96708,
+          "filename": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png",
+          "offset_arcsec": 109358.25008889909,
+          "ra": 215.170997,
+          "row_index": 307539
+        },
+        "ra": "272.179785",
+        "velocity_dispersion_kms": "292",
+        "z": "0.22"
+      },
+      {
+        "centers_within_10arcsec": 0,
+        "cone": {
+          "error": "The read operation timed out",
+          "id": "EUCLJ180437.00+662706.1",
+          "radius_deg": 0.15,
+          "status": "query_error"
+        },
+        "dec": "66.451702",
+        "grade_score": "0.90",
+        "id": "EUCLJ180437.00+662706.1",
+        "mast": {
+          "adql": "SELECT TOP 5000 obs_id,obs_collection,instrument_name,dataproduct_type,calib_level FROM ivoa.obscore WHERE obs_collection='JWST' AND CONTAINS(POINT('ICRS',271.154194,66.451702),s_region)=1",
+          "error": "The read operation timed out",
+          "id": "EUCLJ180437.00+662706.1",
+          "status": "query_error"
+        },
+        "model_and_expert_decision": "Y/N",
+        "nearest_release": {
+          "catalogue": "astrodeep",
+          "dec": 52.96708,
+          "filename": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png",
+          "offset_arcsec": 107835.7328826758,
+          "ra": 215.170997,
+          "row_index": 307539
+        },
+        "ra": "271.154194",
+        "velocity_dispersion_kms": "305",
+        "z": "0.67"
+      },
+      {
+        "centers_within_10arcsec": 0,
+        "cone": {
+          "error": "The read operation timed out",
+          "id": "EUCLJ180152.75+655455.5",
+          "radius_deg": 0.15,
+          "status": "query_error"
+        },
+        "dec": "65.915421",
+        "grade_score": "0.85",
+        "id": "EUCLJ180152.75+655455.5",
+        "mast": {
+          "adql": "SELECT TOP 5000 obs_id,obs_collection,instrument_name,dataproduct_type,calib_level FROM ivoa.obscore WHERE obs_collection='JWST' AND CONTAINS(POINT('ICRS',270.469808,65.915421),s_region)=1",
+          "error": "The read operation timed out",
+          "id": "EUCLJ180152.75+655455.5",
+          "status": "query_error"
+        },
+        "model_and_expert_decision": "Y/N",
+        "nearest_release": {
+          "catalogue": "astrodeep",
+          "dec": 52.96708,
+          "filename": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png",
+          "offset_arcsec": 106885.34715876302,
+          "ra": 215.170997,
+          "row_index": 307539
+        },
+        "ra": "270.469808",
+        "velocity_dispersion_kms": "278",
+        "z": "0.36"
+      },
+      {
+        "centers_within_10arcsec": 0,
+        "cone": {
+          "error": "The read operation timed out",
+          "id": "EUCLJ174949.02+661347.5",
+          "radius_deg": 0.15,
+          "status": "query_error"
+        },
+        "dec": "66.229872",
+        "grade_score": "0.85",
+        "id": "EUCLJ174949.02+661347.5",
+        "mast": {
+          "adql": "SELECT TOP 5000 obs_id,obs_collection,instrument_name,dataproduct_type,calib_level FROM ivoa.obscore WHERE obs_collection='JWST' AND CONTAINS(POINT('ICRS',267.454275,66.229872),s_region)=1",
+          "error": "The read operation timed out",
+          "id": "EUCLJ174949.02+661347.5",
+          "status": "query_error"
+        },
+        "model_and_expert_decision": "Y/N",
+        "nearest_release": {
+          "catalogue": "astrodeep",
+          "dec": 52.96708,
+          "filename": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png",
+          "offset_arcsec": 102486.55296213081,
+          "ra": 215.170997,
+          "row_index": 307539
+        },
+        "ra": "267.454275",
+        "velocity_dispersion_kms": "215",
+        "z": "0.35"
+      },
+      {
+        "centers_within_10arcsec": 0,
+        "cone": {
+          "error": "The read operation timed out",
+          "id": "EUCLJ175811.62+664928.9",
+          "radius_deg": 0.15,
+          "status": "query_error"
+        },
+        "dec": "66.824712",
+        "grade_score": "0.70",
+        "id": "EUCLJ175811.62+664928.9",
+        "mast": {
+          "adql": "SELECT TOP 5000 obs_id,obs_collection,instrument_name,dataproduct_type,calib_level FROM ivoa.obscore WHERE obs_collection='JWST' AND CONTAINS(POINT('ICRS',269.548440,66.824712),s_region)=1",
+          "error": "The read operation timed out",
+          "id": "EUCLJ175811.62+664928.9",
+          "status": "query_error"
+        },
+        "model_and_expert_decision": "Y/N",
+        "nearest_release": {
+          "catalogue": "astrodeep",
+          "dec": 52.96708,
+          "filename": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png",
+          "offset_arcsec": 105541.37127293625,
+          "ra": 215.170997,
+          "row_index": 307539
+        },
+        "ra": "269.548440",
+        "velocity_dispersion_kms": "269",
+        "z": "1.09"
+      },
+      {
+        "centers_within_10arcsec": 0,
+        "cone": {
+          "error": "The read operation timed out",
+          "id": "EUCLJ180240.36+662558.1",
+          "radius_deg": 0.15,
+          "status": "query_error"
+        },
+        "dec": "66.432832",
+        "grade_score": "0.70",
+        "id": "EUCLJ180240.36+662558.1",
+        "mast": {
+          "adql": "SELECT TOP 5000 obs_id,obs_collection,instrument_name,dataproduct_type,calib_level FROM ivoa.obscore WHERE obs_collection='JWST' AND CONTAINS(POINT('ICRS',270.668199,66.432832),s_region)=1",
+          "error": "The read operation timed out",
+          "id": "EUCLJ180240.36+662558.1",
+          "status": "query_error"
+        },
+        "model_and_expert_decision": "Y/N",
+        "nearest_release": {
+          "catalogue": "astrodeep",
+          "dec": 52.96708,
+          "filename": "astrodeep_jw06368-o044_t056_nircam_clear-215.170997-52.96708.png",
+          "offset_arcsec": 107137.69765148521,
+          "ra": 215.170997,
+          "row_index": 307539
+        },
+        "ra": "270.668199",
+        "velocity_dispersion_kms": "270",
+        "z": "0.48"
+      },
+      {
+        "centers_within_10arcsec": 66,
+        "cone": {
+          "error": "The read operation timed out",
+          "id": "verified_COSMOS_positive_control",
+          "radius_deg": 0.15,
+          "status": "query_error"
+        },
+        "dec": "2.297128",
+        "id": "verified_COSMOS_positive_control",
+        "mast": {
+          "adql": "SELECT TOP 5000 obs_id,obs_collection,instrument_name,dataproduct_type,calib_level FROM ivoa.obscore WHERE obs_collection='JWST' AND CONTAINS(POINT('ICRS',150.100094,2.297128),s_region)=1",
+          "error": "The read operation timed out",
+          "id": "verified_COSMOS_positive_control",
+          "status": "query_error"
+        },
+        "nearest_release": {
+          "catalogue": "astrodeep",
+          "dec": 2.297128,
+          "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+          "offset_arcsec": 0,
+          "ra": 150.100094,
+          "row_index": 244700
+        },
+        "ra": "150.100094"
+      }
+    ],
+    "source": "https://pubs.euclid-ec.org/public/coordinated_release/rojas_etal.pdf#page=10",
+    "source_rows_sha256": "46cc1a3ac73ff031e95429494eda4a7ee68102e889b0962990830ea46275361d"
+  },
+  "original_mast_http_error": [
+    [
+      "EUCLJ180843.14+660735.6",
+      "HTTP Error 400: Bad Request"
+    ],
+    [
+      "EUCLJ180437.00+662706.1",
+      "HTTP Error 400: Bad Request"
+    ],
+    [
+      "EUCLJ180152.75+655455.5",
+      "HTTP Error 400: Bad Request"
+    ],
+    [
+      "EUCLJ174949.02+661347.5",
+      "HTTP Error 400: Bad Request"
+    ],
+    [
+      "EUCLJ175811.62+664928.9",
+      "HTTP Error 400: Bad Request"
+    ],
+    [
+      "EUCLJ180240.36+662558.1",
+      "HTTP Error 400: Bad Request"
+    ],
+    [
+      "verified_COSMOS_positive_control",
+      "HTTP Error 400: Bad Request"
+    ]
+  ]
+}

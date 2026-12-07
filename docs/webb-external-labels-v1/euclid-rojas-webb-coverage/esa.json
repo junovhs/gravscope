@@ -1,0 +1,58 @@
+[
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "EUCLJ180843.14+660735.6",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',272.179785,66.126567),s_region)=1",
+    "status": "query_error"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "EUCLJ180437.00+662706.1",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',271.154194,66.451702),s_region)=1",
+    "status": "query_error"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "EUCLJ180152.75+655455.5",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',270.469808,65.915421),s_region)=1",
+    "status": "query_error"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "EUCLJ174949.02+661347.5",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',267.454275,66.229872),s_region)=1",
+    "status": "query_error"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "EUCLJ175811.62+664928.9",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',269.548440,66.824712),s_region)=1",
+    "status": "query_error"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "EUCLJ180240.36+662558.1",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',270.668199,66.432832),s_region)=1",
+    "status": "query_error"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "COSMOS_control",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',150.100094,2.297128),s_region)=1",
+    "status": "query_error"
+  },
+  {
+    "error": "HTTP Error 503: Service Unavailable",
+    "http_error_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblems. Please try again later.</p>\n</body></html>\n",
+    "id": "PEARLS_NEPTDF_control",
+    "query": "SELECT COUNT(*) AS coverage_count FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',260.699567,65.82265),s_region)=1",
+    "status": "query_error"
+  }
+]

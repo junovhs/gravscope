@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 11:30 p.m. PST checkpoint — check Webb coverage for individual Euclid rejections
+- [Rojas coverage audit](docs/webb-external-labels-v1/EUCLID-ROJAS-WEBB-COVERAGE.md): verified six published case-level rejections in final Table A.2 and the earlier consortium copy. No match within 10″ of any case among all 614,015 Dima v1 inputs; the nearest centers are 28.47°–30.38° away. The coordinate-join control recovered its exact input.
+- Broader Webb coverage remains unresolved: MAST returned HTTP 400 before the retry, then both MAST routes timed out; ESA TAP returned HTTP 503, including the controls. Error receipts are not no-coverage results. No pixels, labels, splits, fitting, or release scoring.
+- Preserved the latest site/editorial changes. No new verified research instructions in GitHub. Next checkpoint 12:30 a.m. PST.
+
 ## 2026-12-06, 10:30 p.m. PST checkpoint — test an exact prior-exposure guard
 - [Untouched-test preflight](docs/webb-external-labels-v1/UNTOUCHED-PNG-PREFLIGHT.md): 11 regression tests passed. The CLI blocked all five known prior-project PNG hashes when presented with renamed filenames in a simulated test proposal. A zero match does not certify independence.
 - Confirmed the current staged manifest has 84 train-side rows and zero test rows. No image pixels or real assignments changed; no labels, fit or full-release scoring. No new verified GitHub owner instructions. Next checkpoint 11:30 p.m. PST.

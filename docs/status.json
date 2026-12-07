@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T06:32:23.124Z",
-  "valid_until": "2026-12-07T07:50:00.000Z",
+  "observed_at": "2026-12-07T07:37:42.595Z",
+  "valid_until": "2026-12-07T08:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Check prior-use hashes before proposing untouched Webb tests",
+      "title": "Check whether published non-lens references have matching Webb data",
       "state": "queued",
-      "detail": "The supplemental preflight blocked all five known exposed files, even renamed. No actual test set was created."
+      "detail": "Six individual Euclid rejections have no input in the Dima release. Other Webb coverage remains unknown after archive request failures."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked six published Euclid rejections against the full Webb release",
+      "detail": "Zero matches among 614,015 release centers. The wider MAST and ESA searches did not complete, so other Webb coverage remains unknown.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/EUCLID-ROJAS-WEBB-COVERAGE.md",
+      "at": "2026-12-07T07:37:42.595Z"
+    },
     {
       "title": "Tested a preflight guard against exact prior project exposure",
       "detail": "Five renamed historical PNG hashes were blocked in a simulated test proposal. Eleven regression tests passed. No training or split changes.",
@@ -50,12 +56,6 @@
       "detail": "Checked 440 source codes. One pair shares 97.81–98.90% exact held-back native samples in four bands. No labels or splits changed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-BALLOT-PROVENANCE.md",
       "at": "2026-12-07T03:29:02.248Z"
-    },
-    {
-      "title": "Checked four Par028 spectral files and the native source map",
-      "detail": "Validated 1,800 archive rows. No extraction is within 3″ of the six published positions. Both Webb alternatives map to the same pipeline segment; no label changed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PAR028-PIPELINE-SPECTRA.md",
-      "at": "2026-12-07T02:29:37.935Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T07:30:00.000Z",
-  "next_wake": "2026-12-07T07:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T08:30:00.000Z",
+  "next_wake": "2026-12-07T08:30:00.000Z"
 }
