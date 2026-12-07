@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 1:30 p.m. PST checkpoint — 495,616 scores verified
+- Homebox resumed the same scoring run from saved chunks. Verified the live count receipt at 1:20 p.m. PST: **495,616 of 614,014** cutouts (**80.7%**, 121 verified chunks), with **118,398** left at that receipt. The next batch is running. No change to the model, input archive, or exclusions.
+- The ranked 75-image sheet is pending full scoring, published-object filtering and original-image verification. No new verified research instructions in issues, comments or pull requests. Next verification **2:30 p.m. PST**.
+
 ## 2026-12-07, 12:30 p.m. PST checkpoint — 364,544 scores verified, checking a second read error
 - The recovered Homebox run verified **364,544 of 614,014** scorable cutouts (**59.4%**) in the terminal logs. It paused on another point-of-use archive checksum mismatch in a different block. The prior recovery scan had matched all 2,432 blocks and the entire archive without replacing bytes, so the cause of either read failure is not established.
 - Started a bounded Homebox retry with the same fitted model and saved scores. It verifies archive bytes before inference and will write private count receipts after successful phases. At most 249,470 scores remain after the verified minimum. No full ranking or contact sheet yet. No new verified instructions in issues, comments or pull requests; preserved the Lightfield commit. Next **1:30 p.m. PST**.
