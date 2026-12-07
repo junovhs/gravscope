@@ -1,0 +1,82 @@
+{
+  "margins": {
+    "F115W": {
+      "obsid": "jw04598-o001_t001_nircam_clear-f115w",
+      "vertices": 66,
+      "inside": 135,
+      "min_margin_tangent_arcsec": 40.19077838459558,
+      "closest_id": "K3b.3",
+      "at_2": 135,
+      "at_8": 135,
+      "at_11p314": 135
+    },
+    "F150W": {
+      "obsid": "jw04598-o001_t001_nircam_clear-f150w",
+      "vertices": 65,
+      "inside": 135,
+      "min_margin_tangent_arcsec": 40.18338713596031,
+      "closest_id": "K3b.3",
+      "at_2": 135,
+      "at_8": 135,
+      "at_11p314": 135
+    },
+    "F277W": {
+      "obsid": "jw04598-o001_t001_nircam_clear-f277w",
+      "vertices": 29,
+      "inside": 135,
+      "min_margin_tangent_arcsec": 39.608848624550525,
+      "closest_id": "K3b.3",
+      "at_2": 135,
+      "at_8": 135,
+      "at_11p314": 135
+    },
+    "F444W": {
+      "obsid": "jw04598-o001_t001_nircam_clear-f444w",
+      "vertices": 30,
+      "inside": 135,
+      "min_margin_tangent_arcsec": 39.60338368226882,
+      "closest_id": "K3b.3",
+      "at_2": 135,
+      "at_8": 135,
+      "at_11p314": 135
+    }
+  },
+  "cross_family_proximity": {
+    "4": {
+      "edges": 53,
+      "distinct_cross_family_pairs": 15,
+      "closest": [
+        "K5.1",
+        "K8a.3",
+        0.3680558649289128
+      ]
+    },
+    "8": {
+      "edges": 208,
+      "distinct_cross_family_pairs": 40,
+      "closest": [
+        "K5.1",
+        "K8a.3",
+        0.3680558649289128
+      ]
+    },
+    "16": {
+      "edges": 860,
+      "distinct_cross_family_pairs": 93,
+      "closest": [
+        "K5.1",
+        "K8a.3",
+        0.3680558649289128
+      ]
+    },
+    "22.627417": {
+      "edges": 1509,
+      "distinct_cross_family_pairs": 120,
+      "closest": [
+        "K5.1",
+        "K8a.3",
+        0.3680558649289128
+      ]
+    }
+  }
+}

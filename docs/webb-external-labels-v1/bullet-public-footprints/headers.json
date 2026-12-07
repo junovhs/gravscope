@@ -1,0 +1,575 @@
+{
+  "four_verified": true,
+  "lookup": {
+    "bytes": 689,
+    "sha256": "3a7ec25f6099513d13f6e5c125014e0a194140e16f62385e5ed0fe8595507077"
+  },
+  "pixels_opened": 0,
+  "products": [
+    {
+      "basename": "jw04598-o001_t001_nircam_clear-f115w_i2d.fits",
+      "bucket_key": "jwst/public/jw04598/L3/t/o001/jw04598-o001_t001_nircam_clear-f115w_i2d.fits",
+      "etag": "\"b424b286464b0284b4c0e43f5cf2a966-37\"",
+      "file_bytes": 1905310080,
+      "fits_range_bytes": 43200,
+      "headers": [
+        {
+          "cards": {
+            "BITPIX": "8",
+            "CAL_VER": "3.0.0",
+            "CRDS_CTX": "jwst_1584.pmap",
+            "DATAMODL": "ImageModel",
+            "DATE": "2026-10-21T14:19:56.615",
+            "FILTER": "F115W",
+            "INSTRUME": "NIRCAM",
+            "NAXIS": "0",
+            "OBSERVTN": "001",
+            "PROGRAM": "04598",
+            "PUPIL": "CLEAR",
+            "SIMPLE": "T",
+            "TARGNAME": "Bullet Cluster",
+            "TELESCOP": "JWST"
+          },
+          "data_bytes": 0,
+          "data_offset": 23040,
+          "hdu": 0,
+          "header_bytes": 23040,
+          "header_offset": 0,
+          "header_sha256": "b68b9e4efcfdb0306d39d0973bc00730bc2df58dcd6263031e0c982da9dd2d47",
+          "shape": []
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "CDELT1": "8.67414979451979E-06",
+            "CDELT2": "8.67414979451979E-06",
+            "CRPIX1": "5724.2922526362",
+            "CRPIX2": "2576.157092536852",
+            "CRVAL1": "104.61441343645038",
+            "CRVAL2": "-55.948344564475406",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "PC1_1": "-0.9605461976336909",
+            "PC1_2": "0.27812048146704044",
+            "PC2_1": "0.27812048146704044",
+            "PC2_2": "0.9605461976336909",
+            "PIXAR_A2": "0.000975121735564669",
+            "PIXAR_SR": "2.29196811007443E-14",
+            "RADESYS": "ICRS",
+            "S_REGION": "POLYGON ICRS  104.657755068 -55.978490021 104.657712511 &",
+            "WCSAXES": "2",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 238101504,
+          "data_offset": 34560,
+          "hdu": 1,
+          "header_bytes": 11520,
+          "header_offset": 23040,
+          "header_sha256": "7d53808a175bd1d9bfcd5fdd2464f50abe00f572fdea82bbb0c48c46316f41ca",
+          "shape": [
+            11456,
+            5196
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 238101504,
+          "data_offset": 238141440,
+          "hdu": 2,
+          "header_bytes": 2880,
+          "header_offset": 238138560,
+          "header_sha256": "961b2b91ddd2507c56e8d432b3993da100ade1fa1fd6d26fdb5fc1464858e641",
+          "shape": [
+            11456,
+            5196
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "32",
+            "EXTNAME": "CON",
+            "NAXIS": "3",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "NAXIS3": "2",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 476203008,
+          "data_offset": 476248320,
+          "hdu": 3,
+          "header_bytes": 2880,
+          "header_offset": 476245440,
+          "header_sha256": "28e461314e13aa8c4b59cd962cfa46af879c885da956c4dc335c4e7cb34e492f",
+          "shape": [
+            11456,
+            5196,
+            2
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "EXTNAME": "WHT",
+            "NAXIS": "2",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 238101504,
+          "data_offset": 952456320,
+          "hdu": 4,
+          "header_bytes": 2880,
+          "header_offset": 952453440,
+          "header_sha256": "4319e43c4832b8c8ec8a6997af47da19511a6c9d80a8bc737e13fedcb62aed0d",
+          "shape": [
+            11456,
+            5196
+          ]
+        }
+      ],
+      "last_modified": "Wed, 21 Oct 2026 17:12:37 GMT",
+      "range_attempts": 15,
+      "status": "headers_verified",
+      "version_id": "ZhACR3Seesbev41RqkxAmH2l65bi9tbh"
+    },
+    {
+      "basename": "jw04598-o001_t001_nircam_clear-f150w_i2d.fits",
+      "bucket_key": "jwst/public/jw04598/L3/t/o001/jw04598-o001_t001_nircam_clear-f150w_i2d.fits",
+      "etag": "\"267640e1f3aec38b73587d315266b86e-37\"",
+      "file_bytes": 1905307200,
+      "fits_range_bytes": 43200,
+      "headers": [
+        {
+          "cards": {
+            "BITPIX": "8",
+            "CAL_VER": "3.0.0",
+            "CRDS_CTX": "jwst_1584.pmap",
+            "DATAMODL": "ImageModel",
+            "DATE": "2026-10-21T14:20:27.238",
+            "FILTER": "F150W",
+            "INSTRUME": "NIRCAM",
+            "NAXIS": "0",
+            "OBSERVTN": "001",
+            "PROGRAM": "04598",
+            "PUPIL": "CLEAR",
+            "SIMPLE": "T",
+            "TARGNAME": "Bullet Cluster",
+            "TELESCOP": "JWST"
+          },
+          "data_bytes": 0,
+          "data_offset": 23040,
+          "hdu": 0,
+          "header_bytes": 23040,
+          "header_offset": 0,
+          "header_sha256": "b47303adf4fcf2a885e21d0f32d98e89a0894fa4a8a648e98468bb290bd76675",
+          "shape": []
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "CDELT1": "8.67414441535902E-06",
+            "CDELT2": "8.67414441535902E-06",
+            "CRPIX1": "5724.217223738849",
+            "CRPIX2": "2575.930832852383",
+            "CRVAL1": "104.61441249759079",
+            "CRVAL2": "-55.94834543942704",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "PC1_1": "-0.9605458016465603",
+            "PC1_2": "0.2781218490862715",
+            "PC2_1": "0.2781218490862715",
+            "PC2_2": "0.9605458016465603",
+            "PIXAR_A2": "0.000975120526147013",
+            "PIXAR_SR": "2.29196526740710E-14",
+            "RADESYS": "ICRS",
+            "S_REGION": "POLYGON ICRS  104.657756700 -55.978487437 104.657713120 &",
+            "WCSAXES": "2",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 238101504,
+          "data_offset": 34560,
+          "hdu": 1,
+          "header_bytes": 11520,
+          "header_offset": 23040,
+          "header_sha256": "b0cff580e73417b7c6c178f52f9b462edc7d92df3028e39ddac579813c2f33cf",
+          "shape": [
+            11456,
+            5196
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 238101504,
+          "data_offset": 238141440,
+          "hdu": 2,
+          "header_bytes": 2880,
+          "header_offset": 238138560,
+          "header_sha256": "961b2b91ddd2507c56e8d432b3993da100ade1fa1fd6d26fdb5fc1464858e641",
+          "shape": [
+            11456,
+            5196
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "32",
+            "EXTNAME": "CON",
+            "NAXIS": "3",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "NAXIS3": "2",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 476203008,
+          "data_offset": 476248320,
+          "hdu": 3,
+          "header_bytes": 2880,
+          "header_offset": 476245440,
+          "header_sha256": "28e461314e13aa8c4b59cd962cfa46af879c885da956c4dc335c4e7cb34e492f",
+          "shape": [
+            11456,
+            5196,
+            2
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "EXTNAME": "WHT",
+            "NAXIS": "2",
+            "NAXIS1": "11456",
+            "NAXIS2": "5196",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 238101504,
+          "data_offset": 952456320,
+          "hdu": 4,
+          "header_bytes": 2880,
+          "header_offset": 952453440,
+          "header_sha256": "4319e43c4832b8c8ec8a6997af47da19511a6c9d80a8bc737e13fedcb62aed0d",
+          "shape": [
+            11456,
+            5196
+          ]
+        }
+      ],
+      "last_modified": "Wed, 21 Oct 2026 17:16:44 GMT",
+      "range_attempts": 15,
+      "status": "headers_verified",
+      "version_id": "pNM5sT2.6R4so0siaJ0kbITRsoMyx4dE"
+    },
+    {
+      "basename": "jw04598-o001_t001_nircam_clear-f277w_i2d.fits",
+      "bucket_key": "jwst/public/jw04598/L3/t/o001/jw04598-o001_t001_nircam_clear-f277w_i2d.fits",
+      "etag": "\"29cf12021b7429bc250a2d827e40af43-8\"",
+      "file_bytes": 396351360,
+      "fits_range_bytes": 40320,
+      "headers": [
+        {
+          "cards": {
+            "BITPIX": "8",
+            "CAL_VER": "3.0.0",
+            "CRDS_CTX": "jwst_1584.pmap",
+            "DATAMODL": "ImageModel",
+            "DATE": "2026-10-21T14:05:05.643",
+            "FILTER": "F277W",
+            "INSTRUME": "NIRCAM",
+            "NAXIS": "0",
+            "OBSERVTN": "001",
+            "PROGRAM": "04598",
+            "PUPIL": "CLEAR",
+            "SIMPLE": "T",
+            "TARGNAME": "Bullet Cluster",
+            "TELESCOP": "JWST"
+          },
+          "data_bytes": 0,
+          "data_offset": 23040,
+          "hdu": 0,
+          "header_bytes": 23040,
+          "header_offset": 0,
+          "header_sha256": "ce74ea68fe8b81c9ff8994708f231e15956de786e73c81e8c1604edac1616c0a",
+          "shape": []
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "CDELT1": "1.74740437741879E-05",
+            "CDELT2": "1.74740437741879E-05",
+            "CRPIX1": "2830.2354875855804",
+            "CRPIX2": "1246.9601819960162",
+            "CRVAL1": "104.61417866747368",
+            "CRVAL2": "-55.94820515344485",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "PC1_1": "-0.95809166717807",
+            "PC1_2": "0.286461790268696",
+            "PC2_1": "0.286461790268696",
+            "PC2_2": "0.95809166717807",
+            "PIXAR_A2": "0.003957234987456194",
+            "PIXAR_SR": "9.3012554889552E-14",
+            "RADESYS": "ICRS",
+            "S_REGION": "POLYGON ICRS  104.613864009 -55.970847123 104.625534056 &",
+            "WCSAXES": "2",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 31680,
+          "hdu": 1,
+          "header_bytes": 8640,
+          "header_offset": 23040,
+          "header_sha256": "4abe23d1906768cfbab4594b4174c9fc568eb74f942d6159469de53a9bf02ddc",
+          "shape": [
+            5647,
+            2505
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 56617920,
+          "hdu": 2,
+          "header_bytes": 2880,
+          "header_offset": 56615040,
+          "header_sha256": "3a0a9f429aebc25b192d80bff97dd95ac4354a5f56bf9f04c45c85f9fca02e28",
+          "shape": [
+            5647,
+            2505
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "32",
+            "EXTNAME": "CON",
+            "NAXIS": "3",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "NAXIS3": "1",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 113204160,
+          "hdu": 3,
+          "header_bytes": 2880,
+          "header_offset": 113201280,
+          "header_sha256": "4da0e5d27a22c0a27418a158451f8d9786d3f01a525054dcb5b9b4f182a01300",
+          "shape": [
+            5647,
+            2505,
+            1
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "EXTNAME": "WHT",
+            "NAXIS": "2",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 169790400,
+          "hdu": 4,
+          "header_bytes": 2880,
+          "header_offset": 169787520,
+          "header_sha256": "546119b9f933b5774bbbb0dbb7ac729882857f87a052d3f30e13c418fbdf8712",
+          "shape": [
+            5647,
+            2505
+          ]
+        }
+      ],
+      "last_modified": "Wed, 21 Oct 2026 18:29:09 GMT",
+      "range_attempts": 14,
+      "status": "headers_verified",
+      "version_id": "UYHCa95bTVndWxPJuWCcIPi0VMQp1Jxa"
+    },
+    {
+      "basename": "jw04598-o001_t001_nircam_clear-f444w_i2d.fits",
+      "bucket_key": "jwst/public/jw04598/L3/t/o001/jw04598-o001_t001_nircam_clear-f444w_i2d.fits",
+      "etag": "\"39864c015f24bc0f4e8ad27f5473b431-8\"",
+      "file_bytes": 396351360,
+      "fits_range_bytes": 40320,
+      "headers": [
+        {
+          "cards": {
+            "BITPIX": "8",
+            "CAL_VER": "3.0.0",
+            "CRDS_CTX": "jwst_1584.pmap",
+            "DATAMODL": "ImageModel",
+            "DATE": "2026-10-21T14:03:43.017",
+            "FILTER": "F444W",
+            "INSTRUME": "NIRCAM",
+            "NAXIS": "0",
+            "OBSERVTN": "001",
+            "PROGRAM": "04598",
+            "PUPIL": "CLEAR",
+            "SIMPLE": "T",
+            "TARGNAME": "Bullet Cluster",
+            "TELESCOP": "JWST"
+          },
+          "data_bytes": 0,
+          "data_offset": 23040,
+          "hdu": 0,
+          "header_bytes": 23040,
+          "header_offset": 0,
+          "header_sha256": "2f5da3abd76132f3f76a7bac8da5871bafbfd0c1f9489c327b11a5b640f97ac4",
+          "shape": []
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "CDELT1": "1.74752724484561E-05",
+            "CDELT2": "1.74752724484561E-05",
+            "CRPIX1": "2830.074923032232",
+            "CRPIX2": "1246.7998541981524",
+            "CRVAL1": "104.61417937969627",
+            "CRVAL2": "-55.94820952724069",
+            "CTYPE1": "RA---TAN",
+            "CTYPE2": "DEC--TAN",
+            "CUNIT1": "deg",
+            "CUNIT2": "deg",
+            "EXTNAME": "SCI",
+            "NAXIS": "2",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "PC1_1": "-0.9580920749151565",
+            "PC1_2": "0.28646042655970877",
+            "PC2_1": "0.28646042655970877",
+            "PC2_2": "0.9580920749151565",
+            "PIXAR_A2": "0.003957791507035084",
+            "PIXAR_SR": "9.30256355653376E-14",
+            "RADESYS": "ICRS",
+            "S_REGION": "POLYGON ICRS  104.613861518 -55.970849853 104.625534155 &",
+            "WCSAXES": "2",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 31680,
+          "hdu": 1,
+          "header_bytes": 8640,
+          "header_offset": 23040,
+          "header_sha256": "77b2ff8a73af700688b29ce078839a038a84650c15a6332e3c19360d2b7af65d",
+          "shape": [
+            5647,
+            2505
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "BUNIT": "MJy/sr",
+            "EXTNAME": "ERR",
+            "NAXIS": "2",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 56617920,
+          "hdu": 2,
+          "header_bytes": 2880,
+          "header_offset": 56615040,
+          "header_sha256": "3a0a9f429aebc25b192d80bff97dd95ac4354a5f56bf9f04c45c85f9fca02e28",
+          "shape": [
+            5647,
+            2505
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "32",
+            "EXTNAME": "CON",
+            "NAXIS": "3",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "NAXIS3": "1",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 113204160,
+          "hdu": 3,
+          "header_bytes": 2880,
+          "header_offset": 113201280,
+          "header_sha256": "4da0e5d27a22c0a27418a158451f8d9786d3f01a525054dcb5b9b4f182a01300",
+          "shape": [
+            5647,
+            2505,
+            1
+          ]
+        },
+        {
+          "cards": {
+            "BITPIX": "-32",
+            "EXTNAME": "WHT",
+            "NAXIS": "2",
+            "NAXIS1": "5647",
+            "NAXIS2": "2505",
+            "XTENSION": "IMAGE"
+          },
+          "data_bytes": 56582940,
+          "data_offset": 169790400,
+          "hdu": 4,
+          "header_bytes": 2880,
+          "header_offset": 169787520,
+          "header_sha256": "546119b9f933b5774bbbb0dbb7ac729882857f87a052d3f30e13c418fbdf8712",
+          "shape": [
+            5647,
+            2505
+          ]
+        }
+      ],
+      "last_modified": "Wed, 21 Oct 2026 17:12:37 GMT",
+      "range_attempts": 14,
+      "status": "headers_verified",
+      "version_id": "DGH.iigjISVosdAWd1vBPqQNG9OLEYO_"
+    }
+  ],
+  "range_bytes": 167040
+}

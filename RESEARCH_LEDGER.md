@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 5:30 a.m. PST checkpoint — verify four public Webb mosaic parents for the Bullet Cluster
+- [GO 4598 metadata audit](docs/webb-external-labels-v1/BULLET-PUBLIC-FOOTPRINTS.md): all 135 CDS gold centers are geometrically inside each of four public mosaics. Verified exact SCI and WHT header pairs using 167,040 range bytes. The smallest polygon margin is 39.603″.
+- 53 image-position pairs from differing family IDs are within 4″. Keep this one field together; do not count the centers as 135 independent tests. No native science or weight pixels, label or split changes, fit or scoring. No new verified GitHub instructions. Next checkpoint 6:30 a.m. PST.
+
 ## 2026-12-07, 4:30 a.m. PST checkpoint — verify the authoritative Bullet Cluster row grades
 - [CDS catalog audit](docs/webb-external-labels-v1/BULLET-CDS-GRADES.md): all 199 row IDs and coordinates matched the paper; all 53 visible grade markers agree. CDS explicitly fills the 146 unmarked rows. The original TSV is preserved.
 - CDS contains 135 gold, 21 silver and 43 bronze; the paper's prose has 135/22/42. All 135 gold entries represent 49 features of 27 galaxies. Seven galaxy ID families mix classes. No rule or judgment overrode the published rows.
