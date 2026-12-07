@@ -41,12 +41,14 @@ let openLayer = null;
 let history;
 const gradientRadioControls = ["radioGamma", "radioSpine", "radioSaturation"];
 const magneticDefaults = {
-  magneticVisible: true, magneticColor: "#ffdfae", magneticDashed: false, magneticArrows: false,
+  magneticVisible: true, magneticColor: "#ffdca8", magneticIntensityShading: true,
+  magneticDashed: false, magneticArrows: false,
 };
 const definitions = {
   magnetism: [
     ["magneticOpacity", "Line opacity", 0, 100, 82, "Adjust the strength of the magnetic field overlay."],
-    ["magneticThickness", "Line thickness", 1, 24, 5.5, "Set thickness in pixels on the 8K source grid."],
+    ["magneticThickness", "Line thickness", 1, 24, 4.0, "Set core filament thickness in pixels on the 8K source grid."],
+    ["magneticGlow", "Glow", 0, 100, 65, "Adjust additive energy halo around the magnetic filaments."],
     ["magneticDashLength", "Dash length", 6, 160, 28, "Set the length of dashes in source pixels."],
   ],
   xray: [
@@ -435,7 +437,7 @@ document.addEventListener("click",event=>{
 });
 
 function syncControls(settings) {
-  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
+  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticGlow:"%", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
   for (const [id, value] of Object.entries(settings)) {
     const output = byId(id + "-value");
     if (output) output.value = id === "exposure" ? (value / 10).toFixed(1) + " EV"

@@ -14,9 +14,11 @@
     "xrayRolloff": 0,
     "xrayCutoff": 0,
     "magneticOpacity": 82,
-    "magneticThickness": 5.5,
+    "magneticThickness": 4.0,
+    "magneticGlow": 65,
+    "magneticIntensityShading": true,
     "magneticDashLength": 28,
-    "magneticColor": "#ffdfae"
+    "magneticColor": "#ffdca8"
   },
   "layers": [
     {
