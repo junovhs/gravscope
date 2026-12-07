@@ -14,8 +14,8 @@
   <meta property="og:url" content="https://junovhs.github.io/gravscope/lightfield/">
   <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="studio.css?v=web-1">
-  <script src="studio.js?v=web-1" type="module"></script>
+  <link rel="stylesheet" href="studio.css?v=web-2">
+  <script src="studio.js?v=web-2" type="module"></script>
 </head>
 <body data-data-root="data/" data-default-target="mrc-0600-399">
   <header class="top">
@@ -24,6 +24,7 @@
       <select id="observations" aria-label="Observation">
         <option value="mrc-0600-399">MRC 0600-399 · Abell 3376</option>
         <option value="abell-3376-60">Abell 3376 · 60′ Double Relic</option>
+        <option value="galactic-center-8k">Milky Way Galactic Center</option>
         <option value="local" hidden>Imported FITS</option>
       </select>
       <button id="open-fits">Open FITS</button>
@@ -87,6 +88,7 @@
         <button type="button" data-panel="frame" aria-pressed="false">Frame</button>
         <button type="button" data-panel="radio" aria-pressed="false" hidden>Radio</button>
         <button type="button" data-panel="xray" aria-pressed="false" hidden>X-ray</button>
+        <button type="button" data-panel="magnetism" aria-pressed="false" hidden>Magnetism</button>
         <button type="button" data-panel="gradient" aria-pressed="false" hidden>Gradients</button>
         <button type="button" data-panel="credit-panel" aria-pressed="false">Credit / Signature</button>
       </div>
@@ -94,6 +96,12 @@
       <div class="instrument-panel sliders" id="palette" hidden></div>
       <div class="instrument-panel sliders" id="radio" hidden></div>
       <div class="instrument-panel sliders" id="xray" hidden></div>
+      <div class="instrument-panel sliders" id="magnetism" hidden>
+        <label>Show FIREPLACE magnetic field <input type="checkbox" id="magneticVisible" checked></label>
+        <label>Line color <input type="color" id="magneticColor" value="#ffdfae"></label>
+        <label>Dashed lines <input type="checkbox" id="magneticDashed"></label>
+        <label title="Paired arrows indicate axes without assigning polarity">Paired arrows <input type="checkbox" id="magneticArrows"></label>
+      </div>
       <div class="instrument-panel sliders" id="gradient" hidden>
         <label>Saved Gradients<select id="wavelength-palette" aria-label="Saved Gradients"></select></label>
         <small id="gradient-status" role="status"></small>

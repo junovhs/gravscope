@@ -1,3 +1,4 @@
+import { drawMagnetism } from "./magnetism.js";
 import { makeGrade, paintPixel } from "./render.js?v=native-view-2";
 import { importFits } from "./fits.js";
 import { blendModes, defaultLayers, hybridChannels, makeHybridGrade, normalizeLayerOrder, paintHybrid, pigmentMode, xrayHybridChannels, makeWavelengthGrade, paintWavelength, wavelengthPalettes, wavelengthDefaults, visibility } from "./hybrid.js";
@@ -28,9 +29,10 @@ const controls = {};
 const doubleRelic = "abell-3376";
 const wideRelicFrames = new Set(["abell-3376-52", "abell-3376-60"]);
 const jetCloseup = "mrc-0600-399";
+const galacticCenter = "galactic-center-8k";
 // Local studio reads ../.work/studio/; the published site sets <body data-data-root="data/">.
 const dataRoot = document.body.dataset.dataRoot ?? "../.work/studio/";
-const hybridObservations = new Set([doubleRelic, ...wideRelicFrames, jetCloseup]);
+const hybridObservations = new Set([doubleRelic, ...wideRelicFrames, jetCloseup, galacticCenter]);
 let paletteEdits = {};
 let layerRows = [];
 let layerOrder = [0];
@@ -38,7 +40,15 @@ let draggedLayer = null;
 let openLayer = null;
 let history;
 const gradientRadioControls = ["radioGamma", "radioSpine", "radioSaturation"];
+const magneticDefaults = {
+  magneticVisible: true, magneticColor: "#ffdfae", magneticDashed: false, magneticArrows: false,
+};
 const definitions = {
+  magnetism: [
+    ["magneticOpacity", "Line opacity", 0, 100, 82, "Adjust the strength of the magnetic field overlay."],
+    ["magneticThickness", "Line thickness", 1, 24, 5.5, "Set thickness in pixels on the 8K source grid."],
+    ["magneticDashLength", "Dash length", 6, 160, 28, "Set the length of dashes in source pixels."],
+  ],
   xray: [
     ["xrayRolloff", "X-ray rolloff", 0, 100, 73, "Adjust how gradually bright gas reaches maximum intensity."],
     ["xraySaturation", "Saturation", 0, 130, 100, "Soften the tint toward white or intensify the color."],
@@ -125,6 +135,7 @@ function buildControls() {
       input.setAttribute("aria-describedby", id + "-hint");
       Object.assign(input, { id, type: "range", min, max, value, disabled: true });
       input.dataset.needsImage = "";
+      if (id === "magneticThickness") input.step = 0.5;
       hint.id = id + "-hint";
       hint.textContent = description;
       header.append(title, output);
@@ -139,6 +150,13 @@ function buildControls() {
   }
 }
 buildControls();
+for (const id of Object.keys(magneticDefaults)) {
+  byId(id).addEventListener("input", () => {
+    comparing = false;
+    selected = -1;
+    schedule();
+  });
+}
 const wavelengthPalette = byId("wavelength-palette");
 const gradientStatus = byId("gradient-status");
 const gradientFile = byId("gradient-file");
@@ -263,11 +281,25 @@ gradientFile.addEventListener("change",async ()=>{
 });
 
 function values() {
-  return Object.fromEntries(Object.entries(controls).map(([id, input]) => [id, Number(input.value)]));
+  const settings = Object.fromEntries(Object.entries(controls)
+    .filter(([id]) => dataset?.magnetic || !id.startsWith("magnetic"))
+    .map(([id, input]) => [id, Number(input.value)]));
+  if (dataset?.magnetic) {
+    for (const id of Object.keys(magneticDefaults)) {
+      const control = byId(id);
+      settings[id] = control.type === "checkbox" ? control.checked : control.value;
+    }
+  }
+  return settings;
 }
 
 function assign(settings) {
   for (const [id, input] of Object.entries(controls)) input.value = settings[id] ?? defaults[id];
+  for (const [id, initial] of Object.entries(magneticDefaults)) {
+    const control = byId(id);
+    if (control.type === "checkbox") control.checked = settings[id] ?? initial;
+    else control.value = /^#[0-9a-f]{6}$/i.test(settings[id]) ? settings[id] : initial;
+  }
   activeGradient = Number(wavelengthPalette.value) || 1;
   wavelengthPalette.value = activeGradient;
 }
@@ -403,7 +435,7 @@ document.addEventListener("click",event=>{
 });
 
 function syncControls(settings) {
-  const suffix = { radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
+  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
   for (const [id, value] of Object.entries(settings)) {
     const output = byId(id + "-value");
     if (output) output.value = id === "exposure" ? (value / 10).toFixed(1) + " EV"
@@ -535,6 +567,9 @@ function render() {
       else paint(out, j, planes, i, grade, selected);
     }
     scratchContext.putImageData(frame, 0, 0);
+    if (dataset.magnetic && selected < 0) {
+      drawMagnetism(scratchContext, dataset.magnetic, settings, dataset.width, dataset.height);
+    }
     drawOrientation();
     updateHistogram(out);
     return;
@@ -1034,8 +1069,8 @@ function loadLayerButtons() {
       if (channel < 4) layers.push({ index:4+channel, title:band.filter, channel, color:band.color });
     });
     if (!dataset.xray) layers.push({index:1,title:"Diffuse radio",channel:4,color:"#73d9e5",detail:"15″"});
-    layers.push({index:2,title:dataset.xray ? "MeerKAT radio" : "Jet radio",channel:5,color:"#77a8ff",detail:"7.4″"});
-    if (dataset.xray) layers.push({index:3,title:"Chandra gas",channel:7,color:"#ff8f4f",detail:"0.5–2.0 keV"});
+    layers.push({index:2,title:dataset.xray ? "MeerKAT radio" : "Jet radio",channel:5,color:"#77a8ff",detail:dataset.magnetic ? "4″" : "7.4″"});
+    if (dataset.xray) layers.push({index:3,title:"Chandra gas",channel:7,color:"#ff8f4f",detail:dataset.magnetic ? "2022 ACIS-I" : "0.5–2.0 keV"});
   }
   layerRows = layers.map(layer => {
     const row = document.createElement("div");
@@ -1096,6 +1131,7 @@ function activate(next, { metadata, pixels, patch, savedComposite, startingGrade
   const gradientTab = tabs.find(button => button.dataset.panel === "gradient");
   xrayTab.hidden = !dataset.xray;
   gradientTab.hidden = !dataset.xray;
+  tabs.find(button => button.dataset.panel === "magnetism").hidden = !dataset.magnetic;
   radioTab.hidden = !dataset.hybrid;
   setPanel("tone");
   for (const id of gradientRadioControls) controls[id].closest("label").hidden = !dataset.xray;
@@ -1305,14 +1341,14 @@ async function choose(next) {
     const [metadata, bytes, repairBytes, savedComposite, startingGrade, savedHistory, publishedGrade] = await Promise.all([
       asset(folder + "observation.json").then((response) => response.json()),
       asset(folder + "observation.f32", { cache: "no-cache" }).then((response) => response.arrayBuffer()),
-      next === "eso300-014" || hybrid
+      next === "eso300-014" || (hybrid && next !== galacticCenter)
         ? fetch(folder + (hybrid ? "optical-repair-preview.bin" : "display-repair.bin"))
           .then((response) => response.ok ? response.arrayBuffer() : null)
         : null,
       hybrid ? loadLayers(next).catch(() => null) : null,
-      (wideRelicFrames.has(next) || next === jetCloseup) ? asset(folder + "starting-grade.json").then((response) => response.json()) : null,
+      (wideRelicFrames.has(next) || next === jetCloseup || next === galacticCenter) ? asset(folder + "starting-grade.json").then((response) => response.json()) : null,
       loadEditHistory(next).catch(() => null),
-      fetch(folder + "published.grade.json").then((response) => response.ok ? response.json() : null).catch(() => null),
+      next === galacticCenter ? null : fetch(folder + "published.grade.json").then((response) => response.ok ? response.json() : null).catch(() => null),
     ]);
     const patch = repairBytes
       ? readRepairs(repairBytes, metadata.width * metadata.height, metadata.hybrid ? 2 : 5) : undefined;

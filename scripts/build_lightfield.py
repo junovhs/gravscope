@@ -26,9 +26,10 @@ OUT = ROOT / "docs" / "lightfield"
 TARGETS = {
     "mrc-0600-399": "MRC 0600-399 · Abell 3376",
     "abell-3376-60": "Abell 3376 · 60′ Double Relic",
+    "galactic-center-8k": "Milky Way Galactic Center",
 }
 DEFAULT = "mrc-0600-399"
-VERSION = "1"  # bump to bust caches after republishing
+VERSION = "2"  # bump to bust caches after republishing
 
 HEAD = """  <meta name="description" content="Lightfield: the browser astrophotography studio used to grade Project Lookback’s images. Multi-wavelength layers, gradient maps, masks and full edit history.">
   <link rel="canonical" href="https://junovhs.github.io/gravscope/lightfield/">
