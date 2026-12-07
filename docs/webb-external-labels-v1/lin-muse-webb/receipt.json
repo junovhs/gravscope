@@ -1,0 +1,654 @@
+{
+  "exact_system_cadc": [
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',180.270800000,-2.368100000),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "DESI-180.2708-02.3681",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "3cc9c5264bed6073dc71fea964595a93e45dc55b7c2815bb6e47c7a79f99fa14"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',189.988500000,12.669300000),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "DESI-189.9885+12.6693",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "2f94ab606798deaa8649f2895f1e2c961a26be479922517d259b23b2c6052279"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',252.272000000,2.399300000),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "DESI-252.2720+02.3993",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "2b6190c0d4d531408da6b50207548c67a75f393e2e6e5d1a851db18a634fe64c"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',311.424900000,-10.676200000),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "DESI-311.4249-10.6762",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "1394942ff61821a9e52e7e5470b515046260c6c7bb3b3ff5f43548661c551629"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',333.365500000,-13.249100000),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "DESI-333.3655-13.2491",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "4eb6ca38345981b2c6236cb4e8e3093498f52d2d7a5e17c664bd25bce0612153"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',340.231000000,-0.012300000),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "DESI-340.2310-00.0123",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "561d6a0649081e726d78445f673d7bcab1ca826f7a433c2eb9208e940a6364f6"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',150.100094000,2.297128000),p.position_bounds)=1",
+      "distinct_observations": 521,
+      "first_image_products": [
+        "jw05893019001_05201_00002_mirimage-CALIBRATED",
+        "jw05893019001_03201_00001_mirimage-CALIBRATED",
+        "jw05893019001_02201_00001_mirimage-CALIBRATED",
+        "jw05893019001_02201_00003_mirimage-CALIBRATED",
+        "jw05893019001_02201_00002_mirimage-CALIBRATED",
+        "jw05893019001_05201_00001_mirimage-CALIBRATED"
+      ],
+      "id": "COSMOS_control",
+      "image_rows": 515,
+      "mode": "point",
+      "product_rows": 521,
+      "status": "complete",
+      "votable_sha256": "7991678396524ee73f8cde025da9771cbaaaeed1cf2d0a62e3debaef9386dba2"
+    }
+  ],
+  "manifest_sha256": "f7a7bbbb80903185ffe129ff9f328c9141f0e8eb714b687cb3ed1958ff98647b",
+  "quarantined": [
+    {
+      "dec": "2.3995",
+      "object": "Arc",
+      "offset_from_system_arcsec": 47072.520000000004,
+      "preprint_offset_from_system_arcsec": 217026.87155143835,
+      "qz": 1,
+      "ra": "311.4249",
+      "system": "DESI-311.4249-10.6762",
+      "z": "0.08"
+    }
+  ],
+  "release_join": [
+    {
+      "dec": "-02.3681",
+      "evidence": "published arc z=0.166 in front of the two named prospective deflectors z=0.385 and 0.39; paper also lists galaxy 3 at z=0.1",
+      "id": "DESI-180.2708-02.3681",
+      "nearest": {
+        "arcsec": 108553.53600941348,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "ra": "180.2708",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      }
+    },
+    {
+      "dec": "+12.6693",
+      "evidence": "two galaxies at z=0.221; arc estimate z=0.219 based on tentative break (Qz=3)",
+      "id": "DESI-189.9885+12.6693",
+      "nearest": {
+        "arcsec": 145995.28407017342,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "ra": "189.9885",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      }
+    },
+    {
+      "dec": "+02.3993",
+      "evidence": "both arc and candidate galaxy at z=0.495 (Qz=1)",
+      "id": "DESI-252.2720+02.3993",
+      "nearest": {
+        "arcsec": 212736.22796403486,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw02750-o002_t002_nircam_clear-215.041215-52.8629.png",
+        "index": 299032
+      },
+      "ra": "252.2720",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      }
+    },
+    {
+      "dec": "-10.6762",
+      "evidence": "published arc z=0.08 in front of candidate galaxy z=0.108 (Qz=1); Table 3 arc coordinate conflicts with field",
+      "id": "DESI-311.4249-10.6762",
+      "nearest": {
+        "arcsec": 187228.68496803322,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o006_t002_nircam_clear-3.442461--30.327272.png",
+        "index": 97494
+      },
+      "ra": "311.4249",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      }
+    },
+    {
+      "dec": "-13.2491",
+      "evidence": "both arc and candidate galaxy at z=0.111 (Qz=1)",
+      "id": "DESI-333.3655-13.2491",
+      "nearest": {
+        "arcsec": 117235.5558631387,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "index": 97145
+      },
+      "ra": "333.3655",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      }
+    },
+    {
+      "dec": "-00.0123",
+      "evidence": "published arc z=0.442 and candidate galaxy z=0.441 (Qz=1)",
+      "id": "DESI-340.2310-00.0123",
+      "nearest": {
+        "arcsec": 134965.57933441663,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o001_t001_nircam_clear-3.468642--30.300879.png",
+        "index": 90097
+      },
+      "ra": "340.2310",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      }
+    },
+    {
+      "dec": "-2.3681",
+      "nearest": {
+        "arcsec": 108553.18004781425,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "object": "Galaxy 1",
+      "offset_from_system_arcsec": 0.3596925564255571,
+      "qz": 1,
+      "ra": "180.2707",
+      "system": "DESI-180.2708-02.3681",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.385"
+    },
+    {
+      "dec": "-2.3672",
+      "nearest": {
+        "arcsec": 108552.71463748853,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "object": "Galaxy 2",
+      "offset_from_system_arcsec": 3.2599047254780307,
+      "qz": 1,
+      "ra": "180.2707",
+      "system": "DESI-180.2708-02.3681",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.39"
+    },
+    {
+      "dec": "-2.3666",
+      "nearest": {
+        "arcsec": 108555.60809113809,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "object": "Galaxy 3",
+      "offset_from_system_arcsec": 6.118843682399619,
+      "qz": 1,
+      "ra": "180.2716",
+      "system": "DESI-180.2708-02.3681",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.1"
+    },
+    {
+      "dec": "-2.3666",
+      "nearest": {
+        "arcsec": 108550.98055471027,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "object": "Arc",
+      "offset_from_system_arcsec": 5.691614171667788,
+      "qz": 2,
+      "ra": "180.2703",
+      "system": "DESI-180.2708-02.3681",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.166"
+    },
+    {
+      "dec": "12.6688",
+      "nearest": {
+        "arcsec": 146000.07069182702,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "object": "Galaxy 1",
+      "offset_from_system_arcsec": 5.5675288334500825,
+      "qz": 1,
+      "ra": "189.9900",
+      "system": "DESI-189.9885+12.6693",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.221"
+    },
+    {
+      "dec": "12.6693",
+      "nearest": {
+        "arcsec": 145995.28407017342,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "object": "Galaxy 2",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "189.9885",
+      "system": "DESI-189.9885+12.6693",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.221"
+    },
+    {
+      "dec": "12.6674",
+      "nearest": {
+        "arcsec": 145997.66083867857,
+        "catalogue": "cosmos",
+        "filename": "cosmos_jw01727-o113_t149_nircam_clear-150.4399543845412-2.0844723664758.png",
+        "index": 453365
+      },
+      "object": "Arc",
+      "offset_from_system_arcsec": 7.85576111367751,
+      "qz": 3,
+      "ra": "189.9896",
+      "system": "DESI-189.9885+12.6693",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.219"
+    },
+    {
+      "dec": "02.3993",
+      "nearest": {
+        "arcsec": 212736.22796403486,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw02750-o002_t002_nircam_clear-215.041215-52.8629.png",
+        "index": 299032
+      },
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "252.2720",
+      "system": "DESI-252.2720+02.3993",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.495"
+    },
+    {
+      "dec": "2.3995",
+      "nearest": {
+        "arcsec": 212736.34209600795,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw02750-o002_t002_nircam_clear-215.041215-52.8629.png",
+        "index": 299032
+      },
+      "object": "Arc",
+      "offset_from_system_arcsec": 1.937194174728273,
+      "qz": 1,
+      "ra": "252.2725",
+      "system": "DESI-252.2720+02.3993",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.495"
+    },
+    {
+      "dec": "-10.6762",
+      "nearest": {
+        "arcsec": 187228.68496803322,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o006_t002_nircam_clear-3.442461--30.327272.png",
+        "index": 97494
+      },
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "311.4249",
+      "system": "DESI-311.4249-10.6762",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.108"
+    },
+    {
+      "dec": "-13.2491",
+      "nearest": {
+        "arcsec": 117235.5558631387,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "index": 97145
+      },
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "333.3655",
+      "system": "DESI-333.3655-13.2491",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.111"
+    },
+    {
+      "dec": "-13.2474",
+      "nearest": {
+        "arcsec": 117237.5081779967,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o006_t002_nircam_clear-3.442534--30.327108.png",
+        "index": 97145
+      },
+      "object": "Arc",
+      "offset_from_system_arcsec": 6.471086961188113,
+      "qz": 1,
+      "ra": "333.3661",
+      "system": "DESI-333.3655-13.2491",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.111"
+    },
+    {
+      "dec": "-0.0128",
+      "nearest": {
+        "arcsec": 134965.2966388161,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o001_t001_nircam_clear-3.468642--30.300879.png",
+        "index": 90097
+      },
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 2.811689843601184,
+      "qz": 1,
+      "ra": "340.2304",
+      "system": "DESI-340.2310-00.0123",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.441"
+    },
+    {
+      "dec": "-0.0134",
+      "nearest": {
+        "arcsec": 134963.70817159704,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01324-o001_t001_nircam_clear-3.468642--30.300879.png",
+        "index": 90097
+      },
+      "object": "Arc",
+      "offset_from_system_arcsec": 4.693825697645485,
+      "qz": 1,
+      "ra": "340.2303",
+      "system": "DESI-340.2310-00.0123",
+      "within_arcsec": {
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "60": 0
+      },
+      "z": "0.442"
+    },
+    {
+      "dec": "2.297128",
+      "id": "COSMOS_control",
+      "nearest": {
+        "arcsec": 0,
+        "catalogue": "astrodeep",
+        "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+        "index": 244700
+      },
+      "ra": "150.100094",
+      "within_arcsec": {
+        "1": 2,
+        "5": 17,
+        "10": 66,
+        "60": 1496
+      }
+    }
+  ],
+  "release_rows": 614015,
+  "release_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "science_pixels_opened": 0,
+  "training_labels_admitted": 0,
+  "valid_component_rows": [
+    {
+      "dec": "-2.3681",
+      "object": "Galaxy 1",
+      "offset_from_system_arcsec": 0.3596925564255571,
+      "qz": 1,
+      "ra": "180.2707",
+      "system": "DESI-180.2708-02.3681",
+      "z": "0.385"
+    },
+    {
+      "dec": "-2.3672",
+      "object": "Galaxy 2",
+      "offset_from_system_arcsec": 3.2599047254780307,
+      "qz": 1,
+      "ra": "180.2707",
+      "system": "DESI-180.2708-02.3681",
+      "z": "0.39"
+    },
+    {
+      "dec": "-2.3666",
+      "object": "Galaxy 3",
+      "offset_from_system_arcsec": 6.118843682399619,
+      "qz": 1,
+      "ra": "180.2716",
+      "system": "DESI-180.2708-02.3681",
+      "z": "0.1"
+    },
+    {
+      "dec": "-2.3666",
+      "object": "Arc",
+      "offset_from_system_arcsec": 5.691614171667788,
+      "qz": 2,
+      "ra": "180.2703",
+      "system": "DESI-180.2708-02.3681",
+      "z": "0.166"
+    },
+    {
+      "dec": "12.6688",
+      "object": "Galaxy 1",
+      "offset_from_system_arcsec": 5.5675288334500825,
+      "qz": 1,
+      "ra": "189.9900",
+      "system": "DESI-189.9885+12.6693",
+      "z": "0.221"
+    },
+    {
+      "dec": "12.6693",
+      "object": "Galaxy 2",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "189.9885",
+      "system": "DESI-189.9885+12.6693",
+      "z": "0.221"
+    },
+    {
+      "dec": "12.6674",
+      "object": "Arc",
+      "offset_from_system_arcsec": 7.85576111367751,
+      "qz": 3,
+      "ra": "189.9896",
+      "system": "DESI-189.9885+12.6693",
+      "z": "0.219"
+    },
+    {
+      "dec": "02.3993",
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "252.2720",
+      "system": "DESI-252.2720+02.3993",
+      "z": "0.495"
+    },
+    {
+      "dec": "2.3995",
+      "object": "Arc",
+      "offset_from_system_arcsec": 1.937194174728273,
+      "qz": 1,
+      "ra": "252.2725",
+      "system": "DESI-252.2720+02.3993",
+      "z": "0.495"
+    },
+    {
+      "dec": "-10.6762",
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "311.4249",
+      "system": "DESI-311.4249-10.6762",
+      "z": "0.108"
+    },
+    {
+      "dec": "-13.2491",
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 0,
+      "qz": 1,
+      "ra": "333.3655",
+      "system": "DESI-333.3655-13.2491",
+      "z": "0.111"
+    },
+    {
+      "dec": "-13.2474",
+      "object": "Arc",
+      "offset_from_system_arcsec": 6.471086961188113,
+      "qz": 1,
+      "ra": "333.3661",
+      "system": "DESI-333.3655-13.2491",
+      "z": "0.111"
+    },
+    {
+      "dec": "-0.0128",
+      "object": "Galaxy",
+      "offset_from_system_arcsec": 2.811689843601184,
+      "qz": 1,
+      "ra": "340.2304",
+      "system": "DESI-340.2310-00.0123",
+      "z": "0.441"
+    },
+    {
+      "dec": "-0.0134",
+      "object": "Arc",
+      "offset_from_system_arcsec": 4.693825697645485,
+      "qz": 1,
+      "ra": "340.2303",
+      "system": "DESI-340.2310-00.0123",
+      "z": "0.442"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T15:38:45.311Z",
-  "valid_until": "2026-12-07T16:50:00.000Z",
+  "observed_at": "2026-12-07T16:31:16.590Z",
+  "valid_until": "2026-12-07T17:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Verify published labels and prior overlap",
       "state": "queued",
-      "detail": "Verified the CANUCS ring spectrum and exact release nonmatch. Published hypothesis remains unresolved; no verified lens or non-lens label."
+      "detail": "Six source-level VLT/MUSE non-lens dispositions verified. None matches the released Webb cutouts or calibrated archive footprints at its system center."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked six published MUSE non-lenses for matching Webb data",
+      "detail": "Zero release cutouts or calibrated footprints at their system centers. One inconsistent arc coordinate was held out.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/LIN-MUSE-WEBB-COVERAGE.md",
+      "at": "2026-12-07T16:31:16.590Z"
+    },
     {
       "title": "Verified the published Webb ring spectrum; no binary label",
       "detail": "Exact CANUCS PRISM row and 673,920-byte FITS verified. The paper does not rule out lensing; no release cutout within 60″.",
@@ -50,12 +56,6 @@
       "detail": "All coordinates and 53 printed grades match. The 135 gold entries span 27 galaxies; no model labels changed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-CDS-GRADES.md",
       "at": "2026-12-07T12:30:24.885Z"
-    },
-    {
-      "title": "Checked 199 published Bullet Cluster positions",
-      "detail": "No match within 60″ of 614,015 released Webb centers in either paper version. Preserved 53 literal grade markers; inferred none.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-APPENDIX-WEBB.md",
-      "at": "2026-12-07T11:32:14.667Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T16:30:00.000Z",
-  "next_wake": "2026-12-07T16:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T17:30:00.000Z",
+  "next_wake": "2026-12-07T17:30:00.000Z"
 }

@@ -1,0 +1,175 @@
+{
+  "paper": "https://doi.org/10.3847/1538-4365/ae844d",
+  "published_pdf": "https://escholarship.org/content/qt7ch0n7f0/qt7ch0n7f0.pdf#page=32",
+  "preprint": "https://arxiv.org/html/2509.18078v2#S4.SS2",
+  "table": "3",
+  "rows": [
+    {
+      "system": "DESI-180.2708-02.3681",
+      "object": "Galaxy 1",
+      "ra": "180.2707",
+      "dec": "-2.3681",
+      "z": "0.385",
+      "qz": 1
+    },
+    {
+      "system": "DESI-180.2708-02.3681",
+      "object": "Galaxy 2",
+      "ra": "180.2707",
+      "dec": "-2.3672",
+      "z": "0.39",
+      "qz": 1
+    },
+    {
+      "system": "DESI-180.2708-02.3681",
+      "object": "Galaxy 3",
+      "ra": "180.2716",
+      "dec": "-2.3666",
+      "z": "0.1",
+      "qz": 1
+    },
+    {
+      "system": "DESI-180.2708-02.3681",
+      "object": "Arc",
+      "ra": "180.2703",
+      "dec": "-2.3666",
+      "z": "0.166",
+      "qz": 2
+    },
+    {
+      "system": "DESI-189.9885+12.6693",
+      "object": "Galaxy 1",
+      "ra": "189.9900",
+      "dec": "12.6688",
+      "z": "0.221",
+      "qz": 1
+    },
+    {
+      "system": "DESI-189.9885+12.6693",
+      "object": "Galaxy 2",
+      "ra": "189.9885",
+      "dec": "12.6693",
+      "z": "0.221",
+      "qz": 1
+    },
+    {
+      "system": "DESI-189.9885+12.6693",
+      "object": "Arc",
+      "ra": "189.9896",
+      "dec": "12.6674",
+      "z": "0.219",
+      "qz": 3
+    },
+    {
+      "system": "DESI-252.2720+02.3993",
+      "object": "Galaxy",
+      "ra": "252.2720",
+      "dec": "02.3993",
+      "z": "0.495",
+      "qz": 1
+    },
+    {
+      "system": "DESI-252.2720+02.3993",
+      "object": "Arc",
+      "ra": "252.2725",
+      "dec": "2.3995",
+      "z": "0.495",
+      "qz": 1
+    },
+    {
+      "system": "DESI-311.4249-10.6762",
+      "object": "Galaxy",
+      "ra": "311.4249",
+      "dec": "-10.6762",
+      "z": "0.108",
+      "qz": 1
+    },
+    {
+      "system": "DESI-311.4249-10.6762",
+      "object": "Arc",
+      "ra": "311.4249",
+      "dec": "2.3995",
+      "z": "0.08",
+      "qz": 1
+    },
+    {
+      "system": "DESI-333.3655-13.2491",
+      "object": "Galaxy",
+      "ra": "333.3655",
+      "dec": "-13.2491",
+      "z": "0.111",
+      "qz": 1
+    },
+    {
+      "system": "DESI-333.3655-13.2491",
+      "object": "Arc",
+      "ra": "333.3661",
+      "dec": "-13.2474",
+      "z": "0.111",
+      "qz": 1
+    },
+    {
+      "system": "DESI-340.2310-00.0123",
+      "object": "Galaxy",
+      "ra": "340.2304",
+      "dec": "-0.0128",
+      "z": "0.441",
+      "qz": 1
+    },
+    {
+      "system": "DESI-340.2310-00.0123",
+      "object": "Arc",
+      "ra": "340.2303",
+      "dec": "-0.0134",
+      "z": "0.442",
+      "qz": 1
+    }
+  ],
+  "systems": [
+    {
+      "id": "DESI-180.2708-02.3681",
+      "ra": "180.2708",
+      "dec": "-02.3681",
+      "evidence": "published arc z=0.166 in front of the two named prospective deflectors z=0.385 and 0.39; paper also lists galaxy 3 at z=0.1"
+    },
+    {
+      "id": "DESI-189.9885+12.6693",
+      "ra": "189.9885",
+      "dec": "+12.6693",
+      "evidence": "two galaxies at z=0.221; arc estimate z=0.219 based on tentative break (Qz=3)"
+    },
+    {
+      "id": "DESI-252.2720+02.3993",
+      "ra": "252.2720",
+      "dec": "+02.3993",
+      "evidence": "both arc and candidate galaxy at z=0.495 (Qz=1)"
+    },
+    {
+      "id": "DESI-311.4249-10.6762",
+      "ra": "311.4249",
+      "dec": "-10.6762",
+      "evidence": "published arc z=0.08 in front of candidate galaxy z=0.108 (Qz=1); Table 3 arc coordinate conflicts with field"
+    },
+    {
+      "id": "DESI-333.3655-13.2491",
+      "ra": "333.3655",
+      "dec": "-13.2491",
+      "evidence": "both arc and candidate galaxy at z=0.111 (Qz=1)"
+    },
+    {
+      "id": "DESI-340.2310-00.0123",
+      "ra": "340.2310",
+      "dec": "-00.0123",
+      "evidence": "published arc z=0.442 and candidate galaxy z=0.441 (Qz=1)"
+    }
+  ],
+  "held": {
+    "system": "DESI-311.4249-10.6762",
+    "object": "Arc",
+    "alternate_preprint_printed": [
+      "252.2725",
+      "2.3995"
+    ],
+    "reason": "Both versions place the arc far outside the 60 arcsec MUSE pointing; retain original literals; no guessed component coordinates."
+  }
+}

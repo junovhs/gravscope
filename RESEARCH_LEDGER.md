@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 8:30 a.m. PST checkpoint — check six MUSE non-lens systems against Webb
+- [VLT/MUSE Table 3 coverage audit](docs/webb-external-labels-v1/LIN-MUSE-WEBB-COVERAGE.md): six published target IDs and 14 usable component coordinates were tested against all 614,015 released Webb centers. Zero matches within 60″. Valid exact CADC footprint responses return zero products at all six target-ID positions; both COSMOS controls pass.
+- Retained, but excluded, the incompatible printed coordinates for the arc of DESI-311.4249−10.6762 (13.0757° off its target in the final table). No label transfer, fit, test-set or scoring change; no new verified GitHub instructions. Next checkpoint 9:30 a.m. PST.
+
 ## 2026-12-07, 7:30 a.m. PST checkpoint — verify the published CANUCS ring spectrum and label scope
 - [CANUCS 3100560 provenance](docs/webb-external-labels-v1/CANUCS-3100560-PROVENANCE.md): two published coordinates agree within 0.106″; exact CANUCS PRISM source row and original 673,920-byte spectrum verified. Preserved the separate catalog redshift columns and their provenance.
 - No matches within 60″ of any of the 614,015 Dima release centers. Vizgan et al. favor a ring galaxy but explicitly do not rule out lensing; no label, test-set or model change. No new verified GitHub instructions. Next checkpoint 8:30 a.m. PST.
