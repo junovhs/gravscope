@@ -23,6 +23,8 @@ const histogram = byId("histogram");
 const context = canvas.getContext("2d");
 const scratch = document.createElement("canvas");
 const scratchContext = scratch.getContext("2d");
+const scratchRaster = document.createElement("canvas");
+const scratchRasterContext = scratchRaster.getContext("2d");
 const presetButtons = [...document.querySelectorAll("[data-preset]")];
 const tabs = [...document.querySelectorAll("[data-panel]")];
 const controls = {};
@@ -544,9 +546,39 @@ function updateGuides() {
   overlay.style.height = image.height * scale + "px";
 }
 
+function nativeCropDimensions() {
+  if (!dataset) return [1200, 675];
+  if (dataset.parent_pixels) return dataset.parent_pixels;
+  if (dataset.magnetic?.width && dataset.magnetic?.height) {
+    return [dataset.magnetic.width, dataset.magnetic.height];
+  }
+  return [dataset.width * 3, dataset.height * 3];
+}
+
 function refreshNativeView() {
-  if (zoomed && canRenderNative()) nativePreview.show(currentNativeRender(previewBytes));
-  else nativePreview.hide();
+  if (!zoomed || !dataset) {
+    nativePreview.hide();
+    return;
+  }
+  if (canRenderNative()) {
+    const frame = currentNativeRender(previewBytes);
+    frame.magnetic = dataset.magnetic;
+    frame.settings = renderSettings();
+    frame.selected = selected;
+    nativePreview.show(frame);
+  } else {
+    const [width, height] = nativeCropDimensions();
+    nativePreview.showCrop({
+      width,
+      height,
+      turns,
+      mirrored,
+      raster: scratchRaster,
+      magnetic: dataset.magnetic,
+      settings: renderSettings(),
+      selected,
+    });
+  }
 }
 
 function render() {
@@ -569,6 +601,11 @@ function render() {
       else paint(out, j, planes, i, grade, selected);
     }
     scratchContext.putImageData(frame, 0, 0);
+    if (scratchRaster.width !== dataset.width || scratchRaster.height !== dataset.height) {
+      scratchRaster.width = dataset.width;
+      scratchRaster.height = dataset.height;
+    }
+    scratchRasterContext.putImageData(frame, 0, 0);
     if (dataset.magnetic && selected < 0) {
       drawMagnetism(scratchContext, dataset.magnetic, settings, dataset.width, dataset.height);
     }
@@ -596,6 +633,11 @@ function render() {
     if (selected < 0) out[j+3] *= visibility(layers[0], j/4);
   }
   scratchContext.putImageData(frame, 0, 0);
+  if (scratchRaster.width !== dataset.width || scratchRaster.height !== dataset.height) {
+    scratchRaster.width = dataset.width;
+    scratchRaster.height = dataset.height;
+  }
+  scratchRasterContext.putImageData(frame, 0, 0);
   drawOrientation();
   updateHistogram(out);
 }
@@ -613,7 +655,6 @@ function setZoom(actual) {
   byId("fit").setAttribute("aria-pressed", !actual);
   byId("actual").setAttribute("aria-pressed", actual);
   refreshNativeView();
-  if (actual && !canRenderNative()) stage.scrollTo(Math.max(0, (canvas.width - stage.clientWidth) / 2), Math.max(0, (canvas.height - stage.clientHeight) / 2));
   updateCreditPreview();
   updateGuides();
 }
@@ -742,10 +783,22 @@ function setPainting(on) {
 function brushPoint(event) {
   const image = displayedCanvas();
   const rect = image.getBoundingClientRect();
-  const scale = Math.min(rect.width / image.width, rect.height / image.height);
-  const [width, height] = image === nativeCanvas ? dataset.parent_pixels : [dataset.width, dataset.height];
-  const dx = (event.clientX - rect.left - rect.width / 2) / scale;
-  const dy = (event.clientY - rect.top - rect.height / 2) / scale;
+  const isCrop = stage.classList.contains("crop-view") && image === nativeCanvas;
+  const [width, height] = image === nativeCanvas ? nativeCropDimensions() : [dataset.width, dataset.height];
+  let scale, dx, dy;
+  if (isCrop) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const odd = turns % 2 === 1;
+    const fullW = odd ? height : width;
+    const fullH = odd ? width : height;
+    scale = 1 / dpr;
+    dx = (stage.scrollLeft + event.clientX - rect.left) * dpr - fullW / 2;
+    dy = (stage.scrollTop + event.clientY - rect.top) * dpr - fullH / 2;
+  } else {
+    scale = Math.min(rect.width / image.width, rect.height / image.height);
+    dx = (event.clientX - rect.left - rect.width / 2) / scale;
+    dy = (event.clientY - rect.top - rect.height / 2) / scale;
+  }
   const x = [dx, dy, -dx, -dy][turns] * (mirrored ? -1 : 1) * dataset.width / width + dataset.width / 2 - 0.5;
   const y = [dy, -dx, -dy, dx][turns] * dataset.height / height + dataset.height / 2 - 0.5;
   if (x < -0.5 || x >= dataset.width - 0.5 || y < -0.5 || y >= dataset.height - 0.5) {

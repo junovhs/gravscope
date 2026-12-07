@@ -92,6 +92,8 @@ input[type="range"] { margin: 0; width: 100%; height: 1.1rem; accent-color: var(
 .stage.zoomed canvas.ready { width: auto; height: auto; }
 .stage #native-image, .stage.native-view #image { display: none; }
 .stage.native-view #native-image { display: block; image-rendering: pixelated; }
+.stage.crop-view .image-wrap { display: block; }
+.stage.crop-view #native-image { position: sticky; top: 0; left: 0; image-rendering: auto; }
 #credit-overlay { position:absolute; pointer-events:none; max-width:none; }
 #guides {
   position: absolute; pointer-events: none; border: 1px solid #e7cba361;

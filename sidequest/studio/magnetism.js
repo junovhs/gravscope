@@ -1,5 +1,6 @@
 // Dual-pass glowing telemetry filament renderer for FIREPLACE 214 um magnetic streamlines.
-// Supports per-vertex real polarized-intensity weights [x, y, w] (0..1) and legacy [x, y].
+// Draws each streamline as a single continuous unbroken stroke (zero interior vertex beads/dots)
+// with multi-stop real polarized-intensity shading [x, y, w] and smooth 14% organic end tapers.
 
 function parseHexColor(hex) {
   const clean = (hex || "#ffdca8").replace("#", "");
@@ -15,11 +16,11 @@ function smoothstep01(x) {
   return t * t * (3 - 2 * t);
 }
 
-function getArcMetrics(geometry) {
-  if (geometry._arcCache && geometry._arcCache.length === geometry.paths.length) {
-    return geometry._arcCache;
+function getPathMetrics(geometry) {
+  if (geometry._pathMetrics && geometry._pathMetrics.length === geometry.paths.length) {
+    return geometry._pathMetrics;
   }
-  const cache = geometry.paths.map((path) => {
+  const metrics = geometry.paths.map((path) => {
     const n = path.length;
     const dist = new Float32Array(n);
     let total = 0;
@@ -29,8 +30,40 @@ function getArcMetrics(geometry) {
     }
     return { dist, total };
   });
-  geometry._arcCache = cache;
-  return cache;
+  geometry._pathMetrics = metrics;
+  return metrics;
+}
+
+function sampleWeightAtFraction(path, dist, total, frac) {
+  const target = frac * total;
+  let lo = 0, hi = path.length - 1;
+  while (lo < hi - 1) {
+    const mid = (lo + hi) >> 1;
+    if (dist[mid] <= target) lo = mid;
+    else hi = mid;
+  }
+  const segLen = dist[hi] - dist[lo];
+  const u = segLen > 1e-6 ? (target - dist[lo]) / segLen : 0;
+  const wA = path[lo].length >= 3 ? path[lo][2] : 0.7;
+  const wB = path[hi].length >= 3 ? path[hi][2] : 0.7;
+  return wA + (wB - wA) * u;
+}
+
+function traceSmoothPolyline(context, path) {
+  const n = path.length;
+  context.beginPath();
+  context.moveTo(path[0][0], path[0][1]);
+  if (n === 2) {
+    context.lineTo(path[1][0], path[1][1]);
+    return;
+  }
+  // Quadratic midpoint smoothing produces razor-sleek C1 curves with zero kinks or vertex overlap
+  for (let i = 1; i < n - 1; i++) {
+    const mx = 0.5 * (path[i][0] + path[i + 1][0]);
+    const my = 0.5 * (path[i][1] + path[i + 1][1]);
+    context.quadraticCurveTo(path[i][0], path[i][1], mx, my);
+  }
+  context.lineTo(path[n - 1][0], path[n - 1][1]);
 }
 
 export function drawMagnetism(context, geometry, settings, width, height) {
@@ -47,13 +80,15 @@ export function drawMagnetism(context, geometry, settings, width, height) {
   const showArrows = Boolean(settings.magneticArrows);
 
   const [r, g, b] = parseHexColor(settings.magneticColor || "#ffdca8");
-  // Brighter near-white tint of the chosen color for the crisp razor-thin filament core
   const coreR = Math.round(r + (255 - r) * 0.54);
   const coreG = Math.round(g + (255 - g) * 0.54);
   const coreB = Math.round(b + (255 - b) * 0.54);
+  const tintRgb = `${r},${g},${b}`;
+  const coreRgb = `${coreR},${coreG},${coreB}`;
 
-  const arcMetrics = getArcMetrics(geometry);
-  const TAPER_FRAC = 0.14; // Smooth organic fade over first & last 14% of arc length
+  const metrics = getPathMetrics(geometry);
+  const TAPER_FRAC = 0.14;
+  const STOPS = [0.0, 0.07, 0.14, 0.28, 0.42, 0.58, 0.72, 0.86, 0.93, 1.0];
 
   context.save();
   context.scale(width / geometry.width, height / geometry.height);
@@ -62,70 +97,42 @@ export function drawMagnetism(context, geometry, settings, width, height) {
 
   const drawPass = (passWidthScale, passAlphaScale, rgbStr, compositeOp, allowDash) => {
     context.globalCompositeOperation = compositeOp;
+    context.lineWidth = thickness * passWidthScale;
     context.setLineDash(allowDash && dashed ? [dashLen, dashLen * 0.65] : []);
 
     for (let pIdx = 0; pIdx < paths.length; pIdx++) {
       const path = paths[pIdx];
       const n = path.length;
       if (n < 2) continue;
-      const { dist, total } = arcMetrics[pIdx];
+      const { dist, total } = metrics[pIdx];
       if (total < 1e-3) continue;
 
-      if (allowDash && dashed) {
-        // Dashed mode: stroke full polyline with smooth start-to-end linear gradient
-        let wAvg = 0;
-        for (let i = 0; i < n; i++) wAvg += path[i].length >= 3 ? path[i][2] : 0.7;
-        wAvg /= n;
-        const wMod = useIntensity ? 0.30 + 0.70 * wAvg : 1.0;
-        const alpha = baseOpacity * passAlphaScale * wMod;
-        if (alpha <= 0.004) continue;
-        const first = path[0], last = path[n - 1];
+      const first = path[0];
+      const last = path[n - 1];
+      const chord = Math.hypot(last[0] - first[0], last[1] - first[1]);
+
+      if (chord > 1e-3) {
         const grad = context.createLinearGradient(first[0], first[1], last[0], last[1]);
-        grad.addColorStop(0, `rgba(${rgbStr},0)`);
-        grad.addColorStop(TAPER_FRAC, `rgba(${rgbStr},${alpha.toFixed(4)})`);
-        grad.addColorStop(1 - TAPER_FRAC, `rgba(${rgbStr},${alpha.toFixed(4)})`);
-        grad.addColorStop(1, `rgba(${rgbStr},0)`);
+        for (const t of STOPS) {
+          const taper = smoothstep01(t / TAPER_FRAC) * smoothstep01((1 - t) / TAPER_FRAC);
+          const wVal = useIntensity ? sampleWeightAtFraction(path, dist, total, t) : 1.0;
+          const wMod = useIntensity ? 0.30 + 0.70 * wVal : 1.0;
+          const a = baseOpacity * passAlphaScale * taper * wMod;
+          grad.addColorStop(t, `rgba(${rgbStr},${a.toFixed(4)})`);
+        }
         context.strokeStyle = grad;
-        context.lineWidth = thickness * passWidthScale;
-        context.beginPath();
-        context.moveTo(first[0], first[1]);
-        for (let i = 1; i < n; i++) context.lineTo(path[i][0], path[i][1]);
-        context.stroke();
-        continue;
+      } else {
+        const wMid = useIntensity ? sampleWeightAtFraction(path, dist, total, 0.5) : 1.0;
+        const a = baseOpacity * passAlphaScale * (useIntensity ? 0.30 + 0.70 * wMid : 1.0);
+        context.strokeStyle = `rgba(${rgbStr},${a.toFixed(4)})`;
       }
 
-      // Continuous filament mode: per-segment organic arc-length taper + real polarized intensity w
-      for (let i = 0; i < n - 1; i++) {
-        const a = path[i];
-        const bPt = path[i + 1];
-        const tMid = (0.5 * (dist[i] + dist[i + 1])) / total;
-        const taper = smoothstep01(tMid / TAPER_FRAC) * smoothstep01((1 - tMid) / TAPER_FRAC);
-        if (taper <= 0.005) continue;
-
-        const wA = a.length >= 3 ? a[2] : 0.7;
-        const wB = bPt.length >= 3 ? bPt[2] : 0.7;
-        const wMid = 0.5 * (wA + wB);
-        const wMod = useIntensity ? 0.30 + 0.70 * wMid : 1.0;
-
-        const segAlpha = baseOpacity * passAlphaScale * taper * wMod;
-        if (segAlpha <= 0.003) continue;
-
-        // Subtle organic width taper near ends (45% -> 100%)
-        const wScale = 0.45 + 0.55 * taper;
-        context.lineWidth = thickness * passWidthScale * wScale;
-        context.strokeStyle = `rgba(${rgbStr},${segAlpha.toFixed(4)})`;
-        context.beginPath();
-        context.moveTo(a[0], a[1]);
-        context.lineTo(bPt[0], bPt[1]);
-        context.stroke();
-      }
+      traceSmoothPolyline(context, path);
+      context.stroke();
     }
   };
 
-  const tintRgb = `${r},${g},${b}`;
-  const coreRgb = `${coreR},${coreG},${coreB}`;
-
-  // Pass 1: Two-ring feathered additive energy halo (scale-invariant on 1200px preview & 8K export)
+  // Pass 1: Smooth feathered additive energy halo (zero vertex seams, scale-invariant to 8K)
   if (glow > 0.005) {
     drawPass(4.2, 0.16 * glow, tintRgb, "screen", false);
     drawPass(2.3, 0.30 * glow, tintRgb, "lighter", false);
