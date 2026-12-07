@@ -30,6 +30,7 @@
 
   // ---------- state ----------
   let s = 1, tx = 0, ty = 0, W = stage.clientWidth;
+  let syncZoom = null;
   let swipeX = 0.5, mode = "fused";
 
   function apply() {
@@ -40,6 +41,7 @@
     scaleEl.querySelector("span").textContent = km >= 1000 ? (km / 1000) + ",000 km" : km + " km";
     scaleEl.querySelector("i").style.width = (km / KM * W * s / N).toFixed(1) + "px";
     if (L.swipe.hidden === false) placeHandle();
+    if (syncZoom) syncZoom();
   }
   function niceKm(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); const m = v / p; return (m >= 5 ? 5 : m >= 2 ? 2 : 1) * p; }
   function clamp() {
@@ -140,10 +142,7 @@
   });
   stage.addEventListener("pointercancel", end);
   stage.addEventListener("pointerleave", () => { readout.innerHTML = readout.dataset.idle; });
-  stage.addEventListener("wheel", (e) => {
-    e.preventDefault(); const r = stage.getBoundingClientRect();
-    zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0018)), e.clientX - r.left, e.clientY - r.top);
-  }, { passive: false });
+  // No wheel handler: the mouse wheel scrolls the page. Zoom with the buttons, pinch or double-click.
   stage.addEventListener("dblclick", (e) => { const r = stage.getBoundingClientRect(); world.classList.add("fly"); zoomAt(2.2, e.clientX - r.left, e.clientY - r.top); setTimeout(() => world.classList.remove("fly"), 900); });
   stage.addEventListener("keydown", (e) => {
     const k = e.key, st = 60;
@@ -158,6 +157,33 @@
     e.preventDefault();
   });
   root.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => {
+    world.classList.add("fly"); setTimeout(() => world.classList.remove("fly"), 900);
+    if (b.dataset.zoom === "home") { s = 1; tx = ty = 0; apply(); select(-1); } else zoomAt(b.dataset.zoom === "in" ? 1.6 : 1 / 1.6, W / 2, W / 2);
+  }));
+
+  // ---------- on-image zoom bar: badge, slider, readout (same look as the deep-zoom stories) ----------
+  const badge = document.createElement("div");
+  badge.className = "vz-badge";
+  badge.innerHTML = "<b>Zoomable globe</b><span>2.5 km per pixel · up to 16×</span><em>Drag to pan · use + / − or the slider to zoom in</em>";
+  const bar = document.createElement("div");
+  bar.className = "vz";
+  bar.setAttribute("role", "group"); bar.setAttribute("aria-label", "Zoom");
+  bar.innerHTML = '<button type="button" class="vz-btn" data-zoom="out" aria-label="Zoom out">−</button><input class="vz-range" type="range" min="0" max="1000" value="0" aria-label="Zoom level"><button type="button" class="vz-btn" data-zoom="in" aria-label="Zoom in">+</button><output class="vz-read">1×</output><button type="button" class="vz-btn vz-fit" data-zoom="home" aria-label="Show the whole disc">⤢</button>';
+  stage.append(badge, bar);
+  const zr = bar.querySelector(".vz-range"), zread = bar.querySelector(".vz-read");
+  let zDrag = false;
+  zr.addEventListener("pointerdown", (e) => e.stopPropagation());
+  bar.addEventListener("pointerdown", (e) => e.stopPropagation());
+  zr.addEventListener("input", () => { zDrag = true; zoomAt(Math.pow(16, zr.value / 1000) / s, W / 2, W / 2); });
+  zr.addEventListener("change", () => { zDrag = false; });
+  syncZoom = () => {
+    if (!zDrag) zr.value = String(Math.round(1000 * Math.log(s) / Math.log(16)));
+    zr.style.setProperty("--p", (zr.value / 10) + "%");
+    zread.textContent = (s < 10 ? s.toFixed(1) : Math.round(s)) + "× · " + (KM * N / (W * s)).toFixed(1) + " km/px";
+    if (s > 1.05) root.classList.add("vz-engaged");
+  };
+  syncZoom();
+  bar.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => {
     world.classList.add("fly"); setTimeout(() => world.classList.remove("fly"), 900);
     if (b.dataset.zoom === "home") { s = 1; tx = ty = 0; apply(); select(-1); } else zoomAt(b.dataset.zoom === "in" ? 1.6 : 1 / 1.6, W / 2, W / 2);
   }));

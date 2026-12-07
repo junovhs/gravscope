@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07080b">
-<title>Io · Loki Patera · A lava lake at the edge of night · Project Lookback</title>
+<title>Io · Loki Patera · Project Lookback</title>
 <meta name="description" content="Juno's JunoCam and JIRAM caught Jupiter's moon Io half lit on February 3, 2024 (Perijove 58). Fused on one SPICE-registered 2.5 km/px globe, Loki Patera's lava glows on the sunlit surface.">
 <link rel="canonical" href="https://junovhs.github.io/gravscope/deep-dives/io-loki-patera.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Project Lookback">
-<meta property="og:title" content="A lava lake at the edge of night · Io · Loki Patera">
+<meta property="og:title" content="Juno caught a lava lake the size of a small country glowing on Io, seen in sunlight and in heat six seconds apart · Io · Loki Patera">
 <meta property="og:description" content="Visible light and heat from the same Juno flyby, registered on one globe: Loki Patera glows on half-lit Io.">
 <meta property="og:url" content="https://junovhs.github.io/gravscope/deep-dives/io-loki-patera.html">
 <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/io-loki-patera/og-1200.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="A lava lake at the edge of night · Project Lookback">
+<meta name="twitter:title" content="Juno caught a lava lake the size of a small country glowing on Io, seen in sunlight and in heat six seconds apart · Project Lookback">
 <meta name="twitter:description" content="Juno saw Io's biggest lava lake in sunlight and in heat within the same six seconds.">
 <meta name="twitter:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/io-loki-patera/og-1200.jpg">
-<link rel="stylesheet" href="../gs.css?v=20261206f">
+<link rel="stylesheet" href="../gs.css?v=20261206l">
 <link rel="stylesheet" href="io-loki-patera.css">
-<script src="io-loki-patera.js" defer></script>
+<script src="io-loki-patera.js?v=20261206i" defer></script>
 </head>
 <body class="gs">
 <!-- gs:mast:start story -->
@@ -27,14 +27,16 @@
 <header class="mast">
  <div class="mast-inner">
   <a class="wordmark" href="../" aria-label="Project Lookback home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
-  <nav class="links" aria-label="Primary"><a href="../case-studies.html">Cosmic 100</a><a href="../live-search.html">Lens Search</a><a href="../gallery.html">Images</a><a href="../lightfield/">Lightfield</a><a href="../about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
+  <nav class="links" aria-label="Primary"><a href="../case-studies.html">Spotlights</a><a href="../gallery.html">Gallery</a><a href="../live-search.html">Follow along</a><a href="../about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
  </div>
 </header>
 <!-- gs:mast:end -->
 <main id="main">
 <header class="wrap story-head">
  <span class="kicker">Io · Loki Patera · Juno Perijove 58</span>
- <h1>A lava lake at the edge of night</h1>
+ <h1>Juno caught a lava lake the size of a small country glowing on Io, seen in sunlight and in heat six seconds apart</h1>
+ <p class="readout story-loc">Jupiter I · 9.9°N 334.7°W · Juno Perijove 58 · 3 Feb 2024</p>
+ <div class="bands story-bands"><span class="band-chip opt">JunoCam</span><span class="band-chip heat">JIRAM 4.78 µm</span></div>
  <p class="lede">On February 3, 2024, NASA’s Juno spacecraft swept past Io, the most volcanic world in the Solar System. Six minutes after skimming 1,500 km above the surface, it looked back at a moon split exactly in half by sunlight. Two of Juno’s instruments, a colour camera and an infrared imager, recorded Io’s biggest lava lake within the same six seconds. Put the two views together and the lava glows straight through the sunlit landscape.</p>
 </header>
 
@@ -49,7 +51,7 @@
     <button class="pill" type="button" data-mode="raw" aria-pressed="false">Raw radiance</button>
     <button class="pill" type="button" data-mode="swipe" aria-pressed="false">Swipe</button>
    </div>
-   <div class="iov-stage" tabindex="0" role="application" aria-roledescription="zoomable image" aria-label="Io seen by Juno. Drag to pan, scroll or pinch to zoom, use plus and minus keys to zoom, arrow keys to pan and zero to reset.">
+   <div class="iov-stage" tabindex="0" role="application" aria-roledescription="zoomable image" aria-label="Io seen by Juno. Drag to pan, pinch or use the zoom buttons to zoom, use plus and minus keys to zoom, arrow keys to pan and zero to reset.">
     <div class="iov-world">
      <img class="iov-base" src="assets/io-loki-patera/fused.webp" width="1600" height="1600" alt="Io half lit by the Sun. On the sunlit right, pale sulfur plains and dark volcanic pits; near the centre right, the horseshoe of Loki Patera glows orange. The left half is faintly lit by Jupiter, with a bright hotspot near the lower left." fetchpriority="high" draggable="false">
      <img class="iov-heat" alt="" hidden draggable="false">
@@ -63,7 +65,7 @@
     <div class="iov-readout" data-live hidden>Hover or touch for latitude, longitude, sunlight and heat</div>
     <div class="iov-scale" data-live hidden><span>500 km</span><i></i></div>
    </div>
-   <p class="iov-help" data-live hidden><span class="iov-mode-note"></span> Drag to pan · scroll, pinch or double-click to zoom · keys + − 0 and arrows.</p>
+   <p class="iov-help" data-live hidden><span class="iov-mode-note"></span> Drag to pan · buttons, pinch or double-click to zoom · keys + − 0 and arrows.</p>
    <div class="iov-legend" hidden><span>JIRAM 4.78 µm radiance</span><span class="lo">0.015</span><span class="bar"></span><span class="hi">≥1 W m⁻² sr⁻¹</span></div>
    <p class="iov-credit">Data: NASA/JPL-Caltech/SwRI/MSSS (JunoCam), ASI/INAF (JIRAM) · Processing: Spencer Nunamaker / Gravscope. North is up. Orthographic view centred on 9.9°N 334.7°W, 2.5 km per pixel.</p>
    <div class="iov-card" hidden aria-live="polite"><h3></h3><div class="where"></div><p></p>
@@ -288,9 +290,8 @@
 <footer class="foot">
 <div class="foot-inner">
  <div><a class="wordmark" href="../"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
-  <p>Project Lookback is an independent science project built on public data from JWST, Euclid, DECam, MeerKAT and Chandra. It is not affiliated with NASA, ESA or any observatory.</p></div>
- <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="../case-studies.html">The Cosmic 100</a></li><li><a href="../live-search.html">Lens Search</a></li><li><a href="../gallery.html">Images</a></li><li><a href="../about.html">About</a></li></ul></nav>
- <nav aria-label="Open records"><h2>Open records</h2><ul><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="../status.json">Live status feed</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
+  <p>Independent. Built on public telescope data; not affiliated with NASA, ESA or any observatory.</p></div>
+ <nav aria-label="Site"><ul class="foot-links"><li><a href="../case-studies.html">Spotlights</a></li><li><a href="../gallery.html">Gallery</a></li><li><a href="../live-search.html">Follow along</a></li><li><a href="../lightfield/">Lightfield</a></li><li><a href="../about.html">About</a></li><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
 </div>
 </footer>
 <!-- gs:foot:end -->

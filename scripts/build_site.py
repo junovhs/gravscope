@@ -20,10 +20,10 @@ from pathlib import Path
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 REPO = "https://github.com/junovhs/gravscope"
 NAME = "Project Lookback"
-CSS_VERSION = "20261206f"
+CSS_VERSION = "20261206l"
 
-NAV = [("c100", "case-studies.html", "Cosmic 100"), ("search", "live-search.html", "Lens Search"),
-       ("images", "gallery.html", "Images"), ("lightfield", "lightfield/", "Lightfield"), ("about", "about.html", "About")]
+NAV = [("c100", "case-studies.html", "Spotlights"), ("images", "gallery.html", "Gallery"),
+       ("search", "live-search.html", "Follow along"), ("about", "about.html", "About")]
 
 MARK = ('<svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/>'
         '<circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/>'
@@ -39,16 +39,14 @@ def mast(key: str, p: str) -> str:
 
 
 def foot(p: str) -> str:
+    links = [(f"{p}case-studies.html", "Spotlights"), (f"{p}gallery.html", "Gallery"), (f"{p}live-search.html", "Follow along"),
+             (f"{p}lightfield/", "Lightfield"), (f"{p}about.html", "About"), (f"{REPO}/blob/main/RESEARCH_LEDGER.md", "Research ledger"),
+             (REPO, "Source code")]
+    items = "".join(f'<li><a href="{h}">{label}</a></li>' for h, label in links)
     return ('<footer class="foot">\n<div class="foot-inner">\n'
             f' <div><a class="wordmark" href="{p or "./"}">{MARK}<span><small>Project</small><b>Lookback</b></span></a>\n'
-            f'  <p>{NAME} is an independent science project built on public data from JWST, Euclid, DECam, MeerKAT and Chandra. '
-            'It is not affiliated with NASA, ESA or any observatory.</p></div>\n'
-            ' <nav aria-label="Explore"><h2>Explore</h2><ul>'
-            f'<li><a href="{p}case-studies.html">The Cosmic 100</a></li><li><a href="{p}live-search.html">Lens Search</a></li>'
-            f'<li><a href="{p}gallery.html">Images</a></li><li><a href="{p}about.html">About</a></li></ul></nav>\n'
-            ' <nav aria-label="Open records"><h2>Open records</h2><ul>'
-            f'<li><a href="{REPO}/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="{p}status.json">Live status feed</a></li>'
-            f'<li><a href="{REPO}">Source code</a></li></ul></nav>\n'
+            '  <p>Independent. Built on public telescope data; not affiliated with NASA, ESA or any observatory.</p></div>\n'
+            f' <nav aria-label="Site"><ul class="foot-links">{items}</ul></nav>\n'
             '</div>\n</footer>\n')
 
 

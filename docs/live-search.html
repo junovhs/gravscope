@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07080b">
-<title>Lens Search · Project Lookback</title>
+<title>Follow along · Project Lookback</title>
 <meta name="description" content="An open search of public JWST and Euclid images for new gravitational lenses, with hourly checkpoints and every negative result published.">
 <link rel="canonical" href="https://junovhs.github.io/gravscope/live-search.html">
 <meta property="og:type" content="website">
@@ -17,7 +17,7 @@
 <meta name="twitter:title" content="Lens Search · Project Lookback">
 <meta name="twitter:description" content="An open search of public Webb and Euclid images for new gravitational lenses, logged every hour.">
 <meta name="twitter:image" content="https://junovhs.github.io/gravscope/assets/search/stamp-grid-1114.webp">
-<link rel="stylesheet" href="gs.css?v=20261206f">
+<link rel="stylesheet" href="gs.css?v=20261206l">
 </head>
 <body class="gs">
 <!-- gs:mast:start search -->
@@ -25,78 +25,31 @@
 <header class="mast">
  <div class="mast-inner">
   <a class="wordmark" href="./" aria-label="Project Lookback home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
-  <nav class="links" aria-label="Primary"><a href="case-studies.html">Cosmic 100</a><a href="live-search.html" aria-current="page">Lens Search</a><a href="gallery.html">Images</a><a href="lightfield/">Lightfield</a><a href="about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
+  <nav class="links" aria-label="Primary"><a href="case-studies.html">Spotlights</a><a href="gallery.html">Gallery</a><a href="live-search.html" aria-current="page">Follow along</a><a href="about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
  </div>
 </header>
 <!-- gs:mast:end -->
 
 <main id="main">
-<section class="hero short" id="how-it-works">
- <img src="assets/search/stamp-grid-1114.webp" width="1050" height="760" alt="A grid of small Webb image cutouts, each showing a galaxy in several infrared filters, as reviewed during the search">
+<header class="pagehead" id="how-it-works">
  <div class="wrap">
   <span class="kicker">The lens search</span>
-  <h1>Looking for nature’s own telescopes</h1>
-  <p class="lede">Research agents search public Webb and Euclid images for gravitational lenses nobody has catalogued, and report what they find every hour.</p>
-  <div class="btn-row" aria-live="polite"><span class="chip queued" id="s-state">Loading</span><span class="chip" id="s-observed">Reading the latest checkpoint</span></div>
+  <h1>Follow along</h1>
+  <p>When a massive galaxy sits in front of a more distant one, its gravity bends and magnifies the light behind it: a natural telescope. AI research agents search public Webb and Euclid images for new ones and publish a checkpoint every hour.</p>
+  <div class="btn-row" aria-live="polite"><span class="chip queued" id="s-state">Loading</span><span class="muted" id="s-observed"></span><span class="muted" id="s-next"></span></div>
  </div>
- <p class="hero-credit">Webb cutouts reviewed around one distant galaxy in BEACON field 1114+3235.</p>
-</section>
+</header>
 
-<section class="section tight" aria-label="Search progress">
- <div class="wrap">
-  <div class="stat-row">
-   <div class="stat"><b id="s-assignments">57</b><span>research assignments completed</span></div>
-   <div class="stat"><b data-k="published_fields">36</b><span>Webb survey fields in the search</span></div>
-   <div class="stat"><b data-k="historical_unvalidated_fields">34</b><span>fields covered by a first pass</span></div>
-   <div class="stat"><b>Hourly</b><span>checkpoints, published as they happen</span></div>
-  </div>
-  <p class="muted" style="margin-top:1.4rem;max-width:46rem" id="s-next"></p>
- </div>
-</section>
-
-<section class="section raised" aria-labelledby="physics-title">
- <div class="wrap physics">
-  <div>
-   <h2 id="physics-title">How gravity makes a telescope</h2>
-   <p>When a massive galaxy sits almost exactly in front of a more distant one, its gravity bends the distant galaxy’s light into arcs or a ring and magnifies it. That gives us a magnified view of galaxies too faint to study any other way.</p>
-   <p>Every new lens is a natural telescope pointed at the early universe. We rank each one by the science it would make possible.</p>
-  </div>
-  <figure>
-   <svg viewBox="0 0 440 254" role="img" aria-labelledby="lens-diagram-title" xmlns="http://www.w3.org/2000/svg">
-    <title id="lens-diagram-title">Light from a distant galaxy bends around a foreground galaxy on its way to the telescope</title>
-    <defs>
-     <radialGradient id="g-src"><stop stop-color="#7ea2ff" stop-opacity=".55"/><stop offset="1" stop-color="#7ea2ff" stop-opacity="0"/></radialGradient>
-     <radialGradient id="g-lens"><stop stop-color="#f2c879" stop-opacity=".4"/><stop offset="1" stop-color="#f2c879" stop-opacity="0"/></radialGradient>
-    </defs>
-    <path d="M38 124H402" stroke="rgba(255,255,255,.2)" stroke-dasharray="2 6"/>
-    <circle cx="48" cy="124" r="28" fill="url(#g-src)"/>
-    <ellipse cx="48" cy="124" rx="12" ry="5" transform="rotate(-28 48 124)" fill="#7ea2ff"/>
-    <circle cx="220" cy="124" r="56" fill="url(#g-lens)"/>
-    <g fill="none" stroke="#f2c879" stroke-opacity=".85"><ellipse cx="220" cy="124" rx="30" ry="13" transform="rotate(-30 220 124)"/><ellipse cx="220" cy="124" rx="19" ry="8" transform="rotate(25 220 124)"/></g>
-    <circle cx="220" cy="124" r="4.5" fill="#f2c879"/>
-    <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M48 124Q132 40 220 65Q300 83 392 124"/><path d="M48 124Q132 208 220 183Q300 165 392 124"/></g>
-    <g fill="none" stroke="#7ea2ff" stroke-opacity=".45" stroke-dasharray="4 5"><path d="M392 124 48 3"/><path d="M392 124 48 245"/></g>
-    <g fill="#fff"><path d="m315 88 11 7-13-1Z"/><path d="m315 160 11-7-13 1Z"/></g>
-    <circle cx="398" cy="124" r="6" fill="none" stroke="#fff" stroke-width="1.5"/>
-    <g font-family="Inter,system-ui,sans-serif" font-size="11" fill="#c3c6cc" text-anchor="middle"><text x="48" y="156">Distant</text><text x="48" y="170">galaxy</text><text x="220" y="146" fill="#f2c879">Foreground</text><text x="220" y="160" fill="#f2c879">galaxy</text><text x="398" y="148">Telescope</text><text x="220" y="42" fill="#fff">Bent light paths</text></g>
-   </svg>
-   <figcaption>Simplified, not to scale. The telescope sees the distant galaxy where the dashed lines point.</figcaption>
-  </figure>
- </div>
-</section>
-
-<section class="section" aria-labelledby="now-title">
+<section class="section tight" aria-label="Now">
  <div class="wrap two-col">
   <div>
-   <span class="kicker">Current campaign</span>
-   <h2 id="now-title" style="margin-top:.6rem">Building a real Webb training set</h2>
-   <p class="lede" style="margin-top:1rem;font-size:1.05rem">The agents are assembling a library of labelled Webb lenses and non-lenses, so an established, published detector can be trained and tested on real JWST images.</p>
-   <h3 style="margin:2rem 0 .4rem">Open workstreams</h3>
-   <ul class="list-plain" id="s-work"><li><p>Workstreams load here.</p></li></ul>
+   <h2>Latest checkpoints</h2>
+   <ul class="list-plain" id="s-results" style="margin-top:1.2rem"><li><p>Checkpoints load here. You can also read the <a href="status.json">status feed</a>.</p></li></ul>
   </div>
   <div>
-   <h2>Latest checkpoints</h2>
-   <ul class="list-plain" id="s-results" style="margin-top:1.4rem"><li><p>Checkpoints load here. You can also read the <a href="status.json">status feed</a>.</p></li></ul>
+   <h2>Working on</h2>
+   <ul class="list-plain" id="s-work" style="margin-top:1.2rem"><li><p>Workstreams load here.</p></li></ul>
+   <p class="muted" style="margin-top:1.4rem"><b id="s-assignments">57</b> assignments completed · <b data-k="published_fields">36</b> Webb fields in the search</p>
   </div>
  </div>
 </section>
@@ -104,10 +57,7 @@
 <section class="section raised" id="logbook" aria-labelledby="log-title">
  <div class="wrap">
   <div class="section-head">
-   <div>
-    <h2 id="log-title">Logbook</h2>
-    <p>Every assignment the agents started and finished, and every checkpoint they published. Select a row to read it in full.</p>
-   </div>
+   <h2 id="log-title">Logbook</h2>
    <a class="link ext" href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Full research ledger</a>
   </div>
   <div class="logbook-chart" id="log-chart" aria-hidden="true"></div>
@@ -123,11 +73,11 @@
 
 <section class="section" id="research-figures" aria-labelledby="figures-title">
  <div class="wrap">
-  <h2 id="figures-title">Research figures from the lens search</h2>
-  <p class="muted" style="margin-top:.6rem;max-width:44rem">Field previews, model comparisons and coverage maps straight from the agents’ checkpoint reports.</p>
-  <div id="visual-gallery" class="visual-gallery-grid">
+  <h2 id="figures-title">Research figures</h2>
+  <div id="visual-gallery" class="visual-gallery-grid" data-visuals data-limit="12" data-more="visual-more">
    <figure class="visual-card"><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/fields/0240-0253/17606-multiband.jpg" alt="Six views of a distant-looking red source" loading="lazy"></a><figcaption><span class="visual-kicker">OBSERVED DATA · ARCHIVE</span><strong>Six views of a distant-looking red source</strong><p>A watchlist object in BEACON field 0240−0253. It is not a confirmed lens.</p></figcaption></figure>
   </div>
+  <button type="button" class="pill visual-more" id="visual-more" hidden>Show all figures</button>
   <p id="visual-status">Showing published archive figures. Automatically processed previews appear when available.</p>
  </div>
 </section>
@@ -137,15 +87,14 @@
 <footer class="foot">
 <div class="foot-inner">
  <div><a class="wordmark" href="./"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
-  <p>Project Lookback is an independent science project built on public data from JWST, Euclid, DECam, MeerKAT and Chandra. It is not affiliated with NASA, ESA or any observatory.</p></div>
- <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="case-studies.html">The Cosmic 100</a></li><li><a href="live-search.html">Lens Search</a></li><li><a href="gallery.html">Images</a></li><li><a href="about.html">About</a></li></ul></nav>
- <nav aria-label="Open records"><h2>Open records</h2><ul><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="status.json">Live status feed</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
+  <p>Independent. Built on public telescope data; not affiliated with NASA, ESA or any observatory.</p></div>
+ <nav aria-label="Site"><ul class="foot-links"><li><a href="case-studies.html">Spotlights</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="live-search.html">Follow along</a></li><li><a href="lightfield/">Lightfield</a></li><li><a href="about.html">About</a></li><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
 </div>
 </footer>
 <!-- gs:foot:end -->
 <noscript><div class="wrap"><p class="muted">Read the <a href="status.json">timestamped status feed</a> directly.</p></div></noscript>
 <script src="live.js?v=20261206" defer></script>
-<script src="visuals.js?v=2" defer></script>
-<script src="search.js?v=20261206f" defer></script>
+<script src="visuals.js?v=3" defer></script>
+<script src="search.js?v=20261206g" defer></script>
 </body>
 </html>

@@ -109,7 +109,7 @@
     const st = GSLive.state(s), next = Date.parse(s.next_checkpoint_at);
     $('s-state').textContent = st.word; $('s-state').className = 'chip ' + st.cls;
     $('s-observed').textContent = 'Last checkpoint ' + GSLive.ago(s.observed_at);
-    $('s-next').textContent = Number.isFinite(next) && next > Date.now() ? 'The next run is scheduled for ' + GSLive.fmt.time.format(next) + ' Pacific.' : '';
+    $('s-next').textContent = Number.isFinite(next) && next > Date.now() ? '· next run ' + GSLive.fmt.time.format(next) + ' PT' : '';
     if (Number.isInteger(s.completed_agents)) $('s-assignments').textContent = s.completed_agents;
     if ($('s-confirmed')) $('s-confirmed').textContent = s.confirmed_lenses;
     if (s.coverage) document.querySelectorAll('[data-k]').forEach((n) => { const v = s.coverage[n.dataset.k]; if (Number.isInteger(v)) n.textContent = v; });

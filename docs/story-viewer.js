@@ -149,11 +149,15 @@
       imageLoaderLimit: 8,
       maxImageCacheCount: 160,
       gestureSettingsMouse: { clickToZoom: false, dblClickToZoom: true, scrollToZoom: false },
+      minScrollDeltaTime: 0,
+      showNavigator: true,
+      navigatorPosition: "TOP_RIGHT",
+      navigatorSizeRatio: 0.16,
+      navigatorAutoFade: false,
     });
-    // The wheel scrolls the page until the reader clicks into the image,
-    // then zooms until the pointer leaves it.
-    viewer.addHandler("canvas-press", () => { viewer.gestureSettingsMouse.scrollToZoom = true; root.classList.add("is-engaged"); });
-    element.addEventListener("pointerleave", () => { viewer.gestureSettingsMouse.scrollToZoom = false; root.classList.remove("is-engaged"); });
+    // The mouse wheel always scrolls the page, even over the image. Zoom with the
+    // on-image controls, the slider, pinch or double-click.
+    viewer.addHandler("canvas-scroll", (event) => { event.preventDefaultAction = true; event.preventDefault = false; });
     const add = (source, opacity) => new Promise((resolve, reject) => viewer.addTiledImage({
       tileSource: tileSource(source),
       opacity,
@@ -184,14 +188,64 @@
     ready();
 
     const zoom = (factor) => viewer.viewport.zoomBy(factor, undefined, motion.matches).applyConstraints(motion.matches);
-    $("[data-zoom=in]")?.addEventListener("click", () => zoom(1.6));
-    $("[data-zoom=out]")?.addEventListener("click", () => zoom(1 / 1.6));
-    $("[data-zoom=home]")?.addEventListener("click", () => {
-      viewer.viewport.goHome(motion.matches);
-      clearMark();
-      syncControls();
-    });
+    const home = () => { viewer.viewport.goHome(motion.matches); clearMark(); syncControls(); };
+    root.querySelectorAll("[data-zoom=in]").forEach((b) => b.addEventListener("click", () => zoom(1.6)));
+    root.querySelectorAll("[data-zoom=out]").forEach((b) => b.addEventListener("click", () => zoom(1 / 1.6)));
+    root.querySelectorAll("[data-zoom=home]").forEach((b) => b.addEventListener("click", home));
+    zoomControls(zoom, home);
     setupMarks();
+  }
+
+  /* ---------- On-image zoom controls: badge, slider, readout ---------- */
+  function zoomControls(zoom, home) {
+    const stage = $(".viewer-stage");
+    const size = baseItem.getContentSize();
+    const fmt = (n) => Math.round(n).toLocaleString("en-US");
+    const vp = viewer.viewport;
+    const lo = () => vp.getHomeZoom(), hi = () => vp.getMaxZoom();
+    const maxTimes = hi() / lo();
+
+    const badge = document.createElement("div");
+    badge.className = "vz-badge";
+    badge.innerHTML = `<b>Zoomable image</b><span>${fmt(size.x)} × ${fmt(size.y)} px · up to ${Math.round(maxTimes)}× deep</span><em>Drag to pan · use + / − or the slider to zoom in</em>`;
+    stage.append(badge);
+
+    const bar = document.createElement("div");
+    bar.className = "vz";
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Zoom");
+    bar.innerHTML = '<button type="button" class="vz-btn" data-vz="out" aria-label="Zoom out">−</button>' +
+      '<input class="vz-range" type="range" min="0" max="1000" value="0" aria-label="Zoom level">' +
+      '<button type="button" class="vz-btn" data-vz="in" aria-label="Zoom in">+</button>' +
+      '<output class="vz-read">1×</output>' +
+      '<button type="button" class="vz-btn vz-fit" data-vz="home" aria-label="Fit the whole image">⤢</button>';
+    stage.append(bar);
+    const range = bar.querySelector(".vz-range"), read = bar.querySelector(".vz-read");
+    bar.querySelector("[data-vz=in]").addEventListener("click", () => zoom(1.6));
+    bar.querySelector("[data-vz=out]").addEventListener("click", () => zoom(1 / 1.6));
+    bar.querySelector("[data-vz=home]").addEventListener("click", home);
+    let dragging = false;
+    range.addEventListener("input", () => {
+      dragging = true;
+      const z = lo() * Math.pow(hi() / lo(), Number(range.value) / 1000);
+      vp.zoomTo(z, undefined, true);
+      vp.applyConstraints(true);
+    });
+    range.addEventListener("change", () => { dragging = false; });
+    const sync = () => {
+      const z = vp.getZoom(true), times = z / lo();
+      if (!dragging) range.value = String(Math.round(1000 * Math.log(Math.max(1, z / lo())) / Math.log(hi() / lo())));
+      const native = baseItem.viewportToImageZoom(z) * window.devicePixelRatio;
+      read.textContent = native >= 0.98 ? `${times.toFixed(times < 10 ? 1 : 0)}× · full res` : `${times.toFixed(times < 10 ? 1 : 0)}×`;
+      range.style.setProperty("--p", (Number(range.value) / 10) + "%");
+    };
+    viewer.addHandler("animation", sync);
+    viewer.addHandler("zoom", sync);
+    viewer.addHandler("resize", sync);
+    sync();
+    const engaged = () => root.classList.add("vz-engaged");
+    ["canvas-drag", "zoom"].forEach((e) => viewer.addHandler(e, () => { if (vp.getZoom() > lo() * 1.05) engaged(); }));
+    viewer.addHandler("canvas-drag", engaged);
   }
 
   /* ---------- Jump-to marks ---------- */

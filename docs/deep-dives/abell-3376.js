@@ -36,7 +36,7 @@
       maxZoomPixelRatio: 2,
       imageLoaderLimit: 8,
       maxImageCacheCount: 64,
-      gestureSettingsMouse: { clickToZoom: false },
+      gestureSettingsMouse: { clickToZoom: false, scrollToZoom: false },
     });
     let overlay;
     let animation;

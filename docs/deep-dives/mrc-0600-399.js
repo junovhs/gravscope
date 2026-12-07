@@ -37,7 +37,7 @@
       maxZoomPixelRatio: 2,
       imageLoaderLimit: 8,
       maxImageCacheCount: 128,
-      gestureSettingsMouse: { clickToZoom: false },
+      gestureSettingsMouse: { clickToZoom: false, scrollToZoom: false },
     });
 
     let weights = [0, 0, 0, 1];
