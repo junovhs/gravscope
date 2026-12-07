@@ -3,7 +3,7 @@ Updated 2026-12-06 UTC · public astronomical data only · evidence is not disco
 
 ## 2026-12-06, 5:30 p.m. PST checkpoint — verify Par028 component and observation metadata
 - [Par028 receipts](docs/webb-external-labels-v1/LI-PAR028-COMPONENTS.md): compared all 24 Li components with all 614,015 release centers and all 2,183 PASSAGE rows. Found 17 Webb center matches within 0.25″ and 21 nearby Par028 catalogue records. The four-member group stays together; both edges for Li 2079 / Huberty 1364 stay unresolved.
-- Verified the nine exact public observations indexed by the paper's DOI. Ran the complete 80,367-row DAWN archive match with a positive control; no component has a DAWN row within 2″. Targeted public product-listing check is underway. No spectral/image pixels, new labels, fits or full-release scoring.
+- Verified the nine exact public observations indexed by the paper's DOI. Ran the complete 80,367-row DAWN archive match with a positive control; no component has a DAWN row within 2″. The exact single-observation requests returned all nine manifests and 670 distinct product records; no named Grizli extraction was listed. No spectral/image pixels, new labels, fits or full-release scoring.
 - Read GitHub main, issues, comments and PRs; no new verified owner instructions. Next checkpoint 6:30 p.m. PST.
 
 ## 2026-12-06, 4:30 p.m. PST checkpoint — complete the COSMOS-Web ID audit

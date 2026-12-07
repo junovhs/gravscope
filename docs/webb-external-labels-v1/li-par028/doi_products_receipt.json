@@ -1,0 +1,276 @@
+{
+  "s": {
+    "receipt_sha256": "9e3438171dd293d4564882a5f89089020339af9fdc2a02f39a7a12a0ffd9cd6a",
+    "exact_observations": 9,
+    "successful_listings": 9,
+    "distinct_products": 670,
+    "subgroups": {
+      "ASN": 60,
+      "POOL": 1,
+      "None": 273,
+      "ANNNN_CRF": 9,
+      "CAL": 54,
+      "RATE": 54,
+      "RATEINTS": 54,
+      "UNCAL": 54,
+      "SEGM": 3,
+      "CAT": 3,
+      "I2D": 3,
+      "BSUB": 45,
+      "X1D": 51,
+      "C1D": 6
+    },
+    "reduction_named": [
+      "jw01571-c1053_t000_niriss_clear-f115w_segm.fits",
+      "jw01571-c1054_t000_niriss_clear-f150w_segm.fits",
+      "jw01571-c1055_t000_niriss_clear-f200w_segm.fits"
+    ],
+    "x1d_named": [
+      "jw01571-c1053_t000_niriss_f115w-gr150c_x1d.fits",
+      "jw01571-c1053_t000_niriss_f115w-gr150r_x1d.fits",
+      "jw01571-c1054_t000_niriss_f150w-gr150c_x1d.fits",
+      "jw01571-c1054_t000_niriss_f150w-gr150r_x1d.fits",
+      "jw01571-c1055_t000_niriss_f200w-gr150c_x1d.fits",
+      "jw01571-c1055_t000_niriss_f200w-gr150r_x1d.fits",
+      "jw01571228001_03201_00001_nis_x1d.fits",
+      "jw01571228001_03201_00002_nis_x1d.fits",
+      "jw01571228001_03201_00003_nis_x1d.fits",
+      "jw01571228001_05201_00001_nis_x1d.fits",
+      "jw01571228001_05201_00002_nis_x1d.fits",
+      "jw01571228001_05201_00003_nis_x1d.fits",
+      "jw01571228001_07201_00001_nis_x1d.fits",
+      "jw01571228001_07201_00002_nis_x1d.fits",
+      "jw01571228001_07201_00003_nis_x1d.fits",
+      "jw01571228001_09201_00001_nis_x1d.fits",
+      "jw01571228001_09201_00002_nis_x1d.fits",
+      "jw01571228001_09201_00003_nis_x1d.fits",
+      "jw01571229001_03201_00001_nis_x1d.fits",
+      "jw01571229001_03201_00002_nis_x1d.fits",
+      "jw01571229001_03201_00003_nis_x1d.fits",
+      "jw01571229001_11201_00001_nis_x1d.fits",
+      "jw01571229001_11201_00002_nis_x1d.fits",
+      "jw01571229001_11201_00003_nis_x1d.fits",
+      "jw01571229001_13201_00001_nis_x1d.fits",
+      "jw01571229001_13201_00002_nis_x1d.fits",
+      "jw01571229001_13201_00003_nis_x1d.fits",
+      "jw01571229001_15201_00001_nis_x1d.fits",
+      "jw01571229001_15201_00002_nis_x1d.fits",
+      "jw01571229001_15201_00003_nis_x1d.fits",
+      "jw01571229001_17201_00001_nis_x1d.fits",
+      "jw01571229001_17201_00002_nis_x1d.fits",
+      "jw01571229001_17201_00003_nis_x1d.fits",
+      "jw01571230001_05201_00001_nis_x1d.fits",
+      "jw01571230001_05201_00002_nis_x1d.fits",
+      "jw01571230001_05201_00003_nis_x1d.fits",
+      "jw01571230001_07201_00001_nis_x1d.fits",
+      "jw01571230001_07201_00002_nis_x1d.fits",
+      "jw01571230001_07201_00003_nis_x1d.fits",
+      "jw01571231001_09201_00001_nis_x1d.fits",
+      "jw01571231001_09201_00002_nis_x1d.fits",
+      "jw01571231001_09201_00003_nis_x1d.fits",
+      "jw01571232001_11201_00001_nis_x1d.fits",
+      "jw01571232001_11201_00002_nis_x1d.fits",
+      "jw01571232001_11201_00003_nis_x1d.fits",
+      "jw01571232001_13201_00001_nis_x1d.fits",
+      "jw01571232001_13201_00002_nis_x1d.fits",
+      "jw01571232001_13201_00003_nis_x1d.fits",
+      "jw01571233001_15201_00001_nis_x1d.fits",
+      "jw01571233001_15201_00002_nis_x1d.fits",
+      "jw01571233001_15201_00003_nis_x1d.fits"
+    ],
+    "images_opened": 0,
+    "spectra_opened": 0,
+    "labels_added": 0
+  },
+  "e": [
+    {
+      "observation": "jw01571-c1053_t000_niriss_clear-f115w",
+      "caom_id": 233551301,
+      "receipt": {
+        "name": "exact_products_c1053_clear-f115w",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 26026,
+        "sha256": "2d8800b810c2abfc554512ca9af31e9f3e42298d703c7c2dedf7897418fd438a",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 42,
+          "rowsFiltered": 42,
+          "rowsTotal": 42
+        }
+      },
+      "products": 42
+    },
+    {
+      "observation": "jw01571-c1053_t000_niriss_f115w-gr150c",
+      "caom_id": 349840993,
+      "receipt": {
+        "name": "exact_products_c1053_f115w-gr150c",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 96308,
+        "sha256": "cce6a1d493ddc5c8bc5d49f715fc8f286e3a26ea8b14997ef358f8b94491a07f",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 160,
+          "rowsFiltered": 160,
+          "rowsTotal": 160
+        }
+      },
+      "products": 160
+    },
+    {
+      "observation": "jw01571-c1053_t000_niriss_f115w-gr150r",
+      "caom_id": 349840994,
+      "receipt": {
+        "name": "exact_products_c1053_f115w-gr150r",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 119523,
+        "sha256": "4da6896af315d9589708f180fc1fe69ab08a76b995cc91a2db989c50a6b73cad",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 199,
+          "rowsFiltered": 199,
+          "rowsTotal": 199
+        }
+      },
+      "products": 199
+    },
+    {
+      "observation": "jw01571-c1054_t000_niriss_clear-f150w",
+      "caom_id": 233405952,
+      "receipt": {
+        "name": "exact_products_c1054_clear-f150w",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 26026,
+        "sha256": "35ddc0380aa6e5950643ba0387627c3a53ac6369cc364c5f79acc9559434d1fa",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 42,
+          "rowsFiltered": 42,
+          "rowsTotal": 42
+        }
+      },
+      "products": 42
+    },
+    {
+      "observation": "jw01571-c1054_t000_niriss_f150w-gr150c",
+      "caom_id": 349841088,
+      "receipt": {
+        "name": "exact_products_c1054_f150w-gr150c",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 26707,
+        "sha256": "f6dea5386c6200dedc436bd7dbd79f6e6654694e3e7ea7b1972127b33d23bd9d",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 43,
+          "rowsFiltered": 43,
+          "rowsTotal": 43
+        }
+      },
+      "products": 43
+    },
+    {
+      "observation": "jw01571-c1054_t000_niriss_f150w-gr150r",
+      "caom_id": 349841087,
+      "receipt": {
+        "name": "exact_products_c1054_f150w-gr150r",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 49907,
+        "sha256": "e2e26693ee0ee5d184415e5c0fccbbd55a6106e42f06c7c099e092bcfd4346eb",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 82,
+          "rowsFiltered": 82,
+          "rowsTotal": 82
+        }
+      },
+      "products": 82
+    },
+    {
+      "observation": "jw01571-c1055_t000_niriss_clear-f200w",
+      "caom_id": 233405955,
+      "receipt": {
+        "name": "exact_products_c1055_clear-f200w",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 26026,
+        "sha256": "9f328e1f4827ee16969fad44de9c1de0f4ef6bbad2ace86568567d9b739d41f6",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 42,
+          "rowsFiltered": 42,
+          "rowsTotal": 42
+        }
+      },
+      "products": 42
+    },
+    {
+      "observation": "jw01571-c1055_t000_niriss_f200w-gr150c",
+      "caom_id": 349841097,
+      "receipt": {
+        "name": "exact_products_c1055_f200w-gr150c",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 26708,
+        "sha256": "4a8dd4eca9214a2601d6d5176ee6a301981af07d8bc73bfc64a58a6a40443ce6",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 43,
+          "rowsFiltered": 43,
+          "rowsTotal": 43
+        }
+      },
+      "products": 43
+    },
+    {
+      "observation": "jw01571-c1055_t000_niriss_f200w-gr150r",
+      "caom_id": 349841095,
+      "receipt": {
+        "name": "exact_products_c1055_f200w-gr150r",
+        "http": 200,
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "bytes": 49907,
+        "sha256": "141b1846cdc58fb8078e35e33d1239a66308f93db493aa95187b8b24dc6a3b0b",
+        "api_status": "COMPLETE",
+        "paging": {
+          "page": 1,
+          "pageSize": 10000,
+          "pagesFiltered": 1,
+          "rows": 82,
+          "rowsFiltered": 82,
+          "rowsTotal": 82
+        }
+      },
+      "products": 82
+    }
+  ]
+}
