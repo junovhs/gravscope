@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T05:18:33.188Z",
-  "valid_until": "2026-12-07T06:50:00.000Z",
+  "observed_at": "2026-12-07T06:32:23.124Z",
+  "valid_until": "2026-12-07T07:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Keep known prior project inputs out of untouched tests",
+      "title": "Check prior-use hashes before proposing untouched Webb tests",
       "state": "queued",
-      "detail": "Recorded five exact prior-use PNGs. Four are outside the 3″ catalogue match list. No pool or split assignments changed."
+      "detail": "The supplemental preflight blocked all five known exposed files, even renamed. No actual test set was created."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Tested a preflight guard against exact prior project exposure",
+      "detail": "Five renamed historical PNG hashes were blocked in a simulated test proposal. Eleven regression tests passed. No training or split changes.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/UNTOUCHED-PNG-PREFLIGHT.md",
+      "at": "2026-12-07T06:32:23.124Z"
+    },
     {
       "title": "Verified five exact prior-use images in the 20,000-file pool",
       "detail": "Six historical inventories yielded five identical image hashes. Four were outside the catalogue's 3″ match list. No labels or splits changed.",
@@ -50,12 +56,6 @@
       "detail": "Validated 1,800 archive rows. No extraction is within 3″ of the six published positions. Both Webb alternatives map to the same pipeline segment; no label changed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PAR028-PIPELINE-SPECTRA.md",
       "at": "2026-12-07T02:29:37.935Z"
-    },
-    {
-      "title": "Verified all nine official Par028 product manifests",
-      "detail": "670 distinct archive products include pipeline source catalogues and segmentation, not the named Grizli source extraction.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/LI-PAR028-COMPONENTS.md",
-      "at": "2026-12-07T01:29:19.180Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T06:30:00.000Z",
-  "next_wake": "2026-12-07T06:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T07:30:00.000Z",
+  "next_wake": "2026-12-07T07:30:00.000Z"
 }

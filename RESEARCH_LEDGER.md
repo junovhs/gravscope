@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 10:30 p.m. PST checkpoint — test an exact prior-exposure guard
+- [Untouched-test preflight](docs/webb-external-labels-v1/UNTOUCHED-PNG-PREFLIGHT.md): 11 regression tests passed. The CLI blocked all five known prior-project PNG hashes when presented with renamed filenames in a simulated test proposal. A zero match does not certify independence.
+- Confirmed the current staged manifest has 84 train-side rows and zero test rows. No image pixels or real assignments changed; no labels, fit or full-release scoring. No new verified GitHub owner instructions. Next checkpoint 11:30 p.m. PST.
+
 ## 2026-12-06, 9:30 p.m. PST checkpoint — verify which cohort images have documented prior use
 - [Exact exposure audit](docs/webb-external-labels-v1/COWLS-POOL-EXPOSURE.md): matched 20,000 pinned cohort hashes against 201 distinct originals in six historical inventories. Five are identical by hash and filename, including archive index 574251 from the historical geometry exercise and four earlier comparison inputs. Four are outside the 3″ COWLS match list; no receipt match is not proof of independence.
 - The 41 nearby cohort files have 42 published COWLS coordinate associations, ten within 0.25″. Preserved both associations for index 513234. No case label was inferred or transferred.

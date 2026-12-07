@@ -1,0 +1,70 @@
+{
+  "exact_exposure_collisions": [
+    {
+      "historical_sources": [
+        [
+          "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+          "cosmos_jw01727-o151_t151_nircam_clear-150.3610087120398-1.8729200090772264.png"
+        ]
+      ],
+      "image_id": "f0",
+      "row": 0,
+      "sha256": "3a5f062cba93bc211c0150a64d1dd2d9f3dcf724cdcbc9a23a1a5c0434310395"
+    },
+    {
+      "historical_sources": [
+        [
+          "webb-external-labels-v1/cowls-exact-dima-png-receipt.json",
+          "cosmos_jw01727-o146_t128_nircam_clear-150.18916031153847-1.786761045468943.png"
+        ]
+      ],
+      "image_id": "f1",
+      "row": 1,
+      "sha256": "3f0fcaaa938860e5daefa3773fa7ba41328fa0e535a6d768247bcee2a00c552f"
+    },
+    {
+      "historical_sources": [
+        [
+          "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+          "cosmos_jw01727-o132_t072_nircam_clear-149.95604925823056-1.903844073464659.png"
+        ]
+      ],
+      "image_id": "f2",
+      "row": 2,
+      "sha256": "a6062a88ba134f7c69bc2030e8da4fad20aee9430e85d53b9d61a9c438de78fc"
+    },
+    {
+      "historical_sources": [
+        [
+          "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+          "cosmos_jw01727-o092_t062_nircam_clear-150.01651503783202-2.0994867800014734.png"
+        ]
+      ],
+      "image_id": "f3",
+      "row": 3,
+      "sha256": "bc132ebb400ec46ca91c1e1221fca89f9c971d4e19fedb6b500aed78ed031fc1"
+    },
+    {
+      "historical_sources": [
+        [
+          "webb-lens-corpus-v0.3/comparison/comparison-manifest.csv",
+          "cosmos_jw01727-o104_t110_nircam_clear-150.19895240176828-2.054460595592973.png"
+        ]
+      ],
+      "image_id": "f4",
+      "row": 4,
+      "sha256": "bf35f1e3f0888d909c68d5dac2780748336b612d5d72ed1f45ef81f8de51afb3"
+    }
+  ],
+  "exact_registry_screen_clear": false,
+  "input_rows": 5,
+  "invalid_rows": [],
+  "known_prior_hashes": 5,
+  "manifest_sha256": "52800066c6fc64e546bec3c589f8975cb2c27ddd8f90b0747da1d656b93a2aaa",
+  "proposed_test_rows": 5,
+  "registry_sha256": "e46e656e9055560519b2c0f2513cc0af04e645d46cc4655b41bcf4ab44300a50",
+  "scientific_fit_authorized": false,
+  "scope": "Exact known PNG SHA-256 only; no image bytes, footprint, altered render, label or independence verification.",
+  "status": "blocked",
+  "test_independence_certified": false
+}
