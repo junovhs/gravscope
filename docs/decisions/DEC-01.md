@@ -6,8 +6,8 @@ evidence = ["DOCS-02", "base:517934d09126d10fabdb443fec575f7680dc5897"]
 id = "DEC-01"
 revised_at = "2026-12-07T19:24:15.9999458Z"
 scope = ["sidequest/", "docs/cosmic-100.json", "docs/case-studies.html"]
-status = "accepted"
-superseded_by = []
+status = "superseded"
+superseded_by = ["DEC-21"]
 supersedes = []
 title = "Updated Scouting North Star and Gate 0 (Zero-Caption Wall Art)"
 
