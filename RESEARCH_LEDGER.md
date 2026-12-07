@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 6:30 p.m. PST checkpoint — inspect the native Par028 archives
+- [Spectral and segmentation receipts](docs/webb-external-labels-v1/PAR028-PIPELINE-SPECTRA.md): verified four exact X1D products, two source catalogues and the F200W segmentation map. Checked 1,800 valid coordinates against matching direct-image IDs. None of the four files has an extraction within 3″ of any of the six tested coordinates.
+- The native WCS recovered all six control labels. Both overlapping ASTRODEEP cutout centers map to pipeline segment 1219, as do Li 2079 and Huberty 1364; Li 2044 and Huberty 1363 use 1217. This is image-segmentation membership, not proof of a common physical source. No spectral-window measurement, labels, fit or full-release scoring.
+- No new verified GitHub owner instructions. Next checkpoint 7:30 p.m. PST.
+
 ## 2026-12-06, 5:30 p.m. PST checkpoint — verify Par028 component and observation metadata
 - [Par028 receipts](docs/webb-external-labels-v1/LI-PAR028-COMPONENTS.md): compared all 24 Li components with all 614,015 release centers and all 2,183 PASSAGE rows. Found 17 Webb center matches within 0.25″ and 21 nearby Par028 catalogue records. The four-member group stays together; both edges for Li 2079 / Huberty 1364 stay unresolved.
 - Verified the nine exact public observations indexed by the paper's DOI. Ran the complete 80,367-row DAWN archive match with a positive control; no component has a DAWN row within 2″. The exact single-observation requests returned all nine manifests and 670 distinct product records; no named Grizli extraction was listed. No spectral/image pixels, new labels, fits or full-release scoring.

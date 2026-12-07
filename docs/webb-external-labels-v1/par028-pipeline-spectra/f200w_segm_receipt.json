@@ -1,0 +1,155 @@
+{
+  "receipt_sha256": "daed1e78702784d0e5ef596cf0ab457397f6b345ddc1f6e215991915a475f929",
+  "segmentation": {
+    "uri": "mast:JWST/product/jw01571-c1055_t000_niriss_clear-f200w_segm.fits",
+    "bytes": 17115840,
+    "sha256": "32c3c4b033857db3c095bbe23094888afa60701e3a47b774b5b1213ef4bbad1f"
+  },
+  "catalog": {
+    "uri": "mast:JWST/product/jw01571-c1055_t000_niriss_clear-f200w_cat.ecsv",
+    "bytes": 2190372,
+    "sha256": "fe872e21c004194efed0adf3c0a19670c880bc7ce262c4565eb84dff5252b179"
+  },
+  "file_header": {
+    "FILENAME": "jw01571-c1055_t000_niriss_clear-f200w_segm.fits",
+    "CAL_VER": "3.0.0",
+    "CRDS_CTX": "jwst_1584.pmap",
+    "INSTRUME": "NIRISS",
+    "PUPIL": "F200W",
+    "FILTER": "CLEAR",
+    "S_REGION": null
+  },
+  "checks": [
+    {
+      "hdu": 1,
+      "wcs_header": "science",
+      "controls": [
+        {
+          "expected_label": 2,
+          "x": 1812.3739045792668,
+          "y": 45.102135851593516,
+          "inside": true,
+          "nearest_label": 2,
+          "neighbor_counts": {
+            "2": 25
+          }
+        },
+        {
+          "expected_label": 88,
+          "x": 190.0403088076116,
+          "y": 158.98981244234858,
+          "inside": true,
+          "nearest_label": 88,
+          "neighbor_counts": {
+            "88": 25
+          }
+        },
+        {
+          "expected_label": 1214,
+          "x": 1679.589058434925,
+          "y": 1649.0914070179037,
+          "inside": true,
+          "nearest_label": 1214,
+          "neighbor_counts": {
+            "1214": 25
+          }
+        },
+        {
+          "expected_label": 1217,
+          "x": 1580.4039875945862,
+          "y": 1627.3366302252093,
+          "inside": true,
+          "nearest_label": 1217,
+          "neighbor_counts": {
+            "0": 1,
+            "1217": 24
+          }
+        },
+        {
+          "expected_label": 1219,
+          "x": 1602.9168978882944,
+          "y": 1633.6487395582458,
+          "inside": true,
+          "nearest_label": 1219,
+          "neighbor_counts": {
+            "1219": 25
+          }
+        },
+        {
+          "expected_label": 1235,
+          "x": 1614.2150586488967,
+          "y": 1662.0248346136011,
+          "inside": true,
+          "nearest_label": 1235,
+          "neighbor_counts": {
+            "1235": 25
+          }
+        }
+      ],
+      "targets": {
+        "Li2044": {
+          "x": 1580.0926290497948,
+          "y": 1627.8510735740106,
+          "inside": true,
+          "nearest_label": 1217,
+          "neighbor_counts": {
+            "0": 2,
+            "1217": 23
+          }
+        },
+        "Li2079": {
+          "x": 1603.707293209075,
+          "y": 1633.4543635285027,
+          "inside": true,
+          "nearest_label": 1219,
+          "neighbor_counts": {
+            "1219": 25
+          }
+        },
+        "Huberty1363": {
+          "x": 1580.6856843073524,
+          "y": 1627.2291830705285,
+          "inside": true,
+          "nearest_label": 1217,
+          "neighbor_counts": {
+            "0": 1,
+            "1217": 24
+          }
+        },
+        "Huberty1364": {
+          "x": 1602.9096673209385,
+          "y": 1633.5085055527243,
+          "inside": true,
+          "nearest_label": 1219,
+          "neighbor_counts": {
+            "1219": 25
+          }
+        },
+        "Astrodeep106608": {
+          "x": 1601.4053339298157,
+          "y": 1634.5170616035234,
+          "inside": true,
+          "nearest_label": 1219,
+          "neighbor_counts": {
+            "1219": 25
+          }
+        },
+        "Astrodeep106679": {
+          "x": 1605.4719893192762,
+          "y": 1633.168396463898,
+          "inside": true,
+          "nearest_label": 1219,
+          "neighbor_counts": {
+            "1219": 25
+          }
+        }
+      },
+      "shape": [
+        2075,
+        2050
+      ]
+    }
+  ],
+  "labels_added": 0,
+  "spectral_pixels_read": 0
+}

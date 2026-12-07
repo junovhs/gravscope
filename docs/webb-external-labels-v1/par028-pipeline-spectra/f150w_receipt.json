@@ -1,0 +1,1224 @@
+{
+  "receipt_sha256": "b4d413e89c4f775aa21e26f8d61e04e2bd512e09b270e61a398f31bf89cd9c9c",
+  "inputs": [
+    {
+      "tag": "gr150c",
+      "obsid": 349841088,
+      "name": "jw01571-c1054_t000_niriss_f150w-gr150c_x1d.fits",
+      "uri": "mast:JWST/product/jw01571-c1054_t000_niriss_f150w-gr150c_x1d.fits",
+      "bytes": 23284800,
+      "sha256": "b99250115d70d01db7f209cedd4dc6efc99d6423181ed3d700711911bc9353af",
+      "source": "MAST product service",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01571-c1054_t000_niriss_f150w-gr150c_x1d.fits",
+      "etag": "\"6ac4b459-1634c40\"",
+      "attempts": [
+        {
+          "source": "AWS prefix listing",
+          "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=jwst%2Fpublic%2Fjw01571%2Fjw01571-c1054&delimiter=%2F&max-keys=200",
+          "keys_examined": 1
+        },
+        {
+          "source": "AWS prefix listing",
+          "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=jwst%2Fpublic%2Fjw01571%2F&delimiter=%2F&max-keys=200",
+          "keys_examined": 201
+        }
+      ]
+    },
+    {
+      "tag": "gr150r",
+      "obsid": 349841087,
+      "name": "jw01571-c1054_t000_niriss_f150w-gr150r_x1d.fits",
+      "uri": "mast:JWST/product/jw01571-c1054_t000_niriss_f150w-gr150r_x1d.fits",
+      "bytes": 47790720,
+      "sha256": "4167605e3d492d62f62384f9ab7c4fe98dee65fe3810a4b3cfc5e23389fb9773",
+      "source": "MAST product service",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01571-c1054_t000_niriss_f150w-gr150r_x1d.fits",
+      "etag": "\"6ac4b45a-2d93a80\"",
+      "attempts": [
+        {
+          "source": "AWS prefix listing",
+          "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=jwst%2Fpublic%2Fjw01571%2Fjw01571-c1054&delimiter=%2F&max-keys=200",
+          "keys_examined": 1
+        },
+        {
+          "source": "AWS prefix listing",
+          "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=jwst%2Fpublic%2Fjw01571%2F&delimiter=%2F&max-keys=200",
+          "keys_examined": 201
+        }
+      ]
+    },
+    {
+      "tag": "direct",
+      "obsid": 233405952,
+      "name": "jw01571-c1054_t000_niriss_clear-f150w_cat.ecsv",
+      "uri": "mast:JWST/product/jw01571-c1054_t000_niriss_clear-f150w_cat.ecsv",
+      "bytes": 1908844,
+      "sha256": "10fe6c40cf648cb2bb102f398cf408a2c56864c3dd950d4978bf6d0495e1274a",
+      "source": "MAST product service",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01571-c1054_t000_niriss_clear-f150w_cat.ecsv",
+      "etag": "\"6ac4b45a-1d206c\"",
+      "attempts": [
+        {
+          "source": "AWS prefix listing",
+          "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=jwst%2Fpublic%2Fjw01571%2Fjw01571-c1054&delimiter=%2F&max-keys=200",
+          "keys_examined": 1
+        },
+        {
+          "source": "AWS prefix listing",
+          "request": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=jwst%2Fpublic%2Fjw01571%2F&delimiter=%2F&max-keys=200",
+          "keys_examined": 201
+        }
+      ]
+    }
+  ],
+  "targets": {
+    "Li2044": [
+      150.101006,
+      2.424405
+    ],
+    "Li2079": [
+      150.101248,
+      2.424775
+    ],
+    "Huberty1363": [
+      150.100999,
+      2.424419
+    ],
+    "Huberty1364": [
+      150.101244,
+      2.424761
+    ],
+    "Astrodeep106608": [
+      150.101252,
+      2.424729
+    ],
+    "Astrodeep106679": [
+      150.101254,
+      2.424807
+    ]
+  },
+  "thresholds": {
+    "nearby_arcsec": 3,
+    "strict_unique_positive_order_arcsec": 0.12,
+    "catalog_tolerance_arcsec": 0.05,
+    "line_halfwidth_um": 0.005,
+    "continuum_sides_um": [
+      0.013,
+      0.028
+    ]
+  },
+  "observations": {
+    "gr150c": {
+      "tag": "gr150c",
+      "primary": {
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "INSTRUME": "NIRISS",
+        "EXP_TYPE": "NIS_WFSS",
+        "FILTER": "GR150C",
+        "PUPIL": "F150W",
+        "ASNTABLE": "jw01571-c1054_20261005t174816_spec3_00001_asn.json",
+        "ASNPOOL": "jw01571_20261005t174816_pool.csv",
+        "S_EXTR1D": "COMPLETE",
+        "EXPCOUNT": 23
+      },
+      "embedded_checks": {
+        "0": {
+          "checksum": null,
+          "datasum": null
+        },
+        "1": {
+          "checksum": null,
+          "datasum": null
+        },
+        "2": {
+          "checksum": null,
+          "datasum": null
+        },
+        "3": {
+          "checksum": null,
+          "datasum": null
+        },
+        "4": {
+          "checksum": null,
+          "datasum": null
+        }
+      },
+      "tables": [
+        {
+          "hdu": 1,
+          "mode": "vector",
+          "rows": 100,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        },
+        {
+          "hdu": 2,
+          "mode": "vector",
+          "rows": 100,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        },
+        {
+          "hdu": 3,
+          "mode": "vector",
+          "rows": 100,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        }
+      ],
+      "nearby": [],
+      "positive_order_control": {
+        "hdu": 1,
+        "row": 18,
+        "source_id": 959,
+        "order": 1,
+        "ra": 150.1000587365929,
+        "dec": 2.429444358784962,
+        "target_offsets": {
+          "Li2044": 18.45885245422741,
+          "Li2079": 17.34539716628444,
+          "Huberty1363": 18.404677722424843,
+          "Huberty1364": 17.39071261933111,
+          "Astrodeep106608": 17.50945131628908,
+          "Astrodeep106679": 17.239147565433537
+        },
+        "xpos": 1826.106409193867,
+        "ypos": 1473.148620426923,
+        "n_along": 110
+      },
+      "coordinate_qc": {
+        "positive_rows": 300,
+        "unique_positive_ids": 100,
+        "catalog_ids": {
+          "Li2044": [],
+          "Li2079": []
+        },
+        "same_catalog_id_rows": 300,
+        "same_id_and_coordinate_within_005": 300,
+        "min_published_component_separation": 4.97666088274377,
+        "closest_each_target": {
+          "Li2044": {
+            "hdu": 1,
+            "row": 20,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4256254619247,
+            "ypos": 1635.8681249782833,
+            "n_along": 145
+          },
+          "Li2079": {
+            "hdu": 1,
+            "row": 20,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4256254619247,
+            "ypos": 1635.8681249782833,
+            "n_along": 145
+          },
+          "Huberty1363": {
+            "hdu": 1,
+            "row": 20,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4256254619247,
+            "ypos": 1635.8681249782833,
+            "n_along": 145
+          },
+          "Huberty1364": {
+            "hdu": 1,
+            "row": 20,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4256254619247,
+            "ypos": 1635.8681249782833,
+            "n_along": 145
+          },
+          "Astrodeep106608": {
+            "hdu": 1,
+            "row": 20,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4256254619247,
+            "ypos": 1635.8681249782833,
+            "n_along": 145
+          },
+          "Astrodeep106679": {
+            "hdu": 1,
+            "row": 20,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4256254619247,
+            "ypos": 1635.8681249782833,
+            "n_along": 145
+          }
+        },
+        "minmax_radec": [
+          150.0662681900794,
+          150.10697184915938,
+          2.3990573618454776,
+          2.438548295184127
+        ],
+        "published_catalog_control": {
+          "hdu": 1,
+          "row": 0,
+          "source_id": 2,
+          "order": 1,
+          "ra": 150.07529835696582,
+          "dec": 2.4381558038727427,
+          "target_offsets": {
+            "Li2044": 104.88167502015432,
+            "Li2079": 105.03230031631414,
+            "Huberty1363": 104.83569500841752,
+            "Huberty1364": 105.04264351514509,
+            "Astrodeep106608": 105.12112943442338,
+            "Astrodeep106679": 104.9987023299911
+          },
+          "xpos": 1815.6632185251437,
+          "ypos": 36.71676922757615,
+          "n_along": 167
+        }
+      }
+    },
+    "gr150r": {
+      "tag": "gr150r",
+      "primary": {
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "INSTRUME": "NIRISS",
+        "EXP_TYPE": "NIS_WFSS",
+        "FILTER": "GR150R",
+        "PUPIL": "F150W",
+        "ASNTABLE": "jw01571-c1054_20261005t174816_spec3_00002_asn.json",
+        "ASNPOOL": "jw01571_20261005t174816_pool.csv",
+        "S_EXTR1D": "COMPLETE",
+        "EXPCOUNT": 11
+      },
+      "embedded_checks": {
+        "0": {
+          "checksum": null,
+          "datasum": null
+        },
+        "1": {
+          "checksum": null,
+          "datasum": null
+        },
+        "2": {
+          "checksum": null,
+          "datasum": null
+        },
+        "3": {
+          "checksum": null,
+          "datasum": null
+        },
+        "4": {
+          "checksum": null,
+          "datasum": null
+        },
+        "5": {
+          "checksum": null,
+          "datasum": null
+        },
+        "6": {
+          "checksum": null,
+          "datasum": null
+        },
+        "7": {
+          "checksum": null,
+          "datasum": null
+        }
+      },
+      "tables": [
+        {
+          "hdu": 1,
+          "mode": "vector",
+          "rows": 101,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        },
+        {
+          "hdu": 2,
+          "mode": "vector",
+          "rows": 101,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        },
+        {
+          "hdu": 3,
+          "mode": "vector",
+          "rows": 101,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        },
+        {
+          "hdu": 4,
+          "mode": "vector",
+          "rows": 101,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        },
+        {
+          "hdu": 5,
+          "mode": "vector",
+          "rows": 101,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        },
+        {
+          "hdu": 6,
+          "mode": "vector",
+          "rows": 101,
+          "coordinate_rows": 100,
+          "columns": [
+            "SOURCE_ID",
+            "WAVELENGTH",
+            "FLUX",
+            "FLUX_ERROR",
+            "FLUX_VAR_POISSON",
+            "FLUX_VAR_RNOISE",
+            "FLUX_VAR_FLAT",
+            "SURF_BRIGHT",
+            "SB_ERROR",
+            "SB_VAR_POISSON",
+            "SB_VAR_RNOISE",
+            "SB_VAR_FLAT",
+            "DQ",
+            "BACKGROUND",
+            "BKGD_ERROR",
+            "BKGD_VAR_POISSON",
+            "BKGD_VAR_RNOISE",
+            "BKGD_VAR_FLAT",
+            "NPIXELS",
+            "N_ALONGDISP",
+            "SOURCE_TYPE",
+            "SOURCE_XPOS",
+            "SOURCE_YPOS",
+            "SOURCE_RA",
+            "SOURCE_DEC",
+            "EXTRACT2D_XSTART",
+            "EXTRACT2D_YSTART",
+            "EXTRACT2D_XSTOP",
+            "EXTRACT2D_YSTOP"
+          ],
+          "header_order": 1,
+          "coordinate_rows_by_order": {
+            "1": 100
+          }
+        }
+      ],
+      "nearby": [],
+      "positive_order_control": {
+        "hdu": 1,
+        "row": 19,
+        "source_id": 959,
+        "order": 1,
+        "ra": 150.1000587365929,
+        "dec": 2.429444358784962,
+        "target_offsets": {
+          "Li2044": 18.45885245422741,
+          "Li2079": 17.34539716628444,
+          "Huberty1363": 18.404677722424843,
+          "Huberty1364": 17.39071261933111,
+          "Astrodeep106608": 17.50945131628908,
+          "Astrodeep106679": 17.239147565433537
+        },
+        "xpos": 1826.0936170226205,
+        "ypos": 1473.1306691057998,
+        "n_along": 108
+      },
+      "coordinate_qc": {
+        "positive_rows": 600,
+        "unique_positive_ids": 101,
+        "catalog_ids": {
+          "Li2044": [],
+          "Li2079": []
+        },
+        "same_catalog_id_rows": 600,
+        "same_id_and_coordinate_within_005": 600,
+        "min_published_component_separation": 4.97666088274377,
+        "closest_each_target": {
+          "Li2044": {
+            "hdu": 1,
+            "row": 21,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4130956479937,
+            "ypos": 1635.8503882962923,
+            "n_along": 141
+          },
+          "Li2079": {
+            "hdu": 1,
+            "row": 21,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4130956479937,
+            "ypos": 1635.8503882962923,
+            "n_along": 141
+          },
+          "Huberty1363": {
+            "hdu": 1,
+            "row": 21,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4130956479937,
+            "ypos": 1635.8503882962923,
+            "n_along": 141
+          },
+          "Huberty1364": {
+            "hdu": 1,
+            "row": 21,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4130956479937,
+            "ypos": 1635.8503882962923,
+            "n_along": 141
+          },
+          "Astrodeep106608": {
+            "hdu": 1,
+            "row": 21,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4130956479937,
+            "ypos": 1635.8503882962923,
+            "n_along": 141
+          },
+          "Astrodeep106679": {
+            "hdu": 1,
+            "row": 21,
+            "source_id": 1062,
+            "order": 1,
+            "ra": 150.10198258959542,
+            "dec": 2.425982224940726,
+            "target_offsets": {
+              "Li2044": 6.676673446149338,
+              "Li2079": 5.08613570193393,
+              "Huberty1363": 6.647230550878207,
+              "Huberty1364": 5.136694193941021,
+              "Astrodeep106608": 5.221089881225816,
+              "Astrodeep106679": 4.97666088274377
+            },
+            "xpos": 1682.4130956479937,
+            "ypos": 1635.8503882962923,
+            "n_along": 141
+          }
+        },
+        "minmax_radec": [
+          150.0662681900794,
+          150.10697184915938,
+          2.3990573618454776,
+          2.438548295184127
+        ],
+        "published_catalog_control": {
+          "hdu": 1,
+          "row": 0,
+          "source_id": 2,
+          "order": 1,
+          "ra": 150.07529835696582,
+          "dec": 2.4381558038727427,
+          "target_offsets": {
+            "Li2044": 104.88167502015432,
+            "Li2079": 105.03230031631414,
+            "Huberty1363": 104.83569500841752,
+            "Huberty1364": 105.04264351514509,
+            "Astrodeep106608": 105.12112943442338,
+            "Astrodeep106679": 104.9987023299911
+          },
+          "xpos": 1815.648130882058,
+          "ypos": 36.698851070547335,
+          "n_along": 41
+        }
+      }
+    }
+  },
+  "catalog": {
+    "rows": 1750,
+    "columns": [
+      "label",
+      "xcentroid",
+      "ycentroid",
+      "sky_centroid",
+      "aper_bkg_flux",
+      "aper_bkg_flux_err",
+      "aper50_flux",
+      "aper50_flux_err",
+      "aper70_flux",
+      "aper70_flux_err",
+      "aper80_flux",
+      "aper80_flux_err",
+      "aper_total_flux",
+      "aper_total_flux_err",
+      "aper50_abmag",
+      "aper50_abmag_err",
+      "aper70_abmag",
+      "aper70_abmag_err",
+      "aper80_abmag",
+      "aper80_abmag_err",
+      "aper_total_abmag",
+      "aper_total_abmag_err",
+      "aper50_vegamag",
+      "aper50_vegamag_err",
+      "aper70_vegamag",
+      "aper70_vegamag_err",
+      "aper80_vegamag",
+      "aper80_vegamag_err",
+      "aper_total_vegamag",
+      "aper_total_vegamag_err",
+      "CI_70_50",
+      "CI_80_70",
+      "CI_80_50",
+      "is_extended",
+      "sharpness",
+      "roundness",
+      "nn_label",
+      "nn_dist",
+      "isophotal_flux",
+      "isophotal_flux_err",
+      "isophotal_abmag",
+      "isophotal_abmag_err",
+      "isophotal_vegamag",
+      "isophotal_vegamag_err",
+      "isophotal_area",
+      "semimajor_sigma",
+      "semiminor_sigma",
+      "ellipticity",
+      "orientation",
+      "sky_orientation",
+      "sky_bbox_ll",
+      "sky_bbox_ul",
+      "sky_bbox_lr",
+      "sky_bbox_ur"
+    ],
+    "sky_column": "sky_centroid",
+    "id_column": "label",
+    "nearby": [
+      {
+        "source_id": 1053,
+        "ra": 150.1012804542642,
+        "dec": 2.4258304914013866,
+        "target_offsets": {
+          "Li2044": 5.225851081770976,
+          "Li2079": 3.801561633115792,
+          "Huberty1363": 5.18122756539856,
+          "Huberty1364": 3.852401011259369,
+          "Astrodeep106608": 3.966689535936973,
+          "Astrodeep106679": 3.685797414101638
+        },
+        "bbox_deg": {
+          "sky_bbox_ll": [
+            150.10113950551076,
+            2.4257570720745734
+          ],
+          "sky_bbox_ul": [
+            150.10134529357026,
+            2.425682989596299
+          ],
+          "sky_bbox_lr": [
+            150.10122601257544,
+            2.425996943016485
+          ],
+          "sky_bbox_ur": [
+            150.10143180066643,
+            2.4259228605249588
+          ]
+        }
+      },
+      {
+        "source_id": 1063,
+        "ra": 150.10099847277658,
+        "dec": 2.4244126295820485,
+        "target_offsets": {
+          "Li2044": 0.03856677648260983,
+          "Li2079": 1.5834464981354117,
+          "Huberty1363": 0.02301177108892394,
+          "Huberty1364": 1.5338605902328581,
+          "Astrodeep106608": 1.4590052689328026,
+          "Astrodeep106679": 1.6912542978621097
+        },
+        "bbox_deg": {
+          "sky_bbox_ll": [
+            150.1009566382426,
+            2.4243904061603145
+          ],
+          "sky_bbox_ul": [
+            150.10104238318806,
+            2.424359538476685
+          ],
+          "sky_bbox_lr": [
+            150.10098753357667,
+            2.424476074359415
+          ],
+          "sky_bbox_ur": [
+            150.10107327852685,
+            2.4244452066738096
+          ]
+        }
+      },
+      {
+        "source_id": 1065,
+        "ra": 150.1012447259724,
+        "dec": 2.4247539623048833,
+        "target_offsets": {
+          "Li2044": 1.5216667602713745,
+          "Li2079": 0.07664574044790255,
+          "Huberty1363": 1.4950750035539202,
+          "Huberty1364": 0.02546990335384442,
+          "Astrodeep106608": 0.09359539165692807,
+          "Astrodeep106679": 0.19382751513391452
+        },
+        "bbox_deg": {
+          "sky_bbox_ll": [
+            150.10113645743377,
+            2.4246741175214046
+          ],
+          "sky_bbox_ul": [
+            150.1013079473482,
+            2.4246123821258903
+          ],
+          "sky_bbox_lr": [
+            150.10121678535677,
+            2.4248968548263488
+          ],
+          "sky_bbox_ur": [
+            150.10138827529556,
+            2.4248351194205933
+          ]
+        }
+      },
+      {
+        "source_id": 1067,
+        "ra": 150.1009607055876,
+        "dec": 2.4234873548690574,
+        "target_offsets": {
+          "Li2044": 3.3075371026880895,
+          "Li2079": 4.749299782202195,
+          "Huberty1363": 3.3567495135244694,
+          "Huberty1364": 4.696977913441556,
+          "Astrodeep106608": 4.5910703721017505,
+          "Astrodeep106679": 4.866437057308453
+        },
+        "bbox_deg": {
+          "sky_bbox_ll": [
+            150.10083014482672,
+            2.4234486816197074
+          ],
+          "sky_bbox_ul": [
+            150.10103593255343,
+            2.42337459918964
+          ],
+          "sky_bbox_lr": [
+            150.10090429356453,
+            2.42365428530425
+          ],
+          "sky_bbox_ur": [
+            150.10111008131827,
+            2.423580202862822
+          ]
+        }
+      },
+      {
+        "source_id": 1078,
+        "ra": 150.1017978765977,
+        "dec": 2.424780709172483,
+        "target_offsets": {
+          "Li2044": 3.1530403929206297,
+          "Li2079": 1.9778901016668127,
+          "Huberty1363": 3.154666591956939,
+          "Huberty1364": 1.9934335572949675,
+          "Astrodeep106608": 1.972201241261085,
+          "Astrodeep106679": 1.9584909430702
+        },
+        "bbox_deg": {
+          "sky_bbox_ll": [
+            150.101645510174,
+            2.4247425162714125
+          ],
+          "sky_bbox_ul": [
+            150.1019370429931,
+            2.424637565976875
+          ],
+          "sky_bbox_lr": [
+            150.10171348002714,
+            2.424930986273002
+          ],
+          "sky_bbox_ur": [
+            150.1020050128813,
+            2.424826035963715
+          ]
+        }
+      }
+    ]
+  },
+  "associations": {
+    "gr150c": {
+      "name": "jw01571-c1054_20261005t174816_spec3_00001_asn.json",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01571-c1054_20261005t174816_spec3_00001_asn.json",
+      "bytes": 2391,
+      "sha256": "fe978888c829659e303d11325c44f57092332ed68f6d0b4122b6abda67c52070",
+      "products": [
+        {
+          "name": "jw01571-c1054_t000_niriss_f150w-gr150c",
+          "members": [
+            {
+              "expname": "jw01571231001_09201_00001_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            },
+            {
+              "expname": "jw01571231001_09201_00002_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            },
+            {
+              "expname": "jw01571231001_09201_00003_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            }
+          ]
+        }
+      ]
+    },
+    "gr150r": {
+      "name": "jw01571-c1054_20261005t174816_spec3_00002_asn.json",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw01571-c1054_20261005t174816_spec3_00002_asn.json",
+      "bytes": 3168,
+      "sha256": "098fa6e06f81a4e9bce9aeff12216760322861a380bcd78cb474a7034c2385b3",
+      "products": [
+        {
+          "name": "jw01571-c1054_t000_niriss_f150w-gr150r",
+          "members": [
+            {
+              "expname": "jw01571230001_05201_00001_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            },
+            {
+              "expname": "jw01571230001_05201_00002_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            },
+            {
+              "expname": "jw01571230001_05201_00003_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            },
+            {
+              "expname": "jw01571230001_07201_00001_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            },
+            {
+              "expname": "jw01571230001_07201_00002_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            },
+            {
+              "expname": "jw01571230001_07201_00003_nis_cal.fits",
+              "exptype": "science",
+              "exposerr": "null",
+              "asn_candidate": "[('c1054', 'direct_image')]"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "strict": {
+    "gr150c": {},
+    "gr150r": {}
+  },
+  "both_orientations_unique": false,
+  "fixed_windows": {},
+  "labels_added": 0,
+  "model_fit": false,
+  "images_opened": 0
+}
