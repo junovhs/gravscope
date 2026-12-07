@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T10:33:00.759Z",
-  "valid_until": "2026-12-07T11:50:00.000Z",
+  "observed_at": "2026-12-07T11:32:14.667Z",
+  "valid_until": "2026-12-07T12:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify published Webb label provenance",
+      "title": "Verify published labels and prior overlap",
       "state": "queued",
-      "detail": "One released grade describes an offset arc, not the catalog-centered galaxy. No positive or negative label transferred."
+      "detail": "199 Bullet Cluster positions have no match to the released Webb cutout centers. Inherited grades remain unverified; no labels assigned."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked 199 published Bullet Cluster positions",
+      "detail": "No match within 60″ of 614,015 released Webb centers in either paper version. Preserved 53 literal grade markers; inferred none.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-APPENDIX-WEBB.md",
+      "at": "2026-12-07T11:32:14.667Z"
+    },
     {
       "title": "Traced a Webb grade to the published feature",
       "detail": "Five figure coordinates joined exactly. The authors' panel 7 grade describes the lower arc, not its central galaxy.",
@@ -50,12 +56,6 @@
       "detail": "Zero matches among 614,015 release centers. The wider MAST and ESA searches did not complete, so other Webb coverage remains unknown.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/EUCLID-ROJAS-WEBB-COVERAGE.md",
       "at": "2026-12-07T07:37:42.595Z"
-    },
-    {
-      "title": "Tested a preflight guard against exact prior project exposure",
-      "detail": "Five renamed historical PNG hashes were blocked in a simulated test proposal. Eleven regression tests passed. No training or split changes.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/UNTOUCHED-PNG-PREFLIGHT.md",
-      "at": "2026-12-07T06:32:23.124Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T11:30:00.000Z",
-  "next_wake": "2026-12-07T11:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T12:30:00.000Z",
+  "next_wake": "2026-12-07T12:30:00.000Z"
 }

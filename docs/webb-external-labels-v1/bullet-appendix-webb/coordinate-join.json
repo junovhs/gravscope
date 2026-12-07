@@ -1,0 +1,127 @@
+{
+  "v1": {
+    "all_class_caveat": "Mixed gold/silver/bronze; K/N are naming eras, not quality. No label admission.",
+    "arxiv": "https://arxiv.org/html/2601.22245v1",
+    "arxiv_bytes": 776053,
+    "arxiv_sha256": "5a74455a19257d55b152060e2e651d642f5b23d3996e5b5c8fb4177a89aef1f3",
+    "author_metadata_rows": 614015,
+    "author_metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "catalogue_rows": 199,
+    "closest": {
+      "close": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dec": "-55.939597",
+      "family": "N4",
+      "feature": "N4",
+      "id": "N4.1",
+      "nearest_arcsec": 164915.9983406753,
+      "nearest_name": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+      "nearest_row": 283138,
+      "nirspec": "∗2.587\\pm 0.005",
+      "old": "",
+      "ra": "104.562003",
+      "system_z": "2.587"
+    },
+    "control": {
+      "close": [
+        2,
+        17,
+        66,
+        1496
+      ],
+      "dec": "2.297128",
+      "id": "known_COSMOS_release_input",
+      "nearest_arcsec": 0,
+      "nearest_name": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+      "nearest_row": 244700,
+      "ra": "150.100094"
+    },
+    "coordinates_sha256": "83a7f366027866e1137ccea63dcde24d9393bfc141167e86c973d7cf63e3cc05",
+    "distinct_parent_galaxy_id_stems": 43,
+    "pixels_opened": 0,
+    "radii_arcsec": [
+      1,
+      5,
+      10,
+      60
+    ],
+    "range_nearest_arcsec": [
+      164915.9983406753,
+      165133.55850686773
+    ],
+    "rows_matched_at_radii": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unique_feature_ids": 73
+  },
+  "v2": {
+    "all_class_caveat": "Mixed gold/silver/bronze; K/N are naming eras, not quality. No label admission.",
+    "arxiv": "https://arxiv.org/html/2601.22245v2",
+    "arxiv_bytes": 799516,
+    "arxiv_sha256": "a307bcdeb773cce4e21904efeae31888b16066360f60c2533fd3c2567bb77154",
+    "author_metadata_rows": 614015,
+    "author_metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "catalogue_rows": 199,
+    "closest": {
+      "close": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "dec": "-55.939597",
+      "family": "N4",
+      "feature": "N4",
+      "id": "N4.1",
+      "nearest_arcsec": 164915.9983406753,
+      "nearest_name": "astrodeep_jw02079-o004_t001_nircam_clear-53.287881--27.873321.png",
+      "nearest_row": 283138,
+      "nirspec": "∗2.587\\pm 0.005",
+      "old": "",
+      "ra": "104.562003",
+      "system_z": "2.587"
+    },
+    "control": {
+      "close": [
+        2,
+        17,
+        66,
+        1496
+      ],
+      "dec": "2.297128",
+      "id": "known_COSMOS_release_input",
+      "nearest_arcsec": 0,
+      "nearest_name": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+      "nearest_row": 244700,
+      "ra": "150.100094"
+    },
+    "coordinates_sha256": "83a7f366027866e1137ccea63dcde24d9393bfc141167e86c973d7cf63e3cc05",
+    "distinct_parent_galaxy_id_stems": 43,
+    "pixels_opened": 0,
+    "radii_arcsec": [
+      1,
+      5,
+      10,
+      60
+    ],
+    "range_nearest_arcsec": [
+      164915.9983406753,
+      165133.55850686773
+    ],
+    "rows_matched_at_radii": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unique_feature_ids": 73
+  },
+  "positions_and_redshift_columns_match": true
+}

@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 3:30 a.m. PST checkpoint — verify released Webb overlap for the Bullet Cluster
+- [Bullet Cluster catalog audit](docs/webb-external-labels-v1/BULLET-APPENDIX-WEBB.md): all 199 published positions and extracted redshift columns agree in both paper versions. No catalog point lies within 60″ of any of the 614,015 Dima v1 release centers. The exact COSMOS control passed.
+- Kept 53 explicit grade markers and 146 unmarked rows. Three mechanical inheritance rules failed to reproduce the authors' aggregate totals. This does not establish a publication error or admit any labels; no native images, fit, or scoring. No new verified GitHub instructions. Next checkpoint 4:30 a.m. PST.
+
 ## 2026-12-07, 2:30 a.m. PST checkpoint — verify what a published Webb label describes
 - [Figure 5 label scope](docs/webb-external-labels-v1/DIMA-FIGURE5-LABEL-SCOPE.md): five printed panel coordinates joined exactly to paper and release rows. Panel 7 is `ABELL2744_11690`; the paper's Grade B describes the lower arc, not the centered ring galaxy. The exact release file is not in the 84-row staged manifest.
 - Among 149 published cluster-image centroids, the closest is 2.099652″ from the cutout center. This does not identify the arc or measure its redshift. No new labels, split changes, fit or release scoring. No new verified GitHub instructions. Next checkpoint 3:30 a.m. PST.
