@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 12:30 p.m. PST checkpoint — 364,544 scores verified, checking a second read error
+- The recovered Homebox run verified **364,544 of 614,014** scorable cutouts (**59.4%**) in the terminal logs. It paused on another point-of-use archive checksum mismatch in a different block. The prior recovery scan had matched all 2,432 blocks and the entire archive without replacing bytes, so the cause of either read failure is not established.
+- Started a bounded Homebox retry with the same fitted model and saved scores. It verifies archive bytes before inference and will write private count receipts after successful phases. At most 249,470 scores remain after the verified minimum. No full ranking or contact sheet yet. No new verified instructions in issues, comments or pull requests; preserved the Lightfield commit. Next **1:30 p.m. PST**.
+
 ## 2026-12-07, 11:30 a.m. PST checkpoint — two scoring phases passed
 - Homebox finished scoring phases 1 and 2 at 10:41 and 11:27 a.m. PST and started phase 3. GitHub exposes step status but not the exact running row total. The last directly logged count is **36,864 of 614,014** from before the recovery, not the current total. No duplicate scorer, new fit, or review sheet.
 - Owner decision [DEC-17](docs/decisions/DEC-17.md) records the existing Homebox directive; the site and other decision changes were preserved. No new owner instructions in issues, comments, or open pull requests. Next checkpoint **12:30 p.m. PST**.
