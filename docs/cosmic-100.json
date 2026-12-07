@@ -927,6 +927,17 @@
       "related_case_study": "deep-dives/wisea-j060207.html",
       "receipt": "docs/deep-dives/assets/wisea-j060207/prior-art.md",
       "theme": "investigations"
+    },
+    {
+      "id": 103,
+      "track": "established",
+      "phenomenon": "See a lava lake glow through the sunlit landscape of a half-lit volcanic moon",
+      "lead": "Io · Loki Patera (Juno PJ58)",
+      "format": "Reveal",
+      "status": "complete",
+      "related_case_study": "deep-dives/io-loki-patera.html",
+      "receipt": "sidequest/scout/cosmic-103-io-loki-patera.md",
+      "theme": "neighborhood"
     }
   ],
   "themes": [
@@ -1007,6 +1018,11 @@
       "number": 5,
       "lead": "WISEA J060207.83−400428.8",
       "case_study": "deep-dives/wisea-j060207.html"
+    },
+    {
+      "number": 6,
+      "lead": "Io · Loki Patera",
+      "case_study": "deep-dives/io-loki-patera.html"
     }
   ]
 }

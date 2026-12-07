@@ -1,0 +1,103 @@
+/* Io · Loki Patera deep dive: layered, zoomable JunoCam + JIRAM viewer and process figures. */
+.iov { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 1.2rem; align-items: start; max-width: 1240px; margin: 0 auto; padding: 0 var(--lb-pad); }
+.iov-main { min-width: 0; }
+.iov-modes { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .75rem; }
+.iov-stage { position: relative; width: min(100%, 84vh); min-width: min(100%, 300px); aspect-ratio: 1 / 1; margin: 0 auto; overflow: hidden; background: #000; border: 1px solid var(--lb-line); border-radius: var(--lb-radius); touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.iov-stage:focus-visible { outline: 2px solid var(--lb-gold); outline-offset: 2px; }
+.iov-stage.dragging { cursor: grabbing; }
+.iov-world { position: absolute; left: 0; top: 0; width: 100%; height: 100%; transform-origin: 0 0; }
+.iov-world.fly { transition: transform .85s cubic-bezier(.3, .1, .2, 1); }
+.iov-world > img, .iov-world > .iov-swipe-top { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; -webkit-user-drag: none; }
+.iov-world > img { transition: opacity .35s ease; }
+.iov-heat { mix-blend-mode: screen; }
+.iov-swipe-top { overflow: hidden; }
+.iov-swipe-top img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.iov-marks { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.iov-mark { pointer-events: auto; cursor: pointer; }
+.iov-mark circle { fill: none; stroke: #fff; stroke-opacity: .85; vector-effect: non-scaling-stroke; stroke-width: 1.5; }
+.iov-mark circle.halo { stroke: #000; stroke-opacity: .55; stroke-width: 4; }
+.iov-mark text { fill: #fff; font: 600 calc(var(--u, 1) * 13px) var(--lb-sans); paint-order: stroke; stroke: rgba(0,0,0,.85); stroke-width: calc(var(--u, 1) * 3.5px); stroke-linejoin: round; }
+.iov-mark text.sub { font-weight: 400; font-size: calc(var(--u, 1) * 11px); fill: #c9ccd3; }
+.iov-mark:hover circle:not(.halo), .iov-mark.active circle:not(.halo) { stroke: var(--lb-gold); stroke-opacity: 1; }
+.iov-mark.active text:not(.sub) { fill: var(--lb-gold); }
+.iov-handle { position: absolute; top: 0; bottom: 0; width: 44px; margin-left: -22px; cursor: ew-resize; z-index: 4; touch-action: none; }
+.iov-handle::before { content: ""; position: absolute; left: 21px; top: 0; bottom: 0; width: 2px; background: rgba(255,255,255,.9); box-shadow: 0 0 6px rgba(0,0,0,.8); }
+.iov-handle span { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 34px; height: 34px; border-radius: 50%; background: #fff; color: #0b0c10; display: grid; place-items: center; font: 700 .8rem var(--lb-sans); box-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.iov-handle:focus-visible span { outline: 2px solid var(--lb-gold); outline-offset: 2px; }
+.iov-swipe-labels { position: absolute; top: .6rem; left: .6rem; right: 3.6rem; display: flex; justify-content: space-between; pointer-events: none; z-index: 3; font: 600 .72rem var(--lb-sans); letter-spacing: .05em; text-transform: uppercase; }
+.iov-swipe-labels span { background: rgba(0,0,0,.6); padding: .3rem .55rem; border-radius: 4px; }
+.iov-zoom { position: absolute; right: .6rem; top: .6rem; display: flex; flex-direction: column; gap: .35rem; z-index: 5; }
+.iov-zoom button { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3); background: rgba(10,11,14,.78); color: #fff; font: 600 1.05rem/1 var(--lb-sans); cursor: pointer; }
+.iov-zoom button:hover { border-color: #fff; }
+.iov-zoom button:focus-visible { outline: 2px solid var(--lb-gold); }
+.iov-readout { position: absolute; left: .6rem; bottom: .6rem; z-index: 5; max-width: calc(100% - 1.2rem); padding: .4rem .6rem; border-radius: 5px; background: rgba(8,9,12,.78); color: #dfe2e8; font: .74rem/1.45 var(--lb-mono); pointer-events: none; }
+.iov-readout b { color: var(--lb-gold); font-weight: 600; }
+.iov-scale { position: absolute; right: .6rem; bottom: .6rem; z-index: 5; color: #dfe2e8; font: .72rem var(--lb-mono); text-align: right; pointer-events: none; }
+.iov-scale i { display: block; height: 3px; margin-top: 4px; margin-left: auto; background: #fff; box-shadow: 0 0 3px #000; }
+.iov-legend { display: flex; align-items: center; gap: .6rem; margin-top: .7rem; font-size: .78rem; color: var(--lb-text-3); flex-wrap: wrap; }
+.iov-legend .bar { flex: 0 1 16rem; height: 10px; border-radius: 2px; background: linear-gradient(90deg, #000 0%, #1f0200 20%, #4d0300 32%, #8c0a00 45%, #d92e00 60%, #ff6b0a 70%, #ff991f 78%, #ffc752 85%, #ffeb9e 92%, #fffff0 100%); border: 1px solid var(--lb-line-2); }
+.iov-legend .bar.linear { background: linear-gradient(90deg, #000, #fff); }
+.iov-credit { margin-top: .55rem; font-size: .8rem; color: var(--lb-text-3); }
+.iov-side { display: grid; gap: 1rem; }
+.iov-box { border-top: 1px solid var(--lb-line-2); padding-top: .8rem; }
+.iov-box h2 { font: 600 .72rem/1.3 var(--lb-sans); letter-spacing: .07em; text-transform: uppercase; color: var(--lb-text-3); margin-bottom: .55rem; }
+.iov-ctl { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .35rem .6rem; font-size: .86rem; color: var(--lb-text-2); margin-bottom: .55rem; }
+.iov-ctl select { grid-column: 1 / -1; border: 1px solid var(--lb-line-2); border-radius: 5px; padding: .4rem; color: var(--lb-text); background: var(--lb-night-3); font: inherit; }
+.iov-ctl input[type=range] { grid-column: 1 / -1; width: 100%; accent-color: var(--lb-gold); }
+.iov-ctl output { font: .75rem var(--lb-mono); color: var(--lb-text-3); }
+.iov-check { display: flex; align-items: center; gap: .5rem; font-size: .86rem; color: var(--lb-text-2); margin: .3rem 0; cursor: pointer; }
+.iov-check input { accent-color: var(--lb-gold); width: 1rem; height: 1rem; }
+.iov-tour { display: grid; gap: .35rem; list-style: none; padding: 0; margin: 0; }
+.iov-tour button { width: 100%; display: grid; grid-template-columns: 1.6rem 1fr; gap: .1rem .5rem; text-align: left; padding: .45rem .55rem; border-radius: 6px; border: 1px solid transparent; background: transparent; color: var(--lb-text-2); font: .86rem/1.3 var(--lb-sans); cursor: pointer; }
+.iov-tour button b { grid-row: span 2; display: grid; place-items: center; width: 1.45rem; height: 1.45rem; border-radius: 50%; border: 1px solid var(--lb-line-2); font: 600 .72rem var(--lb-mono); color: var(--lb-text-3); }
+.iov-tour button small { color: var(--lb-text-3); font-size: .74rem; }
+.iov-tour button:hover { background: rgba(255,255,255,.05); color: #fff; }
+.iov-tour button[aria-pressed="true"] { border-color: var(--lb-line-2); background: rgba(242,200,121,.08); color: #fff; }
+.iov-tour button[aria-pressed="true"] b { border-color: var(--lb-gold); color: var(--lb-gold); }
+.iov-card { margin-top: .9rem; border-left: 2px solid var(--lb-gold); padding: .2rem 0 .2rem .9rem; max-width: 60rem; }
+.iov-card h3 { font-size: 1.05rem; color: #fff; }
+.iov-card .where { font: .75rem var(--lb-mono); color: var(--lb-text-3); margin-top: .15rem; }
+.iov-card p { margin-top: .45rem; color: var(--lb-text-2); font-size: .95rem; line-height: 1.62; }
+.iov-tour-nav { display: flex; gap: .45rem; margin-top: .65rem; }
+.iov-help { font-size: .78rem; color: var(--lb-text-3); line-height: 1.5; }
+.iov-noscript img { width: 100%; max-width: 900px; display: block; margin: 0 auto; }
+@media (max-width: 980px) {
+  .iov { grid-template-columns: minmax(0, 1fr); }
+  .iov-side { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .iov-side { grid-template-columns: minmax(0, 1fr); }
+  .iov-readout { font-size: .66rem; }
+  .iov-modes .pill { padding: .45rem .7rem; font-size: .8rem; }
+}
+
+/* Story figures */
+.io-fig { margin: 1.4rem 0 0; }
+.io-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--lb-line); border-radius: var(--lb-radius); background: #000; }
+.io-fig figcaption { margin-top: .55rem; font-size: .84rem; line-height: 1.55; color: var(--lb-text-3); }
+.io-fig figcaption strong { color: var(--lb-text-2); }
+.io-fig.wide { width: min(64rem, calc(100vw - 2 * var(--lb-pad))); margin-left: 50%; transform: translateX(-50%); }
+.io-split { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.3rem; align-items: start; margin-top: 1.4rem; }
+.io-split .io-fig { margin: 0; }
+.io-split p { margin: 0 !important; }
+.io-split p + p { margin-top: 1rem !important; }
+.io-steps { counter-reset: step; list-style: none; padding: 0; margin: 1.2rem 0 0; }
+.io-steps > li { counter-increment: step; position: relative; padding-left: 2.4rem; margin-top: 1.6rem; }
+.io-steps > li::before { content: counter(step); position: absolute; left: 0; top: .05rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 1px solid var(--lb-gold); color: var(--lb-gold); display: grid; place-items: center; font: 600 .78rem var(--lb-mono); }
+.io-steps h3 { color: #fff; }
+.io-steps p { margin-top: .4rem; }
+.io-table { overflow-x: auto; margin-top: .6rem; }
+.io-table table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .86rem; }
+.io-table th, .io-table td { text-align: left; padding: .45rem .4rem; border-bottom: 1px solid var(--lb-line); color: var(--lb-text-2); font-variant-numeric: tabular-nums; vertical-align: top; }
+.io-table th { color: var(--lb-text-3); font-weight: 600; font-size: .76rem; text-transform: uppercase; letter-spacing: .05em; }
+.io-note { margin-top: 1.2rem; padding: .85rem 1rem; border: 1px solid var(--lb-line-2); border-left: 3px solid var(--lb-gold); border-radius: var(--lb-radius); background: rgba(242,200,121,.04); }
+.io-note p { margin: 0 !important; font-size: .95rem; }
+.io-note p + p { margin-top: .6rem !important; }
+.io-downloads { padding-left: 1.15rem; color: var(--lb-text-2); }
+.io-downloads li + li { margin-top: .35rem; }
+.story-body ul.io-list { padding-left: 1.15rem; color: var(--lb-text-2); line-height: 1.65; }
+.story-body ul.io-list li + li { margin-top: .4rem; }
+@media (max-width: 620px) { .io-split { grid-template-columns: 6.5rem minmax(0, 1fr); gap: .9rem; } }
+.iov-mark.active circle.halo { stroke-opacity: 0; }
+.iov-mark.active circle:not(.halo) { stroke-opacity: .55; stroke-dasharray: 6 5; }
+.iov-marks.compact .name { display: none; }

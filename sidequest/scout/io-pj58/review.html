@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Io · PJ58 JunoCam + JIRAM · Phase 1 review</title>
+  <style>
+    :root { color-scheme: dark; font: 15px system-ui, sans-serif; background: #07090d; color: #e9edf2; }
+    body { margin: 0 auto; max-width: 1180px; padding: 20px; }
+    h1 { font: 400 2.1rem Georgia, serif; margin: 0 0 .2rem; }
+    p, label, figcaption { color: #a9b4c2; }
+    .bar { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: center; margin: 1rem 0 .7rem; }
+    button { color: inherit; background: #182230; border: 1px solid #45546a; border-radius: 5px; padding: .5rem .8rem; font: inherit; cursor: pointer; }
+    button[aria-pressed="true"] { color: #10161f; background: #ffcf8a; }
+    select, input { accent-color: #ff9b3d; }
+    .stage { position: relative; background: #000; }
+    canvas { width: 100%; height: auto; display: block; image-rendering: auto; }
+    figcaption { font-size: .82rem; line-height: 1.5; }
+    #ramp { height: 10px; border-radius: 3px; width: 220px; }
+  </style>
+</head>
+<body>
+  <h1>Io · lava lakes at the terminator</h1>
+  <p>Juno PJ58, 2024-02-03 17:50–17:56 UTC. JunoCam 58C00029 and 12 JIRAM M-band frames on one SPICE-registered orthographic grid at 2.5 km/px. Phase 1 review only.</p>
+  <div class="bar" role="group" aria-label="Layers">
+    <button type="button" data-mode="optical">JunoCam optical</button>
+    <button type="button" data-mode="thermal">JIRAM 4.78 µm</button>
+    <button type="button" data-mode="fused" aria-pressed="true">Fused</button>
+    <label>Thermal opacity <input id="opacity" type="range" min="0" max="100" value="100"></label>
+    <label><input id="swath" type="checkbox"> Show area without JIRAM data</label>
+  </div>
+  <div class="bar" role="group" aria-label="Thermal ramp">
+    <label>Ramp <select id="palette">
+      <option value="magma">Magma (red → orange → white-gold)</option><option value="white">White hot</option><option value="cyan">Cyan contrast</option>
+    </select></label>
+    <span id="ramp" aria-hidden="true"></span>
+    <label>Low <input id="lo" type="range" min="-250" max="-50" value="-182"> <output id="loV"></output></label>
+    <label>High <input id="hi" type="range" min="-100" max="60" value="0"> <output id="hiV"></output></label>
+    <label>Roll-in <input id="soft" type="range" min="0" max="60" value="25"> <output id="softV"></output></label>
+  </div>
+  <div class="stage"><canvas id="view" width="1600" height="1600" aria-label="Io composite"></canvas></div>
+  <figcaption>Optical: JunoCam RDR DN with equal filter weights (the RDR scales each filter so a white surface reads 10,000 DN, so this is the calibrated white balance); asinh display stretch; native 7.7 km/px, oversampled. RED clips at 1,551 DN on 11% of the bright day side; those cells are rebuilt from GREEN × the local RED/GREEN ratio. Thermal: cleaned JIRAM RDR M-band radiance on a log scale from Low to High (W m⁻² sr⁻¹); hotter is white-hot. The ramp rises with a smoothstep over its lowest Roll-in fraction instead of a hard floor. Loki's ring spans about 0.1–0.66 W m⁻² sr⁻¹. JIRAM saw only the outlined diagonal swath (≈13% of the disc); the rest of the disc has no thermal data, not an absence of heat. Data: NASA/JPL-Caltech/SwRI/MSSS (JunoCam); NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM.</figcaption>
+  <script>
+    const ramps = {
+      magma: [[0,[0,0,0]],[.2,[31,3,0]],[.32,[77,5,0]],[.45,[140,10,0]],[.6,[217,46,0]],[.7,[255,107,10]],[.78,[255,153,31]],[.85,[255,199,82]],[.92,[255,235,158]],[1,[255,255,240]]],
+      white: [[0,[0,0,0]],[1,[255,255,255]]],
+      cyan: [[0,[0,0,0]],[.4,[0,120,160]],[.8,[90,230,255]],[1,[240,255,255]]],
+    };
+    const load = (src) => new Promise((ok, fail) => { const i = new Image(); i.onload = () => ok(i); i.onerror = fail; i.src = src; });
+    const canvas = document.getElementById("view"), ctx = canvas.getContext("2d");
+    const $ = (id) => document.getElementById(id);
+    let mode = "fused", opt, heat, mask;
+    function pixels(img) {
+      const c = document.createElement("canvas"); c.width = img.width; c.height = img.height;
+      const x = c.getContext("2d", { colorSpace: "srgb" }); x.drawImage(img, 0, 0); return x.getImageData(0, 0, img.width, img.height).data;
+    }
+    function lut(name) {
+      const stops = ramps[name], out = new Uint8ClampedArray(1024 * 3);
+      for (let i = 0; i < 1024; i++) {
+        const t = i / 1023; let k = 0; while (k < stops.length - 2 && t > stops[k + 1][0]) k++;
+        const [t0, a] = stops[k], [t1, b] = stops[k + 1], f = Math.min(1, Math.max(0, (t - t0) / (t1 - t0)));
+        for (let c = 0; c < 3; c++) out[i * 3 + c] = a[c] + (b[c] - a[c]) * f;
+      }
+      return out;
+    }
+    function draw() {
+      const palette = $("palette").value, table = lut(palette);
+      $("ramp").style.background = "linear-gradient(90deg," + ramps[palette].map(([t, c]) => `rgb(${c}) ${t * 100}%`).join(",") + ")";
+      let lo = +$("lo").value / 100, hi = +$("hi").value / 100; if (hi <= lo + 0.1) hi = lo + 0.1;
+      const soft = +$("soft").value / 100;
+      $("loV").value = (10 ** lo).toPrecision(2); $("hiV").value = (10 ** hi).toPrecision(2); $("softV").value = Math.round(soft * 100) + "%";
+      const alpha = $("opacity").value / 100, showSwath = $("swath").checked;
+      const out = ctx.createImageData(1600, 1600), d = out.data;
+      for (let p = 0; p < d.length; p += 4) {
+        const o = mode === "thermal" ? [0, 0, 0] : [opt[p], opt[p + 1], opt[p + 2]];
+        let v = 0;
+        if (heat[p + 2] > 0) {
+          const lg = ((heat[p] * 256 + heat[p + 1]) / 65535) * 3.1 - 2.5;     // log10 W m-2 sr-1
+          const x = Math.min(1, Math.max(0, (lg - lo) / (hi - lo)));
+          const s = soft > 0 ? Math.min(1, x / soft) : 1;
+          v = x * s * s * (3 - 2 * s);
+        }
+        const k = Math.round(v * 1023) * 3, a = mode === "optical" ? 0 : alpha;
+        for (let c = 0; c < 3; c++) {
+          const h = table[k + c] * a;
+          d[p + c] = 255 - (255 - o[c]) * (255 - h) / 255;
+        }
+        if (showSwath && mask[p] > 0 && mode !== "optical") { d[p] = d[p] * .55 + 20; d[p + 1] = d[p + 1] * .55 + 28; d[p + 2] = d[p + 2] * .55 + 52; }
+        d[p + 3] = 255;
+      }
+      ctx.putImageData(out, 0, 0);
+    }
+    Promise.all([load("optical.webp"), load("thermal-log.png"), load("no-jiram-mask.png")]).then(([a, b, c]) => {
+      opt = pixels(a); heat = pixels(b); mask = pixels(c); draw();
+    });
+    for (const b of document.querySelectorAll("[data-mode]")) b.addEventListener("click", () => {
+      mode = b.dataset.mode;
+      for (const x of document.querySelectorAll("[data-mode]")) x.setAttribute("aria-pressed", x === b);
+      draw();
+    });
+    for (const id of ["opacity", "palette", "swath", "lo", "hi", "soft"]) $(id).addEventListener("input", draw);
+  </script>
+</body>
+</html>

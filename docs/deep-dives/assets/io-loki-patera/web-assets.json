@@ -1,0 +1,42 @@
+{
+ "final_render": "io-loki-patera-web.png",
+ "grid": {
+  "size": 1600,
+  "km_per_px": 2.5,
+  "center_lat": 9.86770402011411,
+  "center_lon_w": 334.67902107105135,
+  "radius_km_for_lonlat": 1821.5
+ },
+ "visible_layer": {
+  "method": "final render outside JIRAM footprint; inside, JunoCam-only optical through per-channel tone curve fitted to the final",
+  "footprint_rule": "M > 0.008 W m-2 sr-1 dilated 3 px",
+  "footprint_px": 38383,
+  "fit_rms_rgb": [
+   0.006591087207198143,
+   0.006016639526933432,
+   0.005658652167767286
+  ]
+ },
+ "credit_rows_replaced_from": 1512,
+ "radiance_png": {
+  "encoding": "R=hi byte, G=lo byte of round((log10 M + 2.5)/3.1*65535); B=255 where sampled",
+  "log10_range": [
+   -2.5,
+   0.6
+  ]
+ },
+ "thermal_ramp": {
+  "log10_range": [
+   -1.8239087409443189,
+   0.0
+  ],
+  "rollin": 0.25
+ },
+ "junocam_raw_rows": [
+  600,
+  3200,
+  700,
+  1300
+ ],
+ "jiram_coverage_fraction_of_disk": 0.12648911956367928
+}

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07080b">
+<title>Io · Loki Patera · A lava lake at the edge of night · Project Lookback</title>
+<meta name="description" content="Juno's JunoCam and JIRAM caught Jupiter's moon Io half lit on February 3, 2024 (Perijove 58). Fused on one SPICE-registered 2.5 km/px globe, Loki Patera's lava glows on the sunlit surface.">
+<link rel="canonical" href="https://junovhs.github.io/gravscope/deep-dives/io-loki-patera.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Project Lookback">
+<meta property="og:title" content="A lava lake at the edge of night · Io · Loki Patera">
+<meta property="og:description" content="Visible light and heat from the same Juno flyby, registered on one globe: Loki Patera glows on half-lit Io.">
+<meta property="og:url" content="https://junovhs.github.io/gravscope/deep-dives/io-loki-patera.html">
+<meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/io-loki-patera/og-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A lava lake at the edge of night · Project Lookback">
+<meta name="twitter:description" content="Juno saw Io's biggest lava lake in sunlight and in heat within the same six seconds.">
+<meta name="twitter:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/io-loki-patera/og-1200.jpg">
+<link rel="stylesheet" href="../gs.css?v=20261206f">
+<link rel="stylesheet" href="io-loki-patera.css">
+<script src="io-loki-patera.js" defer></script>
+</head>
+<body class="gs">
+<!-- gs:mast:start story -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+ <div class="mast-inner">
+  <a class="wordmark" href="../" aria-label="Project Lookback home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
+  <nav class="links" aria-label="Primary"><a href="../case-studies.html">Cosmic 100</a><a href="../live-search.html">Lens Search</a><a href="../gallery.html">Images</a><a href="../lightfield/">Lightfield</a><a href="../about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
+ </div>
+</header>
+<!-- gs:mast:end -->
+<main id="main">
+<header class="wrap story-head">
+ <span class="kicker">Io · Loki Patera · Juno Perijove 58</span>
+ <h1>A lava lake at the edge of night</h1>
+ <p class="lede">On February 3, 2024, NASA’s Juno spacecraft swept past Io, the most volcanic world in the Solar System. Six minutes after skimming 1,500 km above the surface, it looked back at a moon split exactly in half by sunlight. Two of Juno’s instruments, a colour camera and an infrared imager, recorded Io’s biggest lava lake within the same six seconds. Put the two views together and the lava glows straight through the sunlit landscape.</p>
+</header>
+
+<section class="iov-wrap" aria-labelledby="viewer-title">
+ <h2 id="viewer-title" class="wrap" style="position:absolute;left:-9999px">Interactive view of Io</h2>
+ <div class="iov" id="iov">
+  <div class="iov-main">
+   <div class="iov-modes" role="group" aria-label="Choose a view" data-live hidden>
+    <button class="pill" type="button" data-mode="fused" aria-pressed="true">Fused</button>
+    <button class="pill" type="button" data-mode="visible" aria-pressed="false">Visible light</button>
+    <button class="pill" type="button" data-mode="heat" aria-pressed="false">Heat only</button>
+    <button class="pill" type="button" data-mode="raw" aria-pressed="false">Raw radiance</button>
+    <button class="pill" type="button" data-mode="swipe" aria-pressed="false">Swipe</button>
+   </div>
+   <div class="iov-stage" tabindex="0" role="application" aria-roledescription="zoomable image" aria-label="Io seen by Juno. Drag to pan, scroll or pinch to zoom, use plus and minus keys to zoom, arrow keys to pan and zero to reset.">
+    <div class="iov-world">
+     <img class="iov-base" src="assets/io-loki-patera/fused.webp" width="1600" height="1600" alt="Io half lit by the Sun. On the sunlit right, pale sulfur plains and dark volcanic pits; near the centre right, the horseshoe of Loki Patera glows orange. The left half is faintly lit by Jupiter, with a bright hotspot near the lower left." fetchpriority="high" draggable="false">
+     <img class="iov-heat" alt="" hidden draggable="false">
+     <div class="iov-swipe-top" hidden><img alt="" draggable="false"></div>
+     <img class="iov-swath" src="assets/io-loki-patera/swath.png" alt="" hidden draggable="false">
+     <svg class="iov-marks" viewBox="0 0 1600 1600" aria-label="Callouts"></svg>
+    </div>
+    <div class="iov-swipe-labels" hidden><span>JunoCam only</span><span>Fused</span></div>
+    <div class="iov-handle" role="slider" tabindex="0" aria-label="Swipe between JunoCam only and fused" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" hidden><span>⇔</span></div>
+    <div class="iov-zoom" data-live hidden><button type="button" data-zoom="in" aria-label="Zoom in">+</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="home" aria-label="Show the whole disc">⌂</button></div>
+    <div class="iov-readout" data-live hidden>Hover or touch for latitude, longitude, sunlight and heat</div>
+    <div class="iov-scale" data-live hidden><span>500 km</span><i></i></div>
+   </div>
+   <p class="iov-help" data-live hidden><span class="iov-mode-note"></span> Drag to pan · scroll, pinch or double-click to zoom · keys + − 0 and arrows.</p>
+   <div class="iov-legend" hidden><span>JIRAM 4.78 µm radiance</span><span class="lo">0.015</span><span class="bar"></span><span class="hi">≥1 W m⁻² sr⁻¹</span></div>
+   <p class="iov-credit">Data: NASA/JPL-Caltech/SwRI/MSSS (JunoCam), ASI/INAF (JIRAM) · Processing: Spencer Nunamaker / Gravscope. North is up. Orthographic view centred on 9.9°N 334.7°W, 2.5 km per pixel.</p>
+   <div class="iov-card" hidden aria-live="polite"><h3></h3><div class="where"></div><p></p>
+    <div class="iov-tour-nav"><button class="pill" type="button" data-tour="prev">‹ Previous</button><button class="pill" type="button" data-tour="next">Next ›</button></div>
+   </div>
+   <noscript><p class="iov-credit">The interactive viewer needs JavaScript. Separate layers: <a href="assets/io-loki-patera/visible.webp">JunoCam visible</a> · <a href="assets/io-loki-patera/thermal.webp">JIRAM heat</a> · <a href="assets/io-loki-patera/thermal-linear.webp">raw linear radiance</a> · <a href="assets/io-loki-patera/swath.png">JIRAM footprint</a>.</p></noscript>
+  </div>
+  <aside class="iov-side" data-live hidden aria-label="Viewer controls">
+   <div class="iov-box">
+    <h2>Tour the picture</h2>
+    <ol class="iov-tour"></ol>
+   </div>
+   <div class="iov-box">
+    <h2>Layers</h2>
+    <label class="iov-ctl">Surface
+     <select id="iov-base"><option value="final">Final render (colour + heat)</option><option value="visible">JunoCam visible only</option><option value="none">Off (black)</option></select>
+    </label>
+    <label class="iov-ctl"><span>Surface brightness</span><output id="iov-base-op-out">100%</output><input id="iov-base-op" type="range" min="0" max="100" value="100"></label>
+    <label class="iov-ctl">Heat overlay
+     <select id="iov-heat"><option value="off">Off</option><option value="magma">JIRAM, magma colours (log)</option><option value="linear">JIRAM, raw linear radiance</option></select>
+    </label>
+    <label class="iov-ctl"><span>Heat strength</span><output id="iov-heat-op-out">100%</output><input id="iov-heat-op" type="range" min="0" max="100" value="100"></label>
+    <label class="iov-check"><input id="iov-swath" type="checkbox"> Outline where JIRAM looked</label>
+    <label class="iov-check"><input id="iov-labels" type="checkbox" checked> Callout markers</label>
+   </div>
+  </aside>
+ </div>
+ <script type="application/json" id="iov-tour-data">[
+  {"short":"Loki Patera","kind":"Lava lake","x":1107,"y":745,"r":62,"zoom":5,"title":"Loki Patera, Io’s largest lava lake","where":"13.0°N 308.8°W · Sun about 21° up","text":"In visible light Loki is a dark horseshoe with a pale island in the middle. In heat, the horseshoe lights up and the island stays dark. The two instruments agree to within about 7.5 km. Switch to Heat only to see the lava by itself. The northern part of the floor is brighter in infrared than the south: a median of 0.47 against 0.34 W m⁻² sr⁻¹."},
+  {"short":"Dawn on the mountains","kind":"Terminator","x":855,"y":398,"r":46,"zoom":5,"title":"Mountains at sunrise","where":"About 43°N 329°W · Sun about 3° up","text":"Along the terminator it is sunrise on Io. With the Sun barely above the horizon, even modest relief throws long shadows to the west. This is the low, raking light that makes a half-lit moon look three-dimensional."},
+  {"short":"A summit in first light","left":true,"kind":"Terminator","x":826,"y":726,"r":24,"zoom":6,"title":"A summit catching the Sun before the ground does","where":"About 15.7°N 332.6°W · Sun about 2° below the horizon at ground level","text":"This bright patch sits just on the night side of the terminator. The plains around it are still dark, but something here stands tall enough to catch sunlight already. Its bright face points toward the Sun, to the east."},
+  {"short":"Hotspots at the sunrise line","kind":"Heat","x":905,"y":910,"r":58,"zoom":5,"title":"Two small hotspots on the terminator","where":"2.0°N 323.5°W and 0.0°N 329.4°W","text":"JIRAM picks out two compact warm spots right where the Sun is rising. The eastern spot lies at the catalogued position of Tol-Ava Patera and peaks at 0.32 W m⁻² sr⁻¹. The western spot peaks at 0.58, and the IAU gazetteer lists no named feature within 4° of it. Each spans only a few 2.5-km pixels."},
+  {"short":"Near Horus Patera","kind":"Heat · night","x":798,"y":1019,"r":22,"zoom":6,"title":"A hotspot just past sunset line","where":"7.7°S 334.8°W · Sun about 5° below the horizon","text":"This hotspot sits on the night side, about 110 km from the centre of the 165-km Horus Patera. Its peak of 0.91 W m⁻² sr⁻¹ makes it a few times brighter than the terminator spots. The match to Horus is by position only."},
+  {"short":"Uta Patera, burning in the dark","kind":"Heat · night","x":353,"y":1283,"r":28,"zoom":6,"title":"The brightest fire on the night side","where":"35.6°S 23.4°W · Sun 44° below the horizon","text":"Deep in Io’s night, this is the hottest thing JIRAM saw on the pass. Twelve of its pixels reach about 3.3–3.4 W m⁻² sr⁻¹, which is at the top of the instrument’s range, so the true peak may be higher. Its position matches Uta Patera (35.9°S 22.4°W in the IAU gazetteer). A second night-side spot farther southwest (43.5°S 53.0°W, peak 2.4) has no named feature within 4°."},
+  {"short":"Daedalus Patera","left":true,"kind":"Heat · day","x":1394,"y":624,"r":26,"zoom":6,"title":"A hot spot in full daylight","where":"18.4°N 274.9°W · Sun about 52° up","text":"Near the right edge of the swath, JIRAM finds a source peaking at 3.1 W m⁻² sr⁻¹, at the catalogued position of the 75-km Daedalus Patera. Reflected sunlight is much fainter than that at 4.78 µm, so this compact signal is volcanic heat."},
+  {"short":"Jupiter-shine","left":true,"kind":"Night side","x":430,"y":700,"r":140,"zoom":2.2,"title":"A night side lit by Jupiter","where":"Night hemisphere · no direct sunlight","text":"Sunlight that bounces off Jupiter’s clouds lights Io’s night side very faintly, much as earthshine lights the dark part of a crescent Moon. JunoCam was sensitive enough to record surface markings in that light. The brightness here is stretched a long way: in JunoCam’s green channel the night side is about 37 times dimmer than the sunlit plains."},
+  {"short":"Where JIRAM looked","kind":"Coverage","x":800,"y":800,"zoom":1,"mode":"heat","nomark":true,"title":"Heat was measured only in this stripe","where":"12 frames · 17:50:36–17:56:12 UTC · 12.6% of the disc","text":"Juno was moving so fast and so close that JIRAM’s twelve frames cover a single diagonal stripe across the disc. Outside the outline there is no thermal data at all. Those dark areas are unmeasured, not cold, and Io certainly has volcanoes there that this pass did not record."}
+ ]</script>
+</section>
+
+<div class="wrap">
+ <dl class="quick">
+  <div><dt>Closest pass</dt><dd>1,510 km</dd><dd>17:48:40 UTC, from SPICE</dd></div>
+  <div><dt>Heat image detail</dt><dd>2.3–2.9 km/px</dd><dd>About 5–8× finer than NASA’s 2023 composite</dd></div>
+  <div><dt>Loki’s glowing floor</dt><dd>~22,000–29,000 km²</dd><dd>Larger than Lake Ontario</dd></div>
+  <div><dt>Thermal coverage</dt><dd>12.6% of the disc</dd><dd>One diagonal swath</dd></div>
+ </dl>
+</div>
+
+<article class="story-body">
+ <section id="moment">
+  <h2>Two instruments, one spinning spacecraft</h2>
+  <p>Juno spins twice a minute, so its instruments watch the sky sweep past rather than pointing at a target. JunoCam builds a colour picture strip by strip: it fires thin red, green and blue “framelets” as each rotation carries Io through its view. JIRAM, the Jovian Infrared Auroral Mapper, takes quick 2-millisecond infrared snapshots and uses a small mirror to cancel the spin.</p>
+  <p>JunoCam’s image began at 17:54:36.7 UTC and took six seconds to build. JIRAM’s snapshot of Loki Patera came at 17:54:40.6 UTC, inside that same window. Juno was then about 9,600 km above Io and climbing, six minutes after its closest pass of 1,510 km. At that distance a JunoCam pixel spans about 7.7 km of ground, and a JIRAM pixel about 2.5 km.</p>
+  <details>
+   <summary>Flyby geometry and products</summary>
+   <p>JunoCam RDR <code>JNCR_2024034_58C00029_V01</code>: 17:54:36.668–17:54:42.604 UTC, 19.2 ms exposures, interframe delay 0.371 s. JIRAM image RDRs <code>JIR_IMG_RDR_2024034T*</code>: 12 M-band frames with label start times 17:50:36–17:56:12 UTC, 0.002 s exposure. The file names run about 3 s later than the label start times, and the geometry uses the label times. Loki falls in the frames that start at 17:54:10.6 and 17:54:40.6. The closest approach of 1,510 km altitude at 17:48:40 UTC comes from the reconstructed Juno SPK above a 1,821.5 km mean radius. Subsolar point: 3.1°N 239.4°W. Sub-spacecraft point: 9.8°N 334.8°W. Phase angle: about 94°. <a href="assets/io-loki-patera/receipt.json">Full receipt with SHA-256 hashes for all 103 input files</a>.</p>
+  </details>
+ </section>
+
+ <section id="seeing">
+  <h2>What you are looking at</h2>
+  <p>The Sun is off to the right, so the right half of Io is in daylight. Io’s surface is coated in sulfur and sulfur dioxide frost, which give it those pale ivory, ochre and faintly greenish tones. Dark spots are volcanic pits called <i>paterae</i>, many floored with fresh, dark lava.</p>
+  <p>Down the middle runs the terminator, the line between day and night, and here it is sunrise. With the Sun grazing the horizon, small hills and mesas cast long shadows (<a href="#" data-goto=":2">stop 2 in the viewer</a>), and one summit is already in sunlight while the ground around it is still dark (<a href="#" data-goto=":3">stop 3</a>).</p>
+  <p>The left half is not completely black. Jupiter fills a huge part of Io’s sky, and sunlight reflected from its clouds gives the night side a faint glow called Jupiter-shine. We stretched those dim pixels so you can see surface markings in that borrowed light (<a href="#" data-goto=":8">stop 8</a>).</p>
+ </section>
+
+ <section id="loki">
+  <h2>Loki Patera: a lava lake the size of a small country</h2>
+  <p>Loki Patera is the largest volcanic depression on Io. NASA describes it as about 200 km long, and the IAU gazetteer lists it at 227 km across. For decades it has been one of the most powerful volcanoes in the Solar System. Galileo-era measurements put its long-term average output near 10 trillion watts, roughly a tenth of all the heat escaping from Io’s volcanoes (<a href="https://ui.adsabs.harvard.edu/abs/2012Icar..219..701V">Veeder et al. 2012</a>).</p>
+  <p>Most of the time Loki behaves like a giant lava lake. A thin crust cools and darkens on top of molten rock and every so often founders and sinks, renewing the surface. In December 2023 and February 2024 JunoCam caught sunlight glinting off part of the lake. Juno’s principal investigator said the reflection suggests parts of the surface are “as smooth as glass” (<a href="https://www.jpl.nasa.gov/news/nasas-juno-gives-aerial-views-of-mountain-lava-lake-on-io">NASA/JPL, April 2024</a>).</p>
+  <p>The JIRAM team’s analysis of these flybys traced a band of heating moving across the lake at about 2–3 km per day, possibly a resurfacing wave. It also showed that the small islands inside the lake have stayed in the same places for at least 45 years, since Voyager 1 first imaged them (<a href="https://arxiv.org/abs/2410.10686">Mura et al. 2024, preprint</a>).</p>
+  <figure class="io-fig wide">
+   <img src="assets/io-loki-patera/process/loki-closeup.webp" width="1824" height="600" loading="lazy" alt="Three panels of Loki Patera: JunoCam shows a dark horseshoe around a pale island; JIRAM shows the same horseshoe glowing orange with a dark hole; the fused panel shows the glow sitting exactly on the dark lava.">
+   <figcaption><strong>The same lake, three ways.</strong> Left: JunoCam visible light. Centre: JIRAM 4.78 µm heat alone, with the swath edge outlined. Right: the two combined. Each panel is about 375 km across on the 2.5 km/px grid. The cool central island leaves a hole in the glow exactly where JunoCam sees the pale island.</figcaption>
+  </figure>
+  <p>In our map the glowing part of Loki’s floor covers roughly 22,000 to 29,000 square kilometres, depending on where you draw its edge. That is larger than Lake Ontario’s 18,960 km². The infrared is not uniform. The northern and western parts of the horseshoe shine brighter than the south. A brighter 4.78 µm signal means hotter crust, a larger exposed fraction of molten lava, or both. That pattern fits a lake whose surface is renewed in stages rather than all at once.</p>
+  <details>
+   <summary>Loki’s radiance in this map</summary>
+   <p>Pixels connected to Loki with M-band radiance above 0.04 W m⁻² sr⁻¹: 3,560 grid pixels, or 22,250 km² as projected. Corrected for the viewing angle that becomes 24,700 km², with a range of 22,100–28,700 km² for edge thresholds of 0.15–0.02 W m⁻² sr⁻¹. The 5th, 50th and 95th percentiles are 0.07, 0.38 and 0.57 W m⁻² sr⁻¹, and the 99th percentile is 0.67. Nine pixels exceed 1.0 and one exceeds 3.0, near the instrument ceiling of about 3.4. The northern half has a median of 0.47 and the southern half 0.34. The area includes the 2.5-km footprint blur of the lake rim and excludes the cool island. JIRAM frame edges clip part of Loki in both frames. Lake Ontario: 18,960 km² (<a href="https://apps.glerl.noaa.gov/coastwatch/webdata/statistic/physical.html">NOAA GLERL</a>). Radiance is not temperature: converting it needs an emissivity and the hot-area fraction within each pixel, which we do not model.</p>
+  </details>
+  <p><a href="#" data-goto="heat:1">See Loki’s heat by itself in the viewer</a>, or switch to <a href="#" data-goto="raw:1">raw radiance</a> to see how little else on Io rivals it on a linear scale.</p>
+ </section>
+
+ <section id="other-fires">
+  <h2>Other fires along the stripe</h2>
+  <p>Loki is not alone. In the narrow band JIRAM covered, it also picked up a handful of smaller hotspots. Two sit right on the sunrise line, one in full daylight near the right-hand limb, and two burn on the night side. The brightest of them all is in the dark, at the catalogued position of Uta Patera in the lower left (<a href="#" data-goto=":6">stop 6</a>). It is so bright that a dozen of its pixels reach the top of JIRAM’s measurable range.</p>
+  <details>
+   <summary>Hotspot positions and name matches</summary>
+   <div class="io-table" tabindex="0" role="region" aria-label="JIRAM hotspots in the PJ58 swath">
+    <table>
+     <thead><tr><th>Position (peak pixel)</th><th>Peak radiance</th><th>Lighting</th><th>Nearest named feature (IAU)</th></tr></thead>
+     <tbody>
+      <tr><td>13.4°N 311.5°W</td><td>3.25 (1 px)</td><td>Day, Sun ~21° up</td><td><a href="https://planetarynames.wr.usgs.gov/Feature/3459">Loki Patera</a>, 13.0°N 308.8°W</td></tr>
+      <tr><td>18.4°N 274.9°W</td><td>3.13</td><td>Day, ~52° up</td><td><a href="https://planetarynames.wr.usgs.gov/Feature/1382">Daedalus Patera</a>, 19.5°N 274.3°W</td></tr>
+      <tr><td>1.8°N 323.4°W</td><td>0.32</td><td>Sunrise, ~7° up</td><td><a href="https://planetarynames.wr.usgs.gov/Feature/6048">Tol-Ava Patera</a>, 1.75°N 322.0°W</td></tr>
+      <tr><td>0.0°N 329.4°W</td><td>0.58</td><td>Sunrise, ~0°</td><td>None within 4°</td></tr>
+      <tr><td>7.7°S 334.8°W</td><td>0.91</td><td>Night, ~5° below</td><td><a href="https://planetarynames.wr.usgs.gov/Feature/2560">Horus Patera</a>, 9.9°S 337.4°W, about 110 km away</td></tr>
+      <tr><td>35.6°S 23.4°W</td><td>3.38 (12 px ≥ 3.3)</td><td>Night, ~44° below</td><td><a href="https://planetarynames.wr.usgs.gov/Feature/6254">Uta Patera</a>, 35.9°S 22.4°W</td></tr>
+      <tr><td>43.5°S 53.0°W</td><td>2.36</td><td>Night, ~49° below</td><td>None within 4°. The nearest is Laki-oi Patera at 40.0°S 58.4°W</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <p>Radiance is in W m⁻² sr⁻¹ at 4.78 µm, measured on the cleaned, reprojected grid. Hotspots are connected regions above 0.04, and the 2.5 km/px resampling spreads each detector pixel over neighbouring grid pixels. Name matches are by position only, against the <a href="https://planetarynames.wr.usgs.gov/">USGS Gazetteer of Planetary Nomenclature</a> (west longitudes). Our map registration is good to a few kilometres near Loki, but its accuracy elsewhere has not been independently checked. Values near 3.4 are at JIRAM’s apparent ceiling: frame 17:50:36 has a 76-pixel plateau at 3.416.</p>
+  </details>
+ </section>
+
+ <section id="swath">
+  <h2>Why the heat is only a stripe</h2>
+  <p>The most important caveat about this picture is about coverage. Juno was so close and moving so fast that JIRAM’s twelve frames cover only a single diagonal stripe, about 13% of the visible disc. Everywhere outside that stripe there is simply no heat measurement. The night side is not cold or quiet there. Io has more than 400 active volcanoes, and this pass did not record most of the ones facing Juno.</p>
+  <figure class="io-fig">
+   <img src="assets/io-loki-patera/process/swath-build.webp" width="1000" height="1000" loading="lazy" alt="Io's disc darkened, with twelve coloured rectangles stepping diagonally from lower left to upper right, each labelled with its capture time from 17:50:36 to 17:56:12 UTC.">
+   <figcaption><strong>Twelve snapshots, one stripe.</strong> Each colour is one JIRAM M-band frame, labelled with its start time. Where frames overlap, a sample more than 4σ and 20% brighter than the dimmest overlapping sample is rejected as stray light. The thin vertical seams are masked detector columns.</figcaption>
+  </figure>
+  <p>You can draw this outline over any view in the viewer: tick <a href="#" data-goto="heat:9"><b>Outline where JIRAM looked</b></a>.</p>
+ </section>
+
+ <section id="how">
+  <h2>How we put it together</h2>
+  <p>Neither instrument produces a picture you can simply lay on top of the other. JunoCam’s raw product is a long strip of framelets. JIRAM’s files carry no information about where they point. Here is how the pieces went from raw archive files to one globe, using only public data and NASA’s navigation records.</p>
+  <ol class="io-steps">
+   <li>
+    <h3>Start from the raw strips</h3>
+    <div class="io-split">
+     <figure class="io-fig"><img src="assets/io-loki-patera/process/junocam-raw-strip.webp" width="300" height="1300" loading="lazy" alt="A tall grey strip with Io repeated in slightly offset bands, each band a separate framelet."><figcaption>Raw JunoCam strip, crop.</figcaption></figure>
+     <div>
+      <p>This is what JunoCam actually sends home: a strip about 1,648 pixels wide and 6,144 tall. Each band is a 128-pixel-high framelet taken through the blue, green or red filter as the spacecraft rotated. Io appears again and again, shifted a little each time. Nothing here is rotated, aligned or coloured yet.</p>
+      <p>JIRAM’s raw frames (below) are tiny 432 × 128-pixel infrared snapshots, already calibrated to physical radiance by the instrument team. Loki is the bright ring in the 17:54:10 and 17:54:40 frames.</p>
+     </div>
+    </div>
+    <figure class="io-fig wide"><img src="assets/io-loki-patera/process/jiram-raw-frames.webp" width="1308" height="530" loading="lazy" alt="Twelve small grey infrared frames in a grid, mostly dark and speckled with noise, with Loki's bright ring in two of them and Io's limb curving across the last three."><figcaption><strong>The twelve raw JIRAM M-band frames,</strong> on a logarithmic grey scale, labelled with their start times. Note the vertical striping, the speckle and the bright smear in the first frame. Data: ASI/INAF JIRAM via the PDS Atmospheres Node.</figcaption></figure>
+   </li>
+   <li>
+    <h3>Clean the infrared frames</h3>
+    <p>JIRAM’s detector has quirks that look like features if you are not careful. Odd and even columns respond differently, by 16–22% inside Loki’s ring. Bright sources leak faint streaks along their columns. Charged particles from Jupiter’s radiation belts leave single-pixel speckles. Scattered light paints whole blocks of one frame. We corrected each effect at detector level, before any reprojection, and counted every change.</p>
+    <figure class="io-fig wide"><img src="assets/io-loki-patera/process/jiram-cleaning.webp" width="1736" height="520" loading="lazy" alt="Four grey panels: the raw Loki frame with fine vertical stripes and speckles beside its cleaned version; below, a raw frame with a stray-light block beside the cleaned version where that block is masked in blue."><figcaption><strong>Before and after,</strong> on a hard linear stretch of 0–0.06 W m⁻² sr⁻¹ so the artefacts are visible. Top: the Loki frame of 17:54:40, raw and with its column striping, smear and speckles removed. Bottom: the 17:55:41 frame, where a block of stray-light columns is masked (blue) and filled from the neighbouring frame.</figcaption></figure>
+    <details>
+     <summary>JIRAM cleaning steps</summary>
+     <ul class="io-list">
+      <li><b>Column parity.</b> The odd/even gain is solved from bright smooth pixels and the offset from cool pixels, then split symmetrically between the two parities so that the frame mean is preserved.</li>
+      <li><b>Residual column offsets.</b> Each column gets the median of its high-pass residual over cool pixels.</li>
+      <li><b>Column smear.</b> Next to bright sources, a row-windowed (±20 row) column excess is measured in cool pixels and subtracted. This removed the faint trails above Loki, about 0.01 W m⁻² sr⁻¹.</li>
+      <li><b>Isolated spikes.</b> Pixels more than 6σ and more than 25% away from their 3 × 3 median are replaced. A hot pixel is replaced only if no neighbour departs by even half as much, so real hotspots of 2 pixels or more survive.</li>
+      <li><b>Stray-light columns.</b> Columns more than 5σ high over most of the frame are masked. Where a frame has six or more of them, the whole span plus 8 columns is masked, along with weaker streaks up to 32 columns away.</li>
+     </ul>
+     <p>Per-frame counts are in the <a href="assets/io-loki-patera/receipt.json">receipt</a> under <code>jiram_cleaning</code>. Code: <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/io-pj58/jiram_clean.py">jiram_clean.py</a>.</p>
+    </details>
+   </li>
+   <li>
+    <h3>Work out exactly where each pixel looked</h3>
+    <p>Every pixel from both instruments is projected onto Io using NASA’s SPICE navigation kernels: Juno’s reconstructed trajectory and attitude, the camera models and Io’s shape. No pixel is warped by hand. The only adjustments are a handful of global numbers per instrument, each fitted to where Io’s limb falls in the images.</p>
+    <details>
+     <summary>Registration numbers</summary>
+     <p><b>Grid.</b> Orthographic, north up, centred at 9.87°N 334.68°W, 2.5 km/px, 1,600 × 1,600 pixels.</p>
+     <p><b>JunoCam.</b> NAIF instrument kernel v03 distortion with the reconstructed CK <code>juno_sc_rec_240202_240204_v01.bc</code>. Per-filter start-time trims of RED +7 ms, GREEN +9 ms and BLUE +10 ms, all within the instrument kernel’s documented ~20 ms timing jitter. Limb residual 2.36 px RMS (n = 346), about one native JunoCam pixel.</p>
+     <p><b>JIRAM.</b> The products carry no pointing. With the nominal pointing, Io’s limb never even falls inside the frames. Discrete detector axis signs were chosen by correlating the predicted sunlit disc with the observed one across 9 frames. An attitude timing offset of −0.591 s and a boresight offset were then fitted to limb crossings (n = 460). A final global boresight trim of −2 lines and +3 samples cut the JunoCam–JIRAM offset at Loki from 13.5 km to 7.5 km, with zero-shift correlation rising from 0.67 to 0.76. It raised the JIRAM limb RMS from 0.68 to 2.27 px, inside the 2.52 px leave-one-frame-out bound. <b>Caveat:</b> because Loki helped choose that trim, Loki’s 7.5 km residual is no longer an independent check of the registration.</p>
+     <p>Code: <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/io-pj58/register.py">register.py</a>, <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/io-pj58/trim.py">trim.py</a>, <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/io-pj58/reproject.py">reproject.py</a>.</p>
+    </details>
+   </li>
+   <li>
+    <h3>Get the colour right</h3>
+    <p>Our first composites had a teal cast and a red fringe along the bright limb. The cast went away once we used JunoCam’s own calibration, in which equal red, green and blue values mean white. The fringe turned out to be a saturation problem, not a timing one. On the brightest 11% of the day side the red channel had hit its ceiling while green and blue had not. We excluded those clipped red pixels and rebuilt them from the green channel, multiplied by the red-to-green ratio of nearby unclipped terrain.</p>
+    <figure class="io-fig"><img src="assets/io-loki-patera/process/red-clip-map.webp" width="1000" height="1000" loading="lazy" alt="Io's disc darkened, with a cyan region covering the brightest part of the sunlit limb on the right."><figcaption><strong>Where red was rebuilt.</strong> Cyan marks the 186,114 grid cells (11.2% of the disc) where JunoCam’s red channel reached its 1,551 DN ceiling. There the colour follows a smoothed local red/green ratio rather than measured red light.</figcaption></figure>
+   </li>
+   <li>
+    <h3>Choose how to show heat</h3>
+    <p>Loki’s ring is far brighter than everything else, so on a linear scale almost nothing else would show (try <a href="#" data-goto="raw:">Raw radiance</a>). We map radiance on a logarithmic scale from 0.015 to 1 W m⁻² sr⁻¹ through a “magma” ramp: deep red, orange, gold, then white-gold. The faintest end fades in smoothly instead of switching on at a hard threshold. Loki’s ring spans most of that ramp, so its brighter and dimmer zones stay distinct instead of saturating into one flat orange. The colours represent radiance at a single infrared wavelength. They are not a true-colour view of the lava.</p>
+    <figure class="io-fig wide"><img src="assets/io-loki-patera/process/phase1-proof.webp" width="2440" height="896" loading="lazy" alt="Three Io discs side by side: JunoCam optical, JIRAM heat on a dark disc with the swath outlined, and the fused preview."><figcaption><strong>The working proof</strong> we used to check registration and colour before the final grade: JunoCam alone, JIRAM alone with its swath outlined, and a screen-blended preview.</figcaption></figure>
+   </li>
+   <li>
+    <h3>Grade the final picture</h3>
+    <p>We packaged the calibrated colour planes and the heat layer as a project for <a href="../lightfield/">Lightfield</a>, Project Lookback’s image studio, and set the final tone and colour there. The grade changes brightness and contrast only. It does not add detail. The surface layer was resampled about 3× onto the 2.5 km grid by bilinear interpolation, so fine texture at the full zoom of the viewer is interpolation, not extra resolution.</p>
+    <details>
+     <summary>How the viewer layers were made</summary>
+     <p><b>Final render.</b> The 1,600 × 1,600 Lightfield export, with the burned-in credit bar replaced by the visible layer in the bottom 88 rows (dark night side) so that the viewer can show its own credit. <b>JunoCam visible only.</b> The final render with the JIRAM contribution removed. Inside the thermal footprint (radiance > 0.008 W m⁻² sr⁻¹, dilated 3 px) the pixels come from the JunoCam-only colour through a per-channel tone curve fitted to the final render everywhere else (RMS 0.006 on a 0–1 scale). <b>Heat layers.</b> The cleaned radiance through the magma ramp, or linear from 0 to 1 W m⁻² sr⁻¹. <b>Hover readout.</b> Radiance from a lossless 16-bit log encoding of the same map, and latitude and longitude from the grid’s orthographic definition. <a href="assets/io-loki-patera/web-assets.json">Layer receipt</a> · <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/io-pj58/web_assets.py">web_assets.py</a>.</p>
+    </details>
+   </li>
+  </ol>
+ </section>
+
+ <section id="prior-art">
+  <h2>What came before, and what is new here</h2>
+  <p>Combining JunoCam and JIRAM is not new. NASA/JPL’s <a href="https://www.jpl.nasa.gov/images/pia25888-io-in-color-and-infrared/">“Io in Color and Infrared” (PIA25888)</a> overlaid JIRAM hotspots on JunoCam views from the December 2022 and March 2023 flybys. Those images show the whole disc. The JIRAM data came from about 80,000 and 58,000 km away, at roughly 20 and 15 km per pixel, so the hotspots appear as unresolved glowing dots.</p>
+  <p>For Loki itself, NASA released a JIRAM infrared map beside Voyager 1’s view of the islands (<a href="https://www.jpl.nasa.gov/images/pia26525-the-islands-of-loki-as-viewed-by-voyager-1-and-junos-jiram/">PIA26525</a>, December 2024). It also published two artist’s concepts based on Juno data: <a href="https://www.jpl.nasa.gov/images/pia26293-looking-into-ios-loki-patera-artists-concept/">PIA26293</a> (April 2024) and <a href="https://www.jpl.nasa.gov/images/pia26485-a-view-of-loki-artists-concept/">PIA26485</a> (December 2024). Citizen scientists, including Gerald Eichstädt and Kevin M. Gill, have produced outstanding JunoCam maps and renders of these flybys.</p>
+  <p>What this picture adds is the combination: JunoCam and JIRAM data from the same close pass, a few seconds apart, projected onto one SPICE-registered globe with measured residuals. The infrared is sampled about 5–8 times more finely than in PIA25888, enough to trace Loki’s actual shoreline, the hole left by its central island and the brightness differences across the lake, right on the sunlit landscape. It is real data with no CGI. Its weakness is the narrow thermal stripe.</p>
+  <details>
+   <summary>Prior-art search notes</summary>
+   <p>Searched December 6, 2026: the NASA/JPL Photojournal and news pages, the PDS Imaging and Atmospheres archives, the BAA PJ58 Io report, EPSC 2026 abstracts and community JunoCam processing. We did not locate PJ58 treatments by Jason Perry or Björn Jónsson in this bounded search, and we did not download every prior image at full resolution. Search silence is not evidence that no similar image exists. Gate record: <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/cosmic-103-io-loki-patera.md">Cosmic 100 prior-art and newest-data gate</a> · <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/scout/io-pj58/README.md">scout report</a>.</p>
+  </details>
+ </section>
+
+ <section id="interior">
+  <h2>The magma ocean that wasn’t</h2>
+  <p>For years many scientists suspected that Io’s hundreds of volcanoes drew on a global ocean of magma just beneath the crust. Juno’s close flybys tested that idea in a different way. Radio tracking showed how much Jupiter’s gravity squeezes Io as it moves around its slightly elongated orbit, once every 42.5 hours. A moon floating on a shallow liquid layer would flex a lot. Io flexes much less.</p>
+  <p>The measured tidal response rules out a shallow global magma ocean. It points instead to a mostly solid mantle, with the volcanoes fed from more local pockets of melt (<a href="https://doi.org/10.1038/s41586-024-08442-5">Park et al. 2025, <i>Nature</i></a>). So the lava glowing in Loki is not a window onto an underground sea. It is the surface expression of a moon kneaded from within by tides.</p>
+  <details>
+   <summary>Measurement</summary>
+   <p>Park et al. (2025), “Io’s tidal response precludes a shallow magma ocean,” <i>Nature</i> 638, 69–73. Combining Juno and Galileo Doppler tracking with astrometry, they found Re(<i>k</i><sub>2</sub>) = 0.125 ± 0.047 (1σ) and <i>Q</i> = 11.4 ± 3.6. Juno’s two close Io flybys, on December 30, 2023 and February 3, 2024 (the pass shown here), made the measurement possible. <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11798835/">Open-access full text</a>.</p>
+  </details>
+ </section>
+
+ <section id="takeaway">
+  <h2>The picture in one sentence</h2>
+  <p>For a few seconds on a February afternoon in 2024, a spacecraft racing away from Io caught the same lava lake in two kinds of light. The sunlit view shows its dark, glassy crust. The infrared shows that crust still pouring out heat. Put together, they let you see a 200-km volcano breathing on a world where the Sun is just coming up.</p>
+ </section>
+
+ <section id="downloads">
+  <h2>Downloads and credits</h2>
+  <ul class="io-downloads">
+   <li><a href="assets/io-loki-patera/io-loki-patera-1600.png" download>Final render with credit</a> · 1,600 × 1,600 PNG, with title, credit and XMP description embedded</li>
+   <li><a href="assets/io-loki-patera/io-loki-patera-1600.jpg" download>Final render with credit</a> · 1,600 × 1,600 JPEG, with EXIF and XMP</li>
+   <li><a href="assets/io-loki-patera/visible.webp" download>JunoCam visible layer</a> · <a href="assets/io-loki-patera/thermal.webp" download>JIRAM magma layer</a> · <a href="assets/io-loki-patera/thermal-linear.webp" download>JIRAM linear layer</a> · <a href="assets/io-loki-patera/swath.png" download>Footprint</a>. All share one grid.</li>
+   <li><a href="assets/io-loki-patera/receipt.json">Processing receipt</a>: inputs, hashes, registration, cleaning counts and known issues</li>
+   <li><a href="https://github.com/junovhs/gravscope/tree/main/sidequest/scout/io-pj58">Source code and reproduction steps</a></li>
+  </ul>
+  <p><b>Io · Loki Patera · Juno Perijove 58 (February 3, 2024)</b> · Data: NASA/JPL-Caltech/SwRI/MSSS (JunoCam), ASI/INAF (JIRAM), via the NASA Planetary Data System · Navigation: NASA NAIF SPICE · Processing: Spencer Nunamaker / Gravscope.</p>
+  <p>Known limitations: thermal coverage is one 12.6% stripe. Red is reconstructed on 11% of the disc. A small colour fringe remains at the lower-right limb, from framelet seams. JIRAM saturates near 3.4 W m⁻² sr⁻¹. JunoCam is oversampled about 3× on the grid. Project Lookback is independent and not affiliated with NASA, ASI or the Juno mission.</p>
+ </section>
+</article>
+</main>
+<!-- gs:foot:start -->
+<footer class="foot">
+<div class="foot-inner">
+ <div><a class="wordmark" href="../"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
+  <p>Project Lookback is an independent science project built on public data from JWST, Euclid, DECam, MeerKAT and Chandra. It is not affiliated with NASA, ESA or any observatory.</p></div>
+ <nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="../case-studies.html">The Cosmic 100</a></li><li><a href="../live-search.html">Lens Search</a></li><li><a href="../gallery.html">Images</a></li><li><a href="../about.html">About</a></li></ul></nav>
+ <nav aria-label="Open records"><h2>Open records</h2><ul><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="../status.json">Live status feed</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
+</div>
+</footer>
+<!-- gs:foot:end -->
+</body>
+</html>
