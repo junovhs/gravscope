@@ -13,8 +13,9 @@ Turn **Lightfield** from a curated single-target studio into a **zero-storage, b
 
 ## Core Deliverables
 
-### 1. "New from Sky" — Zero-Storage Multi-Wavelength Loader
-- **Target & Footprint Resolution:** Accept any astronomical target name (resolved via CDS Sesame / SIMBAD) or explicit `(RA, Dec, FOV, PA)` coordinates and pixel dimensions (`1K–4K` interactive canvas).
+### 1. "New from Sky" & Smart Object-Class Layer Recipes
+- **Target, Object Class & Auto-FOV Resolution:** Resolve any astronomical target name via **CDS Sesame + SIMBAD TAP** (or accept explicit `(RA, Dec, FOV, PA)` coordinates) to identify its astrophysical object class (*nebula, galaxy cluster, radio galaxy, AGN, supernova remnant, interacting galaxy*) and cataloged angular size, automatically framing an optimal starting FOV (`1K–4K` interactive canvas).
+- **Smart Object-Class Recommendations:** Cross-reference **CDS `MocServer`** coverage for the target's footprint to proactively recommend the best *available* complementary wavelengths tailored to that object class (e.g., Radio + X-ray + Optical for galaxy clusters/radio galaxies; IR + H-alpha/Optical + UV for nebulae/SNRs).
 - **Shared TAN WCS Grid:** Fetch WCS-aligned FITS cutouts directly in the browser via **CDS `hips2fits`** (`https://alasky.cds.unistra.fr/hips-image-services/hips2fits`) and compatible public CORS cutout endpoints, guaranteeing pixel-exact registration across surveys without client-side reprojection overhead.
 - **Curated Multi-Wavelength Survey Catalog:**
   - **Optical / NIR:** Euclid VIS & NISP, DESI Legacy Surveys DR11, Pan-STARRS1, DSS2.
@@ -36,6 +37,25 @@ Turn **Lightfield** from a curated single-target studio into a **zero-storage, b
 - **Resolution Tiers:**
   - **`1K–4K` Interactive:** Direct `hips2fits` cutout or `2×2` tiled stitching in the browser.
   - **`8K–36K` Native Pipeline Handoff:** One-click **"Export Native Fetch Recipe"** JSON recording exact WCS parameters, survey HiPS IDs / archive endpoints, and the active `.grade.json` so local full-resolution raw FITS pipelines (`scripts/build_lightfield.py`) can render archival-scale mosaics reproducibly.
+
+### 4. "Catalog HUD" — Opt-In SIMBAD TAP Overlay
+- **Footprint Object Discovery:** When toggled ON, query **SIMBAD TAP** for notable cataloged objects inside the active `(RA, Dec, FOV)` footprint and render understated circular markers directly over the registered canvas.
+- **Click-to-Inspect & Instant Reframe:** Clicking any marker opens a quiet inspection popover showing canonical name, object type, and redshift / distance (when measured), plus a one-click **"Zoom & Frame Here"** action that snaps and reframes the studio on that object.
+
+### 5. "Scientist Mode" — Opt-In Astronomer Triage HUD
+- **Strictly Opt-In (Zero Default Clutter):** Keeps Lightfield's default view pure, distraction-free art-first grading while giving astronomers instant quantitative tools when toggled ON:
+  - **Live Cursor Telemetry:** Real-time `(RA, Dec)` ICRS coordinates and raw FITS pixel flux + percentile readout for active layers under the pointer.
+  - **Orientation & Scale Overlays:** Toggleable **N/E sky compass** and **angular (`″`/`′`) / physical (`kpc`, when $z$ is known) scale bar**.
+  - **One-Click External Archive Deep Links:** Instant links pre-populated with the active target or cursor coordinates: *Copy RA/Dec · SIMBAD · NED · MAST · Legacy Survey Viewer · ESASky*.
+
+---
+
+## Queued Ishoo Issues (Plan: `Lightfield Live Sky`)
+- `FEAT-05`: New from Sky zero-storage multi-wavelength FITS loader + Smart Object-Class Layer Recipes
+- `FEAT-06`: Sky Radar auto-discovery of overlapping multi-wavelength layers (`MocServer`)
+- `FEAT-07`: Drag-to-Expand real-photon outpainting and native `8K–36K` fetch recipe export
+- `FEAT-16`: Opt-in SIMBAD TAP Catalog HUD with click-to-inspect and "Zoom & Frame Here"
+- `FEAT-17`: Opt-in Scientist Mode (cursor RA/Dec & FITS flux, N/E compass/scale bar, archive deep links)
 
 ---
 
