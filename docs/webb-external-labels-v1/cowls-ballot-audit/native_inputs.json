@@ -1,0 +1,116 @@
+{
+  "pins": [
+    {
+      "path": "S05/COSJ095952+020314/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "bd98ca9001de228df41db5f6ca518faf424f50ad"
+    },
+    {
+      "path": "S05/COSJ095952+020314/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "d6e36c00addf059d633521e853e622aa4d0296ef"
+    },
+    {
+      "path": "S05/COSJ095952+020314/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "0bd075240a86a7cd5c6a2a4aa764d5de2da0db5d"
+    },
+    {
+      "path": "S05/COSJ095952+020314/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "07161422bfff951ef33ddda4f00c9d59becb8faf"
+    },
+    {
+      "path": "S00/COSJ095952+020313/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "5fa122115ca4e97e01856915bf6437d774460339"
+    },
+    {
+      "path": "S00/COSJ095952+020313/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "73ff7afc55ad600a2a9a450549f110803825e878"
+    },
+    {
+      "path": "S00/COSJ095952+020313/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "00e17b17c1040934e0b0e94d1105f081af7a4a99"
+    },
+    {
+      "path": "S00/COSJ095952+020313/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "f99476a2ee1a23007db63c1ba5effd52f35157cb"
+    },
+    {
+      "path": "S04/COSJ095955+015522/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "b6b3020de356ec94d1cb2f242cb92d4565c0760a"
+    },
+    {
+      "path": "S04/COSJ095955+015522/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "cbf958f39cf206b5c80c4eeb83d0400ae9d2ec40"
+    },
+    {
+      "path": "S04/COSJ095955+015522/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "a6a00f7a8e3b2392c665c0d188c8e9b44b8e1cf8"
+    },
+    {
+      "path": "S04/COSJ095955+015522/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "c382e2944c24b22ee12a54422c0941b9119b221e"
+    },
+    {
+      "path": "S03/COSJ095955+015520/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "7f29e9796440f07ae57b08b8bb1e2b3c1cba7f42"
+    },
+    {
+      "path": "S03/COSJ095955+015520/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "666cac1eda415682fda74518c18cb21dc8b3c1d0"
+    },
+    {
+      "path": "S03/COSJ095955+015520/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "5a3ec4a8dc51d0d065d370b6cb238009ea16ddc7"
+    },
+    {
+      "path": "S03/COSJ095955+015520/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "b58e440a85e74fbda6418da01d5258300e487546"
+    }
+  ],
+  "targets": [
+    {
+      "code": "COSJ095952+020314",
+      "ra": 149.97060715355943,
+      "dec": 2.0541095558913054
+    },
+    {
+      "code": "COSJ095955+015522",
+      "ra": 149.98029858498353,
+      "dec": 1.9229414400256128
+    },
+    {
+      "code": "COSJ095955+015520",
+      "ra": 149.98052531194938,
+      "dec": 1.9223152209002163
+    },
+    {
+      "code": "COSJ095952+020313",
+      "ra": 149.97069103684703,
+      "dec": 2.0538751637924846
+    }
+  ],
+  "pairs": [
+    [
+      "COSJ095952+020314",
+      "COSJ095952+020313"
+    ],
+    [
+      "COSJ095955+015522",
+      "COSJ095955+015520"
+    ]
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "receipt_sha256": "3e08e10dc798ae4988163682e38fcbf7bbde57b7bcf242c2e0183ea593ce8903",
+  "inputs": [
+    {
+      "path": "S05/COSJ095952+020314/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "bd98ca9001de228df41db5f6ca518faf424f50ad",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S05/COSJ095952+020314/F115W/data.fits",
+      "sha256": "d98aff80b60b856167bc533ab23b40abb334da407925158322dd6fe729bb0b3e",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S05/COSJ095952+020314/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "d6e36c00addf059d633521e853e622aa4d0296ef",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S05/COSJ095952+020314/F150W/data.fits",
+      "sha256": "005fd7779d1bce0fe8b0d43a041037d08417f23414ed2ab4a7e809ed2e3d968d",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S05/COSJ095952+020314/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "0bd075240a86a7cd5c6a2a4aa764d5de2da0db5d",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S05/COSJ095952+020314/F277W/data.fits",
+      "sha256": "40f80c60fd09fca1d6e9657c3ebb68251981467fa7595fbce2bf04aef18c3d3b",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    },
+    {
+      "path": "S05/COSJ095952+020314/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "07161422bfff951ef33ddda4f00c9d59becb8faf",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S05/COSJ095952+020314/F444W/data.fits",
+      "sha256": "1fd8e1d2fd3867b0e3af1433a4d7eee376c0181a82275b831509b1e797b5b122",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    },
+    {
+      "path": "S00/COSJ095952+020313/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "5fa122115ca4e97e01856915bf6437d774460339",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S00/COSJ095952+020313/F115W/data.fits",
+      "sha256": "4bfc2c0079b8702cd51e7e4535c783e54699873c69016418cc2144c77ccb4639",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S00/COSJ095952+020313/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "73ff7afc55ad600a2a9a450549f110803825e878",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S00/COSJ095952+020313/F150W/data.fits",
+      "sha256": "1045b94ab2c643dfbbccdf32594f65fe02ca9eb73a15707931db143d44237fcf",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S00/COSJ095952+020313/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "00e17b17c1040934e0b0e94d1105f081af7a4a99",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S00/COSJ095952+020313/F277W/data.fits",
+      "sha256": "73ea52a9607b9b9a48b94e2f9c7f72c2957877e38a40239af2eb50c06073347b",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    },
+    {
+      "path": "S00/COSJ095952+020313/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "f99476a2ee1a23007db63c1ba5effd52f35157cb",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S00/COSJ095952+020313/F444W/data.fits",
+      "sha256": "da50f342c9ce89c554b698f7951a0756899d60cf992e08f5cea43f076115d1e9",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    },
+    {
+      "path": "S04/COSJ095955+015522/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "b6b3020de356ec94d1cb2f242cb92d4565c0760a",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S04/COSJ095955+015522/F115W/data.fits",
+      "sha256": "3c34a6c49f6527f90fd2502c5927355327cf9da403ec2c3714d2f5a7ee38683e",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S04/COSJ095955+015522/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "cbf958f39cf206b5c80c4eeb83d0400ae9d2ec40",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S04/COSJ095955+015522/F150W/data.fits",
+      "sha256": "fca4e663c5e8e910de04478ff84484e3715d9c6a537d64035a35a34e9405a57f",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S04/COSJ095955+015522/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "a6a00f7a8e3b2392c665c0d188c8e9b44b8e1cf8",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S04/COSJ095955+015522/F277W/data.fits",
+      "sha256": "4a922571825b101ab8d3f3b098e619889b8b73a34a30c37e59adfa50c4174a5c",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    },
+    {
+      "path": "S04/COSJ095955+015522/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "c382e2944c24b22ee12a54422c0941b9119b221e",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S04/COSJ095955+015522/F444W/data.fits",
+      "sha256": "6ac80b3e2af4e9b47900762df4109c0d0551a7a9918d8e5bc90f95b69e2cb0df",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    },
+    {
+      "path": "S03/COSJ095955+015520/F115W/data.fits",
+      "bytes": 1408320,
+      "blob": "7f29e9796440f07ae57b08b8bb1e2b3c1cba7f42",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S03/COSJ095955+015520/F115W/data.fits",
+      "sha256": "95f4cae353aabc47508f691f0f3783e4ae9bca83d43963b41807840d40e0f1f7",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S03/COSJ095955+015520/F150W/data.fits",
+      "bytes": 1408320,
+      "blob": "666cac1eda415682fda74518c18cb21dc8b3c1d0",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S03/COSJ095955+015520/F150W/data.fits",
+      "sha256": "903a647dd02482ee440364506c1360752e83ddb735b68d1cb190a8e9a7aa4142",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        419,
+        419
+      ]
+    },
+    {
+      "path": "S03/COSJ095955+015520/F277W/data.fits",
+      "bytes": 354240,
+      "blob": "5a3ec4a8dc51d0d065d370b6cb238009ea16ddc7",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S03/COSJ095955+015520/F277W/data.fits",
+      "sha256": "df14577be4c9e16f576ca4c57e45422f13dd59f3762febdc51f4e97e348fd7a2",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    },
+    {
+      "path": "S03/COSJ095955+015520/F444W/data.fits",
+      "bytes": 354240,
+      "blob": "b58e440a85e74fbda6418da01d5258300e487546",
+      "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/S03/COSJ095955+015520/F444W/data.fits",
+      "sha256": "dd3871454099f926b94cc93d161bfedac2d37045cd355b65c83077f99f9cd572",
+      "wcs_keys": {},
+      "native_sky_wcs": false,
+      "shape": [
+        209,
+        209
+      ]
+    }
+  ],
+  "pair_bands": [
+    {
+      "a": "COSJ095952+020314",
+      "b": "COSJ095952+020313",
+      "band": "F115W",
+      "native_axes_on_both": false
+    },
+    {
+      "a": "COSJ095952+020314",
+      "b": "COSJ095952+020313",
+      "band": "F150W",
+      "native_axes_on_both": false
+    },
+    {
+      "a": "COSJ095952+020314",
+      "b": "COSJ095952+020313",
+      "band": "F277W",
+      "native_axes_on_both": false
+    },
+    {
+      "a": "COSJ095952+020314",
+      "b": "COSJ095952+020313",
+      "band": "F444W",
+      "native_axes_on_both": false
+    },
+    {
+      "a": "COSJ095955+015522",
+      "b": "COSJ095955+015520",
+      "band": "F115W",
+      "native_axes_on_both": false
+    },
+    {
+      "a": "COSJ095955+015522",
+      "b": "COSJ095955+015520",
+      "band": "F150W",
+      "native_axes_on_both": false
+    },
+    {
+      "a": "COSJ095955+015522",
+      "b": "COSJ095955+015520",
+      "band": "F277W",
+      "native_axes_on_both": false
+    },
+    {
+      "a": "COSJ095955+015522",
+      "b": "COSJ095955+015520",
+      "band": "F444W",
+      "native_axes_on_both": false
+    }
+  ],
+  "labels_added": 0,
+  "visual_reviews": 0,
+  "splits_changed": false
+}

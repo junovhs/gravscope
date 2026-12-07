@@ -1,0 +1,270 @@
+{
+  "receipt_sha256": "44d95618b83c4aa8aa541814430c717b2bfdd003056b4bb512d063d4f6314bb5",
+  "cowls_rows": 440,
+  "dima_metadata_rows": 614015,
+  "cowls_url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/3b6645630e5201df367fb276de0cef71cab1443f/catalogue.csv",
+  "dima_url": "https://zenodo.org/records/19147582/files/all_cutouts_df.parquet",
+  "cowls_sha256": "bede855693aeac7a6b4ef4cec23240f78f96d2d2055b57a4533aa92e9cb928d3",
+  "dima_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "cohorts": {
+    "all": {
+      "n": 440,
+      "near": {
+        "1": 254,
+        "2": 255,
+        "3": 256,
+        "0.1": 214,
+        "0.25": 231,
+        "0.5": 253
+      },
+      "multiple_within025": 2,
+      "unique_nearest_within025": 231
+    },
+    "m25": {
+      "n": 17,
+      "near": {
+        "1": 12,
+        "2": 12,
+        "3": 12,
+        "0.1": 9,
+        "0.25": 10,
+        "0.5": 12
+      },
+      "multiple_within025": 0,
+      "unique_nearest_within025": 10
+    },
+    "low_s": {
+      "n": 275,
+      "near": {
+        "1": 168,
+        "2": 169,
+        "3": 169,
+        "0.1": 138,
+        "0.25": 150,
+        "0.5": 167
+      },
+      "multiple_within025": 1,
+      "unique_nearest_within025": 150
+    },
+    "unanimous_x": {
+      "n": 6,
+      "near": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "0.1": 6,
+        "0.25": 6,
+        "0.5": 6
+      },
+      "multiple_within025": 0,
+      "unique_nearest_within025": 6
+    }
+  },
+  "near_pair_counts": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "5": 7,
+    "8": 8,
+    "15": 26,
+    "0.5": 0
+  },
+  "near_pairs": [
+    {
+      "a": "COSJ095952+020314",
+      "b": "COSJ095952+020313",
+      "separation_arcsec": 0.8961543494181603,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": [
+        513234,
+        513346,
+        513517,
+        515601
+      ]
+    },
+    {
+      "a": "COSJ095953+022159",
+      "b": "COSJ095953+022200",
+      "separation_arcsec": 1.1695044921296551,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ095955+015522",
+      "b": "COSJ095955+015520",
+      "separation_arcsec": 2.397442288546026,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": [
+        524965,
+        525039,
+        525623,
+        525730,
+        526861
+      ]
+    },
+    {
+      "a": "COSJ100133+022036",
+      "b": "COSJ100134+022039",
+      "separation_arcsec": 3.3640752220526737,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ095912+020751",
+      "b": "COSJ095912+020750",
+      "separation_arcsec": 3.57177243920346,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100134+022037",
+      "b": "COSJ100134+022039",
+      "separation_arcsec": 4.1251476033385295,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100111+022230",
+      "b": "COSJ100111+022233",
+      "separation_arcsec": 4.8602901461435835,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100133+022036",
+      "b": "COSJ100134+022037",
+      "separation_arcsec": 5.71805511307909,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100134+022037",
+      "b": "COSJ100134+022028",
+      "separation_arcsec": 8.956185284042727,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ095955+022901",
+      "b": "COSJ095956+022902",
+      "separation_arcsec": 9.281994004654061,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100022+014924",
+      "b": "COSJ100021+014915",
+      "separation_arcsec": 9.81216740402185,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100012+022015",
+      "b": "COSJ100013+022023",
+      "separation_arcsec": 10.217457043724545,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ095926+020304",
+      "b": "COSJ095927+020315",
+      "separation_arcsec": 10.768161016672018,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100021+014905",
+      "b": "COSJ100021+014915",
+      "separation_arcsec": 10.867107508807868,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100113+020313",
+      "b": "COSJ100113+020321",
+      "separation_arcsec": 11.06244798393686,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ095941+021442",
+      "b": "COSJ095941+021432",
+      "separation_arcsec": 11.793772626372036,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100133+022036",
+      "b": "COSJ100134+022028",
+      "separation_arcsec": 11.85560008525871,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100134+022028",
+      "b": "COSJ100134+022039",
+      "separation_arcsec": 12.441904586842737,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100122+022132",
+      "b": "COSJ100122+022144",
+      "separation_arcsec": 12.82023389387473,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100135+022033",
+      "b": "COSJ100134+022028",
+      "separation_arcsec": 13.0999041948512,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100120+022435",
+      "b": "COSJ100120+022426",
+      "separation_arcsec": 13.212097407399542,
+      "same_nearest_index": true,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ095856+015821",
+      "b": "COSJ095855+015828",
+      "separation_arcsec": 13.692963422180611,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100104+015032",
+      "b": "COSJ100105+015027",
+      "separation_arcsec": 13.804379351876047,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100047+015023",
+      "b": "COSJ100046+015029",
+      "separation_arcsec": 13.836253610792227,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100050+014728",
+      "b": "COSJ100049+014721",
+      "separation_arcsec": 14.427810035756268,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    },
+    {
+      "a": "COSJ100116+022354",
+      "b": "COSJ100116+022409",
+      "separation_arcsec": 14.474596867652526,
+      "same_nearest_index": false,
+      "shared_release_indices_within3": []
+    }
+  ],
+  "labels_added": 0,
+  "images_opened": 0,
+  "splits_changed": false
+}

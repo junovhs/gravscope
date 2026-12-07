@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 7:30 p.m. PST checkpoint — verify COWLS source versions and pixel independence
+- [COWLS receipts](docs/webb-external-labels-v1/COWLS-BALLOT-PROVENANCE.md): verified that the author correction removes one seven-character duplicate, preserving 440 distinct codes and remaining rankings. Three current records have ballot metadata that the published rules cannot reconcile. Nine regression tests passed; no label promotion.
+- Checked all 440 corrected source-code positions against all 614,015 Webb centers. Two close code pairs have shared 3″ candidate-file neighborhoods. The 16 verified native FITS planes have no celestial WCS. In a separate exact sample test, one pair shares 97.81–98.90% of outside-grid nonzero native samples in four bands, while all eight unrelated controls fail the anchor gate.
+- No image review, training labels, split changes, fit or full-release scoring. GitHub checked; no new verified owner instructions. Next checkpoint 8:30 p.m. PST.
+
 ## 2026-12-06, 6:30 p.m. PST checkpoint — inspect the native Par028 archives
 - [Spectral and segmentation receipts](docs/webb-external-labels-v1/PAR028-PIPELINE-SPECTRA.md): verified four exact X1D products, two source catalogues and the F200W segmentation map. Checked 1,800 valid coordinates against matching direct-image IDs. None of the four files has an extraction within 3″ of any of the six tested coordinates.
 - The native WCS recovered all six control labels. Both overlapping ASTRODEEP cutout centers map to pipeline segment 1219, as do Li 2079 and Huberty 1364; Li 2044 and Huberty 1363 use 1217. This is image-segmentation membership, not proof of a common physical source. No spectral-window measurement, labels, fit or full-release scoring.

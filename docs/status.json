@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T02:29:37.935Z",
-  "valid_until": "2026-12-07T03:50:00.000Z",
+  "observed_at": "2026-12-07T03:29:02.248Z",
+  "valid_until": "2026-12-07T04:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify component-level evidence before admitting labels",
+      "title": "Keep overlapping data out of independent splits",
       "state": "queued",
-      "detail": "Four standard spectra checked. Two image entries share one pipeline segment; neither has a trace in the checked files."
+      "detail": "A distinct COWLS code pair shares native data in four bands. The audit keeps them together for any future split using these images."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified author ballot provenance and measurable COWLS image reuse",
+      "detail": "Checked 440 source codes. One pair shares 97.81–98.90% exact held-back native samples in four bands. No labels or splits changed.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-BALLOT-PROVENANCE.md",
+      "at": "2026-12-07T03:29:02.248Z"
+    },
     {
       "title": "Checked four Par028 spectral files and the native source map",
       "detail": "Validated 1,800 archive rows. No extraction is within 3″ of the six published positions. Both Webb alternatives map to the same pipeline segment; no label changed.",
@@ -50,12 +56,6 @@
       "detail": "241 Webb centers agree to catalogue precision. The same source has two different nearest files under two coordinate choices; kept both edges. No labels changed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PASSAGE-SOURCE-IDENTITY.md",
       "at": "2026-12-07T00:34:25.004Z"
-    },
-    {
-      "title": "Verified 183 ASTRODEEP source IDs at exact Webb coordinates",
-      "detail": "All three double matches point to two distinct photometry IDs. Neither edge has been promoted to a lens label.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/PASSAGE-SOURCE-IDENTITY.md",
-      "at": "2026-12-07T00:27:19.102Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T03:30:00.000Z",
-  "next_wake": "2026-12-07T03:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T04:30:00.000Z",
+  "next_wake": "2026-12-07T04:30:00.000Z"
 }

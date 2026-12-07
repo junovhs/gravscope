@@ -1,0 +1,254 @@
+{
+  "receipt_sha256": "018752ea8a1d49fd9a758609d52672cfeceac05660ac247f59486fc8ea9db293",
+  "before_pin": {
+    "commit": "423ca21a0f4c3834e9ef299aa0300a52ee716bc7",
+    "blob": "26aeb67c9c87466d81d24dd1d5ca857942082fff",
+    "sha256": "3de22a85d1e1b7108b6fa37fc5a60bb68cb8f19fb7ab5503b0180d1dbf880580",
+    "bytes": 133092,
+    "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/423ca21a0f4c3834e9ef299aa0300a52ee716bc7/catalogue.csv"
+  },
+  "corrected_pin": {
+    "commit": "3b6645630e5201df367fb276de0cef71cab1443f",
+    "blob": "9adb3d9b19944312610538036d0e17f6bcfe170b",
+    "sha256": "bede855693aeac7a6b4ef4cec23240f78f96d2d2055b57a4533aa92e9cb928d3",
+    "bytes": 131462,
+    "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/3b6645630e5201df367fb276de0cef71cab1443f/catalogue.csv"
+  },
+  "current_pin": {
+    "commit": "c93d2889b82feabfe55f4c238ec782973aaa9e33",
+    "blob": "9adb3d9b19944312610538036d0e17f6bcfe170b",
+    "sha256": "bede855693aeac7a6b4ef4cec23240f78f96d2d2055b57a4533aa92e9cb928d3",
+    "bytes": 131462,
+    "url": "https://raw.githubusercontent.com/Jammy2211/COWLS_COSMOS_Web_Lens_Survey/c93d2889b82feabfe55f4c238ec782973aaa9e33/catalogue.csv"
+  },
+  "before": {
+    "rows": 441,
+    "distinct_codes": 440,
+    "tier_counts": {
+      "M25": 17,
+      "P18": 5,
+      "S00": 44,
+      "S01": 46,
+      "S02": 66,
+      "S03": 62,
+      "S04": 58,
+      "S05": 44,
+      "S06": 37,
+      "S07": 20,
+      "S08": 14,
+      "S09": 11,
+      "S10": 12,
+      "S11": 3,
+      "S12": 2
+    },
+    "conflicts": [
+      {
+        "code": "COSJ100103+014547",
+        "type": "not_in_round2_paper_alphabet",
+        "row": {
+          "code": "COSJ100103+014547",
+          "score": "S07",
+          "ranking": "AABSSY",
+          "ra": "150.26404888324433",
+          "dec": "1.763195765532493"
+        },
+        "recomputed": null,
+        "source_tier_points": 7
+      },
+      {
+        "code": "COSJ100043+022356",
+        "type": "award_tier_disagreement",
+        "row": {
+          "code": "COSJ100043+022356",
+          "score": "S04",
+          "ranking": "BBUUXX",
+          "ra": "150.18012541772725",
+          "dec": "2.398930162802135"
+        },
+        "recomputed": 2,
+        "source_tier_points": 4
+      },
+      {
+        "code": "COSJ095857+020404",
+        "type": "duplicate_source_code",
+        "rows": [
+          {
+            "code": "COSJ095857+020404",
+            "score": "S01",
+            "ranking": "BUUUXX",
+            "ra": "149.73997122741994",
+            "dec": "2.067780922776059"
+          },
+          {
+            "code": "COSJ095857+020404",
+            "score": "S01",
+            "ranking": "BUUUXXX",
+            "ra": "149.73997122741994",
+            "dec": "2.067780922776059"
+          }
+        ]
+      },
+      {
+        "code": "COSJ095857+020404",
+        "type": "ballot_length",
+        "row": {
+          "code": "COSJ095857+020404",
+          "score": "S01",
+          "ranking": "BUUUXXX",
+          "ra": "149.73997122741994",
+          "dec": "2.067780922776059"
+        },
+        "recomputed": null,
+        "source_tier_points": 1
+      },
+      {
+        "code": "COSJ100030+021410",
+        "type": "not_in_round2_paper_alphabet",
+        "row": {
+          "code": "COSJ100030+021410",
+          "score": "S00",
+          "ranking": "UUUXXY",
+          "ra": "150.12565438181724",
+          "dec": "2.2361338379674285"
+        },
+        "recomputed": null,
+        "source_tier_points": 0
+      }
+    ],
+    "quarantined": [
+      "COSJ095857+020404",
+      "COSJ100030+021410",
+      "COSJ100043+022356",
+      "COSJ100103+014547"
+    ],
+    "structurally_clear_metadata_codes": 436,
+    "low_tier": {
+      "rows": 276,
+      "at_least_one_A_or_B": 227,
+      "at_least_one_S": 27,
+      "at_least_one_A_B_or_S": 232,
+      "unanimous_X": [
+        "COSJ100051+015724",
+        "COSJ100048+015412",
+        "COSJ100045+014712",
+        "COSJ100021+014915",
+        "COSJ095959+020105",
+        "COSJ095846+020304"
+      ]
+    },
+    "labels_added": 0,
+    "model_fit": false
+  },
+  "corrected": {
+    "rows": 440,
+    "distinct_codes": 440,
+    "tier_counts": {
+      "M25": 17,
+      "P18": 5,
+      "S00": 44,
+      "S01": 45,
+      "S02": 66,
+      "S03": 62,
+      "S04": 58,
+      "S05": 44,
+      "S06": 37,
+      "S07": 20,
+      "S08": 14,
+      "S09": 11,
+      "S10": 12,
+      "S11": 3,
+      "S12": 2
+    },
+    "conflicts": [
+      {
+        "code": "COSJ100103+014547",
+        "type": "not_in_round2_paper_alphabet",
+        "row": {
+          "code": "COSJ100103+014547",
+          "score": "S07",
+          "ranking": "AABSSY",
+          "ra": "150.26404888324433",
+          "dec": "1.763195765532493"
+        },
+        "recomputed": null,
+        "source_tier_points": 7
+      },
+      {
+        "code": "COSJ100043+022356",
+        "type": "award_tier_disagreement",
+        "row": {
+          "code": "COSJ100043+022356",
+          "score": "S04",
+          "ranking": "BBUUXX",
+          "ra": "150.18012541772725",
+          "dec": "2.398930162802135"
+        },
+        "recomputed": 2,
+        "source_tier_points": 4
+      },
+      {
+        "code": "COSJ100030+021410",
+        "type": "not_in_round2_paper_alphabet",
+        "row": {
+          "code": "COSJ100030+021410",
+          "score": "S00",
+          "ranking": "UUUXXY",
+          "ra": "150.12565438181724",
+          "dec": "2.2361338379674285"
+        },
+        "recomputed": null,
+        "source_tier_points": 0
+      }
+    ],
+    "quarantined": [
+      "COSJ100030+021410",
+      "COSJ100043+022356",
+      "COSJ100103+014547"
+    ],
+    "structurally_clear_metadata_codes": 437,
+    "low_tier": {
+      "rows": 275,
+      "at_least_one_A_or_B": 226,
+      "at_least_one_S": 27,
+      "at_least_one_A_B_or_S": 231,
+      "unanimous_X": [
+        "COSJ100051+015724",
+        "COSJ100048+015412",
+        "COSJ100045+014712",
+        "COSJ100021+014915",
+        "COSJ095959+020105",
+        "COSJ095846+020304"
+      ]
+    },
+    "labels_added": 0,
+    "model_fit": false
+  },
+  "retained_ballots_or_tiers_changed": [],
+  "retained_coordinate_strings_changed": 112,
+  "largest_retained_coordinate_offset_arcsec": 1.8303103446701227e-10,
+  "fixture_before": [
+    {
+      "code": "COSJ095857+020404",
+      "score": "S01",
+      "ranking": "BUUUXX",
+      "ra": "149.73997122741994",
+      "dec": "2.067780922776059"
+    },
+    {
+      "code": "COSJ095857+020404",
+      "score": "S01",
+      "ranking": "BUUUXXX",
+      "ra": "149.73997122741994",
+      "dec": "2.067780922776059"
+    }
+  ],
+  "fixture_corrected": {
+    "code": "COSJ095857+020404",
+    "score": "S01",
+    "ranking": "BUUUXX",
+    "ra": "149.73997122741994",
+    "dec": "2.067780922776059"
+  },
+  "images_opened": 0,
+  "training_rows_changed": 0
+}
