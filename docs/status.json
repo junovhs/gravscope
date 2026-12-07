@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T13:33:59.424Z",
-  "valid_until": "2026-12-07T14:50:00.000Z",
+  "observed_at": "2026-12-07T14:35:58.525Z",
+  "valid_until": "2026-12-07T15:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Verify published labels and prior overlap",
       "state": "queued",
-      "detail": "Four GO 4598 mosaics geometrically cover 135 gold positions. Native masks and independent test eligibility are unverified."
+      "detail": "All 135 gold windows passed native SCI/WHT coverage. Still a separate one-field reference; independent model-test eligibility is unverified."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified four-band pixel coverage at 135 Bullet Cluster positions",
+      "detail": "All 59,535 fixed grid points have finite science pixels and positive weights in all four bands. No benchmarks or labels changed.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-NATIVE-MASKS.md",
+      "at": "2026-12-07T14:35:58.525Z"
+    },
     {
       "title": "Verified four Webb mosaic headers for the Bullet Cluster",
       "detail": "The archive footprints cover all 135 gold positions across 27 galaxies. No native pixel or mask data was opened.",
@@ -50,12 +56,6 @@
       "detail": "Five figure coordinates joined exactly. The authors' panel 7 grade describes the lower arc, not its central galaxy.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DIMA-FIGURE5-LABEL-SCOPE.md",
       "at": "2026-12-07T10:33:00.759Z"
-    },
-    {
-      "title": "Checked both published positions for a SLACS spectroscopic comparison",
-      "detail": "No exact CADC Webb product and no Dima v1 center within 10″ at either position. Both known COSMOS controls passed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SLACS-IFU-WEBB.md",
-      "at": "2026-12-07T09:29:50.595Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T14:30:00.000Z",
-  "next_wake": "2026-12-07T14:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T15:30:00.000Z",
+  "next_wake": "2026-12-07T15:30:00.000Z"
 }

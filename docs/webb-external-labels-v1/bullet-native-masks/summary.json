@@ -1,0 +1,70 @@
+{
+  "bytes": 191762,
+  "sha256": "5ef018ba750f97695a890ac571504c1985c55e68123fc6fc27f1250986e382b5",
+  "range_bytes": 500349560,
+  "requests": 504,
+  "bands": {
+    "f115w": {
+      "SCI": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 209955
+      },
+      "WHT": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 209955
+      }
+    },
+    "f150w": {
+      "SCI": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 209900
+      },
+      "WHT": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 209900
+      }
+    },
+    "f277w": {
+      "SCI": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 114696
+      },
+      "WHT": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 114696
+      }
+    },
+    "f444w": {
+      "SCI": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 114732
+      },
+      "WHT": {
+        "windows_full": 135,
+        "centers_pass": 135,
+        "valid_grid": 59535,
+        "pass_locations": 114732
+      }
+    }
+  },
+  "joint": {
+    "windows_full": 135,
+    "centers_pass": 135,
+    "valid_grid": 59535
+  },
+  "exceptions": []
+}
