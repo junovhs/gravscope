@@ -1,0 +1,277 @@
+{
+  "compact_model_labels_admitted": 0,
+  "counts": {
+    "source_rows": 1
+  },
+  "dima_release": {
+    "control": {
+      "count_by_radius_arcsec": {
+        "1": 2,
+        "3": 6,
+        "5": 17,
+        "10": 66,
+        "60": 1496
+      },
+      "dec": 2.297128,
+      "id": "known_COSMOS_release_input",
+      "nearest": [
+        {
+          "catalogue": "astrodeep",
+          "dec": 2.297128,
+          "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+          "index": 244700,
+          "ra": 150.100094,
+          "separation_arcsec": 0
+        },
+        {
+          "catalogue": "astrodeep",
+          "dec": 2.297314,
+          "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099946-2.297314.png",
+          "index": 244742,
+          "ra": 150.099946,
+          "separation_arcsec": 0.8554436886181249
+        },
+        {
+          "catalogue": "astrodeep",
+          "dec": 2.296523,
+          "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100463-2.296523.png",
+          "index": 245031,
+          "ra": 150.100463,
+          "separation_arcsec": 2.5505874470466234
+        },
+        {
+          "catalogue": "astrodeep",
+          "dec": 2.297232,
+          "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099362-2.297232.png",
+          "index": 245118,
+          "ra": 150.099362,
+          "separation_arcsec": 2.6595671848065745
+        },
+        {
+          "catalogue": "astrodeep",
+          "dec": 2.297318,
+          "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.099364-2.297318.png",
+          "index": 245917,
+          "ra": 150.099364,
+          "separation_arcsec": 2.7135113190152533
+        }
+      ],
+      "ra": 150.100094
+    },
+    "meta_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "rows": 614015,
+    "target_queries": [
+      {
+        "count_by_radius_arcsec": {
+          "1": 0,
+          "3": 0,
+          "5": 0,
+          "10": 0,
+          "60": 0
+        },
+        "dec": -24.090249999999997,
+        "id": "paper_coordinate",
+        "nearest": [
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.869179,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286682--27.869179.png",
+            "index": 279413,
+            "ra": 53.286682,
+            "separation_arcsec": 37364.3741763645
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.868975,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286571--27.868975.png",
+            "index": 280161,
+            "ra": 53.286571,
+            "separation_arcsec": 37364.47028070943
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.868161,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286246--27.868161.png",
+            "index": 280169,
+            "ra": 53.286246,
+            "separation_arcsec": 37364.49894138003
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.868796,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286415--27.868796.png",
+            "index": 280131,
+            "ra": 53.286415,
+            "separation_arcsec": 37364.73105563245
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.872406,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.287802--27.872406.png",
+            "index": 283107,
+            "ra": 53.287802,
+            "separation_arcsec": 37364.7704803882
+          }
+        ],
+        "ra": 64.04629166666666
+      },
+      {
+        "count_by_radius_arcsec": {
+          "1": 0,
+          "3": 0,
+          "5": 0,
+          "10": 0,
+          "60": 0
+        },
+        "dec": -24.090251,
+        "id": "macs0416-v4/3100560",
+        "nearest": [
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.869179,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286682--27.869179.png",
+            "index": 279413,
+            "ra": 53.286682,
+            "separation_arcsec": 37364.40685264897
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.868975,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286571--27.868975.png",
+            "index": 280161,
+            "ra": 53.286571,
+            "separation_arcsec": 37364.50295739102
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.868161,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286246--27.868161.png",
+            "index": 280169,
+            "ra": 53.286246,
+            "separation_arcsec": 37364.5316195863
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.868796,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.286415--27.868796.png",
+            "index": 280131,
+            "ra": 53.286415,
+            "separation_arcsec": 37364.76373269211
+          },
+          {
+            "catalogue": "astrodeep",
+            "dec": -27.872406,
+            "filename": "astrodeep_jw02079-o004_t001_nircam_clear-53.287802--27.872406.png",
+            "index": 283107,
+            "ra": 53.287802,
+            "separation_arcsec": 37364.80315071113
+          }
+        ],
+        "ra": 64.046303
+      }
+    ]
+  },
+  "exact_publisher_rows": [
+    [
+      "macs0416-v4",
+      "macs0416-v4_prism-clear_1208_3100560.spec.fits",
+      3100560,
+      64.046303,
+      -24.090251,
+      "jw01208047001_01_msa.fits",
+      69,
+      "PRISM_CLEAR",
+      2844.8,
+      0.55,
+      5.5,
+      17.5,
+      3.116,
+      23.74,
+      "-",
+      0,
+      3100560,
+      "kg_d1_3100560",
+      3.9377,
+      4.0097,
+      1,
+      4.0148,
+      4.0148,
+      3,
+      "Redshift matches macs0416-v3_prism-clear_1208_3100560 z=4.0073",
+      "<img src=\"https://grizli-cutout.herokuapp.com/thumb?size=1.5&scl=2.0&asinh=True&filters=f115w-clear%2Cf277w-clear%2Cf444w-clear&rgb_scl=1.5%2C0.74%2C1.3&pl=2&coord=64.046303%2C-24.090251\" height=200>",
+      "<img src=\"https://grizli-cutout.herokuapp.com/thumb?size=1.5&scl=4.0&invert=True&filters=f444w-clear&rgb_scl=1.5%2C0.74%2C1.3&pl=2&coord=64.046303%2C-24.090251&nirspec=True&dpi_scale=6&nrs_lw=0.5&nrs_alpha=0.8&metafile=jw01208047001\" height=200>",
+      "<a href=\"https://s3.amazonaws.com/grizli-canucs/nirspec/macs0416-v4/macs0416-v4_prism-clear_1208_3100560.spec.fits\"> FITS </a><br> <a href=\"https://s3.amazonaws.com/grizli-canucs/nirspec/macs0416-v4/macs0416-v4_prism-clear_1208_3100560.d2d.png\"> d2d </a>",
+      "<img src=\"https://s3.amazonaws.com/grizli-canucs/nirspec/macs0416-v4/macs0416-v4_prism-clear_1208_3100560.fnu.png\" height=200>",
+      "<img src=\"https://s3.amazonaws.com/grizli-canucs/nirspec/macs0416-v4/macs0416-v4_prism-clear_1208_3100560.flam.png\" height=200>",
+      "2025-01-28 09:34:54.165",
+      "0.9.5.dev2+g80b81b4"
+    ]
+  ],
+  "imagery_opened": false,
+  "index": {
+    "bytes": 27950,
+    "sha256": "4872ec5a1d8647173a8fdd0d0c691c5bee742169295096904cd0d596719b9db4"
+  },
+  "official_table": {
+    "bytes": 2478947,
+    "records": 1534,
+    "sha256": "8bbd83258b1bb1534a2d64ca8341538bdf4769189af6774d1d1195bc12833fde",
+    "url": "https://s3.amazonaws.com/grizli-canucs/nirspec-internal/canucs_prism_spectra_v4.2.json"
+  },
+  "prism_extractions": [
+    {
+      "comment": "Redshift matches macs0416-v3_prism-clear_1208_3100560 z=4.0073",
+      "ctime": "2025-01-28 09:34:54.165",
+      "dec": -24.090251,
+      "exptime": 2844.8,
+      "f444wmag": 23.74,
+      "file": "macs0416-v4_prism-clear_1208_3100560.spec.fits",
+      "fits_urls": [
+        "https://s3.amazonaws.com/grizli-canucs/nirspec/macs0416-v4/macs0416-v4_prism-clear_1208_3100560.spec.fits"
+      ],
+      "flux50": 3.116,
+      "grade": 3,
+      "grating": "PRISM_CLEAR",
+      "id_specz": "kg_d1_3100560",
+      "msamet": "jw01208047001_01_msa.fits",
+      "nref": 0,
+      "ra": 64.046303,
+      "root": "macs0416-v4",
+      "separation_from_paper_arcsec": 0.03742004052791321,
+      "slitid": 69,
+      "sn50": 17.5,
+      "source": 3100560,
+      "spectrum_file": {
+        "basename": "macs0416-v4_prism-clear_1208_3100560.spec.fits",
+        "bytes": 673920,
+        "sha256": "5f3901bcbc048d6a079cfa9975923d500d15d719ef826f8d2a72ac22049eaaf8"
+      },
+      "srcid": 3100560,
+      "version": "0.9.5.dev2+g80b81b4",
+      "wmax": 5.5,
+      "wmin": 0.55,
+      "z": 4.0148,
+      "z_ml": 3.9377,
+      "z_q_ref": 1,
+      "z_spec": 4.0097,
+      "zfit": 4.0148
+    }
+  ],
+  "publisher_index": "https://s3.amazonaws.com/grizli-canucs/nirspec-internal/canucs_prism_spectra_v4.2.html",
+  "published_identity": {
+    "diego": "https://arxiv.org/html/2312.11603#A2",
+    "vizgan": "https://doi.org/10.3847/1538-4357/ae7103",
+    "author_revision": "https://arxiv.org/html/2603.11575v2",
+    "published_coordinate_receipt": {
+      "vizgan": [
+        64.04629166666668,
+        -24.09025
+      ],
+      "diego": [
+        64.04632333333333,
+        -24.090254444444444
+      ],
+      "separation_arcsec": 0.10529376048491694
+    }
+  }
+}

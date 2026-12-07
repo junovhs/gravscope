@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 7:30 a.m. PST checkpoint — verify the published CANUCS ring spectrum and label scope
+- [CANUCS 3100560 provenance](docs/webb-external-labels-v1/CANUCS-3100560-PROVENANCE.md): two published coordinates agree within 0.106″; exact CANUCS PRISM source row and original 673,920-byte spectrum verified. Preserved the separate catalog redshift columns and their provenance.
+- No matches within 60″ of any of the 614,015 Dima release centers. Vizgan et al. favor a ring galaxy but explicitly do not rule out lensing; no label, test-set or model change. No new verified GitHub instructions. Next checkpoint 8:30 a.m. PST.
+
 ## 2026-12-07, 6:30 a.m. PST checkpoint — verify native Webb pixel coverage for the published Bullet Cluster rows
 - [Native coverage receipt](docs/webb-external-labels-v1/BULLET-NATIVE-MASKS.md): all 59,535 grid points at 135 CDS gold positions passed finite SCI and positive finite WHT in all four pinned GO 4598 mosaics. Preserved the exact 191,762-byte boolean result with all 496 data-range digests.
 - This is one cluster field; no image rendering, fit, scoring, or change to training labels or splits. The compact-lens gate remains at 10 positives, zero verified negatives, zero independently labeled test examples. No new verified GitHub instructions. Next checkpoint 7:30 a.m. PST.
