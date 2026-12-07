@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 9:30 a.m. PST checkpoint — verify the first scored Webb release block
+- Homebox completed the first **4,096 of 614,014 scorable rows** in 124 seconds including setup and read checks for that block; the next block is in progress. This is a verified minimum, not a live count or ETA. No duplicate scorer was started. One header-only source PNG will be accounted separately.
+- The fitted checkpoint and fixed control results are unchanged: exact-release top two 3/4, legacy top two 1/6. The ranking is exploratory. No completed full ranking or contact sheet yet. No new verified owner research instructions; the Arp 30 editorial update was preserved. Next checkpoint 10:30 a.m. PST.
+
 ## 2026-12-07, 9:17 am PST — verified the fit and dispatched full-release scoring
 - [Production protocol and ranks](docs/webb-production-v1/PROTOCOL.md): froze 10 documented positives, 64 catalog-excluded background proxies and 256 unlabeled originals. The 24-step ESA fit verified; 116 fixed control inputs scored. Exact-release references top two 3/4, legacy long-wave references top two 1/6. The legacy criterion missed; continue with an exploratory rank-only queue, not a validated lens detector.
 - Started Linux scoring on the exact checkpoint; no claim yet about the complete ranking or the planned 75-row contact sheet. Preserved the newly published gallery and Spotlight edits.

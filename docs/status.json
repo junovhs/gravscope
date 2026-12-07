@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T17:17:06.638Z",
-  "valid_until": "2026-12-07T17:50:00.000Z",
+  "observed_at": "2026-12-07T17:27:00.254Z",
+  "valid_until": "2026-12-07T18:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Score the full Webb release on Linux",
       "state": "working",
-      "detail": "One verified fitted checkpoint. Running the first batch toward 614,014 scorable PNGs and one documented source defect."
+      "detail": "4,096 of 614,014 scorable cutouts verified. Linux is scoring the next batch; one published header-only PNG will be accounted separately."
     },
     {
       "title": "Compile the owner’s rank-only contact sheets",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "First 4,096 release cutouts scored on Linux",
+      "detail": "Verified first score block; the next block is running. 609,918 scorable rows remain after this verified minimum.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
+      "at": "2026-12-07T17:27:00.254Z"
+    },
     {
       "title": "Fitted the 24-step ESA model; started full-release scoring",
       "detail": "Exact-release controls: 3 of 4 ranked top two. Long-wave transfer: 1 of 6. The score queue is exploratory.",
@@ -50,12 +56,6 @@
       "detail": "All 59,535 fixed grid points have finite science pixels and positive weights in all four bands. No benchmarks or labels changed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-NATIVE-MASKS.md",
       "at": "2026-12-07T14:35:58.525Z"
-    },
-    {
-      "title": "Verified four Webb mosaic headers for the Bullet Cluster",
-      "detail": "The archive footprints cover all 135 gold positions across 27 galaxies. No native pixel or mask data was opened.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-PUBLIC-FOOTPRINTS.md",
-      "at": "2026-12-07T13:33:59.424Z"
     }
   ],
   "coordinator_active": true,
@@ -663,10 +663,10 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T17:30:00.000Z",
-  "next_wake": "2026-12-07T17:30:00.000Z",
+  "next_checkpoint_at": "2026-12-07T18:30:00.000Z",
+  "next_wake": "2026-12-07T18:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "valid_until": "2026-12-07T17:30:00.000Z"
+    "valid_until": "2026-12-07T18:50:00.000Z"
   }
 }
