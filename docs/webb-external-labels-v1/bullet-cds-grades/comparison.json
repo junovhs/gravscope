@@ -1,0 +1,92 @@
+{
+  "rows": 199,
+  "unique_ids": 199,
+  "unique_positions": 199,
+  "exact_ID_and_coordinate_matches": 199,
+  "coords_disagree": [],
+  "literal_grade_disagreements": [],
+  "counts_among_146_prior_unmarked": {
+    "G": 108,
+    "S": 17,
+    "B": 21
+  },
+  "counts": {
+    "G": {
+      "images": 135,
+      "families": 27,
+      "feature_ids": 49,
+      "nonblank_NIRSpec": 48,
+      "nonblank_system_z": 135
+    },
+    "S": {
+      "images": 21,
+      "families": 4,
+      "feature_ids": 9,
+      "nonblank_NIRSpec": 0,
+      "nonblank_system_z": 0
+    },
+    "B": {
+      "images": 43,
+      "families": 19,
+      "feature_ids": 21,
+      "nonblank_NIRSpec": 3,
+      "nonblank_system_z": 15
+    }
+  },
+  "families_with_multiple_classes": [
+    [
+      "K1",
+      [
+        "B",
+        "G"
+      ]
+    ],
+    [
+      "K7",
+      [
+        "B",
+        "G"
+      ]
+    ],
+    [
+      "K14",
+      [
+        "B",
+        "G"
+      ]
+    ],
+    [
+      "K16",
+      [
+        "B",
+        "S"
+      ]
+    ],
+    [
+      "N2",
+      [
+        "B",
+        "G"
+      ]
+    ],
+    [
+      "N5",
+      [
+        "B",
+        "G"
+      ]
+    ],
+    [
+      "N12",
+      [
+        "B",
+        "G"
+      ]
+    ]
+  ],
+  "first_family_rule_disagreements": [],
+  "referenced_spectrum_files": 43,
+  "vizier_sha256": "5bdd8d6b61d22897520399a4b9036b583a3d70c2a9f68c9eda9f22822e99d134",
+  "labels_imported": 0,
+  "images_read": 0
+}

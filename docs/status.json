@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T11:32:14.667Z",
-  "valid_until": "2026-12-07T12:50:00.000Z",
+  "observed_at": "2026-12-07T12:30:24.885Z",
+  "valid_until": "2026-12-07T13:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Verify published labels and prior overlap",
       "state": "queued",
-      "detail": "199 Bullet Cluster positions have no match to the released Webb cutout centers. Inherited grades remain unverified; no labels assigned."
+      "detail": "CDS supplies all 199 Bullet Cluster row grades. Cluster-arc coverage and test independence are not established."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Verified 199 explicit Bullet Cluster grades from CDS",
+      "detail": "All coordinates and 53 printed grades match. The 135 gold entries span 27 galaxies; no model labels changed.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-CDS-GRADES.md",
+      "at": "2026-12-07T12:30:24.885Z"
+    },
     {
       "title": "Checked 199 published Bullet Cluster positions",
       "detail": "No match within 60″ of 614,015 released Webb centers in either paper version. Preserved 53 literal grade markers; inferred none.",
@@ -50,12 +56,6 @@
       "detail": "All six valid metadata responses returned zero calibrated products at the printed coordinates. Known COSMOS control returned 515 image rows.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/EUCLID-ROJAS-CADC.md",
       "at": "2026-12-07T08:43:39.423Z"
-    },
-    {
-      "title": "Checked six published Euclid rejections against the full Webb release",
-      "detail": "Zero matches among 614,015 release centers. The wider MAST and ESA searches did not complete, so other Webb coverage remains unknown.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/EUCLID-ROJAS-WEBB-COVERAGE.md",
-      "at": "2026-12-07T07:37:42.595Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T12:30:00.000Z",
-  "next_wake": "2026-12-07T12:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T13:30:00.000Z",
+  "next_wake": "2026-12-07T13:30:00.000Z"
 }

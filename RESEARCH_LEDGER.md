@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 4:30 a.m. PST checkpoint — verify the authoritative Bullet Cluster row grades
+- [CDS catalog audit](docs/webb-external-labels-v1/BULLET-CDS-GRADES.md): all 199 row IDs and coordinates matched the paper; all 53 visible grade markers agree. CDS explicitly fills the 146 unmarked rows. The original TSV is preserved.
+- CDS contains 135 gold, 21 silver and 43 bronze; the paper's prose has 135/22/42. All 135 gold entries represent 49 features of 27 galaxies. Seven galaxy ID families mix classes. No rule or judgment overrode the published rows.
+- This is separate cluster-arc reference evidence, not a verified independent model test. No labels or splits imported, no observation pixels, fit, or scoring. No new verified GitHub instructions. Next checkpoint 5:30 a.m. PST.
+
 ## 2026-12-07, 3:30 a.m. PST checkpoint — verify released Webb overlap for the Bullet Cluster
 - [Bullet Cluster catalog audit](docs/webb-external-labels-v1/BULLET-APPENDIX-WEBB.md): all 199 published positions and extracted redshift columns agree in both paper versions. No catalog point lies within 60″ of any of the 614,015 Dima v1 release centers. The exact COSMOS control passed.
 - Kept 53 explicit grade markers and 146 unmarked rows. Three mechanical inheritance rules failed to reproduce the authors' aggregate totals. This does not establish a publication error or admit any labels; no native images, fit, or scoring. No new verified GitHub instructions. Next checkpoint 4:30 a.m. PST.

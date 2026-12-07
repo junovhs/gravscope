@@ -1,5 +1,7 @@
 # Bullet Cluster catalogue: release separation and literal grade audit
 
+**Follow-up:** [The CDS row-level audit](BULLET-CDS-GRADES.md) later verified all 199 explicit classes. The archived aggregate is 135/21/43, which explains why the closest mechanical expansion did not match the prose totals. This earlier audit did not infer the classes.
+
 [Rihtaršič et al., §3 and Appendix A Table 4](https://arxiv.org/html/2601.22245v2#A1) report 135 gold, 22 silver and 42 bronze multiple-image positions. The 135 gold positions are **49 lensed features of 27 background galaxies**, not 135 independent lenses. Silver and bronze rows do not constrain the paper’s fiducial model. The paper’s `K` and `N` prefixes distinguish when a system was identified, not its evidence quality.
 
 ## 199 positions checked against all 614,015 released Webb centers

@@ -1,0 +1,80 @@
+{
+  "initial": {
+    "images_opened": 0,
+    "labels_admitted": 0,
+    "queries": [
+      {
+        "content_type": "text/html",
+        "error": "HTTP Error 404: Not Found",
+        "id": "CDS_ReadMe",
+        "resolved_url": "https://cdsarc.cds.unistra.fr/ftp/J/A%2BA/710/A207/ReadMe",
+        "status": 404,
+        "url": "https://cdsarc.cds.unistra.fr/ftp/J/A%2BA/710/A207/ReadMe"
+      },
+      {
+        "content_type": "text/html",
+        "error": "HTTP Error 404: Not Found",
+        "id": "CDS_Table",
+        "resolved_url": "https://cdsarc.cds.unistra.fr/ftp/J/A%2BA/710/A207/tablea1.dat",
+        "status": 404,
+        "url": "https://cdsarc.cds.unistra.fr/ftp/J/A%2BA/710/A207/tablea1.dat"
+      },
+      {
+        "content_type": null,
+        "error": "HTTP Error 404: Not Found",
+        "id": "CANFAR_lensing_public_nodes",
+        "resolved_url": "https://ws-cadc.canfar.net/vault/nodes/canucs/BULLET_DR1/lensing?limit=200",
+        "status": 404,
+        "url": "https://ws-cadc.canfar.net/vault/nodes/canucs/BULLET_DR1/lensing?limit=200"
+      }
+    ]
+  },
+  "institutional_mirrors": {
+    "images_opened": 0,
+    "labels_admitted": 0,
+    "queries": [
+      {
+        "content_type": "text/html",
+        "error": "HTTP Error 404: Not Found",
+        "id": "CDS_ReadMe_canonical",
+        "resolved_url": "https://cdsarc.cds.unistra.fr/ftp/J/A+A/710/A207/ReadMe",
+        "status": 404,
+        "url": "https://cdsarc.cds.unistra.fr/ftp/J/A+A/710/A207/ReadMe"
+      },
+      {
+        "content_type": "text/html",
+        "error": "HTTP Error 404: Not Found",
+        "id": "CDS_Table_canonical",
+        "resolved_url": "https://cdsarc.cds.unistra.fr/ftp/J/A+A/710/A207/tablea1.dat",
+        "status": 404,
+        "url": "https://cdsarc.cds.unistra.fr/ftp/J/A+A/710/A207/tablea1.dat"
+      },
+      {
+        "content_type": "text/html",
+        "error": "HTTP Error 404: Not Found",
+        "id": "CDS_Table_strasbourg",
+        "resolved_url": "https://cdsarc.u-strasbg.fr/ftp/J/A+A/710/A207/tablea1.dat",
+        "status": 404,
+        "url": "https://cdsarc.u-strasbg.fr/ftp/J/A+A/710/A207/tablea1.dat"
+      },
+      {
+        "bytes": 22966,
+        "content_type": "text/tab-separated-values",
+        "id": "CDS_Table_vizier_cfa",
+        "lines": 248,
+        "resolved_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F710%2FA207%2Ftablea1&-out.all&-out.max=300",
+        "sha256": "5bdd8d6b61d22897520399a4b9036b583a3d70c2a9f68c9eda9f22822e99d134",
+        "status": 200,
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F710%2FA207%2Ftablea1&-out.all&-out.max=300"
+      },
+      {
+        "content_type": "text/html",
+        "error": "HTTP Error 404: Not Found",
+        "id": "CDS_Table_vizier_eu",
+        "resolved_url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FA%2BA%2F710%2FA207%2Ftablea1&-out.all&-out.max=300",
+        "status": 404,
+        "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FA%2BA%2F710%2FA207%2Ftablea1&-out.all&-out.max=300"
+      }
+    ]
+  }
+}
