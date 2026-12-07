@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 10:30 a.m. PST checkpoint — archive verified, full-release scoring resumed
+- The initial Homebox job logged **36,864 of 614,014 scorable rows** before stopping on a cached archive block checksum mismatch. The recovery run passed the archive verification and scoring smoke steps, and the next scoring phase is in progress using the same checkpoint and saved chunks. **36,864** is the last directly logged count, not a live estimate. Repair details await the job receipt.
+- No change to the model or its validation results. No full score table or review sheet yet. The next verification is **11:30 a.m. PST**. No new verified owner research instructions; the Earth and solar data commit was preserved.
+
 ## 2026-12-07, 9:30 a.m. PST checkpoint — verify the first scored Webb release block
 - Homebox completed the first **4,096 of 614,014 scorable rows** in 124 seconds including setup and read checks for that block; the next block is in progress. This is a verified minimum, not a live count or ETA. No duplicate scorer was started. One header-only source PNG will be accounted separately.
 - The fitted checkpoint and fixed control results are unchanged: exact-release top two 3/4, legacy top two 1/6. The ranking is exploratory. No completed full ranking or contact sheet yet. No new verified owner research instructions; the Arp 30 editorial update was preserved. Next checkpoint 10:30 a.m. PST.

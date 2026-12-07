@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T17:27:00.254Z",
-  "valid_until": "2026-12-07T18:50:00.000Z",
+  "observed_at": "2026-12-07T18:26:57.334Z",
+  "valid_until": "2026-12-07T19:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,15 +18,21 @@
     {
       "title": "Score the full Webb release on Linux",
       "state": "working",
-      "detail": "4,096 of 614,014 scorable cutouts verified. Linux is scoring the next batch; one published header-only PNG will be accounted separately."
+      "detail": "At least 36,864 of 614,014 cutouts scored. The archive passed integrity checks and Homebox resumed scoring from saved chunks."
     },
     {
       "title": "Compile the owner’s rank-only contact sheets",
       "state": "queued",
-      "detail": "75 original-data cutouts, after published and prior-use exclusions. Small control tests do not validate lens probabilities."
+      "detail": "Queued: 75 original cutouts after known-object and prior-featured exclusions. Scores are exploratory, not lens probabilities."
     }
   ],
   "results": [
+    {
+      "title": "Homebox passed archive verification and resumed scoring",
+      "detail": "36,864 scores directly verified before a checksum stop. The resumed Linux scoring phase is running; complete ranking and review sheet are pending.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
+      "at": "2026-12-07T18:26:57.334Z"
+    },
     {
       "title": "First 4,096 release cutouts scored on Linux",
       "detail": "Verified first score block; the next block is running. 609,918 scorable rows remain after this verified minimum.",
@@ -50,12 +56,6 @@
       "detail": "Exact CANUCS PRISM row and 673,920-byte FITS verified. The paper does not rule out lensing; no release cutout within 60″.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CANUCS-3100560-PROVENANCE.md",
       "at": "2026-12-07T15:38:45.311Z"
-    },
-    {
-      "title": "Verified four-band pixel coverage at 135 Bullet Cluster positions",
-      "detail": "All 59,535 fixed grid points have finite science pixels and positive weights in all four bands. No benchmarks or labels changed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/BULLET-NATIVE-MASKS.md",
-      "at": "2026-12-07T14:35:58.525Z"
     }
   ],
   "coordinator_active": true,
@@ -663,10 +663,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T18:30:00.000Z",
-  "next_wake": "2026-12-07T18:30:00.000Z",
+  "next_checkpoint_at": "2026-12-07T19:30:00.000Z",
+  "next_wake": "2026-12-07T19:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "valid_until": "2026-12-07T18:50:00.000Z"
+    "valid_until": "2026-12-07T19:50:00.000Z",
+    "observed_at": "2026-12-07T18:26:57.334Z",
+    "next_wake": "2026-12-07T19:30:00.000Z",
+    "detail": "Homebox is scoring; the next verification is scheduled for 11:30 a.m. PST."
   }
 }
