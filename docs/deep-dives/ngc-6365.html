@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NGC 6365 / Arp 30 in Euclid light Â· Gravscope</title>
+<meta name="description" content="Explore the overlapping spirals of Arp 30 in Euclid visible and infrared light, and compare the same field with Pan-STARRS1.">
+<meta property="og:title" content="NGC 6365 / Arp 30 in Euclid light">
+<meta property="og:description" content="Two spiral galaxies overlap in Draco. Compare the same stars and galaxies in Euclid and Pan-STARRS1.">
+<meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/ngc-6365/version-b.webp">
+<meta property="og:url" content="https://junovhs.github.io/gravscope/deep-dives/ngc-6365.html">
+<link rel="canonical" href="https://junovhs.github.io/gravscope/deep-dives/ngc-6365.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../gs.css?v=20261206l">
+<style>
+.ngc-story {max-width: 47rem}
+.ngc-view {max-width: 52rem; margin-inline: auto}
+.ngc-view fieldset {display:flex; flex-wrap:wrap; gap:.5rem 1rem; margin:0 0 1rem; padding:.75rem; border:1px solid #363b45}
+.ngc-view [hidden] {display:none}
+.ngc-view legend {padding-inline:.4rem}
+.ngc-view label {cursor:pointer}
+.ngc-view figure {margin:0}
+.ngc-view img {display:block; max-width:100%; height:auto; margin-inline:auto}
+.ngc-view figcaption {margin-block:.8rem 1.1rem}
+.ngc-wipe {position:relative; max-width:44rem; margin-inline:auto; --split:50%}
+.ngc-wipe .euclid {position:absolute; inset:0; clip-path:inset(0 0 0 var(--split))}
+.ngc-wipe::after {content:""; position:absolute; inset-block:0; left:var(--split); width:2px; background:white; pointer-events:none}
+.ngc-range {max-width:44rem; margin:.75rem auto}
+.ngc-range input {width:100%}
+.ngc-ends {display:flex; justify-content:space-between; gap:1rem}
+.ngc-story details {margin-block:1.2rem}
+</style>
+</head>
+<body class="gs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+ <div class="mast-inner">
+  <a class="wordmark" href="../" aria-label="Project Lookback home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
+  <nav class="links" aria-label="Primary"><a href="../case-studies.html">Spotlights</a><a href="../gallery.html">Gallery</a><a href="../live-search.html">Follow along</a><a href="../lightfield/">Lightfield</a><a href="../about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
+ </div>
+</header>
+<main id="main">
+<header class="pagehead">
+ <div class="wrap ngc-story">
+  <span class="kicker">NGC 6365 Â· Arp 30 Â· Draco</span>
+  <h1>The spiral that looked like an arm</h1>
+  <p>A bright, narrow streak seems to peel away from a spiral galaxy. Look closely and it has a bright center and a disk of its own. In Arp 30, we see two spirals from very different angles along nearly the same line of sight.</p>
+ </div>
+</header>
+
+<section class="section tight" aria-label="Interactive image viewer">
+ <div class="wrap ngc-view">
+  <fieldset id="views" hidden>
+   <legend>Choose an image</legend>
+   <label><input type="radio" name="view" value="portrait" checked> Version B</label>
+   <label><input type="radio" name="view" value="visible"> High-contrast VIS</label>
+   <label><input type="radio" name="view" value="color"> Webb-inspired color</label>
+   <label><input type="radio" name="view" value="field"> Wide Euclid field</label>
+   <label><input type="radio" name="view" value="compare"> Pan-STARRS1 comparison</label>
+  </fieldset>
+  <figure id="portrait" data-view>
+   <img src="assets/ngc-6365/version-b.webp" width="800" height="1000" alt="An edge-on spiral overlaps the outer arms of a rounder spiral with a golden center.">
+   <figcaption>Version B combines Euclid VIS detail with near-infrared color. The bright foreground stars have diffraction spikes from the telescope.</figcaption>
+  </figure>
+  <figure id="visible" data-view hidden>
+   <img src="assets/ngc-6365/vis-contrast.webp" width="800" height="1000" loading="lazy" alt="High-contrast grayscale portrait showing dust lanes, mottled spiral arms and knots of light.">
+   <figcaption>The visible-light grade emphasizes the dark lanes across the thin disk and the knots along the rounder galaxyâ€™s arms.</figcaption>
+  </figure>
+  <figure id="color" data-view hidden>
+   <img src="assets/ngc-6365/webb-inspired.webp" width="800" height="1000" loading="lazy" alt="Euclid portrait with stronger color separation, lifted outer arms and warm galaxy cores.">
+   <figcaption>A Webb-inspired treatment of Euclid observations. The grade lifts faint structures, gives the colors more separation and brings out small-scale structure from VIS.</figcaption>
+  </figure>
+  <figure id="field" data-view hidden>
+   <img src="assets/ngc-6365/euclid-field.webp" width="1350" height="1350" loading="lazy" alt="Wide Euclid view with Arp 30 surrounded by foreground stars and small background galaxies.">
+   <figcaption>The 4.5â€² field puts the portrait back in its patch of sky. North is up and east is left.</figcaption>
+  </figure>
+  <figure id="compare" data-view hidden>
+   <div class="ngc-wipe">
+    <img src="assets/ngc-6365/panstarrs-panel.webp" width="1080" height="1080" loading="lazy" alt="Pan-STARRS1 view of the matched 4.5 arcminute field.">
+    <img class="euclid" src="assets/ngc-6365/euclid-panel.webp" width="1080" height="1080" loading="lazy" alt="Euclid view of the same field at the same scale and orientation.">
+   </div>
+   <div class="ngc-range">
+    <label for="split">Reveal more of either survey</label>
+    <input id="split" type="range" min="0" max="100" value="50" aria-valuetext="50% Pan-STARRS1, 50% Euclid">
+    <div class="ngc-ends"><span>More Euclid</span><span>More Pan-STARRS1</span></div>
+   </div>
+   <figcaption>Pan-STARRS1 is on the left and Euclid on the right. Move the divider across the pair and watch the stars stay in place as the arms change texture. <a href="assets/ngc-6365/matched-comparison.jpg">Open the side-by-side comparison</a>.</figcaption>
+  </figure>
+  <noscript><p><a href="assets/ngc-6365/vis-contrast.webp">High-contrast VIS</a> Â· <a href="assets/ngc-6365/webb-inspired.webp">Webb-inspired color</a> Â· <a href="assets/ngc-6365/euclid-field.webp">Wide Euclid field</a> Â· <a href="assets/ngc-6365/matched-comparison.jpg">Pan-STARRS1 comparison</a></p></noscript>
+  <p class="muted">Observations from ESA Euclid, the Euclid Consortium and NASA/IPAC IRSA, and the Pan-STARRS1 Surveys. Image processing by Spencer Nunamaker / Gravscope.</p>
+ </div>
+</section>
+
+<article class="section tight">
+ <div class="wrap ngc-story">
+  <h2>Two spirals, two angles</h2>
+  <p>From above a spiral disk, arms wind around a bright core. From the side, the same kind of disk looks like a thin streak, and dust can block starlight along its length. Arp 30 lets you see both shapes in one frame. The earlier HiPERCAM portrait from the Gran Telescopio Canarias makes the two galaxies visible too. <a href="https://www.gtc.iac.es/multimedia/imageGallery.php">GTC image gallery</a></p>
+  <p>The high-contrast view makes it easier to follow both disks through their overlap on the sky. The photograph shows where their light crosses in projection. To trace how the galaxies are moving or establish the origin of a faint feature, astronomers can use spectra, which spread light by wavelength and can reveal motion along our line of sight.</p>
+  <h2>What changes when you switch telescopes?</h2>
+  <p>In the Pan-STARRS1 image the pair is already apparent. Switch to Euclid and the same field breaks into finer structures. The views also use different filters and display stretches, so a color or brightness change in the wipe can come from how the image was made. Euclidâ€™s VIS camera records a broad swath of visible light, while NISP measures longer wavelengths beyond human vision. <a href="https://www.esa.int/cs/articles/about-us/directorates/science/euclid/euclid-s-instruments">ESAâ€™s guide to the instruments</a></p>
+  <details>
+   <summary>Image methods, credits and original files</summary>
+   <p>The portrait covers 80â€³ Ã— 100â€³ at 0.1â€³ per Euclid mosaic pixel. The 3,200 Ã— 4,000 presentation file is a 4Ã— upscale of the 800 Ã— 1,000 native master. The matched 4.5â€² comparison uses a Pan-STARRS1 g/r/z stack and Euclid DR1-Foundation MER mosaics in a shared sky projection.</p>
+   <p>The VIS grade uses an inverse-hyperbolic-sine stretch and bounded local contrast. The Webb-inspired grade adjusts Version Bâ€™s luminance and existing visible/near-infrared colors, with contrast guided by the VIS image. Every view here comes from Euclid or Pan-STARRS1. The grade retains the documented display-only saturated-star repairs, which use the observed wings of the stars to estimate selected cores.</p>
+   <p><a href="https://doi.org/10.26131/IRSA683">Euclid MER data DOI</a> Â· <a href="https://panstarrs.stsci.edu/">Pan-STARRS archive</a> Â· <a href="https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-are-webbs-full-color-images-made/">NASAâ€™s guide to Webb image color</a></p>
+   <p><a href="https://github.com/junovhs/gravscope/tree/3fba7b4/sidequest/examples/ngc-6365">Native master, presentation PNG, FITS bundle and provenance</a> Â· <a href="https://github.com/junovhs/gravscope/blob/main/sidequest/render_ngc6365_gallery.py">Grade recipe</a></p>
+  </details>
+  <p>Try tracing the thin disk to its bright center, then follow the arms of the rounder galaxy back to theirs. The two centers are what turn the apparent heavy arm into a pair of spirals.</p>
+  <p><a href="../gallery.html#ngc-6365">Back to the gallery</a></p>
+ </div>
+</article>
+</main>
+<script>
+const views = document.querySelector("#views");
+const figures = document.querySelectorAll("[data-view]");
+views.addEventListener("change", (event) => {
+  for (const figure of figures) figure.hidden = figure.id !== event.target.value;
+});
+views.hidden = false;
+
+const split = document.querySelector("#split");
+split.addEventListener("input", () => {
+  document.querySelector(".ngc-wipe").style.setProperty("--split", split.value + "%");
+  split.setAttribute("aria-valuetext", split.value + "% Pan-STARRS1, " + (100 - split.value) + "% Euclid");
+});
+</script>
+</body>
+</html>
