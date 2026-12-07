@@ -1,0 +1,807 @@
+/**
+ * Gravscope — Earth's Invisible Physical Fields (Phase 1 Interactive 3D MVP)
+ * Real public scientific data only; zero procedural fields.
+ */
+import * as THREE from './vendor/three.module.min.js';
+import { IGRF14Model, latLonToVec3 } from './igrf.js';
+import {
+  EARTH_VERTEX_SHADER,
+  EARTH_FRAGMENT_SHADER,
+  ATMOSPHERE_VERTEX_SHADER,
+  ATMOSPHERE_FRAGMENT_SHADER,
+} from './shaders.js';
+import { SphericalStreamlineLayer } from './flow.js';
+
+const EARTH_RADIUS_KM = 6371.0;
+
+// ---------------------------------------------------------------------------
+// State
+// ---------------------------------------------------------------------------
+const state = {
+  layers: {
+    magnetic: true,
+    flow: false,
+    tectonics: false,
+    gravity: false,
+  },
+  flowMode: 'both', // 'both' | 'wind' | 'ocean'
+  geoidRelief: false,
+  autoRotate: true,
+  // Smooth animation targets
+  drainTarget: 0,
+  gravityTarget: 0,
+  magTarget: 1,
+  geoidTarget: 0,
+  // Orbital camera spherical coordinates
+  camTheta: 0.72,  // longitude-ish azimuth (starts facing Atlantic/Americas/Africa)
+  camPhi: 1.24,    // polar angle from north pole
+  camDist: 3.15,   // in Earth radii
+  targetTheta: 0.72,
+  targetPhi: 1.24,
+  targetDist: 3.15,
+  isDragging: false,
+  lastPointerX: 0,
+  lastPointerY: 0,
+  sunAngle: 0.55,
+};
+
+// ---------------------------------------------------------------------------
+// DOM References
+// ---------------------------------------------------------------------------
+const stageEl = document.getElementById('stage');
+const loadingEl = document.getElementById('loading');
+const loadingMsgEl = document.getElementById('loading-msg');
+const scaleKmEl = document.getElementById('scale-km');
+const scaleReEl = document.getElementById('scale-re');
+const swBannerEl = document.getElementById('sw-telemetry');
+const placardTitleEl = document.getElementById('placard-title');
+const placardBodyEl = document.getElementById('placard-body');
+const placardMetaEl = document.getElementById('placard-meta');
+const drawerEl = document.getElementById('provenance-drawer');
+const provenanceListEl = document.getElementById('provenance-list');
+
+const PLACARDS = {
+  magnetic: {
+    title: 'Magnetic Shield & Polar Aurorae',
+    body: 'Real IGRF-14 spherical harmonic field lines (degree 13, 2026 epoch) arch through space from Earth’s liquid iron core, while the rose-tinted depression over South America marks the South Atlantic Anomaly (22,030 nT)—where the shield dips lowest. Glowing polar ovals trace real NOAA OVATION Prime auroral precipitation.',
+    meta: 'IAGA / NOAA NCEI IGRF-14 · NOAA SWPC OVATION Prime',
+  },
+  flow: {
+    title: 'Atmosphere & Ocean Flow',
+    body: 'Solar heating and Earth’s rotation drive two coupled global fluid engines: crisp silver-cyan atmospheric wind streams from NOAA NCEP GDAS gliding over luminous turquoise-gold ocean surface currents from NASA JPL OSCAR (Gulf Stream, Kuroshio, Agulhas, Antarctic Circumpolar).',
+    meta: 'NOAA NCEP GDAS Winds · NASA JPL OSCAR Ocean Currents',
+  },
+  tectonics: {
+    title: 'Ocean-Drained Earth & Tectonic Pulse',
+    body: 'Draining the oceans using GEBCO and NOAA ETOPO1 bathymetry exposes the 65,000 km mid-ocean ridge spine and deep subduction trenches. Ember seams trace Peter Bird’s tectonic plate boundaries; glowing beacons mark 503 real USGS M4.5+ earthquakes from the past 30 days, colored by depth.',
+    meta: 'GEBCO · NOAA ETOPO1 · USGS Earthquakes · PB2002 Plates',
+  },
+  gravity: {
+    title: 'Hidden Gravity Field',
+    body: 'Earth’s gravity is not uniform. Satellite measurements from ESA GOCE and NASA GRACE/GRACE-FO (GOCO2025s) reveal deep mass deficits—like the −105 m Indian Ocean Geoid Low (sapphire)—and mass excesses over Iceland, the Andes, and New Guinea (+79 m, amber-gold).',
+    meta: 'ESA GOCE · NASA GRACE / GRACE-FO · GFZ ICGEM (GOCO2025s)',
+  },
+  base: {
+    title: 'Blue & Black Marble',
+    body: 'Earth suspended in deep-space darkness: NASA Blue Marble Next Generation on the sunlit hemisphere transitioning across a soft Rayleigh twilight limb into NASA VIIRS Black Marble nighttime city lights.',
+    meta: 'NASA Earth Observatory / GIBS · NOAA Suomi-NPP VIIRS',
+  },
+};
+
+function updatePlacard(primaryKey) {
+  const key = primaryKey || (
+    state.layers.gravity ? 'gravity' :
+    state.layers.tectonics ? 'tectonics' :
+    state.layers.flow ? 'flow' :
+    state.layers.magnetic ? 'magnetic' : 'base'
+  );
+  const p = PLACARDS[key] || PLACARDS.base;
+  placardTitleEl.textContent = p.title;
+  placardBodyEl.textContent = p.body;
+  placardMetaEl.textContent = p.meta;
+}
+
+// ---------------------------------------------------------------------------
+// Three.js Scene Setup
+// ---------------------------------------------------------------------------
+const renderer = new THREE.WebGLRenderer({
+  antialias: true,
+  powerPreference: 'high-performance',
+  alpha: false,
+});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.setClearColor(0x03050a, 1);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.08;
+stageEl.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.05, 400);
+
+// World group for Earth + all Earth-fixed layers
+const earthGroup = new THREE.Group();
+scene.add(earthGroup);
+
+// ---------------------------------------------------------------------------
+// Subtle Museum-Grade Starfield
+// ---------------------------------------------------------------------------
+function buildStarfield() {
+  const count = 2600;
+  const pos = new Float32Array(count * 3);
+  const col = new Float32Array(count * 3);
+  // Deterministic PRNG for reproducible starfield
+  let seed = 42191;
+  const rand = () => {
+    seed = (seed * 1664525 + 1013904223) >>> 0;
+    return seed / 4294967296;
+  };
+  const tints = [
+    [0.82, 0.88, 1.0],
+    [1.0, 0.96, 0.90],
+    [1.0, 0.87, 0.72],
+    [0.72, 0.84, 1.0],
+  ];
+  for (let i = 0; i < count; i++) {
+    const u = rand() * 2 - 1;
+    const phi = rand() * Math.PI * 2;
+    const s = Math.sqrt(1 - u * u);
+    const r = 110 + rand() * 90;
+    pos[i * 3] = r * s * Math.cos(phi);
+    pos[i * 3 + 1] = r * u;
+    pos[i * 3 + 2] = r * s * Math.sin(phi);
+
+    const tint = tints[Math.floor(rand() * tints.length)];
+    const lum = 0.22 + Math.pow(rand(), 3.2) * 0.78;
+    col[i * 3] = tint[0] * lum;
+    col[i * 3 + 1] = tint[1] * lum;
+    col[i * 3 + 2] = tint[2] * lum;
+  }
+  const geom = new THREE.BufferGeometry();
+  geom.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geom.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const mat = new THREE.PointsMaterial({
+    size: 1.35,
+    sizeAttenuation: false,
+    vertexColors: true,
+    transparent: true,
+    opacity: 0.82,
+    depthWrite: false,
+  });
+  return new THREE.Points(geom, mat);
+}
+scene.add(buildStarfield());
+
+// ---------------------------------------------------------------------------
+// Asset Loaders
+// ---------------------------------------------------------------------------
+const texLoader = new THREE.TextureLoader();
+function loadTexture(path, isColor = true) {
+  return new Promise((resolve, reject) => {
+    texLoader.load(
+      path,
+      (tex) => {
+        tex.wrapS = THREE.RepeatWrapping;
+        tex.wrapT = THREE.ClampToEdgeWrapping;
+        tex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+        if (isColor) tex.colorSpace = THREE.SRGBColorSpace;
+        resolve(tex);
+      },
+      undefined,
+      reject
+    );
+  });
+}
+
+async function loadJSON(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`Failed to load ${path}: HTTP ${res.status}`);
+  return res.json();
+}
+
+// ---------------------------------------------------------------------------
+// Layer Builders
+// ---------------------------------------------------------------------------
+function buildMagneticCage(igrfJson) {
+  const model = new IGRF14Model(igrfJson);
+  const cageLines = model.generateFieldCage();
+  const group = new THREE.Group();
+
+  const positions = [];
+  const colors = [];
+  const phases = [];
+
+  for (let li = 0; li < cageLines.length; li++) {
+    const { L, pts } = cageLines[li];
+    const lineSeed = (li * 0.37) % 1.0;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i];
+      const b = pts[i + 1];
+      positions.push(a[0], a[1], a[2], b[0], b[1], b[2]);
+
+      // Restrained luminous cyan-ice near poles -> deep sapphire-violet at outer apex
+      const tA = i / (pts.length - 1);
+      const tB = (i + 1) / (pts.length - 1);
+      const bNormA = Math.min(1.0, Math.log10(Math.max(50, a[3])) / 4.8);
+      const bNormB = Math.min(1.0, Math.log10(Math.max(50, b[3])) / 4.8);
+
+      const shellDim = L > 4.0 ? 0.42 : L > 2.8 ? 0.68 : 0.92;
+      const colFor = (bn) => [
+        (0.24 + 0.38 * bn) * shellDim,
+        (0.54 + 0.42 * bn) * shellDim,
+        (0.95 + 0.05 * bn) * shellDim,
+      ];
+      const cA = colFor(bNormA);
+      const cB = colFor(bNormB);
+      colors.push(cA[0], cA[1], cA[2], cB[0], cB[1], cB[2]);
+      phases.push(tA + lineSeed, tB + lineSeed);
+    }
+  }
+
+  const geom = new THREE.BufferGeometry();
+  geom.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+  geom.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+  geom.setAttribute('aPhase', new THREE.Float32BufferAttribute(phases, 1));
+
+  const mat = new THREE.ShaderMaterial({
+    uniforms: {
+      uTime: { value: 0 },
+      uOpacity: { value: 0.78 },
+    },
+    vertexShader: /* glsl */ `
+      attribute float aPhase;
+      varying vec3 vColor;
+      varying float vPhase;
+      void main() {
+        vColor = color;
+        vPhase = aPhase;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+      }
+    `,
+    fragmentShader: /* glsl */ `
+      uniform float uTime;
+      uniform float uOpacity;
+      varying vec3 vColor;
+      varying float vPhase;
+      void main() {
+        // Gentle traveling Alfven-like shimmer along each real field line
+        float wave = 0.76 + 0.24 * sin((vPhase * 6.28318 * 2.0) - uTime * 1.45);
+        gl_FragColor = vec4(vColor * wave * 1.18, uOpacity * wave);
+      }
+    `,
+    vertexColors: true,
+    transparent: true,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false,
+  });
+
+  const lineSegments = new THREE.LineSegments(geom, mat);
+  group.add(lineSegments);
+  group.userData.material = mat;
+  return group;
+}
+
+function buildAuroraOvals(ovationJson) {
+  const pts = ovationJson.points || [];
+  // Rasterize real NOAA OVATION Prime 1-deg probability grid onto a smooth equirectangular canvas
+  const w = 720, h = 360;
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, w, h);
+
+  for (let i = 0; i < pts.length; i++) {
+    const [lon, lat, prob] = pts[i];
+    const x = ((lon + 180) / 360) * w;
+    const y = ((90 - lat) / 180) * h;
+    const intensity = Math.min(1.0, Math.pow(prob / 55.0, 0.78));
+    const rad = 3.2 + intensity * 4.5;
+    const grad = ctx.createRadialGradient(x, y, 0, x, y, rad);
+    grad.addColorStop(0, `rgba(255,255,255,${(intensity * 0.42).toFixed(3)})`);
+    grad.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(x, y, rad, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.ClampToEdgeWrapping;
+  tex.minFilter = THREE.LinearFilter;
+  tex.magFilter = THREE.LinearFilter;
+
+  const group = new THREE.Group();
+  const makeShell = (radius, colA, colB, opacity) => {
+    const mat = new THREE.ShaderMaterial({
+      uniforms: {
+        uAuroraMap: { value: tex },
+        uTime: { value: 0 },
+        uColA: { value: new THREE.Color(...colA) },
+        uColB: { value: new THREE.Color(...colB) },
+        uOpacity: { value: opacity },
+      },
+      vertexShader: /* glsl */ `
+        varying vec2 vUv;
+        void main() {
+          vUv = uv;
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        }
+      `,
+      fragmentShader: /* glsl */ `
+        uniform sampler2D uAuroraMap;
+        uniform float uTime;
+        uniform vec3 uColA;
+        uniform vec3 uColB;
+        uniform float uOpacity;
+        varying vec2 vUv;
+        void main() {
+          float a = texture2D(uAuroraMap, vUv).a;
+          if (a < 0.015) discard;
+          float shimmer = 0.82 + 0.18 * sin(vUv.x * 48.0 - uTime * 1.4 + sin(vUv.y * 24.0) * 2.0);
+          float strength = smoothstep(0.02, 0.85, a) * shimmer;
+          vec3 col = mix(uColA, uColB, smoothstep(0.15, 0.78, a));
+          gl_FragColor = vec4(col * 1.35, strength * uOpacity);
+        }
+      `,
+      transparent: true,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+      side: THREE.DoubleSide,
+    });
+    const mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, 72, 48), mat);
+    mesh.userData.material = mat;
+    return mesh;
+  };
+
+  // Lower oxygen 557.7 nm emerald-cyan shell + upper 630.0 nm violet-magenta curtain halo
+  const lower = makeShell(1.014, [0.08, 0.88, 0.56], [0.42, 1.0, 0.78], 0.92);
+  const upper = makeShell(1.028, [0.32, 0.22, 0.86], [0.72, 0.36, 0.96], 0.52);
+  group.add(lower, upper);
+  group.userData.materials = [lower.userData.material, upper.userData.material];
+  return group;
+}
+
+function buildTectonicPlates(platesJson) {
+  const positions = [];
+  for (const seg of platesJson.lines || []) {
+    for (let i = 0; i < seg.length - 1; i++) {
+      const [lonA, latA] = seg[i];
+      const [lonB, latB] = seg[i + 1];
+      // Skip antimeridian wrap jumps
+      if (Math.abs(lonA - lonB) > 90) continue;
+      const a = latLonToVec3(latA, lonA, 1.003);
+      const b = latLonToVec3(latB, lonB, 1.003);
+      positions.push(a[0], a[1], a[2], b[0], b[1], b[2]);
+    }
+  }
+  const geom = new THREE.BufferGeometry();
+  geom.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+  const mat = new THREE.LineBasicMaterial({
+    color: 0xff7b42,
+    transparent: true,
+    opacity: 0.48,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false,
+  });
+  return new THREE.LineSegments(geom, mat);
+}
+
+function buildEarthquakes(eqJson) {
+  const events = eqJson.events || [];
+  const positions = new Float32Array(events.length * 3);
+  const colors = new Float32Array(events.length * 3);
+  const sizes = new Float32Array(events.length);
+
+  for (let i = 0; i < events.length; i++) {
+    const [lon, lat, depthKm, mag] = events[i];
+    const [x, y, z] = latLonToVec3(lat, lon, 1.006);
+    positions[i * 3] = x;
+    positions[i * 3 + 1] = y;
+    positions[i * 3 + 2] = z;
+
+    // Color by hypocenter depth: shallow crustal amber-gold -> deep subduction magenta-violet
+    const depthT = Math.min(1.0, Math.max(0, depthKm / 450.0));
+    colors[i * 3] = 1.0 - depthT * 0.22;
+    colors[i * 3 + 1] = 0.72 * (1.0 - depthT * 0.72);
+    colors[i * 3 + 2] = 0.26 + depthT * 0.68;
+
+    sizes[i] = Math.max(3.5, Math.pow(mag - 3.6, 1.85) * 4.2);
+  }
+
+  const geom = new THREE.BufferGeometry();
+  geom.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+  geom.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+  geom.setAttribute('aSize', new THREE.BufferAttribute(sizes, 1));
+
+  const mat = new THREE.ShaderMaterial({
+    uniforms: {
+      uTime: { value: 0 },
+      uPixelRatio: { value: Math.min(window.devicePixelRatio || 1, 2) },
+    },
+    vertexShader: /* glsl */ `
+      attribute float aSize;
+      varying vec3 vColor;
+      varying float vSize;
+      uniform float uTime;
+      uniform float uPixelRatio;
+      void main() {
+        vColor = color;
+        vSize = aSize;
+        vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+        float pulse = aSize > 11.0 ? (1.0 + 0.22 * sin(uTime * 2.8 + position.x * 12.0)) : 1.0;
+        gl_PointSize = aSize * pulse * uPixelRatio * (3.2 / -mvPosition.z);
+        gl_Position = projectionMatrix * mvPosition;
+      }
+    `,
+    fragmentShader: /* glsl */ `
+      varying vec3 vColor;
+      void main() {
+        vec2 c = gl_PointCoord - 0.5;
+        float d = length(c) * 2.0;
+        if (d > 1.0) discard;
+        float core = exp(-d * d * 5.2);
+        float halo = smoothstep(1.0, 0.3, d) * 0.45;
+        gl_FragColor = vec4(vColor * (core * 1.4 + halo), core + halo * 0.6);
+      }
+    `,
+    vertexColors: true,
+    transparent: true,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false,
+  });
+
+  const pts = new THREE.Points(geom, mat);
+  pts.userData.material = mat;
+  return pts;
+}
+
+// ---------------------------------------------------------------------------
+// Provenance Drawer Renderer
+// ---------------------------------------------------------------------------
+function renderProvenance(prov) {
+  provenanceListEl.innerHTML = '';
+  const cadenceLabel = {
+    static: 'Static Model',
+    snapshot: 'Archived Snapshot',
+    live_with_snapshot: 'Live / Snapshot',
+  };
+  for (const ds of prov.datasets || []) {
+    const li = document.createElement('li');
+    li.className = 'prov-item';
+    li.innerHTML = `
+      <div class="prov-head">
+        <strong>${ds.name}</strong>
+        <span class="prov-badge ${ds.cadence}">${cadenceLabel[ds.cadence] || ds.cadence}</span>
+      </div>
+      <div class="prov-meta">${ds.agency} · Epoch: <code>${ds.epoch}</code> · ${ds.resolution}</div>
+      <div class="prov-qty">${ds.physical_quantity}</div>
+      <div class="prov-foot">
+        <span>${ds.credit}</span>
+        <a href="${ds.source_url}" target="_blank" rel="noreferrer">Source ↗</a>
+      </div>
+    `;
+    provenanceListEl.appendChild(li);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Main Initialization
+// ---------------------------------------------------------------------------
+async function init() {
+  try {
+    loadingMsgEl.textContent = 'Loading NASA, ESA, NOAA & USGS real-data textures…';
+    const [
+      dayMap,
+      nightMap,
+      bathyMap,
+      elevMap,
+      gravityMap,
+      magMap,
+      igrfJson,
+      auroraJson,
+      windJson,
+      oceanJson,
+      eqJson,
+      platesJson,
+      spaceWeather,
+      provenance,
+    ] = await Promise.all([
+      loadTexture('data/earth_day.webp', true),
+      loadTexture('data/earth_night.webp', true),
+      loadTexture('data/earth_bathymetry.webp', true),
+      loadTexture('data/earth_elevation.png', false),
+      loadTexture('data/earth_gravity.png', false),
+      loadTexture('data/earth_mag_intensity.png', false),
+      loadJSON('data/igrf14.json'),
+      loadJSON('data/aurora_ovation.json'),
+      loadJSON('data/wind_gdas.json'),
+      loadJSON('data/ocean_oscar.json'),
+      loadJSON('data/earthquakes.json'),
+      loadJSON('data/tectonic_plates.json'),
+      loadJSON('data/space_weather.json'),
+      loadJSON('data/provenance.json'),
+    ]);
+
+    loadingMsgEl.textContent = 'Integrating IGRF-14 3D magnetic field lines…';
+
+    // Earth Surface Mesh
+    const sunDir = new THREE.Vector3(Math.cos(state.sunAngle), 0.24, Math.sin(state.sunAngle)).normalize();
+    const earthMat = new THREE.ShaderMaterial({
+      uniforms: {
+        uDayMap: { value: dayMap },
+        uNightMap: { value: nightMap },
+        uBathyMap: { value: bathyMap },
+        uElevMap: { value: elevMap },
+        uGravityMap: { value: gravityMap },
+        uMagMap: { value: magMap },
+        uSunDir: { value: sunDir },
+        uDrainAmount: { value: 0.0 },
+        uGravityAmount: { value: 0.0 },
+        uMagAmount: { value: 1.0 },
+        uGeoidExaggeration: { value: 0.0 },
+        uTime: { value: 0.0 },
+      },
+      vertexShader: EARTH_VERTEX_SHADER,
+      fragmentShader: EARTH_FRAGMENT_SHADER,
+    });
+    const earthMesh = new THREE.Mesh(new THREE.SphereGeometry(1.0, 96, 64), earthMat);
+    earthGroup.add(earthMesh);
+
+    // Rayleigh Atmospheric Limb Halo
+    const atmoMat = new THREE.ShaderMaterial({
+      uniforms: {
+        uSunDir: { value: sunDir },
+        uOpacity: { value: 0.92 },
+      },
+      vertexShader: ATMOSPHERE_VERTEX_SHADER,
+      fragmentShader: ATMOSPHERE_FRAGMENT_SHADER,
+      side: THREE.BackSide,
+      transparent: true,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    });
+    const atmoMesh = new THREE.Mesh(new THREE.SphereGeometry(1.065, 64, 48), atmoMat);
+    earthGroup.add(atmoMesh);
+
+    // Layer 1: IGRF-14 Magnetic Cage + NOAA OVATION Prime Aurorae
+    const magneticGroup = new THREE.Group();
+    const fieldCage = buildMagneticCage(igrfJson);
+    const auroraOvals = buildAuroraOvals(auroraJson);
+    magneticGroup.add(fieldCage);
+    magneticGroup.add(auroraOvals);
+    earthGroup.add(magneticGroup);
+
+    // Layer 2: Atmosphere Winds (NCEP GDAS) + Ocean Currents (JPL OSCAR)
+    const windFlow = new SphericalStreamlineLayer(windJson, {
+      radius: 1.018,
+      particleCount: 1450,
+      trailLength: 18,
+      speedScale: 0.34,
+      minSpeed: 1.4,
+      opacity: 0.92,
+      palette: (t) => [0.68 + 0.32 * t, 0.88 + 0.12 * t, 1.0],
+    });
+    const oceanFlow = new SphericalStreamlineLayer(oceanJson, {
+      radius: 1.006,
+      particleCount: 1450,
+      trailLength: 18,
+      speedScale: 3.4,
+      minSpeed: 0.06,
+      opacity: 0.95,
+      palette: (t) => [
+        0.16 + 0.84 * Math.pow(t, 1.25),
+        0.82 + 0.18 * t,
+        0.92 - 0.38 * t,
+      ],
+    });
+    windFlow.mesh.visible = false;
+    oceanFlow.mesh.visible = false;
+    earthGroup.add(windFlow.mesh);
+    earthGroup.add(oceanFlow.mesh);
+
+    // Layer 3: Tectonic Plates + USGS Earthquakes
+    const tectonicsGroup = new THREE.Group();
+    const plateLines = buildTectonicPlates(platesJson);
+    const quakesPoints = buildEarthquakes(eqJson);
+    tectonicsGroup.add(plateLines);
+    tectonicsGroup.add(quakesPoints);
+    tectonicsGroup.visible = false;
+    earthGroup.add(tectonicsGroup);
+
+    // Render Space Weather telemetry pill & Provenance drawer
+    if (spaceWeather) {
+      swBannerEl.textContent = `L1 Solar Wind ${spaceWeather.solar_wind_speed_kms} km/s · IMF Bz ${spaceWeather.imf_bz_nt} nT · Kp ${spaceWeather.kp_index} · Magnetopause ${spaceWeather.shue98_magnetopause_re} R⊕`;
+    }
+    renderProvenance(provenance);
+    updatePlacard('magnetic');
+
+    // -----------------------------------------------------------------------
+    // UI Wiring
+    // -----------------------------------------------------------------------
+    const syncLayerUI = () => {
+      magneticGroup.visible = state.layers.magnetic;
+      state.magTarget = state.layers.magnetic ? 1.0 : 0.0;
+
+      windFlow.mesh.visible = state.layers.flow && (state.flowMode === 'both' || state.flowMode === 'wind');
+      oceanFlow.mesh.visible = state.layers.flow && (state.flowMode === 'both' || state.flowMode === 'ocean');
+
+      tectonicsGroup.visible = state.layers.tectonics;
+      state.drainTarget = state.layers.tectonics ? 1.0 : 0.0;
+
+      state.gravityTarget = state.layers.gravity ? 1.0 : 0.0;
+      state.geoidTarget = state.layers.gravity && state.geoidRelief ? 1.0 : 0.0;
+
+      document.querySelectorAll('[data-layer]').forEach((btn) => {
+        const key = btn.dataset.layer;
+        btn.setAttribute('aria-pressed', String(Boolean(state.layers[key])));
+      });
+      document.getElementById('flow-sub').hidden = !state.layers.flow;
+      document.getElementById('gravity-sub').hidden = !state.layers.gravity;
+    };
+
+    document.querySelectorAll('[data-layer]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.layer;
+        state.layers[key] = !state.layers[key];
+        syncLayerUI();
+        updatePlacard(state.layers[key] ? key : null);
+
+        // Gentle camera nudge to showcase signature features when turned on
+        if (state.layers[key]) {
+          if (key === 'magnetic') {
+            state.targetTheta = 0.72; // South Atlantic Anomaly & Americas/Atlantic
+            state.targetPhi = 1.24;
+            state.targetDist = Math.max(state.targetDist, 3.15);
+          } else if (key === 'gravity') {
+            state.targetTheta = -1.35; // Indian Ocean Geoid Low (-105 m)
+            state.targetPhi = 1.48;
+            state.targetDist = 2.65;
+          } else if (key === 'tectonics') {
+            state.targetTheta = 2.45; // Pacific Ring of Fire & Mariana Trench
+            state.targetPhi = 1.38;
+            state.targetDist = 2.55;
+          } else if (key === 'flow') {
+            state.targetDist = 2.55;
+          }
+        }
+      });
+    });
+
+    document.querySelectorAll('[data-flow-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.flowMode = btn.dataset.flowMode;
+        document.querySelectorAll('[data-flow-mode]').forEach((b) =>
+          b.setAttribute('aria-pressed', String(b.dataset.flowMode === state.flowMode))
+        );
+        syncLayerUI();
+      });
+    });
+
+    const geoidBtn = document.getElementById('toggle-geoid-relief');
+    geoidBtn.addEventListener('click', () => {
+      state.geoidRelief = !state.geoidRelief;
+      geoidBtn.setAttribute('aria-pressed', String(state.geoidRelief));
+      syncLayerUI();
+    });
+
+    const rotateBtn = document.getElementById('toggle-rotate');
+    rotateBtn.addEventListener('click', () => {
+      state.autoRotate = !state.autoRotate;
+      rotateBtn.setAttribute('aria-pressed', String(state.autoRotate));
+    });
+
+    document.getElementById('open-provenance').addEventListener('click', () => {
+      drawerEl.hidden = false;
+      drawerEl.setAttribute('aria-hidden', 'false');
+    });
+    document.getElementById('close-provenance').addEventListener('click', () => {
+      drawerEl.hidden = true;
+      drawerEl.setAttribute('aria-hidden', 'true');
+    });
+    drawerEl.addEventListener('click', (e) => {
+      if (e.target === drawerEl) {
+        drawerEl.hidden = true;
+        drawerEl.setAttribute('aria-hidden', 'true');
+      }
+    });
+
+    // -----------------------------------------------------------------------
+    // Pointer & Wheel Orbital Controls
+    // -----------------------------------------------------------------------
+    const dom = renderer.domElement;
+    dom.addEventListener('pointerdown', (e) => {
+      state.isDragging = true;
+      state.lastPointerX = e.clientX;
+      state.lastPointerY = e.clientY;
+      dom.setPointerCapture(e.pointerId);
+    });
+    dom.addEventListener('pointermove', (e) => {
+      if (!state.isDragging) return;
+      const dx = e.clientX - state.lastPointerX;
+      const dy = e.clientY - state.lastPointerY;
+      state.lastPointerX = e.clientX;
+      state.lastPointerY = e.clientY;
+      state.targetTheta -= dx * 0.0055;
+      state.targetPhi = Math.max(0.14, Math.min(Math.PI - 0.14, state.targetPhi - dy * 0.0055));
+    });
+    const endDrag = () => { state.isDragging = false; };
+    dom.addEventListener('pointerup', endDrag);
+    dom.addEventListener('pointercancel', endDrag);
+    dom.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const factor = Math.exp(e.deltaY * 0.0011);
+      state.targetDist = Math.max(1.42, Math.min(8.5, state.targetDist * factor));
+    }, { passive: false });
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    syncLayerUI();
+    loadingEl.classList.add('hidden');
+    setTimeout(() => { loadingEl.hidden = true; }, 450);
+
+    // -----------------------------------------------------------------------
+    // Render Loop
+    // -----------------------------------------------------------------------
+    let lastTime = performance.now();
+    function animate(now) {
+      requestAnimationFrame(animate);
+      const dt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+      const elapsed = now * 0.001;
+
+      if (state.autoRotate && !state.isDragging) {
+        state.targetTheta += dt * 0.042;
+      }
+
+      // Smooth damped camera & uniform transitions
+      const ease = 1 - Math.exp(-dt * 6.5);
+      state.camTheta += (state.targetTheta - state.camTheta) * ease;
+      state.camPhi += (state.targetPhi - state.camPhi) * ease;
+      state.camDist += (state.targetDist - state.camDist) * ease;
+
+      const sinPhi = Math.sin(state.camPhi);
+      const aspectBoost = camera.aspect < 1.0 ? Math.min(1.55, 1.05 / Math.max(0.55, camera.aspect)) : 1.0;
+      const effDist = state.camDist * aspectBoost;
+      camera.position.set(
+        effDist * sinPhi * Math.cos(state.camTheta),
+        effDist * Math.cos(state.camPhi),
+        effDist * sinPhi * Math.sin(state.camTheta)
+      );
+      camera.lookAt(0, 0, 0);
+
+      // Smooth shader layer crossfades
+      const u = earthMat.uniforms;
+      u.uTime.value = elapsed;
+      u.uDrainAmount.value += (state.drainTarget - u.uDrainAmount.value) * ease;
+      u.uGravityAmount.value += (state.gravityTarget - u.uGravityAmount.value) * ease;
+      u.uMagAmount.value += (state.magTarget - u.uMagAmount.value) * ease;
+      u.uGeoidExaggeration.value += (state.geoidTarget - u.uGeoidExaggeration.value) * ease;
+
+      fieldCage.userData.material.uniforms.uTime.value = elapsed;
+      for (const m of auroraOvals.userData.materials) m.uniforms.uTime.value = elapsed;
+      quakesPoints.userData.material.uniforms.uTime.value = elapsed;
+
+      if (windFlow.mesh.visible) windFlow.update(dt);
+      if (oceanFlow.mesh.visible) oceanFlow.update(dt);
+
+      // Update live scale readout (true altitude above surface)
+      const altKm = Math.max(0, Math.round((state.camDist - 1.0) * EARTH_RADIUS_KM));
+      scaleKmEl.textContent = `${altKm.toLocaleString()} km altitude`;
+      scaleReEl.textContent = `${state.camDist.toFixed(2)} R⊕ from center`;
+
+      renderer.render(scene, camera);
+    }
+    requestAnimationFrame(animate);
+  } catch (err) {
+    console.error(err);
+    loadingMsgEl.textContent = `Could not initialize 3D Earth: ${err.message}`;
+  }
+}
+
+init();

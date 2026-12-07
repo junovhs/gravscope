@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#03050a">
+  <title>Invisible Earth &amp; Sun · Project Lookback</title>
+  <meta name="description" content="Explore Earth's invisible physical fields in real-data 3D—geomagnetic lines (IGRF-14), auroral ovals (NOAA OVATION), winds &amp; ocean currents (GDAS &amp; OSCAR), seafloor bathymetry &amp; earthquakes (GEBCO &amp; USGS), and gravity anomalies (GOCE &amp; GRACE).">
+  <link rel="canonical" href="https://junovhs.github.io/gravscope/fields/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Project Lookback">
+  <meta property="og:title" content="Invisible Earth &amp; Sun — Real-Data 3D Fields">
+  <meta property="og:description" content="Explore Earth's hidden magnetic shield, fluid flows, drained seafloor, and gravity field built entirely from real NASA, ESA, NOAA, USGS, and GEBCO public data.">
+  <meta property="og:url" content="https://junovhs.github.io/gravscope/fields/">
+  <meta property="og:image" content="https://junovhs.github.io/gravscope/assets/hero/mrc-0600-399-2400.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="fields.css?v=1">
+</head>
+<body>
+  <div id="stage" role="application" aria-label="Interactive 3D Earth and invisible physical fields"></div>
+
+  <div class="loading" id="loading" role="status" aria-live="polite">
+    <div class="loading-ring" aria-hidden="true"></div>
+    <p id="loading-msg">Initializing real-data 3D Earth…</p>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <a class="back-link" href="../">← Project Lookback</a>
+      <div class="title-block">
+        <h1>Invisible Earth</h1>
+        <small>Real-Data Physical Fields · 3D</small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button type="button" class="ghost-btn" id="toggle-rotate" aria-pressed="true" title="Toggle gentle orbital drift">Orbit</button>
+      <button type="button" class="ghost-btn" id="open-provenance">Data &amp; Credits</button>
+    </div>
+  </header>
+
+  <nav class="layer-dock" aria-label="Invisible physical field layers">
+    <div class="dock-label">Physical Fields</div>
+
+    <button type="button" class="layer-btn" data-layer="magnetic" aria-pressed="true" style="--layer-accent: var(--accent-mag);">
+      <span class="layer-dot" aria-hidden="true"></span>
+      <span class="layer-copy">
+        <strong>Magnetic Shield &amp; Aurorae</strong>
+        <span>IGRF-14 3D field lines, SAA &amp; NOAA OVATION</span>
+      </span>
+    </button>
+
+    <button type="button" class="layer-btn" data-layer="flow" aria-pressed="false" style="--layer-accent: var(--accent-flow);">
+      <span class="layer-dot" aria-hidden="true"></span>
+      <span class="layer-copy">
+        <strong>Atmosphere &amp; Ocean Flow</strong>
+        <span>NCEP GDAS winds &amp; JPL OSCAR currents</span>
+      </span>
+    </button>
+    <div class="sub-controls" id="flow-sub" hidden>
+      <button type="button" class="pill-btn" data-flow-mode="both" aria-pressed="true">Both</button>
+      <button type="button" class="pill-btn" data-flow-mode="wind" aria-pressed="false">Winds</button>
+      <button type="button" class="pill-btn" data-flow-mode="ocean" aria-pressed="false">Oceans</button>
+    </div>
+
+    <button type="button" class="layer-btn" data-layer="tectonics" aria-pressed="false" style="--layer-accent: var(--accent-tect);">
+      <span class="layer-dot" aria-hidden="true"></span>
+      <span class="layer-copy">
+        <strong>Drained Ocean &amp; Tectonics</strong>
+        <span>GEBCO seafloor, plates &amp; 503 USGS quakes</span>
+      </span>
+    </button>
+
+    <button type="button" class="layer-btn" data-layer="gravity" aria-pressed="false" style="--layer-accent: var(--accent-grav);">
+      <span class="layer-dot" aria-hidden="true"></span>
+      <span class="layer-copy">
+        <strong>Hidden Gravity Field</strong>
+        <span>ESA GOCE &amp; NASA GRACE (GOCO2025s)</span>
+      </span>
+    </button>
+    <div class="sub-controls" id="gravity-sub" hidden>
+      <button type="button" class="pill-btn" id="toggle-geoid-relief" aria-pressed="false" title="Visually exaggerates the real ±100 m geoid height by ~10,000× for 3D shape readability">10,000× Geoid Relief</button>
+    </div>
+  </nav>
+
+  <div class="bottom-bar">
+    <aside class="placard" aria-live="polite">
+      <h2 id="placard-title">Magnetic Shield &amp; Polar Aurorae</h2>
+      <p id="placard-body">Loading real public scientific datasets…</p>
+      <div class="placard-meta" id="placard-meta">NASA · ESA · NOAA · USGS · GEBCO</div>
+    </aside>
+
+    <aside class="telemetry" aria-label="Scale and space weather readout">
+      <div class="scale-primary" id="scale-km">13,698 km altitude</div>
+      <div class="scale-secondary" id="scale-re">3.15 R⊕ from center · True 1:1 Earth scale</div>
+      <div class="sw-line" id="sw-telemetry">L1 Solar Wind telemetry loading…</div>
+    </aside>
+  </div>
+
+  <div class="drawer-backdrop" id="provenance-drawer" hidden aria-hidden="true">
+    <section class="drawer" role="dialog" aria-modal="true" aria-labelledby="prov-heading">
+      <div class="drawer-head">
+        <div>
+          <h2 id="prov-heading">Data Provenance &amp; Credits</h2>
+          <p>Every field layer is driven by real, verifiable public Earth and space-science data with SHA-256 verified receipts. Processing &amp; Design: Spencer Nunamaker / Gravscope.</p>
+        </div>
+        <button type="button" class="ghost-btn" id="close-provenance" aria-label="Close">Close</button>
+      </div>
+      <ul class="prov-list" id="provenance-list"></ul>
+    </section>
+  </div>
+
+  <script type="module" src="app.js?v=1"></script>
+</body>
+</html>
