@@ -1,0 +1,58 @@
+{
+  "slug": "mrc-0600-399",
+  "target": "MRC 0600-399",
+  "subtitle": "Abell 3376 · 10′ × 5.625′ · Euclid, MeerKAT and Chandra",
+  "width": 1200,
+  "height": 675,
+  "parent_pixels": [
+    6000,
+    3375
+  ],
+  "stripRows": 75,
+  "hybrid": true,
+  "xray": true,
+  "luminanceLayer": 3,
+  "note": "Native VIS master · Chandra CSC 2.2 calibrated exposure",
+  "source": "https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html",
+  "reference": "https://www.nature.com/articles/s41586-021-03434-1",
+  "referenceLabel": "Chibueze et al. (2021)",
+  "layers": [
+    {
+      "filter": "Hybrid red",
+      "label": "DECam z + Euclid NISP",
+      "color": "#f38667",
+      "channel": 0
+    },
+    {
+      "filter": "Hybrid green",
+      "label": "DECam r",
+      "color": "#bdd79a",
+      "channel": 1
+    },
+    {
+      "filter": "Hybrid blue",
+      "label": "DECam g",
+      "color": "#92b6ff",
+      "channel": 2
+    },
+    {
+      "filter": "VIS",
+      "label": "Luminance",
+      "color": "#f5edcb",
+      "channel": 3
+    },
+    {
+      "filter": "Radio",
+      "label": "1.284 GHz",
+      "color": "#77a8ff",
+      "channel": 5
+    },
+    {
+      "filter": "X-ray",
+      "label": "Chandra 0.5–2.0 keV",
+      "color": "#ff8f4f",
+      "channel": 7
+    }
+  ],
+  "previewOnly": true
+}

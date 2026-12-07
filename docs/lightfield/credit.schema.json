@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:lightfield:credit:v1",
+  "title": "Lightfield credit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "target", "dataCredits", "processing"],
+  "properties": {
+    "schema": { "const": "lightfield.credit.v1" },
+    "target": { "type": "string", "pattern": "\\S" },
+    "context": { "type": "string" },
+    "dataCredits": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "\\S" }
+    },
+    "processing": { "type": "string", "pattern": "\\S" },
+    "fieldOfView": { "type": "string" },
+    "orientation": { "type": "string" },
+    "year": { "type": "integer" },
+    "url": { "type": "string" },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": { "enum": ["corner-bl", "corner-br", "bottom-bar"] },
+        "showFieldInfo": { "type": "boolean" },
+        "opacity": { "type": "number", "minimum": 0.2, "maximum": 1 },
+        "scale": { "type": "number", "minimum": 0.5, "maximum": 2 }
+      }
+    }
+  }
+}

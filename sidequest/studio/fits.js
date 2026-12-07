@@ -1,3 +1,5 @@
+import { reproject, tanWcs } from "./wcs.js";
+
 const BLOCK = 2880;
 const LIMIT = 120 * 1024 * 1024;
 const colors = ["#ef9990", "#97c8a1", "#91b6ec"];
@@ -111,7 +113,10 @@ async function readPlane(file) {
   }
   const grid = Object.fromEntries(Object.entries(image.header).filter(([key]) =>
     /^(CTYPE[12]|CUNIT[12]|CR(VaL|PIX)[12]|CDELT[12]|CROTA[12]|(CD|PC)[12]_[12]|PV[12]_\d+|[AB](_ORDER|_\d+_\d+)|RADESYS|EQUINOX|LONPOLE|LATPOLE)$/i.test(key)));
-  return { values, width, height, grid, native: [image.width, image.height], filter: image.header.FILTER ?? image.header.FILTER1 };
+  return {
+    values, width, height, grid, native: [image.width, image.height], wcs: tanWcs(image.header, block),
+    filter: image.header.FILTER ?? image.header.FILTER1,
+  };
 }
 
 function equalGrid(a, b) {
@@ -142,8 +147,18 @@ export async function importFits(files) {
   const mono = files.length === 1;
   const images = [];
   for (const file of files) images.push(await readPlane(file));
+  let aligned = false;
   if (images.some((image) => !equalGrid(images[0], image))) {
-    throw new Error("These bands use different pixel grids. Register them to the same WCS and dimensions before importing.");
+    // Different telescopes or pointings: resample every band onto the first band's sky grid.
+    if (images.some((image) => !image.wcs)) {
+      throw new Error("These bands use different pixel grids and at least one has no TAN WCS, so they cannot be aligned automatically.");
+    }
+    for (const image of images.slice(1)) {
+      image.values = reproject(images[0], image);
+      image.width = images[0].width;
+      image.height = images[0].height;
+    }
+    aligned = true;
   }
   const rgb = mono ? [images[0], images[0], images[0]] : images;
   const stats = rgb.map(({ values }) => displayStats(values));
@@ -161,7 +176,8 @@ export async function importFits(files) {
   const title = files[0].name.replace(/\.(fits|fit|fts)(\.gz)?$/i, "");
   const metadata = {
     slug: title, target: title, subtitle: mono ? "Local FITS · Monochrome" : "Local FITS · Three-band composite",
-    note: Object.keys(images[0].grid).length ? "local FITS preview" : "local FITS · alignment supplied by user",
+    note: aligned ? "local FITS · bands aligned to " + files[0].name + " by TAN WCS"
+      : Object.keys(images[0].grid).length ? "local FITS preview" : "local FITS · alignment supplied by user",
     width, height, skyStep: 0.00005, balancedDetail: 44,
     layers: images.map((image, i) => ({
       filter: image.filter || (mono ? "Monochrome" : channels[i]),

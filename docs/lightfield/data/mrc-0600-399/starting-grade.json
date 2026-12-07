@@ -1,0 +1,48 @@
+{
+  "target": "mrc-0600-399",
+  "settings": {
+    "exposure": 7,
+    "sky": 0,
+    "detail": 63,
+    "midtones": 50,
+    "contrast": 4,
+    "highlights": 62,
+    "starCrispness": 78,
+    "color": 117,
+    "warmth": -2,
+    "tint": 0,
+    "red": 5,
+    "green": -1,
+    "blue": 31,
+    "radioGlow": 50,
+    "radioFloor": 34,
+    "relicBoost": 63,
+    "jetCompression": 0,
+    "plasmaHue": 220,
+    "xrayOpacity": 52,
+    "xrayRolloff": 73
+  },
+  "layers": [
+    {
+      "opacity": 100,
+      "mode": "normal",
+      "inverted": false,
+      "maskOpacity": 100,
+      "mask": null
+    },
+    {
+      "opacity": 100,
+      "mode": "screen",
+      "inverted": false,
+      "maskOpacity": 100,
+      "mask": null
+    },
+    {
+      "opacity": 100,
+      "mode": "screen",
+      "inverted": false,
+      "maskOpacity": 100,
+      "mask": null
+    }
+  ]
+}

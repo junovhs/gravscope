@@ -1,0 +1,51 @@
+{
+  "slug": "abell-3376-60",
+  "target": "Abell 3376",
+  "subtitle": "Double relic · Euclid DR1 + MeerKAT · 60′ × 33.75′",
+  "width": 1920,
+  "height": 1080,
+  "parent_pixels": [
+    7680,
+    4320
+  ],
+  "stripRows": 96,
+  "hybrid": true,
+  "luminanceLayer": 3,
+  "note": "Registered preview · 8K float masters",
+  "source": "https://irsa.ipac.caltech.edu/data/Euclid/docs/overview_dr1.html",
+  "reference": "https://archive-gw-1.kat.ac.za/public/repository/10.48479/7epd-w356/index.html",
+  "referenceLabel": "MeerKAT MGCLS",
+  "layers": [
+    {
+      "filter": "Hybrid red",
+      "label": "z + NISP",
+      "color": "#f38667"
+    },
+    {
+      "filter": "Hybrid green",
+      "label": "DECam r",
+      "color": "#bdd79a"
+    },
+    {
+      "filter": "Hybrid blue",
+      "label": "DECam g",
+      "color": "#92b6ff"
+    },
+    {
+      "filter": "VIS",
+      "label": "Luminance",
+      "color": "#f5edcb"
+    },
+    {
+      "filter": "Diffuse radio",
+      "label": "15″ beam",
+      "color": "#73d9e5"
+    },
+    {
+      "filter": "Jet radio",
+      "label": "7.4″ × 7.3″ beam",
+      "color": "#bc98ff"
+    }
+  ],
+  "previewOnly": true
+}

@@ -51,8 +51,19 @@ export function paintPixel(out, index, grade, red, green, blue, light, balanceFl
 
 // Match the working grid's block centers to the native samples. Only color is
 // resampled. The brightness passed to paintPixel always comes from native VIS.
-export function* nativeRows({ width, height, previewWidth, previewHeight, planes, vis,
-  nativePatch, colorPatch, clean, mono, grade }, rows = 128) {
+export function firstIndexAtOrAfter(indices, value, stride = 1) {
+  let low = 0;
+  let high = indices.length / stride;
+  while (low < high) {
+    const mid = Math.floor((low + high) / 2);
+    if (indices[mid * stride] < value) low = mid + 1;
+    else high = mid;
+  }
+  return low * stride;
+}
+
+export function prepareNativeRows({ width, height, previewWidth, previewHeight, planes, vis,
+  nativePatch, colorPatch, clean, mono, grade }) {
   const channels = 4;
   const color = clean && colorPatch ? planes.slice() : planes;
   const neutral = clean && colorPatch ? new Float32Array(previewWidth * previewHeight) : null;
@@ -75,8 +86,8 @@ export function* nativeRows({ width, height, previewWidth, previewHeight, planes
   }
   const repairIndices = clean ? new Uint32Array(nativePatch) : null;
   const repairValues = clean ? new Float32Array(nativePatch) : null;
-  let repair = 0;
-  for (let row = 0; row < height; row += rows) {
+  return (row, rows) => {
+    let repair = repairIndices ? firstIndexAtOrAfter(repairIndices, row * width, 2) : 0;
     const count = Math.min(rows, height - row);
     const out = new Uint8ClampedArray(width * count * 4);
     for (let y = row; y < row + count; y++) {
@@ -116,6 +127,6 @@ export function* nativeRows({ width, height, previewWidth, previewHeight, planes
         paintPixel(out, index, grade, r / sum, g / sum, blue / sum, light, 0.022, 1 - fade);
       }
     }
-    yield { row, count, out };
-  }
+    return out;
+  };
 }

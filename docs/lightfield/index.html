@@ -1,169 +1,230 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="dark" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
   <title>Lightfield — Astrophotography Studio · Project Lookback</title>
-  <meta name="description" content="Browser-native FITS astrophotography studio with client-side TAN WCS auto-alignment, hyperbolic stretch, and narrowband/multi-wavelength palettes." />
-  <link rel="canonical" href="https://junovhs.github.io/gravscope/lightfield/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Project Lookback" />
-  <meta property="og:title" content="Lightfield — Astrophotography Studio" />
-  <meta property="og:description" content="Drop FITS or FITS.GZ files to auto-align multiple telescopes via TAN WCS, stretch faint detail, and grade in the browser." />
-  <meta property="og:url" content="https://junovhs.github.io/gravscope/lightfield/" />
-  <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <script type="module" crossorigin src="./assets/index-uqYrxDDj.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D9pcSBwp.css">
+  <meta name="description" content="Lightfield: the browser astrophotography studio used to grade Project Lookback’s images. Multi-wavelength layers, gradient maps, masks and full edit history.">
+  <link rel="canonical" href="https://junovhs.github.io/gravscope/lightfield/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Project Lookback">
+  <meta property="og:title" content="Lightfield — Astrophotography Studio">
+  <meta property="og:description" content="Grade real Euclid, MeerKAT and Chandra data in your browser, starting from the grade behind our MRC 0600-399 image.">
+  <meta property="og:url" content="https://junovhs.github.io/gravscope/lightfield/">
+  <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="studio.css?v=web-1">
+  <script src="studio.js?v=web-1" type="module"></script>
 </head>
-<body>
-  <header class="topbar">
-    <div class="brand-group">
-      <div class="brand">
-        <span class="aperture" aria-hidden="true">✧</span>
-        <span>Lightfield<small>ASTROPHOTOGRAPHY STUDIO</small></span>
-      </div>
-      <a class="back-link" href="../">← Project Lookback</a>
-    </div>
+<body data-data-root="data/" data-default-target="mrc-0600-399">
+  <header class="top">
+    <div class="brand"><span class="aperture" aria-hidden="true">✧</span><span>Lightfield<small>ASTROPHOTOGRAPHY STUDIO</small></span><a class="back-link" href="../">← Project Lookback</a></div>
     <div class="top-actions">
-      <select id="demo-select" aria-label="Select observation or imported project"></select>
-      <button id="btn-delete-project" class="btn danger" type="button" hidden title="Remove imported project from this browser">Delete Project</button>
-      <label class="btn file-btn" title="Import a lightfield.project.v1 folder">
-        Import Project Folder
-        <input id="folder-input" type="file" webkitdirectory directory multiple hidden />
-      </label>
-      <label class="btn file-btn">
-        Open FITS / PNG
-        <input id="fits-input" type="file" accept=".fits,.fit,.fts,.gz,.png,.json" multiple hidden />
-      </label>
-      <button id="btn-undo" class="btn" type="button" disabled title="Undo (Ctrl/Cmd+Z)">Undo</button>
-      <button id="btn-redo" class="btn" type="button" disabled title="Redo (Ctrl/Cmd+Shift+Z)">Redo</button>
-      <button id="btn-recipe" class="btn" type="button" title="Export all layer labels, stats, ranges & settings as JSON (for AI grading or backup)">Export Grade JSON</button>
-      <button id="btn-export" class="btn primary" type="button" title="Export PNG with embedded Lightfield recipe metadata">Export PNG</button>
+      <select id="observations" aria-label="Observation">
+        <option value="mrc-0600-399">MRC 0600-399 · Abell 3376</option>
+        <option value="abell-3376-60">Abell 3376 · 60′ Double Relic</option>
+        <option value="local" hidden>Imported FITS</option>
+      </select>
+      <button id="open-fits">Open FITS</button>
+      <div class="history-actions" aria-label="Edit history">
+        <button id="undo" type="button" disabled title="Undo (Ctrl or Command + Z)">Undo</button>
+        <button id="redo" type="button" disabled title="Redo (Ctrl or Command + Shift + Z)">Redo</button>
+        <small id="history-status" role="status"></small>
+      </div>
+      <button id="grade-save" type="button" data-needs-image disabled title="Download this grade: sliders, gradients, layers and masks">Save grade</button>
+      <button id="grade-load" type="button" data-needs-image disabled title="Open a .grade.json file">Load grade</button>
+      <input id="grade-file" type="file" accept=".json,application/json" hidden>
+      <button id="export" class="primary" data-needs-image disabled>Export PNG</button>
+      <button id="export-native" class="primary" hidden>Export Native 8K PNG</button>
+      <button id="save-tile-grade" hidden>Save Tile Grade</button>
     </div>
   </header>
-
-  <main class="shell">
-    <section class="workspace" aria-label="Image canvas">
-      <div class="stage-head">
-        <div>
-          <h1 id="stage-title">Lightfield</h1>
-          <p id="stage-subtitle">Drop .fits or .fits.gz files anywhere — multi-telescope TAN WCS aligns automatically.</p>
-        </div>
-        <div class="view-tabs" role="group" aria-label="Preview mode">
-          <button id="btn-compare" class="tab-btn" type="button" aria-pressed="false">Compare Linear</button>
-          <button id="btn-fit" class="tab-btn" type="button" aria-pressed="true">Fit</button>
-          <button id="btn-actual" class="tab-btn" type="button" aria-pressed="false">100%</button>
+  <main>
+    <section class="workspace" aria-label="Image preview">
+      <div class="title-row">
+        <div class="title-copy"><h1 id="target">Sombrero Galaxy</h1><p id="subtitle">Hubble ACS · M104</p></div>
+        <div class="tabs" aria-label="Preview mode">
+          <button id="compare" aria-pressed="false" data-needs-image disabled>Compare</button>
+          <button id="fit" aria-pressed="true" data-needs-image disabled>Fit</button>
+          <button id="actual" aria-pressed="false" data-needs-image disabled>100%</button>
         </div>
       </div>
-
-      <div id="import-error-banner" class="error-banner" hidden role="alert">
-        <div class="error-copy">
-          <strong>Project bundle import failed</strong>
-          <ul id="import-error-list"></ul>
-        </div>
-        <button id="btn-error-dismiss" class="quiet-btn" type="button" aria-label="Dismiss error">✕</button>
+      <div class="stage" id="stage" aria-busy="true">
+        <div class="image-wrap" id="image-wrap"><canvas id="image" aria-label="Rendered astronomical image"></canvas><canvas id="native-image" class="ready" aria-label="Native resolution astronomical image"></canvas><img id="credit-overlay" alt="" hidden><div id="guides" aria-hidden="true" hidden></div></div>
+        <p id="loading" role="status">Loading observation layers…</p>
+        <span id="mode" class="mode" hidden>Starting grade</span>
       </div>
-
-      <div id="reconnect-banner" class="reconnect-banner" hidden role="alert">
-        <div class="reconnect-copy">
-          <strong id="reconnect-title">Preset disconnected</strong>
-          <p id="reconnect-detail"></p>
-        </div>
-        <div class="reconnect-actions">
-          <button id="btn-reconnect" class="btn primary" type="button">Reconnect Files…</button>
-          <button id="btn-reconnect-dismiss" class="quiet-btn" type="button" aria-label="Dismiss">✕</button>
-        </div>
-      </div>
-
-      <div id="drop-stage" class="stage">
-        <div id="canvas-wrap" class="canvas-wrap fit">
-          <canvas id="render-canvas" aria-label="Rendered astronomical composite"></canvas>
-        </div>
-        <div id="drop-overlay" class="drop-overlay" hidden>
-          <span>Drop a Project Folder (lightfield.project.v1), FITS files, exported PNG, or grade JSON</span>
-        </div>
-      </div>
-
-      <div class="stage-foot">
-        <span id="status-readout" role="status">Ready</span>
-        <span id="sky-readout" class="mono"></span>
+      <div class="photo-info">
+        <span id="status" role="status"></span>
+        <span id="native-status" role="status" hidden></span>
+        <span id="export-status" role="status" hidden></span>
+        <div><a id="source" href="https://hla.stsci.edu/" target="_blank" rel="noreferrer">Observation source</a><a id="reference" href="https://esahubble.org/images/opo0328a/" target="_blank" rel="noreferrer">Hubble reference</a></div>
       </div>
     </section>
-
-    <aside class="inspector" aria-label="Grading controls">
-      <div class="panel-block">
-        <div class="block-head">
-          <h2>Histogram</h2>
-          <label class="inline-check"><input id="hist-log" type="checkbox" checked /> Log</label>
-        </div>
-        <canvas id="hist-canvas" width="256" height="44" aria-label="Luminance histogram"></canvas>
-        <div class="hist-axis" aria-hidden="true"><span>0</span><span>64</span><span>128</span><span>192</span><span>255</span></div>
+    <aside aria-label="Image controls">
+      <div class="section-title"><h2>Grade</h2><button id="reset" class="quiet" data-needs-image disabled>Reset</button></div>
+      <figure class="histogram-panel">
+        <figcaption><span>Rendered luma · 8-bit</span><label><input id="histogram-log" type="checkbox" checked> Log counts</label></figcaption>
+        <canvas id="histogram" width="256" height="96" aria-label="Rendered luma histogram"></canvas>
+        <div class="histogram-axis" aria-hidden="true"><span>0</span><span>64</span><span>128</span><span>192</span><span>255</span></div>
+        <p id="histogram-stats"></p>
+        <label class="histogram-bin">Bin <input id="histogram-bin" type="number" min="0" max="255" value="0" step="1"><output for="histogram-bin" id="histogram-count"></output></label>
+      </figure>
+      <div class="section-title layer-title"><h2>Observation layers</h2><button id="rgb" class="quiet" aria-pressed="true" data-needs-image disabled>RGB</button></div>
+      <p class="layer-hint">Open a layer to edit its properties. <span id="layer-order-hint" hidden>Drag layer names or use ↑ and ↓ to change the stack.</span></p>
+      <div id="layers" class="layers"></div>
+      <button id="cleanup" hidden aria-pressed="true">Artifact cleanup</button>
+      <hr class="control-divider">
+      <div class="presets" aria-label="Starting grades">
+        <button data-preset="balanced" aria-pressed="true" data-needs-image disabled>Balanced</button>
+        <button data-preset="deep" aria-pressed="false" data-needs-image disabled>Deep</button>
+        <button data-preset="soft" aria-pressed="false" data-needs-image disabled>Soft</button>
       </div>
-
-      <div class="panel-block">
-        <div class="block-head">
-          <h2>Observation Layers</h2>
-          <span id="wcs-summary" class="mono-pill">WCS Ready</span>
-        </div>
-        <p class="layer-hint">Top of stack draws on top. Drag layers or use ↑ / ↓ to reorder.</p>
-        <div id="layer-list" class="layer-list"></div>
+      <div class="instrument-tabs" aria-label="Control groups">
+        <button type="button" data-panel="tone" aria-pressed="true">Tone</button>
+        <button type="button" data-panel="palette" aria-pressed="false">Color</button>
+        <button type="button" data-panel="frame" aria-pressed="false">Frame</button>
+        <button type="button" data-panel="radio" aria-pressed="false" hidden>Radio</button>
+        <button type="button" data-panel="xray" aria-pressed="false" hidden>X-ray</button>
+        <button type="button" data-panel="gradient" aria-pressed="false" hidden>Gradients</button>
+        <button type="button" data-panel="credit-panel" aria-pressed="false">Credit / Signature</button>
       </div>
-
-      <div class="panel-block">
-        <div class="block-head">
-          <h2>Controls</h2>
-          <div class="inline-actions">
-            <button id="btn-autobalance" class="quiet-btn" type="button">Auto-Balance</button>
-            <button id="btn-reset" class="quiet-btn" type="button">Reset</button>
+      <div class="instrument-panel sliders" id="tone"></div>
+      <div class="instrument-panel sliders" id="palette" hidden></div>
+      <div class="instrument-panel sliders" id="radio" hidden></div>
+      <div class="instrument-panel sliders" id="xray" hidden></div>
+      <div class="instrument-panel sliders" id="gradient" hidden>
+        <label>Saved Gradients<select id="wavelength-palette" aria-label="Saved Gradients"></select></label>
+        <small id="gradient-status" role="status"></small>
+        <label>Layer<select id="gradient-layer"><option value="radio">Radio</option><option value="xray">X-ray</option></select></label>
+        <div id="gradient-editor"></div>
+      </div>
+      <section id="credit-panel" class="instrument-panel sliders" aria-label="Credit / Signature" hidden>
+        <details class="credit-reference">
+          <summary>Credit block format</summary>
+          <p>Use <code>lightfield.credit.v1</code> as the <code>schema</code> value. Include a non-empty <code>target</code>, <code>dataCredits</code> array of non-empty strings, and <code>processing</code> name.</p>
+          <p><code>context</code>, <code>fieldOfView</code>, <code>orientation</code>, <code>url</code>, and whole-number <code>year</code> are optional. You can also omit <code>layout</code> or any of its fields.</p>
+          <p>Layout accepts <code>corner-bl</code>, <code>corner-br</code>, or <code>bottom-bar</code>. Use <code>true</code> or <code>false</code> for <code>showFieldInfo</code>, 0.2–1 for <code>opacity</code>, and 0.5–2 for <code>scale</code>.</p>
+          <pre id="credit-example" tabindex="0" aria-label="Example credit JSON">{
+  "schema": "lightfield.credit.v1",
+  "target": "MRC 0600-399",
+  "context": "Abell 3376",
+  "dataCredits": [
+    "ESA/Euclid",
+    "NOIRLab/DECam",
+    "SARAO/MeerKAT",
+    "NASA/CXC"
+  ],
+  "processing": "Gravscope",
+  "fieldOfView": "10′ × 5.6′",
+  "orientation": "PA 71.7°",
+  "year": 2026,
+  "url": "",
+  "layout": {
+    "mode": "corner-bl",
+    "showFieldInfo": false,
+    "opacity": 0.72,
+    "scale": 1.0
+  }
+}</pre>
+          <div class="frame-actions">
+            <button type="button" id="credit-copy-example">Copy example</button>
+            <a href="credit.schema.json" download>JSON Schema</a>
           </div>
+          <small id="credit-example-status" role="status"></small>
+        </details>
+        <label>Paste / Edit JSON<textarea id="credit-json" rows="9" spellcheck="false" aria-describedby="credit-json-hint credit-error"></textarea></label>
+        <small id="credit-json-hint"></small>
+        <p id="credit-error" role="alert" hidden></p>
+        <div class="frame-actions">
+          <button type="button" id="credit-apply">Apply</button>
+          <button type="button" id="credit-copy">Copy JSON</button>
         </div>
-        <div id="instrument-tabs" class="instrument-tabs" role="tablist" aria-label="Control sections">
-          <button type="button" class="inst-tab" data-panel="tone" aria-pressed="true">Tone</button>
-          <button type="button" class="inst-tab" data-panel="color" aria-pressed="false">Color</button>
-          <button type="button" class="inst-tab" data-panel="thermal" aria-pressed="false" hidden>Thermal</button>
-          <button type="button" class="inst-tab" data-panel="radio" aria-pressed="false" hidden>Radio</button>
-          <button type="button" class="inst-tab" data-panel="xray" aria-pressed="false" hidden>X-ray</button>
-          <button type="button" class="inst-tab" data-panel="credit" aria-pressed="false">Credit</button>
-        </div>
-
-        <div id="panel-tone" class="tab-panel">
-          <div id="sliders-tone" class="sliders"></div>
-        </div>
-
-        <div id="panel-color" class="tab-panel" hidden>
-          <div id="palette-grid" class="palette-grid" role="group" aria-label="Color palette"></div>
-          <div id="sliders-color" class="sliders" style="margin-top:10px"></div>
-        </div>
-
-        <div id="panel-thermal" class="tab-panel" hidden>
-          <div id="sliders-thermal" class="sliders"></div>
-        </div>
-
-        <div id="panel-radio" class="tab-panel" hidden>
-          <div id="sliders-radio" class="sliders"></div>
-        </div>
-
-        <div id="panel-xray" class="tab-panel" hidden>
-          <div id="sliders-xray" class="sliders"></div>
-        </div>
-
-        <div id="panel-credit" class="tab-panel" hidden>
-          <div class="credit-toggles">
-            <label class="inline-check"><input id="credit-preview" type="checkbox" checked /> Live preview</label>
-            <label class="inline-check"><input id="credit-enabled" type="checkbox" checked /> Burn on PNG</label>
+        <label class="credit-checkbox"><input type="checkbox" id="credit-show"> Show in preview</label>
+        <label>Placement mode<select id="credit-mode">
+          <option value="corner-bl">Bottom-left</option>
+          <option value="corner-br">Bottom-right</option>
+          <option value="bottom-bar">Bottom bar</option>
+        </select></label>
+        <label class="credit-checkbox"><input type="checkbox" id="credit-field"> Show FOV/PA</label>
+        <label><span>Opacity <output id="credit-opacity-value" for="credit-opacity"></output></span><input id="credit-opacity" type="range" min="0.2" max="1" step="any"></label>
+        <label><span>Scale <output id="credit-scale-value" for="credit-scale"></output></span><input id="credit-scale" type="range" min="0.5" max="2" step="any"></label>
+        <fieldset class="credit-export">
+          <legend>Export</legend>
+          <label>Raster format<select id="credit-format"><option value="image/png">PNG</option><option value="image/jpeg">JPEG</option><option value="image/webp">WebP</option></select></label>
+          <label class="credit-checkbox"><input type="checkbox" id="credit-include"> Include signature</label>
+          <label class="credit-checkbox"><input type="checkbox" id="credit-svg-frame"> Full-frame SVG</label>
+          <button type="button" id="credit-svg">Export signature SVG</button>
+          <small id="credit-status" role="status"></small>
+        </fieldset>
+        <fieldset class="credit-export">
+          <legend>Externally mastered image</legend>
+          <label>Import image<input type="file" id="credit-import" accept="image/png,image/jpeg,image/webp"></label>
+          <div id="credit-imported" hidden>
+            <canvas id="credit-import-preview" aria-label="Imported image preview"></canvas>
+            <small id="credit-import-name"></small>
+            <div class="frame-actions">
+              <button type="button" id="credit-import-export">Export imported image</button>
+              <button type="button" id="credit-import-remove">Remove image</button>
+            </div>
           </div>
-          <div class="credit-fields">
-            <label>Title <input id="credit-title" type="text" /></label>
-            <label>Subtitle <input id="credit-subtitle" type="text" /></label>
-            <label>Data Credit <input id="credit-data" type="text" /></label>
-            <label>Processor <input id="credit-processor" type="text" /></label>
-            <button id="btn-copy-credit" class="btn full" type="button">Copy Attribution Text</button>
-          </div>
+          <small id="credit-import-status" role="status"></small>
+        </fieldset>
+      </section>
+      <div class="instrument-panel sliders" id="layer-inspector" hidden>
+        <label id="inspect-field">Inspect band<select id="inspect-band"></select></label>
+        <label id="blend-field">Blend mode<select id="blend-mode"></select></label>
+        <small id="pigment-hint" hidden>Keep radio and X-ray next to each other in the stack to mix their colors.</small>
+        <label><span>Layer opacity <output id="layer-opacity-value" for="layer-opacity"></output></span><input id="layer-opacity" type="range" min="0" max="100" step="0.01"></label>
+        <label><span>Mask opacity <output id="mask-opacity-value" for="mask-opacity"></output></span><input id="mask-opacity" type="range" min="0" max="100"></label>
+        <div class="frame-actions">
+          <button id="mask-brush" aria-pressed="false">Mask brush</button>
+          <button id="mask-invert" aria-pressed="false">Invert mask</button>
+          <button id="mask-clear">Clear mask</button>
         </div>
+        <div class="mask-brush-controls sliders" id="mask-settings" hidden>
+          <div class="frame-actions">
+            <button id="mask-hide" aria-pressed="true">Hide</button>
+            <button id="mask-restore" aria-pressed="false">Restore</button>
+          </div>
+          <label><span>Brush size <output id="brush-size-value" for="brush-size"></output></span><input id="brush-size" type="range" min="4" max="480" value="72"></label>
+          <label><span>Brush hardness <output id="brush-hardness-value" for="brush-hardness"></output></span><input id="brush-hardness" type="range" min="0" max="100" value="25"></label>
+          <label><span>Brush opacity <output id="brush-opacity-value" for="brush-opacity"></output></span><input id="brush-opacity" type="range" min="1" max="100" value="65"></label>
+        </div>
+        <small id="mask-state" role="status"></small>
+      </div>
+      <div class="instrument-panel" id="frame" hidden>
+        <div class="frame-actions">
+          <button id="rotate" data-needs-image disabled>Rotate 90°</button>
+          <button id="flip" aria-pressed="false" data-needs-image disabled>Mirror</button>
+          <button id="grid" aria-pressed="false" data-needs-image disabled>Thirds grid</button>
+          <button id="reset-frame" data-needs-image disabled>Reset frame</button>
+        </div>
+        <p id="orientation" class="layer-hint"></p>
       </div>
     </aside>
   </main>
+  <input id="gradient-file" type="file" accept=".json,.svg,.css,.txt" hidden>
+  <dialog id="save-gradient-dialog" aria-labelledby="save-gradient-title">
+    <form id="save-gradient-form">
+      <h2 id="save-gradient-title">Save Gradient</h2>
+      <label>Name <input id="gradient-name" type="text" required maxlength="80" autofocus></label>
+      <div class="dialog-actions"><button type="button" id="cancel-gradient-save">Cancel</button><button type="submit" class="primary">Save Gradient</button></div>
+    </form>
+  </dialog>
+  <dialog id="import-dialog" aria-labelledby="import-title">
+    <form id="import-form">
+      <h2 id="import-title">Open FITS layers</h2>
+      <p>Load one monochrome FITS or three aligned bands. Choose which observations become red, green, and blue.</p>
+      <div class="file-fields">
+        <label>Red or monochrome<input type="file" id="fits-red" accept=".fits,.fit,.fts,.fits.gz,.fit.gz,.fts.gz" required></label>
+        <label>Green<input type="file" id="fits-green" accept=".fits,.fit,.fts,.fits.gz,.fit.gz,.fts.gz"></label>
+        <label>Blue<input type="file" id="fits-blue" accept=".fits,.fit,.fts,.fits.gz,.fit.gz,.fts.gz"></label>
+      </div>
+      <p id="import-error" role="status"></p>
+      <div class="dialog-actions"><button id="cancel-import" type="button">Cancel</button><button class="primary" type="submit">Load layers</button></div>
+    </form>
+  </dialog>
 </body>
 </html>
