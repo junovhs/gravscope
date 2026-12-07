@@ -1,0 +1,36 @@
+{
+  "schema": "lightfield.project.v1",
+  "id": "ngc-6365-arp-30",
+  "name": "NGC 6365 / Arp 30",
+  "subtitle": "Draco · 80″ × 100″ · Euclid DR1-Foundation · Version B",
+  "base": {
+    "mode": "rgb-fits",
+    "r": "base_r.fits.gz",
+    "g": "base_g.fits.gz",
+    "b": "base_b.fits.gz",
+    "detail": "detail.fits.gz"
+  },
+  "overlays": [],
+  "defaultGrade": {
+    "autoStretch": false,
+    "palette": "observatory",
+    "exposure": 0,
+    "sky": 0,
+    "faintDetail": 50,
+    "midtones": 0,
+    "contrast": 0,
+    "highlights": 40,
+    "saturation": 100,
+    "warmth": 0,
+    "tint": 0,
+    "scnrGreen": 0
+  },
+  "credit": {
+    "schema": "lightfield.credit.v1",
+    "enabled": true,
+    "title": "NGC 6365 / Arp 30",
+    "subtitle": "Draco · 80″ × 100″ · Euclid DR1-Foundation",
+    "dataCredit": "ESA / Euclid Consortium / NASA-IPAC IRSA · Subaru HSC/WISHES · CFHT MegaCam/CFIS",
+    "processor": "Processing: Gravscope / Lightfield"
+  }
+}

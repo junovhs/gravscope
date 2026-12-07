@@ -1,0 +1,851 @@
+{
+  "target": "NGC 6365 / Arp 30",
+  "release": "Euclid DR1-Foundation",
+  "tile": "102156621",
+  "requested_j2000_degrees": [
+    260.6821,
+    62.17
+  ],
+  "portrait_j2000_center_degrees": [
+    260.68236845839147,
+    62.17000533132194
+  ],
+  "pixel_scale_arcsec": 0.1,
+  "portrait_pixels": [
+    800,
+    1000
+  ],
+  "wide_pixels": [
+    2700,
+    2700
+  ],
+  "observation_dates_utc": [
+    "2024-08-17",
+    "2024-08-18"
+  ],
+  "visits": [
+    3242,
+    3261
+  ],
+  "mer_doi": "https://doi.org/10.26131/IRSA683",
+  "mer_products": {
+    "NIR-J.science": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102156621-F9F04A_20250808T154316.088767Z_00.00.fits",
+    "NIR-J.rms": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_MOSAIC-NIR-J-RMS_TILE102156621-9124BB_20250808T152339.730869Z_00.00.fits",
+    "NIR-J.flag": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_MOSAIC-NIR-J-FLAG_TILE102156621-AB5D99_20250808T152339.730887Z_00.00.fits",
+    "NIR-H.flag": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE102156621-C5074E_20250808T152330.994657Z_00.00.fits",
+    "NIR-H.rms": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE102156621-F548F8_20250808T152330.994634Z_00.00.fits",
+    "NIR-H.science": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102156621-E5ACA4_20250808T154437.839508Z_00.00.fits",
+    "NIR-Y.rms": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_MOSAIC-NIR-Y-RMS_TILE102156621-9080B5_20250808T152332.084252Z_00.00.fits",
+    "NIR-Y.science": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE102156621-3011A_20250808T154337.549581Z_00.00.fits",
+    "NIR-Y.flag": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/NISP/EUC_MER_MOSAIC-NIR-Y-FLAG_TILE102156621-A0B16A_20250808T152332.084280Z_00.00.fits",
+    "CFIS-R.rms": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/MEGACAM/EUC_MER_MOSAIC-CFIS-R-RMS_TILE102156621-D5A52D_20250808T152237.024992Z_00.00.fits",
+    "CFIS-R.science": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/MEGACAM/EUC_MER_BGSUB-MOSAIC-CFIS-R_TILE102156621-BF7BCC_20250808T152752.598249Z_00.00.fits",
+    "CFIS-R.flag": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/MEGACAM/EUC_MER_MOSAIC-CFIS-R-FLAG_TILE102156621-52F24_20250808T152237.025014Z_00.00.fits",
+    "VIS.science": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102156621-9F429B_20250808T170631.962390Z_00.00.fits",
+    "VIS.flag": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102156621-F21E71_20250808T153212.506287Z_00.00.fits",
+    "VIS.rms": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE102156621-4DCE23_20250808T153212.506256Z_00.00.fits",
+    "WISHES-Z.science": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/HSC/EUC_MER_BGSUB-MOSAIC-WISHES-Z_TILE102156621-6CFF69_20250808T152705.944279Z_00.00.fits",
+    "WISHES-Z.flag": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/HSC/EUC_MER_MOSAIC-WISHES-Z-FLAG_TILE102156621-5E0C17_20250808T152236.268232Z_00.00.fits",
+    "WISHES-Z.rms": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/HSC/EUC_MER_MOSAIC-WISHES-Z-RMS_TILE102156621-421F5B_20250808T152236.268207Z_00.00.fits",
+    "WISHES-G.rms": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/HSC/EUC_MER_MOSAIC-WISHES-G-RMS_TILE102156621-697774_20250808T152242.623154Z_00.00.fits",
+    "WISHES-G.flag": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/HSC/EUC_MER_MOSAIC-WISHES-G-FLAG_TILE102156621-3ACD16_20250808T152242.623171Z_00.00.fits",
+    "WISHES-G.science": "https://irsacloud.ipac.caltech.edu/ibe/data/euclid/dr1/MER/102156621/HSC/EUC_MER_BGSUB-MOSAIC-WISHES-G_TILE102156621-E2BA2A_20250808T152736.384072Z_00.00.fits"
+  },
+  "mer_detector_layers": {
+    "NIR-H": {
+      "center_count": 2,
+      "center_seconds": 174.48959350585938,
+      "grid_histogram": {
+        "1": 24,
+        "2": 171,
+        "3": 348,
+        "4": 403,
+        "5": 15
+      },
+      "dates": [
+        "2024-08-17",
+        "2024-08-18"
+      ],
+      "layers": [
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3261-0_20250616T103536.296714Z-9A9D8E.fits",
+          "detector": "DET42.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60540.7421875,
+          "center": false,
+          "sample_points": 83
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3261-0_20250616T103536.296714Z-9A9D8E.fits",
+          "detector": "DET43.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60540.7421875,
+          "center": false,
+          "sample_points": 8
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-3_20250616T111328.778236Z-F1400F.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.8046875,
+          "center": false,
+          "sample_points": 137
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-3_20250616T111328.778236Z-F1400F.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.8046875,
+          "center": true,
+          "sample_points": 557
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-2_20250616T111328.777200Z-82EE99.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.79296875,
+          "center": false,
+          "sample_points": 359
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-2_20250616T111328.777200Z-82EE99.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.79296875,
+          "center": false,
+          "sample_points": 413
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-1_20250616T111328.766475Z-C6155C.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 356
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-1_20250616T111328.766475Z-C6155C.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 417
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-0_20250616T111328.756410Z-D78623.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.76953125,
+          "center": true,
+          "sample_points": 576
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_H-3242-0_20250616T111328.756410Z-D78623.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.76953125,
+          "center": false,
+          "sample_points": 191
+        }
+      ]
+    },
+    "NIR-J": {
+      "center_count": 2,
+      "center_seconds": 174.48959350585938,
+      "grid_histogram": {
+        "1": 24,
+        "2": 169,
+        "3": 350,
+        "4": 401,
+        "5": 17
+      },
+      "dates": [
+        "2024-08-17",
+        "2024-08-18"
+      ],
+      "layers": [
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-2_20250616T101652.700587Z-C6670E.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.79296875,
+          "center": false,
+          "sample_points": 358
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-2_20250616T101652.700587Z-C6670E.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.79296875,
+          "center": false,
+          "sample_points": 414
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-1_20250616T101653.368762Z-FABBFF.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.77734375,
+          "center": false,
+          "sample_points": 356
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-1_20250616T101653.368762Z-FABBFF.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.77734375,
+          "center": false,
+          "sample_points": 417
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-3_20250616T101652.658993Z-2EC24B.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.8046875,
+          "center": false,
+          "sample_points": 137
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-3_20250616T101652.658993Z-2EC24B.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.8046875,
+          "center": true,
+          "sample_points": 558
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-0_20250616T101652.733880Z-45A9CD.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.765625,
+          "center": true,
+          "sample_points": 574
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3242-0_20250616T101652.733880Z-45A9CD.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.765625,
+          "center": false,
+          "sample_points": 192
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3261-0_20250616T121530.944991Z-242C2C.fits",
+          "detector": "DET42.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60540.7421875,
+          "center": false,
+          "sample_points": 86
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_J-3261-0_20250616T121530.944991Z-242C2C.fits",
+          "detector": "DET43.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60540.7421875,
+          "center": false,
+          "sample_points": 9
+        }
+      ]
+    },
+    "NIR-Y": {
+      "center_count": 2,
+      "center_seconds": 174.48959350585938,
+      "grid_histogram": {
+        "1": 24,
+        "2": 173,
+        "3": 344,
+        "4": 406,
+        "5": 14
+      },
+      "dates": [
+        "2024-08-17",
+        "2024-08-18"
+      ],
+      "layers": [
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-2_20250718T115733.201030Z-61F0FB.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.79296875,
+          "center": false,
+          "sample_points": 360
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-2_20250718T115733.201030Z-61F0FB.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.79296875,
+          "center": false,
+          "sample_points": 412
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-1_20250718T115733.202356Z-87966A.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 357
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-1_20250718T115733.202356Z-87966A.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 415
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-3_20250718T115733.197848Z-1EDB72.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.8046875,
+          "center": false,
+          "sample_points": 138
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-3_20250718T115733.197848Z-1EDB72.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.8046875,
+          "center": true,
+          "sample_points": 556
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-0_20250718T115733.194970Z-A3EC48.fits",
+          "detector": "DET12.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.76953125,
+          "center": true,
+          "sample_points": 577
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3242-0_20250718T115733.194970Z-A3EC48.fits",
+          "detector": "DET13.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60539.76953125,
+          "center": false,
+          "sample_points": 190
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3261-0_20250718T115037.482107Z-8FB75B.fits",
+          "detector": "DET42.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60540.74609375,
+          "center": false,
+          "sample_points": 83
+        },
+        {
+          "file": "EUC_NIR_W-CAL-IMAGE_Y-3261-0_20250718T115037.482107Z-8FB75B.fits",
+          "detector": "DET43.SCI",
+          "seconds": 87.24479675292969,
+          "mjd": 60540.74609375,
+          "center": false,
+          "sample_points": 8
+        }
+      ]
+    },
+    "VIS": {
+      "center_count": 3,
+      "center_seconds": 1210.5600357055664,
+      "grid_histogram": {
+        "2": 10,
+        "3": 44,
+        "4": 149,
+        "5": 253,
+        "6": 280,
+        "7": 156,
+        "8": 68,
+        "10": 1
+      },
+      "dates": [
+        "2024-08-17",
+        "2024-08-18"
+      ],
+      "layers": [
+        {
+          "file": "EUC_VIS_SWL-DET-003261-00-1-0000000__20250612T190529.622350Z-D3016E.fits",
+          "detector": "1-3.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60540.734375,
+          "center": false,
+          "sample_points": 121
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003261-00-1-0000000__20250612T190529.622350Z-D3016E.fits",
+          "detector": "1-4.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60540.734375,
+          "center": false,
+          "sample_points": 136
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003261-00-2-0000000__20250612T190509.069729Z-DDC66.fits",
+          "detector": "1-3.F.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60540.74609375,
+          "center": false,
+          "sample_points": 121
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003261-00-2-0000000__20250612T190509.069729Z-DDC66.fits",
+          "detector": "1-4.G.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60540.74609375,
+          "center": false,
+          "sample_points": 136
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003261-01-1-0000000__20250612T190510.312142Z-68FF8C.fits",
+          "detector": "1-4.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60540.74609375,
+          "center": false,
+          "sample_points": 3
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003261-01-2-0000000__20250612T190512.640967Z-3F9362.fits",
+          "detector": "1-4.G.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60540.7578125,
+          "center": false,
+          "sample_points": 3
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-1-0000000__20250609T180900.400197Z-3463CA.fits",
+          "detector": "6-3.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7578125,
+          "center": false,
+          "sample_points": 240
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-1-0000000__20250609T180900.400197Z-3463CA.fits",
+          "detector": "6-3.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7578125,
+          "center": false,
+          "sample_points": 216
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-1-0000000__20250609T180900.400197Z-3463CA.fits",
+          "detector": "6-4.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7578125,
+          "center": false,
+          "sample_points": 220
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-1-0000000__20250609T180900.400197Z-3463CA.fits",
+          "detector": "6-4.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7578125,
+          "center": false,
+          "sample_points": 235
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-2-0000000__20250609T180902.069137Z-D4DE81.fits",
+          "detector": "6-3.F.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.76953125,
+          "center": false,
+          "sample_points": 239
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-2-0000000__20250609T180902.069137Z-D4DE81.fits",
+          "detector": "6-3.G.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.76953125,
+          "center": false,
+          "sample_points": 217
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-2-0000000__20250609T180902.069137Z-D4DE81.fits",
+          "detector": "6-4.F.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.76953125,
+          "center": false,
+          "sample_points": 221
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-00-2-0000000__20250609T180902.069137Z-D4DE81.fits",
+          "detector": "6-4.G.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.76953125,
+          "center": false,
+          "sample_points": 233
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-1-0000000__20250609T180903.985524Z-923F03.fits",
+          "detector": "5-4.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7734375,
+          "center": false,
+          "sample_points": 13
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-1-0000000__20250609T180903.985524Z-923F03.fits",
+          "detector": "6-3.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7734375,
+          "center": false,
+          "sample_points": 197
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-1-0000000__20250609T180903.985524Z-923F03.fits",
+          "detector": "6-3.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7734375,
+          "center": false,
+          "sample_points": 17
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-1-0000000__20250609T180903.985524Z-923F03.fits",
+          "detector": "6-4.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7734375,
+          "center": false,
+          "sample_points": 49
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-1-0000000__20250609T180903.985524Z-923F03.fits",
+          "detector": "6-4.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7734375,
+          "center": true,
+          "sample_points": 491
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-1-0000000__20250609T180903.985524Z-923F03.fits",
+          "detector": "6-4.H.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.7734375,
+          "center": false,
+          "sample_points": 18
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-2-0000000__20250609T180906.801180Z-1D95B5.fits",
+          "detector": "5-4.F.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 14
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-2-0000000__20250609T180906.801180Z-1D95B5.fits",
+          "detector": "6-3.F.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 197
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-2-0000000__20250609T180906.801180Z-1D95B5.fits",
+          "detector": "6-3.G.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 16
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-2-0000000__20250609T180906.801180Z-1D95B5.fits",
+          "detector": "6-4.F.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 46
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-2-0000000__20250609T180906.801180Z-1D95B5.fits",
+          "detector": "6-4.G.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.78125,
+          "center": true,
+          "sample_points": 490
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-01-2-0000000__20250609T180906.801180Z-1D95B5.fits",
+          "detector": "6-4.H.SCI",
+          "seconds": 89.5199966430664,
+          "mjd": 60539.78125,
+          "center": false,
+          "sample_points": 18
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-02-1-0000000__20250609T180900.507069Z-99A46B.fits",
+          "detector": "5-3.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.78515625,
+          "center": false,
+          "sample_points": 77
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-02-1-0000000__20250609T180900.507069Z-99A46B.fits",
+          "detector": "5-4.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.78515625,
+          "center": false,
+          "sample_points": 223
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-02-1-0000000__20250609T180900.507069Z-99A46B.fits",
+          "detector": "6-3.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.78515625,
+          "center": false,
+          "sample_points": 84
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-02-1-0000000__20250609T180900.507069Z-99A46B.fits",
+          "detector": "6-4.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.78515625,
+          "center": false,
+          "sample_points": 282
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-02-1-0000000__20250609T180900.507069Z-99A46B.fits",
+          "detector": "6-4.H.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.78515625,
+          "center": false,
+          "sample_points": 17
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-03-1-0000000__20250609T180858.575228Z-B17A27.fits",
+          "detector": "5-3.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.796875,
+          "center": false,
+          "sample_points": 52
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-03-1-0000000__20250609T180858.575228Z-B17A27.fits",
+          "detector": "5-4.E.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.796875,
+          "center": false,
+          "sample_points": 118
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-03-1-0000000__20250609T180858.575228Z-B17A27.fits",
+          "detector": "5-4.F.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.796875,
+          "center": true,
+          "sample_points": 503
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-03-1-0000000__20250609T180858.575228Z-B17A27.fits",
+          "detector": "5-4.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.796875,
+          "center": false,
+          "sample_points": 30
+        },
+        {
+          "file": "EUC_VIS_SWL-DET-003242-03-1-0000000__20250609T180858.575228Z-B17A27.fits",
+          "detector": "6-4.G.SCI",
+          "seconds": 560.52001953125,
+          "mjd": 60539.796875,
+          "center": false,
+          "sample_points": 46
+        }
+      ]
+    }
+  },
+  "wide_rms_coverage": {
+    "per_band": {
+      "VIS": 0.999544718792867,
+      "NIR-Y": 0.996277914951989,
+      "NIR-J": 0.9945626886145404,
+      "NIR-H": 0.9958230452674897
+    },
+    "joint_fraction": 0.9886256515775035,
+    "pixels": 7290000,
+    "pixel_0_0": {
+      "VIS": true,
+      "NIR-Y": true,
+      "NIR-J": true,
+      "NIR-H": true
+    },
+    "pixel_2699_0": {
+      "VIS": true,
+      "NIR-Y": true,
+      "NIR-J": true,
+      "NIR-H": true
+    },
+    "pixel_0_2699": {
+      "VIS": true,
+      "NIR-Y": true,
+      "NIR-J": true,
+      "NIR-H": true
+    },
+    "pixel_2699_2699": {
+      "VIS": true,
+      "NIR-Y": true,
+      "NIR-J": true,
+      "NIR-H": true
+    },
+    "pixel_1350_1350": {
+      "VIS": true,
+      "NIR-Y": true,
+      "NIR-J": true,
+      "NIR-H": true
+    }
+  },
+  "native_lightfield_grade": {
+    "settings": {
+      "exposure": -2,
+      "sky": 3,
+      "detail": 64,
+      "midtones": 0,
+      "contrast": 9,
+      "highlights": 29,
+      "color": 105,
+      "warmth": -6,
+      "tint": 4,
+      "red": 0,
+      "green": 0,
+      "blue": 3
+    },
+    "skyStep": 2.8e-05,
+    "bands": {
+      "VIS": {
+        "usable": 0.999212,
+        "nonzeroFlags": 648104,
+        "sky": 0.0018362777773290873,
+        "zeropointAB": 24.5
+      },
+      "NIR-Y": {
+        "usable": 0.989768,
+        "nonzeroFlags": 999999,
+        "sky": 0.3863643705844879,
+        "zeropointAB": 29.8
+      },
+      "NIR-J": {
+        "usable": 0.985717,
+        "nonzeroFlags": 999948,
+        "sky": 0.6081045269966125,
+        "zeropointAB": 30.1
+      },
+      "NIR-H": {
+        "usable": 0.988159,
+        "nonzeroFlags": 999983,
+        "sky": 0.575218141078949,
+        "zeropointAB": 30
+      },
+      "WISHES-G": {
+        "usable": 1,
+        "nonzeroFlags": 811301,
+        "sky": 0.2589379549026489,
+        "zeropointAB": 30
+      },
+      "CFIS-R": {
+        "usable": 1,
+        "nonzeroFlags": 190364,
+        "sky": 0.08569307625293732,
+        "zeropointAB": 30
+      },
+      "WISHES-Z": {
+        "usable": 1,
+        "nonzeroFlags": 663261,
+        "sky": 0.27346208691596985,
+        "zeropointAB": 30
+      }
+    },
+    "region": {
+      "x": 95,
+      "y": 0,
+      "w": 800,
+      "h": 1000
+    },
+    "result": {
+      "masked": 601,
+      "highs": 45
+    }
+  },
+  "ground_comparison": {
+    "release": "Pan-STARRS1 stack",
+    "skycell": "2487.058",
+    "bands": [
+      "g",
+      "r",
+      "z"
+    ],
+    "image_service": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi",
+    "display_repair": "The matching bright PS1 foreground star uses a bounded local wing-based rescue for its dark saturated core and feathered chroma reduction. All reprojected survey source FITS remain unedited."
+  },
+  "display_repair": {
+    "method": "Observed VIS wings supply a bounded luminance interpolation in selected star masks. Chroma attenuates to neutral inside each halo and tapers to the original grade. Pixels elsewhere are identical to the original native render.",
+    "star_windows_wide_north_up_xy_radius_and_taper": [
+      [
+        476,
+        1041,
+        30,
+        95
+      ],
+      [
+        961,
+        949,
+        9,
+        38
+      ],
+      [
+        1013,
+        981,
+        7,
+        34
+      ],
+      [
+        240,
+        1892,
+        7,
+        36
+      ],
+      [
+        1713,
+        1941,
+        8,
+        46
+      ],
+      [
+        1770,
+        2198,
+        6,
+        28
+      ],
+      [
+        1027,
+        2203,
+        8,
+        42
+      ],
+      [
+        1972,
+        2473,
+        8,
+        42
+      ]
+    ],
+    "native_filled_pixels": 187,
+    "wide_filled_pixels": 2558,
+    "native_changed_color_or_alpha_pixels": 6692,
+    "mask_bits": {
+      "1": "display luminance inferred where original VIS lacked valid weight",
+      "2": "display color neutralized with VIS luminance retained"
+    },
+    "wide_mask": "display-repair-mask-wide.fits.gz"
+  },
+  "prior_art": {
+    "credit": "Gran Telescopio Canarias / HiPERCAM",
+    "portrait_url": "https://www.gtc.iac.es/multimedia/media/GTC_Arp30.jpg",
+    "exact_observation_date": "unverified",
+    "scope": "Owner-authorized targeted export and repository push. No claim of photographic priority."
+  },
+  "sha256": {
+    "NGC6365-Euclid-B-native-800x1000.png": "d0fed741d6f78147d6440f034b8065bfecd2ac515814cb52555ffb23ecd14e4f",
+    "NGC6365-Euclid-B-native-800x1000.tiff": "91a32b195f691c560b7be58c5bb7a6e33280a5378e5447cce381d82e545ca615",
+    "NGC6365-Euclid-B-presentation-3200x4000.png": "c3b3faa386dd2f1087ca56c62c0f1692373c8abdb864a2232aa3831cc495023b",
+    "NGC6365-Euclid-B-wide-2700.png": "b06afc6f26e94b56d305cc479daf665d85dd33886df1da4bcc6ab51dc28f18b6",
+    "NGC6365-PanSTARRS1-Euclid-comparison.jpg": "fa39bcfd4ae80df199751b0fcb637dcd8dee92e750fce9fbc3a0986700cebdf9"
+  }
+}
