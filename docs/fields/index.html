@@ -6,31 +6,31 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#03050a">
   <title>Invisible Earth &amp; Sun · Project Lookback</title>
-  <meta name="description" content="Explore Earth's invisible physical fields in real-data 3D—geomagnetic lines (IGRF-14), auroral ovals (NOAA OVATION), winds &amp; ocean currents (GDAS &amp; OSCAR), seafloor bathymetry &amp; earthquakes (GEBCO &amp; USGS), and gravity anomalies (GOCE &amp; GRACE).">
+  <meta name="description" content="Explore Earth's invisible physical fields in real-data 3D and zoom out continuously through the magnetosphere and solar wind all the way to the magnetic Sun.">
   <link rel="canonical" href="https://junovhs.github.io/gravscope/fields/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Project Lookback">
   <meta property="og:title" content="Invisible Earth &amp; Sun — Real-Data 3D Fields">
-  <meta property="og:description" content="Explore Earth's hidden magnetic shield, fluid flows, drained seafloor, and gravity field built entirely from real NASA, ESA, NOAA, USGS, and GEBCO public data.">
+  <meta property="og:description" content="Explore Earth's hidden magnetic shield, fluid flows, drained seafloor, and gravity field—then zoom out through the magnetosphere and NASA PUNCH solar wind to the SDO magnetic Sun.">
   <meta property="og:url" content="https://junovhs.github.io/gravscope/fields/">
   <meta property="og:image" content="https://junovhs.github.io/gravscope/assets/hero/mrc-0600-399-2400.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="fields.css?v=1">
+  <link rel="stylesheet" href="fields.css?v=2">
 </head>
 <body>
-  <div id="stage" role="application" aria-label="Interactive 3D Earth and invisible physical fields"></div>
+  <div id="stage" role="application" aria-label="Interactive 3D Earth, magnetosphere, solar wind, and magnetic Sun"></div>
 
   <div class="loading" id="loading" role="status" aria-live="polite">
     <div class="loading-ring" aria-hidden="true"></div>
-    <p id="loading-msg">Initializing real-data 3D Earth…</p>
+    <p id="loading-msg">Initializing real-data Earth–Sun system…</p>
   </div>
 
   <header class="topbar">
     <div class="brand">
       <a class="back-link" href="../">← Project Lookback</a>
       <div class="title-block">
-        <h1>Invisible Earth</h1>
-        <small>Real-Data Physical Fields · 3D</small>
+        <h1>Invisible Earth &amp; Sun</h1>
+        <small>Connected Sun–Earth Physical Fields · 3D</small>
       </div>
     </div>
     <div class="top-actions">
@@ -39,8 +39,9 @@
     </div>
   </header>
 
-  <nav class="layer-dock" aria-label="Invisible physical field layers">
-    <div class="dock-label">Physical Fields</div>
+  <!-- Left Dock: Earth Invisible Fields -->
+  <nav class="layer-dock" id="earth-dock" aria-label="Earth physical field layers">
+    <div class="dock-label">Earth Fields</div>
 
     <button type="button" class="layer-btn" data-layer="magnetic" aria-pressed="true" style="--layer-accent: var(--accent-mag);">
       <span class="layer-dot" aria-hidden="true"></span>
@@ -83,6 +84,59 @@
     </div>
   </nav>
 
+  <!-- Left Dock: Solar Channels (auto-appears when zoomed into the Magnetic Sun) -->
+  <nav class="layer-dock" id="sun-dock" aria-label="Solar observation channels" hidden>
+    <div class="dock-label">Solar Channels · SDO</div>
+
+    <button type="button" class="layer-btn" data-solar-ch="0" aria-pressed="true" style="--layer-accent: var(--accent-grav);">
+      <span class="layer-dot" aria-hidden="true"></span>
+      <span class="layer-copy">
+        <strong>SDO AIA 171 Å · Corona</strong>
+        <span>600,000 K golden coronal magnetic loops</span>
+      </span>
+    </button>
+
+    <button type="button" class="layer-btn" data-solar-ch="1" aria-pressed="false" style="--layer-accent: var(--accent-tect);">
+      <span class="layer-dot" aria-hidden="true"></span>
+      <span class="layer-copy">
+        <strong>SDO AIA 304 Å · Chromosphere</strong>
+        <span>50,000 K plasma &amp; solar prominences</span>
+      </span>
+    </button>
+
+    <button type="button" class="layer-btn" data-solar-ch="2" aria-pressed="false" style="--layer-accent: var(--accent-mag);">
+      <span class="layer-dot" aria-hidden="true"></span>
+      <span class="layer-copy">
+        <strong>SDO HMI · Magnetogram</strong>
+        <span>Photospheric magnetic polarity (N / S)</span>
+      </span>
+    </button>
+  </nav>
+
+  <!-- Right Floating Cosmic Scale Rail (Earth -> Magnetosphere -> Solar Wind -> Sun) -->
+  <aside class="scale-rail" aria-label="Cosmic zoom scale">
+    <div class="rail-label">Cosmic Scale</div>
+    <div class="rail-stops">
+      <button type="button" class="rail-stop" data-scale-stop="earth" aria-pressed="true">
+        <span class="stop-dot"></span>
+        <span><strong>Earth</strong><small>1–9 R⊕</small></span>
+      </button>
+      <button type="button" class="rail-stop" data-scale-stop="magnetosphere" aria-pressed="false">
+        <span class="stop-dot"></span>
+        <span><strong>Magnetosphere</strong><small>10–56 R⊕</small></span>
+      </button>
+      <button type="button" class="rail-stop" data-scale-stop="heliosphere" aria-pressed="false">
+        <span class="stop-dot"></span>
+        <span><strong>Solar Wind</strong><small>1 AU · 150M km</small></span>
+      </button>
+      <button type="button" class="rail-stop" data-scale-stop="sun" aria-pressed="false">
+        <span class="stop-dot"></span>
+        <span><strong>Magnetic Sun</strong><small>1 R☉ = 109 R⊕</small></span>
+      </button>
+    </div>
+    <input type="range" id="scale-slider" class="scale-slider" min="0" max="1000" value="110" aria-label="Continuous zoom from Earth to the Sun">
+  </aside>
+
   <div class="bottom-bar">
     <aside class="placard" aria-live="polite">
       <h2 id="placard-title">Magnetic Shield &amp; Polar Aurorae</h2>
@@ -92,7 +146,8 @@
 
     <aside class="telemetry" aria-label="Scale and space weather readout">
       <div class="scale-primary" id="scale-km">13,698 km altitude</div>
-      <div class="scale-secondary" id="scale-re">3.15 R⊕ from center · True 1:1 Earth scale</div>
+      <div class="scale-secondary" id="scale-re">3.15 R⊕ from Earth center</div>
+      <div class="scale-honesty" id="scale-honesty">True 1:1 Earth scale</div>
       <div class="sw-line" id="sw-telemetry">L1 Solar Wind telemetry loading…</div>
     </aside>
   </div>
@@ -102,7 +157,7 @@
       <div class="drawer-head">
         <div>
           <h2 id="prov-heading">Data Provenance &amp; Credits</h2>
-          <p>Every field layer is driven by real, verifiable public Earth and space-science data with SHA-256 verified receipts. Processing &amp; Design: Spencer Nunamaker / Gravscope.</p>
+          <p>Every field layer is driven by real, verifiable public Earth, heliospheric, and solar data with SHA-256 verified receipts. Processing &amp; Design: Spencer Nunamaker / Gravscope.</p>
         </div>
         <button type="button" class="ghost-btn" id="close-provenance" aria-label="Close">Close</button>
       </div>
@@ -110,6 +165,6 @@
     </section>
   </div>
 
-  <script type="module" src="app.js?v=1"></script>
+  <script type="module" src="app.js?v=2"></script>
 </body>
 </html>
