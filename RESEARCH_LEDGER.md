@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-06, 4:30 p.m. PST checkpoint — complete the COSMOS-Web ID audit
+- [Source-identity audit](docs/webb-external-labels-v1/PASSAGE-SOURCE-IDENTITY.md): full published projection of 784,016 COSMOS-Web positions returned all 418 supplied IDs; all 241 COSMOS-prefixed Webb centers agree within 0.00003″. All 183 ASTRODEEP edges retain separate photometry IDs.
+- Changing the reference from PASSAGE position to COSMOS-Web position changes the closest retained Webb file for 2/418 sources within the 2″ search, or 1/418 within the 0.25″ edge set. No spectrum-to-component assignment, labels, model fit, or full scoring.
+- Read main, issues, comments and PRs; no new verified owner instructions. Next checkpoint 5:30 p.m. PST.
+
 ## 2026-12-06, 4:27 pm PST follow-through — verify PASSAGE / Webb source identities
 - [Coordinate and catalogue receipt](docs/webb-external-labels-v1/PASSAGE-SOURCE-IDENTITY.md): verified 424 edges for 421 PASSAGE sources against the pinned Webb metadata. All 183 ASTRODEEP edges have one exact coordinate match in the 123,094-row PRIMER-COSMOS photometry catalog. The three double matches each represent two distinct ASTRODEEP IDs; both edges are retained.
 - The COSMOS-Web mirror's known ID control passed. Batched requests timed out instead of establishing missing sources; a projected lookup is the fallback. No pixels or labels changed.
