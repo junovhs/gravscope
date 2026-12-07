@@ -1,49 +1,33 @@
-name: Lightfield Studio CI
+name: Canonical Lightfield CI
 
 on:
   push:
     branches: [main]
     paths:
-      - "lightfield/**"
+      - "docs/lightfield/**"
+      - "sidequest/studio/**"
+      - "scripts/build_lightfield.py"
       - ".github/workflows/lightfield.yml"
   pull_request:
     paths:
-      - "lightfield/**"
+      - "docs/lightfield/**"
+      - "sidequest/studio/**"
+      - "scripts/build_lightfield.py"
       - ".github/workflows/lightfield.yml"
   workflow_dispatch:
 
 jobs:
-  build-and-test:
+  check-canonical-editor:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: lightfield
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: lightfield/package-lock.json
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Typecheck (TypeScript strict)
-        run: npm run typecheck
-
-      - name: Run unit & WCS alignment tests
-        run: npm test
-
-      - name: Build production bundle
-        run: npm run build
-
-      - name: Upload Lightfield build artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: lightfield-dist
-          path: docs/lightfield/classic
-          retention-days: 14
+      - name: Verify the committed website build
+        run: python3 scripts/build_lightfield.py --check
+      - name: Check editor modules
+        run: |
+          for file in sidequest/studio/*.js; do
+            node --input-type=module --check < "$file"
+          done

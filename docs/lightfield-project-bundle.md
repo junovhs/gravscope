@@ -1,8 +1,8 @@
 # Lightfield Project Bundle Specification (`lightfield.project.v1`)
 
-A **Lightfield Project Bundle** is a self-contained folder of aligned FITS planes and a single JSON manifest (`lightfield-project.json`) that any external imaging pipeline, Python script, or agent can emit and drag straight into [Lightfield](https://junovhs.github.io/gravscope/lightfield/).
+This document records the archived `lightfield.project.v1` interchange format for existing FITS bundles. Use [the live Lightfield editor](https://junovhs.github.io/gravscope/lightfield/) for current editing. It opens on MRC 0600-399 and imports FITS files through **Open FITS**. Whole-folder project import belonged to the retired editor.
 
-When dropped onto Lightfield (or opened via **Import Project Folder**), the bundle is validated, persisted in browser IndexedDB storage, added to the main target dropdown, and immediately loaded with all overlays, default grade settings, and credit metadata configured.
+The canonical editor source is in `sidequest/studio/` and its site build is published to `docs/lightfield/`. Run `python3 scripts/build_lightfield.py --check` to check their alignment.
 
 ---
 
@@ -20,7 +20,7 @@ When dropped onto Lightfield (or opened via **Import Project Folder**), the bund
 
 - All filenames in `lightfield-project.json` are resolved relative to the bundle root folder (flat paths or relative subpaths without `..`).
 - FITS files may be uncompressed (`.fits`, `.fit`, `.fts`) or gzip-compressed (`.fits.gz`, `.fit.gz`).
-- If FITS headers include standard `RA---TAN` / `DEC--TAN` WCS keywords, Lightfield will automatically verify/reproject any mismatched grid onto the base reference frame; pre-aligned pixel-matched FITS work with or without WCS headers.
+- If FITS headers include standard `RA---TAN` / `DEC--TAN` WCS keywords, the retired folder importer could verify/reproject any mismatched grid onto the base reference frame; pre-aligned pixel-matched FITS work with or without WCS headers.
 
 ---
 
@@ -169,7 +169,7 @@ Any subset of Lightfield's grade controls:
 
 ## 4. Validation Rules
 
-On folder drop or **Import Project Folder**, Lightfield validates the bundle before loading or persisting it:
+The retired folder importer used these validation rules:
 
 1. `lightfield-project.json` must exist at the root of the dropped folder and parse as valid JSON.
 2. `schema` must equal `"lightfield.project.v1"`.
