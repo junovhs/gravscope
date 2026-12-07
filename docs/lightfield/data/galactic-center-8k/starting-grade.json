@@ -15,10 +15,17 @@
     "xrayCutoff": 0,
     "magneticOpacity": 82,
     "magneticThickness": 4.0,
+    "magneticTaper": 65,
     "magneticGlow": 65,
+    "magneticColorMode": "intensity",
+    "magneticColor": "#ffdca8",
+    "magneticIntLow": "#b86b2a",
+    "magneticIntMid": "#ffd28a",
+    "magneticIntHigh": "#fff7e6",
+    "magneticAnglePar": "#ffcb74",
+    "magneticAnglePerp": "#e3b5ff",
     "magneticIntensityShading": true,
-    "magneticDashLength": 28,
-    "magneticColor": "#ffdca8"
+    "magneticDashLength": 28
   },
   "layers": [
     {

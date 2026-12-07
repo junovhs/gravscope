@@ -43,14 +43,24 @@ let openLayer = null;
 let history;
 const gradientRadioControls = ["radioGamma", "radioSpine", "radioSaturation"];
 const magneticDefaults = {
-  magneticVisible: true, magneticColor: "#ffdca8", magneticIntensityShading: true,
-  magneticDashed: false, magneticArrows: false,
+  magneticVisible: true,
+  magneticColorMode: "intensity",
+  magneticColor: "#ffdca8",
+  magneticIntLow: "#b86b2a",
+  magneticIntMid: "#ffd28a",
+  magneticIntHigh: "#fff7e6",
+  magneticAnglePar: "#ffcb74",
+  magneticAnglePerp: "#e3b5ff",
+  magneticIntensityShading: true,
+  magneticDashed: false,
+  magneticArrows: false,
 };
 const definitions = {
   magnetism: [
     ["magneticOpacity", "Line opacity", 0, 100, 82, "Adjust the strength of the magnetic field overlay."],
     ["magneticThickness", "Line thickness", 1, 24, 4.0, "Set core filament thickness in pixels on the 8K source grid."],
-    ["magneticGlow", "Glow", 0, 100, 65, "Adjust additive energy halo around the magnetic filaments."],
+    ["magneticTaper", "Taper", 0, 100, 65, "Physically narrow filament ends into organic needle points."],
+    ["magneticGlow", "Glow", 0, 100, 65, "Adjust additive Gaussian energy halo around the magnetic filaments."],
     ["magneticDashLength", "Dash length", 6, 160, 28, "Set the length of dashes in source pixels."],
   ],
   xray: [
@@ -154,12 +164,23 @@ function buildControls() {
   }
 }
 buildControls();
+function syncMagneticModeUI() {
+  const mode = byId("magneticColorMode")?.value || "intensity";
+  byId("mag-stops-solid").hidden = mode !== "solid";
+  byId("mag-stops-intensity").hidden = mode !== "intensity";
+  byId("mag-stops-angle").hidden = mode !== "plane-angle";
+}
+
 for (const id of Object.keys(magneticDefaults)) {
-  byId(id).addEventListener("input", () => {
+  const el = byId(id);
+  const handler = () => {
+    if (id === "magneticColorMode") syncMagneticModeUI();
     comparing = false;
     selected = -1;
     schedule();
-  });
+  };
+  el.addEventListener("input", handler);
+  if (el.tagName === "SELECT") el.addEventListener("change", handler);
 }
 const wavelengthPalette = byId("wavelength-palette");
 const gradientStatus = byId("gradient-status");
@@ -302,8 +323,10 @@ function assign(settings) {
   for (const [id, initial] of Object.entries(magneticDefaults)) {
     const control = byId(id);
     if (control.type === "checkbox") control.checked = settings[id] ?? initial;
+    else if (control.tagName === "SELECT") control.value = ["solid", "intensity", "plane-angle"].includes(settings[id]) ? settings[id] : initial;
     else control.value = /^#[0-9a-f]{6}$/i.test(settings[id]) ? settings[id] : initial;
   }
+  syncMagneticModeUI();
   activeGradient = Number(wavelengthPalette.value) || 1;
   wavelengthPalette.value = activeGradient;
 }
@@ -439,7 +462,7 @@ document.addEventListener("click",event=>{
 });
 
 function syncControls(settings) {
-  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticGlow:"%", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
+  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticTaper:"%", magneticGlow:"%", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
   for (const [id, value] of Object.entries(settings)) {
     const output = byId(id + "-value");
     if (output) output.value = id === "exposure" ? (value / 10).toFixed(1) + " EV"

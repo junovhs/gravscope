@@ -14,8 +14,8 @@
   <meta property="og:url" content="https://junovhs.github.io/gravscope/lightfield/">
   <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="studio.css?v=web-4">
-  <script src="studio.js?v=web-4" type="module"></script>
+  <link rel="stylesheet" href="studio.css?v=web-5">
+  <script src="studio.js?v=web-5" type="module"></script>
 </head>
 <body data-data-root="data/" data-default-target="mrc-0600-399">
   <header class="top">
@@ -98,7 +98,25 @@
       <div class="instrument-panel sliders" id="xray" hidden></div>
       <div class="instrument-panel sliders" id="magnetism" hidden>
         <label>Show FIREPLACE magnetic field <input type="checkbox" id="magneticVisible" checked></label>
-        <label>Line color <input type="color" id="magneticColor" value="#ffdca8"></label>
+        <label>Color mode
+          <select id="magneticColorMode">
+            <option value="intensity">Intensity gradient</option>
+            <option value="plane-angle">Plane-angle gradient</option>
+            <option value="solid">Solid</option>
+          </select>
+        </label>
+        <div class="mag-stops" id="mag-stops-solid" hidden>
+          <label>Line color <input type="color" id="magneticColor" value="#ffdca8"></label>
+        </div>
+        <div class="mag-stops" id="mag-stops-intensity">
+          <label>Low intensity <input type="color" id="magneticIntLow" value="#b86b2a"></label>
+          <label>Mid intensity <input type="color" id="magneticIntMid" value="#ffd28a"></label>
+          <label>Peak intensity <input type="color" id="magneticIntHigh" value="#fff7e6"></label>
+        </div>
+        <div class="mag-stops" id="mag-stops-angle" hidden>
+          <label>Plane-parallel (0°) <input type="color" id="magneticAnglePar" value="#ffcb74"></label>
+          <label>Plane-perpendicular (90°) <input type="color" id="magneticAnglePerp" value="#e3b5ff"></label>
+        </div>
         <label title="Modulate filament glow and core brightness by real FIREPLACE 214 µm polarized intensity">Intensity shading <input type="checkbox" id="magneticIntensityShading" checked></label>
         <label>Dashed lines <input type="checkbox" id="magneticDashed"></label>
         <label title="Paired arrows indicate axes without assigning polarity">Paired arrows <input type="checkbox" id="magneticArrows"></label>

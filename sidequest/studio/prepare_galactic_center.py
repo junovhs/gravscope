@@ -75,8 +75,10 @@ def main():
         "exposure": 0, "sky": 0, "detail": 68, "midtones": 0, "contrast": 0, "highlights": 58,
         "starCrispness": 54, "color": 110, "radioGlow": 57, "radioFloor": 35, "radioSpine": 0,
         "xrayRolloff": 0, "xrayCutoff": 0, "magneticOpacity": 82, "magneticThickness": 4.0,
-        "magneticGlow": 65, "magneticIntensityShading": True,
-        "magneticDashLength": 28, "magneticColor": "#ffdca8",
+        "magneticTaper": 65, "magneticGlow": 65, "magneticColorMode": "intensity",
+        "magneticColor": "#ffdca8", "magneticIntLow": "#b86b2a", "magneticIntMid": "#ffd28a",
+        "magneticIntHigh": "#fff7e6", "magneticAnglePar": "#ffcb74", "magneticAnglePerp": "#e3b5ff",
+        "magneticIntensityShading": True, "magneticDashLength": 28,
     }
     layers = [{"mode":"screen", "opacity":value, "maskOpacity":100, "inverted":False}
               for value in (100, 0, 100, 54)]
