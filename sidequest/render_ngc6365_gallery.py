@@ -42,21 +42,35 @@ def main():
     usable = np.isfinite(vis) & np.isfinite(rms) & (rms > 0) & (rms < 1e15) & ~repair
     sky = np.median(vis[usable])
     light = np.where(usable, vis - sky, 0)
-    smooth = gaussian_filter(light, 0.55)
-    stretch = np.arcsinh(np.maximum(0.55 * light + 0.45 * smooth, 0) / 0.016)
-    white = np.percentile(stretch[usable], 99.97)
-    vis_display = np.clip(stretch / white, 0, 1)
-    support = gaussian_filter(usable.astype(np.float32), 2)
-    local = gaussian_filter(vis_display * usable, 2) / np.maximum(support, 0.001)
-    detail = np.where(usable & (support > 0.98), np.clip(vis_display - local, -0.09, 0.09), 0)
-    contrast = np.clip(0.9 * vis_display + 0.40 * detail, 0, 1) ** 0.91
-    # Keep Version B's existing star display treatment in both alternate views.
+    support = gaussian_filter(usable.astype(np.float32), 4)
+    broad = gaussian_filter(light, 4) / np.maximum(support, 0.001)
+    sky_sample = broad[usable & (support > 0.98)]
+    floor, center, white = np.percentile(sky_sample, [20, 50, 99.9])
+    sky_scatter = max(center - floor, 0.0001)
+
+    # Bring up coherent low surface brightness without lifting single-pixel noise.
+    signal = np.clip((broad - center) / (6 * sky_scatter), 0, 1)
+    weight = signal * np.clip((support - 0.7) / 0.28, 0, 1)
+    fine = gaussian_filter(light, 0.6)
+    visible = broad + weight * (0.68 * (fine - broad) + 0.14 * (light - fine))
+    tone_scale = 6 * sky_scatter
+    stretched = np.arcsinh(np.maximum(visible - center, 0) / tone_scale)
+    stretched /= np.arcsinh((white - center) / tone_scale)
+    contrast = np.clip(stretched, 0, 1) ** 1.16
+    contrast *= 0.24 + 0.76 * signal
     mono = np.where(repair, luma, np.where(usable, contrast, 0)) * alpha
 
-    shoulder = np.clip((1 - luma) / 0.45, 0, 1)
-    graded_luma = np.clip(luma + 0.18 * luma * (1 - luma) + 0.42 * detail * shoulder, 0, 1)
-    chroma = (rgb - luma[..., None]) * (1 + 0.32 * shoulder[..., None])
+    # Recover low-contrast VIS structure as luminance. Keep the measured color
+    # relationships from the existing composite and avoid coloring weak sky.
+    headroom = np.clip(1 - luma / 0.75, 0, 1)
+    lift = np.maximum(contrast - 0.68 * luma, 0)
+    graded_luma = luma + 0.58 * lift * headroom
+    chroma = (rgb - luma[..., None]) * (1 + 0.20 * headroom[..., None])
     grade = np.where(repair[..., None], rgb, graded_luma[..., None] + chroma)
+    print(f"VIS histogram p20={floor:.6f}, p50={center:.6f}, p99.9={white:.6f}")
+    print("Display luminance percentiles (p50, p90, p99):")
+    print("Version B:", np.round(np.percentile(luma * alpha, [50, 90, 99]), 3))
+    print("Balanced color:", np.round(np.percentile(graded_luma * alpha, [50, 90, 99]), 3))
 
     save_webp("version-b.webp", rgb * alpha[..., None])
     save_webp("vis-contrast.webp", np.repeat(mono[..., None], 3, axis=2))
