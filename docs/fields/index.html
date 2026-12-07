@@ -34,6 +34,7 @@
       </div>
     </div>
     <div class="top-actions">
+      <button type="button" class="ghost-btn tour-trigger" id="start-tour" aria-pressed="false" title="Guided 6-chapter story: How a solar flare becomes an aurora">Guided Tour</button>
       <button type="button" class="ghost-btn" id="toggle-rotate" aria-pressed="true" title="Toggle gentle orbital drift">Orbit</button>
       <button type="button" class="ghost-btn" id="open-provenance">Data &amp; Credits</button>
     </div>
@@ -139,9 +140,16 @@
 
   <div class="bottom-bar">
     <aside class="placard" aria-live="polite">
+      <div class="tour-kicker" id="tour-kicker" hidden></div>
       <h2 id="placard-title">Magnetic Shield &amp; Polar Aurorae</h2>
       <p id="placard-body">Loading real public scientific datasets…</p>
       <div class="placard-meta" id="placard-meta">NASA · ESA · NOAA · USGS · GEBCO</div>
+      <div class="tour-nav" id="tour-nav" hidden>
+        <button type="button" class="pill-btn" id="tour-prev">← Previous</button>
+        <span class="tour-dots" id="tour-dots" aria-hidden="true"></span>
+        <button type="button" class="pill-btn tour-next" id="tour-next">Next →</button>
+        <button type="button" class="pill-btn" id="tour-exit">Exit</button>
+      </div>
     </aside>
 
     <aside class="telemetry" aria-label="Scale and space weather readout">

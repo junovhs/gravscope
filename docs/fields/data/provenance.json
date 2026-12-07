@@ -282,8 +282,8 @@
       "physical_quantity": "Solar wind speed (km/s), proton density, IMF Bz/Bt (nT), Shue-1998 magnetopause r0 (R_E)",
       "credit": "NOAA Space Weather Prediction Center; Processing: Spencer Nunamaker / Gravscope",
       "file": "space_weather.json",
-      "bytes": 307,
-      "sha256": "a707a5986186e07769b35e6cfa059f3da8dd164417237384e2112bd631a5d82c"
+      "bytes": 255,
+      "sha256": "3574b0c9a228eeaa6473c38da9f3c9f7ad2b6d721fb23f35bf28224842c15cbf"
     }
   ]
 }

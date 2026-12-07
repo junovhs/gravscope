@@ -12,6 +12,7 @@ import {
 } from './shaders.js';
 import { SphericalStreamlineLayer } from './flow.js';
 import { HeliophysicsSystem, SUN_X, SUN_RADIUS } from './heliophysics.js';
+import { TOUR_CHAPTERS } from './tour.js';
 
 const EARTH_RADIUS_KM = 6371.0;
 const SOLAR_RADIUS_KM = 696340.0;
@@ -47,6 +48,8 @@ const state = {
   lastPointerX: 0,
   lastPointerY: 0,
   activeRegime: 'earth',
+  tourActive: false,
+  tourIndex: 0,
 };
 
 // ---------------------------------------------------------------------------
@@ -830,6 +833,78 @@ async function init() {
       rotateBtn.setAttribute('aria-pressed', String(state.autoRotate));
     });
 
+    // -----------------------------------------------------------------------
+    // Guided 6-Chapter Narrative Tour ("From Solar Flare to Aurora")
+    // -----------------------------------------------------------------------
+    const tourBtn = document.getElementById('start-tour');
+    const tourKickerEl = document.getElementById('tour-kicker');
+    const tourNavEl = document.getElementById('tour-nav');
+    const tourDotsEl = document.getElementById('tour-dots');
+    const tourPrevBtn = document.getElementById('tour-prev');
+    const tourNextBtn = document.getElementById('tour-next');
+    const tourExitBtn = document.getElementById('tour-exit');
+
+    const applyTourChapter = (idx) => {
+      state.tourIndex = Math.max(0, Math.min(TOUR_CHAPTERS.length - 1, idx));
+      const ch = TOUR_CHAPTERS[state.tourIndex];
+      jumpToScale(ch.scale, ch.theta, ch.phi);
+
+      state.solarChannel = ch.solarChannel;
+      helioSystem.setSolarChannel(ch.solarChannel);
+      document.querySelectorAll('[data-solar-ch]').forEach((b) =>
+        b.setAttribute('aria-pressed', String(Number(b.dataset.solarCh) === ch.solarChannel))
+      );
+
+      Object.assign(state.layers, ch.layers);
+      syncLayerUI();
+
+      tourKickerEl.textContent = ch.kicker;
+      tourKickerEl.hidden = false;
+      placardTitleEl.textContent = ch.title;
+      placardBodyEl.textContent = ch.body;
+      placardMetaEl.textContent = ch.meta;
+      tourNavEl.hidden = false;
+
+      tourPrevBtn.disabled = state.tourIndex === 0;
+      tourNextBtn.textContent = state.tourIndex === TOUR_CHAPTERS.length - 1 ? 'Explore Free' : 'Next →';
+      tourDotsEl.innerHTML = TOUR_CHAPTERS.map((_, i) =>
+        `<span class="tour-dot${i === state.tourIndex ? ' active' : ''}"></span>`
+      ).join('');
+    };
+
+    const endTour = () => {
+      state.tourActive = false;
+      tourBtn.setAttribute('aria-pressed', 'false');
+      tourKickerEl.hidden = true;
+      tourNavEl.hidden = true;
+      updatePlacard(null);
+    };
+
+    tourBtn.addEventListener('click', () => {
+      if (state.tourActive) {
+        endTour();
+      } else {
+        state.tourActive = true;
+        tourBtn.setAttribute('aria-pressed', 'true');
+        applyTourChapter(0);
+      }
+    });
+    tourPrevBtn.addEventListener('click', () => applyTourChapter(state.tourIndex - 1));
+    tourNextBtn.addEventListener('click', () => {
+      if (state.tourIndex >= TOUR_CHAPTERS.length - 1) {
+        endTour();
+      } else {
+        applyTourChapter(state.tourIndex + 1);
+      }
+    });
+    tourExitBtn.addEventListener('click', endTour);
+    window.addEventListener('keydown', (e) => {
+      if (!state.tourActive) return;
+      if (e.key === 'ArrowRight') applyTourChapter(state.tourIndex + 1);
+      else if (e.key === 'ArrowLeft') applyTourChapter(state.tourIndex - 1);
+      else if (e.key === 'Escape') endTour();
+    });
+
     document.getElementById('open-provenance').addEventListener('click', () => {
       drawerEl.hidden = false;
       drawerEl.setAttribute('aria-hidden', 'false');
@@ -919,7 +994,7 @@ async function init() {
         const isSun = rig.regime === 'sun';
         earthDockEl.hidden = isSun;
         sunDockEl.hidden = !isSun;
-        updatePlacard(null);
+        if (!state.tourActive) updatePlacard(null);
       }
 
       // Smooth Earth shader uniforms

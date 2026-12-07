@@ -23,7 +23,8 @@ NAME = "Project Lookback"
 CSS_VERSION = "20261206l"
 
 NAV = [("c100", "case-studies.html", "Spotlights"), ("images", "gallery.html", "Gallery"),
-       ("search", "live-search.html", "Follow along"), ("lightfield", "lightfield/", "Lightfield"), ("about", "about.html", "About")]
+       ("search", "live-search.html", "Follow along"), ("fields", "fields/", "Earth & Sun"),
+       ("lightfield", "lightfield/", "Lightfield"), ("about", "about.html", "About")]
 
 MARK = ('<svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/>'
         '<circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/>'
@@ -40,8 +41,8 @@ def mast(key: str, p: str) -> str:
 
 def foot(p: str) -> str:
     links = [(f"{p}case-studies.html", "Spotlights"), (f"{p}gallery.html", "Gallery"), (f"{p}live-search.html", "Follow along"),
-             (f"{p}lightfield/", "Lightfield"), (f"{p}about.html", "About"), (f"{REPO}/blob/main/RESEARCH_LEDGER.md", "Research ledger"),
-             (REPO, "Source code")]
+             (f"{p}fields/", "Earth & Sun"), (f"{p}lightfield/", "Lightfield"), (f"{p}about.html", "About"),
+             (f"{REPO}/blob/main/RESEARCH_LEDGER.md", "Research ledger"), (REPO, "Source code")]
     items = "".join(f'<li><a href="{h}">{label}</a></li>' for h, label in links)
     return ('<footer class="foot">\n<div class="foot-inner">\n'
             f' <div><a class="wordmark" href="{p or "./"}">{MARK}<span><small>Project</small><b>Lookback</b></span></a>\n'

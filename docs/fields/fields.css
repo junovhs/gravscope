@@ -140,6 +140,57 @@ html, body {
   background: rgba(255, 255, 255, 0.08);
 }
 
+.ghost-btn.tour-trigger {
+  color: var(--accent-grav);
+  border-color: rgba(242, 200, 121, 0.36);
+}
+.ghost-btn.tour-trigger:hover,
+.ghost-btn.tour-trigger[aria-pressed="true"] {
+  color: #0b0e16;
+  background: var(--accent-grav);
+  border-color: var(--accent-grav);
+}
+
+.tour-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-grav);
+  margin-bottom: 0.28rem;
+}
+.tour-kicker[hidden] { display: none; }
+
+.tour-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.72rem;
+  padding-top: 0.62rem;
+  border-top: 1px solid var(--border);
+}
+.tour-nav[hidden] { display: none; }
+.tour-dots {
+  display: flex;
+  gap: 0.3rem;
+  margin: 0 auto;
+}
+.tour-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+}
+.tour-dot.active {
+  background: var(--accent-grav);
+  box-shadow: 0 0 8px var(--accent-grav);
+}
+.pill-btn.tour-next {
+  color: var(--text);
+  border-color: rgba(242, 200, 121, 0.42);
+  background: rgba(242, 200, 121, 0.14);
+}
+
 /* Tactile Layer Dock (left floating rail) */
 .layer-dock {
   position: fixed;

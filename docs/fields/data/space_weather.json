@@ -1,12 +1,1 @@
-{
-  "epoch": "2026-12-07T18:21:00",
-  "source_spacecraft": "SOLAR1",
-  "solar_wind_speed_kms": 559.6,
-  "proton_density_cm3": 1.24,
-  "proton_temperature_k": 161821,
-  "dynamic_pressure_npa": 0.65,
-  "imf_bz_nt": -1.77,
-  "imf_bt_nt": 4.58,
-  "kp_index": 1.33,
-  "shue98_magnetopause_re": 12.05
-}
+{"epoch":"2026-12-07T18:21:00","source_spacecraft":"SOLAR1","solar_wind_speed_kms":559.6,"proton_density_cm3":1.24,"proton_temperature_k":161821,"dynamic_pressure_npa":0.65,"imf_bz_nt":-1.77,"imf_bt_nt":4.58,"kp_index":1.33,"shue98_magnetopause_re":12.05}
