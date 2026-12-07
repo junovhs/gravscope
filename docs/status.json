@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T21:32:29.063Z",
-  "valid_until": "2026-12-07T22:50:00.000Z",
+  "observed_at": "2026-12-07T22:28:42.292Z",
+  "valid_until": "2026-12-07T23:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Score the full Webb release on Linux",
       "state": "working",
-      "detail": "495,616 of 614,014 cutouts verified (80.7%), with 118,398 remaining at the 1:20 p.m. PST receipt. The next batch is running."
+      "detail": "561,152 of 614,014 scores verified (91.4%). Homebox is diagnosing one decode failure and an inconsistent archive read before resuming."
     },
     {
       "title": "Compile the owner’s rank-only contact sheets",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "561,152 Webb scores verified",
+      "detail": "Saved scores retained. A cutout decode error and an inconsistent archive recheck interrupted the run; read-only checks are queued.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
+      "at": "2026-12-07T22:28:42.292Z"
+    },
     {
       "title": "495,616 Webb cutouts scored and verified",
       "detail": "Verified the latest count while the Linux scoring job continued. The ranked contact sheet is pending.",
@@ -50,12 +56,6 @@
       "detail": "36,864 scores directly verified before a checksum stop. The resumed Linux scoring phase is running; complete ranking and review sheet are pending.",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
       "at": "2026-12-07T18:26:57.334Z"
-    },
-    {
-      "title": "First 4,096 release cutouts scored on Linux",
-      "detail": "Verified first score block; the next block is running. 609,918 scorable rows remain after this verified minimum.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
-      "at": "2026-12-07T17:27:00.254Z"
     }
   ],
   "coordinator_active": true,
@@ -663,13 +663,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T22:30:00.000Z",
-  "next_wake": "2026-12-07T22:30:00.000Z",
+  "next_checkpoint_at": "2026-12-07T23:30:00.000Z",
+  "next_wake": "2026-12-07T23:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "valid_until": "2026-12-07T22:50:00.000Z",
-    "observed_at": "2026-12-07T21:32:29.063Z",
-    "next_wake": "2026-12-07T22:30:00.000Z",
-    "detail": "Homebox is scoring the next batch; next scheduled check 2:30 p.m. PST."
+    "valid_until": "2026-12-07T23:50:00.000Z",
+    "observed_at": "2026-12-07T22:28:42.292Z",
+    "next_wake": "2026-12-07T23:30:00.000Z",
+    "detail": "Checking an intermittent archive read and one image decode on Homebox; next check 3:30 p.m. PST."
   }
 }
