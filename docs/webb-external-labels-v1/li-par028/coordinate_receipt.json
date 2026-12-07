@@ -1,0 +1,1667 @@
+{
+  "s": {
+    "receipt_sha256": "a259df4b89c8399ae60aa17595f82f6e4bc84b64dddf5bbd1dae8221457d1487",
+    "input_rows": 24,
+    "input_pairs": 12,
+    "input_groups": 11,
+    "webb_rows": 614015,
+    "webb_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+    "passage_rows": 2183,
+    "passage_sha256": "f3cdff1c599ea4f1ec8e9d7630f8f88991eba7e7c7a39a91492275b68df38592",
+    "par028_rows": 285,
+    "unique_webb_nearest_within_025": 17,
+    "webb_members_within_025": 17,
+    "webb_pairs_with_both_within_025": [
+      2,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "within_huberty_par028_025": 21,
+    "within_huberty_par028_flag1_025": 18,
+    "labels_added": 0,
+    "images_opened": 0
+  },
+  "e": [
+    {
+      "member": {
+        "id": 782,
+        "ra": 150.084256,
+        "dec": 2.40956,
+        "z": 1.8233
+      },
+      "group": "Par028-782-783",
+      "table_row": 1,
+      "distance_kpc": 6.5,
+      "nearest_release_arcsec": 0.6727226600792452,
+      "nearest_index": 130619,
+      "webb": [
+        {
+          "index": 130619,
+          "sep_arcsec": 0.6727226600792452,
+          "ra": 150.084238,
+          "dec": 2.409746,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.084238-2.409746.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 130959,
+          "sep_arcsec": 1.8485685446818454,
+          "ra": 150.084463,
+          "dec": 2.40909,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.084463-2.40909.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1235",
+          "ra": "150.08427",
+          "dec": "2.409565",
+          "field": "Par028",
+          "z_best": "1.8297",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.8297",
+          "cosmosweb_id": "-99.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "-99",
+          "sep_arcsec": 0.05347588341640667,
+          "delta_z": 0.006400000000000183
+        },
+        {
+          "id": "1236",
+          "ra": "150.08424399999998",
+          "dec": "2.409765",
+          "field": "Par028",
+          "z_best": "1.82676",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.82676",
+          "cosmosweb_id": "648187.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.739261077724113,
+          "delta_z": 0.0034600000000000186
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 783,
+        "ra": 150.084231,
+        "dec": 2.409766,
+        "z": 1.8252
+      },
+      "group": "Par028-782-783",
+      "table_row": 1,
+      "distance_kpc": 6.5,
+      "nearest_release_arcsec": 0.07627527348937911,
+      "nearest_index": 130619,
+      "webb": [
+        {
+          "index": 130619,
+          "sep_arcsec": 0.07627527348937911,
+          "ra": 150.084238,
+          "dec": 2.409746,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.084238-2.409746.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131142,
+          "sep_arcsec": 1.745903853028819,
+          "ra": 150.084063,
+          "dec": 2.410221,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.084063-2.410221.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1236",
+          "ra": "150.08424399999998",
+          "dec": "2.409765",
+          "field": "Par028",
+          "z_best": "1.82676",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.82676",
+          "cosmosweb_id": "648187.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.04689699307057065,
+          "delta_z": 0.0015600000000000058
+        },
+        {
+          "id": "1235",
+          "ra": "150.08427",
+          "dec": "2.409565",
+          "field": "Par028",
+          "z_best": "1.8297",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.8297",
+          "cosmosweb_id": "-99.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "-99",
+          "sep_arcsec": 0.7370714175349483,
+          "delta_z": 0.0045000000000001705
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 912,
+        "ra": 150.089224,
+        "dec": 2.411302,
+        "z": 2.2746
+      },
+      "group": "Par028-912-913",
+      "table_row": 2,
+      "distance_kpc": 6.5,
+      "nearest_release_arcsec": 0.021600000000208244,
+      "nearest_index": 131120,
+      "webb": [
+        {
+          "index": 131120,
+          "sep_arcsec": 0.021600000000208244,
+          "ra": 150.089224,
+          "dec": 2.411308,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.089224-2.411308.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 130687,
+          "sep_arcsec": 0.7825585120690846,
+          "ra": 150.089046,
+          "dec": 2.411177,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.089046-2.411177.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132593,
+          "sep_arcsec": 0.9460712540905282,
+          "ra": 150.088961,
+          "dec": 2.411298,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.088961-2.411298.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1245",
+          "ra": "150.089235",
+          "dec": "2.4113130000000003",
+          "field": "Par028",
+          "z_best": "2.27401",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "2.27401",
+          "cosmosweb_id": "648609.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.05597806857014028,
+          "delta_z": -0.0005899999999998684
+        },
+        {
+          "id": "1246",
+          "ra": "150.08903999999998",
+          "dec": "2.411201",
+          "field": "Par028",
+          "z_best": "2.26799",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "2.26799",
+          "cosmosweb_id": "648607.0",
+          "cosmos2020_id": "1048027.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.7551172574410032,
+          "delta_z": -0.006609999999999783
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 913,
+        "ra": 150.089034,
+        "dec": 2.411205,
+        "z": 2.2724
+      },
+      "group": "Par028-912-913",
+      "table_row": 2,
+      "distance_kpc": 6.5,
+      "nearest_release_arcsec": 0.10965207177588812,
+      "nearest_index": 130687,
+      "webb": [
+        {
+          "index": 130687,
+          "sep_arcsec": 0.10965207177588812,
+          "ra": 150.089046,
+          "dec": 2.411177,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.089046-2.411177.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132593,
+          "sep_arcsec": 0.4254792992928714,
+          "ra": 150.088961,
+          "dec": 2.411298,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.088961-2.411298.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131120,
+          "sep_arcsec": 0.7775091718548894,
+          "ra": 150.089224,
+          "dec": 2.411308,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.089224-2.411308.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132258,
+          "sep_arcsec": 1.9684915500940658,
+          "ra": 150.088552,
+          "dec": 2.411464,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.088552-2.411464.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1246",
+          "ra": "150.08903999999998",
+          "dec": "2.411201",
+          "field": "Par028",
+          "z_best": "2.26799",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "2.26799",
+          "cosmosweb_id": "648607.0",
+          "cosmos2020_id": "1048027.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.02594405910905341,
+          "delta_z": -0.004410000000000025
+        },
+        {
+          "id": "1245",
+          "ra": "150.089235",
+          "dec": "2.4113130000000003",
+          "field": "Par028",
+          "z_best": "2.27401",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "2.27401",
+          "cosmosweb_id": "648609.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.8208749028565108,
+          "delta_z": 0.0016099999999998893
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1282,
+        "ra": 150.081781,
+        "dec": 2.41571,
+        "z": 3.1198
+      },
+      "group": "Par028-1282-1283",
+      "table_row": 3,
+      "distance_kpc": 3.8,
+      "nearest_release_arcsec": 0.436893700673912,
+      "nearest_index": 130714,
+      "webb": [
+        {
+          "index": 130714,
+          "sep_arcsec": 0.436893700673912,
+          "ra": 150.081897,
+          "dec": 2.415674,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.081897-2.415674.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131410,
+          "sep_arcsec": 0.803452385134583,
+          "ra": 150.08179,
+          "dec": 2.415487,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.08179-2.415487.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131890,
+          "sep_arcsec": 1.696031790176225,
+          "ra": 150.082228,
+          "dec": 2.41586,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082228-2.41586.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131278,
+          "sep_arcsec": 1.8293757301586318,
+          "ra": 150.081896,
+          "dec": 2.415215,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.081896-2.415215.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1287",
+          "ra": "150.08191000000002",
+          "dec": "2.415697",
+          "field": "Par028",
+          "z_best": "3.11464",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.11464",
+          "cosmosweb_id": "648819.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.46634155925067045,
+          "delta_z": -0.005160000000000053
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1283,
+        "ra": 150.081916,
+        "dec": 2.415689,
+        "z": 3.1201
+      },
+      "group": "Par028-1282-1283",
+      "table_row": 3,
+      "distance_kpc": 3.8,
+      "nearest_release_arcsec": 0.0870990719273026,
+      "nearest_index": 130714,
+      "webb": [
+        {
+          "index": 130714,
+          "sep_arcsec": 0.0870990719273026,
+          "ra": 150.081897,
+          "dec": 2.415674,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.081897-2.415674.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131410,
+          "sep_arcsec": 0.8568589723525865,
+          "ra": 150.08179,
+          "dec": 2.415487,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.08179-2.415487.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131890,
+          "sep_arcsec": 1.2799610048668624,
+          "ra": 150.082228,
+          "dec": 2.41586,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082228-2.41586.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131278,
+          "sep_arcsec": 1.7079156162249076,
+          "ra": 150.081896,
+          "dec": 2.415215,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.081896-2.415215.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132617,
+          "sep_arcsec": 1.857729554327227,
+          "ra": 150.082227,
+          "dec": 2.416101,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082227-2.416101.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1287",
+          "ra": "150.08191000000002",
+          "dec": "2.415697",
+          "field": "Par028",
+          "z_best": "3.11464",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.11464",
+          "cosmosweb_id": "648819.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.03598848603053125,
+          "delta_z": -0.005459999999999798
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1308,
+        "ra": 150.083155,
+        "dec": 2.415907,
+        "z": 3.1206
+      },
+      "group": "Par028-1308-1309",
+      "table_row": 4,
+      "distance_kpc": 3.2,
+      "nearest_release_arcsec": 0.04690856594618913,
+      "nearest_index": 130804,
+      "webb": [
+        {
+          "index": 130804,
+          "sep_arcsec": 0.04690856594618913,
+          "ra": 150.083144,
+          "dec": 2.415914,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.083144-2.415914.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 133053,
+          "sep_arcsec": 0.8122278277675299,
+          "ra": 150.08337,
+          "dec": 2.415976,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.08337-2.415976.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132090,
+          "sep_arcsec": 0.8848421415318115,
+          "ra": 150.083401,
+          "dec": 2.415909,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.083401-2.415909.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 130822,
+          "sep_arcsec": 1.200716159528974,
+          "ra": 150.082833,
+          "dec": 2.415819,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082833-2.415819.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 133474,
+          "sep_arcsec": 1.9159440535086971,
+          "ra": 150.082632,
+          "dec": 2.416008,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082632-2.416008.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132051,
+          "sep_arcsec": 1.9163079924724875,
+          "ra": 150.082675,
+          "dec": 2.416138,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082675-2.416138.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1289",
+          "ra": "150.083149",
+          "dec": "2.415899",
+          "field": "Par028",
+          "z_best": "3.11776",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.11776",
+          "cosmosweb_id": "648912.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.035988484068925006,
+          "delta_z": -0.0028399999999999537
+        },
+        {
+          "id": "1290",
+          "ra": "150.083136",
+          "dec": "2.415996",
+          "field": "Par028",
+          "z_best": "3.12445",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.12445",
+          "cosmosweb_id": "-99.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "-99",
+          "sep_arcsec": 0.3276070915865417,
+          "delta_z": 0.003849999999999909
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1309,
+        "ra": 150.083125,
+        "dec": 2.416017,
+        "z": 3.1231
+      },
+      "group": "Par028-1308-1309",
+      "table_row": 4,
+      "distance_kpc": 3.2,
+      "nearest_release_arcsec": 0.37704493946840806,
+      "nearest_index": 130804,
+      "webb": [
+        {
+          "index": 130804,
+          "sep_arcsec": 0.37704493946840806,
+          "ra": 150.083144,
+          "dec": 2.415914,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.083144-2.415914.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 133053,
+          "sep_arcsec": 0.8934916793861616,
+          "ra": 150.08337,
+          "dec": 2.415976,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.08337-2.415976.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132090,
+          "sep_arcsec": 1.0661388800312297,
+          "ra": 150.083401,
+          "dec": 2.415909,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.083401-2.415909.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 130822,
+          "sep_arcsec": 1.2693075958956694,
+          "ra": 150.082833,
+          "dec": 2.415819,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082833-2.415819.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132051,
+          "sep_arcsec": 1.6761513839384525,
+          "ra": 150.082675,
+          "dec": 2.416138,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082675-2.416138.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 133474,
+          "sep_arcsec": 1.7735183378261345,
+          "ra": 150.082632,
+          "dec": 2.416008,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.082632-2.416008.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1290",
+          "ra": "150.083136",
+          "dec": "2.415996",
+          "field": "Par028",
+          "z_best": "3.12445",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.12445",
+          "cosmosweb_id": "-99.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "-99",
+          "sep_arcsec": 0.08532721340333473,
+          "delta_z": 0.0013499999999999623
+        },
+        {
+          "id": "1289",
+          "ra": "150.083149",
+          "dec": "2.415899",
+          "field": "Par028",
+          "z_best": "3.11776",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.11776",
+          "cosmosweb_id": "648912.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.4334821047174078,
+          "delta_z": -0.0053399999999999
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1484,
+        "ra": 150.103385,
+        "dec": 2.417769,
+        "z": 3.1216
+      },
+      "group": "Par028-1484-1485",
+      "table_row": 5,
+      "distance_kpc": 16.4,
+      "nearest_release_arcsec": 0.04553274623685761,
+      "nearest_index": 134586,
+      "webb": [
+        {
+          "index": 134586,
+          "sep_arcsec": 0.04553274623685761,
+          "ra": 150.103389,
+          "dec": 2.417757,
+          "name": "astrodeep_jw01727-o053_t059_nircam_clear-150.103389-2.417757.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1307",
+          "ra": "150.103399",
+          "dec": "2.41776",
+          "field": "Par028",
+          "z_best": "3.11995",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.11995",
+          "cosmosweb_id": "650034.0",
+          "cosmos2020_id": "1053965.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.059878205618818535,
+          "delta_z": -0.0016500000000001513
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1485,
+        "ra": 150.103966,
+        "dec": 2.417847,
+        "z": 3.1224
+      },
+      "group": "Par028-1484-1485",
+      "table_row": 5,
+      "distance_kpc": 16.4,
+      "nearest_release_arcsec": 1.9784504831757352,
+      "nearest_index": 135435,
+      "webb": [
+        {
+          "index": 135435,
+          "sep_arcsec": 1.9784504831757352,
+          "ra": 150.104286,
+          "dec": 2.418294,
+          "name": "astrodeep_jw01727-o053_t059_nircam_clear-150.104286-2.418294.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1308",
+          "ra": "150.103963",
+          "dec": "2.41785",
+          "field": "Par028",
+          "z_best": "3.1181",
+          "emline_flag": "2.0",
+          "z_passage_linefinder": "3.1181",
+          "cosmosweb_id": "661416.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.015266709302556183,
+          "delta_z": -0.0042999999999997485
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1765,
+        "ra": 150.090584,
+        "dec": 2.421075,
+        "z": 1.9023
+      },
+      "group": "Par028-1765-1785",
+      "table_row": 6,
+      "distance_kpc": 10.6,
+      "nearest_release_arcsec": 0.06156781899356845,
+      "nearest_index": 131509,
+      "webb": [
+        {
+          "index": 131509,
+          "sep_arcsec": 0.06156781899356845,
+          "ra": 150.090567,
+          "dec": 2.421073,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.090567-2.421073.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131241,
+          "sep_arcsec": 1.1965266642522483,
+          "ra": 150.090778,
+          "dec": 2.421345,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.090778-2.421345.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 130665,
+          "sep_arcsec": 1.9511470353868767,
+          "ra": 150.090307,
+          "dec": 2.421541,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.090307-2.421541.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1463",
+          "ra": "150.090577",
+          "dec": "2.421087",
+          "field": "Par028",
+          "z_best": "2.10774",
+          "emline_flag": "2.0",
+          "z_passage_linefinder": "2.10774",
+          "cosmosweb_id": "649873.0",
+          "cosmos2020_id": "1057074.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.05000146778650538,
+          "delta_z": 0.20544000000000007
+        },
+        {
+          "id": "1338",
+          "ra": "150.090779",
+          "dec": "2.421354",
+          "field": "Par028",
+          "z_best": "1.90427",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.90427",
+          "cosmosweb_id": "649925.0",
+          "cosmos2020_id": "1057319.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.2250485123632158,
+          "delta_z": 0.0019699999999998052
+        },
+        {
+          "id": "1341",
+          "ra": "150.09031000000002",
+          "dec": "2.421538",
+          "field": "Par028",
+          "z_best": "0.9298",
+          "emline_flag": "1.5",
+          "z_passage_linefinder": "0.9298",
+          "cosmosweb_id": "649938.0",
+          "cosmos2020_id": "1059020.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.936354975694291,
+          "delta_z": -0.9725000000000001
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 1785,
+        "ra": 150.090772,
+        "dec": 2.421361,
+        "z": 1.8995
+      },
+      "group": "Par028-1765-1785",
+      "table_row": 6,
+      "distance_kpc": 10.6,
+      "nearest_release_arcsec": 0.06151005803229592,
+      "nearest_index": 131241,
+      "webb": [
+        {
+          "index": 131241,
+          "sep_arcsec": 0.06151005803229592,
+          "ra": 150.090778,
+          "dec": 2.421345,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.090778-2.421345.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131509,
+          "sep_arcsec": 1.2722524189125268,
+          "ra": 150.090567,
+          "dec": 2.421073,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.090567-2.421073.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 130665,
+          "sep_arcsec": 1.7936493052748819,
+          "ra": 150.090307,
+          "dec": 2.421541,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.090307-2.421541.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1338",
+          "ra": "150.090779",
+          "dec": "2.421354",
+          "field": "Par028",
+          "z_best": "1.90427",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.90427",
+          "cosmosweb_id": "649925.0",
+          "cosmos2020_id": "1057319.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.03562227556760123,
+          "delta_z": 0.004769999999999941
+        },
+        {
+          "id": "1463",
+          "ra": "150.090577",
+          "dec": "2.421087",
+          "field": "Par028",
+          "z_best": "2.10774",
+          "emline_flag": "2.0",
+          "z_passage_linefinder": "2.10774",
+          "cosmosweb_id": "649873.0",
+          "cosmos2020_id": "1057074.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.2103344376236687,
+          "delta_z": 0.2082400000000002
+        },
+        {
+          "id": "1341",
+          "ra": "150.09031000000002",
+          "dec": "2.421538",
+          "field": "Par028",
+          "z_best": "0.9298",
+          "emline_flag": "1.5",
+          "z_passage_linefinder": "0.9298",
+          "cosmosweb_id": "649938.0",
+          "cosmos2020_id": "1059020.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.7796966742070124,
+          "delta_z": -0.9697
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2044,
+        "ra": 150.101006,
+        "dec": 2.424405,
+        "z": 3.1905
+      },
+      "group": "Par028-2044-2079",
+      "table_row": 7,
+      "distance_kpc": 12.3,
+      "nearest_release_arcsec": 0.050354887126535325,
+      "nearest_index": 125550,
+      "webb": [
+        {
+          "index": 125550,
+          "sep_arcsec": 0.050354887126535325,
+          "ra": 150.100992,
+          "dec": 2.424405,
+          "name": "astrodeep_jw01727-o016_t058_nircam_clear-150.100992-2.424405.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 123696,
+          "sep_arcsec": 1.4640262066244847,
+          "ra": 150.101252,
+          "dec": 2.424729,
+          "name": "astrodeep_jw01727-o016_t058_nircam_clear-150.101252-2.424729.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 123840,
+          "sep_arcsec": 1.7000156271964426,
+          "ra": 150.101254,
+          "dec": 2.424807,
+          "name": "astrodeep_jw01727-o016_t058_nircam_clear-150.101254-2.424807.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1363",
+          "ra": "150.100999",
+          "dec": "2.424419",
+          "field": "Par028",
+          "z_best": "3.19044",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.19044",
+          "cosmosweb_id": "650721.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.05633882903842714,
+          "delta_z": -0.00005999999999994898
+        },
+        {
+          "id": "1364",
+          "ra": "150.101244",
+          "dec": "2.424761",
+          "field": "Par028",
+          "z_best": "3.18093",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.18093",
+          "cosmosweb_id": "650778.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.5411979114460184,
+          "delta_z": -0.009570000000000078
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2079,
+        "ra": 150.101248,
+        "dec": 2.424775,
+        "z": 3.1902
+      },
+      "group": "Par028-2044-2079",
+      "table_row": 7,
+      "distance_kpc": 12.3,
+      "nearest_release_arcsec": 0.11720394566037226,
+      "nearest_index": 123840,
+      "webb": [
+        {
+          "index": 123840,
+          "sep_arcsec": 0.11720394566037226,
+          "ra": 150.101254,
+          "dec": 2.424807,
+          "name": "astrodeep_jw01727-o016_t058_nircam_clear-150.101254-2.424807.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 123696,
+          "sep_arcsec": 0.16622379145029206,
+          "ra": 150.101252,
+          "dec": 2.424729,
+          "name": "astrodeep_jw01727-o016_t058_nircam_clear-150.101252-2.424729.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 125550,
+          "sep_arcsec": 1.6192746872960393,
+          "ra": 150.100992,
+          "dec": 2.424405,
+          "name": "astrodeep_jw01727-o016_t058_nircam_clear-150.100992-2.424405.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 123460,
+          "sep_arcsec": 1.9638697542111774,
+          "ra": 150.101794,
+          "dec": 2.424778,
+          "name": "astrodeep_jw01727-o016_t058_nircam_clear-150.101794-2.424778.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1364",
+          "ra": "150.101244",
+          "dec": "2.424761",
+          "field": "Par028",
+          "z_best": "3.18093",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.18093",
+          "cosmosweb_id": "650778.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.052413250606705326,
+          "delta_z": -0.00926999999999989
+        },
+        {
+          "id": "1363",
+          "ra": "150.100999",
+          "dec": "2.424419",
+          "field": "Par028",
+          "z_best": "3.19044",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.19044",
+          "cosmosweb_id": "650721.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.5635195731538767,
+          "delta_z": 0.00024000000000024002
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2251,
+        "ra": 150.080179,
+        "dec": 2.426842,
+        "z": 2.279
+      },
+      "group": "Par028-2251-2252",
+      "table_row": 8,
+      "distance_kpc": 2.4,
+      "nearest_release_arcsec": 0.056904461833694304,
+      "nearest_index": 131653,
+      "webb": [
+        {
+          "index": 131653,
+          "sep_arcsec": 0.056904461833694304,
+          "ra": 150.08017,
+          "dec": 2.426855,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.08017-2.426855.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132767,
+          "sep_arcsec": 0.26056403856467536,
+          "ra": 150.080251,
+          "dec": 2.42685,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.080251-2.42685.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1384",
+          "ra": "150.08016899999998",
+          "dec": "2.42685",
+          "field": "Par028",
+          "z_best": "2.28733",
+          "emline_flag": "2.0",
+          "z_passage_linefinder": "2.28733",
+          "cosmosweb_id": "-99.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "-99",
+          "sep_arcsec": 0.046077285941114335,
+          "delta_z": 0.008329999999999949
+        },
+        {
+          "id": "1383",
+          "ra": "150.080255",
+          "dec": "2.426847",
+          "field": "Par028",
+          "z_best": "2.27913",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "2.27913",
+          "cosmosweb_id": "650098.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.27394660409344274,
+          "delta_z": 0.00012999999999996348
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2252,
+        "ra": 150.080257,
+        "dec": 2.426862,
+        "z": 2.2866
+      },
+      "group": "Par028-2251-2252",
+      "table_row": 8,
+      "distance_kpc": 2.4,
+      "nearest_release_arcsec": 0.04829040745447102,
+      "nearest_index": 132767,
+      "webb": [
+        {
+          "index": 132767,
+          "sep_arcsec": 0.04829040745447102,
+          "ra": 150.080251,
+          "dec": 2.42685,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.080251-2.42685.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131653,
+          "sep_arcsec": 0.31393215116656104,
+          "ra": 150.08017,
+          "dec": 2.426855,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.08017-2.426855.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1383",
+          "ra": "150.080255",
+          "dec": "2.426847",
+          "field": "Par028",
+          "z_best": "2.27913",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "2.27913",
+          "cosmosweb_id": "650098.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.05447703232495722,
+          "delta_z": -0.007470000000000088
+        },
+        {
+          "id": "1384",
+          "ra": "150.08016899999998",
+          "dec": "2.42685",
+          "field": "Par028",
+          "z_best": "2.28733",
+          "emline_flag": "2.0",
+          "z_passage_linefinder": "2.28733",
+          "cosmosweb_id": "-99.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "-99",
+          "sep_arcsec": 0.31945035516075654,
+          "delta_z": 0.0007299999999998974
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2302,
+        "ra": 150.079836,
+        "dec": 2.427399,
+        "z": 3.0801
+      },
+      "group": "Par028-2302-2303",
+      "table_row": 9,
+      "distance_kpc": 8.4,
+      "nearest_release_arcsec": 0.9370453961843187,
+      "nearest_index": 131640,
+      "webb": [
+        {
+          "index": 131640,
+          "sep_arcsec": 0.9370453961843187,
+          "ra": 150.079621,
+          "dec": 2.427252,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.079621-2.427252.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132009,
+          "sep_arcsec": 1.1531669582150934,
+          "ra": 150.079536,
+          "dec": 2.427286,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.079536-2.427286.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 133643,
+          "sep_arcsec": 1.447853990790218,
+          "ra": 150.079468,
+          "dec": 2.427236,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.079468-2.427236.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1388",
+          "ra": "150.079818",
+          "dec": "2.42739",
+          "field": "Par028",
+          "z_best": "3.07499",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.07499",
+          "cosmosweb_id": "650150.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.07239660027743774,
+          "delta_z": -0.005109999999999726
+        },
+        {
+          "id": "1389",
+          "ra": "150.079545",
+          "dec": "2.42737",
+          "field": "Par028",
+          "z_best": "3.06209",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.06209",
+          "cosmosweb_id": "650149.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.051853837178243,
+          "delta_z": -0.01800999999999986
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2303,
+        "ra": 150.079542,
+        "dec": 2.427353,
+        "z": 3.0757
+      },
+      "group": "Par028-2302-2303",
+      "table_row": 9,
+      "distance_kpc": 8.4,
+      "nearest_release_arcsec": 0.24216350495745992,
+      "nearest_index": 132009,
+      "webb": [
+        {
+          "index": 132009,
+          "sep_arcsec": 0.24216350495745992,
+          "ra": 150.079536,
+          "dec": 2.427286,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.079536-2.427286.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 131640,
+          "sep_arcsec": 0.4614577357699588,
+          "ra": 150.079621,
+          "dec": 2.427252,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.079621-2.427252.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 133643,
+          "sep_arcsec": 0.49824803654418676,
+          "ra": 150.079468,
+          "dec": 2.427236,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.079468-2.427236.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 132832,
+          "sep_arcsec": 1.8040030874591626,
+          "ra": 150.079496,
+          "dec": 2.426854,
+          "name": "astrodeep_jw01727-o051_t051_nircam_clear-150.079496-2.426854.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1389",
+          "ra": "150.079545",
+          "dec": "2.42737",
+          "field": "Par028",
+          "z_best": "3.06209",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.06209",
+          "cosmosweb_id": "650149.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.062143952053442,
+          "delta_z": -0.0136099999999999
+        },
+        {
+          "id": "1388",
+          "ra": "150.079818",
+          "dec": "2.42739",
+          "field": "Par028",
+          "z_best": "3.07499",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.07499",
+          "cosmosweb_id": "650150.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.001604869299796,
+          "delta_z": -0.0007099999999997664
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2648,
+        "ra": 150.098781,
+        "dec": 2.431708,
+        "z": 1.696
+      },
+      "group": "Par028-2648-2651",
+      "table_row": 10,
+      "distance_kpc": 5.5,
+      "nearest_release_arcsec": 0.08532700068250457,
+      "nearest_index": 259675,
+      "webb": [
+        {
+          "index": 259675,
+          "sep_arcsec": 0.08532700068250457,
+          "ra": 150.098792,
+          "dec": 2.431687,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098792-2.431687.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 260219,
+          "sep_arcsec": 0.5888362761588588,
+          "ra": 150.098919,
+          "dec": 2.431796,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098919-2.431796.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259812,
+          "sep_arcsec": 0.632850020590654,
+          "ra": 150.098683,
+          "dec": 2.431562,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098683-2.431562.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259956,
+          "sep_arcsec": 0.7837412993941982,
+          "ra": 150.098988,
+          "dec": 2.43164,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098988-2.43164.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259662,
+          "sep_arcsec": 1.450070081651242,
+          "ra": 150.098938,
+          "dec": 2.432079,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098938-2.432079.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1419",
+          "ra": "150.098678",
+          "dec": "2.431563",
+          "field": "Par028",
+          "z_best": "1.6941400000000002",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.6941400000000002",
+          "cosmosweb_id": "423850.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.6401008848277061,
+          "delta_z": -0.0018599999999997507
+        },
+        {
+          "id": "1420",
+          "ra": "150.098934",
+          "dec": "2.432083",
+          "field": "Par028",
+          "z_best": "1.69924",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.69924",
+          "cosmosweb_id": "423852.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.4578526725826677,
+          "delta_z": 0.0032400000000001317
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2650,
+        "ra": 150.098915,
+        "dec": 2.431777,
+        "z": 1.6984
+      },
+      "group": "Par028-2648-2651",
+      "table_row": 10,
+      "distance_kpc": 5.5,
+      "nearest_release_arcsec": 0.06989668582034499,
+      "nearest_index": 260219,
+      "webb": [
+        {
+          "index": 260219,
+          "sep_arcsec": 0.06989668582034499,
+          "ra": 150.098919,
+          "dec": 2.431796,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098919-2.431796.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259675,
+          "sep_arcsec": 0.5483565151748805,
+          "ra": 150.098792,
+          "dec": 2.431687,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098792-2.431687.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259956,
+          "sep_arcsec": 0.558735852010898,
+          "ra": 150.098988,
+          "dec": 2.43164,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098988-2.43164.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259662,
+          "sep_arcsec": 1.0903427607806153,
+          "ra": 150.098938,
+          "dec": 2.432079,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098938-2.432079.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259812,
+          "sep_arcsec": 1.1381473303363714,
+          "ra": 150.098683,
+          "dec": 2.431562,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098683-2.431562.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1420",
+          "ra": "150.098934",
+          "dec": "2.432083",
+          "field": "Par028",
+          "z_best": "1.69924",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.69924",
+          "cosmosweb_id": "423852.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.1037176705100427,
+          "delta_z": 0.0008400000000001739
+        },
+        {
+          "id": "1419",
+          "ra": "150.098678",
+          "dec": "2.431563",
+          "field": "Par028",
+          "z_best": "1.6941400000000002",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.6941400000000002",
+          "cosmosweb_id": "423850.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 1.148980416203021,
+          "delta_z": -0.0042599999999997085
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2651,
+        "ra": 150.098678,
+        "dec": 2.431566,
+        "z": 1.6973
+      },
+      "group": "Par028-2648-2651",
+      "table_row": 11,
+      "distance_kpc": 9.7,
+      "nearest_release_arcsec": 0.023038593814418105,
+      "nearest_index": 259812,
+      "webb": [
+        {
+          "index": 259812,
+          "sep_arcsec": 0.023038593814418105,
+          "ra": 150.098683,
+          "dec": 2.431562,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098683-2.431562.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259675,
+          "sep_arcsec": 0.5982243213611131,
+          "ra": 150.098792,
+          "dec": 2.431687,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098792-2.431687.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259956,
+          "sep_arcsec": 1.1463782551222648,
+          "ra": 150.098988,
+          "dec": 2.43164,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098988-2.43164.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 260219,
+          "sep_arcsec": 1.19873213779296,
+          "ra": 150.098919,
+          "dec": 2.431796,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098919-2.431796.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1419",
+          "ra": "150.098678",
+          "dec": "2.431563",
+          "field": "Par028",
+          "z_best": "1.6941400000000002",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.6941400000000002",
+          "cosmosweb_id": "423850.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.010799999998432962,
+          "delta_z": -0.0031599999999998296
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2649,
+        "ra": 150.098947,
+        "dec": 2.432087,
+        "z": 1.6973
+      },
+      "group": "Par028-2648-2651",
+      "table_row": 11,
+      "distance_kpc": 9.7,
+      "nearest_release_arcsec": 0.043327931630714626,
+      "nearest_index": 259662,
+      "webb": [
+        {
+          "index": 259662,
+          "sep_arcsec": 0.043327931630714626,
+          "ra": 150.098938,
+          "dec": 2.432079,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098938-2.432079.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 260219,
+          "sep_arcsec": 1.0524296202009267,
+          "ra": 150.098919,
+          "dec": 2.431796,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098919-2.431796.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 260313,
+          "sep_arcsec": 1.424145263899127,
+          "ra": 150.098579,
+          "dec": 2.432233,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098579-2.432233.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259675,
+          "sep_arcsec": 1.544151354352991,
+          "ra": 150.098792,
+          "dec": 2.431687,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098792-2.431687.png",
+          "namespace": "astrodeep"
+        },
+        {
+          "index": 259956,
+          "sep_arcsec": 1.6159428135319196,
+          "ra": 150.098988,
+          "dec": 2.43164,
+          "name": "astrodeep_jw01837-o026_t030_nircam_clear-150.098988-2.43164.png",
+          "namespace": "astrodeep"
+        }
+      ],
+      "huberty": [
+        {
+          "id": "1420",
+          "ra": "150.098934",
+          "dec": "2.432083",
+          "field": "Par028",
+          "z_best": "1.69924",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "1.69924",
+          "cosmosweb_id": "423852.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.04892500323830651,
+          "delta_z": 0.0019400000000000528
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2822,
+        "ra": 150.080063,
+        "dec": 2.434127,
+        "z": 3.0796
+      },
+      "group": "Par028-2822-2823",
+      "table_row": 12,
+      "distance_kpc": 5,
+      "nearest_release_arcsec": 24.091483339912212,
+      "nearest_index": 131685,
+      "webb": [],
+      "huberty": [
+        {
+          "id": "1435",
+          "ra": "150.08005",
+          "dec": "2.43414",
+          "field": "Par028",
+          "z_best": "3.08034",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.08034",
+          "cosmosweb_id": "423279.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.06615534219505463,
+          "delta_z": 0.0007399999999999629
+        },
+        {
+          "id": "1436",
+          "ra": "150.08004",
+          "dec": "2.434289",
+          "field": "Par028",
+          "z_best": "3.08604",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.08604",
+          "cosmosweb_id": "423280.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.5890379553551303,
+          "delta_z": 0.006440000000000001
+        }
+      ]
+    },
+    {
+      "member": {
+        "id": 2823,
+        "ra": 150.080032,
+        "dec": 2.434301,
+        "z": 3.0809
+      },
+      "group": "Par028-2822-2823",
+      "table_row": 12,
+      "distance_kpc": 5,
+      "nearest_release_arcsec": 24.61676379639534,
+      "nearest_index": 133162,
+      "webb": [],
+      "huberty": [
+        {
+          "id": "1436",
+          "ra": "150.08004",
+          "dec": "2.434289",
+          "field": "Par028",
+          "z_best": "3.08604",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.08604",
+          "cosmosweb_id": "423280.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.05190552648430796,
+          "delta_z": 0.005139999999999922
+        },
+        {
+          "id": "1435",
+          "ra": "150.08005",
+          "dec": "2.43414",
+          "field": "Par028",
+          "z_best": "3.08034",
+          "emline_flag": "1.0",
+          "z_passage_linefinder": "3.08034",
+          "cosmosweb_id": "423279.0",
+          "cosmos2020_id": "-99.0",
+          "confusion_flag": "0",
+          "sep_arcsec": 0.5832046170377738,
+          "delta_z": -0.000560000000000116
+        }
+      ]
+    }
+  ]
+}

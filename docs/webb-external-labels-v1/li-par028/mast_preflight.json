@@ -1,0 +1,265 @@
+{
+  "receipt_sha256": "00911140a88ca3056366f40bd6a675c3ead66a74a68cfa2e70d703cbed974fba",
+  "doi": {
+    "title": [
+      {
+        "lang": "en",
+        "title": "JWST/NIRISS PASSAGE Parallel-28 Observations Used for Spatially Resolved Metallicity Measurements"
+      }
+    ],
+    "types": {
+      "ris": "DATA",
+      "bibtex": "misc",
+      "citeproc": "dataset",
+      "schemaOrg": "Dataset",
+      "resourceType": "Astronomical Data",
+      "resourceTypeGeneral": "Dataset"
+    },
+    "landing": "https://archive.stsci.edu/doi/resolve/resolve.html?doi=10.17909/h3ea-jd37",
+    "subjects": [],
+    "related_identifiers": [],
+    "descriptions": [
+      {
+        "description": "This dataset contains JWST/NIRISS direct-imaging and wide-field slitless-spectroscopic observations of the PASSAGE Parallel-28 field from JWST GO Program 1571 (PI: Matthew A. Malkan). It includes F115W, F150W, and F200W direct imaging together with GR150R and GR150C spectroscopy. These observations were used to identify emission-line galaxy pairs and measure their redshifts, gas-phase metallicities, and radial metallicity gradients.",
+        "descriptionType": "Other"
+      }
+    ]
+  },
+  "query_receipts": [
+    {
+      "name": "doi_datacite",
+      "http": 200,
+      "url": "https://api.datacite.org/dois/10.17909/h3ea-jd37",
+      "bytes": 4100,
+      "sha256": "a81afa2c6d8c755a7e5d2af244d791e86d10c5eb49563ce73926977c41b1cec2"
+    },
+    {
+      "name": "doi_resolver",
+      "http": 200,
+      "url": "https://archive.stsci.edu/doi/resolve/resolve.html?doi=10.17909/h3ea-jd37",
+      "bytes": 15466,
+      "sha256": "ddd046548da7dc96f4c7cc01cbeb639e9f7fc9faf4592f557f99b3ddf8d0392e",
+      "has_portal_link": true,
+      "mentions_exact_speccat_in_response": false
+    },
+    {
+      "name": "cone_target",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out"
+    },
+    {
+      "name": "pid_target",
+      "http": 200,
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "bytes": 311784,
+      "sha256": "651b646695d2090846e6417be3bacd57bdea8c1047f338aeb045b49e480e04b9",
+      "api_status": "COMPLETE",
+      "msg": "",
+      "paging": {
+        "page": 1,
+        "pageSize": 10000,
+        "pagesFiltered": 1,
+        "rows": 227,
+        "rowsFiltered": 227,
+        "rowsTotal": 227
+      },
+      "api_rows": 227
+    },
+    {
+      "name": "control_pid",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out"
+    },
+    {
+      "name": "products_0",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "error": "TimeoutError",
+      "detail": "The read operation timed out"
+    }
+  ],
+  "position": [
+    150.101248,
+    2.424775
+  ],
+  "nearby_target_niriss_observations": [
+    {
+      "obsid": 233641530,
+      "obs_id": "jw01571-c1031_t000_niriss_clear-f150w",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/IMAGE",
+      "filters": "CLEAR;F150W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "image",
+      "calib_level": 3,
+      "s_ra": 150.1227148599918,
+      "s_dec": 2.439765160927853,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349841034,
+      "obs_id": "jw01571-c1031_t000_niriss_f150w-gr150r",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150R;F150W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.1227418888506,
+      "s_dec": 2.439782480351462,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349841036,
+      "obs_id": "jw01571-c1031_t000_niriss_f115w-gr150r",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150R;F115W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.1227133094131,
+      "s_dec": 2.439765859399814,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 233405955,
+      "obs_id": "jw01571-c1055_t000_niriss_clear-f200w",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/IMAGE",
+      "filters": "CLEAR;F200W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "image",
+      "calib_level": 3,
+      "s_ra": 150.0874377958196,
+      "s_dec": 2.418514264621593,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349841095,
+      "obs_id": "jw01571-c1055_t000_niriss_f200w-gr150r",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150R;F200W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.0874379443493,
+      "s_dec": 2.418514803796407,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349841097,
+      "obs_id": "jw01571-c1055_t000_niriss_f200w-gr150c",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150C;F200W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.0874378574944,
+      "s_dec": 2.418514595895986,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349840993,
+      "obs_id": "jw01571-c1053_t000_niriss_f115w-gr150c",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150C;F115W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.0874281111203,
+      "s_dec": 2.418518523417324,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 233551301,
+      "obs_id": "jw01571-c1053_t000_niriss_clear-f115w",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/IMAGE",
+      "filters": "CLEAR;F115W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "image",
+      "calib_level": 3,
+      "s_ra": 150.0874378069978,
+      "s_dec": 2.418514494350906,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349840994,
+      "obs_id": "jw01571-c1053_t000_niriss_f115w-gr150r",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150R;F115W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.0874379828101,
+      "s_dec": 2.418515258472152,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 233405952,
+      "obs_id": "jw01571-c1054_t000_niriss_clear-f150w",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/IMAGE",
+      "filters": "CLEAR;F150W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "image",
+      "calib_level": 3,
+      "s_ra": 150.0874375571624,
+      "s_dec": 2.418514449000474,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349841087,
+      "obs_id": "jw01571-c1054_t000_niriss_f150w-gr150r",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150R;F150W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.0874382220986,
+      "s_dec": 2.418515074353182,
+      "dataRights": "PUBLIC"
+    },
+    {
+      "obsid": 349841088,
+      "obs_id": "jw01571-c1054_t000_niriss_f150w-gr150c",
+      "obs_collection": "JWST",
+      "proposal_id": "1571",
+      "instrument_name": "NIRISS/WFSS",
+      "filters": "GR150C;F150W",
+      "target_name": "UNKNOWN",
+      "dataproduct_type": "spectrum",
+      "calib_level": 3,
+      "s_ra": 150.0874378529603,
+      "s_dec": 2.418514947288015,
+      "dataRights": "PUBLIC"
+    }
+  ],
+  "control_observations": 0,
+  "pid_metadata_observations": 227,
+  "target_products": 0,
+  "subgroups": {},
+  "processing_product_names": [],
+  "x1d_names": [],
+  "images_opened": 0,
+  "spectra_opened": 0,
+  "labels_added": 0
+}

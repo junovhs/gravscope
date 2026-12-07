@@ -1,0 +1,83 @@
+{
+  "receipt_sha256": "0f64e340ff5a9e65fb9aead1f381a70c330c49685b12509552317e2ba970b8ae",
+  "target": {
+    "name": "doi_h3ea-jd37",
+    "http": 200,
+    "url": "https://mast.stsci.edu/doi-mast/api/v0.1/doi/get?doi=10.17909%2Fh3ea-jd37&records=true",
+    "bytes": 1713,
+    "sha256": "66cab528e49f885244ec77b87715e56afed37154754e05150446e8514c99cf72",
+    "doi": "10.17909/h3ea-jd37",
+    "keys": [
+      "doiInformation",
+      "doiObservations"
+    ],
+    "info": {
+      "doi": "10.17909/h3ea-jd37",
+      "dataSource": "Portal",
+      "status": "public",
+      "title": "JWST/NIRISS PASSAGE Parallel-28 Observations Used for Spatially Resolved Metallicity Measurements",
+      "publisher": "STScI/MAST"
+    },
+    "observations": [
+      {
+        "observationId": "jw01571-c1053_t000_niriss_clear-f115w",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1053_t000_niriss_f115w-gr150c",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1053_t000_niriss_f115w-gr150r",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1054_t000_niriss_clear-f150w",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1054_t000_niriss_f150w-gr150c",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1054_t000_niriss_f150w-gr150r",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1055_t000_niriss_clear-f200w",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1055_t000_niriss_f200w-gr150c",
+        "collectionId": "JWST"
+      },
+      {
+        "observationId": "jw01571-c1055_t000_niriss_f200w-gr150r",
+        "collectionId": "JWST"
+      }
+    ]
+  },
+  "control": {
+    "name": "doi_f2rf-hc66",
+    "http": 200,
+    "url": "https://mast.stsci.edu/doi-mast/api/v0.1/doi/get?doi=10.17909%2Ff2rf-hc66&records=true",
+    "bytes": 1796,
+    "sha256": "1d817a855797f98cb6f1c9272ce16207cf45b35581df488f9d46f2e62fcdddba",
+    "doi": "10.17909/f2rf-hc66",
+    "keys": [
+      "doiInformation",
+      "doiObservations"
+    ],
+    "info": {
+      "doi": "10.17909/f2rf-hc66",
+      "dataSource": "HLSP",
+      "status": "public",
+      "title": "Bias-free Extragalactic Analysis for Cosmic Origin with NIRCam (BEACON)",
+      "publisher": "STScI/MAST"
+    },
+    "observations": []
+  },
+  "images_opened": 0,
+  "spectra_opened": 0,
+  "labels_added": 0
+}

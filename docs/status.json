@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T00:34:25.004Z",
-  "valid_until": "2026-12-07T01:50:00.000Z",
-  "state": "queued",
+  "observed_at": "2026-12-07T01:26:57.441Z",
+  "valid_until": "2026-12-07T02:50:00.000Z",
+  "state": "working",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,9 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Verify independent source and spectrum associations",
-      "state": "queued",
-      "detail": "Matched all 418 published photometry IDs. The archive coordinates alone cannot assign redshift lines to individual image components."
+      "title": "Locate the original Par028 spectrum extractions",
+      "state": "working",
+      "detail": "Exact list of nine public observations verified. Checking their file manifests for the named author extraction products."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked 24 published Par028 source coordinates",
+      "detail": "17 have a Webb cutout center within 0.25″. Confirmed nine public observations in the paper’s archive DOI. No component labels changed.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/LI-PAR028-COMPONENTS.md",
+      "at": "2026-12-07T01:26:57.441Z"
+    },
     {
       "title": "Verified 418 COSMOS-Web photometry IDs",
       "detail": "241 Webb centers agree to catalogue precision. The same source has two different nearest files under two coordinate choices; kept both edges. No labels changed.",
@@ -50,12 +56,6 @@
       "detail": "LEGA-C and DESI support z≈0.629 for one aperture. DEVILS reports z≈0.717 at nearly the same position; the component identities are unresolved.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DEVILS-REDSHIFT-CROSSWALK.md",
       "at": "2026-12-06T23:23:02.968Z"
-    },
-    {
-      "title": "Verified 11 original Webb cutouts against DEVILS coordinates",
-      "detail": "Ten published positions match nearby release entries, including two catalogued overlapping galaxy pairs. Pixel provenance checked; physical labels not transferred.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/DEVILS-WEBB-PROVENANCE.md",
-      "at": "2026-12-06T22:37:38.815Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T01:30:00.000Z",
-  "next_wake": "2026-12-07T01:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T02:30:00.000Z",
+  "next_wake": "2026-12-07T02:30:00.000Z"
 }
