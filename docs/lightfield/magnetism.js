@@ -95,10 +95,21 @@ export function drawMagnetism(context, geometry, settings, width, height) {
   context.lineCap = "round";
   context.lineJoin = "round";
 
-  const drawPass = (passWidthScale, passAlphaScale, rgbStr, compositeOp, allowDash) => {
+  const scaleFactor = width / geometry.width;
+
+  const drawPass = (passWidthScale, passAlphaScale, rgbStr, compositeOp, allowDash, blurPx = 0) => {
     context.globalCompositeOperation = compositeOp;
     context.lineWidth = thickness * passWidthScale;
     context.setLineDash(allowDash && dashed ? [dashLen, dashLen * 0.65] : []);
+    if (blurPx > 0) {
+      context.shadowColor = `rgba(${rgbStr},${Math.min(1, baseOpacity * passAlphaScale * 1.45).toFixed(4)})`;
+      context.shadowBlur = blurPx;
+      context.shadowOffsetX = 0;
+      context.shadowOffsetY = 0;
+    } else {
+      context.shadowColor = "transparent";
+      context.shadowBlur = 0;
+    }
 
     for (let pIdx = 0; pIdx < paths.length; pIdx++) {
       const path = paths[pIdx];
@@ -132,14 +143,14 @@ export function drawMagnetism(context, geometry, settings, width, height) {
     }
   };
 
-  // Pass 1: Smooth feathered additive energy halo (zero vertex seams, scale-invariant to 8K)
+  // Pass 1: True GPU Gaussian optical glow (zero hard-edged outer bands at any thickness or zoom!)
   if (glow > 0.005) {
-    drawPass(4.2, 0.16 * glow, tintRgb, "screen", false);
-    drawPass(2.3, 0.30 * glow, tintRgb, "lighter", false);
+    const blurPx = Math.max(1.5, thickness * scaleFactor * (1.2 + 2.8 * glow));
+    drawPass(1.15, 0.52 * glow, tintRgb, "screen", false, blurPx);
   }
 
-  // Pass 2: Crisp razor-thin bright core on top
-  drawPass(1.0, 0.94, coreRgb, "lighter", true);
+  // Pass 2: Crisp razor-thin bright core on top (no shadow)
+  drawPass(1.0, 0.94, coreRgb, "lighter", true, 0);
 
   // Optional paired headless arrows (OFF by default)
   if (showArrows) {
