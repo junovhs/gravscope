@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T22:28:42.292Z",
-  "valid_until": "2026-12-07T23:50:00.000Z",
-  "state": "working",
+  "observed_at": "2026-12-07T23:26:02.765Z",
+  "valid_until": "2026-12-08T00:50:00.000Z",
+  "state": "blocked",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -17,8 +17,8 @@
   "workstreams": [
     {
       "title": "Score the full Webb release on Linux",
-      "state": "working",
-      "detail": "561,152 of 614,014 scores verified (91.4%). Homebox is diagnosing one decode failure and an inconsistent archive read before resuming."
+      "state": "blocked",
+      "detail": "Paused at 561,152 of 614,014 (91.4%). The source cutout decodes, but some direct archive reads still fail their checksum."
     },
     {
       "title": "Compile the owner’s rank-only contact sheets",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Exact cutout decodes; Homebox scoring paused",
+      "detail": "Three complete scans matched, while four others did not. The underlying integrity fault is unresolved; no scores were discarded.",
+      "href": "https://github.com/junovhs/gravscope/blob/8fedef181d658a3a28cd59a459d193ad11e8fa15/docs/webb-production-v1/HOMEBOX-INTEGRITY-2026-12-07.md",
+      "at": "2026-12-07T23:26:02.765Z"
+    },
     {
       "title": "561,152 Webb scores verified",
       "detail": "Saved scores retained. A cutout decode error and an inconsistent archive recheck interrupted the run; read-only checks are queued.",
@@ -50,15 +56,9 @@
       "detail": "Two full scoring phases finished after the archive recheck. Exact row totals are pending the job receipt.",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
       "at": "2026-12-07T19:34:18.742Z"
-    },
-    {
-      "title": "Homebox passed archive verification and resumed scoring",
-      "detail": "36,864 scores directly verified before a checksum stop. The resumed Linux scoring phase is running; complete ranking and review sheet are pending.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
-      "at": "2026-12-07T18:26:57.334Z"
     }
   ],
-  "coordinator_active": true,
+  "coordinator_active": false,
   "completed_agents": 62,
   "agents": [
     {
@@ -663,13 +663,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T23:30:00.000Z",
-  "next_wake": "2026-12-07T23:30:00.000Z",
+  "next_checkpoint_at": "2026-12-08T00:30:00.000Z",
+  "next_wake": "2026-12-08T00:30:00.000Z",
   "coordinator": {
-    "state": "working",
-    "valid_until": "2026-12-07T23:50:00.000Z",
-    "observed_at": "2026-12-07T22:28:42.292Z",
-    "next_wake": "2026-12-07T23:30:00.000Z",
-    "detail": "Checking an intermittent archive read and one image decode on Homebox; next check 3:30 p.m. PST."
+    "state": "blocked",
+    "valid_until": "2026-12-08T00:50:00.000Z",
+    "observed_at": "2026-12-07T23:26:02.765Z",
+    "next_wake": "2026-12-08T00:30:00.000Z",
+    "detail": "Homebox scoring paused after inconsistent checksum reads. Read-only status checks continue."
   }
 }

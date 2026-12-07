@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 3:30 p.m. PST checkpoint — source image decodes; scoring remains paused
+- The [Homebox investigation](docs/webb-production-v1/HOMEBOX-INTEGRITY-2026-12-07.md) verified the exact PNG that interrupted scoring and decoded it twice in isolation. It has not been excluded. Of seven separate full archive reads, three matched the pinned checksums, but four did not, including two direct reads. The cause remains unresolved; no scoring retry is active.
+- **561,152 of 614,014** verified scores are preserved (**91.4%**), with at most **52,862** remaining. No ranked contact sheet yet. No new in-scope instructions in issues, comments or pull requests. Next read-only status check **4:30 p.m. PST**.
+
 ## 2026-12-07, 2:30 p.m. PST checkpoint — 561,152 scores verified
 - Homebox verified **561,152 of 614,014** scorable cutouts (**91.4%**, 137 chunks) before a cutout failed to decode. The next job stopped earlier on an archive block whose checksum changed between reads; it did not reach the decode test. No permanent archive damage or defective source cutout established.
 - A bounded read-only integrity check and exact-image decode test are dispatched. Only verified bytes can reach the same fitted model. Saved scores were kept; at most **52,862** remain. Contact sheet pending. No new verified research instructions in issues, comments or pull requests. Preserved Lightfield and Roman changes. Next **3:30 p.m. PST**.
