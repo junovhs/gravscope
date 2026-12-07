@@ -1,5 +1,10 @@
 # Gravscope research ledger
-Updated 2026-12-06 UTC · public astronomical data only · evidence is not discovery.
+Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
+
+## 2026-12-06, 8:30 p.m. PST checkpoint — audit the 20,000-file pool against the complete COWLS catalogue
+- [COWLS pool audit](docs/webb-external-labels-v1/COWLS-POOL-MEMBERSHIP.md): the original 170 anchor rows were replayed at their pinned contents; zero cohort files fell within 30″. Across all 440 corrected COWLS codes, 41 files have centers within 3″ and 2,824 within 30″. Two independent calculations agreed at all four tested radii.
+- The two COWLS codes with proven four-band native reuse have zero of eight 3″ Dima neighbors in the cohort. The separate close pair with unresolved native overlap has one shared neighbor in the cohort. The complete PASSAGE join finds one nearby Dima index and it is absent from the cohort.
+- Saved a proposed buffer flag manifest without applying it. No images opened, labels or splits changed, model fit or full-release scoring. No new verified GitHub owner instructions at publication; next checkpoint 9:30 p.m. PST.
 
 ## 2026-12-06, 7:30 p.m. PST checkpoint — verify COWLS source versions and pixel independence
 - [COWLS receipts](docs/webb-external-labels-v1/COWLS-BALLOT-PROVENANCE.md): verified that the author correction removes one seven-character duplicate, preserving 440 distinct codes and remaining rankings. Three current records have ballot metadata that the published rules cannot reconcile. Nine regression tests passed; no label promotion.

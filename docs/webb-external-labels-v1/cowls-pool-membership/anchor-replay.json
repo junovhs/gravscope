@@ -1,0 +1,31 @@
+{
+  "assignments_changed": 0,
+  "flag_manifest_sha256": "99f8dd639819ab27be6fb17a97a13d02b9e1c9a879685daebb64cef978474822",
+  "full_distinct_flagged": 2824,
+  "full_edges_30": 3182,
+  "independent_max_disagreement_arcsec": 1.0468781397321436e-10,
+  "nominal_remaining": 17176,
+  "original_anchor_pool_rows_inside_30": 0,
+  "original_anchor_scopes": {
+    "COWLS training-figure references": {
+      "anchor_rows": 17,
+      "edges_at_most_30": 0,
+      "exact_distinct_positions": 17,
+      "nearest_through_31_arcsec": 30.133273215766263
+    },
+    "Dima label catalogue": {
+      "anchor_rows": 69,
+      "edges_at_most_30": 0,
+      "exact_distinct_positions": 69,
+      "nearest_through_31_arcsec": 30.130906613212037
+    },
+    "Staged pack": {
+      "anchor_rows": 84,
+      "edges_at_most_30": 0,
+      "exact_distinct_positions": 84,
+      "nearest_through_31_arcsec": 30.027219598851993
+    }
+  },
+  "original_anchor_union_positions": 160,
+  "pixels_opened": 0
+}

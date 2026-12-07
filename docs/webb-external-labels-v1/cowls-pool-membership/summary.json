@@ -1,0 +1,167 @@
+{
+  "candidate_neighbors": 831,
+  "cowls_codes": 440,
+  "exact_3arcsec_filenames": [
+    "cosmos_jw01727-o004_t010_nircam_clear-149.92299167684467-2.536188725626212.png",
+    "cosmos_jw01727-o079_t013_nircam_clear-149.80936930733094-2.2323770246742525.png",
+    "cosmos_jw01727-o079_t013_nircam_clear-149.82191493138131-2.290473925580991.png",
+    "cosmos_jw01727-o084_t030_nircam_clear-149.86182569742184-2.1730852249598547.png",
+    "cosmos_jw01727-o084_t030_nircam_clear-149.86224863679269-2.1736475834343243.png",
+    "cosmos_jw01727-o084_t030_nircam_clear-149.8654294181685-2.1677235797564616.png",
+    "cosmos_jw01727-o085_t037_nircam_clear-149.92408952027697-2.242257731198666.png",
+    "cosmos_jw01727-o088_t046_nircam_clear-149.9213920807345-2.093132814238145.png",
+    "cosmos_jw01727-o091_t061_nircam_clear-150.04297683029745-2.172150220982022.png",
+    "cosmos_jw01727-o099_t093_nircam_clear-150.16523093595413-2.132974563443633.png",
+    "cosmos_jw01727-o099_t093_nircam_clear-150.16573229825718-2.1338842474192745.png",
+    "cosmos_jw01727-o100_t094_nircam_clear-150.1296740922836-2.012592671301423.png",
+    "cosmos_jw01727-o100_t094_nircam_clear-150.1306794593206-2.0210458114858185.png",
+    "cosmos_jw01727-o101_t101_nircam_clear-150.18407906677928-2.1147188916854898.png",
+    "cosmos_jw01727-o106_t118_nircam_clear-150.25460317881635-2.041866558494525.png",
+    "cosmos_jw01727-o108_t126_nircam_clear-150.29066942848374-2.030094944631447.png",
+    "cosmos_jw01727-o109_t133_nircam_clear-150.31952857469705-2.0393128513137766.png",
+    "cosmos_jw01727-o112_t142_nircam_clear-150.33514621485622-1.975847986594544.png",
+    "cosmos_jw01727-o112_t142_nircam_clear-150.33548521480242-1.976733247395665.png",
+    "cosmos_jw01727-o115_t007_nircam_clear-149.74355325861512-2.0919686984150485.png",
+    "cosmos_jw01727-o121_t031_nircam_clear-149.8344874001625-2.099578909490436.png",
+    "cosmos_jw01727-o121_t031_nircam_clear-149.8511771719682-2.0835876843543515.png",
+    "cosmos_jw01727-o123_t039_nircam_clear-149.86298259294136-2.0542497311994707.png",
+    "cosmos_jw01727-o125_t047_nircam_clear-149.91606424861325-2.0525983697779706.png",
+    "cosmos_jw01727-o129_t063_nircam_clear-149.97063802950882-2.054205850008679.png",
+    "cosmos_jw01727-o130_t064_nircam_clear-149.92715685530692-1.9419844636011656.png",
+    "cosmos_jw01727-o141_t111_nircam_clear-150.18325265732636-1.9440052243593464.png",
+    "cosmos_jw01727-o142_t112_nircam_clear-150.12820203627595-1.814916007008565.png",
+    "cosmos_jw01727-o142_t112_nircam_clear-150.1520569910838-1.8723482576936208.png",
+    "cosmos_jw01727-o142_t112_nircam_clear-150.15892052114427-1.8589989307579404.png",
+    "cosmos_jw01727-o143_t119_nircam_clear-150.20344750704638-1.9040658579230323.png",
+    "cosmos_jw01727-o143_t119_nircam_clear-150.21539678518243-1.957142271473561.png",
+    "cosmos_jw01727-o144_t120_nircam_clear-150.19105831071596-1.823405465612924.png",
+    "cosmos_jw01727-o145_t127_nircam_clear-150.2541263702069-1.94794257381519.png",
+    "cosmos_jw01727-o146_t128_nircam_clear-150.18916031153847-1.786761045468943.png",
+    "cosmos_jw01727-o146_t128_nircam_clear-150.18968257474873-1.7866750584340825.png",
+    "cosmos_jw01727-o146_t128_nircam_clear-150.18968743278865-1.7870692105513897.png",
+    "cosmos_jw01727-o146_t128_nircam_clear-150.19182205124753-1.8228794227908272.png",
+    "cosmos_jw01727-o146_t128_nircam_clear-150.20667940587848-1.8078453014339977.png",
+    "cosmos_jw01727-o147_t135_nircam_clear-150.27050422655597-1.9299678787204653.png",
+    "cosmos_jw01727-o150_t144_nircam_clear-150.28321419909938-1.823214435886844.png"
+  ],
+  "labels_changed": 0,
+  "pair_membership": {
+    "COSJ095952+020314 / COSJ095952+020313": [
+      {
+        "filename": "cosmos_jw01727-o129_t063_nircam_clear-149.97063802950882-2.054205850008679.png",
+        "in_pool": true,
+        "index": 513234,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o129_t063_nircam_clear-149.9706921425834-2.053899840219648.png",
+        "in_pool": false,
+        "index": 513346,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o129_t063_nircam_clear-149.97038971729262-2.0545232876825.png",
+        "in_pool": false,
+        "index": 513517,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o129_t063_nircam_clear-149.9713110440965-2.0542579240995784.png",
+        "in_pool": false,
+        "index": 515601,
+        "shared": true
+      }
+    ],
+    "COSJ095955+015522 / COSJ095955+015520": [
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.98053345425285-1.922313032117932.png",
+        "in_pool": false,
+        "index": 524965,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.9803003824096-1.922940652014549.png",
+        "in_pool": false,
+        "index": 525039,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.98050333188658-1.921939157881662.png",
+        "in_pool": false,
+        "index": 525532,
+        "shared": false
+      },
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.98080643087047-1.9225685345668355.png",
+        "in_pool": false,
+        "index": 525623,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.97993472324094-1.9228335699855088.png",
+        "in_pool": false,
+        "index": 525730,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.98064606517343-1.9219900634728588.png",
+        "in_pool": false,
+        "index": 526439,
+        "shared": false
+      },
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.98015472040544-1.9222939021588936.png",
+        "in_pool": false,
+        "index": 526861,
+        "shared": true
+      },
+      {
+        "filename": "cosmos_jw01727-o132_t072_nircam_clear-149.98025887822823-1.921935157298179.png",
+        "in_pool": false,
+        "index": 528247,
+        "shared": false
+      }
+    ]
+  },
+  "pass_edges": 424,
+  "passage_nearest_hits": 0,
+  "passage_neighbor_hits": [
+    {
+      "cowls": [
+        "COSJ100039+020305"
+      ],
+      "filename": "cosmos_jw01727-o102_t102_nircam_clear-150.16477026404644-2.0512112483113185.png",
+      "in_pool": false,
+      "index": 409598,
+      "passage_id": "2024"
+    }
+  ],
+  "pixels_opened": 0,
+  "pool_csv_sha256": "4c29a4c8652e15a97522a0af3d31e8f4f6b59242e465dcb7f49f1cfe7bf5f3e1",
+  "pool_gzip_sha256": "5c7ac9ceceb702984352f88c0b8a516b2ee66464d68c4c349e9ba593ce823560",
+  "pool_rows": 20000,
+  "radius_counts": {
+    "3": {
+      "cowls_codes": 36,
+      "edges": 42,
+      "pool_files": 41
+    },
+    "5": {
+      "cowls_codes": 81,
+      "edges": 104,
+      "pool_files": 103
+    },
+    "10": {
+      "cowls_codes": 165,
+      "edges": 367,
+      "pool_files": 357
+    },
+    "30": {
+      "cowls_codes": 211,
+      "edges": 3182,
+      "pool_files": 2824
+    }
+  },
+  "same_stem_as_native_pair_in_pool": 270,
+  "splits_assigned": 0
+}
