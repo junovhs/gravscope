@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T18:26:57.334Z",
-  "valid_until": "2026-12-07T19:50:00.000Z",
+  "observed_at": "2026-12-07T19:34:18.742Z",
+  "valid_until": "2026-12-07T20:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Score the full Webb release on Linux",
       "state": "working",
-      "detail": "At least 36,864 of 614,014 cutouts scored. The archive passed integrity checks and Homebox resumed scoring from saved chunks."
+      "detail": "Scoring phases 1 and 2 passed; phase 3 is running. 36,864 is the last directly logged count, not the current total."
     },
     {
       "title": "Compile the owner’s rank-only contact sheets",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Homebox advanced to scoring phase 3",
+      "detail": "Two full scoring phases finished after the archive recheck. Exact row totals are pending the job receipt.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
+      "at": "2026-12-07T19:34:18.742Z"
+    },
     {
       "title": "Homebox passed archive verification and resumed scoring",
       "detail": "36,864 scores directly verified before a checksum stop. The resumed Linux scoring phase is running; complete ranking and review sheet are pending.",
@@ -50,12 +56,6 @@
       "detail": "Zero release cutouts or calibrated footprints at their system centers. One inconsistent arc coordinate was held out.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/LIN-MUSE-WEBB-COVERAGE.md",
       "at": "2026-12-07T16:31:16.590Z"
-    },
-    {
-      "title": "Verified the published Webb ring spectrum; no binary label",
-      "detail": "Exact CANUCS PRISM row and 673,920-byte FITS verified. The paper does not rule out lensing; no release cutout within 60″.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/CANUCS-3100560-PROVENANCE.md",
-      "at": "2026-12-07T15:38:45.311Z"
     }
   ],
   "coordinator_active": true,
@@ -663,13 +663,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T19:30:00.000Z",
-  "next_wake": "2026-12-07T19:30:00.000Z",
+  "next_checkpoint_at": "2026-12-07T20:30:00.000Z",
+  "next_wake": "2026-12-07T20:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "valid_until": "2026-12-07T19:50:00.000Z",
-    "observed_at": "2026-12-07T18:26:57.334Z",
-    "next_wake": "2026-12-07T19:30:00.000Z",
-    "detail": "Homebox is scoring; the next verification is scheduled for 11:30 a.m. PST."
+    "valid_until": "2026-12-07T20:50:00.000Z",
+    "observed_at": "2026-12-07T19:34:18.742Z",
+    "next_wake": "2026-12-07T20:30:00.000Z",
+    "detail": "Homebox is running scoring phase 3; next check 12:30 p.m. PST."
   }
 }

@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 11:30 a.m. PST checkpoint — two scoring phases passed
+- Homebox finished scoring phases 1 and 2 at 10:41 and 11:27 a.m. PST and started phase 3. GitHub exposes step status but not the exact running row total. The last directly logged count is **36,864 of 614,014** from before the recovery, not the current total. No duplicate scorer, new fit, or review sheet.
+- Owner decision [DEC-17](docs/decisions/DEC-17.md) records the existing Homebox directive; the site and other decision changes were preserved. No new owner instructions in issues, comments, or open pull requests. Next checkpoint **12:30 p.m. PST**.
+
 ## 2026-12-07, 10:30 a.m. PST checkpoint — archive verified, full-release scoring resumed
 - The initial Homebox job logged **36,864 of 614,014 scorable rows** before stopping on a cached archive block checksum mismatch. The recovery run passed the archive verification and scoring smoke steps, and the next scoring phase is in progress using the same checkpoint and saved chunks. **36,864** is the last directly logged count, not a live estimate. Repair details await the job receipt.
 - No change to the model or its validation results. No full score table or review sheet yet. The next verification is **11:30 a.m. PST**. No new verified owner research instructions; the Earth and solar data commit was preserved.
