@@ -1,0 +1,50 @@
+{
+  "images_opened": 0,
+  "release_metadata_sha256": "54a827701106514fe73a131cc0195418f60ed19535db78370f39558a7a6f4d5b",
+  "release_rows": 614015,
+  "rows": [
+    {
+      "centers_within_10arcsec": 0,
+      "dec": 62.62288888888889,
+      "id": "SLACS_2008_table4",
+      "nearest_release": {
+        "catalogue": "astrodeep",
+        "dec": 62.289484,
+        "filename": "astrodeep_jw01181-o003_t007_nircam_clear-188.966899-62.289484.png",
+        "offset_arcsec": 16963.386691694865,
+        "ra": 188.966899,
+        "row_index": 62875
+      },
+      "ra": 178.79191666666665
+    },
+    {
+      "centers_within_10arcsec": 0,
+      "dec": 62.62280555555556,
+      "id": "SLACS_2007_table1",
+      "nearest_release": {
+        "catalogue": "astrodeep",
+        "dec": 62.289484,
+        "filename": "astrodeep_jw01181-o003_t007_nircam_clear-188.966899-62.289484.png",
+        "offset_arcsec": 16963.18223605282,
+        "ra": 188.966899,
+        "row_index": 62875
+      },
+      "ra": 178.79204166666665
+    },
+    {
+      "centers_within_10arcsec": 66,
+      "dec": "2.297128",
+      "id": "verified_COSMOS_positive_control",
+      "nearest_release": {
+        "catalogue": "astrodeep",
+        "dec": 2.297128,
+        "filename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+        "offset_arcsec": 0,
+        "ra": 150.100094,
+        "row_index": 244700
+      },
+      "ra": "150.100094"
+    }
+  ],
+  "source_rows_sha256": "ed7a66830d8f7edfa5d3eb6dd2ee3ec0648129ea2b2d57e4f6fc3d93e5555d40"
+}

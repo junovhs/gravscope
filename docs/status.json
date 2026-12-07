@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T08:43:39.423Z",
-  "valid_until": "2026-12-07T09:50:00.000Z",
+  "observed_at": "2026-12-07T09:29:50.595Z",
+  "valid_until": "2026-12-07T10:50:00.000Z",
   "state": "queued",
   "active_agents": 0,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Check published non-lens references for usable Webb observations",
       "state": "queued",
-      "detail": "All six Euclid cases lack both a Dima v1 input and a calibrated CADC footprint at their exact coordinates. No labels transferred."
+      "detail": "The published SLACS spectroscopic comparison has no released Webb cutout or exact CADC footprint at either printed center. No labels transferred."
     },
     {
       "title": "Verify independent labels and sky separation",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Checked both published positions for a SLACS spectroscopic comparison",
+      "detail": "No exact CADC Webb product and no Dima v1 center within 10″ at either position. Both known COSMOS controls passed.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/SLACS-IFU-WEBB.md",
+      "at": "2026-12-07T09:29:50.595Z"
+    },
     {
       "title": "Verified six exact positions in the Canadian Webb archive",
       "detail": "All six valid metadata responses returned zero calibrated products at the printed coordinates. Known COSMOS control returned 515 image rows.",
@@ -50,12 +56,6 @@
       "detail": "Six historical inventories yielded five identical image hashes. Four were outside the catalogue's 3″ match list. No labels or splits changed.",
       "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-POOL-EXPOSURE.md",
       "at": "2026-12-07T05:18:33.188Z"
-    },
-    {
-      "title": "Verified the broader COWLS buffer on 20,000 exact Webb index entries",
-      "detail": "The original buffer still passes. The broader catalogue finds 41 files within 3″ and 2,824 within 30″. No images opened or labels changed.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-external-labels-v1/COWLS-POOL-MEMBERSHIP.md",
-      "at": "2026-12-07T04:19:20.713Z"
     }
   ],
   "coordinator_active": false,
@@ -598,6 +598,6 @@
       "detail": "Reviewed 14 scenes in four bands; six are apparently crowded and three remain indeterminate."
     }
   ],
-  "next_checkpoint_at": "2026-12-07T09:30:00.000Z",
-  "next_wake": "2026-12-07T09:30:00.000Z"
+  "next_checkpoint_at": "2026-12-07T10:30:00.000Z",
+  "next_wake": "2026-12-07T10:30:00.000Z"
 }

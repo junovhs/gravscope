@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 1:30 a.m. PST checkpoint — check Webb coverage for a published spectroscopic comparison
+- [SLACS IFU audit](docs/webb-external-labels-v1/SLACS-IFU-WEBB.md): the two papers report centers 0.364445″ apart for the same spectroscopically documented source. Both exact CADC footprint queries returned valid zero-product results; both positions had zero centers within 10″ among 614,015 Dima v1 records. The COSMOS controls passed.
+- The authors' other grade-X rows are not interchangeable with this case or with Webb negatives. No pixels opened, no labels or splits changed, no model fit or full-release scoring. Training remains blocked at 10 documented positives, zero verified negatives, and zero independently labeled final-test examples. No new verified GitHub instructions. Next checkpoint 2:30 a.m. PST.
+
 ## 2026-12-07, 12:30 a.m. PST checkpoint — verify Canadian Webb archive coverage
 - [CADC footprint audit](docs/webb-external-labels-v1/EUCLID-ROJAS-CADC.md): all six exact Euclid coordinates returned valid metadata with zero public calibrated JWST product footprints containing the printed point. The COSMOS control returned 521 calibrated product rows, 515 of them images; the wider 3′ searches returned no usable result.
 - This completes the exact-position check for these six, not a statement about other positions, private data or mask coverage. No science pixels, labels, split changes, fit or release scoring. No new verified GitHub instructions; next checkpoint 1:30 a.m. PST.

@@ -1,0 +1,47 @@
+{
+  "input_sha256": "ed7a66830d8f7edfa5d3eb6dd2ee3ec0648129ea2b2d57e4f6fc3d93e5555d40",
+  "metadata_only": true,
+  "pixels_opened": 0,
+  "results": [
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',178.791916667,62.622888889),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "SLACS_2008_table4",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "8d33df6565ace17df611b912ae524a805f6befbaaed7346b63fa484ea9bbdb17"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',178.792041667,62.622805556),p.position_bounds)=1",
+      "distinct_observations": 0,
+      "first_image_products": [],
+      "id": "SLACS_2007_table1",
+      "image_rows": 0,
+      "mode": "point",
+      "product_rows": 0,
+      "status": "complete",
+      "votable_sha256": "9310809e91104f3692243a621c098e114baae4d0c6cf5da00db2a0ca4fef52f4"
+    },
+    {
+      "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',150.100094000,2.297128000),p.position_bounds)=1",
+      "distinct_observations": 521,
+      "first_image_products": [
+        "jw05893019001_05201_00002_mirimage-CALIBRATED",
+        "jw05893019001_03201_00001_mirimage-CALIBRATED",
+        "jw05893019001_02201_00001_mirimage-CALIBRATED",
+        "jw05893019001_02201_00003_mirimage-CALIBRATED",
+        "jw05893019001_02201_00002_mirimage-CALIBRATED",
+        "jw05893019001_05201_00001_mirimage-CALIBRATED"
+      ],
+      "id": "COSMOS_control",
+      "image_rows": 515,
+      "mode": "point",
+      "product_rows": 521,
+      "status": "complete",
+      "votable_sha256": "a2dc8aef28743948c4bb1d37a9a3dba3702dfb3b7f162b4c39fa1e8d6aa05e82"
+    }
+  ]
+}
