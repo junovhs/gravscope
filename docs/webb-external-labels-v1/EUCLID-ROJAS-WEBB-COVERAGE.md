@@ -15,9 +15,11 @@ Compared the printed coordinates of all six to all **614,015** [Dima v1 Webb inp
 | `EUCLJ175811.62+664928.9` | 269.548440 | 66.824712 | 0.70 | 29.317048° |
 | `EUCLJ180240.36+662558.1` | 270.668199 | 66.432832 | 0.70 | 29.760472° |
 
-## Other Webb archive holdings: unresolved, not zero
+## Initial MAST and ESA archive searches: unresolved, not zero
 
 The first [MAST ObsCore](https://mast.stsci.edu/vo-tap/api/v0.1/caom/examples) request returned HTTP 400 for all targets and the control. Both a reduced-column ObsCore footprint query and a separate 0.15° [MAST CAOM cone](https://mast.stsci.edu/api/v0/_services.html) timed out on both target and control. The [ESA JWST archive TAP](https://jwst.esac.esa.int/archive/) returned HTTP 503 for all six targets and both controls. None of those searches provided a valid coverage verdict.
+
+A [later CADC exact-position check](EUCLID-ROJAS-CADC.md) did return valid results.
 
 These six published cases are different from the mixed set of 144 entries in Q1's [`unsuccess.zip`](https://zenodo.org/records/15025832). We did not download that bundle or use its membership to derive any labels. We did not determine the availability of Webb observations outside Dima v1, matched band coverage, pixel masks, or rendering compatibility. No Euclid disposition was transferred to a Webb input.
 

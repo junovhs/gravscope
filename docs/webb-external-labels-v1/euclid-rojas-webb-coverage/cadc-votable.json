@@ -1,0 +1,242 @@
+{
+  "initial_format_error": [
+    [
+      "EUCLJ180843.14+660735.6",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ180843.14+660735.6",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ180437.00+662706.1",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ180437.00+662706.1",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ180152.75+655455.5",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ180152.75+655455.5",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ174949.02+661347.5",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ174949.02+661347.5",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ175811.62+664928.9",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ175811.62+664928.9",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ180240.36+662558.1",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "EUCLJ180240.36+662558.1",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "COSMOS_control",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "COSMOS_control",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "PEARLS_NEPTDF_control",
+      "point",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ],
+    [
+      "PEARLS_NEPTDF_control",
+      "cone_3arcmin",
+      "HTTP Error 400: Bad Request",
+      "unknown format: CSV"
+    ]
+  ],
+  "first_votable": {
+    "input_sha256": "46cc1a3ac73ff031e95429494eda4a7ee68102e889b0962990830ea46275361d",
+    "metadata_only": true,
+    "pixels_opened": 0,
+    "results": [
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',272.179785,66.126567),p.position_bounds)=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ180843.14+660735.6",
+        "mode": "point",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',272.179785,66.126567,0.05))=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ180843.14+660735.6",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',271.154194,66.451702),p.position_bounds)=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ180437.00+662706.1",
+        "mode": "point",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',271.154194,66.451702,0.05))=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ180437.00+662706.1",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',270.469808,65.915421),p.position_bounds)=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ180152.75+655455.5",
+        "mode": "point",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',270.469808,65.915421,0.05))=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ180152.75+655455.5",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',267.454275,66.229872),p.position_bounds)=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ174949.02+661347.5",
+        "mode": "point",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',267.454275,66.229872,0.05))=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ174949.02+661347.5",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',269.548440,66.824712),p.position_bounds)=1",
+        "distinct_observations": 0,
+        "first_image_products": [],
+        "id": "EUCLJ175811.62+664928.9",
+        "image_rows": 0,
+        "mode": "point",
+        "product_rows": 0,
+        "status": "complete",
+        "votable_sha256": "fdaf249c575c06b8d2797599eb5b8059230845b6c156ca0fbd7c4595671d634f"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',269.548440,66.824712,0.05))=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ175811.62+664928.9",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',270.668199,66.432832),p.position_bounds)=1",
+        "distinct_observations": 0,
+        "first_image_products": [],
+        "id": "EUCLJ180240.36+662558.1",
+        "image_rows": 0,
+        "mode": "point",
+        "product_rows": 0,
+        "status": "complete",
+        "votable_sha256": "59c62f720453211a76fb5e5dca89b71715091d50670863368c76ec9cf6278f9f"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',270.668199,66.432832,0.05))=1",
+        "error": "The read operation timed out",
+        "id": "EUCLJ180240.36+662558.1",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',150.100094,2.297128),p.position_bounds)=1",
+        "distinct_observations": 521,
+        "first_image_products": [
+          "jw05893019001_05201_00002_mirimage-CALIBRATED",
+          "jw05893019001_03201_00001_mirimage-CALIBRATED",
+          "jw05893019001_02201_00001_mirimage-CALIBRATED",
+          "jw05893019001_02201_00003_mirimage-CALIBRATED",
+          "jw05893019001_02201_00002_mirimage-CALIBRATED",
+          "jw05893019001_05201_00001_mirimage-CALIBRATED"
+        ],
+        "id": "COSMOS_control",
+        "image_rows": 515,
+        "mode": "point",
+        "product_rows": 521,
+        "status": "complete",
+        "votable_sha256": "2fbc2c159e0f04415cf8b9303137269834537061705f2d32fe97906bf053bc8c"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',150.100094,2.297128,0.05))=1",
+        "error": "page limit or invalid VOTable data",
+        "id": "COSMOS_control",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND CONTAINS(POINT('ICRS',260.699567,65.822650),p.position_bounds)=1",
+        "distinct_observations": 64,
+        "first_image_products": [],
+        "id": "PEARLS_NEPTDF_control",
+        "image_rows": 0,
+        "mode": "point",
+        "product_rows": 64,
+        "status": "complete",
+        "votable_sha256": "cee071442de42fba49deefc01a7050247fd6fccad97cf435f933f3b373db55b5"
+      },
+      {
+        "adql": "SELECT TOP 4000 o.observationID,p.productID,p.calibrationLevel,p.dataProductType FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID WHERE o.collection='JWST' AND p.calibrationLevel>=2 AND INTERSECTS(p.position_bounds,CIRCLE('ICRS',260.699567,65.822650,0.05))=1",
+        "error": "The read operation timed out",
+        "id": "PEARLS_NEPTDF_control",
+        "mode": "cone_3arcmin",
+        "status": "query_error"
+      }
+    ]
+  }
+}

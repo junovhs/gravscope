@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 12:30 a.m. PST checkpoint — verify Canadian Webb archive coverage
+- [CADC footprint audit](docs/webb-external-labels-v1/EUCLID-ROJAS-CADC.md): all six exact Euclid coordinates returned valid metadata with zero public calibrated JWST product footprints containing the printed point. The COSMOS control returned 521 calibrated product rows, 515 of them images; the wider 3′ searches returned no usable result.
+- This completes the exact-position check for these six, not a statement about other positions, private data or mask coverage. No science pixels, labels, split changes, fit or release scoring. No new verified GitHub instructions; next checkpoint 1:30 a.m. PST.
+
 ## 2026-12-06, 11:30 p.m. PST checkpoint — check Webb coverage for individual Euclid rejections
 - [Rojas coverage audit](docs/webb-external-labels-v1/EUCLID-ROJAS-WEBB-COVERAGE.md): verified six published case-level rejections in final Table A.2 and the earlier consortium copy. No match within 10″ of any case among all 614,015 Dima v1 inputs; the nearest centers are 28.47°–30.38° away. The coordinate-join control recovered its exact input.
 - Broader Webb coverage remains unresolved: MAST returned HTTP 400 before the retry, then both MAST routes timed out; ESA TAP returned HTTP 503, including the controls. Error receipts are not no-coverage results. No pixels, labels, splits, fitting, or release scoring.
