@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T01:08:39.755Z",
+  "observed_at": "2026-12-08T01:21:49.990Z",
   "valid_until": "2026-12-08T01:50:00.000Z",
   "state": "working",
   "active_agents": 0,
@@ -22,8 +22,8 @@
     },
     {
       "title": "Round 2 active learning",
-      "state": "queued",
-      "detail": "Fit complete. Exact-release top-two recovery fell from 3/4 to 2/4; legacy stayed 1/6. Full rescore has not started yet."
+      "state": "working",
+      "detail": "Homebox verified the first 4,096 of 614,014 scores. The next batch is running; the contact sheet is pending."
     }
   ],
   "results": [
@@ -668,8 +668,8 @@
   "coordinator": {
     "state": "working",
     "valid_until": "2026-12-08T01:50:00.000Z",
-    "observed_at": "2026-12-08T01:08:39.755Z",
+    "observed_at": "2026-12-08T01:21:49.990Z",
     "next_wake": "2026-12-08T01:30:00.000Z",
-    "detail": "Round 2 fit and identical-control comparison completed. The full rescore is queued for dispatch."
+    "detail": "Monitoring the Homebox rescore. 4,096 scores verified; next batch running. No contact sheet yet."
   }
 }

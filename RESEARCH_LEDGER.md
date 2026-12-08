@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 5:21 p.m. PST — first Round 2 scores verified
+- Verified the first **4,096 of 614,014** scorable rows from the new checkpoint’s count receipt; the next scoring batch is running on Homebox. **609,918** remained at that receipt, not a live count. No Round 2 sheet yet. Next checkpoint **5:30 p.m. PST**.
+- On the fixed validation groups, both Round 2 top-two exact-release recoveries were in UDS; GOODS-S fell from rank 1 to 5 and Abell 2744 from 7 to 11. These ranks do not establish field-independent detection performance.
+- Owner disposition: #51 (COSMOS2015 519642) stays unresolved on the watchlist. #47, #65 and #09 are owner-designated optional hard negatives for a future Round 3 only; the #09 label is not independent spectroscopic proof. No new labels or changes to Round 2.
+
 ## 2026-12-07 evening PST — Round 2 fit and frozen-control comparison
 - [Round 2 fit receipt](docs/webb-production-v1/round2-fit-receipt.json): fitted 24 steps with the same initialization and 66 additional owner-reviewed rejects plus the original 64 background proxies. Four priority and five neutral entries were withheld. On the same 116 inputs, exact-release top-two recovery declined **3/4 → 2/4**; legacy remained **1/6 → 1/6**. Exact identities remained separate, but added negatives share survey fields with the exact-release controls. This is a fixed regression comparison, not a blind sensitivity estimate.
 - Logged these results before dispatch. The owner-requested score-only full rescan is exploratory; the initial model and contact sheet remain preserved.
