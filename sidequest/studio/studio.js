@@ -1,5 +1,6 @@
 import { drawMagnetism } from "./magnetism.js";
 import { makeGrade, paintPixel } from "./render.js?v=native-view-2";
+import { extractReferenceStatsFromFile, solveGradeMatch } from "./grade-match.js";
 import { importFits } from "./fits.js";
 import { collectDroppedFiles, collectPickedFiles, importLocalFolder } from "./folder-import.js";
 import { blendModes, defaultLayers, hybridChannels, makeHybridGrade, normalizeLayerOrder, paintHybrid, pigmentMode, xrayHybridChannels, makeWavelengthGrade, paintWavelength, wavelengthPalettes, wavelengthDefaults, visibility } from "./hybrid.js";
@@ -1426,6 +1427,70 @@ byId("grade-file").addEventListener("change", async () => {
     byId("history-status").textContent = "Grade loaded: " + file.name;
   } catch (error) {
     byId("history-status").textContent = "Could not load that grade. " + error.message;
+  }
+});
+
+byId("grade-match")?.addEventListener("click", () => byId("grade-match-file")?.click());
+byId("grade-match-file")?.addEventListener("change", async () => {
+  const file = byId("grade-match-file").files[0];
+  byId("grade-match-file").value = "";
+  if (!file || !planes || !dataset) return;
+  const statusEl = byId("history-status");
+  statusEl.textContent = "Matching grade to " + file.name + "…";
+  try {
+    const refStats = await extractReferenceStatsFromFile(file);
+    const totalPixels = dataset.width * dataset.height;
+    const pixelStride = Math.max(1, Math.floor(totalPixels / 3200));
+    const sampleCount = Math.ceil(totalPixels / pixelStride);
+    const sampleBuf = new Uint8ClampedArray(sampleCount * 4);
+    const current = values();
+    const layers = composite;
+    const mono = dataset.layers.length === 1;
+    const independentLuminance = dataset.luminanceLayer !== undefined;
+    const bounds = Object.fromEntries(
+      Object.values(definitions).flat().map(([id, , min, max]) => [id, { min, max }])
+    );
+
+    const renderSample = (cand) => {
+      if (dataset.hybrid) {
+        const grade = dataset.xray
+          ? makeWavelengthGrade(cand, layers, 2, layerOrder)
+          : makeHybridGrade(cand, layers, layerOrder);
+        const paint = dataset.xray ? paintWavelength : paintHybrid;
+        const stride = dataset.xray ? xrayHybridChannels : hybridChannels;
+        for (let s = 0, p = 0; p < totalPixels; s++, p += pixelStride) {
+          paint(sampleBuf, s * 4, planes, p * stride, grade, -1);
+        }
+      } else {
+        const grade = makeGrade(cand, dataset.skyStep);
+        const stride = independentLuminance ? 4 : 3;
+        for (let s = 0, p = 0; p < totalPixels; s++, p += pixelStride) {
+          const off = p * stride;
+          const light = independentLuminance ? planes[off + dataset.luminanceLayer] : undefined;
+          paintPixel(
+            sampleBuf, s * 4, grade, planes[off], planes[off + 1], planes[off + 2],
+            light, independentLuminance ? 0.022 : 0.0001, mono ? 0 : 1
+          );
+        }
+      }
+      return sampleBuf;
+    };
+
+    const { matchedSettings, beforeLoss, afterLoss } = solveGradeMatch({
+      refStats,
+      currentSettings: current,
+      renderSample,
+      bounds,
+      allowColor: !mono,
+    });
+    for (const [id, val] of Object.entries(matchedSettings)) {
+      if (controls[id]) controls[id].value = String(val);
+    }
+    render();
+    commit();
+    statusEl.textContent = `Matched grade to ${file.name} (delta ${beforeLoss.toFixed(1)} → ${afterLoss.toFixed(1)}; sliders live & undoable).`;
+  } catch (error) {
+    statusEl.textContent = "Could not match reference image. " + error.message;
   }
 });
 let pendingGrade = null;

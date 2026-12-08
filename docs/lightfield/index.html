@@ -4,26 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>Lightfield — Astrophotography Studio · Project Lookback</title>
-  <meta name="description" content="Lightfield: the browser astrophotography studio used to grade Project Lookback’s images. Multi-wavelength layers, gradient maps, masks and full edit history.">
-  <link rel="canonical" href="https://junovhs.github.io/gravscope/lightfield/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Project Lookback">
-  <meta property="og:title" content="Lightfield — Astrophotography Studio">
-  <meta property="og:description" content="Grade real Euclid, MeerKAT and Chandra data in your browser, starting from the grade behind our MRC 0600-399 image.">
-  <meta property="og:url" content="https://junovhs.github.io/gravscope/lightfield/">
-  <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="studio.css?v=web-8">
-  <script src="studio.js?v=web-8" type="module"></script>
+  <title>Lightfield — Astrophotography Studio</title>
+  <link rel="stylesheet" href="studio.css?v=gc-ps1-8k">
+  <script src="studio.js?v=gc-ps1-8k" type="module"></script>
 </head>
-<body data-data-root="data/" data-default-target="mrc-0600-399">
+<body>
   <header class="top">
-    <div class="brand"><span class="aperture" aria-hidden="true">✧</span><span>Lightfield<small>ASTROPHOTOGRAPHY STUDIO</small></span><a class="back-link" href="../">← Project Lookback</a></div>
+    <div class="brand"><span class="aperture" aria-hidden="true">✧</span><span>Lightfield<small>ASTROPHOTOGRAPHY STUDIO</small></span></div>
     <div class="top-actions">
       <select id="observations" aria-label="Observation">
-        <option value="mrc-0600-399">MRC 0600-399 · Abell 3376</option>
+        <option value="sombrero">Sombrero Galaxy</option>
+        <option value="eso300-014">ESO 300-014</option>
+        <option value="abell-3376">Abell 3376 · Double Relic</option>
+        <option value="abell-3376-52">Abell 3376 · 52′ Double Relic</option>
         <option value="abell-3376-60">Abell 3376 · 60′ Double Relic</option>
+        <option value="mrc-0600-399">Abell 3376 · MRC 0600-399</option>
         <option value="galactic-center-8k">Milky Way Galactic Center</option>
         <option value="local" hidden>Imported FITS</option>
       </select>
@@ -38,6 +33,8 @@
       <button id="grade-save" type="button" data-needs-image disabled title="Download this grade: sliders, gradients, layers and masks">Save grade</button>
       <button id="grade-load" type="button" data-needs-image disabled title="Open a .grade.json file">Load grade</button>
       <input id="grade-file" type="file" accept=".json,application/json" hidden>
+      <button id="grade-match" type="button" data-needs-image disabled title="Fit this observation's tone and color sliders to match a reference PNG/JPG image">Match ref</button>
+      <input id="grade-match-file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
       <button id="export" class="primary" data-needs-image disabled>Export PNG</button>
       <button id="export-native" class="primary" hidden>Export Native 8K PNG</button>
       <button id="save-tile-grade" hidden>Save Tile Grade</button>
