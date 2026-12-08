@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T01:30:48.273Z",
-  "valid_until": "2026-12-08T02:50:00.000Z",
+  "observed_at": "2026-12-08T02:31:55.142Z",
+  "valid_until": "2026-12-08T03:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -23,7 +23,7 @@
     {
       "title": "Round 2 active learning",
       "state": "working",
-      "detail": "Homebox verified 36,864 of 614,014 scores (6.0%). The next batch is running; the 75-image contact sheet is pending."
+      "detail": "Homebox verified 167,936 of 614,014 scores (27.4%). A metadata decode check stopped the next batch. A bounded restart was dispatched from saved scores; no contact sheet yet."
     }
   ],
   "results": [
@@ -663,13 +663,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-08T02:30:00.000Z",
-  "next_wake": "2026-12-08T02:30:00.000Z",
+  "next_checkpoint_at": "2026-12-08T03:30:00.000Z",
+  "next_wake": "2026-12-08T03:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "valid_until": "2026-12-08T02:50:00.000Z",
-    "observed_at": "2026-12-08T01:30:48.273Z",
-    "next_wake": "2026-12-08T02:30:00.000Z",
-    "detail": "Monitoring the Homebox rescore. 36,864 verified scores; next batch running. No Round 2 contact sheet yet."
+    "valid_until": "2026-12-08T03:50:00.000Z",
+    "observed_at": "2026-12-08T02:31:55.142Z",
+    "next_wake": "2026-12-08T03:30:00.000Z",
+    "detail": "Restarting from 167,936 verified scores after a metadata decode error. Model and input checks unchanged."
   }
 }
