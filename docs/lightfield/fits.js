@@ -6,8 +6,8 @@ const colors = ["#ef9990", "#97c8a1", "#91b6ec"];
 const channels = ["red", "green", "blue"];
 const decoder = new TextDecoder("ascii");
 
-async function bytesOf(file) {
-  if (file.size > LIMIT) throw new Error(file.name + " exceeds the 120 MiB import limit.");
+export async function readFitsBytes(file, limit = LIMIT) {
+  if (file.size > limit) throw new Error(file.name + " exceeds the " + Math.round(limit / (1024 * 1024)) + " MiB import limit.");
   if (!file.name.toLowerCase().endsWith(".gz")) return file.arrayBuffer();
   const reader = file.stream().pipeThrough(new DecompressionStream("gzip")).getReader();
   const chunks = [];
@@ -17,13 +17,17 @@ async function bytesOf(file) {
       const { done, value } = await reader.read();
       if (done) break;
       size += value.length;
-      if (size > LIMIT) throw new Error(file.name + " expands beyond the 120 MiB import limit.");
+      if (size > limit) throw new Error(file.name + " expands beyond the " + Math.round(limit / (1024 * 1024)) + " MiB import limit.");
       chunks.push(value);
     }
   } finally {
     await reader.cancel();
   }
   return new Blob(chunks).arrayBuffer();
+}
+
+async function bytesOf(file) {
+  return readFitsBytes(file, LIMIT);
 }
 
 function readHeader(buffer, offset) {
@@ -80,6 +84,15 @@ function sample(view, image, at) {
     case -64: value = view.getFloat64(byte); break;
   }
   return header.BITPIX > 0 && value === header.BLANK ? NaN : value * (header.BSCALE ?? 1) + (header.BZERO ?? 0);
+}
+
+export function parseFitsPrimary(buffer) {
+  const images = imageHdus(buffer);
+  const image = images.find(({ header }) => header.EXTNAME === "SCI")
+    ?? images.find(({ header }) => !header.XTENSION);
+  if (!image) throw new Error("Choose a 2D primary FITS image or a file with a SCI image extension.");
+  const view = new DataView(buffer);
+  return { image, view, sampleAt: (at) => sample(view, image, at) };
 }
 
 async function readPlane(file) {

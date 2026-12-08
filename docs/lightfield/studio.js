@@ -1,14 +1,15 @@
 import { drawMagnetism } from "./magnetism.js";
 import { makeGrade, paintPixel } from "./render.js?v=native-view-2";
 import { importFits } from "./fits.js";
+import { collectDroppedFiles, collectPickedFiles, importLocalFolder } from "./folder-import.js";
 import { blendModes, defaultLayers, hybridChannels, makeHybridGrade, normalizeLayerOrder, paintHybrid, pigmentMode, xrayHybridChannels, makeWavelengthGrade, paintWavelength, wavelengthPalettes, wavelengthDefaults, visibility } from "./hybrid.js";
 import { loadLayers, loadEditHistory, saveEditHistory, stamp } from "./masks.js";
 import { editableStops, mountGradientEditor } from "./gradient-editor.js";
 import { recordEdit } from "./edit-history.js";
 import { attachHistogram } from "./histogram.js";
 import { gradientLibraryKey, gradientRecord, importGradient, readGradientLibrary } from "./gradient-files.js";
-import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-2";
-import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=native-view-2";
+import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-3";
+import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=native-view-3";
 import { signatureGeometry, signatureSVG } from "./credit.js?v=credit-1";
 import { creditRaster, rasterFormats, signatureSource } from "./credit-export.js?v=credit-1";
 import { mountCreditPanel } from "./credit-panel.js?v=credit-format-1";
@@ -482,9 +483,10 @@ function syncExportLabels() {
   const nativeAvailable = canRenderNative();
   const { credit, rasterFormat } = creditPanel.state();
   const label = rasterFormats[rasterFormat].label;
+  const nativeK = dataset.parent_pixels ? Math.round(Math.max(...dataset.parent_pixels) / 1000) + "K" : "8K";
   byId("export-native").hidden = !nativeAvailable;
   byId("export-native").disabled = exportingNative;
-  byId("export-native").textContent = dataset.xray ? "Export Native 6K " + label : "Export 8K " + label;
+  byId("export-native").textContent = (dataset.xray ? `Export Native ${nativeK} ` : `Export ${nativeK} `) + label;
   byId("export").textContent = (dataset.parent_pixels && !dataset.previewOnly ? "Export Preview " : "Export ") + label;
   byId("save-tile-grade").hidden = !dataset.hybrid && !credit;
   byId("save-tile-grade").textContent = dataset.hybrid ? "Save Tile Grade" : "Save Grade";
@@ -959,7 +961,9 @@ byId("save-tile-grade").addEventListener("click", () => {
   downloadBlob(new Blob([JSON.stringify(config)], { type: "application/json" }), dataset.slug + "-tile-grade.json");
 });
 
-const readNativeBytes = path => asset(path, { cache: "no-cache" }).then(response => response.arrayBuffer());
+const readNativeBytes = path => (key === "local" && localObservation?.readBytes)
+  ? localObservation.readBytes(path)
+  : asset(path, { cache: "no-cache" }).then(response => response.arrayBuffer());
 
 function currentNativeRender(readBytes, snapshotMasks = false) {
   return nativeRender({
@@ -1006,6 +1010,19 @@ byId("export-native").addEventListener("click", async () => {
       status.textContent = "Rendering native · " + Math.round(100 * row / frame.height) + "%";
       draw(row, count, await frame.render(row, count));
       await new Promise(resolve => setTimeout(resolve, 0));
+    }
+    if (frame.magnetic && frame.selected < 0) {
+      status.textContent = "Drawing native magnetic field…";
+      await new Promise(resolve => setTimeout(resolve, 0));
+      const ctx = output.getContext("2d");
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.translate(output.width / 2, output.height / 2);
+      ctx.rotate(frame.turns * Math.PI / 2);
+      if (frame.mirrored) ctx.scale(-1, 1);
+      ctx.translate(-frame.width / 2, -frame.height / 2);
+      drawMagnetism(ctx, frame.magnetic, frame.settings, frame.width, frame.height);
+      ctx.restore();
     }
     status.textContent = "Encoding native " + format.label + "…";
     const blob = await creditRaster(output, options);
@@ -1241,7 +1258,7 @@ function activate(next, { metadata, pixels, patch, savedComposite, startingGrade
   repairs = patch;
   byId("cleanup").hidden = !repairs;
   base = { ...defaults, detail: dataset.balancedDetail ?? defaults.detail,
-    ...(dataset.xray ? startingGrade.settings : {}) };
+    ...(dataset.xray && startingGrade?.settings ? startingGrade.settings : {}) };
   delete base.xrayHue;
   delete base.xrayOpacity;
   baselines = {
@@ -1392,7 +1409,7 @@ byId("grade-file").addEventListener("change", async () => {
   if (!file) return;
   try {
     const doc = JSON.parse(await file.text());
-    if (doc.target && doc.target !== key && [...picker.options].some((o) => o.value === doc.target && !o.disabled)) {
+    if (doc.target && doc.target !== key && doc.target !== dataset?.slug && [...picker.options].some((o) => o.value === doc.target && !o.disabled)) {
       pendingGrade = doc;
       picker.value = doc.target;
       await choose(doc.target);
@@ -1488,6 +1505,86 @@ form.addEventListener("submit", async (event) => {
   } finally {
     submit.disabled = false;
   }
+});
+
+async function openLocalFiles({ files, rootName }) {
+  const token = ++request;
+  const loading = byId("loading");
+  stage.setAttribute("aria-busy", "true");
+  loading.textContent = "Inspecting local folder…";
+  loading.hidden = false;
+  try {
+    const result = await importLocalFolder(files, rootName, {
+      readRepairs,
+      onProgress: (text) => { if (request === token) loading.textContent = text; },
+    });
+    if (request !== token) return;
+    if (result.kind === "grade") {
+      loading.hidden = true;
+      stage.setAttribute("aria-busy", "false");
+      if (result.doc.target && result.doc.target !== key && result.doc.target !== dataset?.slug &&
+          [...picker.options].some((o) => o.value === result.doc.target && !o.disabled)) {
+        pendingGrade = result.doc;
+        picker.value = result.doc.target;
+        await choose(result.doc.target);
+      } else {
+        applyGradeDocument(result.doc);
+      }
+      byId("history-status").textContent = "Grade loaded: " + result.file.name;
+      return;
+    }
+    histories.delete("local");
+    localObservation = result.observation;
+    const localOption = picker.querySelector('[value="local"]');
+    localOption.textContent = "Local · " + result.label;
+    localOption.hidden = false;
+    picker.value = "local";
+    activate("local", result.observation);
+    if (result.observation.publishedGrade) applyGradeDocument(result.observation.publishedGrade);
+    byId("history-status").textContent = result.observation.readBytes
+      ? "Local folder loaded (native full-res export enabled)."
+      : "Local folder loaded.";
+  } catch (error) {
+    if (request !== token) return;
+    stage.setAttribute("aria-busy", "false");
+    loading.textContent = "Could not open local folder. " + error.message;
+  }
+}
+
+const folderInput = byId("folder-input");
+byId("open-folder")?.addEventListener("click", () => folderInput?.click());
+folderInput?.addEventListener("change", async () => {
+  const picked = collectPickedFiles(folderInput.files);
+  folderInput.value = "";
+  if (picked.files.size) await openLocalFiles(picked);
+});
+
+const dropOverlay = byId("drop-overlay");
+let dragDepth = 0;
+const hasFiles = (event) => [...(event.dataTransfer?.types ?? [])].includes("Files");
+window.addEventListener("dragenter", (event) => {
+  if (!hasFiles(event)) return;
+  event.preventDefault();
+  dragDepth++;
+  if (dropOverlay) dropOverlay.hidden = false;
+});
+window.addEventListener("dragover", (event) => {
+  if (!hasFiles(event)) return;
+  event.preventDefault();
+  if (event.dataTransfer) event.dataTransfer.dropEffect = "copy";
+});
+window.addEventListener("dragleave", (event) => {
+  if (!hasFiles(event)) return;
+  dragDepth = Math.max(0, dragDepth - 1);
+  if (dragDepth === 0 && dropOverlay) dropOverlay.hidden = true;
+});
+window.addEventListener("drop", async (event) => {
+  if (!hasFiles(event)) return;
+  event.preventDefault();
+  dragDepth = 0;
+  if (dropOverlay) dropOverlay.hidden = true;
+  const dropped = await collectDroppedFiles(event.dataTransfer);
+  if (dropped.files.size) await openLocalFiles(dropped);
 });
 
 const initialTarget = document.body.dataset.fixedTarget

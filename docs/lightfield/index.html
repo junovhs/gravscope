@@ -14,8 +14,8 @@
   <meta property="og:url" content="https://junovhs.github.io/gravscope/lightfield/">
   <meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/mrc-0600-399/complete-1536.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="studio.css?v=web-5">
-  <script src="studio.js?v=web-6" type="module"></script>
+  <link rel="stylesheet" href="studio.css?v=web-7">
+  <script src="studio.js?v=web-7" type="module"></script>
 </head>
 <body data-data-root="data/" data-default-target="mrc-0600-399">
   <header class="top">
@@ -27,6 +27,8 @@
         <option value="galactic-center-8k">Milky Way Galactic Center</option>
         <option value="local" hidden>Imported FITS</option>
       </select>
+      <button id="open-folder" type="button" title="Open a local Lightfield folder (or drag and drop a folder anywhere on this page)">Open Folder</button>
+      <input id="folder-input" type="file" webkitdirectory multiple hidden>
       <button id="open-fits">Open FITS</button>
       <div class="history-actions" aria-label="Edit history">
         <button id="undo" type="button" disabled title="Undo (Ctrl or Command + Z)">Undo</button>
@@ -253,5 +255,11 @@
       <div class="dialog-actions"><button id="cancel-import" type="button">Cancel</button><button class="primary" type="submit">Load layers</button></div>
     </form>
   </dialog>
+  <div id="drop-overlay" hidden>
+    <div class="drop-card">
+      <strong>Drop local Lightfield folder</strong>
+      <span>Supports studio folders (with 8K strips), lightfield.project.v1 FITS bundles, FITS files, or .grade.json</span>
+    </div>
+  </div>
 </body>
 </html>

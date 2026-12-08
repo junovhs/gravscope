@@ -1,14 +1,15 @@
 import { drawMagnetism } from "./magnetism.js";
 import { makeGrade, paintPixel } from "./render.js?v=native-view-2";
 import { importFits } from "./fits.js";
+import { collectDroppedFiles, collectPickedFiles, importLocalFolder } from "./folder-import.js";
 import { blendModes, defaultLayers, hybridChannels, makeHybridGrade, normalizeLayerOrder, paintHybrid, pigmentMode, xrayHybridChannels, makeWavelengthGrade, paintWavelength, wavelengthPalettes, wavelengthDefaults, visibility } from "./hybrid.js";
 import { loadLayers, loadEditHistory, saveEditHistory, stamp } from "./masks.js";
 import { editableStops, mountGradientEditor } from "./gradient-editor.js";
 import { recordEdit } from "./edit-history.js";
 import { attachHistogram } from "./histogram.js";
 import { gradientLibraryKey, gradientRecord, importGradient, readGradientLibrary } from "./gradient-files.js";
-import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-2";
-import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=native-view-2";
+import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-3";
+import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=native-view-3";
 import { signatureGeometry, signatureSVG } from "./credit.js?v=credit-1";
 import { creditRaster, rasterFormats, signatureSource } from "./credit-export.js?v=credit-1";
 import { mountCreditPanel } from "./credit-panel.js?v=credit-format-1";
@@ -23,6 +24,8 @@ const histogram = byId("histogram");
 const context = canvas.getContext("2d");
 const scratch = document.createElement("canvas");
 const scratchContext = scratch.getContext("2d");
+const scratchRaster = document.createElement("canvas");
+const scratchRasterContext = scratchRaster.getContext("2d");
 const presetButtons = [...document.querySelectorAll("[data-preset]")];
 const tabs = [...document.querySelectorAll("[data-panel]")];
 const controls = {};
@@ -41,12 +44,26 @@ let openLayer = null;
 let history;
 const gradientRadioControls = ["radioGamma", "radioSpine", "radioSaturation"];
 const magneticDefaults = {
-  magneticVisible: true, magneticColor: "#ffdfae", magneticDashed: false, magneticArrows: false,
+  magneticVisible: true,
+  magneticColorMode: "intensity",
+  magneticColor: "#ffdca8",
+  magneticIntLow: "#b86b2a",
+  magneticIntMid: "#ffd28a",
+  magneticIntHigh: "#fff7e6",
+  magneticAnglePar: "#ffcb74",
+  magneticAnglePerp: "#e3b5ff",
+  magneticIntensityShading: true,
+  magneticDashed: false,
+  magneticArrows: false,
 };
 const definitions = {
   magnetism: [
     ["magneticOpacity", "Line opacity", 0, 100, 82, "Adjust the strength of the magnetic field overlay."],
-    ["magneticThickness", "Line thickness", 1, 24, 5.5, "Set thickness in pixels on the 8K source grid."],
+    ["magneticThickness", "Line thickness", 1, 24, 4.0, "Set core filament thickness in pixels on the 8K source grid."],
+    ["magneticTaper", "Taper", 0, 100, 65, "Physically narrow filament ends into organic needle points."],
+    ["magneticGlow", "Glow", 0, 100, 65, "Adjust additive Gaussian energy halo around the magnetic filaments."],
+    ["magneticThreshold", "Intensity threshold", 0, 95, 0, "Hide fainter filaments below this real FIREPLACE polarized-intensity level."],
+    ["magneticDensity", "Line density", 10, 100, 100, "Thin out how many magnetic streamlines are shown across the field."],
     ["magneticDashLength", "Dash length", 6, 160, 28, "Set the length of dashes in source pixels."],
   ],
   xray: [
@@ -150,12 +167,23 @@ function buildControls() {
   }
 }
 buildControls();
+function syncMagneticModeUI() {
+  const mode = byId("magneticColorMode")?.value || "intensity";
+  byId("mag-stops-solid").hidden = mode !== "solid";
+  byId("mag-stops-intensity").hidden = mode !== "intensity";
+  byId("mag-stops-angle").hidden = mode !== "plane-angle";
+}
+
 for (const id of Object.keys(magneticDefaults)) {
-  byId(id).addEventListener("input", () => {
+  const el = byId(id);
+  const handler = () => {
+    if (id === "magneticColorMode") syncMagneticModeUI();
     comparing = false;
     selected = -1;
     schedule();
-  });
+  };
+  el.addEventListener("input", handler);
+  if (el.tagName === "SELECT") el.addEventListener("change", handler);
 }
 const wavelengthPalette = byId("wavelength-palette");
 const gradientStatus = byId("gradient-status");
@@ -298,8 +326,10 @@ function assign(settings) {
   for (const [id, initial] of Object.entries(magneticDefaults)) {
     const control = byId(id);
     if (control.type === "checkbox") control.checked = settings[id] ?? initial;
+    else if (control.tagName === "SELECT") control.value = ["solid", "intensity", "plane-angle"].includes(settings[id]) ? settings[id] : initial;
     else control.value = /^#[0-9a-f]{6}$/i.test(settings[id]) ? settings[id] : initial;
   }
+  syncMagneticModeUI();
   activeGradient = Number(wavelengthPalette.value) || 1;
   wavelengthPalette.value = activeGradient;
 }
@@ -435,7 +465,7 @@ document.addEventListener("click",event=>{
 });
 
 function syncControls(settings) {
-  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
+  const suffix = { magneticOpacity:"%", magneticThickness:" px", magneticTaper:"%", magneticGlow:"%", magneticThreshold:"%", magneticDensity:"%", magneticDashLength:" px", radioSaturation:"%", xraySaturation:"%", opticalHighlightStrength:"%", opticalHighlightThreshold:"%" };
   for (const [id, value] of Object.entries(settings)) {
     const output = byId(id + "-value");
     if (output) output.value = id === "exposure" ? (value / 10).toFixed(1) + " EV"
@@ -453,9 +483,10 @@ function syncExportLabels() {
   const nativeAvailable = canRenderNative();
   const { credit, rasterFormat } = creditPanel.state();
   const label = rasterFormats[rasterFormat].label;
+  const nativeK = dataset.parent_pixels ? Math.round(Math.max(...dataset.parent_pixels) / 1000) + "K" : "8K";
   byId("export-native").hidden = !nativeAvailable;
   byId("export-native").disabled = exportingNative;
-  byId("export-native").textContent = dataset.xray ? "Export Native 6K " + label : "Export 8K " + label;
+  byId("export-native").textContent = (dataset.xray ? `Export Native ${nativeK} ` : `Export ${nativeK} `) + label;
   byId("export").textContent = (dataset.parent_pixels && !dataset.previewOnly ? "Export Preview " : "Export ") + label;
   byId("save-tile-grade").hidden = !dataset.hybrid && !credit;
   byId("save-tile-grade").textContent = dataset.hybrid ? "Save Tile Grade" : "Save Grade";
@@ -542,9 +573,39 @@ function updateGuides() {
   overlay.style.height = image.height * scale + "px";
 }
 
+function nativeCropDimensions() {
+  if (!dataset) return [1200, 675];
+  if (dataset.parent_pixels) return dataset.parent_pixels;
+  if (dataset.magnetic?.width && dataset.magnetic?.height) {
+    return [dataset.magnetic.width, dataset.magnetic.height];
+  }
+  return [dataset.width * 3, dataset.height * 3];
+}
+
 function refreshNativeView() {
-  if (zoomed && canRenderNative()) nativePreview.show(currentNativeRender(previewBytes));
-  else nativePreview.hide();
+  if (!zoomed || !dataset) {
+    nativePreview.hide();
+    return;
+  }
+  if (canRenderNative()) {
+    const frame = currentNativeRender(previewBytes);
+    frame.magnetic = dataset.magnetic;
+    frame.settings = renderSettings();
+    frame.selected = selected;
+    nativePreview.show(frame);
+  } else {
+    const [width, height] = nativeCropDimensions();
+    nativePreview.showCrop({
+      width,
+      height,
+      turns,
+      mirrored,
+      raster: scratchRaster,
+      magnetic: dataset.magnetic,
+      settings: renderSettings(),
+      selected,
+    });
+  }
 }
 
 function render() {
@@ -567,6 +628,11 @@ function render() {
       else paint(out, j, planes, i, grade, selected);
     }
     scratchContext.putImageData(frame, 0, 0);
+    if (scratchRaster.width !== dataset.width || scratchRaster.height !== dataset.height) {
+      scratchRaster.width = dataset.width;
+      scratchRaster.height = dataset.height;
+    }
+    scratchRasterContext.putImageData(frame, 0, 0);
     if (dataset.magnetic && selected < 0) {
       drawMagnetism(scratchContext, dataset.magnetic, settings, dataset.width, dataset.height);
     }
@@ -594,6 +660,11 @@ function render() {
     if (selected < 0) out[j+3] *= visibility(layers[0], j/4);
   }
   scratchContext.putImageData(frame, 0, 0);
+  if (scratchRaster.width !== dataset.width || scratchRaster.height !== dataset.height) {
+    scratchRaster.width = dataset.width;
+    scratchRaster.height = dataset.height;
+  }
+  scratchRasterContext.putImageData(frame, 0, 0);
   drawOrientation();
   updateHistogram(out);
 }
@@ -611,7 +682,6 @@ function setZoom(actual) {
   byId("fit").setAttribute("aria-pressed", !actual);
   byId("actual").setAttribute("aria-pressed", actual);
   refreshNativeView();
-  if (actual && !canRenderNative()) stage.scrollTo(Math.max(0, (canvas.width - stage.clientWidth) / 2), Math.max(0, (canvas.height - stage.clientHeight) / 2));
   updateCreditPreview();
   updateGuides();
 }
@@ -740,10 +810,22 @@ function setPainting(on) {
 function brushPoint(event) {
   const image = displayedCanvas();
   const rect = image.getBoundingClientRect();
-  const scale = Math.min(rect.width / image.width, rect.height / image.height);
-  const [width, height] = image === nativeCanvas ? dataset.parent_pixels : [dataset.width, dataset.height];
-  const dx = (event.clientX - rect.left - rect.width / 2) / scale;
-  const dy = (event.clientY - rect.top - rect.height / 2) / scale;
+  const isCrop = stage.classList.contains("crop-view") && image === nativeCanvas;
+  const [width, height] = image === nativeCanvas ? nativeCropDimensions() : [dataset.width, dataset.height];
+  let scale, dx, dy;
+  if (isCrop) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const odd = turns % 2 === 1;
+    const fullW = odd ? height : width;
+    const fullH = odd ? width : height;
+    scale = 1 / dpr;
+    dx = (stage.scrollLeft + event.clientX - rect.left) * dpr - fullW / 2;
+    dy = (stage.scrollTop + event.clientY - rect.top) * dpr - fullH / 2;
+  } else {
+    scale = Math.min(rect.width / image.width, rect.height / image.height);
+    dx = (event.clientX - rect.left - rect.width / 2) / scale;
+    dy = (event.clientY - rect.top - rect.height / 2) / scale;
+  }
   const x = [dx, dy, -dx, -dy][turns] * (mirrored ? -1 : 1) * dataset.width / width + dataset.width / 2 - 0.5;
   const y = [dy, -dx, -dy, dx][turns] * dataset.height / height + dataset.height / 2 - 0.5;
   if (x < -0.5 || x >= dataset.width - 0.5 || y < -0.5 || y >= dataset.height - 0.5) {
@@ -879,7 +961,9 @@ byId("save-tile-grade").addEventListener("click", () => {
   downloadBlob(new Blob([JSON.stringify(config)], { type: "application/json" }), dataset.slug + "-tile-grade.json");
 });
 
-const readNativeBytes = path => asset(path, { cache: "no-cache" }).then(response => response.arrayBuffer());
+const readNativeBytes = path => (key === "local" && localObservation?.readBytes)
+  ? localObservation.readBytes(path)
+  : asset(path, { cache: "no-cache" }).then(response => response.arrayBuffer());
 
 function currentNativeRender(readBytes, snapshotMasks = false) {
   return nativeRender({
@@ -926,6 +1010,19 @@ byId("export-native").addEventListener("click", async () => {
       status.textContent = "Rendering native · " + Math.round(100 * row / frame.height) + "%";
       draw(row, count, await frame.render(row, count));
       await new Promise(resolve => setTimeout(resolve, 0));
+    }
+    if (frame.magnetic && frame.selected < 0) {
+      status.textContent = "Drawing native magnetic field…";
+      await new Promise(resolve => setTimeout(resolve, 0));
+      const ctx = output.getContext("2d");
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.translate(output.width / 2, output.height / 2);
+      ctx.rotate(frame.turns * Math.PI / 2);
+      if (frame.mirrored) ctx.scale(-1, 1);
+      ctx.translate(-frame.width / 2, -frame.height / 2);
+      drawMagnetism(ctx, frame.magnetic, frame.settings, frame.width, frame.height);
+      ctx.restore();
     }
     status.textContent = "Encoding native " + format.label + "…";
     const blob = await creditRaster(output, options);
@@ -1161,7 +1258,7 @@ function activate(next, { metadata, pixels, patch, savedComposite, startingGrade
   repairs = patch;
   byId("cleanup").hidden = !repairs;
   base = { ...defaults, detail: dataset.balancedDetail ?? defaults.detail,
-    ...(dataset.xray ? startingGrade.settings : {}) };
+    ...(dataset.xray && startingGrade?.settings ? startingGrade.settings : {}) };
   delete base.xrayHue;
   delete base.xrayOpacity;
   baselines = {
@@ -1312,7 +1409,7 @@ byId("grade-file").addEventListener("change", async () => {
   if (!file) return;
   try {
     const doc = JSON.parse(await file.text());
-    if (doc.target && doc.target !== key && [...picker.options].some((o) => o.value === doc.target && !o.disabled)) {
+    if (doc.target && doc.target !== key && doc.target !== dataset?.slug && [...picker.options].some((o) => o.value === doc.target && !o.disabled)) {
       pendingGrade = doc;
       picker.value = doc.target;
       await choose(doc.target);
@@ -1408,6 +1505,86 @@ form.addEventListener("submit", async (event) => {
   } finally {
     submit.disabled = false;
   }
+});
+
+async function openLocalFiles({ files, rootName }) {
+  const token = ++request;
+  const loading = byId("loading");
+  stage.setAttribute("aria-busy", "true");
+  loading.textContent = "Inspecting local folder…";
+  loading.hidden = false;
+  try {
+    const result = await importLocalFolder(files, rootName, {
+      readRepairs,
+      onProgress: (text) => { if (request === token) loading.textContent = text; },
+    });
+    if (request !== token) return;
+    if (result.kind === "grade") {
+      loading.hidden = true;
+      stage.setAttribute("aria-busy", "false");
+      if (result.doc.target && result.doc.target !== key && result.doc.target !== dataset?.slug &&
+          [...picker.options].some((o) => o.value === result.doc.target && !o.disabled)) {
+        pendingGrade = result.doc;
+        picker.value = result.doc.target;
+        await choose(result.doc.target);
+      } else {
+        applyGradeDocument(result.doc);
+      }
+      byId("history-status").textContent = "Grade loaded: " + result.file.name;
+      return;
+    }
+    histories.delete("local");
+    localObservation = result.observation;
+    const localOption = picker.querySelector('[value="local"]');
+    localOption.textContent = "Local · " + result.label;
+    localOption.hidden = false;
+    picker.value = "local";
+    activate("local", result.observation);
+    if (result.observation.publishedGrade) applyGradeDocument(result.observation.publishedGrade);
+    byId("history-status").textContent = result.observation.readBytes
+      ? "Local folder loaded (native full-res export enabled)."
+      : "Local folder loaded.";
+  } catch (error) {
+    if (request !== token) return;
+    stage.setAttribute("aria-busy", "false");
+    loading.textContent = "Could not open local folder. " + error.message;
+  }
+}
+
+const folderInput = byId("folder-input");
+byId("open-folder")?.addEventListener("click", () => folderInput?.click());
+folderInput?.addEventListener("change", async () => {
+  const picked = collectPickedFiles(folderInput.files);
+  folderInput.value = "";
+  if (picked.files.size) await openLocalFiles(picked);
+});
+
+const dropOverlay = byId("drop-overlay");
+let dragDepth = 0;
+const hasFiles = (event) => [...(event.dataTransfer?.types ?? [])].includes("Files");
+window.addEventListener("dragenter", (event) => {
+  if (!hasFiles(event)) return;
+  event.preventDefault();
+  dragDepth++;
+  if (dropOverlay) dropOverlay.hidden = false;
+});
+window.addEventListener("dragover", (event) => {
+  if (!hasFiles(event)) return;
+  event.preventDefault();
+  if (event.dataTransfer) event.dataTransfer.dropEffect = "copy";
+});
+window.addEventListener("dragleave", (event) => {
+  if (!hasFiles(event)) return;
+  dragDepth = Math.max(0, dragDepth - 1);
+  if (dragDepth === 0 && dropOverlay) dropOverlay.hidden = true;
+});
+window.addEventListener("drop", async (event) => {
+  if (!hasFiles(event)) return;
+  event.preventDefault();
+  dragDepth = 0;
+  if (dropOverlay) dropOverlay.hidden = true;
+  const dropped = await collectDroppedFiles(event.dataTransfer);
+  if (dropped.files.size) await openLocalFiles(dropped);
 });
 
 const initialTarget = document.body.dataset.fixedTarget

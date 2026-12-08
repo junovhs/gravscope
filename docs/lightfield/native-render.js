@@ -7,7 +7,8 @@ export function nativeRender({ metadata, folder, settings, layers, layerOrder, s
   const [width, height] = metadata.parent_pixels;
   const clean = cleanup && selected < 0;
   const regionLayers = (row, count) => exportMasks(layers, metadata.width, metadata.height, width, height, row, count);
-  const frame = { width, height, turns, mirrored, stripRows: metadata.stripRows ?? 128 };
+  const frame = { width, height, turns, mirrored, stripRows: metadata.stripRows ?? 128,
+    magnetic: metadata.magnetic, settings, selected };
   if (metadata.hybrid) {
     const grade = metadata.xray ? makeWavelengthGrade(settings, layers, 2, layerOrder) : makeHybridGrade(settings, layers, layerOrder);
     const paint = metadata.xray ? paintWavelength : paintHybrid;
