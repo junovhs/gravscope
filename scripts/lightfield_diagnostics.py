@@ -31,7 +31,8 @@ def build_palette_strip(im_rgb: Image.Image, title: str, ref_im: Image.Image | N
     if ref_im is not None:
         items.append(("Reference Image", ref_im))
 
-    W, row_h = 1280, 166
+    W, row_h = 1280, 224
+    bar_w = W - 40
     canvas = Image.new("RGB", (W, len(items) * row_h + 16), (16, 18, 24))
     draw = ImageDraw.Draw(canvas)
     try:
@@ -55,14 +56,28 @@ def build_palette_strip(im_rgb: Image.Image, title: str, ref_im: Image.Image | N
         sw.sort(key=lambda x: x[0])
 
         y0 = 12 + r_idx * row_h
-        draw.text((20, y0), label, fill=(235, 240, 248), font=fb)
-        sw_w = (W - 40) // 16
+        draw.text((20, y0), f"{label}  (Top bar: proportional area share · Bottom: 16 swatches)", fill=(235, 240, 248), font=fb)
+
+        # 1) Proportional spatial color bar (width directly proportional to pixel area share!)
+        cx = 20.0
+        for i, (lum, frac, c) in enumerate(sw):
+            nx = 20.0 + bar_w if i == len(sw) - 1 else cx + frac * bar_w
+            x_start, x_end = int(round(cx)), max(int(round(cx)) + 1, int(round(nx)))
+            draw.rectangle([x_start, y0 + 30, x_end, y0 + 104], fill=c)
+            # Subtle divider hairlines between proportional segments
+            if i > 0:
+                draw.line([(x_start, y0 + 30), (x_start, y0 + 104)], fill=(22, 25, 32), width=1)
+            cx = nx
+        draw.rectangle([20, y0 + 30, 20 + bar_w, y0 + 104], outline=(60, 66, 78))
+
+        # 2) Individual labeled swatches underneath for crisp hex & percentage readout
+        sw_w = bar_w // 16
         for i, (lum, frac, c) in enumerate(sw):
             x0 = 20 + i * sw_w
-            draw.rectangle([x0, y0 + 30, x0 + sw_w - 4, y0 + 112], fill=c, outline=(45, 50, 60))
+            draw.rectangle([x0, y0 + 114, x0 + sw_w - 4, y0 + 166], fill=c, outline=(45, 50, 60))
             hx = "#%02x%02x%02x" % c
-            draw.text((x0 + 2, y0 + 116), hx, fill=(195, 202, 214), font=fs)
-            draw.text((x0 + 2, y0 + 132), f"{100*frac:4.1f}%", fill=(140, 150, 165), font=fs)
+            draw.text((x0 + 2, y0 + 170), hx, fill=(195, 202, 214), font=fs)
+            draw.text((x0 + 2, y0 + 186), f"{100*frac:4.1f}%", fill=(140, 150, 165), font=fs)
             if r_idx == 0:
                 primary_swatches.append({"hex": hx, "pct": round(100 * frac, 2), "lum": round(lum, 1)})
 
