@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T00:22:02.117Z",
-  "valid_until": "2026-12-08T00:50:00.000Z",
-  "state": "complete",
-  "active_agents": 0,
+  "observed_at": "2026-12-08T00:58:55.575Z",
+  "valid_until": "2026-12-08T01:50:00.000Z",
+  "state": "working",
+  "active_agents": 4,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,17 +16,23 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Score the full Webb release on Linux",
-      "state": "complete",
-      "detail": "All 614,014 usable cutouts scored; one malformed release PNG accounted for separately."
+      "title": "Four-object native follow-up",
+      "state": "working",
+      "detail": "Checking original short- and long-wave Webb filters against published spectra, photometry and source identifications."
     },
     {
-      "title": "Owner review of the ranked Webb contact sheet",
+      "title": "Round 2 active learning",
       "state": "queued",
-      "detail": "75 authentic cutouts delivered privately. Rankings are exploratory; no objects classified or claimed as discoveries."
+      "detail": "Owner-provided hard negatives; same validation groups. Starts after the native-data follow-up."
     }
   ],
   "results": [
+    {
+      "title": "Webb Round 1: 75-image contact sheet",
+      "detail": "Browse all five pages. Exploratory score order; no classifications or discovery claims.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v1/review/README.md",
+      "at": "2026-12-08T00:58:55.575Z"
+    },
     {
       "title": "Full Webb scoring and owner handoff complete",
       "detail": "614,014 scores verified. Delivered 75 rank-only cutouts and a verification receipt to the owner.",
@@ -50,15 +56,9 @@
       "detail": "Verified the latest count while the Linux scoring job continued. The ranked contact sheet is pending.",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
       "at": "2026-12-07T21:32:29.063Z"
-    },
-    {
-      "title": "364,544 Webb scores verified on Homebox",
-      "detail": "The last job stopped on a checksum mismatch. The retry preserves completed score chunks and will publish private count receipts after successful phases.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
-      "at": "2026-12-07T20:30:36.358Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 62,
   "agents": [
     {
@@ -663,13 +663,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-08T00:30:00.000Z",
+  "next_checkpoint_at": "2026-12-08T01:30:00.000Z",
   "next_wake": "2026-12-08T00:30:00.000Z",
   "coordinator": {
-    "state": "complete",
-    "valid_until": "2026-12-08T00:50:00.000Z",
-    "observed_at": "2026-12-08T00:22:02.117Z",
-    "next_wake": "2026-12-08T00:30:00.000Z",
-    "detail": "Scoring and private handoff complete. Awaiting owner review; no compute job running."
+    "state": "working",
+    "valid_until": "2026-12-08T01:50:00.000Z",
+    "observed_at": "2026-12-08T00:58:55.575Z",
+    "next_wake": "2026-12-08T01:30:00.000Z",
+    "detail": "Four owner-selected objects are undergoing native-filter and catalog checks before retraining."
   }
 }
