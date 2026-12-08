@@ -1,0 +1,58 @@
+[
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-47-native.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #47: four native-filter panels",
+    "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+    "type": "observation"
+  },
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-47-residual.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #47: color residual",
+    "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+    "type": "analysis"
+  },
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-09-native.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #09: four native-filter panels",
+    "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+    "type": "observation"
+  },
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-09-residual.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #09: color residual",
+    "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+    "type": "analysis"
+  },
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-51-native.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #51: four native-filter panels",
+    "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+    "type": "observation"
+  },
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-51-residual.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #51: color residual",
+    "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+    "type": "analysis"
+  },
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-65-native.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #65: four native-filter panels",
+    "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+    "type": "observation"
+  },
+  {
+    "source": "docs/webb-production-v1/follow-up/rank-65-residual.png",
+    "report": "docs/webb-production-v1/follow-up/README.md",
+    "title": "Webb #65: color residual",
+    "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+    "type": "analysis"
+  }
+]

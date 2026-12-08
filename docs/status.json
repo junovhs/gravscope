@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T00:58:55.575Z",
+  "observed_at": "2026-12-08T01:02:18.399Z",
   "valid_until": "2026-12-08T01:50:00.000Z",
   "state": "working",
-  "active_agents": 4,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -17,16 +17,22 @@
   "workstreams": [
     {
       "title": "Four-object native follow-up",
-      "state": "working",
-      "detail": "Checking original short- and long-wave Webb filters against published spectra, photometry and source identifications."
+      "state": "complete",
+      "detail": "Four observed filter strips and color residuals checked. Two exact published rings; two unconfirmed objects."
     },
     {
       "title": "Round 2 active learning",
-      "state": "queued",
-      "detail": "Owner-provided hard negatives; same validation groups. Starts after the native-data follow-up."
+      "state": "working",
+      "detail": "Preparing the owner-reviewed hard-negative manifest and exact validation reuse before fitting."
     }
   ],
   "results": [
+    {
+      "title": "Four-object Webb follow-up and inspection strips",
+      "detail": "Two published ring identifications; two remain unconfirmed. Evidence and native bands are shown separately.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v1/follow-up/README.md",
+      "at": "2026-12-08T01:02:18.399Z"
+    },
     {
       "title": "Webb Round 1: 75-image contact sheet",
       "detail": "Browse all five pages. Exploratory score order; no classifications or discovery claims.",
@@ -50,12 +56,6 @@
       "detail": "Saved scores retained. A cutout decode error and an inconsistent archive recheck interrupted the run; read-only checks are queued.",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
       "at": "2026-12-07T22:28:42.292Z"
-    },
-    {
-      "title": "495,616 Webb cutouts scored and verified",
-      "detail": "Verified the latest count while the Linux scoring job continued. The ranked contact sheet is pending.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
-      "at": "2026-12-07T21:32:29.063Z"
     }
   ],
   "coordinator_active": true,
@@ -668,8 +668,8 @@
   "coordinator": {
     "state": "working",
     "valid_until": "2026-12-08T01:50:00.000Z",
-    "observed_at": "2026-12-08T00:58:55.575Z",
+    "observed_at": "2026-12-08T01:02:18.399Z",
     "next_wake": "2026-12-08T01:30:00.000Z",
-    "detail": "Four owner-selected objects are undergoing native-filter and catalog checks before retraining."
+    "detail": "Native follow-up verified; Round 2 training preparation is next."
   }
 }

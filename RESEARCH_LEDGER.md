@@ -1,6 +1,9 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07 evening PST — complete the four-object Webb fast check
+- [Native-filter inspection and evidence](https://junovhs.github.io/gravscope/webb-production-v1/follow-up/): four owner-priority cutouts, eight figures, source receipts and rendering code. Exact prior art identifies one published collisional ring and one published barred ring. The remaining objects have no secure separate arc/ring redshift and no lens claim. Round 2 proceeds from owner labels, not visual judgments by the assistant.
+
 ## 2026-12-07 evening PST — publish Round 1 visual review and start targeted checks
 - [View the five-page Round 1 contact sheet](https://junovhs.github.io/gravscope/webb-production-v1/review/). The 75 original Webb cutouts are shown in exploratory score order, with attribution and no classification claims. Four owner-selected objects are now being checked against native filters and published catalogs; retraining follows that work.
 

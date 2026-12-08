@@ -1,0 +1,1096 @@
+[
+  {
+    "band": "f090w",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F090W-CLEAR",
+        "finite": 78400,
+        "name": "F090W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F090W-CLEAR",
+        "finite": 78400,
+        "name": "F090W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "6d75a0c97c99c30f55d2e0e6772ccda89ddf11beb6364b4a3b05544ec36c2687",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f090w-clear&output=fits_weight"
+  },
+  {
+    "band": "f115w",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "2904078fd5bbca148c3bd25a33c08adac0c412aa2232f8c42617626504d2c422",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f115w-clear&output=fits_weight"
+  },
+  {
+    "band": "f150w",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "5f53d4789f6677ea0b69f36f1776f1bb29b4a787506b23a3b6e680f1f8dd3bc9",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f150w-clear&output=fits_weight"
+  },
+  {
+    "band": "f200w",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F200W-CLEAR",
+        "finite": 78400,
+        "name": "F200W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F200W-CLEAR",
+        "finite": 78400,
+        "name": "F200W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "513810ddc00d34ed8f92be42db111e4c803896e0d783b8484a6ebe10b5d60a8a",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f200w-clear&output=fits_weight"
+  },
+  {
+    "band": "f277w",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "f4a3979443c3a2ec79b69cba6993b120717e4b22ff9c3ac39de4ecf2a9defdd0",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f277w-clear&output=fits_weight"
+  },
+  {
+    "band": "f356w",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F356W-CLEAR",
+        "finite": 78400,
+        "name": "F356W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F356W-CLEAR",
+        "finite": 78400,
+        "name": "F356W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "642ab6af7ef0274318a2b7b1679cc372fb62a5498829f9451dea5c8d1c39a593",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f356w-clear&output=fits_weight"
+  },
+  {
+    "band": "f410m",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F410M-CLEAR",
+        "finite": 78400,
+        "name": "F410M-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F410M-CLEAR",
+        "finite": 78400,
+        "name": "F410M-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "0943417d1d60cf71084f1129453a16b92ed6f7fb4b6e6dbfef7cbf44a387cf42",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f410m-clear&output=fits_weight"
+  },
+  {
+    "band": "f444w",
+    "bytes": 645120,
+    "dec": -5.157805,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          140.1054922451258,
+          139.70747726430818
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 34.430727,
+    "rank": "47",
+    "sha256": "9fc498d67fd2802909b0a6400e64fb23035f25cb079bf3e410f9a059e4041ec9",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=34.430727&dec=-5.157805&size=7&filters=f444w-clear&output=fits_weight"
+  },
+  {
+    "band": "f090w",
+    "dec": 2.1236021928706585,
+    "detail": "OSError: No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True",
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "status": "unavailable",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f090w-clear&output=fits_weight"
+  },
+  {
+    "band": "f115w",
+    "bytes": 645120,
+    "dec": 2.1236021928706585,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "sha256": "7219b6d6a8b9e78ddea6ab3fd5b8834e67ccb129ce0d5168373a9dc9fd228efe",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f115w-clear&output=fits_weight"
+  },
+  {
+    "band": "f150w",
+    "bytes": 645120,
+    "dec": 2.1236021928706585,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78398,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78398,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "sha256": "9a82937153cf0329c689221c96e1bbe64a79d6db0167bb129047218b1fb796d7",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f150w-clear&output=fits_weight"
+  },
+  {
+    "band": "f200w",
+    "bytes": 645120,
+    "dec": 2.1236021928706585,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F200W-CLEAR",
+        "finite": 78400,
+        "name": "F200W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F200W-CLEAR",
+        "finite": 78400,
+        "name": "F200W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "sha256": "144cd28670b4a1baa6dc8ab1874e3f0873f8c567fb0fbd4be713eb06c68acebf",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f200w-clear&output=fits_weight"
+  },
+  {
+    "band": "f277w",
+    "bytes": 639360,
+    "dec": 2.1236021928706585,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78393,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78393,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "sha256": "fa16f2fdbb6cf6e10bf7d85c08d7f625ce1c1e05b78ada37a53ea3c860d13d61",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f277w-clear&output=fits_weight"
+  },
+  {
+    "band": "f356w",
+    "bytes": 645120,
+    "dec": 2.1236021928706585,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F356W-CLEAR",
+        "finite": 78400,
+        "name": "F356W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F356W-CLEAR",
+        "finite": 78400,
+        "name": "F356W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "sha256": "0ceb25c13c54a2d92975b9fec3910ae4aafa498c19b5695b9c4e046830354c62",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f356w-clear&output=fits_weight"
+  },
+  {
+    "band": "f410m",
+    "dec": 2.1236021928706585,
+    "detail": "OSError: No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True",
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "status": "unavailable",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f410m-clear&output=fits_weight"
+  },
+  {
+    "band": "f444w",
+    "bytes": 639360,
+    "dec": 2.1236021928706585,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78396,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.58499914158347,
+          140.09780994414177
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78396,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.20691793976482,
+    "rank": "09",
+    "sha256": "07c9e809594693ab0bdae04a4343bfb69b0f321b44bbb217a9873142330ca292",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.20691793976482&dec=2.1236021928706585&size=7&filters=f444w-clear&output=fits_weight"
+  },
+  {
+    "band": "f090w",
+    "dec": 2.089927621327872,
+    "detail": "OSError: No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True",
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "status": "unavailable",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f090w-clear&output=fits_weight"
+  },
+  {
+    "band": "f115w",
+    "bytes": 639360,
+    "dec": 2.089927621327872,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78399,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78399,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "sha256": "b18244b4f2e69b07deaa8671e0c34f4cc67cca446c0ee5cabd1758a768080a15",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f115w-clear&output=fits_weight"
+  },
+  {
+    "band": "f150w",
+    "bytes": 639360,
+    "dec": 2.089927621327872,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78398,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78398,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "sha256": "2e51033a581422aa5ef333b245673ee78536aa8a1e06f8ffe283de7f0c436de4",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f150w-clear&output=fits_weight"
+  },
+  {
+    "band": "f200w",
+    "dec": 2.089927621327872,
+    "detail": "OSError: No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True",
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "status": "unavailable",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f200w-clear&output=fits_weight"
+  },
+  {
+    "band": "f277w",
+    "bytes": 639360,
+    "dec": 2.089927621327872,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78394,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78394,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "sha256": "477b6efebb4d08272ca2426a45a35ead206bb74415e5064bb580cc9fed8bad12",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f277w-clear&output=fits_weight"
+  },
+  {
+    "band": "f356w",
+    "dec": 2.089927621327872,
+    "detail": "OSError: No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True",
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "status": "unavailable",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f356w-clear&output=fits_weight"
+  },
+  {
+    "band": "f410m",
+    "dec": 2.089927621327872,
+    "detail": "OSError: No SIMPLE card found, this file does not appear to be a valid FITS file. If this is really a FITS file, try with ignore_missing_simple=True",
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "status": "unavailable",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f410m-clear&output=fits_weight"
+  },
+  {
+    "band": "f444w",
+    "bytes": 639360,
+    "dec": 2.089927621327872,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78396,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.56315229063466,
+          139.77088238402212
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78396,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.42553926863692,
+    "rank": "51",
+    "sha256": "38b8fe19fb78f9ec09642e9d4f2eb377fa2ab4225b35d24480850e4946047dcf",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.42553926863692&dec=2.089927621327872&size=7&filters=f444w-clear&output=fits_weight"
+  },
+  {
+    "band": "f090w",
+    "bytes": 650880,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F090W-CLEAR",
+        "finite": 78400,
+        "name": "F090W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F090W-CLEAR",
+        "finite": 78400,
+        "name": "F090W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "131627290cab8172c0097d0249ba8a6592396234874572b2f68edd121da4be01",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f090w-clear&output=fits_weight"
+  },
+  {
+    "band": "f115w",
+    "bytes": 656640,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F115W-CLEAR",
+        "finite": 78400,
+        "name": "F115W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "e2b793b9a538d03094d887a4524dfd1d6f11710ca6762ae0bcb4a8f59dcfe79b",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f115w-clear&output=fits_weight"
+  },
+  {
+    "band": "f150w",
+    "bytes": 650880,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F150W-CLEAR",
+        "finite": 78400,
+        "name": "F150W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "c7f6fd446afd290b4a0df59a828d197db49cc02d22283057f3e48d99b572aa4c",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f150w-clear&output=fits_weight"
+  },
+  {
+    "band": "f200w",
+    "bytes": 668160,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F200W-CLEAR",
+        "finite": 78400,
+        "name": "F200W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F200W-CLEAR",
+        "finite": 78400,
+        "name": "F200W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "eec1906c601db53b94533426b3d8c12dac6a75b4d51d860fc534b456525ab763",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f200w-clear&output=fits_weight"
+  },
+  {
+    "band": "f277w",
+    "bytes": 650880,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F277W-CLEAR",
+        "finite": 78400,
+        "name": "F277W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "78e9b19e895522ca1bb874563bad55ece28e6c63b22fb9c4164348b38c76e31b",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f277w-clear&output=fits_weight"
+  },
+  {
+    "band": "f356w",
+    "bytes": 650880,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F356W-CLEAR",
+        "finite": 78400,
+        "name": "F356W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F356W-CLEAR",
+        "finite": 78400,
+        "name": "F356W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "427707b924145aff7f8eee249850833a4616654bd8cd7e60a121289654141d49",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f356w-clear&output=fits_weight"
+  },
+  {
+    "band": "f410m",
+    "bytes": 645120,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F410M-CLEAR",
+        "finite": 78400,
+        "name": "F410M-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F410M-CLEAR",
+        "finite": 78400,
+        "name": "F410M-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "cba9aa94ed452fe375a496293ea871202b14c4b5adeaaffec79db76f678d3410",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f410m-clear&output=fits_weight"
+  },
+  {
+    "band": "f444w",
+    "bytes": 650880,
+    "dec": 2.320826,
+    "hdus": [
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      },
+      {
+        "center_at_pixels": [
+          139.6333277014237,
+          140.2162001333636
+        ],
+        "filter": "F444W-CLEAR",
+        "finite": 78400,
+        "name": "F444W-CLEAR",
+        "nonzero": 78400,
+        "shape": [
+          280,
+          280
+        ]
+      }
+    ],
+    "ra": 150.093192,
+    "rank": "65",
+    "sha256": "e826907e9cc1bf60724b55285838ef2c253932291dbd905881f31b8cf86ba28b",
+    "status": "source_fits",
+    "url": "https://grizli-cutout.herokuapp.com/thumb?ra=150.093192&dec=2.320826&size=7&filters=f444w-clear&output=fits_weight"
+  }
+]
