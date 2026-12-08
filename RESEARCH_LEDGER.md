@@ -1,4 +1,9 @@
 # Gravscope research ledger
+
+## 2026-12-08, 3:30 p.m. PST — Corpus v3 scoring checkpoint
+
+- [Homebox continuation](https://github.com/junovhs/gravscope-runner/actions/runs/48174155946), same pinned model/archive and score key: **376,832 / 614,014** verified in 92 chunks; 237,182 remaining. Phase 06 active at check; no new contact sheet. Phase 05 receipt artifact 16229442242 SHA-256 `1e8f6a649ed38a347a2a10f5c62ae2be3f6834d4df4920fba48ce5e1a5780edd`, uploaded 3:24:37 p.m. PST.
+
 Updated 2026-12-08 UTC · public astronomical data only · evidence is not discovery.
 
 ## 2026-12-08, 11:30 a.m. PST — Corpus v2 full-archive review, 5-object native NIRCam triage, and Corpus v3 upgrade (passes both frozen validation gates)
