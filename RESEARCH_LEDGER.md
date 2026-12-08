@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 5:30 p.m. PST checkpoint — 36,864 Round 2 scores verified
+- The latest Homebox count receipt verifies **36,864 of 614,014** cutouts (**6.0%**, nine chunks), with **577,150** left at that receipt; the next batch is running. Same checkpoint and source archive. No finished ranking or contact sheet yet.
+- No new verified owner instructions in issues, comments, or open pull requests. Next checkpoint **6:30 p.m. PST**.
+
 ## 2026-12-07, 5:21 p.m. PST — first Round 2 scores verified
 - Verified the first **4,096 of 614,014** scorable rows from the new checkpoint’s count receipt; the next scoring batch is running on Homebox. **609,918** remained at that receipt, not a live count. No Round 2 sheet yet. Next checkpoint **5:30 p.m. PST**.
 - On the fixed validation groups, both Round 2 top-two exact-release recoveries were in UDS; GOODS-S fell from rank 1 to 5 and Abell 2744 from 7 to 11. These ranks do not establish field-independent detection performance.
