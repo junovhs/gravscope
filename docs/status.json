@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T01:02:18.399Z",
+  "observed_at": "2026-12-08T01:08:39.755Z",
   "valid_until": "2026-12-08T01:50:00.000Z",
   "state": "working",
   "active_agents": 0,
@@ -22,11 +22,17 @@
     },
     {
       "title": "Round 2 active learning",
-      "state": "working",
-      "detail": "Preparing the owner-reviewed hard-negative manifest and exact validation reuse before fitting."
+      "state": "queued",
+      "detail": "Fit complete. Exact-release top-two recovery fell from 3/4 to 2/4; legacy stayed 1/6. Full rescore has not started yet."
     }
   ],
   "results": [
+    {
+      "title": "Round 2 fit verified on the same 116 controls",
+      "detail": "Exact-release top-two: 2/4, down from 3/4. Legacy: 1/6, unchanged; these are regression checks, not blind validation.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v1/round2-fit-receipt.json",
+      "at": "2026-12-08T01:08:39.755Z"
+    },
     {
       "title": "Four-object Webb follow-up and inspection strips",
       "detail": "Two published ring identifications; two remain unconfirmed. Evidence and native bands are shown separately.",
@@ -50,12 +56,6 @@
       "detail": "Three complete scans matched, while four others did not. The underlying integrity fault is unresolved; no scores were discarded.",
       "href": "https://github.com/junovhs/gravscope/blob/8fedef181d658a3a28cd59a459d193ad11e8fa15/docs/webb-production-v1/HOMEBOX-INTEGRITY-2026-12-07.md",
       "at": "2026-12-07T23:26:02.765Z"
-    },
-    {
-      "title": "561,152 Webb scores verified",
-      "detail": "Saved scores retained. A cutout decode error and an inconsistent archive recheck interrupted the run; read-only checks are queued.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
-      "at": "2026-12-07T22:28:42.292Z"
     }
   ],
   "coordinator_active": true,
@@ -668,8 +668,8 @@
   "coordinator": {
     "state": "working",
     "valid_until": "2026-12-08T01:50:00.000Z",
-    "observed_at": "2026-12-08T01:02:18.399Z",
+    "observed_at": "2026-12-08T01:08:39.755Z",
     "next_wake": "2026-12-08T01:30:00.000Z",
-    "detail": "Native follow-up verified; Round 2 training preparation is next."
+    "detail": "Round 2 fit and identical-control comparison completed. The full rescore is queued for dispatch."
   }
 }

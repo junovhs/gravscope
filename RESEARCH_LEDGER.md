@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07 evening PST — Round 2 fit and frozen-control comparison
+- [Round 2 fit receipt](docs/webb-production-v1/round2-fit-receipt.json): fitted 24 steps with the same initialization and 66 additional owner-reviewed rejects plus the original 64 background proxies. Four priority and five neutral entries were withheld. On the same 116 inputs, exact-release top-two recovery declined **3/4 → 2/4**; legacy remained **1/6 → 1/6**. Exact identities remained separate, but added negatives share survey fields with the exact-release controls. This is a fixed regression comparison, not a blind sensitivity estimate.
+- Logged these results before dispatch. The owner-requested score-only full rescan is exploratory; the initial model and contact sheet remain preserved.
+
 ## 2026-12-07 evening PST — complete the four-object Webb fast check
 - [Native-filter inspection and evidence](https://junovhs.github.io/gravscope/webb-production-v1/follow-up/): four owner-priority cutouts, eight figures, source receipts and rendering code. Exact prior art identifies one published collisional ring and one published barred ring. The remaining objects have no secure separate arc/ring redshift and no lens claim. Round 2 proceeds from owner labels, not visual judgments by the assistant.
 

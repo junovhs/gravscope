@@ -1,0 +1,159 @@
+{
+  "prep": {
+    "fractions": {
+      "baseline_background_proxies": 64,
+      "baseline_unlabeled": 256,
+      "owner_hard_negatives": 66,
+      "positives": 10
+    },
+    "negative_labels_are_operational": true,
+    "owner_label_subtypes": {
+      "owner_diffraction_star": 7,
+      "owner_rejected_visual": 56,
+      "owner_saturation_or_bad_pixel": 3
+    },
+    "round1_review_sha256": "e12a41dbbead2d2f19e516699144f97c6969b798ef37b4a4910360b00b5ad5bb",
+    "train_manifest_sha256": "d14e1485d06d0ec9f4c23e8450d29e32c2e89918d69d83d6afbec98546f461a1"
+  },
+  "scope": {
+    "baseline_eq": {
+      "exact_release_top2": "3/4",
+      "legacy_long_wave_top2": "1/6"
+    },
+    "exact_identity_overlap": 0,
+    "field_separated_at_1deg": false,
+    "frozen_exact_sha256": "b6731e043ee72fea3092bf58f687c607aee1373664831c769ec4e7496ed5790e",
+    "groups_with_training_within_1deg": [
+      "ABELL2744-25433",
+      "GOODS-S-14262",
+      "UDS-49028",
+      "UDS-50243"
+    ],
+    "independent_blind_test": false,
+    "nearest_train_arcsec": 30.944045313694584,
+    "rows_with_training_within_1deg": 48
+  },
+  "fit": {
+    "checkpoint_bytes": 40904976,
+    "checkpoint_metadata": {
+      "best_it": 0,
+      "it": 24,
+      "net": "efficientnet-lite0",
+      "num_channels": 3,
+      "total_it": 24
+    },
+    "checkpoint_sha256": "d25fde0089e8a617e9e8421573836aa3f020933fab475b514eaa49a0f690d4fa",
+    "esa_commit": "58d44f73ede20dc3b48c9709440488409d78e9aa",
+    "minimum_train_validation_separation_deg": 0.00859556814269294,
+    "scientific_recall_validated": false,
+    "settings": {
+      "N_batch_prediction": 32,
+      "batch_size": 4,
+      "eval_batch_size": 32,
+      "num_train_iter": 24,
+      "num_workers": 0,
+      "seed": 26948,
+      "test_ratio": 0,
+      "uratio": 2
+    },
+    "thresholds": {
+      "exact_release": 1,
+      "legacy_long_wave": 2
+    },
+    "train_manifest_sha256": "d14e1485d06d0ec9f4c23e8450d29e32c2e89918d69d83d6afbec98546f461a1",
+    "training_counts": {
+      "catalog_excluded_background": 64,
+      "owner_visual_hard_negative": 66,
+      "positive": 10,
+      "unlabeled_cosmos": 256
+    },
+    "validation_inputs": 116,
+    "validation_manifest_sha256": "b6731e043ee72fea3092bf58f687c607aee1373664831c769ec4e7496ed5790e",
+    "validation_ranking": {
+      "exact_release": {
+        "groups": 4,
+        "recovered_in_top_2": 2,
+        "rows": [
+          {
+            "filename": "astrodeep_jw02561-o001_t003_nircam_clear-3.59604--30.352626.png",
+            "group": "ABELL2744-25433",
+            "group_total": 12,
+            "score": 0.40330326557159424,
+            "within_group_rank": 11
+          },
+          {
+            "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.100356--27.870796.png",
+            "group": "GOODS-S-14262",
+            "group_total": 12,
+            "score": 0.44770729541778564,
+            "within_group_rank": 5
+          },
+          {
+            "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.404784--5.224862.png",
+            "group": "UDS-49028",
+            "group_total": 12,
+            "score": 0.546235203742981,
+            "within_group_rank": 1
+          },
+          {
+            "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.275995--5.221575.png",
+            "group": "UDS-50243",
+            "group_total": 12,
+            "score": 0.513934314250946,
+            "within_group_rank": 2
+          }
+        ]
+      },
+      "legacy_long_wave": {
+        "groups": 6,
+        "recovered_in_top_2": 1,
+        "rows": [
+          {
+            "filename": "known-EL-ANZUELO.png",
+            "group": "EL-GORDO",
+            "group_total": 12,
+            "score": 0.4409095346927643,
+            "within_group_rank": 5
+          },
+          {
+            "filename": "ID14-anchor.png",
+            "group": "MACS0416-ID14",
+            "group_total": 10,
+            "score": 0.5055112242698669,
+            "within_group_rank": 1
+          },
+          {
+            "filename": "ID16-anchor.png",
+            "group": "MACS0416-ID16",
+            "group_total": 10,
+            "score": 0.4455599784851074,
+            "within_group_rank": 9
+          },
+          {
+            "filename": "SMACS0723SL-published.png",
+            "group": "SMACS0723SL",
+            "group_total": 12,
+            "score": 0.44821763038635254,
+            "within_group_rank": 6
+          },
+          {
+            "filename": "SPT0418-published.png",
+            "group": "SPT0418",
+            "group_total": 12,
+            "score": 0.3815113604068756,
+            "within_group_rank": 11
+          },
+          {
+            "filename": "SPT2147-published.png",
+            "group": "SPT2147",
+            "group_total": 12,
+            "score": 0.4100636839866638,
+            "within_group_rank": 12
+          }
+        ]
+      }
+    },
+    "validation_top_2_descriptive_threshold_met": false,
+    "visual_classifications": 0
+  }
+}
