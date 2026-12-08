@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-07T23:26:02.765Z",
+  "observed_at": "2026-12-08T00:22:02.117Z",
   "valid_until": "2026-12-08T00:50:00.000Z",
-  "state": "blocked",
+  "state": "complete",
   "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
@@ -17,16 +17,22 @@
   "workstreams": [
     {
       "title": "Score the full Webb release on Linux",
-      "state": "blocked",
-      "detail": "Paused at 561,152 of 614,014 (91.4%). The source cutout decodes, but some direct archive reads still fail their checksum."
+      "state": "complete",
+      "detail": "All 614,014 usable cutouts scored; one malformed release PNG accounted for separately."
     },
     {
-      "title": "Compile the owner’s rank-only contact sheets",
+      "title": "Owner review of the ranked Webb contact sheet",
       "state": "queued",
-      "detail": "Queued: 75 original cutouts after known-object and prior-featured exclusions. Scores are exploratory, not lens probabilities."
+      "detail": "75 authentic cutouts delivered privately. Rankings are exploratory; no objects classified or claimed as discoveries."
     }
   ],
   "results": [
+    {
+      "title": "Full Webb scoring and owner handoff complete",
+      "detail": "614,014 scores verified. Delivered 75 rank-only cutouts and a verification receipt to the owner.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
+      "at": "2026-12-08T00:22:02.117Z"
+    },
     {
       "title": "Exact cutout decodes; Homebox scoring paused",
       "detail": "Three complete scans matched, while four others did not. The underlying integrity fault is unresolved; no scores were discarded.",
@@ -50,12 +56,6 @@
       "detail": "The last job stopped on a checksum mismatch. The retry preserves completed score chunks and will publish private count receipts after successful phases.",
       "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
       "at": "2026-12-07T20:30:36.358Z"
-    },
-    {
-      "title": "Homebox advanced to scoring phase 3",
-      "detail": "Two full scoring phases finished after the archive recheck. Exact row totals are pending the job receipt.",
-      "href": "https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md",
-      "at": "2026-12-07T19:34:18.742Z"
     }
   ],
   "coordinator_active": false,
@@ -666,10 +666,10 @@
   "next_checkpoint_at": "2026-12-08T00:30:00.000Z",
   "next_wake": "2026-12-08T00:30:00.000Z",
   "coordinator": {
-    "state": "blocked",
+    "state": "complete",
     "valid_until": "2026-12-08T00:50:00.000Z",
-    "observed_at": "2026-12-07T23:26:02.765Z",
+    "observed_at": "2026-12-08T00:22:02.117Z",
     "next_wake": "2026-12-08T00:30:00.000Z",
-    "detail": "Homebox scoring paused after inconsistent checksum reads. Read-only status checks continue."
+    "detail": "Scoring and private handoff complete. Awaiting owner review; no compute job running."
   }
 }

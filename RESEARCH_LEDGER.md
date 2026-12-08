@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 4:21 p.m. PST — complete Webb scoring and private review handoff
+- Homebox scored **all 614,014 usable release rows**, with **614,005 distinct image hashes**. One original 33-byte header-only PNG was explicitly excluded from 614,015 metadata records. The final invocation reused 145 verified chunks and computed the remaining five under the same model. The recovery validated archive bytes at point of use; it did not establish a root cause for the intermittent Homebox faults.
+- **75 original Webb cutouts** were delivered privately in rank order with a CSV and verification receipt. Of the first 97 model-ranked rows, 21 matched a pinned catalog or prior-use location buffer and one was too close to a selected tile. The exclusions are not proof of novelty. Three of four exact-release controls and one of six legacy controls were top-two in their small test groups. No classifications or discoveries claimed; no new scoring or training job started.
+
 ## 2026-12-07, 3:30 p.m. PST checkpoint — source image decodes; scoring remains paused
 - The [Homebox investigation](docs/webb-production-v1/HOMEBOX-INTEGRITY-2026-12-07.md) verified the exact PNG that interrupted scoring and decoded it twice in isolation. It has not been excluded. Of seven separate full archive reads, three matched the pinned checksums, but four did not, including two direct reads. The cause remains unresolved; no scoring retry is active.
 - **561,152 of 614,014** verified scores are preserved (**91.4%**), with at most **52,862** remaining. No ranked contact sheet yet. No new in-scope instructions in issues, comments or pull requests. Next read-only status check **4:30 p.m. PST**.
