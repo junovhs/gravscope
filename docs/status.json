@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T06:35:14.894Z",
-  "valid_until": "2026-12-08T07:50:00.000Z",
-  "state": "complete",
-  "active_agents": 0,
+  "observed_at": "2026-12-08T19:36:00.000Z",
+  "valid_until": "2026-12-09T01:36:00.000Z",
+  "state": "running",
+  "active_agents": 1,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -16,17 +16,35 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Four-object native follow-up",
-      "state": "complete",
-      "detail": "Four observed filter strips and color residuals checked. Two exact published rings; two unconfirmed objects."
+      "title": "Corpus v3 full-archive rescore (live on Homebox)",
+      "state": "running",
+      "detail": "Scoring all 614,014 usable Webb cutouts with the upgraded Corpus v3 checkpoint (46 positives, 517 balanced COSMOS+ASTRODEEP & edge-on disk negatives; first model passing both frozen validation gates)."
     },
     {
-      "title": "Round 2 active learning",
+      "title": "Corpus v2 review & 5-lead native NIRCam triage",
       "state": "complete",
-      "detail": "All 614,014 usable Webb cutouts scored; 75 fresh images passed the prior-review and catalog filters. Exploratory ranking only."
+      "detail": "All 614,014 Webb cutouts scored; artifact defects dropped from 34.7% to near zero. Five visual leads (#73, #70, #67, #36, #30) checked in 4-band native NIRCam FITS and cleanly rejected."
     }
   ],
   "results": [
+    {
+      "title": "Corpus v3 verified: passes both sky-disjoint validation gates",
+      "detail": "46 same-domain positives + 517 balanced COSMOS/ASTRODEEP & edge-on disk negatives (200 iters, 78.99 deg sky-disjoint). Exact-release 4/4 all #1/12; legacy long-wave rose 1/6 to 2/6 top-2 (4/6 top-3). Full 614,014-cutout rescore live on Homebox.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v3/README.md",
+      "at": "2026-12-08T19:30:00.000Z"
+    },
+    {
+      "title": "Corpus v2 five-object native NIRCam triage",
+      "detail": "Checked top visual leads (#73, #70, #67, #36, #30) in calibrated 4-band DAWN/Grizli NIRCam FITS (F115W–F444W). All five cleanly rejected as non-lenses (warped disk, chance group, 3-galaxy line, dusty edge-on disk, overlapping spiral pair).",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v2/follow-up/README.md",
+      "at": "2026-12-08T19:15:00.000Z"
+    },
+    {
+      "title": "Webb Corpus v2: 75-image QC-filtered contact sheet",
+      "detail": "All 614,014 usable rows scored on Homebox. Pipeline artifacts dropped from 34.7% to near zero; 38/117 top rows hit known-lens buffers. Edge-on disk dominance on Page 1 motivated Corpus v3.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v2/review/README.md",
+      "at": "2026-12-08T19:10:00.000Z"
+    },
     {
       "title": "Webb Round 2: 75-image contact sheet",
       "detail": "All 614,014 usable rows scored. 75 ranked observations with no Round 1 overlap. Not a lens probability.",

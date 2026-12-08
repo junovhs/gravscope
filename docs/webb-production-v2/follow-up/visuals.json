@@ -1,0 +1,23 @@
+[
+  {
+    "source": "docs/webb-production-v2/follow-up/rank-73-native.png",
+    "report": "docs/webb-production-v2/follow-up/README.md",
+    "title": "Corpus v2 #73 native 4-band NIRCam triage",
+    "caption": "Calibrated DAWN/Grizli NIRCam F115W–F444W cutout of rank #73 (Abell 2744). Resolved as a warped disk next to a face-on spiral; rejected as a lens.",
+    "type": "analysis"
+  },
+  {
+    "source": "docs/webb-production-v2/follow-up/rank-70-native.png",
+    "report": "docs/webb-production-v2/follow-up/README.md",
+    "title": "Corpus v2 #70 native 4-band NIRCam triage",
+    "caption": "Calibrated DAWN/Grizli NIRCam F115W–F444W cutout of rank #70 (COSMOS). Blue central galaxy surrounded by redder spirals/disks; rejected as a chance group.",
+    "type": "analysis"
+  },
+  {
+    "source": "docs/webb-production-v2/follow-up/rank-67-native.png",
+    "report": "docs/webb-production-v2/follow-up/README.md",
+    "title": "Corpus v2 #67 native 4-band NIRCam triage",
+    "caption": "Calibrated DAWN/Grizli NIRCam F115W–F444W cutout of rank #67 (CEERS). Resolved into three distinct galaxies in a row; rejected as a lens.",
+    "type": "analysis"
+  }
+]
