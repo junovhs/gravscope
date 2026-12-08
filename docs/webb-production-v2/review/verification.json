@@ -1,0 +1,50 @@
+{
+  "release": "webb-production-v2",
+  "homebox_scoring_run": "https://github.com/junovhs/gravscope-runner/actions/runs/48094179428",
+  "model_checkpoint_sha256": "1f021c0291f3d0de3124e1878f4fca918e5d3ff26a457105d86112905779c039",
+  "catalog_release": "https://doi.org/10.5281/zenodo.19147582",
+  "release_rows": 614015,
+  "scorable_rows": 614014,
+  "distinct_source_png_sha256": 614005,
+  "excluded_release_rows": 1,
+  "completed_chunks": 150,
+  "selected_review_images": 75,
+  "selection": {
+    "prefix_rows": 117,
+    "known_or_prior_use_coordinate_arcsec": 30.0,
+    "distinct_selected_coordinate_arcsec": 3.0,
+    "pinned_catalog_and_history_anchors": 35484,
+    "rejected_by_reason": {
+      "cutout_qc_missing_band_stripe": 4,
+      "published_or_featured_coordinate_buffer": 38
+    }
+  },
+  "fixed_validation": {
+    "inputs": 116,
+    "exact_release_top_two": {
+      "round1": "3/4",
+      "round2": "2/4",
+      "corpus_v2": "4/4 (all #1/12)"
+    },
+    "legacy_top_two": {
+      "round1": "1/6",
+      "round2": "1/6",
+      "corpus_v2": "1/6"
+    },
+    "minimum_train_val_separation_deg": 78.9883,
+    "field_overlap": false,
+    "blind_sensitivity_validated": false
+  },
+  "display": {
+    "pdf_sha256": "b95ae5eab238f171eb85a0143ca25ded06ff77029fb61cf1edf4603089d39382",
+    "images": {
+      "gravscope-contact-01.jpg": "0b45ab93f51fc448eed7010cce7117e5264364511f8fecdc2c972f35f974a1e1",
+      "gravscope-contact-02.jpg": "c8af5544aea5c9fdb51fbbdb768ab082272f95a199c43950e38a88aa6821e1ba",
+      "gravscope-contact-03.jpg": "2bb415c716cdff454085c0dabc0e3178836b6ec34a323938e3a7249d8a94d0da",
+      "gravscope-contact-04.jpg": "9aca79a5be8e857e230934f36935689d967df7a7cad80e840d6fdc1328bccd5f",
+      "gravscope-contact-05.jpg": "2df3e80cd527e4d2b0cac1b9ca866684c6e9588a73be38da47120c0d0ddebb86"
+    },
+    "contains_numeric_scores": false
+  },
+  "classification": "none"
+}

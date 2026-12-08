@@ -45,4 +45,10 @@ December 7–8, 2026 (Pacific time). This release resolves the three bottlenecks
 
 ### Scope & Limitations
 - On **in-domain Dima-release RGB cutouts**, Corpus v2 achieved **4/4 rank #1/12** across three unseen sky fields (Abell 2744, GOODS-S, PRIMER-UDS) separated by ≥78.99°.
-- On **out-of-domain legacy long-wave cutouts** (different custom stretch/bands), top-2 recovery remained `1/6` (though `SPT0418` improved `11/12 → 3/12`). This model is therefore ready for **full-archive scoring of the 614,014 Dima-release RGB cutouts** (with `cutout_qc.py` screening the review queue), and is **not** claimed to transfer to custom long-wave stretches without native/matched long-wave training data.
+- On **out-of-domain legacy long-wave cutouts** (different custom stretch/bands), top-2 recovery remained `1/6` (though `SPT0418` improved `11/12 → 3/12`). This model is therefore scoped to **full-archive scoring of the 614,014 Dima-release RGB cutouts** (with `cutout_qc.py` screening the review queue), and is **not** claimed to transfer to custom long-wave stretches without native/matched long-wave training data.
+
+## Full-Archive Scoring & Triage Outcome (December 8, 2026)
+
+- **Scoring receipt:** Homebox [run 48094179428](https://github.com/junovhs/gravscope-runner/actions/runs/48094179428) scored all **614,014 / 614,014** usable Dima-release cutouts (`614,005` distinct hashes; 1 header-only PNG excluded).
+- **Published review sheet:** [Corpus v2 75-cutout review](review/README.md) · [Verification receipt](review/verification.json) · [Native NIRCam follow-up](follow-up/README.md).
+- **Review findings:** Deterministic artifact defects dropped from `26/75 (34.7%)` in Round 2 to near zero (`~1–2` minor corner blemishes), and `38` of the top `117` rows hit the `30″` known-lens/prior-use buffer. However, ~40–45 of the 75 selected tiles (including 14 of the top 15) are ordinary blue/white edge-on disk galaxies, and `61/75 (81.3%)` are `astrodeep_*` cutouts because Corpus v2's training negatives were COSMOS-only. Five top visual leads (`#73`, `#70`, `#67`, `#36`, `#30`) were triaged in 4-band native DAWN/Grizli NIRCam FITS and cleanly rejected as non-lenses — directly motivating the Corpus v3 hard-negative and ASTRODEEP-balanced upgrade.

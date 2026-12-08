@@ -1,0 +1,277 @@
+[
+  {
+    "rank": 73,
+    "id": 95263,
+    "ra": 3.45949,
+    "dec": -30.335308,
+    "field": "Abell2744",
+    "simbad": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "ned": [
+      {
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+      }
+    ],
+    "fits": {
+      "f115w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 0.8927,
+        "p50": 0.00788,
+        "p99": 2.914806
+      },
+      "f150w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 0.8926,
+        "p50": 0.010004,
+        "p99": 3.88375
+      },
+      "f277w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.016435,
+        "p99": 3.745326
+      },
+      "f444w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.009419,
+        "p99": 2.097532
+      }
+    }
+  },
+  {
+    "rank": 70,
+    "id": 412408,
+    "ra": 150.235211,
+    "dec": 2.144957,
+    "field": "COSMOS",
+    "simbad": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "ned": [
+      {
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+      }
+    ],
+    "fits": {
+      "f115w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.016332,
+        "p99": 1.206132
+      },
+      "f150w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.021147,
+        "p99": 1.815167
+      },
+      "f277w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.024658,
+        "p99": 3.418814
+      },
+      "f444w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.029314,
+        "p99": 4.925773
+      }
+    }
+  },
+  {
+    "rank": 67,
+    "id": 104276,
+    "ra": 214.930821,
+    "dec": 52.963421,
+    "field": "CEERS",
+    "simbad": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "ned": [
+      {
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+      }
+    ],
+    "fits": {
+      "f115w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.008382,
+        "p99": 3.446395
+      },
+      "f150w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.010924,
+        "p99": 4.341928
+      },
+      "f277w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.011731,
+        "p99": 4.770523
+      },
+      "f444w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.012444,
+        "p99": 3.53779
+      }
+    }
+  },
+  {
+    "rank": 36,
+    "id": 95309,
+    "ra": 3.502991,
+    "dec": -30.376006,
+    "field": "Abell2744",
+    "simbad": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "ned": [
+      {
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+      }
+    ],
+    "fits": {
+      "f115w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.003195,
+        "p99": 1.566506
+      },
+      "f150w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.004301,
+        "p99": 1.804533
+      },
+      "f277w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.005383,
+        "p99": 1.649474
+      },
+      "f444w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.0042,
+        "p99": 1.057073
+      }
+    }
+  },
+  {
+    "rank": 30,
+    "id": 36313,
+    "ra": 53.154934,
+    "dec": -27.857853,
+    "field": "GOODS-S",
+    "simbad": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "ned": [
+      {
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+      }
+    ],
+    "fits": {
+      "f115w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.006611,
+        "p99": 1.309228
+      },
+      "f150w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.006796,
+        "p99": 2.094145
+      },
+      "f277w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.009626,
+        "p99": 4.214294
+      },
+      "f444w-clear": {
+        "shape": [
+          280,
+          280
+        ],
+        "valid_frac": 1.0,
+        "p50": 0.007546,
+        "p99": 3.362041
+      }
+    }
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "checkpoint_bytes": 40904984,
+  "checkpoint_metadata": {
+    "best_it": 0,
+    "it": 200,
+    "net": "efficientnet-lite0",
+    "num_channels": 3,
+    "total_it": 200
+  },
+  "checkpoint_sha256": "4790749b72fe1b5fceb9c147d4335eafb53d4c860fadedf06bf57c814f6d0306",
+  "esa_commit": "58d44f73ede20dc3b48c9709440488409d78e9aa",
+  "minimum_train_validation_separation_deg": 78.99240366880294,
+  "scientific_recall_validated": false,
+  "settings": {
+    "N_batch_prediction": 32,
+    "batch_size": 8,
+    "eval_batch_size": 32,
+    "num_train_iter": 200,
+    "num_workers": 0,
+    "seed": 26948,
+    "test_ratio": 0,
+    "uratio": 2
+  },
+  "thresholds": {
+    "exact_release": 1,
+    "legacy_long_wave": 2
+  },
+  "train_manifest_sha256": "f4b3c7ef150db818e725015ea4a7f6b55f80c16e4bf08974a73fb7c0d53dc0dc",
+  "training_counts": {
+    "catalog_excluded_background": 64,
+    "catalog_excluded_background_astrodeep": 152,
+    "catalog_excluded_background_cosmos": 120,
+    "edgeon_disk_background": 64,
+    "hard_negative_visual": 117,
+    "positive": 46,
+    "unlabeled_cosmos": 1536
+  },
+  "validation_inputs": 116,
+  "validation_manifest_sha256": "b6731e043ee72fea3092bf58f687c607aee1373664831c769ec4e7496ed5790e",
+  "validation_ranking": {
+    "exact_release": {
+      "groups": 4,
+      "recovered_in_top_2": 4,
+      "rows": [
+        {
+          "filename": "astrodeep_jw02561-o001_t003_nircam_clear-3.59604--30.352626.png",
+          "group": "ABELL2744-25433",
+          "group_total": 12,
+          "score": 0.9611063003540039,
+          "within_group_rank": 1
+        },
+        {
+          "filename": "astrodeep_jw01180-o028_t028_nircam_clear-53.100356--27.870796.png",
+          "group": "GOODS-S-14262",
+          "group_total": 12,
+          "score": 0.6980541348457336,
+          "within_group_rank": 1
+        },
+        {
+          "filename": "astrodeep_jw01837-c1002_t000_nircam_clear-34.404784--5.224862.png",
+          "group": "UDS-49028",
+          "group_total": 12,
+          "score": 0.9876459240913391,
+          "within_group_rank": 1
+        },
+        {
+          "filename": "astrodeep_jw01837-o009_t011_nircam_clear-34.275995--5.221575.png",
+          "group": "UDS-50243",
+          "group_total": 12,
+          "score": 0.9661543369293213,
+          "within_group_rank": 1
+        }
+      ]
+    },
+    "legacy_long_wave": {
+      "groups": 6,
+      "recovered_in_top_2": 2,
+      "rows": [
+        {
+          "filename": "known-EL-ANZUELO.png",
+          "group": "EL-GORDO",
+          "group_total": 12,
+          "score": 0.2653080224990845,
+          "within_group_rank": 3
+        },
+        {
+          "filename": "ID14-anchor.png",
+          "group": "MACS0416-ID14",
+          "group_total": 10,
+          "score": 0.1083916425704956,
+          "within_group_rank": 5
+        },
+        {
+          "filename": "ID16-anchor.png",
+          "group": "MACS0416-ID16",
+          "group_total": 10,
+          "score": 0.09081163257360458,
+          "within_group_rank": 7
+        },
+        {
+          "filename": "SMACS0723SL-published.png",
+          "group": "SMACS0723SL",
+          "group_total": 12,
+          "score": 0.2266988456249237,
+          "within_group_rank": 3
+        },
+        {
+          "filename": "SPT0418-published.png",
+          "group": "SPT0418",
+          "group_total": 12,
+          "score": 0.32834091782569885,
+          "within_group_rank": 2
+        },
+        {
+          "filename": "SPT2147-published.png",
+          "group": "SPT2147",
+          "group_total": 12,
+          "score": 0.40469804406166077,
+          "within_group_rank": 1
+        }
+      ]
+    }
+  },
+  "validation_top_2_descriptive_threshold_met": true,
+  "visual_classifications": 0
+}
