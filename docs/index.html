@@ -58,9 +58,10 @@
 <section class="section tight" aria-labelledby="spots-title">
  <div class="wrap">
   <div class="section-head"><h2 id="spots-title">Spotlights</h2><a class="link" href="case-studies.html">All spotlights</a></div>
-  <div class="works spots">
-   <!-- Show up to 9 spotlights (3x3 grid) on the home page -->
+  <div class="works spots" id="home-spots" data-max="9">
+   <!-- Automatically shows all spotlights from case-studies.html, capped at 9 -->
    <a class="work" href="deep-dives/galactic-center.html"><span class="work-img"><img src="deep-dives/assets/galactic-center/complete-1536.webp" alt="Electric blue MeerKAT radio filaments, warm amber Chandra X-ray gas, and SOFIA magnetic field streamlines across the Milky Way Galactic Center" loading="lazy"></span><div><span class="kicker">Milky Way Galactic Center · 8K</span><h3>Behind a wall of dark dust lies the magnetized engine of the Milky Way</h3><span class="readout">l = 0.0°, b = 0.0° · 1.50° × 0.85° · 7,680 × 4,320 px</span><span class="bands"><span class="band-chip radio">MeerKAT 1.28 GHz</span><span class="band-chip xray">Chandra</span><span class="band-chip ir">SOFIA 214 µm</span><span class="band-chip opt">Pan-STARRS1</span></span></div></a>
+   <a class="work" href="deep-dives/mrc-0600-399.html"><span class="work-img"><img src="deep-dives/assets/mrc-0600-399/complete-1536.webp" alt="Blue radio jets bending sideways above red X-ray gas" loading="lazy" style="object-position:40% 50%"></span><div><span class="kicker">MRC 0600-399</span><h3>A supermassive black hole’s twin jets slam into an invisible magnetic wall and bend 90°</h3><span class="readout">RA 90.572° · Dec −39.943° · 10′ × 5.6′</span><span class="bands"><span class="band-chip opt">Euclid</span><span class="band-chip opt">DECam</span><span class="band-chip radio">MeerKAT</span><span class="band-chip xray">Chandra</span></span></div></a>
    <a class="work" href="deep-dives/ngc-6365.html"><span class="work-img"><img src="deep-dives/assets/ngc-6365/version-b.webp" alt="Two overlapping spirals in Euclid light" loading="lazy"></span><div><span class="kicker">NGC 6365 · Arp 30</span><h3>The spiral that looked like an arm</h3><span class="readout">80″ × 100″ portrait · Draco</span><span class="bands"><span class="band-chip opt">Euclid VIS</span><span class="band-chip ir">NISP</span><span class="band-chip opt">Pan-STARRS1</span></span></div></a>
    <a class="work" href="deep-dives/abell-3376.html"><span class="work-img"><img src="deep-dives/assets/abell-3376/radio-1536.webp" alt="Two blue radio arcs around colliding galaxy clusters" loading="lazy"></span><div><span class="kicker">Abell 3376</span><h3>Two galaxy clusters smashed through each other 600 million years ago. Their shock waves are still rolling outward, 6.5 million light-years apart</h3><span class="readout">RA 90.394° · Dec −40.016° · 36,000 × 20,250 px</span><span class="bands"><span class="band-chip opt">Euclid</span><span class="band-chip opt">DECam</span><span class="band-chip ir">NISP</span><span class="band-chip radio">MeerKAT</span></span></div></a>
    <a class="work" href="deep-dives/eso-300-014.html"><span class="work-img"><img src="deep-dives/assets/eso-300-014-1920.webp" alt="The blue spiral galaxy ESO 300-014" loading="lazy"></span><div><span class="kicker">ESO 300-014</span><h3>In old sky surveys this galaxy was a faint blue smudge. Euclid breaks it into glowing knots of star formation</h3><span class="readout">RA 47.410° · Dec −41.032° · 7,680 × 4,320 px</span><span class="bands"><span class="band-chip opt">Euclid VIS</span><span class="band-chip opt">DECam</span></span></div></a>
@@ -95,7 +96,7 @@
 <!-- gs:foot:end -->
 <script src="live.js?v=20261206" defer></script>
 <script src="visuals.js?v=3" defer></script>
-<script src="home.js?v=20261206g" defer></script>
+<script src="home.js?v=20261208a" defer></script>
 <script>
 const oldSection = { '#case-study': 'case-studies.html', '#gallery': 'gallery.html', '#workspace': 'live-search.html#logbook' };
 const destination = Object.hasOwn(oldSection, location.hash) && oldSection[location.hash];
