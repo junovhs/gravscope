@@ -1,6 +1,11 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 10:30 p.m. PST checkpoint — Round 2 completed
+- Homebox scored **614,014/614,014 usable cutouts** (150 chunks; **614,005 distinct source PNG hashes**). The sole pre-existing exclusion remains the release’s 33-byte header-only PNG. Both previously failing images passed exact-source verification; the underlying intermittent runner fault is not diagnosed.
+- [Review the 75-image Round 2 sheet](https://junovhs.github.io/gravscope/webb-production-v1/review-r2/) and [read the public verification receipt](docs/webb-production-v1/review-r2/verification.json). Selected 75 from the highest 132 ranked rows; 28 matched excluded filenames, 28 matched the 30″ catalog/prior-use buffer, and one was within 3″ of an already selected tile. The final set has zero overlap with all 75 Round 1 review rows by index, original PNG hash, or basename. The closest Round 1 center is 35.249453″ away. Pinned catalog checks do not establish global novelty.
+- Frozen validation: exact-release top two **3/4 → 2/4** (both Round 2 hits in UDS); legacy **1/6 → 1/6**. The same 116 control inputs were reused; field overlap limits the comparison. The result is exploratory, not a validation of lens sensitivity or a discovery claim. The ranked CSV and raw scores are not published. No Round 3 started.
+
 ## 2026-12-07, 9:30 p.m. PST checkpoint — 507,904 Round 2 scores preserved
 - Verified **507,904 of 614,014** scorable cutouts (**82.7%**, 124 chunks), **106,110** left at the receipt. The subsequent batch stopped when the original image decoder could not read a PNG staged in RAM. The exact archive input has not been declared defective or dropped.
 - Dispatched a bounded Homebox continuation gated on the failed image matching its independently recorded Round 1 source digest, then decoding twice with the same pipeline. Model, source release and saved chunks are unchanged. Contact sheet pending. No new verified owner instructions; next checkpoint **10:30 p.m. PST**.

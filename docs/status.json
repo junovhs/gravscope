@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T05:34:06.890Z",
-  "valid_until": "2026-12-08T06:50:00.000Z",
+  "observed_at": "2026-12-08T06:32:13.499Z",
+  "valid_until": "2026-12-08T07:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -22,11 +22,17 @@
     },
     {
       "title": "Round 2 active learning",
-      "state": "working",
-      "detail": "Homebox verified 507,904 of 614,014 scores (82.7%). A decoder error stopped the next batch. A checksummed replay and continuation were dispatched; contact sheet pending."
+      "state": "complete",
+      "detail": "All 614,014 usable Webb cutouts scored; 75 fresh images passed the prior-review and catalog filters. Exploratory ranking only."
     }
   ],
   "results": [
+    {
+      "title": "Webb Round 2: 75-image contact sheet",
+      "detail": "All 614,014 usable rows scored. 75 ranked observations with no Round 1 overlap. Not a lens probability.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v1/review-r2/README.md",
+      "at": "2026-12-08T06:32:13.499Z"
+    },
     {
       "title": "Round 2 fit verified on the same 116 controls",
       "detail": "Exact-release top-two: 2/4, down from 3/4. Legacy: 1/6, unchanged; these are regression checks, not blind validation.",
@@ -663,13 +669,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-08T06:30:00.000Z",
-  "next_wake": "2026-12-08T06:30:00.000Z",
+  "next_checkpoint_at": "2026-12-08T07:30:00.000Z",
+  "next_wake": "2026-12-08T07:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "valid_until": "2026-12-08T06:50:00.000Z",
-    "observed_at": "2026-12-08T05:34:06.890Z",
-    "next_wake": "2026-12-08T06:30:00.000Z",
-    "detail": "Checking the original bytes and decoder for one image before continuing from 507,904 verified scores."
+    "valid_until": "2026-12-08T07:50:00.000Z",
+    "observed_at": "2026-12-08T06:32:13.499Z",
+    "next_wake": "2026-12-08T07:30:00.000Z",
+    "detail": "Verifying deployment of the completed Round 2 contact sheet. No Round 3 work started."
   }
 }

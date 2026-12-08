@@ -1,0 +1,54 @@
+{
+  "round": 2,
+  "model_checkpoint_sha256": "d25fde0089e8a617e9e8421573836aa3f020933fab475b514eaa49a0f690d4fa",
+  "catalog_release": "https://doi.org/10.5281/zenodo.19147582",
+  "release_rows": 614015,
+  "scorable_rows": 614014,
+  "distinct_source_png_sha256": 614005,
+  "excluded_release_rows": 1,
+  "completed_chunks": 150,
+  "selected_review_images": 75,
+  "prior_review_rows_checked": 75,
+  "round1_overlap": {
+    "release_index": 0,
+    "original_png_sha256": 0,
+    "basename": 0
+  },
+  "nearest_round1_center_arcsec": 35.249453,
+  "selection": {
+    "prefix_rows": 132,
+    "known_or_prior_use_coordinate_arcsec": 30,
+    "distinct_selected_coordinate_arcsec": 3,
+    "pinned_catalog_and_history_anchors": 35409,
+    "rejected": {
+      "basename": 28,
+      "catalog_or_prior_use_coordinate": 28,
+      "distinctness_coordinate": 1
+    }
+  },
+  "fixed_validation": {
+    "inputs": 116,
+    "exact_release_top_two": {
+      "round1": "3/4",
+      "round2": "2/4"
+    },
+    "legacy_top_two": {
+      "round1": "1/6",
+      "round2": "1/6"
+    },
+    "field_overlap": true,
+    "blind_sensitivity_validated": false
+  },
+  "display": {
+    "pdf_sha256": "e59804761c84dd2593902c7b04abc8add091e01d891199b72c40ef4d4a9b9bd2",
+    "images": {
+      "gravscope-contact-01.jpg": "12809143d98bb8d2b6b43dd886248226af381db34d168fcd17b03b35bd223ac0",
+      "gravscope-contact-02.jpg": "a64aa56ebb3b125dd3763cf1ccd0dba34d7853ea59e52d4728fa418c0037d266",
+      "gravscope-contact-03.jpg": "e1e788bf08154c7c2020d77ac2593ca52015e45e7e4fed1221f66fe961689e2d",
+      "gravscope-contact-04.jpg": "d95eeb2662ab05780212dd3524ccb7370afc7636d3c37d9d90b55d9574608479",
+      "gravscope-contact-05.jpg": "f565cc8f5e9ebea2ee5af5eb89f2c068d8436e901e35e7f15374730efd9c578f"
+    },
+    "contains_numeric_scores": false
+  },
+  "classification": "none"
+}
