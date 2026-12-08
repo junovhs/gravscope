@@ -1,0 +1,611 @@
+{
+  "by_field": {
+    "CEERS": 1,
+    "COSMOS": 45
+  },
+  "by_primary_source": {
+    "cowls_M25": 2,
+    "cowls_P18": 4,
+    "cowls_S08": 7,
+    "cowls_S09": 4,
+    "cowls_S10": 6,
+    "cowls_S11": 1,
+    "cowls_S12": 2,
+    "dima_class_a": 17,
+    "lenscat_confident": 3
+  },
+  "catalog_release": "https://doi.org/10.5281/zenodo.19147582",
+  "count": 46,
+  "dedup_radius_arcsec": 3.0,
+  "min_separation_from_all_validation_fields_deg": 79.0665,
+  "positives": [
+    {
+      "aliases": [],
+      "basename": "astrodeep_jw01345-o002_t022_nircam_clear-214.888879-52.883553.png",
+      "dec": 52.883553,
+      "field": "CEERS",
+      "grade": "A",
+      "ra": 214.888879,
+      "release_index": 114428,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000214.889+00052.884"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ100018+022138"
+      ],
+      "basename": "astrodeep_jw01727-o051_t051_nircam_clear-150.076927-2.36076.png",
+      "dec": 2.36076,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.076927,
+      "release_index": 130532,
+      "sep_arcsec": 0.0307,
+      "source": "dima_class_a",
+      "source_id": "J000150.077+00002.361"
+    },
+    {
+      "aliases": [],
+      "basename": "astrodeep_jw01727-o053_t059_nircam_clear-150.09463-2.38926.png",
+      "dec": 2.38926,
+      "field": "COSMOS",
+      "grade": "confident",
+      "ra": 150.09463,
+      "release_index": 137218,
+      "sep_arcsec": 1.4501,
+      "source": "lenscat_confident",
+      "source_id": "CFHTLS-CL-J100022+022321"
+    },
+    {
+      "aliases": [],
+      "basename": "astrodeep_jw01727-o058_t076_nircam_clear-150.139135-2.227559.png",
+      "dec": 2.227559,
+      "field": "COSMOS",
+      "grade": "S08/AAABBX",
+      "ra": 150.139135,
+      "release_index": 147393,
+      "sep_arcsec": 0.0274,
+      "source": "cowls_S08",
+      "source_id": "COSJ100033+021339"
+    },
+    {
+      "aliases": [],
+      "basename": "astrodeep_jw01727-o060_t084_nircam_clear-150.183582-2.252408.png",
+      "dec": 2.252408,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.183582,
+      "release_index": 154682,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000150.184+00002.252"
+    },
+    {
+      "aliases": [],
+      "basename": "astrodeep_jw01810-o002_t002_nircam_clear-150.092521-2.202988.png",
+      "dec": 2.202988,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.092521,
+      "release_index": 162913,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000150.093+00002.203"
+    },
+    {
+      "aliases": [],
+      "basename": "astrodeep_jw01837-o003_t003_nircam_clear-150.095056-2.30049.png",
+      "dec": 2.30049,
+      "field": "COSMOS",
+      "grade": "P18",
+      "ra": 150.095056,
+      "release_index": 244676,
+      "sep_arcsec": 0.0214,
+      "source": "cowls_P18",
+      "source_id": "COSJ100022+021801"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ100028+021928"
+      ],
+      "basename": "astrodeep_jw01837-o003_t003_nircam_clear-150.119053-2.324507.png",
+      "dec": 2.324507,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.119053,
+      "release_index": 244696,
+      "sep_arcsec": 0.0523,
+      "source": "dima_class_a",
+      "source_id": "J000150.119+00002.325"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ100024+021749"
+      ],
+      "basename": "astrodeep_jw01837-o003_t003_nircam_clear-150.100094-2.297128.png",
+      "dec": 2.297128,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.100094,
+      "release_index": 244700,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000150.100+00002.297"
+    },
+    {
+      "aliases": [],
+      "basename": "astrodeep_jw01837-o003_t003_nircam_clear-150.118197-2.292125.png",
+      "dec": 2.292125,
+      "field": "COSMOS",
+      "grade": "S10/AAAAAU",
+      "ra": 150.118197,
+      "release_index": 244725,
+      "sep_arcsec": 0.2096,
+      "source": "cowls_S10",
+      "source_id": "COSJ100028+021731"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o004_t010_nircam_clear-149.91389118469434-2.5442693920710484.png",
+      "dec": 2.5442693920710484,
+      "field": "COSMOS",
+      "grade": "S08/AAABBU",
+      "ra": 149.91389118469434,
+      "release_index": 315226,
+      "sep_arcsec": 0.0021,
+      "source": "cowls_S08",
+      "source_id": "COSJ095939+023239"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ095953+023319"
+      ],
+      "basename": "cosmos_jw01727-o006_t018_nircam_clear-149.97466091383416-2.555467548538879.png",
+      "dec": 2.555467548538879,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 149.97466091383416,
+      "release_index": 318905,
+      "sep_arcsec": 0.0989,
+      "source": "dima_class_a",
+      "source_id": "J000149.975+00002.555"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o078_t006_nircam_clear-149.76963939862804-2.205291662874878.png",
+      "dec": 2.205291662874878,
+      "field": "COSMOS",
+      "grade": "confident",
+      "ra": 149.76963939862804,
+      "release_index": 325217,
+      "sep_arcsec": 0.2178,
+      "source": "lenscat_confident",
+      "source_id": "COSMOS5914+1219"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o079_t013_nircam_clear-149.82191493138131-2.290473925580991.png",
+      "dec": 2.290473925580991,
+      "field": "COSMOS",
+      "grade": "S09/AAAABX",
+      "ra": 149.82191493138131,
+      "release_index": 328783,
+      "sep_arcsec": 0.0102,
+      "source": "cowls_S09",
+      "source_id": "COSJ095917+021725"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o079_t013_nircam_clear-149.84738420213134-2.2756347790396823.png",
+      "dec": 2.2756347790396823,
+      "field": "COSMOS",
+      "grade": "S08/AAABBU",
+      "ra": 149.84738420213134,
+      "release_index": 329237,
+      "sep_arcsec": 0.0221,
+      "source": "cowls_S08",
+      "source_id": "COSJ095923+021632"
+    },
+    {
+      "aliases": [
+        "cowls_S09:COSJ095912+020750"
+      ],
+      "basename": "cosmos_jw01727-o080_t014_nircam_clear-149.80160353560535-2.1308188136347024.png",
+      "dec": 2.1308188136347024,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 149.80160353560535,
+      "release_index": 332086,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000149.802+00002.131"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o080_t014_nircam_clear-149.81140746038685-2.2054253447495427.png",
+      "dec": 2.2054253447495427,
+      "field": "COSMOS",
+      "grade": "M25",
+      "ra": 149.81140746038685,
+      "release_index": 332091,
+      "sep_arcsec": 0.0734,
+      "source": "cowls_M25",
+      "source_id": "COSJ095914+021219"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o080_t014_nircam_clear-149.80063303777007-2.1310710596778395.png",
+      "dec": 2.1310710596778395,
+      "field": "COSMOS",
+      "grade": "S10/AAAABB",
+      "ra": 149.80063303777007,
+      "release_index": 332138,
+      "sep_arcsec": 0.0204,
+      "source": "cowls_S10",
+      "source_id": "COSJ095912+020751"
+    },
+    {
+      "aliases": [
+        "cowls_S10:COSJ095930+021351"
+      ],
+      "basename": "cosmos_jw01727-o081_t021_nircam_clear-149.8747171774751-2.2311562994152285.png",
+      "dec": 2.2311562994152285,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 149.8747171774751,
+      "release_index": 335964,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000149.875+00002.231"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ095921+020638",
+        "lenscat_confident:095921+020638",
+        "lenscat_confident:COSMOS5921+0638",
+        "lenscat_confident:095921+020638",
+        "lenscat_confident:62"
+      ],
+      "basename": "cosmos_jw01727-o084_t030_nircam_clear-149.8406885718173-2.1106503981735374.png",
+      "dec": 2.1106503981735374,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 149.8406885718173,
+      "release_index": 342953,
+      "sep_arcsec": 0.0092,
+      "source": "dima_class_a",
+      "source_id": "J000149.841+00002.111"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o084_t030_nircam_clear-149.8561663483584-2.112124644354032.png",
+      "dec": 2.112124644354032,
+      "field": "COSMOS",
+      "grade": "P18",
+      "ra": 149.8561663483584,
+      "release_index": 342978,
+      "sep_arcsec": 0.0277,
+      "source": "cowls_P18",
+      "source_id": "COSJ095925+020643"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o084_t030_nircam_clear-149.85113930341106-2.13545532073203.png",
+      "dec": 2.13545532073203,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 149.85113930341106,
+      "release_index": 343034,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000149.851+00002.135"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o085_t037_nircam_clear-149.9419274847306-2.2247003956805425.png",
+      "dec": 2.2247003956805425,
+      "field": "COSMOS",
+      "grade": "S08/AAABBX",
+      "ra": 149.9419274847306,
+      "release_index": 347629,
+      "sep_arcsec": 0.0083,
+      "source": "cowls_S08",
+      "source_id": "COSJ095946+021328"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o086_t038_nircam_clear-149.8947887813873-2.1093632164892946.png",
+      "dec": 2.1093632164892946,
+      "field": "COSMOS",
+      "grade": "P18",
+      "ra": 149.8947887813873,
+      "release_index": 351111,
+      "sep_arcsec": 0.0235,
+      "source": "cowls_P18",
+      "source_id": "COSJ095934+020633"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o091_t061_nircam_clear-150.02317600926497-2.20648176311338.png",
+      "dec": 2.20648176311338,
+      "field": "COSMOS",
+      "grade": "S10/AAAABB",
+      "ra": 150.02317600926497,
+      "release_index": 370132,
+      "sep_arcsec": 0.0065,
+      "source": "cowls_S10",
+      "source_id": "COSJ100005+021223"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o096_t078_nircam_clear-150.05463137763763-2.039858139522021.png",
+      "dec": 2.039858139522021,
+      "field": "COSMOS",
+      "grade": "S09/AAAABX",
+      "ra": 150.05463137763763,
+      "release_index": 386231,
+      "sep_arcsec": 0.0101,
+      "source": "cowls_S09",
+      "source_id": "COSJ100013+020223"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o100_t094_nircam_clear-150.11322458428276-2.014225209672554.png",
+      "dec": 2.014225209672554,
+      "field": "COSMOS",
+      "grade": "S10/AAAABB",
+      "ra": 150.11322458428276,
+      "release_index": 400684,
+      "sep_arcsec": 0.0287,
+      "source": "cowls_S10",
+      "source_id": "COSJ100027+020051"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o102_t102_nircam_clear-150.1790776886406-2.036798384993949.png",
+      "dec": 2.036798384993949,
+      "field": "COSMOS",
+      "grade": "S08/AAABBX",
+      "ra": 150.1790776886406,
+      "release_index": 408426,
+      "sep_arcsec": 0.0017,
+      "source": "cowls_S08",
+      "source_id": "COSJ100042+020212"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o104_t110_nircam_clear-150.2119099695659-2.066059777574175.png",
+      "dec": 2.066059777574175,
+      "field": "COSMOS",
+      "grade": "S10/AAAABS",
+      "ra": 150.2119099695659,
+      "release_index": 416086,
+      "sep_arcsec": 0.108,
+      "source": "cowls_S10",
+      "source_id": "COSJ100050+020357"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o106_t118_nircam_clear-150.2638758360307-2.033102264997447.png",
+      "dec": 2.033102264997447,
+      "field": "COSMOS",
+      "grade": "S09/AAABBS",
+      "ra": 150.2638758360307,
+      "release_index": 423941,
+      "sep_arcsec": 0.0406,
+      "source": "cowls_S09",
+      "source_id": "COSJ100103+020159"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o108_t126_nircam_clear-150.27716853183682-1.9800040533908192.png",
+      "dec": 1.9800040533908192,
+      "field": "COSMOS",
+      "grade": "S08/AABBBS",
+      "ra": 150.27716853183682,
+      "release_index": 431582,
+      "sep_arcsec": 0.0056,
+      "source": "cowls_S08",
+      "source_id": "COSJ100106+015848"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o113_t149_nircam_clear-150.4169666529348-2.0114186054538523.png",
+      "dec": 2.0114186054538523,
+      "field": "COSMOS",
+      "grade": "confident",
+      "ra": 150.4169666529348,
+      "release_index": 451078,
+      "sep_arcsec": 0.7614,
+      "source": "lenscat_confident",
+      "source_id": "J100140.12+020040.9"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o118_t016_nircam_clear-149.73771466113726-1.9970815656268408.png",
+      "dec": 1.9970815656268408,
+      "field": "COSMOS",
+      "grade": "P18",
+      "ra": 149.73771466113726,
+      "release_index": 470376,
+      "sep_arcsec": 0.0074,
+      "source": "cowls_P18",
+      "source_id": "COSJ095857+015949"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o122_t032_nircam_clear-149.79403966411817-2.0082403709022287.png",
+      "dec": 2.0082403709022287,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 149.79403966411817,
+      "release_index": 486116,
+      "sep_arcsec": 0.0,
+      "source": "dima_class_a",
+      "source_id": "J000149.794+00002.008"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o124_t040_nircam_clear-149.83391964689258-1.981015189818376.png",
+      "dec": 1.981015189818376,
+      "field": "COSMOS",
+      "grade": "M25",
+      "ra": 149.83391964689258,
+      "release_index": 494022,
+      "sep_arcsec": 0.3379,
+      "source": "cowls_M25",
+      "source_id": "COSJ095920+015851"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ095917+015424"
+      ],
+      "basename": "cosmos_jw01727-o124_t040_nircam_clear-149.82149946199957-1.9069663898187883.png",
+      "dec": 1.9069663898187883,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 149.82149946199957,
+      "release_index": 494114,
+      "sep_arcsec": 0.3622,
+      "source": "dima_class_a",
+      "source_id": "J000149.821+00001.907"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ100025+015245"
+      ],
+      "basename": "cosmos_jw01727-o140_t104_nircam_clear-150.10670721619695-1.8792895241355392.png",
+      "dec": 1.8792895241355392,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.10670721619695,
+      "release_index": 553648,
+      "sep_arcsec": 0.0087,
+      "source": "dima_class_a",
+      "source_id": "J000150.107+00001.879"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ100024+015334"
+      ],
+      "basename": "cosmos_jw01727-o140_t104_nircam_clear-150.10047384907813-1.893013610802264.png",
+      "dec": 1.893013610802264,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.10047384907813,
+      "release_index": 553716,
+      "sep_arcsec": 0.0607,
+      "source": "dima_class_a",
+      "source_id": "J000150.100+00001.893"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o144_t120_nircam_clear-150.19514223197547-1.8415069828115525.png",
+      "dec": 1.8415069828115525,
+      "field": "COSMOS",
+      "grade": "S09/AAAABU",
+      "ra": 150.19514223197547,
+      "release_index": 567328,
+      "sep_arcsec": 0.0139,
+      "source": "cowls_S09",
+      "source_id": "COSJ100046+015029"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o145_t127_nircam_clear-150.25333154253167-1.948108664745068.png",
+      "dec": 1.948108664745068,
+      "field": "COSMOS",
+      "grade": "S08/AABBBS",
+      "ra": 150.25333154253167,
+      "release_index": 570754,
+      "sep_arcsec": 0.0044,
+      "source": "cowls_S08",
+      "source_id": "COSJ100100+015653"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o145_t127_nircam_clear-150.27045938906133-1.942173537309322.png",
+      "dec": 1.942173537309322,
+      "field": "COSMOS",
+      "grade": "S10/AAAABB",
+      "ra": 150.27045938906133,
+      "release_index": 570864,
+      "sep_arcsec": 0.0217,
+      "source": "cowls_S10",
+      "source_id": "COSJ100104+015631"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ100047+015023",
+        "lenscat_confident:51"
+      ],
+      "basename": "cosmos_jw01727-o146_t128_nircam_clear-150.19857069491073-1.8397944520315423.png",
+      "dec": 1.8397944520315423,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.19857069491073,
+      "release_index": 574241,
+      "sep_arcsec": 0.0587,
+      "source": "dima_class_a",
+      "source_id": "J000150.199+00001.840"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o146_t128_nircam_clear-150.21825351750854-1.8156427899151488.png",
+      "dec": 1.8156427899151488,
+      "field": "COSMOS",
+      "grade": "S11/AAAAAB",
+      "ra": 150.21825351750854,
+      "release_index": 574246,
+      "sep_arcsec": 0.0036,
+      "source": "cowls_S11",
+      "source_id": "COSJ100052+014856"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o147_t135_nircam_clear-150.29218982291653-1.9042063489658003.png",
+      "dec": 1.9042063489658003,
+      "field": "COSMOS",
+      "grade": "S12/AAAAAA",
+      "ra": 150.29218982291653,
+      "release_index": 577940,
+      "sep_arcsec": 0.0185,
+      "source": "cowls_S12",
+      "source_id": "COSJ100110+015415"
+    },
+    {
+      "aliases": [
+        "cowls_M25:COSJ100119+014849"
+      ],
+      "basename": "cosmos_jw01727-o152_t152_nircam_clear-150.3305261317461-1.813614220957787.png",
+      "dec": 1.813614220957787,
+      "field": "COSMOS",
+      "grade": "A",
+      "ra": 150.3305261317461,
+      "release_index": 598598,
+      "sep_arcsec": 0.0053,
+      "source": "dima_class_a",
+      "source_id": "J000150.331+00001.814"
+    },
+    {
+      "aliases": [],
+      "basename": "cosmos_jw01727-o153_t005_nircam_clear-149.78554359079186-2.266505518420336.png",
+      "dec": 2.266505518420336,
+      "field": "COSMOS",
+      "grade": "S12/AAAAAA",
+      "ra": 149.78554359079186,
+      "release_index": 602659,
+      "sep_arcsec": 0.0046,
+      "source": "cowls_S12",
+      "source_id": "COSJ095908+021559"
+    }
+  ],
+  "representation": "exact_dima_release_224x224_rgb_png",
+  "training_fields": [
+    "CEERS",
+    "COSMOS",
+    "GOODS-N"
+  ],
+  "version": "webb-corpus-v2"
+}
