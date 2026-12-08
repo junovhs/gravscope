@@ -1,4 +1,15 @@
-# Agent instructions — Gravscope
+# Agent instructions — Gravscope / Project Lookback
+
+## Start Here — 30-Second Onboarding (read first)
+
+1. **Read [docs/START_HERE.md](docs/START_HERE.md)** for the 1-page architecture map (the 4 pillars, Homebox `gravscope-runner`, directory layout, and Ishoo worktree workflow).
+2. **Use Ishoo:** Start with `ishoo_status`, claim isolated work with `ishoo_claim` (edit inside `.ishoo/worktrees/<ID>` so parallel agents never collide), and finish with `ishoo_land`.
+3. **Read project rules in `docs/rules/`** *(Ishoo's built-in `ishoo_rules` tool only lists `testing` and `getting-started`; project domain rules live in `docs/rules/`)*:
+   - **[docs/rules/publishing.md](docs/rules/publishing.md) (`DEC-22` — Live Site Publishing Contract):** Whenever you ship a lens-search milestone, contact sheet, native FITS triage, or Homebox run, you **MUST** update **`docs/status.json`** (`observed_at`, `valid_until`, `state`, `workstreams`, `results` with exact GitHub report URLs) + report **`visuals.json`** + **`RESEARCH_LEDGER.md`**. *(This supersedes the obsolete Dec 4 "Do not change the status feed" note below.)*
+   - [docs/rules/strategy.md](docs/rules/strategy.md) · [docs/rules/visualization.md](docs/rules/visualization.md) · [docs/rules/lightfield.md](docs/rules/lightfield.md) · [docs/rules/targets.md](docs/rules/targets.md) · Decisions: `docs/decisions/DEC-01.md`…`DEC-22.md`.
+4. **Hard scientific invariants (never violate):** Unmodified established lens-discovery pipelines only (custom detectors prohibited); strict sky-disjoint validation (`≥70°`); rank-only public contact sheets (zero numeric scores/CSVs published); no external announcements/submissions/author emails without owner approval; Cosmic 100 targets must clear `sidequest/PRIOR_ART.md` & Gate 0 (`DEC-21`).
+
+---
 
 ## Current owner priority (Dec 4 morning) — complete the actual training corpus
 
@@ -76,7 +87,7 @@ Track this work in [4 — second-pass issue](https://github.com/junovhs/gravscop
 
 ## Public visual evidence handoff
 
-The owner wants the public Gravscope dashboard to show real research imagery linked to the work being reported. See [visual publishing guide](docs/visual-publishing.md). When a research batch already produces a useful observed cutout, montage, coverage plot, or model/residual comparison, commit a small presentation copy alongside its evidence report and link it directly in the report's Markdown. Optional `visuals.json` metadata provides a plain-language title, caption, source/report paths, and observation versus analysis classification. Use the exact report URL in checkpoint results. The automated imagery workflow independently prepares and publishes display copies, and may derive field-context previews from existing native-input receipts. Do not change the status feed, spend a research batch generating decorative imagery, remove scientific annotations, or imply that an unvalidated candidate is a confirmed lens. Preserve scientific provenance and distinguish display stretches from measurement.
+The owner wants the public Gravscope dashboard to show real research imagery linked to the work being reported. See [visual publishing guide](docs/visual-publishing.md). When a research batch already produces a useful observed cutout, montage, coverage plot, or model/residual comparison, commit a small presentation copy alongside its evidence report and link it directly in the report's Markdown. Optional `visuals.json` metadata provides a plain-language title, caption, source/report paths, and observation versus analysis classification. Use the exact report URL in checkpoint results. The automated imagery workflow independently prepares and publishes display copies, and may derive field-context previews from existing native-input receipts. *(Note: the earlier Dec 4 "Do not change the status feed" restriction is superseded by [DEC-22](docs/decisions/DEC-22.md) and [docs/rules/publishing.md](docs/rules/publishing.md) — agents shipping lens-search milestones MUST update `docs/status.json` so Follow along stays live.)* Do not spend a research batch generating decorative imagery, remove scientific annotations, or imply that an unvalidated candidate is a confirmed lens. Preserve scientific provenance and distinguish display stretches from measurement.
 
 ## Public case study writing
 
