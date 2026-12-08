@@ -8,8 +8,8 @@ import { editableStops, mountGradientEditor } from "./gradient-editor.js";
 import { recordEdit } from "./edit-history.js";
 import { attachHistogram } from "./histogram.js";
 import { gradientLibraryKey, gradientRecord, importGradient, readGradientLibrary } from "./gradient-files.js";
-import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-3";
-import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=native-view-3";
+import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-4";
+import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=native-view-4";
 import { signatureGeometry, signatureSVG } from "./credit.js?v=credit-1";
 import { creditRaster, rasterFormats, signatureSource } from "./credit-export.js?v=credit-1";
 import { mountCreditPanel } from "./credit-panel.js?v=credit-format-1";
@@ -513,18 +513,37 @@ const updateHistogram = attachHistogram(histogram,byId("histogram-stats"),byId("
 
 function drawOrientation() {
   const odd = turns % 2 === 1;
-  const width = odd ? dataset.height : dataset.width;
-  const height = odd ? dataset.width : dataset.height;
+  const srcW = odd ? dataset.height : dataset.width;
+  const srcH = odd ? dataset.width : dataset.height;
+  // Render Fit view at native display DPI (capped at 2560px) so stars & vector magnetism stay razor-sharp
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const availW = Math.max(1, (stage.clientWidth || srcW) * dpr);
+  const availH = Math.max(1, (stage.clientHeight || srcH) * dpr);
+  const fitScale = Math.min(availW / srcW, availH / srcH);
+  const scale = Math.max(1, Math.min(2560 / Math.max(srcW, srcH), fitScale));
+  const width = Math.max(srcW, Math.round(srcW * scale));
+  const height = Math.max(srcH, Math.round(srcH * scale));
   if (canvas.width !== width || canvas.height !== height) {
     canvas.width = width;
     canvas.height = height;
   }
   context.setTransform(1, 0, 0, 1, 0, 0);
   context.clearRect(0, 0, width, height);
+  context.imageSmoothingEnabled = true;
+  context.imageSmoothingQuality = "high";
+  context.save();
   context.translate(width / 2, height / 2);
   context.rotate(turns * Math.PI / 2);
   if (mirrored) context.scale(-1, 1);
-  context.drawImage(scratch, -dataset.width / 2, -dataset.height / 2);
+  const drawW = odd ? height : width;
+  const drawH = odd ? width : height;
+  const rasterSource = dataset.hybrid ? scratchRaster : scratch;
+  context.drawImage(rasterSource, -drawW / 2, -drawH / 2, drawW, drawH);
+  if (dataset.magnetic && selected < 0) {
+    context.translate(-drawW / 2, -drawH / 2);
+    drawMagnetism(context, dataset.magnetic, renderSettings(), drawW, drawH);
+  }
+  context.restore();
   byId("orientation").textContent = turns * 90 + "°" + (mirrored ? " · mirrored" : "");
   byId("flip").setAttribute("aria-pressed", mirrored);
   byId("grid").setAttribute("aria-pressed", grid);
@@ -587,25 +606,18 @@ function refreshNativeView() {
     nativePreview.hide();
     return;
   }
-  if (canRenderNative()) {
-    const frame = currentNativeRender(previewBytes);
-    frame.magnetic = dataset.magnetic;
-    frame.settings = renderSettings();
-    frame.selected = selected;
-    nativePreview.show(frame);
-  } else {
-    const [width, height] = nativeCropDimensions();
-    nativePreview.showCrop({
-      width,
-      height,
-      turns,
-      mirrored,
-      raster: scratchRaster,
-      magnetic: dataset.magnetic,
-      settings: renderSettings(),
-      selected,
-    });
-  }
+  const [width, height] = nativeCropDimensions();
+  nativePreview.showCrop({
+    width,
+    height,
+    turns,
+    mirrored,
+    raster: dataset.hybrid ? scratchRaster : scratch,
+    magnetic: dataset.magnetic,
+    settings: renderSettings(),
+    selected,
+    nativeFrame: canRenderNative() ? currentNativeRender(previewBytes) : null,
+  });
 }
 
 function render() {
@@ -633,9 +645,6 @@ function render() {
       scratchRaster.height = dataset.height;
     }
     scratchRasterContext.putImageData(frame, 0, 0);
-    if (dataset.magnetic && selected < 0) {
-      drawMagnetism(scratchContext, dataset.magnetic, settings, dataset.width, dataset.height);
-    }
     drawOrientation();
     updateHistogram(out);
     return;

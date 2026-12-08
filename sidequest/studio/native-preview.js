@@ -1,4 +1,3 @@
-import { nativeStripDrawer } from "./native-render.js?v=native-view-2";
 import { drawMagnetism } from "./magnetism.js";
 
 // Keep a bounded set of recently viewed strips for panning and grade changes.
@@ -17,142 +16,172 @@ export function cacheNativeBytes(load, limit = 16) {
   };
 }
 
+function viewportToSourceBounds(cropX, cropY, viewW, viewH, width, height, turns, mirrored) {
+  const odd = turns % 2 === 1;
+  const fullW = odd ? height : width;
+  const fullH = odd ? width : height;
+  const corners = [
+    [cropX, cropY],
+    [cropX + viewW, cropY],
+    [cropX, cropY + viewH],
+    [cropX + viewW, cropY + viewH],
+  ];
+  const rad = -turns * Math.PI / 2;
+  const cos = Math.round(Math.cos(rad));
+  const sin = Math.round(Math.sin(rad));
+  let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  for (const [px, py] of corners) {
+    const dx = px - fullW / 2;
+    const dy = py - fullH / 2;
+    let sx = dx * cos - dy * sin;
+    let sy = dx * sin + dy * cos;
+    if (mirrored) sx = -sx;
+    sx += width / 2;
+    sy += height / 2;
+    if (sx < minX) minX = sx;
+    if (sx > maxX) maxX = sx;
+    if (sy < minY) minY = sy;
+    if (sy > maxY) maxY = sy;
+  }
+  return {
+    x0: Math.max(0, Math.floor(minX)),
+    x1: Math.min(width, Math.ceil(maxX)),
+    y0: Math.max(0, Math.floor(minY)),
+    y1: Math.min(height, Math.ceil(maxY)),
+  };
+}
+
 export function mountNativePreview(stage, canvas, status) {
-  let current;
   let cropView;
   let scheduled;
+  let refineTimer;
+  let generation = 0;
   const wrap = canvas.parentElement;
+  const stripCanvas = document.createElement("canvas");
+  const stripCtx = stripCanvas.getContext("2d");
 
-  function visibleRows(frame) {
-    const viewport = stage.getBoundingClientRect();
-    const image = canvas.getBoundingClientRect();
-    const x0 = (viewport.left + stage.clientLeft - image.left) * canvas.width / image.width;
-    const y0 = (viewport.top + stage.clientTop - image.top) * canvas.height / image.height;
-    const x1 = x0 + stage.clientWidth * canvas.width / image.width;
-    const y1 = y0 + stage.clientHeight * canvas.height / image.height;
-    const [start, stop] = [[y0, y1], [frame.height - x1, frame.height - x0],
-      [frame.height - y1, frame.height - y0], [x0, x1]][frame.turns];
-    const rows = [];
-    for (let row = Math.max(0, Math.floor(start / frame.stripRows) * frame.stripRows);
-      row < Math.min(frame.height, stop); row += frame.stripRows) rows.push(row);
-    return rows;
-  }
-
-  function paintCrop() {
-    if (!cropView) return;
-    const { width, height, turns, mirrored, raster, magnetic, settings, selected } = cropView;
+  function viewportMetrics(spec) {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const odd = turns % 2 === 1;
-    const fullW = odd ? height : width;
-    const fullH = odd ? width : height;
-
-    // Virtual full native scroll space in CSS px (1 native pixel = 1 device pixel)
+    const odd = spec.turns % 2 === 1;
+    const fullW = odd ? spec.height : spec.width;
+    const fullH = odd ? spec.width : spec.height;
     const cssFullW = Math.max(stage.clientWidth, Math.round(fullW / dpr));
     const cssFullH = Math.max(stage.clientHeight, Math.round(fullH / dpr));
-    wrap.style.width = cssFullW + "px";
-    wrap.style.height = cssFullH + "px";
-
     const viewCssW = Math.max(1, stage.clientWidth);
     const viewCssH = Math.max(1, stage.clientHeight);
     const viewPxW = Math.max(1, Math.round(viewCssW * dpr));
     const viewPxH = Math.max(1, Math.round(viewCssH * dpr));
-
-    if (canvas.width !== viewPxW || canvas.height !== viewPxH) {
-      canvas.width = viewPxW;
-      canvas.height = viewPxH;
-    }
-    canvas.style.width = viewCssW + "px";
-    canvas.style.height = viewCssH + "px";
-
-    // Current viewport top-left in native pixel coordinates
     const maxScrollX = Math.max(0, cssFullW - viewCssW);
     const maxScrollY = Math.max(0, cssFullH - viewCssH);
-    const sx = Math.min(stage.scrollLeft, maxScrollX);
-    const sy = Math.min(stage.scrollTop, maxScrollY);
-    const cropX = sx * dpr;
-    const cropY = sy * dpr;
+    const cropX = Math.min(stage.scrollLeft, maxScrollX) * dpr;
+    const cropY = Math.min(stage.scrollTop, maxScrollY) * dpr;
+    return { dpr, fullW, fullH, cssFullW, cssFullH, viewCssW, viewCssH, viewPxW, viewPxH, cropX, cropY };
+  }
+
+  function paintCrop() {
+    if (!cropView) return;
+    const spec = cropView;
+    const { width, height, turns, mirrored, raster, magnetic, settings, selected, nativeFrame } = spec;
+    const m = viewportMetrics(spec);
+
+    wrap.style.width = m.cssFullW + "px";
+    wrap.style.height = m.cssFullH + "px";
+    if (canvas.width !== m.viewPxW || canvas.height !== m.viewPxH) {
+      canvas.width = m.viewPxW;
+      canvas.height = m.viewPxH;
+    }
+    canvas.style.width = m.viewCssW + "px";
+    canvas.style.height = m.viewCssH + "px";
 
     const ctx = canvas.getContext("2d");
     ctx.setTransform(1, 0, 0, 1, 0, 0);
-    ctx.clearRect(0, 0, viewPxW, viewPxH);
+    ctx.clearRect(0, 0, m.viewPxW, m.viewPxH);
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = "high";
 
-    // Transform so native full-image coordinates map 1:1 to viewport pixels at (-cropX, -cropY)
     ctx.save();
-    ctx.translate(fullW / 2 - cropX, fullH / 2 - cropY);
+    ctx.translate(m.fullW / 2 - m.cropX, m.fullH / 2 - m.cropY);
     ctx.rotate(turns * Math.PI / 2);
     if (mirrored) ctx.scale(-1, 1);
     ctx.translate(-width / 2, -height / 2);
-
-    // 1. Draw the graded raster layer scaled smoothly into the 1:1 native frame
     ctx.drawImage(raster, 0, 0, width, height);
-
-    // 2. Render vector magnetism directly at true 1:1 native resolution (razor-sharp 8K filaments!)
     if (magnetic && selected < 0) {
       drawMagnetism(ctx, magnetic, settings, width, height);
     }
     ctx.restore();
 
-    const cx = Math.round(cropX + viewPxW / 2);
-    const cy = Math.round(cropY + viewPxH / 2);
-    const label = magnetic
-      ? `100% native crop (${fullW.toLocaleString()} × ${fullH.toLocaleString()} · vectors 1:1 native · center ${cx}, ${cy}) · Drag to pan`
-      : `100% detail crop (${fullW.toLocaleString()} × ${fullH.toLocaleString()} · center ${cx}, ${cy}) · Drag to pan`;
-    status.textContent = label;
+    const cx = Math.round(m.cropX + m.viewPxW / 2);
+    const cy = Math.round(m.cropY + m.viewPxH / 2);
+    status.textContent = nativeFrame
+      ? `100% view (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · refining native pixels…)`
+      : magnetic
+        ? `100% crop (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · vectors 1:1 · center ${cx}, ${cy}) · Drag to pan`
+        : `100% crop (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · center ${cx}, ${cy}) · Drag to pan`;
+
+    clearTimeout(refineTimer);
+    if (nativeFrame) {
+      const token = ++generation;
+      refineTimer = setTimeout(() => refineNative(spec, token), 90);
+    }
   }
 
-  async function paintVisible(view) {
-    if (!view || view.painting || view.failed) return;
-    view.painting = true;
+  async function refineNative(spec, token) {
+    if (!cropView || cropView !== spec || token !== generation) return;
+    const { width, height, turns, mirrored, magnetic, settings, selected, nativeFrame } = spec;
+    const m = viewportMetrics(spec);
+    const bounds = viewportToSourceBounds(m.cropX, m.cropY, m.viewPxW, m.viewPxH, width, height, turns, mirrored);
+    const span = bounds.x1 - bounds.x0;
+    if (span <= 0 || bounds.y1 <= bounds.y0) return;
+
+    const firstRow = Math.floor(bounds.y0 / nativeFrame.stripRows) * nativeFrame.stripRows;
+    const rows = [];
+    for (let row = firstRow; row < bounds.y1; row += nativeFrame.stripRows) rows.push(row);
+
     try {
-      while (current === view) {
-        const frame = view.frame;
-        const rows = visibleRows(frame).filter(row => !view.drawn.has(row)).slice(0, 3);
-        if (!rows.length) {
-          if (frame.magnetic && frame.selected < 0 && !view.magneticDrawn) {
-            const ctx = canvas.getContext("2d");
-            ctx.save();
-            ctx.translate(canvas.width / 2, canvas.height / 2);
-            ctx.rotate(frame.turns * Math.PI / 2);
-            if (frame.mirrored) ctx.scale(-1, 1);
-            ctx.translate(-frame.width / 2, -frame.height / 2);
-            drawMagnetism(ctx, frame.magnetic, frame.settings, frame.width, frame.height);
-            ctx.restore();
-            view.magneticDrawn = true;
-          }
-          status.textContent = "Native export pixels · 100%";
-          break;
-        }
-        status.textContent = "Loading native pixels…";
-        const strips = await Promise.all(rows.map(async row => {
-          const count = Math.min(frame.stripRows, frame.height - row);
-          return { row, count, out: await frame.render(row, count) };
-        }));
-        if (current !== view) return;
-        for (const { row, count, out } of strips) {
-          view.draw(row, count, out);
-          view.drawn.add(row);
-        }
-        view.magneticDrawn = false;
-        await new Promise(resolve => requestAnimationFrame(resolve));
+      const rendered = [];
+      for (const row of rows) {
+        const count = Math.min(nativeFrame.stripRows, height - row);
+        const out = await nativeFrame.render(row, count, bounds.x0, bounds.x1);
+        if (token !== generation || cropView !== spec) return;
+        rendered.push({ row, count, out });
       }
+      if (token !== generation || cropView !== spec) return;
+
+      const ctx = canvas.getContext("2d");
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.save();
+      ctx.translate(m.fullW / 2 - m.cropX, m.fullH / 2 - m.cropY);
+      ctx.rotate(turns * Math.PI / 2);
+      if (mirrored) ctx.scale(-1, 1);
+      ctx.translate(-width / 2, -height / 2);
+      ctx.imageSmoothingEnabled = false;
+
+      if (stripCanvas.width !== span) stripCanvas.width = span;
+      for (const { row, count, out } of rendered) {
+        if (stripCanvas.height !== count) stripCanvas.height = count;
+        stripCtx.putImageData(new ImageData(out, span, count), 0, 0);
+        ctx.drawImage(stripCanvas, bounds.x0, row);
+      }
+      if (magnetic && selected < 0) {
+        drawMagnetism(ctx, magnetic, settings, width, height);
+      }
+      ctx.restore();
+
+      const cx = Math.round(m.cropX + m.viewPxW / 2);
+      const cy = Math.round(m.cropY + m.viewPxH / 2);
+      status.textContent = `Native 1:1 pixels · 100% (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · center ${cx}, ${cy}) · Drag to pan`;
     } catch (error) {
-      if (current === view) {
-        view.failed = true;
-        status.textContent = "Native view failed. " + error.message + " Select 100% to retry.";
+      if (token === generation && cropView === spec) {
+        status.textContent = "Native 1:1 refinement failed: " + error.message;
       }
-    } finally {
-      view.painting = false;
     }
   }
 
   function schedule() {
-    if ((!current && !cropView) || scheduled) return;
+    if (!cropView || scheduled) return;
     scheduled = requestAnimationFrame(() => {
       scheduled = undefined;
-      if (cropView) paintCrop();
-      else if (current) paintVisible(current);
+      paintCrop();
     });
   }
 
@@ -160,23 +189,7 @@ export function mountNativePreview(stage, canvas, status) {
   new ResizeObserver(schedule).observe(stage);
 
   return {
-    show(frame) {
-      cropView = undefined;
-      stage.classList.remove("crop-view");
-      wrap.style.width = wrap.style.height = "";
-      const center = !current || current.frame.turns % 2 !== frame.turns % 2;
-      current = { frame, draw: nativeStripDrawer(canvas, frame), drawn: new Set(), magneticDrawn: false };
-      canvas.style.width = canvas.width / window.devicePixelRatio + "px";
-      canvas.style.height = canvas.height / window.devicePixelRatio + "px";
-      stage.classList.add("native-view");
-      status.hidden = false;
-      status.textContent = "Loading native pixels…";
-      if (center) stage.scrollTo(Math.max(0, (canvas.clientWidth - stage.clientWidth) / 2),
-        Math.max(0, (canvas.clientHeight - stage.clientHeight) / 2));
-      schedule();
-    },
     showCrop(spec) {
-      current = undefined;
       const shouldCenter = !cropView
         || cropView.width !== spec.width
         || cropView.height !== spec.height
@@ -198,8 +211,9 @@ export function mountNativePreview(stage, canvas, status) {
       }
     },
     hide() {
-      if (!current && !cropView) return;
-      current = undefined;
+      if (!cropView) return;
+      generation++;
+      clearTimeout(refineTimer);
       cropView = undefined;
       stage.classList.remove("native-view", "crop-view");
       wrap.style.width = wrap.style.height = "";

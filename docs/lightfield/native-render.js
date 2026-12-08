@@ -14,20 +14,38 @@ export function nativeRender({ metadata, folder, settings, layers, layerOrder, s
     const paint = metadata.xray ? paintWavelength : paintHybrid;
     const stride = metadata.xray ? xrayHybridChannels : hybridChannels;
     let patch;
-    frame.render = async (row, count) => {
+    frame.render = async (row, count, x0 = 0, x1 = width) => {
       if (clean && repairs) patch ??= readBytes(folder + "optical-repair-8k.bin")
         .then(bytes => readRepairs(bytes, width * height, 2));
       const [bytes, corrections] = await Promise.all([readBytes(folder + "strips/" + row + ".f32"), patch]);
       const data = new Float32Array(bytes);
       if (data.length !== count * width * stride) throw new Error("Unexpected native strip length.");
-      const out = new Uint8ClampedArray(count * width * 4);
+      const colStart = Math.max(0, Math.min(width, x0 | 0));
+      const colEnd = Math.max(colStart, Math.min(width, x1 | 0));
+      const span = colEnd - colStart;
+      const out = new Uint8ClampedArray(count * span * 4);
       const stripGrade = { ...grade, layers: regionLayers(row, count) };
-      let record = corrections ? firstIndexAtOrAfter(corrections.indices, row * width) : 0;
-      for (let i = 0, j = 0; j < out.length; i += stride, j += 4) {
-        if (corrections?.indices[record] === row * width + j / 4) {
-          const offset = record++ * 2;
-          paint(out, j, data, i, stripGrade, selected, corrections.values[offset], corrections.values[offset + 1]);
-        } else paint(out, j, data, i, stripGrade, selected);
+      if (colStart === 0 && colEnd === width) {
+        let record = corrections ? firstIndexAtOrAfter(corrections.indices, row * width) : 0;
+        for (let i = 0, j = 0; j < out.length; i += stride, j += 4) {
+          if (corrections?.indices[record] === row * width + j / 4) {
+            const offset = record++ * 2;
+            paint(out, j, data, i, stripGrade, selected, corrections.values[offset], corrections.values[offset + 1]);
+          } else paint(out, j, data, i, stripGrade, selected);
+        }
+      } else {
+        for (let dy = 0; dy < count; dy++) {
+          const globalRow = (row + dy) * width;
+          let record = corrections ? firstIndexAtOrAfter(corrections.indices, globalRow + colStart) : 0;
+          let i = (dy * width + colStart) * stride;
+          let j = dy * span * 4;
+          for (let x = colStart; x < colEnd; x++, i += stride, j += 4) {
+            if (corrections?.indices[record] === globalRow + x) {
+              const offset = record++ * 2;
+              paint(out, j, data, i, stripGrade, selected, corrections.values[offset], corrections.values[offset + 1]);
+            } else paint(out, j, data, i, stripGrade, selected);
+          }
+        }
       }
       return out;
     };

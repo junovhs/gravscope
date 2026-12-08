@@ -19,7 +19,7 @@ import requests
 from scipy.ndimage import gaussian_filter
 
 OUT_W, OUT_H = 7680, 4320
-PREV_W, PREV_H = 1200, 675
+PREV_W, PREV_H = 1600, 900
 STRIP_ROWS = 96  # 4320 / 96 = 45 strips exact
 CDELT1 = -1.50 / OUT_W
 CDELT2 = 0.85 / OUT_H
@@ -205,6 +205,7 @@ def main() -> int:
 
     print("=== Step 3: Load 8K MeerKAT radio & Chandra X-ray ===")
     radio_raw = read_fits_2d(args.bundle_dir / "radio.fits.gz")[::-1]
+    radio_prev_raw = box_downsample(radio_raw)
     radio_8k = np.where(
         radio_raw > 0,
         35.0 + 105.0 * np.sinh(radio_raw * np.arcsinh((26000.0 - 35.0) / 105.0)),
@@ -217,6 +218,7 @@ def main() -> int:
         + 0.35 * read_fits_2d(args.bundle_dir / "xray_medium.fits.gz")[::-1]
         + 0.42 * read_fits_2d(args.bundle_dir / "xray_hard.fits.gz")[::-1]
     ).astype(np.float32)
+    xray_prev_raw = box_downsample(xray_raw)
     xray_8k = np.where(
         xray_raw > 0,
         1.1e-6 * (1.0 + np.sinh(xray_raw * np.arcsinh(6.0 / 1.1))),
@@ -244,7 +246,7 @@ def main() -> int:
         strip_buf.tofile(strips_dir / f"{row}.f32")
     print(f"  [done]  wrote {OUT_H // STRIP_ROWS} strips in {time.time() - t0:.1f}s")
 
-    print("=== Step 5: Write 1200x675 preview observation.f32 & update observation.json ===")
+    print(f"=== Step 5: Write {PREV_W}x{PREV_H} preview observation.f32 & update observation.json ===")
     prev = np.zeros((PREV_H, PREV_W, 9), dtype="<f4")
     prev[..., 0] = box_downsample(r_8k)
     prev[..., 1] = box_downsample(g_8k)
@@ -252,12 +254,17 @@ def main() -> int:
     l_prev = (0.2126 * prev[..., 0] + 0.7152 * prev[..., 1] + 0.0722 * prev[..., 2]).astype(np.float32)
     prev[..., 3] = (0.105 * np.sinh(np.maximum(0.0, (l_prev - 0.008) / 0.985) * np.arcsinh(4.1 / 0.105))).astype(np.float32)
     prev[..., 6] = (prev[..., 3] - gaussian_filter(prev[..., 3], 1.1)).astype(np.float32)
-
-    # Preserve existing preview radio/xray channels verbatim from docs/lightfield so radio/xray grades match 100%
-    old_prev = np.fromfile(args.docs_dir / "observation.f32", dtype="<f4").reshape(PREV_H, PREV_W, 9)
-    prev[..., 5] = old_prev[..., 5]
-    prev[..., 7] = old_prev[..., 7]
-    prev[..., 8] = old_prev[..., 8]
+    prev[..., 5] = np.where(
+        radio_prev_raw > 0,
+        35.0 + 105.0 * np.sinh(radio_prev_raw * np.arcsinh((26000.0 - 35.0) / 105.0)),
+        0.0,
+    ).astype(np.float32)
+    prev[..., 7] = np.where(
+        xray_prev_raw > 0,
+        1.1e-6 * (1.0 + np.sinh(xray_prev_raw * np.arcsinh(6.0 / 1.1))),
+        0.0,
+    ).astype(np.float32)
+    prev[..., 8] = (xray_prev_raw > 0).astype(np.float32)
 
     for dst_dir in (args.local_dir, args.docs_dir):
         dst_dir.mkdir(parents=True, exist_ok=True)
@@ -265,6 +272,8 @@ def main() -> int:
 
     # Preserve the upgraded 379-streamline magnetic field from docs/lightfield/data/galactic-center-8k/observation.json
     meta = json.loads((args.docs_dir / "observation.json").read_text(encoding="utf-8"))
+    meta["width"] = PREV_W
+    meta["height"] = PREV_H
     meta["parent_pixels"] = [OUT_W, OUT_H]
     meta["stripRows"] = STRIP_ROWS
     meta["note"] = "Pan-STARRS DR1 Optical (g/r/i) · MeerKAT 4″ · Chandra 2022 · FIREPLACE 214 µm"
