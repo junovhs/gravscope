@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T04:33:22.202Z",
-  "valid_until": "2026-12-08T05:50:00.000Z",
+  "observed_at": "2026-12-08T05:34:06.890Z",
+  "valid_until": "2026-12-08T06:50:00.000Z",
   "state": "working",
   "active_agents": 0,
   "coverage": {
@@ -23,7 +23,7 @@
     {
       "title": "Round 2 active learning",
       "state": "working",
-      "detail": "Homebox verified 376,832 of 614,014 scores (61.4%). The next batch is running; contact sheet pending."
+      "detail": "Homebox verified 507,904 of 614,014 scores (82.7%). A decoder error stopped the next batch. A checksummed replay and continuation were dispatched; contact sheet pending."
     }
   ],
   "results": [
@@ -663,13 +663,13 @@
       "detail": "Built exact-pixel verification, rank layout and exclusion receipts."
     }
   ],
-  "next_checkpoint_at": "2026-12-08T05:30:00.000Z",
-  "next_wake": "2026-12-08T05:30:00.000Z",
+  "next_checkpoint_at": "2026-12-08T06:30:00.000Z",
+  "next_wake": "2026-12-08T06:30:00.000Z",
   "coordinator": {
     "state": "working",
-    "valid_until": "2026-12-08T05:50:00.000Z",
-    "observed_at": "2026-12-08T04:33:22.202Z",
-    "next_wake": "2026-12-08T05:30:00.000Z",
-    "detail": "Monitoring Homebox. 376,832 verified scores; the next batch is running."
+    "valid_until": "2026-12-08T06:50:00.000Z",
+    "observed_at": "2026-12-08T05:34:06.890Z",
+    "next_wake": "2026-12-08T06:30:00.000Z",
+    "detail": "Checking the original bytes and decoder for one image before continuing from 507,904 verified scores."
   }
 }

@@ -1,6 +1,10 @@
 # Gravscope research ledger
 Updated 2026-12-07 UTC · public astronomical data only · evidence is not discovery.
 
+## 2026-12-07, 9:30 p.m. PST checkpoint — 507,904 Round 2 scores preserved
+- Verified **507,904 of 614,014** scorable cutouts (**82.7%**, 124 chunks), **106,110** left at the receipt. The subsequent batch stopped when the original image decoder could not read a PNG staged in RAM. The exact archive input has not been declared defective or dropped.
+- Dispatched a bounded Homebox continuation gated on the failed image matching its independently recorded Round 1 source digest, then decoding twice with the same pipeline. Model, source release and saved chunks are unchanged. Contact sheet pending. No new verified owner instructions; next checkpoint **10:30 p.m. PST**.
+
 ## 2026-12-07, 8:30 p.m. PST checkpoint — 376,832 Round 2 scores verified
 - Homebox verified **376,832 of 614,014** scorable cutouts (**61.4%**, 92 chunks). The next batch is running with the same checkpoint and pinned archive. **237,182** remained at the receipt. The full ranking and 75-image contact sheet are pending.
 - No new verified owner instructions in issues, comments, or open pull requests. Next checkpoint **9:30 p.m. PST**.
