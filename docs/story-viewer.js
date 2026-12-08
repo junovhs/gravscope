@@ -31,6 +31,7 @@
   const config = JSON.parse(configNode.textContent);
   const $ = (selector) => root.querySelector(selector);
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const mobile = window.matchMedia("(max-width: 720px)");
   const layerIds = (config.layers || []).map((layer) => layer.id);
   const selected = new Set(config.initial?.layers ?? layerIds);
   let amount = config.initial?.amount ?? 100;
@@ -145,15 +146,21 @@
       animationTime: 0.65,
       visibilityRatio: 1,
       constrainDuringPan: true,
+      homeFillsViewer: mobile.matches,
       maxZoomPixelRatio: 2,
       imageLoaderLimit: 8,
       maxImageCacheCount: 160,
       gestureSettingsMouse: { clickToZoom: false, dblClickToZoom: true, scrollToZoom: false },
       minScrollDeltaTime: 0,
-      showNavigator: true,
+      showNavigator: !mobile.matches,
       navigatorPosition: "TOP_RIGHT",
       navigatorSizeRatio: 0.16,
       navigatorAutoFade: false,
+    });
+    mobile.addEventListener("change", (ev) => {
+      if (!viewer) return;
+      viewer.viewport.homeFillsViewer = ev.matches;
+      viewer.viewport.goHome(true);
     });
     // The mouse wheel always scrolls the page, even over the image. Zoom with the
     // on-image controls, the slider, pinch or double-click.

@@ -507,10 +507,24 @@ body.gs { margin: 0; background: var(--lb-night); color: var(--lb-text); font: 4
 /* OpenSeadragon navigator minimap */
 .viewer .navigator { border: 1px solid rgba(255,255,255,.35) !important; background: rgba(0,0,0,.55) !important; border-radius: 4px; margin: 14px !important; }
 .viewer .navigator .displayregion { border: 2px solid var(--lb-gold) !important; }
-@media (max-width: 640px) {
-  .vz { bottom: 10px; gap: .35rem; } .vz-read { display: none; } .vz-btn { width: 36px; height: 36px; }
-  .vz-badge { padding: .5rem .65rem; } .vz-badge em { display: none; } .vz-badge span { font-size: .78rem; }
-  .viewer .navigator { display: none !important; }
+@media (max-width: 720px) {
+  /* Keep the interactive viewer ~35-40% of screen height (cropped edge-to-edge) with ZERO overlays blocking the image */
+  .viewer-stage { aspect-ratio: auto; height: clamp(250px, 38svh, 400px); max-height: 44svh; }
+  .viewer-stage.square { aspect-ratio: auto; height: clamp(260px, 38svh, 400px); max-width: 100%; }
+  .viewer-fallback { object-fit: cover; }
+  .vz-badge, .viewer .vz, .viewer .navigator { display: none !important; }
+  .viewer.is-live .viewer-bar .viewer-zoom { display: inline-flex; }
+  .viewer-bar { gap: .65rem .8rem; padding-top: .75rem; padding-bottom: .75rem; }
+  .viewer-layers { width: 100%; gap: .45rem; }
+  .viewer-layers .reveal { margin-left: 0; width: 100%; justify-content: space-between; }
+  .viewer-layers .reveal input { flex: 1; width: auto; min-width: 120px; }
+  .viewer-actions { width: 100%; margin-left: 0; justify-content: space-between; }
+  .viewer-marks { gap: .35rem; }
+  .dl-menu { right: 0; left: auto; max-width: calc(100vw - 24px); min-width: min(17rem, calc(100vw - 24px)); }
+  /* Io custom viewer: same 38svh stage and no heavy floating overlays */
+  .iov-stage { aspect-ratio: auto !important; width: 100% !important; height: clamp(260px, 38svh, 400px) !important; }
+  .iov .vz-badge, .iov .vz, .iov .iov-readout { display: none !important; }
+  .iov .iov-scale { bottom: 10px; }
 }
 .iov .vz-badge, .iov .vz { opacity: 1; }
 .iov.vz-engaged .vz-badge { opacity: .85; } .iov.vz-engaged .vz-badge em { display: none; }
