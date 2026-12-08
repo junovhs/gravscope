@@ -154,6 +154,9 @@ function paintOptical(out, j, data, i, grade, selected, lum = data[i + 3], detai
   } else {
     red = green = blue = level;
   }
+  if (selected < 0 && channels[4]) {
+    [red, green, blue] = applyChannelBlendModes(red, green, blue, level, channels, pixel);
+  }
   const alpha = selected >= 0 ? 1 : (hasLight || grade.opaqueBackground) ? visibility(channels[0], pixel) : 0;
   const lift = grade.opticalHighlights;
   if (selected < 0 && lift) {
@@ -215,6 +218,38 @@ export function blendChannel(base, source, mode) {
     case "difference": return Math.abs(base - source);
     default: return source;
   }
+}
+
+export function applyChannelBlendModes(red, green, blue, level, channels, pixel) {
+  let r = clamp(red, 0, 1);
+  let g = clamp(green, 0, 1);
+  let b = clamp(blue, 0, 1);
+  const lum = clamp(level, 0, 1);
+  const cR = channels[4];
+  const cG = channels[5];
+  const cB = channels[6];
+  const cL = channels[7];
+  if (cR && cR.mode && cR.mode !== "normal") {
+    const a = visibility(cR, pixel);
+    if (a > 0) r = clamp((1 - a) * r + a * blendChannel(lum, r, cR.mode), 0, 1);
+  }
+  if (cG && cG.mode && cG.mode !== "normal") {
+    const a = visibility(cG, pixel);
+    if (a > 0) g = clamp((1 - a) * g + a * blendChannel(lum, g, cG.mode), 0, 1);
+  }
+  if (cB && cB.mode && cB.mode !== "normal") {
+    const a = visibility(cB, pixel);
+    if (a > 0) b = clamp((1 - a) * b + a * blendChannel(lum, b, cB.mode), 0, 1);
+  }
+  if (cL && cL.mode && cL.mode !== "normal") {
+    const a = visibility(cL, pixel);
+    if (a > 0) {
+      r = clamp((1 - a) * r + a * blendChannel(r, lum, cL.mode), 0, 1);
+      g = clamp((1 - a) * g + a * blendChannel(g, lum, cL.mode), 0, 1);
+      b = clamp((1 - a) * b + a * blendChannel(b, lum, cL.mode), 0, 1);
+    }
+  }
+  return [r, g, b];
 }
 
 function addRadio(out, j, grade, layer, flux, table, pixel, radio) {

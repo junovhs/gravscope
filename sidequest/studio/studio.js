@@ -3,7 +3,7 @@ import { makeGrade, paintPixel } from "./render.js?v=native-view-2";
 import { extractReferenceStatsFromFile, solveGradeMatch } from "./grade-match.js";
 import { importFits } from "./fits.js";
 import { collectDroppedFiles, collectPickedFiles, importLocalFolder } from "./folder-import.js";
-import { blendModes, defaultLayers, hybridChannels, makeHybridGrade, normalizeLayerOrder, paintHybrid, pigmentMode, xrayHybridChannels, makeWavelengthGrade, paintWavelength, wavelengthPalettes, wavelengthDefaults, visibility } from "./hybrid.js";
+import { applyChannelBlendModes, blendModes, defaultLayers, hybridChannels, makeHybridGrade, normalizeLayerOrder, paintHybrid, pigmentMode, xrayHybridChannels, makeWavelengthGrade, paintWavelength, wavelengthPalettes, wavelengthDefaults, visibility } from "./hybrid.js";
 import { loadLayers, loadEditHistory, saveEditHistory, stamp } from "./masks.js";
 import { editableStops, mountGradientEditor } from "./gradient-editor.js";
 import { recordEdit } from "./edit-history.js";
@@ -667,6 +667,14 @@ function render() {
       out, j, grade, source[offset], source[offset + 1], source[offset + 2],
       light, independentLuminance ? 0.022 : 0.0001, !mono && selected < 0 ? chroma : 0
     );
+    if (selected < 0 && layers[4]) {
+      const px = j / 4;
+      const lum = (0.2126 * out[j] + 0.7152 * out[j + 1] + 0.0722 * out[j + 2]) / 255;
+      const [br, bg, bb] = applyChannelBlendModes(out[j] / 255, out[j + 1] / 255, out[j + 2] / 255, lum, layers, px);
+      out[j] = 255 * br;
+      out[j + 1] = 255 * bg;
+      out[j + 2] = 255 * bb;
+    }
     if (selected < 0) out[j+3] *= visibility(layers[0], j/4);
   }
   scratchContext.putImageData(frame, 0, 0);
@@ -792,7 +800,7 @@ function showRange(id, value) {
 function syncMaskControls() {
   const layer = activeLayer();
   if (!layer) return;
-  byId("blend-field").hidden = openLayer === 0 || openLayer >= 4;
+  byId("blend-field").hidden = openLayer === 0;
   if (dataset.xray && openLayer === 3) editorMode.add(pigmentOption, 0);
   else pigmentOption.remove();
   editorMode.value = layer.mode;
@@ -1170,11 +1178,13 @@ function loadLayerButtons() {
   const layers = [{
     index:0, title:dataset.hybrid ? "Hybrid optical + IR" : "Optical composite", channel:3, color:"#f5edcb",
   }];
-  if (dataset.hybrid) {
+  if (dataset.hybrid || dataset.layers.length > 1) {
     dataset.layers.forEach((band,i) => {
       const channel = band.channel ?? i;
       if (channel < 4) layers.push({ index:4+channel, title:band.filter, channel, color:band.color });
     });
+  }
+  if (dataset.hybrid) {
     if (!dataset.xray) layers.push({index:1,title:"Diffuse radio",channel:4,color:"#73d9e5",detail:"15″"});
     layers.push({index:2,title:dataset.xray ? "MeerKAT radio" : "Jet radio",channel:5,color:"#77a8ff",detail:dataset.magnetic ? "4″" : "7.4″"});
     if (dataset.xray) layers.push({index:3,title:"Chandra gas",channel:7,color:"#ff8f4f",detail:dataset.magnetic ? "2022 ACIS-I" : "0.5–2.0 keV"});
@@ -1244,7 +1254,8 @@ function activate(next, { metadata, pixels, patch, savedComposite, startingGrade
   for (const id of gradientRadioControls) controls[id].closest("label").hidden = !dataset.xray;
   controls.plasmaHue.closest("label").hidden = Boolean(dataset.xray);
   const clearLayer = { opacity:100, mode:"screen", inverted:false, maskOpacity:100, pixels:null };
-  const sourceLayers = dataset.hybrid ? Array.from({ length:4 }, () => clearLayer) : [];
+  const normalChannelLayer = { opacity:100, mode:"normal", inverted:false, maskOpacity:100, pixels:null };
+  const sourceLayers = Array.from({ length:4 }, () => ({ ...normalChannelLayer }));
   const xrayLayer = dataset.xray ? { ...clearLayer, mode: savedComposite?.[3] ? "screen" : pigmentMode } : clearLayer;
   const layers = [...defaultLayers(), xrayLayer, ...sourceLayers];
   layerOrder = dataset.hybrid ? normalizeLayerOrder(startingGrade?.layerOrder, dataset.xray) : [0];
