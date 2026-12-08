@@ -576,6 +576,78 @@
       "source_sha256": "e101bda4da1eba425cc7a794219b9f587fd49d90af64c424147b5ae1ec4ff5e4"
     },
     {
+      "source": "docs/webb-production-v1/follow-up/rank-47-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #47: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/6ef9e32a20c508e420aa.webp",
+      "source_sha256": "54edc746c35c0de17b1c97e1c51979c0a8748c66667498beee1ba42dae16db63"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-47-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #47: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/af0f4f3ce7e34514a85a.webp",
+      "source_sha256": "807f049b33f049cb962c6001f6360558f2107ee35503b129c7242cd37cb339c9"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-09-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #09: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/0620133996cc7b33d864.webp",
+      "source_sha256": "c1c308c4e778f3966463eeebc0e8d487f120c4bef8ae2e6ff896435f52052a47"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-09-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #09: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/7af7cccb3286a98f80c6.webp",
+      "source_sha256": "c653415fcdaa62e3202dd019657764bb09eff15c9ffef98259baead4e2b5952d"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-51-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #51: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/45a6eacc566791b51dae.webp",
+      "source_sha256": "249e8dbdfeab798c0a2a91e3ef08af6f56130a404b0e0d21508ae048c15973c1"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-51-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #51: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/2b0c4bf35b029ef2114c.webp",
+      "source_sha256": "a1b833f76c5b026ae349059b35e55bc255191b861d023c905c7cdb56005939a5"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-65-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #65: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/ce6a344a8858da169ffb.webp",
+      "source_sha256": "5f9755162535c4ac2d52505c5df12852fb47edb7a8e476c3d80d5ac2da9d5b63"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-65-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #65: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/afa7d501a8b513bff95c.webp",
+      "source_sha256": "486bbe4f3c2bb1d0588994ae356d24f00a9fca05f9195ef601067715ba4705e3"
+    },
+    {
       "source": "docs/webb-production-v1/review/gravscope-contact-01.jpg",
       "report": "docs/webb-production-v1/review/README.md",
       "title": "Webb Round 1 · ranks 1–15",
