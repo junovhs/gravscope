@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "homebox_run": 48174155946,
+  "runner_job": 147859609399,
+  "checkpoint_sha256": "4790749b72fe1b5fceb9c147d4335eafb53d4c860fadedf06bf57c814f6d0306",
+  "review_finalized_at": "2026-12-09T01:08:19Z",
+  "archive_rows": 614015,
+  "excluded_malformed_release_pngs": 1,
+  "verified_scores": 614014,
+  "distinct_scored_image_hashes": 614005,
+  "chunks": 150,
+  "review_tiles": 75,
+  "review_selection": {
+    "rows_inspected": 177,
+    "coordinate_buffer_exclusions": 59,
+    "basename_exclusions": 24,
+    "distinctness_exclusions": 4,
+    "image_qc_exclusions": 15,
+    "prior_sheet_tiles": 225,
+    "selected_prior_index_hash_or_basename_matches": 0,
+    "selected_within_prior_30_arcsec": 0
+  },
+  "contains_numeric_scores": false,
+  "contains_coordinates": false,
+  "contains_source_identifiers": false,
+  "classification": "none",
+  "public_display_sha256": {
+    "gravscope-contact-01.jpg": "ac6f77988ed09898b683202e2ec9915b6365c46796e8d0da8ee43dba355c32ae",
+    "gravscope-contact-02.jpg": "f41c1d6494911c452e26825d2ef8b097be81925108371654154c6d5ea9577228",
+    "gravscope-contact-03.jpg": "b2106df81e74af9f306940f2475973f185cc87d3bdafbfd23ffb957e8abd9b03",
+    "gravscope-contact-04.jpg": "ce6dbd6c2c0e8b9297d857ec28a52d577b5a3e05a867c14139e3163fcd22fb76",
+    "gravscope-contact-05.jpg": "ab0501461638bafa9606cc72b70a446160bd2fc976f40e9a82b72b079189e958",
+    "gravscope-contact-sheet-v3.pdf": "d52b448f4e28c19eb0efbf4b104db458c030f4155721bb16494b432c757089ce"
+  }
+}

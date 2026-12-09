@@ -1,5 +1,9 @@
 # Gravscope research ledger
 
+## December 8, 2026, 5:08 p.m. PST — Corpus v3 full run and rank-only audit
+
+[Homebox run 48174155946](https://github.com/junovhs/gravscope-runner/actions/runs/48174155946) completed with **614,014 / 614,014 verified scores**, 150 chunks and 614,005 distinct image hashes. One malformed publisher PNG remains excluded. The [75-image rank-only review](docs/webb-production-v3/review/README.md) has no prior contact-sheet overlaps within 30 arcseconds and discloses no scores or positions. The matched display audit finds less strong elongation (31/71 to 15/73 measurable tiles) but greater ASTRODEEP filename concentration (61/75 to 67/75); neither result is a lens or galaxy classification. Calibrated four-band measurements are a separate follow-up.
+
 ## 2026-12-08, 4:30 p.m. PST — Corpus v3 scoring checkpoint
 
 - [Homebox continuation](https://github.com/junovhs/gravscope-runner/actions/runs/48174155946): **528,384 / 614,014** verified in 129 chunks; 85,630 remaining. Phase 10 active at check; no contact sheet yet. Phase 09 receipt artifact 16232967500 SHA-256 `efab546fe233e130c959f6966dce2118c7e5021cb1c0ee1ce5ff45a79d365b50`, uploaded 4:27:13 p.m. PST. Pinned archive, checkpoint and score key unchanged.

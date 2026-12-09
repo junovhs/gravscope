@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "observed_at": "2026-12-09T00:35:38.596Z",
-  "valid_until": "2026-12-09T06:35:38.596Z",
-  "state": "running",
+  "observed_at": "2026-12-09T01:18:31Z",
+  "valid_until": "2026-12-09T07:18:31Z",
+  "state": "complete",
   "active_agents": 1,
   "coverage": {
     "visual_fields": 0,
@@ -16,9 +16,14 @@
   "confirmed_lenses": 0,
   "workstreams": [
     {
-      "title": "Corpus v3 full-archive rescore (live on Homebox)",
+      "title": "Corpus v3 calibrated Webb follow-up",
       "state": "running",
-      "detail": "Homebox verified 528,384 of 614,014 scores across 129 of 150 chunks at 4:27 p.m. PST. Phase 10 was active at the 4:30 check. No contact sheet yet."
+      "detail": "Checking individual NIRCam science and weight planes for an initial five ranked objects. No lens verdicts yet."
+    },
+    {
+      "title": "Corpus v3 archive scoring and 75-image review",
+      "state": "complete",
+      "detail": "Homebox verified all 614,014 scores across 150 chunks. The rank-only visual sheet and matched v2/v3 display audit are published."
     },
     {
       "title": "Corpus v2 review & 5-lead native NIRCam triage",
@@ -27,6 +32,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Webb Corpus v3: 75-image contact sheet and comparison",
+      "detail": "The ASTRODEEP filename share rose from 61/75 to 67/75. Strong display elongation fell from 31/71 to 15/73 measurable tiles. This is not a disk or lens classification.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v3/review/README.md",
+      "at": "2026-12-09T01:08:19Z"
+    },
     {
       "title": "Corpus v3 rescore: 528,384 cutouts verified",
       "detail": "129 chunks verified; 85,630 cutouts remain. Archive, checkpoint and score key match the prior receipt. Review artifact not yet available.",
@@ -94,7 +105,7 @@
       "at": "2026-12-07T23:26:02.765Z"
     }
   ],
-  "coordinator_active": false,
+  "coordinator_active": true,
   "completed_agents": 62,
   "agents": [
     {
