@@ -50,6 +50,51 @@
       "source_sha256": "0b8b951758fee6966628dd3bc62faeb1290be3becfb24e41eb6e86c60b3fd414"
     },
     {
+      "source": "docs/webb-production-v3/follow-up/rank-01-native.png",
+      "report": "docs/webb-production-v3/follow-up/README.md",
+      "title": "Corpus v3 #01: NIRCam four-filter inspection",
+      "caption": "Four calibrated DAWN/GriZli NIRCam filters with separate display stretches, not a lens verdict.",
+      "type": "analysis",
+      "asset": "images/cd44d6ed8f354d9fa976.webp",
+      "source_sha256": "0f00be79816aeda6785654d07af672c2f8b87b8ca829f24ec1521a14ac95d155"
+    },
+    {
+      "source": "docs/webb-production-v3/follow-up/rank-02-native.png",
+      "report": "docs/webb-production-v3/follow-up/README.md",
+      "title": "Corpus v3 #02: NIRCam four-filter inspection",
+      "caption": "Four calibrated DAWN/GriZli NIRCam filters with separate display stretches, not a lens verdict.",
+      "type": "analysis",
+      "asset": "images/a1f838ff4dd967ba2195.webp",
+      "source_sha256": "dcad5bbd0b9d46539795507504e2a524a96c65e526301b5d6e40275c94846494"
+    },
+    {
+      "source": "docs/webb-production-v3/follow-up/rank-03-native.png",
+      "report": "docs/webb-production-v3/follow-up/README.md",
+      "title": "Corpus v3 #03: NIRCam four-filter inspection",
+      "caption": "Four calibrated DAWN/GriZli NIRCam filters with separate display stretches, not a lens verdict.",
+      "type": "analysis",
+      "asset": "images/b3050d95414de66b57ae.webp",
+      "source_sha256": "0ebcfc9fcf801c4106bbba41dd33b64d42ccfbae178b9284173db28b233a34d2"
+    },
+    {
+      "source": "docs/webb-production-v3/follow-up/rank-04-native.png",
+      "report": "docs/webb-production-v3/follow-up/README.md",
+      "title": "Corpus v3 #04: NIRCam four-filter inspection",
+      "caption": "Four calibrated DAWN/GriZli NIRCam filters with separate display stretches, not a lens verdict.",
+      "type": "analysis",
+      "asset": "images/5db3e6989577ab2ae4ea.webp",
+      "source_sha256": "7c66982dbca47326d813f9810bd5cd1a7b67d5db4e7148396b5aa4e78b2d0aaf"
+    },
+    {
+      "source": "docs/webb-production-v3/follow-up/rank-05-native.png",
+      "report": "docs/webb-production-v3/follow-up/README.md",
+      "title": "Corpus v3 #05: NIRCam four-filter inspection",
+      "caption": "Four calibrated DAWN/GriZli NIRCam filters with separate display stretches, not a lens verdict.",
+      "type": "analysis",
+      "asset": "images/bc230f8354cc04ed3e4f.webp",
+      "source_sha256": "78978f9ccfc803202ccddf757c8a5c1aeb22353e5b826a85a6fa4656d8617bac"
+    },
+    {
       "source": "docs/webb-production-v3/review/gravscope-contact-01.jpg",
       "report": "docs/webb-production-v3/review/README.md",
       "title": "Webb Corpus v3 · ranks 1–15",
@@ -717,56 +762,6 @@
       "type": "analysis",
       "asset": "images/bfe4031487d94c80d432.webp",
       "source_sha256": "9e5b627873267ecbe4297470d7329168854b386ceec3ba4cf2a28fa69549bf16"
-    },
-    {
-      "source": "docs/webb-production-v2/follow-up/rank-36-native.png",
-      "report": "docs/webb-production-v2/follow-up/README.md",
-      "field": null,
-      "title": "![Corpus v2 #36 native NIRCam",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/cabe3d4332ffa3ef56a4.webp",
-      "source_sha256": "7fc73b32e04ed555aea171e7448e370ccc3518aac1cffd9622d918b7c3952e6c"
-    },
-    {
-      "source": "docs/webb-production-v2/follow-up/rank-30-native.png",
-      "report": "docs/webb-production-v2/follow-up/README.md",
-      "field": null,
-      "title": "![Corpus v2 #30 native NIRCam",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/ea7ac032b14ed5144728.webp",
-      "source_sha256": "a32e36910e9b8296a5a6523732a03f17eda783052344fe1fd5ccd9d92530b36b"
-    },
-    {
-      "source": "docs/webb-spt0418-0630/paired-review.jpg",
-      "report": "docs/webb-spt0418-0630/README.md",
-      "field": "0418-0630",
-      "title": "paired images",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/e52611cf8e2f595f72ac.webp",
-      "source_sha256": "4c4f6bc3bc366bbe6af0fbd3fbe9ca587368a77f567edd4efd49252b27f81987"
-    },
-    {
-      "source": "docs/webb-spt0418-0630/pilot-review.jpg",
-      "report": "docs/webb-spt0418-0630/README.md",
-      "field": "0418-0630",
-      "title": "pilot montage",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/8c79e475d919c64b642b.webp",
-      "source_sha256": "e618cbd63ef09f3dfc7aae022820fcb13332b4de1f38d5b68fded8a284640737"
-    },
-    {
-      "source": "fields/0015-3034/a-only/a-only-forecast-display.jpg",
-      "report": "fields/0015-3034/a-only/README.md",
-      "field": "0015-3034",
-      "title": "A-only prediction and residual comparison",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/9b2561103d2088405c52.webp",
-      "source_sha256": "9dabf2a5375ccb1efffc37af298e292fce0fa4c6f418c504ad31b09e69f037ff"
     },
     {
       "source": "fields/1329+4707/native-inputs.json",
