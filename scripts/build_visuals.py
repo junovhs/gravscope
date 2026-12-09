@@ -314,9 +314,46 @@ def main():
     for meta in SEEDS:
         p=Path(meta['source'])
         if p in pathset:add(p,meta)
-    # Agents can publish explicit metadata alongside their generated figures.
-    # For ordinary Markdown, only direct local image links count as report associations.
+    # Give exact live-report sidecars first access to the bounded visual budget.
+    # Otherwise old Markdown previews can fill all 80 slots before sidecars run.
+    status=read_json(Path('docs/status.json'),{})
+    report_prefix='https://github.com/junovhs/gravscope/blob/main/'
+    featured={}
+    for idx, entry in enumerate(status.get('results', [])):
+        href=entry.get('href', '')
+        if isinstance(href, str) and href.startswith(report_prefix):
+            featured.setdefault(href[len(report_prefix):], idx)
     seen={i['source'] for i in items}
+    protected=set()
+    def add_sidecars(only_featured):
+        sidecars=[p for p in paths if p.name=='visuals.json']
+        if only_featured:
+            order={str(Path(report).parent.as_posix()):idx for report,idx in featured.items()}
+            sidecars.sort(key=lambda p:order.get(p.parent.as_posix(),len(featured)))
+        for side in sidecars:
+            if side.name!='visuals.json' or not side.as_posix().startswith(('fields/','results/','docs/')):continue
+            for entry in read_json(side,[]):
+                if not isinstance(entry,dict) or not all(isinstance(entry.get(k),str) for k in ('source','report','title','caption','type')):continue
+                p=Path(entry['source']);report=Path(entry['report'])
+                report_key=report.as_posix()
+                if (report_key in featured) != only_featured:continue
+                if p not in pathset or report not in pathset or p.suffix.lower() not in IMAGE or entry['type'] not in ('analysis','observation'):continue
+                if len(items)>=80:return
+                # Explicit annotation supersedes automatic Markdown association.
+                src_str = p.as_posix()
+                if src_str in protected:continue
+                items[:]=[i for i in items if i['source']!=src_str]
+                meta={k:entry[k] for k in ('source','report','title','caption','type')}
+                meta['source']=src_str; meta['report']=report.as_posix()
+                fld=entry.get('field') if isinstance(entry.get('field'),str) else next(iter(report_fields(meta['report'])),None)
+                if fld:meta['field']=fld
+                count=len(items)
+                add(p,meta)
+                if len(items)>count:
+                    seen.add(src_str)
+                    if only_featured:protected.add(src_str)
+    add_sidecars(True)
+    # Only a direct local Markdown image link counts as an automatic association.
     for p in paths:
         p_str = p.as_posix()
         if not p_str.startswith(('fields/','docs/','results/')) or p.suffix.lower()!='.md':continue
@@ -332,22 +369,7 @@ def main():
             field=next(iter(report_fields(p_str)),None)
             add(im,dict(source=im_str,report=p_str,field=field,title=m[1][:120],caption='Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.',type='analysis'))
             seen.add(im_str)
-    for side in paths:
-        if side.name!='visuals.json' or not side.as_posix().startswith(('fields/','results/','docs/')):continue
-        for entry in read_json(side,[]):
-            if not isinstance(entry,dict) or not all(isinstance(entry.get(k),str) for k in ('source','report','title','caption','type')):continue
-            p=Path(entry['source']);report=Path(entry['report'])
-            if p not in pathset or report not in pathset or p.suffix.lower() not in IMAGE or entry['type'] not in ('analysis','observation'):continue
-            if len(items)>=80:break
-            # Explicit annotation supersedes automatic Markdown association.
-            src_str = p.as_posix()
-            items=[i for i in items if i['source']!=src_str]
-            meta={k:entry[k] for k in ('source','report','title','caption','type')}
-            meta['source']=src_str; meta['report']=report.as_posix()
-            fld=entry.get('field') if isinstance(entry.get('field'),str) else next(iter(report_fields(meta['report'])),None)
-            if fld:meta['field']=fld
-            add(p,meta)
-    status=read_json(Path('docs/status.json'),{})
+    add_sidecars(False)
     priority=[]
     for entry in [*status.get('results',[]),*status.get('agents',[]),*status.get('workstreams',[])]:
         priority.extend(report_fields(' '.join(str(entry.get(k,'')) for k in ('href','title','detail','assignment'))))
