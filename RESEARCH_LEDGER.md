@@ -1,5 +1,10 @@
 # Gravscope research ledger
 
+## 2026-12-08, 4:30 p.m. PST — Corpus v3 scoring checkpoint
+
+- [Homebox continuation](https://github.com/junovhs/gravscope-runner/actions/runs/48174155946): **528,384 / 614,014** verified in 129 chunks; 85,630 remaining. Phase 10 active at check; no contact sheet yet. Phase 09 receipt artifact 16232967500 SHA-256 `efab546fe233e130c959f6966dce2118c7e5021cb1c0ee1ce5ff45a79d365b50`, uploaded 4:27:13 p.m. PST. Pinned archive, checkpoint and score key unchanged.
+
+
 ## 2026-12-08, 3:30 p.m. PST — Corpus v3 scoring checkpoint
 
 - [Homebox continuation](https://github.com/junovhs/gravscope-runner/actions/runs/48174155946), same pinned model/archive and score key: **376,832 / 614,014** verified in 92 chunks; 237,182 remaining. Phase 06 active at check; no new contact sheet. Phase 05 receipt artifact 16229442242 SHA-256 `1e8f6a649ed38a347a2a10f5c62ae2be3f6834d4df4920fba48ce5e1a5780edd`, uploaded 3:24:37 p.m. PST.

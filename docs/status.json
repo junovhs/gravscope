@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "observed_at": "2026-12-08T23:29:32.107Z",
-  "valid_until": "2026-12-09T05:29:32.107Z",
+  "observed_at": "2026-12-09T00:35:38.596Z",
+  "valid_until": "2026-12-09T06:35:38.596Z",
   "state": "running",
   "active_agents": 1,
   "coverage": {
@@ -18,7 +18,7 @@
     {
       "title": "Corpus v3 full-archive rescore (live on Homebox)",
       "state": "running",
-      "detail": "Homebox verified 376,832 of 614,014 scores across 92 of 150 chunks at 3:24 p.m. PST. Phase 06 is active. No new contact sheet yet."
+      "detail": "Homebox verified 528,384 of 614,014 scores across 129 of 150 chunks at 4:27 p.m. PST. Phase 10 was active at the 4:30 check. No contact sheet yet."
     },
     {
       "title": "Corpus v2 review & 5-lead native NIRCam triage",
@@ -27,6 +27,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Corpus v3 rescore: 528,384 cutouts verified",
+      "detail": "129 chunks verified; 85,630 cutouts remain. Archive, checkpoint and score key match the prior receipt. Review artifact not yet available.",
+      "href": "https://github.com/junovhs/gravscope-runner/actions/runs/48174155946",
+      "at": "2026-12-09T00:27:13.000Z"
+    },
     {
       "title": "Corpus v3 rescore: 376,832 cutouts verified",
       "detail": "Replacement run retained the same score key, model and archive. 92 chunks verified; 237,182 cutouts remain. No review artifact yet.",
