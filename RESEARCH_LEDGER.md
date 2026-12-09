@@ -1,5 +1,9 @@
 # Gravscope research ledger
 
+## December 8, 2026, 5:22 PM PST — Corpus v3 four-filter calibration checks
+
+[Five-rank follow-up](docs/webb-production-v3/follow-up/README.md): 20 verified science/weight FITS pairs in F115W, F150W, F277W and F444W on registered DAWN/GriZli mosaics. The fixed-aperture color contrast in rank #02 is not a component redshift. Central catalog redshifts and public literature context are distinguished from the surrounding light. No confirmed or rejected lenses, no training labels, and no new compute dispatch.
+
 ## December 8, 2026, 5:08 p.m. PST — Corpus v3 full run and rank-only audit
 
 [Homebox run 48174155946](https://github.com/junovhs/gravscope-runner/actions/runs/48174155946) completed with **614,014 / 614,014 verified scores**, 150 chunks and 614,005 distinct image hashes. One malformed publisher PNG remains excluded. The [75-image rank-only review](docs/webb-production-v3/review/README.md) has no prior contact-sheet overlaps within 30 arcseconds and discloses no scores or positions. The matched display audit finds less strong elongation (31/71 to 15/73 measurable tiles) but greater ASTRODEEP filename concentration (61/75 to 67/75); neither result is a lens or galaxy classification. Calibrated four-band measurements are a separate follow-up.

@@ -1,0 +1,162 @@
+{
+  "contains_numeric_scores": false,
+  "contains_precise_coordinates": false,
+  "candidate_selection": "Top five exploratory model ranks, not a lens verdict or training labels.",
+  "science_weight_pairs_verified": 20,
+  "individual_filter_order": [
+    "F115W",
+    "F150W",
+    "F277W",
+    "F444W"
+  ],
+  "registered_resampled_mosaic_pixel_scale_arcsec": 0.05,
+  "core_radius_arcsec": 0.2,
+  "annulus_arcsec": [
+    0.37,
+    0.66
+  ],
+  "target_psf_fwhm_arcsec": 0.2,
+  "approximate_gaussian_input_psf_fwhm_arcsec": {
+    "F115W": 0.06,
+    "F150W": 0.07,
+    "F277W": 0.103,
+    "F444W": 0.157
+  },
+  "measurements": [
+    {
+      "rank": 1,
+      "annulus_minus_core_F150W_minus_F444W_AB_mag": -0.137224,
+      "aperture_PSF_centroid_sensitivity_AB_mag_range_and_N": [
+        -0.187093,
+        -0.092445,
+        45
+      ],
+      "blank_sky_apertures": 38,
+      "blank_sky_sigma_AB_mag_descriptive_only": 0.006376,
+      "pair_interband_WCS_and_full_FITS_weight_coverage_verified": true,
+      "SIMBAD_5arcsec_result_count": 2,
+      "DJA_5arcsec_NIRSpec_extractions_count": 0,
+      "NED_cone_has_valid_result": false,
+      "visuals": [
+        {
+          "file": "rank-01-native.png",
+          "bytes": 96664,
+          "sha256": "0f00be79816aeda6785654d07af672c2f8b87b8ca829f24ec1521a14ac95d155"
+        },
+        {
+          "file": "rank-01-residual.png",
+          "bytes": 67568,
+          "sha256": "5f022a238c9c3c2ad4e07f4d5b511c3c166363017ca847f6131e0ba5347ae340"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "annulus_minus_core_F150W_minus_F444W_AB_mag": -1.348984,
+      "aperture_PSF_centroid_sensitivity_AB_mag_range_and_N": [
+        -1.410116,
+        -1.199843,
+        45
+      ],
+      "blank_sky_apertures": 40,
+      "blank_sky_sigma_AB_mag_descriptive_only": 0.003345,
+      "pair_interband_WCS_and_full_FITS_weight_coverage_verified": true,
+      "SIMBAD_5arcsec_result_count": 5,
+      "DJA_5arcsec_NIRSpec_extractions_count": 0,
+      "NED_cone_has_valid_result": false,
+      "visuals": [
+        {
+          "file": "rank-02-native.png",
+          "bytes": 97244,
+          "sha256": "dcad5bbd0b9d46539795507504e2a524a96c65e526301b5d6e40275c94846494"
+        },
+        {
+          "file": "rank-02-residual.png",
+          "bytes": 61671,
+          "sha256": "77c215189f0ac655cfc1788b544b4366072b9c2d35c7edf3982fe9381fd34ad0"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "annulus_minus_core_F150W_minus_F444W_AB_mag": -0.037091,
+      "aperture_PSF_centroid_sensitivity_AB_mag_range_and_N": [
+        -0.0585,
+        -0.015111,
+        45
+      ],
+      "blank_sky_apertures": 32,
+      "blank_sky_sigma_AB_mag_descriptive_only": 0.038187,
+      "pair_interband_WCS_and_full_FITS_weight_coverage_verified": true,
+      "SIMBAD_5arcsec_result_count": 6,
+      "DJA_5arcsec_NIRSpec_extractions_count": 0,
+      "NED_cone_has_valid_result": false,
+      "visuals": [
+        {
+          "file": "rank-03-native.png",
+          "bytes": 98287,
+          "sha256": "0ebcfc9fcf801c4106bbba41dd33b64d42ccfbae178b9284173db28b233a34d2"
+        },
+        {
+          "file": "rank-03-residual.png",
+          "bytes": 69934,
+          "sha256": "25302c8085c9f99387690ebe13a9fc30203afd4563b0afcf2c4fc011118dc857"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "annulus_minus_core_F150W_minus_F444W_AB_mag": -0.37924,
+      "aperture_PSF_centroid_sensitivity_AB_mag_range_and_N": [
+        -0.412556,
+        -0.309018,
+        45
+      ],
+      "blank_sky_apertures": 42,
+      "blank_sky_sigma_AB_mag_descriptive_only": 0.013503,
+      "pair_interband_WCS_and_full_FITS_weight_coverage_verified": true,
+      "SIMBAD_5arcsec_result_count": 3,
+      "DJA_5arcsec_NIRSpec_extractions_count": 9,
+      "NED_cone_has_valid_result": false,
+      "visuals": [
+        {
+          "file": "rank-04-native.png",
+          "bytes": 106774,
+          "sha256": "7c66982dbca47326d813f9810bd5cd1a7b67d5db4e7148396b5aa4e78b2d0aaf"
+        },
+        {
+          "file": "rank-04-residual.png",
+          "bytes": 70988,
+          "sha256": "09e0a99ec5c2097c2d9f96907700d4f9f31ea0d075b2ae3c126ebbdb1e2a5ed1"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "annulus_minus_core_F150W_minus_F444W_AB_mag": 0.010215,
+      "aperture_PSF_centroid_sensitivity_AB_mag_range_and_N": [
+        -0.000231,
+        0.017285,
+        45
+      ],
+      "blank_sky_apertures": 36,
+      "blank_sky_sigma_AB_mag_descriptive_only": 0.003647,
+      "pair_interband_WCS_and_full_FITS_weight_coverage_verified": true,
+      "SIMBAD_5arcsec_result_count": 8,
+      "DJA_5arcsec_NIRSpec_extractions_count": 0,
+      "NED_cone_has_valid_result": false,
+      "visuals": [
+        {
+          "file": "rank-05-native.png",
+          "bytes": 81391,
+          "sha256": "78978f9ccfc803202ccddf757c8a5c1aeb22353e5b826a85a6fa4656d8617bac"
+        },
+        {
+          "file": "rank-05-residual.png",
+          "bytes": 68869,
+          "sha256": "39affbf3febd6b65d4548cfe1bae59f852866d6df721fdc7a510b10d5cbb447a"
+        }
+      ]
+    }
+  ]
+}

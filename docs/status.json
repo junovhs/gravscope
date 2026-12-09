@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "observed_at": "2026-12-09T01:18:31Z",
-  "valid_until": "2026-12-09T07:18:31Z",
+  "observed_at": "2026-12-09T01:22:38Z",
+  "valid_until": "2026-12-10T01:22:38Z",
   "state": "complete",
-  "active_agents": 1,
+  "active_agents": 0,
   "coverage": {
     "visual_fields": 0,
     "published_fields": 36,
@@ -17,8 +17,8 @@
   "workstreams": [
     {
       "title": "Corpus v3 calibrated Webb follow-up",
-      "state": "running",
-      "detail": "Checking individual NIRCam science and weight planes for an initial five ranked objects. No lens verdicts yet."
+      "state": "complete",
+      "detail": "Verified 20 individual NIRCam science/weight pairs across the five highest model ranks. Color measurements and catalog notes published; no strong-lens verdicts."
     },
     {
       "title": "Corpus v3 archive scoring and 75-image review",
@@ -32,6 +32,12 @@
     }
   ],
   "results": [
+    {
+      "title": "Corpus v3: five four-filter Webb checks",
+      "detail": "Twenty calibrated NIRCam science/weight pairs passed coverage and alignment checks. Color contrasts and available central redshifts do not establish a lens.",
+      "href": "https://github.com/junovhs/gravscope/blob/main/docs/webb-production-v3/follow-up/README.md",
+      "at": "2026-12-09T01:22:38Z"
+    },
     {
       "title": "Webb Corpus v3: 75-image contact sheet and comparison",
       "detail": "The ASTRODEEP filename share rose from 61/75 to 67/75. Strong display elongation fell from 31/71 to 15/73 measurable tiles. This is not a disk or lens classification.",
@@ -105,8 +111,8 @@
       "at": "2026-12-07T23:26:02.765Z"
     }
   ],
-  "coordinator_active": true,
-  "completed_agents": 62,
+  "coordinator_active": false,
+  "completed_agents": 64,
   "agents": [
     {
       "id": "jwst",
@@ -380,6 +386,20 @@
       "assignment": "Built exact-pixel verification, rank layout and exclusion receipts.",
       "state": "finished",
       "changed_at": "2026-12-07T17:15:48.483Z"
+    },
+    {
+      "id": "corpus-v3-display-audit",
+      "title": "Corpus v3 review-sheet comparison",
+      "assignment": "Measured all 150 v2/v3 display tiles with one elongation rubric and independently checked exclusions against 225 earlier rows.",
+      "state": "finished",
+      "changed_at": "2026-12-09T01:22:38Z"
+    },
+    {
+      "id": "corpus-v3-four-band",
+      "title": "Corpus v3 four-band FITS follow-up",
+      "assignment": "Verified 20 science/weight pairs and recorded photometry, catalog checks and caveats on five ranks.",
+      "state": "finished",
+      "changed_at": "2026-12-09T01:22:38Z"
     }
   ],
   "agent_events": [
