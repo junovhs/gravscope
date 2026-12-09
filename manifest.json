@@ -50,6 +50,285 @@
       "source_sha256": "0b8b951758fee6966628dd3bc62faeb1290be3becfb24e41eb6e86c60b3fd414"
     },
     {
+      "source": "docs/webb-production-v3/review/gravscope-contact-01.jpg",
+      "report": "docs/webb-production-v3/review/README.md",
+      "title": "Webb Corpus v3 · ranks 1–15",
+      "caption": "Observed JWST cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/ad8116709e31e20b87fc.webp",
+      "source_sha256": "ac6f77988ed09898b683202e2ec9915b6365c46796e8d0da8ee43dba355c32ae"
+    },
+    {
+      "source": "docs/webb-production-v3/review/gravscope-contact-02.jpg",
+      "report": "docs/webb-production-v3/review/README.md",
+      "title": "Webb Corpus v3 · ranks 16–30",
+      "caption": "Observed JWST cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/0337cde3e22256f76b36.webp",
+      "source_sha256": "f41c1d6494911c452e26825d2ef8b097be81925108371654154c6d5ea9577228"
+    },
+    {
+      "source": "docs/webb-production-v3/review/gravscope-contact-03.jpg",
+      "report": "docs/webb-production-v3/review/README.md",
+      "title": "Webb Corpus v3 · ranks 31–45",
+      "caption": "Observed JWST cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/4e073ddbf0ec843b7b43.webp",
+      "source_sha256": "b2106df81e74af9f306940f2475973f185cc87d3bdafbfd23ffb957e8abd9b03"
+    },
+    {
+      "source": "docs/webb-production-v3/review/gravscope-contact-04.jpg",
+      "report": "docs/webb-production-v3/review/README.md",
+      "title": "Webb Corpus v3 · ranks 46–60",
+      "caption": "Observed JWST cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/0dc3736ff733fcefccaf.webp",
+      "source_sha256": "ce6dbd6c2c0e8b9297d857ec28a52d577b5a3e05a867c14139e3163fcd22fb76"
+    },
+    {
+      "source": "docs/webb-production-v3/review/gravscope-contact-05.jpg",
+      "report": "docs/webb-production-v3/review/README.md",
+      "title": "Webb Corpus v3 · ranks 61–75",
+      "caption": "Observed JWST cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/08a113a85aeecec7c4f8.webp",
+      "source_sha256": "ab0501461638bafa9606cc72b70a446160bd2fc976f40e9a82b72b079189e958"
+    },
+    {
+      "source": "docs/webb-production-v2/follow-up/rank-73-native.png",
+      "report": "docs/webb-production-v2/follow-up/README.md",
+      "title": "Corpus v2 #73 native 4-band NIRCam triage",
+      "caption": "Calibrated DAWN/Grizli NIRCam F115W–F444W cutout of rank #73 (Abell 2744). Resolved as a warped disk next to a face-on spiral; rejected as a lens.",
+      "type": "analysis",
+      "asset": "images/66e9f20b4850d7aadb05.webp",
+      "source_sha256": "38371fbd2066445fd1cdc2d952043a56a9258e4b63f9019d3fcace71c9aff86d"
+    },
+    {
+      "source": "docs/webb-production-v2/follow-up/rank-70-native.png",
+      "report": "docs/webb-production-v2/follow-up/README.md",
+      "title": "Corpus v2 #70 native 4-band NIRCam triage",
+      "caption": "Calibrated DAWN/Grizli NIRCam F115W–F444W cutout of rank #70 (COSMOS). Blue central galaxy surrounded by redder spirals/disks; rejected as a chance group.",
+      "type": "analysis",
+      "asset": "images/9236e4908cc6a4bc8df5.webp",
+      "source_sha256": "df4403251fd5becc4f5d4702806931b03e9e65edbd820debe1610d5aeea42309"
+    },
+    {
+      "source": "docs/webb-production-v2/follow-up/rank-67-native.png",
+      "report": "docs/webb-production-v2/follow-up/README.md",
+      "title": "Corpus v2 #67 native 4-band NIRCam triage",
+      "caption": "Calibrated DAWN/Grizli NIRCam F115W–F444W cutout of rank #67 (CEERS). Resolved into three distinct galaxies in a row; rejected as a lens.",
+      "type": "analysis",
+      "asset": "images/f6ff6bb7c9d59cf2fe2d.webp",
+      "source_sha256": "2f25fdfc79cdd4611725bff448f1e4ff2d1bd1cf796ee899b2e72c89b06b029e"
+    },
+    {
+      "source": "docs/webb-production-v2/review/gravscope-contact-01.jpg",
+      "report": "docs/webb-production-v2/review/README.md",
+      "title": "Webb Corpus v2 · ranks 1–15",
+      "caption": "Original JWST observed cutouts from the Dima et al. release scored by Corpus v2 AnomalyMatch. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/a0c867c56e1609c19983.webp",
+      "source_sha256": "0b45ab93f51fc448eed7010cce7117e5264364511f8fecdc2c972f35f974a1e1"
+    },
+    {
+      "source": "docs/webb-production-v2/review/gravscope-contact-02.jpg",
+      "report": "docs/webb-production-v2/review/README.md",
+      "title": "Webb Corpus v2 · ranks 16–30",
+      "caption": "Original JWST observed cutouts from the Dima et al. release scored by Corpus v2 AnomalyMatch. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/05bf74d095a78a0425e3.webp",
+      "source_sha256": "c8af5544aea5c9fdb51fbbdb768ab082272f95a199c43950e38a88aa6821e1ba"
+    },
+    {
+      "source": "docs/webb-production-v2/review/gravscope-contact-03.jpg",
+      "report": "docs/webb-production-v2/review/README.md",
+      "title": "Webb Corpus v2 · ranks 31–45",
+      "caption": "Original JWST observed cutouts from the Dima et al. release scored by Corpus v2 AnomalyMatch. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/c53b967cabf3b6630ec3.webp",
+      "source_sha256": "2bb415c716cdff454085c0dabc0e3178836b6ec34a323938e3a7249d8a94d0da"
+    },
+    {
+      "source": "docs/webb-production-v2/review/gravscope-contact-04.jpg",
+      "report": "docs/webb-production-v2/review/README.md",
+      "title": "Webb Corpus v2 · ranks 46–60",
+      "caption": "Original JWST observed cutouts from the Dima et al. release scored by Corpus v2 AnomalyMatch. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/5fe0eeacd4c1bb464ca1.webp",
+      "source_sha256": "9aca79a5be8e857e230934f36935689d967df7a7cad80e840d6fdc1328bccd5f"
+    },
+    {
+      "source": "docs/webb-production-v2/review/gravscope-contact-05.jpg",
+      "report": "docs/webb-production-v2/review/README.md",
+      "title": "Webb Corpus v2 · ranks 61–75",
+      "caption": "Original JWST observed cutouts from the Dima et al. release scored by Corpus v2 AnomalyMatch. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/31e31cf878c3df124705.webp",
+      "source_sha256": "2df3e80cd527e4d2b0cac1b9ca866684c6e9588a73be38da47120c0d0ddebb86"
+    },
+    {
+      "source": "docs/webb-production-v1/review-r2/gravscope-contact-01.jpg",
+      "report": "docs/webb-production-v1/review-r2/README.md",
+      "title": "Webb Round 2 · ranks 1–15",
+      "caption": "Original JWST observed cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/a5ab5f359ac596fbe65e.webp",
+      "source_sha256": "12809143d98bb8d2b6b43dd886248226af381db34d168fcd17b03b35bd223ac0"
+    },
+    {
+      "source": "docs/webb-production-v1/review-r2/gravscope-contact-02.jpg",
+      "report": "docs/webb-production-v1/review-r2/README.md",
+      "title": "Webb Round 2 · ranks 16–30",
+      "caption": "Original JWST observed cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/5cc6fc6ffc76279cbcea.webp",
+      "source_sha256": "a64aa56ebb3b125dd3763cf1ccd0dba34d7853ea59e52d4728fa418c0037d266"
+    },
+    {
+      "source": "docs/webb-production-v1/review-r2/gravscope-contact-03.jpg",
+      "report": "docs/webb-production-v1/review-r2/README.md",
+      "title": "Webb Round 2 · ranks 31–45",
+      "caption": "Original JWST observed cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/bbfea927acd81f0a2b4c.webp",
+      "source_sha256": "e1e788bf08154c7c2020d77ac2593ca52015e45e7e4fed1221f66fe961689e2d"
+    },
+    {
+      "source": "docs/webb-production-v1/review-r2/gravscope-contact-04.jpg",
+      "report": "docs/webb-production-v1/review-r2/README.md",
+      "title": "Webb Round 2 · ranks 46–60",
+      "caption": "Original JWST observed cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/917b1941a607994d1a06.webp",
+      "source_sha256": "d95eeb2662ab05780212dd3524ccb7370afc7636d3c37d9d90b55d9574608479"
+    },
+    {
+      "source": "docs/webb-production-v1/review-r2/gravscope-contact-05.jpg",
+      "report": "docs/webb-production-v1/review-r2/README.md",
+      "title": "Webb Round 2 · ranks 61–75",
+      "caption": "Original JWST observed cutouts from the Dima et al. release. Exploratory rank only; no lens classification.",
+      "type": "observation",
+      "asset": "images/8b8569cb0e8f77c6b959.webp",
+      "source_sha256": "f565cc8f5e9ebea2ee5af5eb89f2c068d8436e901e35e7f15374730efd9c578f"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-47-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #47: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/6ef9e32a20c508e420aa.webp",
+      "source_sha256": "54edc746c35c0de17b1c97e1c51979c0a8748c66667498beee1ba42dae16db63"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-47-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #47: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/af0f4f3ce7e34514a85a.webp",
+      "source_sha256": "807f049b33f049cb962c6001f6360558f2107ee35503b129c7242cd37cb339c9"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-09-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #09: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/0620133996cc7b33d864.webp",
+      "source_sha256": "c1c308c4e778f3966463eeebc0e8d487f120c4bef8ae2e6ff896435f52052a47"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-09-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #09: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/7af7cccb3286a98f80c6.webp",
+      "source_sha256": "c653415fcdaa62e3202dd019657764bb09eff15c9ffef98259baead4e2b5952d"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-51-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #51: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/45a6eacc566791b51dae.webp",
+      "source_sha256": "249e8dbdfeab798c0a2a91e3ef08af6f56130a404b0e0d21508ae048c15973c1"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-51-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #51: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/2b0c4bf35b029ef2114c.webp",
+      "source_sha256": "a1b833f76c5b026ae349059b35e55bc255191b861d023c905c7cdb56005939a5"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-65-native.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #65: four native-filter panels",
+      "caption": "Four calibrated Webb/NIRCam bands, common sky footprint and separate display stretches. Not a lens detection.",
+      "type": "observation",
+      "asset": "images/ce6a344a8858da169ffb.webp",
+      "source_sha256": "5f9755162535c4ac2d52505c5df12852fb47edb7a8e476c3d80d5ac2da9d5b63"
+    },
+    {
+      "source": "docs/webb-production-v1/follow-up/rank-65-residual.png",
+      "report": "docs/webb-production-v1/follow-up/README.md",
+      "title": "Webb #65: color residual",
+      "caption": "PSF-approximate core-scaled color difference; not a redshift map or a lens-model residual.",
+      "type": "analysis",
+      "asset": "images/afa7d501a8b513bff95c.webp",
+      "source_sha256": "486bbe4f3c2bb1d0588994ae356d24f00a9fca05f9195ef601067715ba4705e3"
+    },
+    {
+      "source": "docs/webb-production-v1/review/gravscope-contact-01.jpg",
+      "report": "docs/webb-production-v1/review/README.md",
+      "title": "Webb Round 1 · ranks 1–15",
+      "caption": "Original Webb survey renders from Dima et al. (CC BY 4.0); score order only, not classified or confirmed lenses.",
+      "type": "observation",
+      "asset": "images/d03fa3ca3a99b38174f4.webp",
+      "source_sha256": "8f1cb9e8d06f6f5f46448fa22609af31666f70fc036e0d2b47734121a89aa6a6"
+    },
+    {
+      "source": "docs/webb-production-v1/review/gravscope-contact-02.jpg",
+      "report": "docs/webb-production-v1/review/README.md",
+      "title": "Webb Round 1 · ranks 16–30",
+      "caption": "Original Webb survey renders from Dima et al. (CC BY 4.0); score order only, not classified or confirmed lenses.",
+      "type": "observation",
+      "asset": "images/09a504df77fb4ea3ef4f.webp",
+      "source_sha256": "a3e98d06ea77b7855fed8328f5ae64cc38a8ac00f3a8daceaa0ec41381a6765b"
+    },
+    {
+      "source": "docs/webb-production-v1/review/gravscope-contact-03.jpg",
+      "report": "docs/webb-production-v1/review/README.md",
+      "title": "Webb Round 1 · ranks 31–45",
+      "caption": "Original Webb survey renders from Dima et al. (CC BY 4.0); score order only, not classified or confirmed lenses.",
+      "type": "observation",
+      "asset": "images/55e19de8a82c3fdfe473.webp",
+      "source_sha256": "8c034400f153eacb1a42f953e175d0d657fee17c4af5411121798429581db677"
+    },
+    {
+      "source": "docs/webb-production-v1/review/gravscope-contact-04.jpg",
+      "report": "docs/webb-production-v1/review/README.md",
+      "title": "Webb Round 1 · ranks 46–60",
+      "caption": "Original Webb survey renders from Dima et al. (CC BY 4.0); score order only, not classified or confirmed lenses.",
+      "type": "observation",
+      "asset": "images/8367bb63fc4bf48d4aa0.webp",
+      "source_sha256": "ea1d04357b6087667bf12865dbef5247857c4a612cbff412809f245456fe0060"
+    },
+    {
+      "source": "docs/webb-production-v1/review/gravscope-contact-05.jpg",
+      "report": "docs/webb-production-v1/review/README.md",
+      "title": "Webb Round 1 · ranks 61–75",
+      "caption": "Original Webb survey renders from Dima et al. (CC BY 4.0); score order only, not classified or confirmed lenses.",
+      "type": "observation",
+      "asset": "images/fe1621201c1d39acd8aa.webp",
+      "source_sha256": "6e701cc588533402132f08dd868a3ce29fad3d19862590117f790ac6e728fbab"
+    },
+    {
       "source": "docs/canucs-external-2330/canucs-top-1.jpg",
       "report": "docs/canucs-external-2330/README.md",
       "field": null,
@@ -440,216 +719,6 @@
       "source_sha256": "9e5b627873267ecbe4297470d7329168854b386ceec3ba4cf2a28fa69549bf16"
     },
     {
-      "source": "docs/webb-production-v1/follow-up/rank-47-native.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Four-band observed strip",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/6ef9e32a20c508e420aa.webp",
-      "source_sha256": "54edc746c35c0de17b1c97e1c51979c0a8748c66667498beee1ba42dae16db63"
-    },
-    {
-      "source": "docs/webb-production-v1/follow-up/rank-47-residual.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Core-scaled color diagnostic",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/af0f4f3ce7e34514a85a.webp",
-      "source_sha256": "807f049b33f049cb962c6001f6360558f2107ee35503b129c7242cd37cb339c9"
-    },
-    {
-      "source": "docs/webb-production-v1/follow-up/rank-09-native.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Four-band observed strip",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/0620133996cc7b33d864.webp",
-      "source_sha256": "c1c308c4e778f3966463eeebc0e8d487f120c4bef8ae2e6ff896435f52052a47"
-    },
-    {
-      "source": "docs/webb-production-v1/follow-up/rank-09-residual.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Core-scaled color diagnostic",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/7af7cccb3286a98f80c6.webp",
-      "source_sha256": "c653415fcdaa62e3202dd019657764bb09eff15c9ffef98259baead4e2b5952d"
-    },
-    {
-      "source": "docs/webb-production-v1/follow-up/rank-51-native.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Four-band observed strip",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/45a6eacc566791b51dae.webp",
-      "source_sha256": "249e8dbdfeab798c0a2a91e3ef08af6f56130a404b0e0d21508ae048c15973c1"
-    },
-    {
-      "source": "docs/webb-production-v1/follow-up/rank-51-residual.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Core-scaled color diagnostic",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/2b0c4bf35b029ef2114c.webp",
-      "source_sha256": "a1b833f76c5b026ae349059b35e55bc255191b861d023c905c7cdb56005939a5"
-    },
-    {
-      "source": "docs/webb-production-v1/follow-up/rank-65-native.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Four-band observed strip",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/ce6a344a8858da169ffb.webp",
-      "source_sha256": "5f9755162535c4ac2d52505c5df12852fb47edb7a8e476c3d80d5ac2da9d5b63"
-    },
-    {
-      "source": "docs/webb-production-v1/follow-up/rank-65-residual.png",
-      "report": "docs/webb-production-v1/follow-up/README.md",
-      "field": null,
-      "title": "Core-scaled color diagnostic",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/afa7d501a8b513bff95c.webp",
-      "source_sha256": "486bbe4f3c2bb1d0588994ae356d24f00a9fca05f9195ef601067715ba4705e3"
-    },
-    {
-      "source": "docs/webb-production-v1/review-r2/gravscope-contact-01.jpg",
-      "report": "docs/webb-production-v1/review-r2/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 1–15",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/a5ab5f359ac596fbe65e.webp",
-      "source_sha256": "12809143d98bb8d2b6b43dd886248226af381db34d168fcd17b03b35bd223ac0"
-    },
-    {
-      "source": "docs/webb-production-v1/review-r2/gravscope-contact-02.jpg",
-      "report": "docs/webb-production-v1/review-r2/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 16–30",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/5cc6fc6ffc76279cbcea.webp",
-      "source_sha256": "a64aa56ebb3b125dd3763cf1ccd0dba34d7853ea59e52d4728fa418c0037d266"
-    },
-    {
-      "source": "docs/webb-production-v1/review-r2/gravscope-contact-03.jpg",
-      "report": "docs/webb-production-v1/review-r2/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 31–45",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/bbfea927acd81f0a2b4c.webp",
-      "source_sha256": "e1e788bf08154c7c2020d77ac2593ca52015e45e7e4fed1221f66fe961689e2d"
-    },
-    {
-      "source": "docs/webb-production-v1/review-r2/gravscope-contact-04.jpg",
-      "report": "docs/webb-production-v1/review-r2/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 46–60",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/917b1941a607994d1a06.webp",
-      "source_sha256": "d95eeb2662ab05780212dd3524ccb7370afc7636d3c37d9d90b55d9574608479"
-    },
-    {
-      "source": "docs/webb-production-v1/review-r2/gravscope-contact-05.jpg",
-      "report": "docs/webb-production-v1/review-r2/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 61–75",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/8b8569cb0e8f77c6b959.webp",
-      "source_sha256": "f565cc8f5e9ebea2ee5af5eb89f2c068d8436e901e35e7f15374730efd9c578f"
-    },
-    {
-      "source": "docs/webb-production-v1/review/gravscope-contact-01.jpg",
-      "report": "docs/webb-production-v1/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 1–15",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/d03fa3ca3a99b38174f4.webp",
-      "source_sha256": "8f1cb9e8d06f6f5f46448fa22609af31666f70fc036e0d2b47734121a89aa6a6"
-    },
-    {
-      "source": "docs/webb-production-v1/review/gravscope-contact-02.jpg",
-      "report": "docs/webb-production-v1/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 16–30",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/09a504df77fb4ea3ef4f.webp",
-      "source_sha256": "a3e98d06ea77b7855fed8328f5ae64cc38a8ac00f3a8daceaa0ec41381a6765b"
-    },
-    {
-      "source": "docs/webb-production-v1/review/gravscope-contact-03.jpg",
-      "report": "docs/webb-production-v1/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 31–45",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/55e19de8a82c3fdfe473.webp",
-      "source_sha256": "8c034400f153eacb1a42f953e175d0d657fee17c4af5411121798429581db677"
-    },
-    {
-      "source": "docs/webb-production-v1/review/gravscope-contact-04.jpg",
-      "report": "docs/webb-production-v1/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 46–60",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/8367bb63fc4bf48d4aa0.webp",
-      "source_sha256": "ea1d04357b6087667bf12865dbef5247857c4a612cbff412809f245456fe0060"
-    },
-    {
-      "source": "docs/webb-production-v1/review/gravscope-contact-05.jpg",
-      "report": "docs/webb-production-v1/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 61–75",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/fe1621201c1d39acd8aa.webp",
-      "source_sha256": "6e701cc588533402132f08dd868a3ce29fad3d19862590117f790ac6e728fbab"
-    },
-    {
-      "source": "docs/webb-production-v2/follow-up/rank-73-native.png",
-      "report": "docs/webb-production-v2/follow-up/README.md",
-      "field": null,
-      "title": "![Corpus v2 #73 native NIRCam",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/66e9f20b4850d7aadb05.webp",
-      "source_sha256": "38371fbd2066445fd1cdc2d952043a56a9258e4b63f9019d3fcace71c9aff86d"
-    },
-    {
-      "source": "docs/webb-production-v2/follow-up/rank-70-native.png",
-      "report": "docs/webb-production-v2/follow-up/README.md",
-      "field": null,
-      "title": "![Corpus v2 #70 native NIRCam",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/9236e4908cc6a4bc8df5.webp",
-      "source_sha256": "df4403251fd5becc4f5d4702806931b03e9e65edbd820debe1610d5aeea42309"
-    },
-    {
-      "source": "docs/webb-production-v2/follow-up/rank-67-native.png",
-      "report": "docs/webb-production-v2/follow-up/README.md",
-      "field": null,
-      "title": "![Corpus v2 #67 native NIRCam",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/f6ff6bb7c9d59cf2fe2d.webp",
-      "source_sha256": "2f25fdfc79cdd4611725bff448f1e4ff2d1bd1cf796ee899b2e72c89b06b029e"
-    },
-    {
       "source": "docs/webb-production-v2/follow-up/rank-36-native.png",
       "report": "docs/webb-production-v2/follow-up/README.md",
       "field": null,
@@ -668,56 +737,6 @@
       "type": "analysis",
       "asset": "images/ea7ac032b14ed5144728.webp",
       "source_sha256": "a32e36910e9b8296a5a6523732a03f17eda783052344fe1fd5ccd9d92530b36b"
-    },
-    {
-      "source": "docs/webb-production-v2/review/gravscope-contact-01.jpg",
-      "report": "docs/webb-production-v2/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 1–15",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/a0c867c56e1609c19983.webp",
-      "source_sha256": "0b45ab93f51fc448eed7010cce7117e5264364511f8fecdc2c972f35f974a1e1"
-    },
-    {
-      "source": "docs/webb-production-v2/review/gravscope-contact-02.jpg",
-      "report": "docs/webb-production-v2/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 16–30",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/05bf74d095a78a0425e3.webp",
-      "source_sha256": "c8af5544aea5c9fdb51fbbdb768ab082272f95a199c43950e38a88aa6821e1ba"
-    },
-    {
-      "source": "docs/webb-production-v2/review/gravscope-contact-03.jpg",
-      "report": "docs/webb-production-v2/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 31–45",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/c53b967cabf3b6630ec3.webp",
-      "source_sha256": "2bb415c716cdff454085c0dabc0e3178836b6ec34a323938e3a7249d8a94d0da"
-    },
-    {
-      "source": "docs/webb-production-v2/review/gravscope-contact-04.jpg",
-      "report": "docs/webb-production-v2/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 46–60",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/5fe0eeacd4c1bb464ca1.webp",
-      "source_sha256": "9aca79a5be8e857e230934f36935689d967df7a7cad80e840d6fdc1328bccd5f"
-    },
-    {
-      "source": "docs/webb-production-v2/review/gravscope-contact-05.jpg",
-      "report": "docs/webb-production-v2/review/README.md",
-      "field": null,
-      "title": "![Original JWST cutouts, ranks 61–75",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/31e31cf878c3df124705.webp",
-      "source_sha256": "2df3e80cd527e4d2b0cac1b9ca866684c6e9588a73be38da47120c0d0ddebb86"
     },
     {
       "source": "docs/webb-spt0418-0630/paired-review.jpg",
@@ -748,56 +767,6 @@
       "type": "analysis",
       "asset": "images/9b2561103d2088405c52.webp",
       "source_sha256": "9dabf2a5375ccb1efffc37af298e292fce0fa4c6f418c504ad31b09e69f037ff"
-    },
-    {
-      "source": "fields/0303+0060/second-pass/selected-observed.jpg",
-      "report": "fields/0303+0060/second-pass/README.md",
-      "field": "0303+0060",
-      "title": "Three visually examined JWST neighborhoods. The cyan mark labels the scan center and yellow marks label existing catalog",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/b3830c1103c99151685d.webp",
-      "source_sha256": "3e1b3fed499b580e47fa003bd8da82c3f7578a59e9112af5cc395659ec53859e"
-    },
-    {
-      "source": "fields/0338-0454/visual/three-native-neighborhoods.jpg",
-      "report": "fields/0338-0454/visual/README.md",
-      "field": "0338-0454",
-      "title": "Three focused BEACON 0338−0454 neighborhoods in six original NIRCam filters",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/9ede62ca698ba573064e.webp",
-      "source_sha256": "689c562438a7311e8caeb810be24a9e4617c9c3216085129f2d2f34126b49b01"
-    },
-    {
-      "source": "fields/0843+0324/second-pass/observed-0843.jpg",
-      "report": "fields/0843+0324/second-pass/README.md",
-      "field": "0843+0324",
-      "title": "Original JWST imaging of four examined neighborhoods; these are not lens identifications.",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/637b3c8eabfc0a6cc9ef.webp",
-      "source_sha256": "fdf6106354433cf3079a8f925763e2829fba4a1f9a22106724b186f3952babd4"
-    },
-    {
-      "source": "fields/0860+3857/second-pass/observed-0860.jpg",
-      "report": "fields/0860+3857/second-pass/README.md",
-      "field": "0860+3857",
-      "title": "Four original Webb neighborhoods, separately stretched. These are not lens classifications.",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/b03c37876c756a5e0918.webp",
-      "source_sha256": "260911fa3ac2ad3440dc4af1b16999e6de73df347935d8659457797ff9c827c6"
-    },
-    {
-      "source": "fields/1114+3235/visual/four-native-neighborhoods.jpg",
-      "report": "fields/1114+3235/visual/README.md",
-      "field": "1114+3235",
-      "title": "Four focused original NIRCam neighborhoods in six filters, with proposed component locations",
-      "caption": "Figure published with the linked research report. Consult the report for interpretation; not automatically a confirmed lens.",
-      "type": "analysis",
-      "asset": "images/aa26be06c59158879fa0.webp",
-      "source_sha256": "153dd89786e823c83f8a936ab4c2ebab79d1c683a9e8bec70ad6395769dde4c9"
     },
     {
       "source": "fields/1329+4707/native-inputs.json",
