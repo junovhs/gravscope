@@ -1,5 +1,9 @@
 # Gravscope research ledger
 
+## December 8, 2026, 7:38 PM PST — Corpus v3 full 75-tile visual triage and `#01–#05` verdicts
+
+[Full 75-tile visual triage](docs/webb-production-v3/review/triage.md): All five calibrated four-filter leads (`#01–#05`) are cleanly rejected as non-lenses on native DAWN/GriZli NIRCam FITS (`#02` is a dusty red-bulge starburst/interacting spiral at z ≈ 1.91 whose blue inner star-forming arm explains the −1.349 mag annulus contrast; `#01` compact clumpy star-former; `#03` smooth elliptical; `#04` clumpy edge-on disk; `#05` face-on barred spiral). Across `#06–#75`, no obvious Einstein ring appears; three modest tangential-arclet leads (`#58`, `#42`, `#63`) are flagged for bounded native 4-filter follow-up. No Corpus v4 retrain started; next priority is closing out `#58/#42/#63` and pivoting the validated Corpus v3 detector to preliminary BEACON fields (`WORK-04`).
+
 ## December 8, 2026, 5:22 PM PST — Corpus v3 four-filter calibration checks
 
 [Five-rank follow-up](docs/webb-production-v3/follow-up/README.md): 20 verified science/weight FITS pairs in F115W, F150W, F277W and F444W on registered DAWN/GriZli mosaics. The fixed-aperture color contrast in rank #02 is not a component redshift. Central catalog redshifts and public literature context are distinguished from the surrounding light. No confirmed or rejected lenses, no training labels, and no new compute dispatch.
