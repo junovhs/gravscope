@@ -6,6 +6,8 @@ scope = ["docs/deep-dives/", "docs/fields/", "experiments/", "results/", "RESEAR
 
 # Active Targets, Discovery & 3D Programs
 
+> **Owner update, December 9, 2026: The gravitational lens search has ended.** Historical directives and backlog items below do not authorize more searches, training, scoring, candidate follow-up, or status reporting. Preserve the research in the [lens search archive](../lens-search-archive.html). Current public work centers on Spencer Nunamaker’s original images, animations and posts.
+
 1. **MRC 0600-399 (`DEC-12`):** Finalized flagship 6K Euclid DR1 + DECam + MeerKAT + Chandra portrait with balanced subtle X-ray veil, Optical core lift, and receipt-backed Field Guide to the Neighbors.
 2. **WISEA J060207.83−400428.8 (`DEC-13`):** Compact Euclid DR1 Hidden Gem Deep Dive strictly distinguishing photometric `z_phot ≈ 0.22` from unmeasured spectroscopy and noting MeerKAT's `0.61″` lock on Peak A.
 3. **Io · Loki Patera (`DEC-14`):** Juno PJ58 SPICE fusion locked over PJ57, parked as a secondary/lab piece because 13% JIRAM swath coverage does not clear Gate 0 flagship bar.

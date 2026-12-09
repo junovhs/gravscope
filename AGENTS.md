@@ -1,5 +1,7 @@
 # Agent instructions — Gravscope / Project Lookback
 
+> **Owner update, December 9, 2026: The gravitational lens search has ended.** Historical directives and backlog items below do not authorize more searches, training, scoring, candidate follow-up, or status reporting. Preserve the research in the [lens search archive](docs/lens-search-archive.html). Current public work centers on Spencer Nunamaker’s original images, animations and posts.
+
 ## Start Here — 30-Second Onboarding (read first)
 
 1. **Read [docs/START_HERE.md](docs/START_HERE.md)** for the 1-page architecture map (the 4 pillars, Homebox `gravscope-runner`, directory layout, and Ishoo worktree workflow).

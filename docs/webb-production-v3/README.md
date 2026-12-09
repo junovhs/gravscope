@@ -41,5 +41,6 @@ December 8, 2026 (Pacific time). Built directly from the [Corpus v2 614,014-cuto
 | **Legacy long-wave Top-2** | **1/6** | **1/6** | **1/6** | **2/6 (4/6 top-3)** |
 | **Min train–val sky separation** | 79.00° | 30.9″ (leak) | 78.99° | **78.99° (sky-disjoint)** |
 
-## Live Full-Archive Rescore
-- Full 614,014-cutout Corpus v3 rescore + `cutout_qc.py`-filtered 75-image review sheet (excluding Round 1 + Round 2 + Corpus v2 review sets + pinned anchors) is dispatched on Homebox at [run 48142768268](https://github.com/junovhs/gravscope-runner/actions/runs/48142768268).
+## Archived Full-Archive Rescore
+
+The [Homebox continuation](https://github.com/junovhs/gravscope-runner/actions/runs/48174155946) completed on December 8, 2026 (PST), with 614,014 verified usable cutouts across 150 chunks. The [rank-only review](review/README.md) and [verification receipt](review/verification-receipt.json) record the completed run. The [first attempt](https://github.com/junovhs/gravscope-runner/actions/runs/48142768268) stopped before completion and is retained as provenance. The lens search ended December 9, 2026; see the [archive](../lens-search-archive.html).

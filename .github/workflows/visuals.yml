@@ -1,17 +1,6 @@
-name: Publish research imagery
+name: Rebuild archived research imagery
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17,47 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'docs/status.json'
-      - 'fields/**'
-      - 'results/**'
-      - 'docs/**'
-      - 'scripts/build_visuals.py'
-      - '.github/workflows/visuals.yml'
 permissions:
   contents: write
 concurrency:

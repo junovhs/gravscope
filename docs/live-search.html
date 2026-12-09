@@ -4,97 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07080b">
-<title>Follow along · Project Lookback</title>
-<meta name="description" content="An open search of public JWST and Euclid images for new gravitational lenses, with hourly checkpoints and every negative result published.">
-<link rel="canonical" href="https://junovhs.github.io/gravscope/live-search.html">
+<title>Lens search archive · Project Lookback</title>
+<meta name="description" content="Archived gravitational lens search: public methods, research record, and rank-only Webb reviews. The search ended December 9, 2026.">
+<link rel="canonical" href="https://junovhs.github.io/gravscope/lens-search-archive.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Project Lookback">
-<meta property="og:title" content="Lens Search · Project Lookback">
-<meta property="og:description" content="An open search of public Webb and Euclid images for new gravitational lenses, logged every hour.">
-<meta property="og:url" content="https://junovhs.github.io/gravscope/live-search.html">
-<meta property="og:image" content="https://junovhs.github.io/gravscope/assets/search/stamp-grid-1114.webp">
+<meta property="og:title" content="Lens search archive · Project Lookback">
+<meta property="og:description" content="Archived gravitational lens search: public methods, research record, and rank-only Webb reviews. The search ended December 9, 2026.">
+<meta property="og:url" content="https://junovhs.github.io/gravscope/lens-search-archive.html">
+<meta property="og:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/twin-spirals-6band.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lens Search · Project Lookback">
-<meta name="twitter:description" content="An open search of public Webb and Euclid images for new gravitational lenses, logged every hour.">
-<meta name="twitter:image" content="https://junovhs.github.io/gravscope/assets/search/stamp-grid-1114.webp">
+<meta name="twitter:title" content="Lens search archive · Project Lookback">
+<meta name="twitter:description" content="Archived gravitational lens search: public methods, research record, and rank-only Webb reviews. The search ended December 9, 2026.">
+<meta name="twitter:image" content="https://junovhs.github.io/gravscope/deep-dives/assets/twin-spirals-6band.jpg">
 <link rel="stylesheet" href="gs.css?v=20261208b">
+<meta http-equiv="refresh" content="0; url=lens-search-archive.html">
 </head>
 <body class="gs">
-<!-- gs:mast:start search -->
-<a class="skip" href="#main">Skip to content</a>
+<!-- gs:mast:start archive --><a class="skip" href="#main">Skip to content</a>
 <header class="mast">
  <div class="mast-inner">
   <a class="wordmark" href="./" aria-label="Project Lookback home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
-  <nav class="links" aria-label="Primary"><a href="case-studies.html">Spotlights</a><a href="gallery.html">Gallery</a><a href="live-search.html" aria-current="page">Follow along</a><a href="fields/">Earth & Sun</a><a href="lightfield/">Lightfield</a><a href="about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
+  <nav class="links" aria-label="Primary"><a href="case-studies.html">Spotlights</a><a href="gallery.html">Gallery</a><a href="fields/">Earth & Sun</a><a href="lightfield/">Lightfield</a><a href="about.html">About</a><a class="ext" href="https://github.com/junovhs/gravscope">GitHub</a></nav>
  </div>
 </header>
 <!-- gs:mast:end -->
-
-<main id="main">
-<header class="pagehead" id="how-it-works">
- <div class="wrap">
-  <span class="kicker">The lens search</span>
-  <h1>Follow along</h1>
-  <p>When a massive galaxy sits in front of a more distant one, its gravity bends and magnifies the light behind it: a natural telescope. AI research agents search public Webb and Euclid images for new ones and publish a checkpoint every hour.</p>
-  <div class="btn-row" aria-live="polite"><span class="chip queued" id="s-state">Loading</span><span class="muted" id="s-observed"></span><span class="muted" id="s-next"></span></div>
- </div>
-</header>
-
-<section class="section tight" aria-label="Now">
- <div class="wrap two-col">
-  <div>
-   <h2>Latest checkpoints</h2>
-   <ul class="list-plain" id="s-results" style="margin-top:1.2rem"><li><p>Checkpoints load here. You can also read the <a href="status.json">status feed</a>.</p></li></ul>
-  </div>
-  <div>
-   <h2>Working on</h2>
-   <ul class="list-plain" id="s-work" style="margin-top:1.2rem"><li><p>Workstreams load here.</p></li></ul>
-   <p class="muted" style="margin-top:1.4rem"><b id="s-assignments">57</b> assignments completed · <b data-k="published_fields">36</b> Webb fields in the search</p>
-  </div>
- </div>
-</section>
-
-<section class="section raised" id="logbook" aria-labelledby="log-title">
- <div class="wrap">
-  <div class="section-head">
-   <h2 id="log-title">Logbook</h2>
-   <a class="link ext" href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Full research ledger</a>
-  </div>
-  <div class="logbook-chart" id="log-chart" aria-hidden="true"></div>
-  <div class="logbook-filters" role="group" aria-label="Filter the logbook">
-   <button type="button" data-f="all" aria-pressed="true">Everything</button>
-   <button type="button" data-f="checkpoint" aria-pressed="false">Checkpoints</button>
-   <button type="button" data-f="finished" aria-pressed="false">Finished work</button>
-   <button type="button" data-f="started" aria-pressed="false">Started work</button>
-  </div>
-  <div id="log-days"><p class="muted">The logbook loads from the <a href="status.json" style="color:inherit">status feed</a>.</p></div>
- </div>
-</section>
-
-<section class="section" id="research-figures" aria-labelledby="figures-title">
- <div class="wrap">
-  <h2 id="figures-title">Research figures</h2>
-  <div id="visual-gallery" class="visual-gallery-grid" data-visuals data-limit="12" data-more="visual-more">
-   <figure class="visual-card"><a href="https://github.com/junovhs/gravscope/blob/main/fields/0240-0253/README.md"><img src="https://raw.githubusercontent.com/junovhs/gravscope/main/fields/0240-0253/17606-multiband.jpg" alt="Six views of a distant-looking red source" loading="lazy"></a><figcaption><span class="visual-kicker">OBSERVED DATA · ARCHIVE</span><strong>Six views of a distant-looking red source</strong><p>A watchlist object in BEACON field 0240−0253. It is not a confirmed lens.</p></figcaption></figure>
-  </div>
-  <button type="button" class="pill visual-more" id="visual-more" hidden>Show all figures</button>
-  <p id="visual-status">Showing published archive figures. Automatically processed previews appear when available.</p>
- </div>
-</section>
-</main>
-
-<!-- gs:foot:start -->
-<footer class="foot">
+<main id="main"><header class="pagehead"><div class="wrap"><h1>The live lens search has ended</h1><p>The research is preserved in the <a href="lens-search-archive.html">lens search archive</a>.</p></div></header></main>
+<script>location.replace('lens-search-archive.html' + location.hash);</script>
+<!-- gs:foot:start --><footer class="foot">
 <div class="foot-inner">
  <div><a class="wordmark" href="./"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#14161b" stroke="rgba(255,255,255,.25)"/><circle cx="13" cy="13" r="7.4" fill="none" stroke="#f2c879" stroke-width="1.4" stroke-dasharray="13 3 8 2.2" transform="rotate(-24 13 13)"/><circle cx="13" cy="13" r="2" fill="#fff"/></svg><span><small>Project</small><b>Lookback</b></span></a>
   <p>Independent. Built on public telescope data; not affiliated with NASA, ESA or any observatory.</p></div>
- <nav aria-label="Site"><ul class="foot-links"><li><a href="case-studies.html">Spotlights</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="live-search.html">Follow along</a></li><li><a href="fields/">Earth & Sun</a></li><li><a href="lightfield/">Lightfield</a></li><li><a href="about.html">About</a></li><li><a href="https://github.com/junovhs/gravscope/blob/main/RESEARCH_LEDGER.md">Research ledger</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
+ <nav aria-label="Site"><ul class="foot-links"><li><a href="case-studies.html">Spotlights</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="fields/">Earth & Sun</a></li><li><a href="lightfield/">Lightfield</a></li><li><a href="about.html">About</a></li><li><a href="lens-search-archive.html">Lens search archive</a></li><li><a href="https://github.com/junovhs/gravscope">Source code</a></li></ul></nav>
 </div>
 </footer>
 <!-- gs:foot:end -->
-<noscript><div class="wrap"><p class="muted">Read the <a href="status.json">timestamped status feed</a> directly.</p></div></noscript>
-<script src="live.js?v=20261206" defer></script>
-<script src="visuals.js?v=3" defer></script>
-<script src="search.js?v=20261206g" defer></script>
 </body>
 </html>

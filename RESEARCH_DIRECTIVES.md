@@ -1,5 +1,7 @@
 # Gravscope — research directives (owner-authorized)
 
+> **Owner update, December 9, 2026: The gravitational lens search has ended.** Historical directives and backlog items below do not authorize more searches, training, scoring, candidate follow-up, or status reporting. Preserve the research in the [lens search archive](docs/lens-search-archive.html). Current public work centers on Spencer Nunamaker’s original images, animations and posts.
+
 ## STOP — mandatory owner directive: established detection pipelines only (2026-12-03)
 
 **You did not follow the owner's instructions.** You were explicitly told to use the best available established discovery software first. Instead, you continued to rely on Gravscope's own demonstrably weak detector across the survey, while treating crossmatches of published pipeline outputs as a substitute for actually running those pipelines. That is not compliance. The owner has now explicitly ordered you to stop using your own detector. This is not optional and supersedes all previous permission to use custom detectors as complementary search methods.

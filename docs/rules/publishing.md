@@ -6,6 +6,8 @@ scope = ["docs/status.json", "docs/live-search.html", "docs/webb-production-v2/"
 
 # Live Site Publishing & Status Feed Contract (`DEC-22`)
 
+> **Owner update, December 9, 2026: The gravitational lens search has ended.** Historical directives and backlog items below do not authorize more searches, training, scoring, candidate follow-up, or status reporting. Preserve the research in the [lens search archive](../lens-search-archive.html). Current public work centers on Spencer Nunamaker’s original images, animations and posts.
+
 Every public-facing change on Project Lookback / Gravscope (`https://junovhs.github.io/gravscope/`) must update **both** the underlying evidence/artifacts **and** the live feed or index that surfaces them on the website.
 
 ## 1. Lens Search & Follow Along (`docs/live-search.html`)

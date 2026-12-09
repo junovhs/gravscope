@@ -1,5 +1,10 @@
 # Gravscope research ledger
 
+## December 9, 2026 (PST): Gravitational lens search retired
+
+The owner ended the lens search. The [static research archive](docs/lens-search-archive.html) preserves access to the historical review sheets, methods, ledger and field records. No new lens was established. The original image and story collection remains active; no raw score tables were published and no research files were removed.
+
+
 ## December 8, 2026, 7:38 PM PST — Corpus v3 full 75-tile visual triage and `#01–#05` verdicts
 
 [Full 75-tile visual triage](docs/webb-production-v3/review/triage.md): All five calibrated four-filter leads (`#01–#05`) are cleanly rejected as non-lenses on native DAWN/GriZli NIRCam FITS (`#02` is a dusty red-bulge starburst/interacting spiral at z ≈ 1.91 whose blue inner star-forming arm explains the −1.349 mag annulus contrast; `#01` compact clumpy star-former; `#03` smooth elliptical; `#04` clumpy edge-on disk; `#05` face-on barred spiral). Across `#06–#75`, no obvious Einstein ring appears; three modest tangential-arclet leads (`#58`, `#42`, `#63`) are flagged for bounded native 4-filter follow-up. No Corpus v4 retrain started; next priority is closing out `#58/#42/#63` and pivoting the validated Corpus v3 detector to preliminary BEACON fields (`WORK-04`).
