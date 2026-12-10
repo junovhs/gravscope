@@ -1,11 +1,15 @@
 """Export the coadd Pages site from the public plates and canonical Studio mirror."""
 
 import argparse
+from dataclasses import dataclass
 from hashlib import sha256
-from html import escape
+from html import escape, unescape
+import json
 from pathlib import Path
 import re
 from shutil import copyfile
+from subprocess import check_output
+from xml.etree import ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,8 +18,15 @@ PLATES = DOCS / "deep-dives"
 STUDIO = DOCS / "lightfield"
 ORIGIN = "https://coadd.strangesystems.dev"
 LEGACY_ORIGIN = "https://junovhs.github.io/gravscope"
-README = "https://github.com/junovhs/gravscope#readme"
+REPOSITORY = "https://github.com/junovhs/gravscope"
+README = REPOSITORY + "#readme"
 UMBRELLA = "https://strangesystems.dev"
+PUBLISHER = {"@type": "Organization", "name": "Strange Systems", "url": UMBRELLA}
+CREATOR = {"@type": "Person", "name": "Spencer Nunamaker", "url": UMBRELLA}
+STUDIO_DESCRIPTION = "Develop astronomical FITS files in your browser with coadd Studio. Stretch images and combine aligned bands into color composites."
+SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+IMAGE_NS = "http://www.google.com/schemas/sitemap-image/1.1"
+CRAWLERS = ("Googlebot", "Googlebot-Image", "Bingbot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Applebot")
 MAX_ASSET_SIZE = 25 * 1024 * 1024
 RENAMED_PLATES = {"orion-nebula": "m42", "io-loki-patera": "loki-patera"}
 RESERVED = {"index", "404", "studio", "spotlights", "docs", "assets"}
@@ -35,25 +46,93 @@ FOOT = f"""<footer class="foot">
 INTRO = "coadd is an open-source astrophotography development tool that runs locally in your browser."
 CARD = re.compile(r'<a class="work(?: wide)?" href="deep-dives/([a-z0-9-]+)\.html">(.*?)</a>', re.S)
 ASSET_URL = re.compile(r"""(["'`])(?:deep-dives/|\./)?assets/""")
+PAGE_METADATA = re.compile(r'<title>.*?</title>|<meta (?:name="(?:description|robots|twitter:[^"]+)"|property="og:[^"]+")[^>]*>|<link rel="canonical"[^>]*>', re.S)
+PLATE_SOURCES = {
+    "orion-nebula": ("Orion Nebula (M42, NGC 1976)", "Roman WFI and Hubble ACS", "optical, near-infrared, H-alpha, Herbig–Haro objects"),
+    "galactic-center": ("Milky Way Galactic Center (Sagittarius A region)", "MeerKAT, Chandra, SOFIA HAWC+ and Pan-STARRS1", "radio, X-rays, far-infrared, optical"),
+    "mrc-0600-399": ("MRC 0600-399 in Abell 3376", "Euclid, DECam, MeerKAT and Chandra", "optical, near-infrared, radio, X-rays"),
+    "ngc-6365": ("Overlapping spiral galaxies NGC 6365 (Arp 30)", "Euclid VIS and NISP", "optical, near-infrared, Pan-STARRS1"),
+    "abell-3376": ("Abell 3376 galaxy cluster merger", "Euclid, DECam and MeerKAT", "optical, near-infrared, radio relics"),
+    "eso-300-014": ("Magellanic spiral ESO 300-014 (PGC 11812)", "Euclid VIS and DECam", "optical, star formation, LEDA 11812"),
+    "io-loki-patera": ("Loki Patera on Io (Jupiter I)", "Juno’s JunoCam and JIRAM", "visible light, thermal infrared, 4.78 µm, Perijove 58"),
+    "wisea-j060207": ("Crescent galaxy WISEA J060207.83−400428.8", "Euclid VIS and NISP", "optical, near-infrared, DECam, MeerKAT"),
+}
+PLATE_CREDITS = {
+    "ngc-6365": "ESA/Euclid DR1-Foundation MER (NASA/IPAC IRSA). Comparison data from Pan-STARRS1 and SDSS DR18. Processing by Spencer Nunamaker.",
+    "wisea-j060207": "ESA/Euclid DR1. Comparison data from DESI Legacy Imaging Surveys / DECam and radio data from SARAO MeerKAT. Processing by Spencer Nunamaker.",
+}
+PLATE_DESCRIPTIONS = {
+    "orion-nebula": "A 21-year comparison of Hubble and Roman observations reveals moving Herbig–Haro shocks in the Orion Nebula (M42).",
+    "galactic-center": "Radio filaments, hot X-ray gas, starlight and magnetic-field orientations trace the Milky Way’s Central Molecular Zone.",
+    "mrc-0600-399": "Two radio jets bend nearly 90° beside the X-ray-emitting gas in the galaxy cluster Abell 3376.",
+    "abell-3376": "Two giant radio relics mark outgoing shock waves from a merger of galaxy clusters in Columba.",
+    "eso-300-014": "Euclid and DECam resolve star-forming knots across the Magellanic spiral ESO 300-014 (PGC 11812).",
+    "ngc-6365": "Visible and near-infrared observations resolve the overlapping spiral galaxies of Arp 30 in Draco.",
+    "io-loki-patera": "Sunlight and thermal infrared images taken six seconds apart locate the glowing lava lake on Io during Juno’s Perijove 58.",
+}
 
 
-def metadata(title, description, route, image=None):
+@dataclass(frozen=True)
+class Plate:
+    title: str
+    description: str
+    name: str
+    instruments: str
+    keywords: str
+    credit: str
+    preview: str
+    image: str
+    alt: str
+
+
+def plain(markup):
+    return " ".join(unescape(re.sub(r"<[^>]+>", "", markup)).split())
+
+
+def json_ld(data):
+    content = json.dumps({"@context": "https://schema.org", **data}, ensure_ascii=False).replace("<", r"\u003c")
+    return f'<script type="application/ld+json">{content}</script>'
+
+
+def app_schema(image):
+    return json_ld({
+        "@type": ["SoftwareApplication", "WebApplication"],
+        "@id": ORIGIN + "/studio#coadd",
+        "name": "coadd",
+        "description": INTRO,
+        "url": ORIGIN + "/studio",
+        "image": ORIGIN + image,
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web Browser",
+        "isAccessibleForFree": True,
+        "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"},
+        "publisher": PUBLISHER,
+        "creator": PUBLISHER,
+        "sameAs": REPOSITORY,
+    })
+
+
+def metadata(title, description, route, image, image_alt, page_type="website"):
     canonical = ORIGIN + route
+    image_url = ORIGIN + image
     tags = [
         f"<title>{escape(title)}</title>",
         f'<meta name="description" content="{escape(description)}">',
         f'<link rel="canonical" href="{canonical}">',
-        '<meta property="og:type" content="website">',
+        f'<meta property="og:type" content="{page_type}">',
         '<meta property="og:site_name" content="coadd">',
         f'<meta property="og:title" content="{escape(title)}">',
         f'<meta property="og:description" content="{escape(description)}">',
         f'<meta property="og:url" content="{canonical}">',
+        f'<meta property="og:image" content="{escape(image_url)}">',
+        f'<meta property="og:image:alt" content="{escape(image_alt)}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{escape(title)}">',
+        f'<meta name="twitter:description" content="{escape(description)}">',
+        f'<meta name="twitter:image" content="{escape(image_url)}">',
+        f'<meta name="twitter:image:alt" content="{escape(image_alt)}">',
+        '<meta name="robots" content="max-image-preview:large">',
     ]
-    if image:
-        tags.extend([
-            f'<meta property="og:image" content="{ORIGIN}{image}">',
-            '<meta name="twitter:card" content="summary_large_image">',
-        ])
     return "\n".join(tags)
 
 
@@ -77,18 +156,21 @@ def shell(head, main, body_class="gs"):
 """
 
 
-def render_home(cards, slugs):
+def render_home(cards, slugs, plates):
     grid = []
     for index, (old, body) in enumerate(cards):
         if index < 3:
             body = body.replace('loading="lazy"', 'loading="eager"', 1)
         slug = slugs[old]
+        body = re.sub(r'(<img\b[^>]*\balt=")[^"]*"', lambda match: f'{match[1]}{escape(plates[slug].alt)}"', body, count=1)
         grid.append(f'<a class="work" href="/{slug}" id="{slug}">{body}</a>')
     grid = ASSET_URL.sub(r"\1/assets/plates/", "\n".join(grid))
+    featured = next(iter(plates.values()))
     head = metadata(
-        "coadd · Spotlights", f"{INTRO} Files never leave your machine.", "/",
-        "/assets/plates/orion-nebula/complete-1536.webp",
+        "coadd · Astronomy Spotlights", "Explore astronomy images made from public telescope observations. Develop your own astrophotography locally with open-source coadd Studio.", "/",
+        featured.preview, featured.alt,
     )
+    head += "\n" + app_schema(featured.preview)
     head += """
 <style>
   .coadd-home .mast-inner { flex-direction: row; align-items: center; padding-top: 0; }
@@ -144,6 +226,52 @@ def render_home(cards, slugs):
 </main>""", body_class="gs coadd-home")
 
 
+def plate_metadata(page, card, source, output):
+    title = re.search(r"<title>(.*?)</title>", page, re.S)[1]
+    description = plain(re.search(r'<meta name="description" content="([^"]+)"', page)[1])
+    preview = re.search(r'<meta property="og:image" content="([^"]+)"', page)[1].removeprefix(ORIGIN)
+    name, instruments, keywords = PLATE_SOURCES.get(source, (
+        plain(re.search(r'<span class="kicker">(.+?)</span>', card, re.S)[1]),
+        ", ".join(plain(band) for band in re.findall(r'<span class="band-chip [^"]+">(.+?)</span>', card)),
+        "",
+    ))
+    source_credit = re.search(r'<p class="(?:credit-line|iov-credit)">(.*?)</p>', page, re.S)
+    credit = PLATE_CREDITS.get(source) or (plain(source_credit[1]) if source_credit else "")
+    if not instruments or not credit:
+        raise ValueError(f"{source} needs named instruments and a publication credit")
+
+    downloads = re.findall(r'<a data-size="(?:full|4k)"[^>]* href="(/assets/plates/[^"]+)"', page)
+    image = next((path for path in downloads if (output / path.lstrip("/")).is_file()), preview)
+    image = {
+        "io-loki-patera": "/assets/plates/io-loki-patera/io-loki-patera-1600.jpg",
+        "wisea-j060207": "/assets/plates/wisea-j060207/portrait-90.webp",
+    }.get(source, image)
+    for path in (preview, image):
+        if not path.startswith("/assets/plates/") or not (output / path.lstrip("/")).is_file():
+            raise ValueError(f"{source} references an unavailable discovery image: {path}")
+
+    return Plate(plain(title), PLATE_DESCRIPTIONS.get(source, description), name, instruments, keywords,
+                 credit, preview, image, f"{name} from {instruments}")
+
+
+def plate_schema(plate, slug):
+    url = ORIGIN + "/" + slug
+    details = {
+        "name": plate.name,
+        "description": plate.description,
+        "creditText": plate.credit,
+        "keywords": ", ".join(filter(None, (plate.name, plate.instruments, plate.keywords))),
+        "creator": CREATOR,
+    }
+    return json_ld({"@graph": [
+        {"@type": "CreativeWork", "@id": url + "#plate", "url": url, **details,
+         "publisher": PUBLISHER, "image": {"@id": url + "#image"}},
+        {"@type": "ImageObject", "@id": url + "#image", **details,
+         "contentUrl": ORIGIN + plate.image, "thumbnailUrl": ORIGIN + plate.preview,
+         "representativeOfPage": True},
+    ]})
+
+
 def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
     page = (PLATES / f"{source}.html").read_text(encoding="utf-8")
     page = re.sub(r'<header class="mast">.*?</header>', lambda _: NAV, page, count=1, flags=re.S)
@@ -161,8 +289,6 @@ def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
         page = re.sub(rf'src="{re.escape(name)}(?:\?[^"]*)?"', f'src="/assets/plates/{asset}"', page)
     page = page.replace("../gs.css", "/assets/site.css")
     page = page.replace("../story-viewer.js", "/assets/story-viewer.js")
-    if 'property="og:site_name"' not in page:
-        page = page.replace("</head>", '<meta property="og:site_name" content="coadd">\n</head>', 1)
     for filename in large_downloads:
         page = page.replace(
             f'href="/assets/plates/{filename}"',
@@ -179,14 +305,72 @@ def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
     return page.replace("Project Lookback", "coadd").replace("Gravscope", "coadd")
 
 
-def studio_page():
+def studio_page(featured, featured_route):
     page = (STUDIO / "index.html").read_text(encoding="utf-8")
     page = page.replace(
         "<title>Studio · coadd</title>",
-        metadata("Studio · coadd", "Develop astronomical FITS files locally in your browser.", "/studio"),
+        metadata("coadd Studio · Browser FITS Image Processing", STUDIO_DESCRIPTION, "/studio",
+                 featured.preview, featured.alt) + "\n" + app_schema(featured.preview),
     )
     page = page.replace("<body>", "<body data-local-only>")
+    page = page.replace("<main>", f"""<main>
+  <noscript>
+    <p>{STUDIO_DESCRIPTION} Enable JavaScript to work with FITS files.</p>
+    <figure>
+      <a href="/{featured_route}"><img src="{escape(featured.preview)}" alt="{escape(featured.alt)}" width="480"></a>
+      <figcaption>{escape(featured.credit)}</figcaption>
+    </figure>
+  </noscript>""", 1)
     return re.sub(r'(href|src)="(?=(?:studio\.|credit\.schema))', r'\1="/assets/studio/', page)
+
+
+def last_modified(*paths):
+    args = ("git", "log", "-1", "--format=%cs")
+    history = check_output((*args, "--", *paths), cwd=ROOT, text=True).strip()
+    return history or check_output(args, cwd=ROOT, text=True).strip()
+
+
+def write_discovery_files(output, plates, slugs):
+    sitemap = ET.Element("urlset", {"xmlns": SITEMAP_NS, "xmlns:image": IMAGE_NS})
+    builder = "scripts/build_coadd.py"
+    dates = {
+        "/": last_modified("docs/case-studies.html", "docs/deep-dives", builder),
+        "/studio": last_modified("docs/lightfield", "docs/case-studies.html", builder),
+    }
+    for source, slug in slugs.items():
+        dates["/" + slug] = last_modified(
+            f"docs/deep-dives/{source}.html", f"docs/deep-dives/assets/{source}",
+            f"docs/deep-dives/assets/{source}-*", builder,
+        )
+    for route, date in dates.items():
+        entry = ET.SubElement(sitemap, "url")
+        ET.SubElement(entry, "loc").text = ORIGIN + route
+        ET.SubElement(entry, "lastmod").text = date
+        if route[1:] in plates:
+            plate = plates[route[1:]]
+            for path in dict.fromkeys((plate.image, plate.preview)):
+                image = ET.SubElement(entry, "image:image")
+                ET.SubElement(image, "image:loc").text = ORIGIN + path
+                ET.SubElement(image, "image:title").text = plate.name
+                ET.SubElement(image, "image:caption").text = plate.description
+    ET.indent(sitemap)
+    ET.ElementTree(sitemap).write(output / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+
+    robots = "\n\n".join(f"User-agent: {bot}\nAllow: /" for bot in ("*", *CRAWLERS))
+    (output / "robots.txt").write_text(f"{robots}\n\nSitemap: {ORIGIN}/sitemap.xml\n", encoding="utf-8")
+
+    lines = [
+        "# coadd", "",
+        "> coadd is an open-source, local-first browser tool for developing astrophotography. Strange Systems publishes the tool and a collection of astronomy plates made from public telescope observations.",
+        "", "## Site", "",
+        f"- [Spotlights]({ORIGIN}/): Astronomy plates with observation credits and processing notes.",
+        f"- [Studio]({ORIGIN}/studio): Browser workspace for developing FITS images.",
+        f"- [GitHub repository]({REPOSITORY}): Source code and documentation.",
+        "", "## Spotlight plates", "",
+    ]
+    for slug, plate in plates.items():
+        lines.append(f"- [{plate.name}]({ORIGIN}/{slug}): {plate.description} Data from {plate.instruments}.")
+    (output / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def copy_tree(source, destination, max_size):
@@ -240,18 +424,33 @@ def build(output):
         if path.suffix in {".css", ".js", ".json"}:
             copyfile(path, studio_dir / path.name)
 
-    pages = {
-        slug: render_plate(old, slug, slugs, large_downloads, viewer_scripts)
-        for old, slug in slugs.items()
-    }
-    pages["index"] = render_home(cards, slugs)
-    pages["studio"] = studio_page()
+    pages = {}
+    plates = {}
+    for source, card in cards:
+        slug = slugs[source]
+        page = render_plate(source, slug, slugs, large_downloads, viewer_scripts)
+        plate = plate_metadata(page, card, source, output)
+        plates[slug] = plate
+        head = metadata(plate.title, plate.description, "/" + slug, plate.preview, plate.alt, "article")
+        page = PAGE_METADATA.sub("", page)
+        page = page.replace("</head>", head + "\n" + plate_schema(plate, slug) + "\n</head>", 1)
+        primary = re.search(r'<img\b(?=[^>]*fetchpriority="high")[^>]*>', page)
+        primary = primary or re.search(r'<img\b[^>]*>', page)
+        if not primary:
+            raise ValueError(f"{slug} needs a static plate image")
+        image_tag = primary[0].replace('alt="', f'alt="{escape(plate.alt)}. ', 1)
+        page = page[:primary.start()] + image_tag + page[primary.end():]
+        pages[slug] = page
+    featured = next(iter(plates))
+    pages["index"] = render_home(cards, slugs, plates)
+    pages["studio"] = studio_page(plates[featured], featured)
     pages["404"] = shell(
         "<title>Page not found · coadd</title>",
         '<main id="main" class="wrap"><h1>Page not found</h1><p><a href="/">Spotlights</a></p></main>',
     )
     for slug, page in pages.items():
         (output / f"{slug}.html").write_text(page, encoding="utf-8")
+    write_discovery_files(output, plates, slugs)
 
     redirects = {
         "/spotlights": "/", "/spotlights/": "/", "/case-studies.html": "/",
