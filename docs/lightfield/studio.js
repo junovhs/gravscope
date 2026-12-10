@@ -1407,7 +1407,7 @@ function tileGradeDocument(doc) {
 
 function applyGradeDocument(doc) {
   if (doc?.version === 1 && doc.settings && Array.isArray(doc.layers) && !doc.format) doc = tileGradeDocument(doc);
-  if (doc?.format !== "lightfield-grade" || !doc.state) throw new Error("This is not a Lightfield grade file.");
+  if (doc?.format !== "lightfield-grade" || !doc.state) throw new Error("This is not a coadd grade file.");
   useGradientLibrary(doc.gradientLibrary);
   const size = dataset.width * dataset.height;
   const state = { ...doc.state, layers: doc.state.layers.map(({ pixels, ...layer }) => {
@@ -1672,8 +1672,19 @@ window.addEventListener("drop", async (event) => {
   if (dropped.files.size) await openLocalFiles(dropped);
 });
 
-const initialTarget = document.body.dataset.fixedTarget
-  ?? new URLSearchParams(window.location.search).get("target")
-  ?? document.body.dataset.defaultTarget;
-picker.value = initialTarget === "eso300-014" || hybridObservations.has(initialTarget) ? initialTarget : "sombrero";
-choose(picker.value);
+if (document.body.hasAttribute("data-local-only")) {
+  picker.hidden = true;
+  for (const option of picker.options) option.disabled = option.value !== "local";
+  byId("target").textContent = "Studio";
+  byId("subtitle").textContent = "Files stay on this machine.";
+  byId("loading").textContent = "Open a FITS file or drop a project folder.";
+  byId("source").hidden = true;
+  byId("reference").hidden = true;
+  stage.setAttribute("aria-busy", "false");
+} else {
+  const initialTarget = document.body.dataset.fixedTarget
+    ?? new URLSearchParams(window.location.search).get("target")
+    ?? document.body.dataset.defaultTarget;
+  picker.value = initialTarget === "eso300-014" || hybridObservations.has(initialTarget) ? initialTarget : "sombrero";
+  choose(picker.value);
+}

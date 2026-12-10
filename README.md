@@ -1,10 +1,23 @@
-# Project Lookback / Gravscope
+# coadd
 
-[Website](https://junovhs.github.io/gravscope/) · [Spotlights](https://junovhs.github.io/gravscope/case-studies.html) · [Gallery](https://junovhs.github.io/gravscope/gallery.html) · [Lens search archive](https://junovhs.github.io/gravscope/lens-search-archive.html)
+[Spotlights](https://coadd.strangesystems.dev/) · [Studio](https://coadd.strangesystems.dev/studio)
 
-Project Lookback is Spencer Nunamaker’s collection of original astronomy images, animations and stories made from public telescope observations. The site also hosts [Lightfield Studio](https://junovhs.github.io/gravscope/lightfield/) and the [Earth & Sun explorer](https://junovhs.github.io/gravscope/fields/).
+coadd develops astronomical FITS images locally in the browser. Files stay on your machine. The Spotlights gallery collects Spencer Nunamaker’s astronomy images, animations and case studies made from public telescope observations.
 
-The gravitational lens search ended December 9, 2026. Its [research ledger](RESEARCH_LEDGER.md), code, methods and rank-only reviews remain available as an archive. Historical work plans are not active instructions.
+The gravitational lens search ended December 9, 2026. Its [archive](https://junovhs.github.io/gravscope/lens-search-archive.html) and [research ledger](RESEARCH_LEDGER.md) preserve the code, methods and rank-only reviews. The [Earth & Sun explorer](https://junovhs.github.io/gravscope/fields/) is also available on the earlier site.
+
+## Run locally
+
+Use Python 3 to build the static site into an empty directory. Wrangler serves the same extensionless routes and redirects as Cloudflare Pages.
+
+```sh
+python scripts/build_coadd.py dist
+npx wrangler pages dev dist
+```
+
+With the server running, check the routes and linked assets with `python tests/test_coadd_site.py http://127.0.0.1:8788`.
+
+The Cloudflare build command is `python scripts/build_coadd.py dist`, and the output directory is `dist`. The build reads plates from `docs/deep-dives/` and the Studio mirror from `docs/lightfield/`. Author Studio changes in `sidequest/studio/` and mirror them before building.
 
 For repository work, start with [docs/START_HERE.md](docs/START_HERE.md) and [AGENTS.md](AGENTS.md), and use an isolated Ishoo worktree.
 
