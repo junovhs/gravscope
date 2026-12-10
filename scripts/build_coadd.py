@@ -1,6 +1,7 @@
 """Export the coadd Pages site from the public plates and canonical Studio mirror."""
 
 import argparse
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import re
@@ -143,7 +144,7 @@ def render_home(cards, slugs):
 </main>""", body_class="gs coadd-home")
 
 
-def render_plate(source, slug, slugs, large_downloads):
+def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
     page = (PLATES / f"{source}.html").read_text(encoding="utf-8")
     page = re.sub(r'<header class="mast">.*?</header>', lambda _: NAV, page, count=1, flags=re.S)
     page = re.sub(r'<footer class="foot">.*?</footer>', lambda _: FOOT, page, count=1, flags=re.S)
@@ -154,10 +155,10 @@ def render_plate(source, slug, slugs, large_downloads):
     )
     page = page.replace(f"{LEGACY_ORIGIN}/deep-dives/assets/", f"{ORIGIN}/assets/plates/")
     page = ASSET_URL.sub(r"\1/assets/plates/", page)
-    # The plate scripts also contain document-relative URLs and viewer tile sources.
-    for name in ("vendor/", "io-loki-patera.css", "io-loki-patera.js",
-                 "wisea-j060207.css", "wisea-j060207.js"):
+    for name in ("vendor/", "io-loki-patera.css", "wisea-j060207.css"):
         page = page.replace(f'"{name}', f'"/assets/plates/{name}')
+    for name, asset in viewer_scripts.items():
+        page = re.sub(rf'src="{re.escape(name)}(?:\?[^"]*)?"', f'src="/assets/plates/{asset}"', page)
     page = page.replace("../gs.css", "/assets/site.css")
     page = page.replace("../story-viewer.js", "/assets/story-viewer.js")
     if 'property="og:site_name"' not in page:
@@ -218,11 +219,16 @@ def build(output):
     plate_dir = asset_dir / "plates"
     large_downloads = copy_tree(PLATES / "assets", plate_dir, MAX_ASSET_SIZE)
     copy_tree(PLATES / "vendor", plate_dir / "vendor", MAX_ASSET_SIZE)
+    viewer_scripts = {}
     for path in sorted(PLATES.iterdir()):
         if path.suffix == ".js":
             # The standalone viewers resolve their media against the document URL.
             script = ASSET_URL.sub(r"\1/assets/plates/", path.read_text(encoding="utf-8"))
-            (plate_dir / path.name).write_text(script, encoding="utf-8")
+            content = script.encode("utf-8")
+            version = sha256(content).hexdigest()[:12]
+            asset = f"{path.stem}.{version}.js"
+            (plate_dir / asset).write_bytes(content)
+            viewer_scripts[path.name] = asset
         elif path.suffix == ".css":
             copyfile(path, plate_dir / path.name)
     for source, destination in (("gs.css", "site.css"), ("story-viewer.js", "story-viewer.js")):
@@ -234,7 +240,10 @@ def build(output):
         if path.suffix in {".css", ".js", ".json"}:
             copyfile(path, studio_dir / path.name)
 
-    pages = {slug: render_plate(old, slug, slugs, large_downloads) for old, slug in slugs.items()}
+    pages = {
+        slug: render_plate(old, slug, slugs, large_downloads, viewer_scripts)
+        for old, slug in slugs.items()
+    }
     pages["index"] = render_home(cards, slugs)
     pages["studio"] = studio_page()
     pages["404"] = shell(
