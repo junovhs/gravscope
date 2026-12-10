@@ -92,15 +92,50 @@ def render_home(cards, slugs):
 <style>
   .coadd-home .mast-inner { flex-direction: row; align-items: center; padding-top: 0; }
   .coadd-home .mast nav { margin: 0; padding: 0; }
-  .coadd-home .spotlight-intro { padding-block: clamp(1.75rem, 4vw, 3rem) 1.25rem; }
-  .spotlight-intro h1 { font-size: clamp(1.75rem, 1.4rem + 1vw, 2.5rem); }
-  .spotlight-intro p { color: var(--lb-text-2); margin-top: .5rem; max-width: 52rem; }
+  .coadd-home .spotlight-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 28rem);
+    align-items: center;
+    gap: 1.5rem clamp(2rem, 4vw, 5rem);
+    padding-block: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
+  }
+  .spotlight-intro h1 { font-size: clamp(2.5rem, 1.75rem + 3vw, 4rem); }
+  .spotlight-intro p { color: var(--lb-text-2); margin-top: .55rem; }
+  .spotlight-intro .spotlight-studio {
+    border-inline-start: 1px solid var(--lb-line);
+    padding-inline-start: 1.5rem;
+  }
+  .spotlight-intro .spotlight-studio p { margin-top: 0; }
+  .spotlight-intro .spotlight-action {
+    display: inline-flex;
+    align-items: center;
+    gap: .65rem;
+    margin-top: .85rem;
+    padding: .45rem .85rem;
+    border: 1px solid var(--lb-line);
+    border-radius: 4px;
+    color: var(--lb-text);
+    text-decoration: none;
+    font-size: .9rem;
+    font-weight: 600;
+  }
+  .spotlight-intro .spotlight-action:hover { border-color: var(--lb-gold); color: var(--lb-gold); }
+  @media (max-width: 720px) {
+    .coadd-home .spotlight-intro { grid-template-columns: 1fr; gap: 1.15rem; }
+    .spotlight-intro .spotlight-studio { border: 0; padding: 0; }
+  }
   .coadd-home .section.spotlight-grid { padding-top: 0; }
 </style>"""
     return shell(head, f"""<main id="main">
   <header class="wrap spotlight-intro">
-    <h1>Spotlights</h1>
-    <p>{INTRO}<br>Files never leave your machine. <a href="/studio">Open Studio</a>.</p>
+    <div>
+      <h1>Spotlights</h1>
+      <p>Astronomy plates made from public telescope observations.</p>
+    </div>
+    <div class="spotlight-studio">
+      <p>{INTRO} Files never leave your machine.</p>
+      <a class="spotlight-action" href="/studio">Open Studio <span aria-hidden="true">→</span></a>
+    </div>
   </header>
   <section class="section tight spotlight-grid" aria-label="Spotlight plates">
     <div class="wrap"><div class="works spots">{grid}</div></div>
@@ -140,7 +175,7 @@ def render_plate(source, slug, slugs, large_downloads):
     page = re.sub(r'href="\.\./lightfield/(?:\?[^"]*)?"', 'href="/studio"', page)
     page = page.replace(">Lightfield</a>", ">coadd</a>")
     page = page.replace("—Gravscope’s browser-native astrophotography studio—", "")
-    return page.replace("Project Lookback", "coadd")
+    return page.replace("Project Lookback", "coadd").replace("Gravscope", "coadd")
 
 
 def studio_page():
@@ -184,7 +219,11 @@ def build(output):
     large_downloads = copy_tree(PLATES / "assets", plate_dir, MAX_ASSET_SIZE)
     copy_tree(PLATES / "vendor", plate_dir / "vendor", MAX_ASSET_SIZE)
     for path in sorted(PLATES.iterdir()):
-        if path.suffix in {".css", ".js"}:
+        if path.suffix == ".js":
+            # The standalone viewers resolve their media against the document URL.
+            script = ASSET_URL.sub(r"\1/assets/plates/", path.read_text(encoding="utf-8"))
+            (plate_dir / path.name).write_text(script, encoding="utf-8")
+        elif path.suffix == ".css":
             copyfile(path, plate_dir / path.name)
     for source, destination in (("gs.css", "site.css"), ("story-viewer.js", "story-viewer.js")):
         copyfile(DOCS / source, asset_dir / destination)
