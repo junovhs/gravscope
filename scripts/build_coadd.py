@@ -7,9 +7,12 @@ from html import escape, unescape
 import json
 from pathlib import Path
 import re
-from shutil import copyfile
+from shutil import copyfile, copyfileobj
 from subprocess import check_output
+from tempfile import TemporaryFile
+from urllib.request import urlopen
 from xml.etree import ElementTree as ET
+from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,6 +32,8 @@ SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 IMAGE_NS = "http://www.google.com/schemas/sitemap-image/1.1"
 CRAWLERS = ("Googlebot", "Googlebot-Image", "Bingbot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Applebot")
 MAX_ASSET_SIZE = 25 * 1024 * 1024
+ASSET_ARCHIVE = REPOSITORY + "/releases/download/coadd-assets-v1/coadd-site-assets-v1.zip"
+ASSET_ARCHIVE_SHA256 = "60bea75e330c37003f5b3f597948b1f25d88f1a84fca1f75ea2a1d2f81a385f0"
 RENAMED_PLATES = {"orion-nebula": "m42", "io-loki-patera": "loki-patera"}
 RESERVED = {"index", "404", "studio", "spotlights", "docs", "assets"}
 
@@ -314,8 +319,8 @@ def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
     page = page.replace("../story-viewer.js", "/assets/story-viewer.js")
     for filename in large_downloads:
         page = page.replace(
-            f'href="/assets/plates/{filename}"',
-            f'href="https://raw.githubusercontent.com/junovhs/coadd/main/docs/deep-dives/assets/{filename}"',
+            f'"/assets/plates/{filename}"',
+            f'"{PAGES_ORIGIN}/deep-dives/assets/{filename}"',
         )
     for old, new in slugs.items():
         page = re.sub(rf'href="{old}\.html(?=["?#])', f'href="/{new}', page)
@@ -423,6 +428,36 @@ def copy_tree(source, destination, max_size):
     return oversized
 
 
+def copy_plate_assets(destination):
+    source = PLATES / "assets"
+    oversized = copy_tree(source, destination, MAX_ASSET_SIZE)
+    archived_tile = source / "abell-3376/optical-native_files/0/0_0.webp"
+    if archived_tile.is_file():
+        return oversized
+
+    digest = sha256()
+    with TemporaryFile() as downloaded:
+        with urlopen(ASSET_ARCHIVE, timeout=60) as response:
+            while chunk := response.read(1024 * 1024):
+                digest.update(chunk)
+                downloaded.write(chunk)
+        if digest.hexdigest() != ASSET_ARCHIVE_SHA256:
+            raise ValueError("The Coadd site asset archive failed its SHA-256 check")
+        with ZipFile(downloaded) as archive:
+            for item in archive.infolist():
+                if item.is_dir():
+                    continue
+                path = Path(item.filename).relative_to("docs/deep-dives/assets")
+                if item.file_size > MAX_ASSET_SIZE:
+                    oversized.add(path.as_posix())
+                    continue
+                target = destination / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                with archive.open(item) as data, target.open("wb") as output:
+                    copyfileobj(data, output)
+    return oversized
+
+
 def build(output):
     if output.exists() and any(output.iterdir()):
         raise ValueError(f"Output directory must be empty: {output}")
@@ -436,7 +471,7 @@ def build(output):
 
     asset_dir = output / "assets"
     plate_dir = asset_dir / "plates"
-    large_downloads = copy_tree(PLATES / "assets", plate_dir, MAX_ASSET_SIZE)
+    large_downloads = copy_plate_assets(plate_dir)
     copy_tree(PLATES / "vendor", plate_dir / "vendor", MAX_ASSET_SIZE)
     viewer_scripts = {}
     for path in sorted(PLATES.iterdir()):
