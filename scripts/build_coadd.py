@@ -61,6 +61,25 @@ PLATE_CREDITS = {
     "ngc-6365": "ESA/Euclid DR1-Foundation MER (NASA/IPAC IRSA). Comparison data from Pan-STARRS1 and SDSS DR18. Processing by Spencer Nunamaker.",
     "wisea-j060207": "ESA/Euclid DR1. Comparison data from DESI Legacy Imaging Surveys / DECam and radio data from SARAO MeerKAT. Processing by Spencer Nunamaker.",
 }
+PLATE_TITLES = {
+    "orion-nebula": "Orion Nebula (M42) Timelapse: Hubble and Roman · coadd",
+    "ngc-6365": "NGC 6365 (Arp 30) in Euclid Light · coadd",
+}
+IMAGE_DESCRIPTIONS = {
+    "galactic-center/complete-768.webp": "Milky Way Galactic Center with MeerKAT radio filaments, Chandra X-rays, SOFIA magnetic-field lines and Pan-STARRS1 starlight.",
+    "mrc-0600-399/complete-768.webp": "Bent jets from MRC 0600-399 in Abell 3376, combining MeerKAT, Chandra, Euclid and DECam data.",
+    "abell-3376/radio-768.webp": "Blue MeerKAT radio arcs on either side of the Abell 3376 galaxy cluster merger in Euclid and DECam light.",
+    "eso-300-014-768.webp": "Star-forming knots in the spiral galaxy ESO 300-014 (PGC 11812), seen by Euclid VIS and DECam.",
+    "io-loki-patera/card-800.webp": "Half-lit Io (Jupiter I) with Loki Patera glowing in JunoCam visible light and JIRAM infrared.",
+    "io-loki-patera/swath.png": "JIRAM's infrared observation footprint across Io (Jupiter I) around Loki Patera, registered on the JunoCam globe.",
+}
+MRC_NEIGHBORS = {
+    "galaxy-b": "Galaxy B (PGC 18303)",
+    "western-spiral": "Western face-on spiral (PGC 75493)",
+    "upper-left": "Upper-left elliptical galaxy (PGC 18302)",
+    "lower-left": "Lower-left elliptical galaxy (PGC 18301)",
+    "above-arc": "Source above the radio arc (WISEA J060206.69−395514.1)",
+}
 PLATE_DESCRIPTIONS = {
     "orion-nebula": "A 21-year comparison of Hubble and Roman observations reveals moving Herbig–Haro shocks in the Orion Nebula (M42).",
     "galactic-center": "Radio filaments, hot X-ray gas, starlight and magnetic-field orientations trace the Milky Way’s Central Molecular Zone.",
@@ -251,7 +270,7 @@ def plate_metadata(page, card, source, output):
         if not path.startswith("/assets/plates/") or not (output / path.lstrip("/")).is_file():
             raise ValueError(f"{source} references an unavailable discovery image: {path}")
 
-    return Plate(plain(title), PLATE_DESCRIPTIONS.get(source, description), name, instruments, keywords,
+    return Plate(PLATE_TITLES.get(source, plain(title)), PLATE_DESCRIPTIONS.get(source, description), name, instruments, keywords,
                  credit, preview, image, f"{name} from {instruments}")
 
 
@@ -303,6 +322,18 @@ def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
     page = re.sub(r'href="\.\./lightfield/(?:\?[^"]*)?"', 'href="/studio"', page)
     page = page.replace(">Lightfield</a>", ">coadd</a>")
     page = page.replace("—Gravscope’s browser-native astrophotography studio—", "")
+    descriptions = IMAGE_DESCRIPTIONS.copy()
+    if source == "mrc-0600-399":
+        for cutout, subject in MRC_NEIGHBORS.items():
+            path = f"mrc-0600-399/figures/nb-{cutout}"
+            context = f"{subject} in the MRC 0600-399 field in Euclid and DECam light"
+            descriptions[f"{path}.webp"] = f"{context}."
+            descriptions[f"{path}-layers.webp"] = f"{context}, with MeerKAT radio and Chandra X-rays overlaid."
+    page = re.sub(
+        r'(<img\b[^>]*\bsrc="/assets/plates/([^"]+)"[^>]*\balt=")"',
+        lambda match: f'{match[1]}{escape(descriptions.get(match[2], ""))}"',
+        page,
+    )
     return page.replace("Project Lookback", "coadd").replace("Gravscope", "coadd")
 
 
