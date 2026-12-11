@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07080b">
+<title>Thirty years inside the jet of 3C 273 · coadd</title>
+<meta name="description" content="A Hubble image and 118 observed VLBA epochs show bright knots traveling through the quasar 3C 273’s radio jet from 1995 to 2026.">
+<meta property="og:image" content="https://coadd.strangesystems.dev/assets/plates/3c-273/radio-2021-08-01.webp">
+<link rel="stylesheet" href="../gs.css">
+<style>
+.jet-film { max-width: 48rem; margin: 0 auto; }
+.jet-film video, .jet-film .jet-gif { display: block; width: 100%; height: auto; background: #000; }
+.jet-film figcaption, .jet-sheet figcaption { color: var(--lb-text-2); font-size: .92rem; line-height: 1.6; margin-top: .75rem; }
+.jet-links { display: flex; flex-wrap: wrap; gap: .45rem 1.2rem; margin: .65rem 0 0; }
+.jet-film a { color: var(--lb-gold); text-underline-offset: .15em; }
+.jet-sheet { margin: 1.25rem 0; }
+.jet-sheet img { display: block; width: 100%; height: auto; }
+.jet-evidence li + li { margin-top: .55rem; }
+.jet-film [hidden] { display: none; }
+.jet-controls { padding: .85rem 0; border-bottom: 1px solid var(--lb-line); }
+.jet-controls label { display: flex; justify-content: space-between; gap: .8rem; color: var(--lb-text-2); font-size: .9rem; }
+.jet-controls output { color: var(--lb-text); font-variant-numeric: tabular-nums; }
+.jet-controls input { width: 100%; min-height: 32px; accent-color: var(--lb-gold); }
+.jet-chapters { display: flex; flex-wrap: wrap; gap: .45rem; }
+.jet-film button { cursor: pointer; }
+.jet-mode { display: block; margin-top: .85rem; }
+.jet-message { color: var(--lb-text-2); }
+.jet-message:empty { display: none; }
+</style>
+</head>
+<body class="gs">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+ <div class="mast-inner">
+  <a class="wordmark" href="../index.html">coadd</a>
+  <nav class="links" aria-label="Primary"><a href="../case-studies.html">Spotlights</a></nav>
+ </div>
+</header>
+
+<main id="main">
+<header class="wrap story-head">
+ <span class="kicker">3C 273 · Quasar in Virgo</span>
+ <h1>Thirty years inside the jet of 3C 273</h1>
+ <p class="lede">Watch the bright core in the upper left. Around 2003, a knot separates from the glare and moves down the jet. Years later there is a whole chain of them, brightening, spreading and fading as they go. The radio waves that make this motion visible took about 1.97 billion years to reach us.</p>
+ <p class="readout story-loc">Spencer Nunamaker</p>
+</header>
+
+<div class="wrap">
+ <figure class="jet-film" id="film">
+  <video id="jet-movie" controls playsinline preload="metadata" width="1080" height="1080" aria-label="3C 273 jet time-lapse from 1995 to 2026" poster="assets/3c-273/optical-poster.webp">
+   <source src="assets/3c-273/3c273_30yr_master.mp4" type="video/mp4">
+   <img src="assets/3c-273/optical-poster.webp" width="800" height="800" alt="Hubble view of 3C 273 with a reticle around its brilliant core and the thin outer jet labeled below and to the right." fetchpriority="high">
+  </video>
+  <img class="jet-gif" id="jet-gif" width="1080" height="1080" decoding="async" hidden alt="Looping time-lapse of 118 observations of the radio jet of 3C 273, with a Hubble opening and a date and scale on every radio frame.">
+  <div class="jet-controls" id="jet-controls" hidden>
+   <label for="jet-epoch"><span>Scrub through observations</span><output id="jet-date" for="jet-epoch" aria-live="off">1995-11-06</output></label>
+   <input id="jet-epoch" type="range" min="0" max="117" value="0">
+   <div class="jet-chapters" aria-label="Jump to a chapter" role="group">
+    <button class="pill" type="button" data-epoch="opening">Hubble opening</button>
+    <button class="pill" type="button" data-epoch="2003-02-28">2003 · Knot separates</button>
+    <button class="pill" type="button" data-epoch="2013-02-10">2013 · Chain of knots</button>
+    <button class="pill" type="button" data-epoch="2026-05-23">2026 · Last observation</button>
+   </div>
+  </div>
+  <button class="pill jet-mode" id="jet-mode" type="button" aria-controls="jet-gif" aria-pressed="false" hidden>Play full-resolution GIF</button>
+  <p class="jet-message" id="jet-message" role="status"></p>
+  <figcaption>Hubble’s optical view cuts to 118 naturally weighted 15 GHz VLBA observations from November 1995 to May 2026, matched to a common resolution. The film is silent. Amber encodes radio brightness.</figcaption>
+  <p class="jet-links"><a href="assets/3c-273/3c273_30yr_master.mp4" download>Download MP4</a><a id="jet-gif-download" href="assets/3c-273/3c273_30yr_full_resolution.gif" download>Full-resolution GIF</a><a href="assets/3c-273/3c273_30yr_reddit.gif" download>600 px GIF</a></p>
+ </figure>
+ <dl class="quick">
+  <div><dt>Light-travel time</dt><dd>1.97 billion years</dd><dd>Redshift 0.1576</dd></div>
+  <div><dt>Radio observations</dt><dd>118 epochs</dd><dd>1995–2026</dd></div>
+  <div><dt>Projected radio field</dt><dd>About 300 light-years</dd><dd>34 milliarcseconds across</dd></div>
+  <div><dt>Common resolution</dt><dd>1.55 milliarcseconds</dd><dd>About 14 projected light-years</dd></div>
+ </dl>
+ <p class="credit-line">Radio data from NRAO’s Very Long Baseline Array and the MOJAVE database maintained by the MOJAVE team (<a href="https://doi.org/10.3847/1538-4365/aa9c44">Lister et al. 2018</a>). Optical data from NASA/ESA Hubble, ACS/WFC program GO-13327, via MAST. Processing and film by Spencer Nunamaker.</p>
+</div>
+
+<article class="story-body">
+ <section>
+  <h2>From a galaxy-sized jet to its inner few hundred light-years</h2>
+  <p>At first, 3C 273 looks like a star. It is the brilliant nucleus of a distant galaxy, where gas falling toward a supermassive black hole powers a quasar. In the Hubble image, look down and right for the broken streak of light. Parts of that optical jet lie roughly 200,000 projected light-years from the core. The straight spikes across the quasar are instrumental, which is why the outer jet has its own label. <a href="https://doi.org/10.3847/0004-637X/818/2/195">Hubble study of the large-scale jet</a></p>
+  <p>The reticle stays in the same place as the picture cuts to radio. North stays up and east stays left. The new view spans just 34 thousandths of an arcsecond. At this scale, the familiar direction of the jet is still there, but the outer optical jet lies far beyond the frame. The camera has effectively traded a view of the jet crossing its galaxy for a look at the first stretch we can follow in this radio sequence.</p>
+ </section>
+
+ <section>
+  <h2>Watch the gaps open between knots</h2>
+  <p>At about 0:04, in the 2003–2005 sequence, watch the dark space grow between the bright inner region and a knot farther down. From about 0:08, beginning in 2013, the jet looks more like a chain. Several bright patches can be followed outward through nearby observations, while others fade, blend or brighten. The knots mark patterns in the radio glow from fast electrons moving through magnetic fields. Following a knot means following a brightness feature, which can change shape as the jet evolves. <a href="https://www.cv.nrao.edu/MOJAVE/sourcepages/1226+023.shtml">MOJAVE observations and component tracks</a></p>
+  <p>There is a reason astronomers have watched this jet so closely. In MOJAVE’s published component analysis, the median apparent speed of 31 moving features was roughly eight times the speed of light, and the fastest reached nearly fifteen. Light emitted later by a knot heading partly toward us has a shorter distance to travel. The two signals arrive closer together in time, making the motion across the sky appear faster than light. Those speeds come from published measurements. The film is a way to see the changing structure for yourself. <a href="https://www.cv.nrao.edu/MOJAVE/sourcepages/1226+023.shtml">MOJAVE kinematics</a> · <a href="https://ned.ipac.caltech.edu/level5/Sept04/Kellermann2/Kellermann3_7.html">Light-travel geometry</a></p>
+  <figure class="jet-sheet">
+   <a href="assets/3c-273/3c273_30yr_contact_sheet.png"><img src="assets/3c-273/3c273_30yr_contact_sheet.png" width="1604" height="1411" loading="lazy" alt="Twenty dated VLBA observations show the bright core at upper left and amber radio knots changing position and brightness down the jet from 1995 to 2026."></a>
+   <figcaption>Twenty observations sampled across the full baseline, with projected 50-light-year scale bars. Open the sheet to compare individual epochs.</figcaption>
+  </figure>
+ </section>
+
+ <section>
+  <h2>Why the timeline sometimes jumps</h2>
+  <p>Every radio image gets one tenth of a second. The timeline dot follows the calendar, so a quiet year in the archive can race past while a densely observed year takes longer on screen. The biggest jump in the cut is 931 days, from August 2000 to February 2003. There are no invented views between those dates.</p>
+  <p>The first 40-frame test used a 2.00 milliarcsecond beam. Some knots blended together because every frame had to match the softest observations in that cut. For the longer film, I audited 133 Stokes I maps and left 15 out. Twelve had a beam too wide to match the sharper common resolution, and three showed strong artifacts away from the jet. At 1.55 milliarcseconds, dark gaps between the knots are easier to see without asking the data for finer detail than they contain.</p>
+  <details>
+   <summary>Registration, display and optical provenance</summary>
+   <p>The radio maps share a north-up grid sampled at 0.05 milliarcseconds per pixel. Each restored beam was convolved to 1.55 milliarcseconds (circular FWHM), with the Gaussian beam area accounted for in the flux units. Alignment uses the archive’s core reference. The smoothed brightness peak within that region moves by up to 0.86 milliarcseconds, so the core is a practical reference for this film rather than an absolute astrometric position.</p>
+   <p>Median off-source RMS after matching is 5.40 mJy per beam. The same asinh stretch, 19.35 mJy per beam display floor and amber palette apply to every radio frame. The projected scale is about 8.88 light-years per milliarcsecond for a flat cosmology with H₀ = 70 km s⁻¹ Mpc⁻¹ and Ωₘ = 0.3.</p>
+   <p>The optical opening uses the May 2014 ACS/WFC F606W observation from GO-13327. The reticle marks the quasar position from the image’s sky-coordinate solution. The exact calibrated data product is <a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13327_01_acs_wfc_f606w_jca201_drc.fits">hst_13327_01_acs_wfc_f606w_jca201_drc.fits</a>.</p>
+  </details>
+  <p>The frame that feels most still is the first one, where Hubble holds the whole optical jet in view. Replay the radio sequence and that still picture takes on a different meaning. The narrow streak has an inner life you can follow from one observation to the next.</p>
+ </section>
+
+ <section class="jet-evidence">
+  <h2>Research files</h2>
+  <ul>
+   <li><a href="assets/3c-273/3c273_30yr_epoch_audit.csv" download>133-epoch audit</a> with every source FITS link, SHA-256 hash, native beam, noise measurement and inclusion decision.</li>
+   <li><a href="assets/3c-273/research/README.txt">Processing notes</a> and <a id="jet-receipt" href="assets/3c-273/research/full-render-receipt.json" download>final render settings and selection</a>, with the <a href="assets/3c-273/research/beam-matched-audit.json" download>beam-matched diagnostics</a> and <a href="assets/3c-273/research/hst-mast-record.json" download>Hubble catalog record</a>.</li>
+   <li><a href="assets/3c-273/research/mojave_test_movie.gif" download>Original 40-epoch test</a>, <a href="assets/3c-273/research/mojave_contact_sheet.png">12-frame test sheet</a> and <a href="assets/3c-273/research/pilot-40-epoch-receipt.json" download>matched I/Q/U screening receipt</a>.</li>
+   <li><a href="assets/3c-273/research/archive-inventory.json" download>Three-source archive inventory</a> and <a href="assets/3c-273/research/prior-art-review.txt">prior-art review</a>. The <a href="https://www.cv.nrao.edu/MOJAVE/movies.html">MOJAVE movie gallery</a> includes the team’s own interpolated jet visualizations.</li>
+  </ul>
+ </section>
+</article>
+</main>
+<footer class="foot"><div class="foot-inner"><a href="../case-studies.html">More spotlights</a></div></footer>
+<script src="3c-273.js" defer></script>
+</body>
+</html>
