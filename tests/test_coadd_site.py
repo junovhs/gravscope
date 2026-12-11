@@ -73,7 +73,7 @@ def check(base):
     with client.open(base + "/llms.txt", timeout=20) as response:
         llms = response.read().decode("utf-8")
         assert response.headers.get_content_type() == "text/plain"
-    assert llms.startswith("# coadd") and "https://github.com/junovhs/gravscope" in llms
+    assert llms.startswith("# coadd") and "https://github.com/junovhs/coadd" in llms
 
     titles, descriptions = set(), set()
     for route in ("/", "/studio", *sorted(plate_routes)):
@@ -122,7 +122,7 @@ def check(base):
             assert '<body class="gs coadd-home">' in markup
             assert plate_routes.issubset(page.links), page.links
             assert "/studio" in page.links and "Files never leave your machine" in markup
-            assert "https://github.com/junovhs/gravscope#readme" in page.links
+            assert "https://github.com/junovhs/coadd#readme" in page.links
             assert "https://strangesystems.dev" in page.links
         elif route == "/studio":
             assert "data-local-only" in markup and 'id="open-fits"' in markup

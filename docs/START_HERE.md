@@ -1,6 +1,6 @@
 # Start Here — Project Lookback / Gravscope Agent Onboarding
 
-Welcome to **Gravscope / Project Lookback** (`https://junovhs.github.io/gravscope/`). Read this 1-page map first so you know where everything lives, how the live site updates, and how to collaborate cleanly via **Ishoo**.
+Welcome to **Gravscope / Project Lookback** (`https://junovhs.github.io/coadd/`). Read this 1-page map first so you know where everything lives, how the live site updates, and how to collaborate cleanly via **Ishoo**.
 
 ---
 

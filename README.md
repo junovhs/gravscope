@@ -4,7 +4,7 @@
 
 coadd develops astronomical FITS images locally in the browser. Files stay on your machine. The Spotlights gallery collects Spencer Nunamaker’s astronomy images, animations and case studies made from public telescope observations.
 
-The gravitational lens search ended December 9, 2026. Its [archive](https://junovhs.github.io/gravscope/lens-search-archive.html) and [research ledger](RESEARCH_LEDGER.md) preserve the code, methods and rank-only reviews. The [Earth & Sun explorer](https://junovhs.github.io/gravscope/fields/) is also available on the earlier site.
+The gravitational lens search ended December 9, 2026. Its [archive](https://junovhs.github.io/coadd/lens-search-archive.html) and [research ledger](RESEARCH_LEDGER.md) preserve the code, methods and rank-only reviews. The [Earth & Sun explorer](https://junovhs.github.io/coadd/fields/) is also available on the earlier site.
 
 ## Run locally
 

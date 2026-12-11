@@ -1,6 +1,6 @@
 # Lightfield Project Bundle Specification (`lightfield.project.v1`)
 
-This document records the archived `lightfield.project.v1` interchange format for existing FITS bundles. Use [the live Lightfield editor](https://junovhs.github.io/gravscope/lightfield/) for current editing. It opens on MRC 0600-399 and imports FITS files through **Open FITS**. Whole-folder project import belonged to the retired editor.
+This document records the archived `lightfield.project.v1` interchange format for existing FITS bundles. Use [the live Lightfield editor](https://junovhs.github.io/coadd/lightfield/) for current editing. It opens on MRC 0600-399 and imports FITS files through **Open FITS**. Whole-folder project import belonged to the retired editor.
 
 The canonical editor source is in `sidequest/studio/` and its site build is published to `docs/lightfield/`. Run `python3 scripts/build_lightfield.py --check` to check their alignment.
 

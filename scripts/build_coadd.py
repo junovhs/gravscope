@@ -17,8 +17,9 @@ DOCS = ROOT / "docs"
 PLATES = DOCS / "deep-dives"
 STUDIO = DOCS / "lightfield"
 ORIGIN = "https://coadd.strangesystems.dev"
-LEGACY_ORIGIN = "https://junovhs.github.io/gravscope"
-REPOSITORY = "https://github.com/junovhs/gravscope"
+PAGES_ORIGIN = "https://junovhs.github.io/coadd"
+FORMER_PAGES_ORIGIN = "https://junovhs.github.io/gravscope"
+REPOSITORY = "https://github.com/junovhs/coadd"
 README = REPOSITORY + "#readme"
 UMBRELLA = "https://strangesystems.dev"
 PUBLISHER = {"@type": "Organization", "name": "Strange Systems", "url": UMBRELLA}
@@ -294,14 +295,15 @@ def plate_schema(plate, slug):
 
 def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
     page = (PLATES / f"{source}.html").read_text(encoding="utf-8")
+    page = page.replace(FORMER_PAGES_ORIGIN + "/", PAGES_ORIGIN + "/")
     page = re.sub(r'<header class="mast">.*?</header>', lambda _: NAV, page, count=1, flags=re.S)
     page = re.sub(r'<footer class="foot">.*?</footer>', lambda _: FOOT, page, count=1, flags=re.S)
     page = re.sub(
-        r'(href="|content=")' + re.escape(LEGACY_ORIGIN + "/") + r'deep-dives/[a-z0-9-]+\.html"',
+        r'(href="|content=")' + re.escape(PAGES_ORIGIN + "/") + r'deep-dives/[a-z0-9-]+\.html"',
         lambda match: f'{match[1]}{ORIGIN}/{slug}"',
         page,
     )
-    page = page.replace(f"{LEGACY_ORIGIN}/deep-dives/assets/", f"{ORIGIN}/assets/plates/")
+    page = page.replace(f"{PAGES_ORIGIN}/deep-dives/assets/", f"{ORIGIN}/assets/plates/")
     page = ASSET_URL.sub(r"\1/assets/plates/", page)
     for name in ("vendor/", "io-loki-patera.css", "wisea-j060207.css"):
         page = page.replace(f'"{name}', f'"/assets/plates/{name}')
@@ -312,7 +314,7 @@ def render_plate(source, slug, slugs, large_downloads, viewer_scripts):
     for filename in large_downloads:
         page = page.replace(
             f'href="/assets/plates/{filename}"',
-            f'href="https://raw.githubusercontent.com/junovhs/gravscope/main/docs/deep-dives/assets/{filename}"',
+            f'href="https://raw.githubusercontent.com/junovhs/coadd/main/docs/deep-dives/assets/{filename}"',
         )
     for old, new in slugs.items():
         page = re.sub(rf'href="{old}\.html(?=["?#])', f'href="/{new}', page)
