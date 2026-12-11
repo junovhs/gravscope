@@ -171,6 +171,7 @@ def render_home(cards, slugs, plates):
         featured.preview, featured.alt,
     )
     head += "\n" + app_schema(featured.preview)
+    head += '\n<meta name="google-site-verification" content="LfLH4d_NiqLwBg5UUs6W8wMbudaz2U5_OJIBr1woyR4">'
     head += """
 <style>
   .coadd-home .mast-inner { flex-direction: row; align-items: center; padding-top: 0; }
