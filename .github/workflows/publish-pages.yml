@@ -1,0 +1,43 @@
+name: Publish Coadd GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coadd-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Restore published image assets
+        run: |
+          archive="$RUNNER_TEMP/coadd-site-assets-v1.zip"
+          curl --fail --show-error --silent --location --retry 4 \
+            https://github.com/junovhs/coadd/releases/download/coadd-assets-v1/coadd-site-assets-v1.zip \
+            --output "$archive"
+          echo "60bea75e330c37003f5b3f597948b1f25d88f1a84fca1f75ea2a1d2f81a385f0  $archive" | sha256sum --check
+          unzip -oq "$archive"
+          test -s docs/deep-dives/assets/abell-3376/optical-native_files/0/0_0.webp
+          test -s docs/deep-dives/assets/mrc-0600-399/downloads/mrc-0600-399-complete.png
+          test -s docs/deep-dives/assets/3c-273/3c273_30yr_full_resolution.gif
+          touch docs/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Deploy GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
