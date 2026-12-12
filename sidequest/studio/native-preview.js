@@ -65,17 +65,18 @@ export function mountNativePreview(stage, canvas, status) {
     const odd = spec.turns % 2 === 1;
     const fullW = odd ? spec.height : spec.width;
     const fullH = odd ? spec.width : spec.height;
-    const cssFullW = Math.max(stage.clientWidth, Math.round(fullW / dpr));
-    const cssFullH = Math.max(stage.clientHeight, Math.round(fullH / dpr));
+    const zoom = spec.zoom ?? 1;
+    const cssFullW = Math.max(stage.clientWidth, Math.round(fullW * zoom / dpr));
+    const cssFullH = Math.max(stage.clientHeight, Math.round(fullH * zoom / dpr));
     const viewCssW = Math.max(1, stage.clientWidth);
     const viewCssH = Math.max(1, stage.clientHeight);
     const viewPxW = Math.max(1, Math.round(viewCssW * dpr));
     const viewPxH = Math.max(1, Math.round(viewCssH * dpr));
     const maxScrollX = Math.max(0, cssFullW - viewCssW);
     const maxScrollY = Math.max(0, cssFullH - viewCssH);
-    const cropX = Math.min(stage.scrollLeft, maxScrollX) * dpr;
-    const cropY = Math.min(stage.scrollTop, maxScrollY) * dpr;
-    return { dpr, fullW, fullH, cssFullW, cssFullH, viewCssW, viewCssH, viewPxW, viewPxH, cropX, cropY };
+    const cropX = Math.min(stage.scrollLeft, maxScrollX) * dpr / zoom;
+    const cropY = Math.min(stage.scrollTop, maxScrollY) * dpr / zoom;
+    return { dpr, zoom, fullW, fullH, cssFullW, cssFullH, viewCssW, viewCssH, viewPxW, viewPxH, cropX, cropY };
   }
 
   function paintCrop() {
@@ -100,6 +101,7 @@ export function mountNativePreview(stage, canvas, status) {
     ctx.imageSmoothingQuality = "high";
 
     ctx.save();
+    ctx.scale(m.zoom, m.zoom);
     ctx.translate(m.fullW / 2 - m.cropX, m.fullH / 2 - m.cropY);
     ctx.rotate(turns * Math.PI / 2);
     if (mirrored) ctx.scale(-1, 1);
@@ -110,13 +112,13 @@ export function mountNativePreview(stage, canvas, status) {
     }
     ctx.restore();
 
-    const cx = Math.round(m.cropX + m.viewPxW / 2);
-    const cy = Math.round(m.cropY + m.viewPxH / 2);
+    const cx = Math.round(m.cropX + m.viewPxW / m.zoom / 2);
+    const cy = Math.round(m.cropY + m.viewPxH / m.zoom / 2);
     status.textContent = nativeFrame
-      ? `100% view (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · refining native pixels…)`
+      ? `${Math.round(m.zoom * 100)}% view (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · refining native pixels…)`
       : magnetic
-        ? `100% crop (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · vectors 1:1 · center ${cx}, ${cy}) · Drag to pan`
-        : `100% crop (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · center ${cx}, ${cy}) · Drag to pan`;
+        ? `${Math.round(m.zoom * 100)}% crop (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · vectors 1:1 · center ${cx}, ${cy}) · Drag to pan`
+        : `${Math.round(m.zoom * 100)}% crop (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · center ${cx}, ${cy}) · Drag to pan`;
 
     clearTimeout(refineTimer);
     if (nativeFrame) {
@@ -129,7 +131,7 @@ export function mountNativePreview(stage, canvas, status) {
     if (!cropView || cropView !== spec || token !== generation) return;
     const { width, height, turns, mirrored, magnetic, settings, selected, nativeFrame } = spec;
     const m = viewportMetrics(spec);
-    const bounds = viewportToSourceBounds(m.cropX, m.cropY, m.viewPxW, m.viewPxH, width, height, turns, mirrored);
+    const bounds = viewportToSourceBounds(m.cropX, m.cropY, m.viewPxW / m.zoom, m.viewPxH / m.zoom, width, height, turns, mirrored);
     const span = bounds.x1 - bounds.x0;
     if (span <= 0 || bounds.y1 <= bounds.y0) return;
 
@@ -150,6 +152,7 @@ export function mountNativePreview(stage, canvas, status) {
       const ctx = canvas.getContext("2d");
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.save();
+      ctx.scale(m.zoom, m.zoom);
       ctx.translate(m.fullW / 2 - m.cropX, m.fullH / 2 - m.cropY);
       ctx.rotate(turns * Math.PI / 2);
       if (mirrored) ctx.scale(-1, 1);
@@ -167,9 +170,9 @@ export function mountNativePreview(stage, canvas, status) {
       }
       ctx.restore();
 
-      const cx = Math.round(m.cropX + m.viewPxW / 2);
-      const cy = Math.round(m.cropY + m.viewPxH / 2);
-      status.textContent = `Native 1:1 pixels · 100% (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · center ${cx}, ${cy}) · Drag to pan`;
+      const cx = Math.round(m.cropX + m.viewPxW / m.zoom / 2);
+      const cy = Math.round(m.cropY + m.viewPxH / m.zoom / 2);
+      status.textContent = `Native pixels · ${Math.round(m.zoom * 100)}% (${m.fullW.toLocaleString()} × ${m.fullH.toLocaleString()} · center ${cx}, ${cy}) · Drag to pan`;
     } catch (error) {
       if (token === generation && cropView === spec) {
         status.textContent = "Native 1:1 refinement failed: " + error.message;
@@ -201,8 +204,8 @@ export function mountNativePreview(stage, canvas, status) {
       if (shouldCenter) {
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         const odd = spec.turns % 2 === 1;
-        const cssFullW = Math.round((odd ? spec.height : spec.width) / dpr);
-        const cssFullH = Math.round((odd ? spec.width : spec.height) / dpr);
+        const cssFullW = Math.round((odd ? spec.height : spec.width) * (spec.zoom ?? 1) / dpr);
+        const cssFullH = Math.round((odd ? spec.width : spec.height) * (spec.zoom ?? 1) / dpr);
         stage.scrollTo(
           Math.max(0, (cssFullW - stage.clientWidth) / 2),
           Math.max(0, (cssFullH - stage.clientHeight) / 2)

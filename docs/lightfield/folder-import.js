@@ -142,6 +142,33 @@ function toXrayFlux(v) {
   return v > 0 ? 1.1e-6 * (1 + Math.sinh(v * Math.asinh(6 / 1.1))) : 0;
 }
 
+async function readExposureSources(files, metadata) {
+  const manifest = lookupFile(files, "exposure-review.json");
+  if (!manifest) return undefined;
+  const doc = JSON.parse(await manifest.text());
+  const supported = ["F850LP", "F606W", "F435W"];
+  if (doc.schema !== "lightfield.exposure-review.v1" || doc.width !== metadata.width ||
+      doc.height !== metadata.height || metadata.hybrid || metadata.luminanceLayer !== 3 ||
+      !Array.isArray(doc.exposures) || doc.exposures.length > 64 ||
+      !supported.every(filter => doc.exposures.some(source => source.filter === filter))) {
+    throw new Error("The exposure review manifest is incompatible with this image.");
+  }
+  const ids = new Set();
+  const pixels = metadata.width * metadata.height;
+  return doc.exposures.map(source => {
+    const pixelsFile = typeof source.file === "string" && lookupFile(files, source.file);
+    const maskFile = typeof source.mask === "string" ? lookupFile(files, source.mask) : null;
+    if (typeof source.id !== "string" || !source.id || ids.has(source.id) ||
+        !supported.includes(source.filter) || !Number.isFinite(source.seconds) || source.seconds <= 0 ||
+        !Number.isFinite(source.sky) || !Number.isFinite(source.noise) || source.noise <= 0 ||
+        !pixelsFile || pixelsFile.size !== pixels * 4 || (source.mask && maskFile?.size !== pixels)) {
+      throw new Error("Missing or invalid exposure " + source.id + ".");
+    }
+    ids.add(source.id);
+    return { ...source, pixelsFile, maskFile };
+  });
+}
+
 async function loadStudioFolder(files, rootName, readRepairs, onProgress) {
   onProgress?.("Loading local studio folder…");
   const metaFile = lookupFile(files, "observation.json");
@@ -175,10 +202,11 @@ async function loadStudioFolder(files, rootName, readRepairs, onProgress) {
   const pubFile = lookupFile(files, "published.grade.json");
   const repairFile = lookupFile(files, metadata.hybrid ? "optical-repair-preview.bin" : "display-repair.bin");
 
-  const [startingGrade, publishedGrade, repairBytes] = await Promise.all([
+  const [startingGrade, publishedGrade, repairBytes, exposureSources] = await Promise.all([
     startFile ? startFile.text().then(JSON.parse).catch(() => null) : null,
     pubFile ? pubFile.text().then(JSON.parse).catch(() => null) : null,
     repairFile ? repairFile.arrayBuffer() : null,
+    readExposureSources(files, metadata),
   ]);
 
   const patch = repairBytes && readRepairs
@@ -201,6 +229,7 @@ async function loadStudioFolder(files, rootName, readRepairs, onProgress) {
       pixels: new Float32Array(bytes),
       patch,
       savedComposite,
+      exposureSources,
       startingGrade,
       publishedGrade,
       readBytes: hasNative ? makeLocalByteReader(files) : null,

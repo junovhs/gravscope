@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Studio · coadd</title>
-  <link rel="stylesheet" href="studio.css?v=fit-viewport-1">
-  <script src="studio.js?v=gc-ps1-8k" type="module"></script>
+  <link rel="stylesheet" href="studio.css?v=exposure-review-1">
+  <script src="studio.js?v=exposure-review-1" type="module"></script>
 </head>
 <body>
   <header class="top">
@@ -48,6 +48,8 @@
           <button id="compare" aria-pressed="false" data-needs-image disabled>Compare</button>
           <button id="fit" aria-pressed="true" data-needs-image disabled>Fit</button>
           <button id="actual" aria-pressed="false" data-needs-image disabled>100%</button>
+        <button id="review-zoom-out" type="button" aria-label="Zoom out" hidden>−</button>
+        <button id="review-zoom-in" type="button" aria-label="Zoom in" hidden>+</button>
         </div>
       </div>
       <div class="stage" id="stage" aria-busy="true">
@@ -63,6 +65,7 @@
       </div>
     </section>
     <aside aria-label="Image controls">
+      <div id="exposure-review" hidden></div>
       <div class="section-title"><h2>Grade</h2><button id="reset" class="quiet" data-needs-image disabled>Reset</button></div>
       <figure class="histogram-panel">
         <figcaption><span>Rendered luma · 8-bit</span><label><input id="histogram-log" type="checkbox" checked> Log counts</label></figcaption>

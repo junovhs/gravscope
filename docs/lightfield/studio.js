@@ -1,3 +1,4 @@
+import { mountExposureReview } from "./exposure-review.js";
 import { drawMagnetism } from "./magnetism.js";
 import { makeGrade, paintPixel } from "./render.js?v=native-view-2";
 import { extractReferenceStatsFromFile, solveGradeMatch } from "./grade-match.js";
@@ -10,7 +11,7 @@ import { recordEdit } from "./edit-history.js";
 import { attachHistogram } from "./histogram.js";
 import { gradientLibraryKey, gradientRecord, importGradient, readGradientLibrary } from "./gradient-files.js";
 import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-4";
-import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=native-view-4";
+import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=exposure-review-1";
 import { signatureGeometry, signatureSVG } from "./credit.js?v=credit-1";
 import { creditRaster, rasterFormats, signatureSource } from "./credit-export.js?v=credit-1";
 import { mountCreditPanel } from "./credit-panel.js?v=credit-format-1";
@@ -120,12 +121,13 @@ let turns = 0;
 let mirrored = false;
 let grid = false;
 let zoomed = false;
+let reviewMagnification = 1;
 let request = 0;
 let composite = defaultLayers();
 let painting = false;
 let restoreBrush = false;
 let stroke;
-let previewBytes;
+let previewBytes, exposureReview, exposureView;
 const creditPanel = mountCreditPanel({
   changed() { updateCreditPreview(); if (dataset) syncExportLabels(); },
   commit, download: downloadBlob,
@@ -362,6 +364,7 @@ function snapshot() {
   return { ...creditPanel.state(), settings: values(), paletteEdits, gradientLayer: byId("gradient-layer").value,
     layers: composite.map(layer => ({ ...layer })), layerOrder, openLayer, selected, comparing, cleanup,
     turns, mirrored, grid, zoomed, painting, restoreBrush,
+    exposureReview: exposureReview?.snapshot(),
     panel: tabs.find(button => button.getAttribute("aria-pressed") === "true")?.dataset.panel ?? "tone",
     brush: ["brush-size","brush-hardness","brush-opacity"].map(id=>Number(byId(id).value)),
   };
@@ -401,6 +404,7 @@ function migrateXrayGrade(settings) {
 }
 
 function applySnapshot(state) {
+  exposureReview?.restore(state.exposureReview);
   creditPanel.restore(state);
   assign(state.settings);
   paletteEdits = state.paletteEdits ?? {};
@@ -609,6 +613,7 @@ function refreshNativeView() {
   }
   const [width, height] = nativeCropDimensions();
   nativePreview.showCrop({
+    zoom: reviewMagnification,
     width,
     height,
     turns,
@@ -694,11 +699,12 @@ function schedule() {
   }
 }
 
-function setZoom(actual) {
+function setZoom(actual, magnification = 1) {
+  reviewMagnification = magnification;
   zoomed = actual;
   stage.classList.toggle("zoomed", actual);
   byId("fit").setAttribute("aria-pressed", !actual);
-  byId("actual").setAttribute("aria-pressed", actual);
+  byId("actual").setAttribute("aria-pressed", actual && magnification === 1);
   refreshNativeView();
   updateCreditPreview();
   updateGuides();
@@ -727,6 +733,12 @@ for (const button of tabs) {
 
 stage.addEventListener("pointerdown", (event) => {
   const image = displayedCanvas();
+  if (event.target === image && event.button === 0 && exposureReview?.isMarking()) {
+    const point = brushPoint(event);
+    cursor.hidden = true;
+    if (point) exposureReview.addSpot(point);
+    return;
+  }
   if (event.target === image && event.button === 0 && painting) {
     beginMaskStroke(event);
     return;
@@ -766,6 +778,34 @@ byId("cleanup").addEventListener("click", () => {
 byId("compare").addEventListener("click", () => { setPainting(false); comparing = !comparing; schedule(); });
 byId("fit").addEventListener("click", () => setZoom(false));
 byId("actual").addEventListener("click", () => setZoom(true));
+function zoomReview(step, clientX, clientY) {
+  if (!exposureReview) return;
+  const bounds = stage.getBoundingClientRect();
+  const x = clientX ?? bounds.left + stage.clientWidth / 2;
+  const y = clientY ?? bounds.top + stage.clientHeight / 2;
+  if (zoomed && reviewMagnification <= 1 && step < 0) { setZoom(false); return; }
+  if (!zoomed && step < 0) return;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const [width, height] = nativeCropDimensions();
+  const odd = turns % 2 === 1;
+  const px = x - bounds.left - stage.clientLeft, py = y - bounds.top - stage.clientTop;
+  const image = displayedCanvas().getBoundingClientRect();
+  const fit = image.width * dpr / (odd ? height : width);
+  const target = Math.max(1, Math.min(8, (zoomed ? reviewMagnification : fit) * 1.3 ** step));
+  const sourceX = zoomed ? (stage.scrollLeft + px) * dpr / reviewMagnification
+    : (odd ? height : width) * Math.max(0, Math.min(1, (x - image.left) / image.width));
+  const sourceY = zoomed ? (stage.scrollTop + py) * dpr / reviewMagnification
+    : (odd ? width : height) * Math.max(0, Math.min(1, (y - image.top) / image.height));
+  setZoom(true, target);
+  stage.scrollTo(sourceX * target / dpr - px, sourceY * target / dpr - py);
+}
+byId("review-zoom-in").addEventListener("click", () => zoomReview(1));
+byId("review-zoom-out").addEventListener("click", () => zoomReview(-1));
+stage.addEventListener("wheel", event => {
+  if (!exposureReview || painting || !event.deltaY) return;
+  event.preventDefault();
+  zoomReview(event.deltaY < 0 ? 1 : -1, event.clientX, event.clientY);
+}, { passive: false });
 byId("rotate").addEventListener("click", () => { turns = (turns + 1) % 4; drawOrientation(); });
 byId("flip").addEventListener("click", () => { mirrored = !mirrored; drawOrientation(); });
 byId("grid").addEventListener("click", () => {
@@ -836,9 +876,9 @@ function brushPoint(event) {
     const odd = turns % 2 === 1;
     const fullW = odd ? height : width;
     const fullH = odd ? width : height;
-    scale = 1 / dpr;
-    dx = (stage.scrollLeft + event.clientX - rect.left) * dpr - fullW / 2;
-    dy = (stage.scrollTop + event.clientY - rect.top) * dpr - fullH / 2;
+    scale = reviewMagnification / dpr;
+    dx = (stage.scrollLeft + event.clientX - rect.left) / scale - fullW / 2;
+    dy = (stage.scrollTop + event.clientY - rect.top) / scale - fullH / 2;
   } else {
     scale = Math.min(rect.width / image.width, rect.height / image.height);
     dx = (event.clientX - rect.left - rect.width / 2) / scale;
@@ -984,10 +1024,14 @@ const readNativeBytes = path => (key === "local" && localObservation?.readBytes)
   : asset(path, { cache: "no-cache" }).then(response => response.arrayBuffer());
 
 function currentNativeRender(readBytes, snapshotMasks = false) {
+  const view = exposureView;
+  const readFrameBytes = view ? (path) => path.endsWith("/native-vis.f32")
+    ? Promise.resolve(view.vis.buffer)
+    : readBytes(path) : readBytes;
   return nativeRender({
     metadata: dataset, folder: dataRoot + key + "/", settings: renderSettings(), layerOrder,
     layers: composite.map(layer => ({ ...layer, pixels: snapshotMasks ? layer.pixels?.slice() : layer.pixels })),
-    selected, planes, repairs, cleanup, turns, mirrored, readBytes, readRepairs,
+    selected, planes, repairs, cleanup, turns, mirrored, readBytes: readFrameBytes, readRepairs,
   });
 }
 
@@ -1234,7 +1278,7 @@ function setLink(id, url, name) {
   if (name) link.textContent = name;
 }
 
-function activate(next, { metadata, pixels, patch, savedComposite, startingGrade, savedHistory }) {
+function activate(next, { metadata, pixels, patch, savedComposite, startingGrade, savedHistory, exposureSources }) {
   const channels = metadata.xray ? xrayHybridChannels : metadata.hybrid ? hybridChannels : metadata.luminanceLayer === undefined ? 3 : 4;
   if (pixels.length !== metadata.width * metadata.height * channels) throw new Error("Unexpected observation size.");
   setPainting(false);
@@ -1276,6 +1320,21 @@ function activate(next, { metadata, pixels, patch, savedComposite, startingGrade
   byId("highlights-title").textContent = dataset.hybrid ? "Highlight roll-off" : "Highlights";
   byId("color-title").textContent = dataset.hybrid ? "Saturation" : "Color strength";
   planes = pixels;
+  exposureReview?.destroy();
+  exposureView = null;
+  const host = byId("exposure-review");
+  host.hidden = !exposureSources;
+  byId("review-zoom-in").hidden = byId("review-zoom-out").hidden = !exposureSources;
+  exposureReview = exposureSources && mountExposureReview({
+    host, project: metadata.slug, sources: exposureSources, width: metadata.width, height: metadata.height,
+    onFrame(view) {
+      exposureView = view;
+      planes = view?.pixels ?? pixels;
+      selected = -1;
+      schedule();
+    },
+    onCommit: commit,
+  });
   repairs = patch;
   byId("cleanup").hidden = !repairs;
   base = { ...defaults, detail: dataset.balancedDetail ?? defaults.detail,
