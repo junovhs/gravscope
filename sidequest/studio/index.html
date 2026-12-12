@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Studio · coadd</title>
-  <link rel="stylesheet" href="studio.css?v=exposure-review-1">
-  <script src="studio.js?v=exposure-review-2" type="module"></script>
+  <link rel="stylesheet" href="studio.css?v=tone-suite-1">
+  <script src="studio.js?v=tone-suite-1" type="module"></script>
 </head>
 <body>
   <header class="top">
@@ -53,7 +53,7 @@
         </div>
       </div>
       <div class="stage" id="stage" aria-busy="true">
-        <div class="image-wrap" id="image-wrap"><canvas id="image" aria-label="Rendered astronomical image"></canvas><canvas id="native-image" class="ready" aria-label="Native resolution astronomical image"></canvas><img id="credit-overlay" alt="" hidden><div id="guides" aria-hidden="true" hidden></div></div>
+        <div class="image-wrap" id="image-wrap"><canvas id="image" aria-label="Rendered astronomical image"></canvas><canvas id="native-image" class="ready" aria-label="Native resolution astronomical image"></canvas><img id="credit-overlay" alt="" hidden><div id="guides" aria-hidden="true" hidden></div><div id="tone-overlay" aria-hidden="true" hidden><canvas id="tone-clips" class="ready" hidden></canvas></div></div>
         <p id="loading" role="status">Loading observation layers…</p>
         <span id="mode" class="mode" hidden>Starting grade</span>
       </div>
@@ -94,7 +94,7 @@
         <button type="button" data-panel="gradient" aria-pressed="false" hidden>Gradients</button>
         <button type="button" data-panel="credit-panel" aria-pressed="false">Credit / Signature</button>
       </div>
-      <div class="instrument-panel sliders" id="tone"></div>
+      <div class="instrument-panel" id="tone"><div id="tone-suite" hidden></div><details class="tone-group"><summary>Source stretch</summary><div class="sliders" id="base-tone"></div></details></div>
       <div class="instrument-panel sliders" id="palette" hidden></div>
       <div class="instrument-panel sliders" id="radio" hidden></div>
       <div class="instrument-panel sliders" id="xray" hidden></div>

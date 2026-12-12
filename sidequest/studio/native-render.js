@@ -1,9 +1,10 @@
+import { applyTone } from "./tone-balance.js?v=tone-suite-1";
 import { hybridChannels, makeHybridGrade, makeWavelengthGrade, paintHybrid, paintWavelength, visibility, xrayHybridChannels } from "./hybrid.js";
 import { exportMasks } from "./masks.js";
 import { firstIndexAtOrAfter, makeGrade, prepareNativeRows } from "./render.js?v=native-view-2";
 
 export function nativeRender({ metadata, folder, settings, layers, layerOrder, selected, planes, repairs,
-  cleanup, turns, mirrored, readBytes, readRepairs }) {
+  cleanup, turns, mirrored, readBytes, readRepairs, tone }) {
   const [width, height] = metadata.parent_pixels;
   const clean = cleanup && selected < 0;
   const regionLayers = (row, count) => exportMasks(layers, metadata.width, metadata.height, width, height, row, count);
@@ -47,7 +48,7 @@ export function nativeRender({ metadata, folder, settings, layers, layerOrder, s
           }
         }
       }
-      return out;
+      return applyTone(out,tone);
     };
   } else {
     const mono = selected === metadata.luminanceLayer;
@@ -69,7 +70,7 @@ export function nativeRender({ metadata, folder, settings, layers, layerOrder, s
         const [layer] = regionLayers(row, count);
         for (let j = 3; j < out.length; j += 4) out[j] *= visibility(layer, (j - 3) / 4);
       }
-      return out;
+      return applyTone(out,tone);
     };
   }
   return frame;

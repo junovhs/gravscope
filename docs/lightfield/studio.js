@@ -1,17 +1,19 @@
-import { mountExposureReview } from "./exposure-review.js";
+import { applyTone, makeTone } from "./tone-balance.js?v=tone-suite-1";
+import { mountToneWidgets } from "./tone-widgets.js?v=tone-suite-1";
+import { mountExposureReview } from "./exposure-review.js?v=tone-suite-1";
 import { drawMagnetism } from "./magnetism.js";
 import { makeGrade, paintPixel } from "./render.js?v=native-view-2";
 import { extractReferenceStatsFromFile, solveGradeMatch } from "./grade-match.js";
 import { importFits } from "./fits.js";
-import { collectDroppedFiles, collectPickedFiles, importLocalFolder } from "./folder-import.js";
+import { collectDroppedFiles, collectPickedFiles, importLocalFolder } from "./folder-import.js?v=tone-suite-1";
 import { applyChannelBlendModes, blendModes, defaultLayers, hybridChannels, makeHybridGrade, normalizeLayerOrder, paintHybrid, pigmentMode, xrayHybridChannels, makeWavelengthGrade, paintWavelength, wavelengthPalettes, wavelengthDefaults, visibility } from "./hybrid.js";
 import { loadLayers, loadEditHistory, saveEditHistory, stamp } from "./masks.js";
 import { editableStops, mountGradientEditor } from "./gradient-editor.js";
 import { recordEdit } from "./edit-history.js";
 import { attachHistogram } from "./histogram.js";
 import { gradientLibraryKey, gradientRecord, importGradient, readGradientLibrary } from "./gradient-files.js";
-import { nativeRender, nativeStripDrawer } from "./native-render.js?v=native-view-4";
-import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=exposure-review-1";
+import { nativeRender, nativeStripDrawer } from "./native-render.js?v=tone-suite-1";
+import { cacheNativeBytes, mountNativePreview } from "./native-preview.js?v=tone-suite-1";
 import { signatureGeometry, signatureSVG } from "./credit.js?v=credit-1";
 import { creditRaster, rasterFormats, signatureSource } from "./credit-export.js?v=credit-1";
 import { mountCreditPanel } from "./credit-panel.js?v=credit-format-1";
@@ -127,7 +129,7 @@ let composite = defaultLayers();
 let painting = false;
 let restoreBrush = false;
 let stroke;
-let previewBytes, exposureReview, exposureView;
+let previewBytes, exposureReview, exposureView, toneBase, toneQueued;
 const creditPanel = mountCreditPanel({
   changed() { updateCreditPreview(); if (dataset) syncExportLabels(); },
   commit, download: downloadBlob,
@@ -160,7 +162,7 @@ function buildControls() {
       hint.textContent = description;
       header.append(title, output);
       label.append(header, input, hint);
-      byId(panel).append(label);
+      byId(panel === "tone" ? "base-tone" : panel).append(label);
       input.addEventListener("input", () => {
         comparing = false;
         schedule();
@@ -170,6 +172,19 @@ function buildControls() {
   }
 }
 buildControls();
+const toneSuite = mountToneWidgets(byId("tone-suite"), {
+  changed() {
+    if (!toneBase || toneQueued) return;
+    toneQueued = requestAnimationFrame(() => {
+      toneQueued = undefined;
+      if (toneBase) paintTonePreview();
+    });
+  },
+  commit,
+  inspect: inspectTone,
+});
+for (const pin of toneSuite.pins) byId("tone-overlay").append(pin);
+
 function syncMagneticModeUI() {
   const mode = byId("magneticColorMode")?.value || "intensity";
   byId("mag-stops-solid").hidden = mode !== "solid";
@@ -370,7 +385,7 @@ function snapshot() {
   return { ...creditPanel.state(), settings: values(), paletteEdits, gradientLayer: byId("gradient-layer").value,
     layers: composite.map(layer => ({ ...layer })), layerOrder, openLayer, selected, comparing, cleanup,
     turns, mirrored, grid, zoomed, painting, restoreBrush,
-    exposureReview: exposureReview?.snapshot(), reviewViewport,
+    exposureReview: exposureReview?.snapshot(), reviewViewport, toneSuite: toneSuite.save(),
     panel: tabs.find(button => button.getAttribute("aria-pressed") === "true")?.dataset.panel ?? "tone",
     brush: ["brush-size","brush-hardness","brush-opacity"].map(id=>Number(byId(id).value)),
   };
@@ -410,6 +425,7 @@ function migrateXrayGrade(settings) {
 }
 
 function applySnapshot(state) {
+  toneSuite.restore(state.toneSuite);
   exposureReview?.restore(state.exposureReview);
   creditPanel.restore(state);
   assign(state.settings);
@@ -567,6 +583,7 @@ function drawOrientation() {
   refreshNativeView();
   updateCreditPreview();
   updateGuides();
+  inspectTone();
 }
 
 function updateCreditPreview() {
@@ -635,10 +652,79 @@ function refreshNativeView() {
     settings: renderSettings(),
     selected,
     nativeFrame: canRenderNative() ? currentNativeRender(previewBytes) : null,
+    afterPaint: inspectTone,
   });
 }
 
-function render() {
+function inspectTone() {
+  const overlay = byId("tone-overlay");
+  const active = dataset && canvas.classList.contains("ready") && !byId("tone").hidden;
+  stage.classList.toggle("tone-picking", Boolean(active && toneSuite.pendingPick()));
+  const showPixels = active && toneSuite.showClipping();
+  const samples = toneSuite.samplePoints();
+  overlay.hidden = !active || (!showPixels && !samples.some(Boolean));
+  if (overlay.hidden) return;
+  const image = displayedCanvas(), rect = image.getBoundingClientRect();
+  const wrap = imageWrap.getBoundingClientRect();
+  const scale = Math.min(rect.width/image.width, rect.height/image.height);
+  const left = rect.left - wrap.left + (rect.width-image.width*scale)/2;
+  const top = rect.top - wrap.top + (rect.height-image.height*scale)/2;
+  Object.assign(overlay.style, { left:left+"px", top:top+"px", width:image.width*scale+"px", height:image.height*scale+"px" });
+  const clips = byId("tone-clips");
+  clips.hidden = !showPixels;
+  if (showPixels && image.width && image.height) {
+    const src = image.getContext("2d").getImageData(0,0,image.width,image.height);
+    if (clips.width !== image.width || clips.height !== image.height) {
+      clips.width = image.width; clips.height = image.height;
+    }
+    const ctx = clips.getContext("2d"), mask = ctx.createImageData(image.width,image.height);
+    const highlights = [255,94,70,174], shadows = [80,148,255,174];
+    for (let i=0; i<src.data.length; i+=4) {
+      const r=src.data[i], g=src.data[i+1], b=src.data[i+2];
+      if (!src.data[i+3]) continue;
+      if (r>=254 || g>=254 || b>=254) {
+        mask.data.set(highlights,i);
+      } else if (r<=1 && g<=1 && b<=1) mask.data.set(shadows,i);
+    }
+    ctx.putImageData(mask,0,0);
+  }
+  const crop = image === nativeCanvas && stage.classList.contains("crop-view");
+  const [w,h] = crop ? nativeCropDimensions() : [image.width,image.height];
+  const odd = turns % 2;
+  const zoom = reviewMagnification / Math.min(window.devicePixelRatio || 1,2);
+  for (const [i,point] of samples.entries()) {
+    const pin = toneSuite.pins[i];
+    pin.hidden = !point;
+    if (!point) continue;
+    const imageW = crop ? w : odd ? image.height : image.width;
+    const imageH = crop ? h : odd ? image.width : image.height;
+    const x = ((point.x+.5)/dataset.width-.5)*imageW*(mirrored ? -1 : 1);
+    const y = ((point.y+.5)/dataset.height-.5)*imageH;
+    const u = [x,-y,-x,y][turns] + (odd ? imageH : imageW)/2;
+    const v = [y,x,-y,-x][turns] + (odd ? imageW : imageH)/2;
+    const px = crop ? u*zoom-stage.scrollLeft : u*scale;
+    const py = crop ? v*zoom-stage.scrollTop : v*scale;
+    pin.hidden = px < 0 || py < 0 || px > image.width*scale || py > image.height*scale;
+    pin.style.left = px+"px"; pin.style.top = py+"px";
+  }
+}
+
+function paintTonePreview(forExport = false) {
+  if (!toneBase) return;
+  const transform = !forExport && toneSuite.before() ? null : makeTone(toneSuite.value());
+  applyTone(toneBase, transform, frame.data);
+  scratchContext.putImageData(frame, 0, 0);
+  if (scratchRaster.width !== dataset.width || scratchRaster.height !== dataset.height) {
+    scratchRaster.width = dataset.width;
+    scratchRaster.height = dataset.height;
+  }
+  scratchRasterContext.putImageData(frame,0,0);
+  drawOrientation();
+  updateHistogram(frame.data);
+  toneSuite.update(toneBase,frame.data,dataset.width,dataset.height);
+}
+
+function render(forExport = false) {
   pending = false;
   if (!planes) return;
   const current = values();
@@ -657,14 +743,8 @@ function render() {
       if (repaired) paint(out, j, planes, i, grade, selected, patch.values[record * 2], patch.values[record++ * 2 + 1]);
       else paint(out, j, planes, i, grade, selected);
     }
-    scratchContext.putImageData(frame, 0, 0);
-    if (scratchRaster.width !== dataset.width || scratchRaster.height !== dataset.height) {
-      scratchRaster.width = dataset.width;
-      scratchRaster.height = dataset.height;
-    }
-    scratchRasterContext.putImageData(frame, 0, 0);
-    drawOrientation();
-    updateHistogram(out);
+    toneBase.set(out);
+    paintTonePreview(forExport);
     return;
   }
   const grade = makeGrade(settings, dataset.skyStep);
@@ -694,20 +774,14 @@ function render() {
     }
     if (selected < 0) out[j+3] *= visibility(layers[0], j/4);
   }
-  scratchContext.putImageData(frame, 0, 0);
-  if (scratchRaster.width !== dataset.width || scratchRaster.height !== dataset.height) {
-    scratchRaster.width = dataset.width;
-    scratchRaster.height = dataset.height;
-  }
-  scratchRasterContext.putImageData(frame, 0, 0);
-  drawOrientation();
-  updateHistogram(out);
+  toneBase.set(out);
+  paintTonePreview(forExport);
 }
 
 function schedule() {
   if (!pending) {
     pending = true;
-    requestAnimationFrame(render);
+    requestAnimationFrame(() => render());
   }
 }
 
@@ -735,6 +809,7 @@ function setPanel(name) {
     option.setAttribute("aria-pressed", option.dataset.panel === name);
     byId(option.dataset.panel).hidden = option.dataset.panel !== name;
   }
+  inspectTone();
 }
 for (const button of tabs) {
   button.addEventListener("click", () => {
@@ -745,6 +820,12 @@ for (const button of tabs) {
 
 stage.addEventListener("pointerdown", (event) => {
   const image = displayedCanvas();
+  if (event.target === image && event.button === 0 && toneSuite.pendingPick() && !byId("tone").hidden) {
+    const point = brushPoint(event);
+    cursor.hidden = true;
+    if (point) toneSuite.pick(point);
+    return;
+  }
   if (event.target === image && event.button === 0 && exposureReview?.isMarking()) {
     const point = brushPoint(event);
     cursor.hidden = true;
@@ -772,7 +853,7 @@ stage.addEventListener("lostpointercapture", () => {
   pan = null;
   stage.classList.remove("panning");
 });
-new ResizeObserver(() => { updateCreditPreview(); updateGuides(); }).observe(stage);
+new ResizeObserver(() => { updateCreditPreview(); updateGuides(); inspectTone(); }).observe(stage);
 
 for (const button of presetButtons) button.addEventListener("click", () => selectPreset(button.dataset.preset));
 byId("reset").addEventListener("click", () => {
@@ -1044,11 +1125,12 @@ function currentNativeRender(readBytes, snapshotMasks = false) {
     metadata: dataset, folder: dataRoot + key + "/", settings: renderSettings(), layerOrder,
     layers: composite.map(layer => ({ ...layer, pixels: snapshotMasks ? layer.pixels?.slice() : layer.pixels })),
     selected, planes, repairs, cleanup, turns, mirrored, readBytes: readFrameBytes, readRepairs,
+    tone: snapshotMasks || !toneSuite.before() ? makeTone(toneSuite.value()) : null,
   });
 }
 
 byId("export").addEventListener("click", async () => {
-  render();
+  render(true);
   const options = creditPanel.state();
   const status = byId("export-status");
   const basename = dataset.slug + (selected < 0 ? "" : "-" + dataset.layers.find((layer, i) => (layer.channel ?? i) === selected).filter);
@@ -1366,6 +1448,9 @@ function activate(next, { metadata, pixels, patch, savedComposite, startingGrade
   scratch.width = dataset.width;
   scratch.height = dataset.height;
   frame = scratchContext.createImageData(dataset.width, dataset.height);
+  toneBase = new Uint8ClampedArray(frame.data.length);
+  toneSuite.restore(startingGrade?.toneSuite);
+  byId("tone-suite").hidden = false;
   byId("target").textContent = dataset.target;
   byId("subtitle").textContent = dataset.subtitle;
   byId("status").textContent = dataset.width.toLocaleString() + " × " + dataset.height.toLocaleString() + " working pixels · " + dataset.note;

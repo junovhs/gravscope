@@ -111,6 +111,7 @@ export function mountNativePreview(stage, canvas, status) {
       drawMagnetism(ctx, magnetic, settings, width, height);
     }
     ctx.restore();
+    spec.afterPaint?.();
 
     const cx = Math.round(m.cropX + m.viewPxW / m.zoom / 2);
     const cy = Math.round(m.cropY + m.viewPxH / m.zoom / 2);
@@ -169,6 +170,7 @@ export function mountNativePreview(stage, canvas, status) {
         drawMagnetism(ctx, magnetic, settings, width, height);
       }
       ctx.restore();
+      spec.afterPaint?.();
 
       const cx = Math.round(m.cropX + m.viewPxW / m.zoom / 2);
       const cy = Math.round(m.cropY + m.viewPxH / m.zoom / 2);
