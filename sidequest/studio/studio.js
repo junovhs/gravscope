@@ -361,10 +361,16 @@ function renderSettings() {
 }
 
 function snapshot() {
+  const scale = reviewMagnification / Math.min(window.devicePixelRatio || 1, 2);
+  const reviewViewport = exposureReview && zoomed ? {
+    magnification: reviewMagnification,
+    centerX: (stage.scrollLeft + stage.clientWidth / 2) / scale,
+    centerY: (stage.scrollTop + stage.clientHeight / 2) / scale,
+  } : undefined;
   return { ...creditPanel.state(), settings: values(), paletteEdits, gradientLayer: byId("gradient-layer").value,
     layers: composite.map(layer => ({ ...layer })), layerOrder, openLayer, selected, comparing, cleanup,
     turns, mirrored, grid, zoomed, painting, restoreBrush,
-    exposureReview: exposureReview?.snapshot(),
+    exposureReview: exposureReview?.snapshot(), reviewViewport,
     panel: tabs.find(button => button.getAttribute("aria-pressed") === "true")?.dataset.panel ?? "tone",
     brush: ["brush-size","brush-hardness","brush-opacity"].map(id=>Number(byId(id).value)),
   };
@@ -435,7 +441,13 @@ function applySnapshot(state) {
   loadLayerButtons();
   openLayerPanel(state.openLayer);
   setPainting(Boolean(state.painting && openLayer !== null));
-  setZoom(state.zoomed);
+  const viewport = exposureReview && state.reviewViewport;
+  const magnification = Number.isFinite(viewport?.magnification) ? Math.min(8, Math.max(1, viewport.magnification)) : 1;
+  setZoom(state.zoomed, magnification);
+  if (zoomed && Number.isFinite(viewport?.centerX) && Number.isFinite(viewport?.centerY)) {
+    const scale = magnification / Math.min(window.devicePixelRatio || 1, 2);
+    stage.scrollTo(viewport.centerX * scale - stage.clientWidth / 2, viewport.centerY * scale - stage.clientHeight / 2);
+  }
   rebuildGradients();
   syncLayerList();
   schedule();
