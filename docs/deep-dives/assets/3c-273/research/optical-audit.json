@@ -1,0 +1,597 @@
+{
+  "target": "3C 273",
+  "coordinates_icrs_deg": [
+    187.27791666666664,
+    2.052388888888889
+  ],
+  "field_arcsec": [
+    45.0,
+    45.0
+  ],
+  "shape_px": [
+    1125,
+    1125
+  ],
+  "pixel_scale_arcsec": 0.04,
+  "physical_scale_ly_per_px": 356.0939258589552,
+  "redshift": 0.158,
+  "lookback_gyr": 1.9760669307675212,
+  "physical_width_light_years": 400605.66659132455,
+  "cosmology": "FlatLambdaCDM H0=70 Om0=0.3; proper transverse scale",
+  "wcs_grid_center_icrs_deg": [
+    187.2761711042241,
+    2.0507555546051046
+  ],
+  "tangent_point_icrs_deg": [
+    187.27791666666664,
+    2.052388888888889
+  ],
+  "wcs_header": {
+    "WCSAXES": 2,
+    "CRPIX1": 406.0,
+    "CRPIX2": 710.0,
+    "CDELT1": -1.1111111111111e-05,
+    "CDELT2": 1.1111111111111e-05,
+    "CUNIT1": "deg",
+    "CUNIT2": "deg",
+    "CTYPE1": "RA---TAN",
+    "CTYPE2": "DEC--TAN",
+    "CRVAL1": 187.27791666667,
+    "CRVAL2": 2.0523888888889,
+    "LONPOLE": 180.0,
+    "LATPOLE": 2.0523888888889,
+    "MJDREF": 0.0,
+    "RADESYS": "ICRS"
+  },
+  "core_zero_indexed_display_xy": [
+    405,
+    415
+  ],
+  "core_zero_indexed_fits_array_xy": [
+    405,
+    709
+  ],
+  "orientation": "North up, East left",
+  "source_plane": {
+    "0": "valid measurement",
+    "1": "short same-band exposure",
+    "2": "no valid measurement"
+  },
+  "products": {
+    "F435W": "3c273_f435w.fits",
+    "F606W": "3c273_f606w.fits",
+    "F850LP": "3c273_f850lp.fits",
+    "F105W": "3c273_f105w.fits"
+  },
+  "inputs": {
+    "F435W": [
+      {
+        "file": "j8ea03fiq_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F435W",
+        "exposure_s": 605.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 1191,
+        "finite_fraction": 0.936042,
+        "sha256": "46d31c2e75c4a855bc395995a39323d8983df877b3fde9690e50e84a96fff878",
+        "mast_uri": "mast:HST/product/j8ea03fiq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03fiq_flt.fits"
+      },
+      {
+        "file": "j8ea03fnq_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F435W",
+        "exposure_s": 605.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 1158,
+        "finite_fraction": 0.936407,
+        "sha256": "5daecf8e4d3c9271f4cf8838f2ccb5e70842403697b83d4f14e22a3474dba05e",
+        "mast_uri": "mast:HST/product/j8ea03fnq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03fnq_flt.fits"
+      },
+      {
+        "file": "j8ea03fwq_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F435W",
+        "exposure_s": 605.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 1205,
+        "finite_fraction": 0.934628,
+        "sha256": "0bff566075a04a6ad87ead253cd9ce1a4f2d4962532995c2b60715be71fbd7bf",
+        "mast_uri": "mast:HST/product/j8ea03fwq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03fwq_flt.fits"
+      },
+      {
+        "file": "j8ea03fgq_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F435W",
+        "exposure_s": 1.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 0,
+        "finite_fraction": 0.951333,
+        "sha256": "c270440215265ef37917bf8f7beff78077c276cf962d6065739ddfb533e1bed5",
+        "mast_uri": "mast:HST/product/j8ea03fgq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03fgq_flt.fits"
+      },
+      {
+        "file": "j8ea03fhq_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F435W",
+        "exposure_s": 5.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 16,
+        "finite_fraction": 0.952518,
+        "sha256": "4b6451c5ca25624925148f7d27e04175feda45404cf2c6710a3e5a0bf053bf0f",
+        "mast_uri": "mast:HST/product/j8ea03fhq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03fhq_flt.fits"
+      }
+    ],
+    "F606W": [
+      {
+        "file": "hst_13327_01_acs_wfc_f606w_jca201_drc.fits",
+        "proposal_id": "13327",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC1",
+        "filter": "F606W",
+        "exposure_s": 9376.0,
+        "date_obs": "2014-05-28",
+        "origin": "reference",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 0,
+        "finite_fraction": 1.0,
+        "sha256": "1a3877e26b9882ed6e2e1faa80fb377a106f53394fe7434e9ff865e5724afaee",
+        "mast_uri": "mast:HST/product/hst_13327_01_acs_wfc_f606w_jca201_drc.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13327_01_acs_wfc_f606w_jca201_drc.fits",
+        "archive_stack_members": [
+          {
+            "mast_uri": "mast:HST/product/jca201l6q_flc.fits",
+            "exposure_s": 550.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201l8q_flc.fits",
+            "exposure_s": 550.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201l2q_flc.fits",
+            "exposure_s": 550.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201l4q_flc.fits",
+            "exposure_s": 550.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201mmq_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201mgq_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201miq_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201mkq_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201m8q_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201maq_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201mcq_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201meq_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201m0q_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201m2q_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201m4q_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          },
+          {
+            "mast_uri": "mast:HST/product/jca201m6q_flc.fits",
+            "exposure_s": 598.0,
+            "date": "2014-05-28"
+          }
+        ]
+      },
+      {
+        "file": "jca201l2q_flc.fits",
+        "proposal_id": "13327",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC1",
+        "filter": "F606W",
+        "exposure_s": 550.0,
+        "date_obs": "2014-05-28",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 1346,
+        "finite_fraction": 0.857988,
+        "sha256": "38062d792a685275c678f7235180604c2b7d7ad08b8fe0f9eea92cdac1433058",
+        "mast_uri": "mast:HST/product/jca201l2q_flc.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fjca201l2q_flc.fits"
+      },
+      {
+        "file": "jcm101jsq_flc.fits",
+        "proposal_id": "13764",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC1",
+        "filter": "F606W",
+        "exposure_s": 20.0,
+        "date_obs": "2015-01-06",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 112,
+        "finite_fraction": 0.865284,
+        "sha256": "16e5499befccc7cdfab6d1357d1ab648e5c812dc0c1c84a7e0bc3f9e02d69299",
+        "mast_uri": "mast:HST/product/jcm101jsq_flc.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fjcm101jsq_flc.fits"
+      },
+      {
+        "file": "jcm101juq_flc.fits",
+        "proposal_id": "13764",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC1",
+        "filter": "F606W",
+        "exposure_s": 20.0,
+        "date_obs": "2015-01-06",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 115,
+        "finite_fraction": 0.867126,
+        "sha256": "3b4acaf2f580e62de0a6ef43de0fbdf86dff5c36a4219de43e31312657dc6eef",
+        "mast_uri": "mast:HST/product/jcm101juq_flc.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fjcm101juq_flc.fits"
+      }
+    ],
+    "F850LP": [
+      {
+        "file": "j8ea03f3q_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F850LP",
+        "exposure_s": 570.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 964,
+        "finite_fraction": 0.936931,
+        "sha256": "1f81d85589fbcd1cbd43530657167bc1f18110745fb4594e080985f07999917c",
+        "mast_uri": "mast:HST/product/j8ea03f3q_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03f3q_flt.fits"
+      },
+      {
+        "file": "j8ea03f6q_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F850LP",
+        "exposure_s": 570.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 935,
+        "finite_fraction": 0.931857,
+        "sha256": "9daeb9ca3f83900406e243745e1f4fc3ef81c135bf6688909b304f657dc0bcac",
+        "mast_uri": "mast:HST/product/j8ea03f6q_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03f6q_flt.fits"
+      },
+      {
+        "file": "j8ea03f7q_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F850LP",
+        "exposure_s": 570.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 962,
+        "finite_fraction": 0.93904,
+        "sha256": "44f55bf40f6e4c6fbd0e5bf7ad85af35c3300a0c583e53de566b8539166cad1a",
+        "mast_uri": "mast:HST/product/j8ea03f7q_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03f7q_flt.fits"
+      },
+      {
+        "file": "j8ea03f1q_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F850LP",
+        "exposure_s": 3.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 0,
+        "finite_fraction": 0.953105,
+        "sha256": "c68730013573587749991803d5b73c78d6b54c4f11a08f070f95f9ac4a97c0f4",
+        "mast_uri": "mast:HST/product/j8ea03f1q_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03f1q_flt.fits"
+      },
+      {
+        "file": "j8ea03f2q_flt.fits",
+        "proposal_id": "9294",
+        "instrument": "ACS",
+        "detector": "WFC",
+        "aperture": "WFC2-ORAMP",
+        "filter": "F850LP",
+        "exposure_s": 9.0,
+        "date_obs": "2004-04-19",
+        "origin": "calibrated",
+        "footprint_fraction": 1.0,
+        "core_mask_pixels": 13,
+        "finite_fraction": 0.953019,
+        "sha256": "adccc864a6800c373307f31e4f3abbbe8857c132b16cd5b5092231a0730c3ef1",
+        "mast_uri": "mast:HST/product/j8ea03f2q_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fj8ea03f2q_flt.fits"
+      }
+    ],
+    "F105W": [
+      {
+        "file": "iby840unq_flt.fits",
+        "proposal_id": "12903",
+        "instrument": "WFC3",
+        "detector": "IR",
+        "aperture": "IRSUB512",
+        "filter": "F105W",
+        "exposure_s": 36.754639,
+        "date_obs": "2013-03-17",
+        "origin": "calibrated",
+        "footprint_fraction": 0.971009,
+        "core_mask_pixels": 0,
+        "finite_fraction": 0.90558,
+        "sha256": "891d706275d9c6b9d9ab79545ae4a73987fdb5bfdebd4416b6e0486ea939fd77",
+        "mast_uri": "mast:HST/product/iby840unq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fiby840unq_flt.fits"
+      },
+      {
+        "file": "iby840uoq_flt.fits",
+        "proposal_id": "12903",
+        "instrument": "WFC3",
+        "detector": "IR",
+        "aperture": "IRSUB512",
+        "filter": "F105W",
+        "exposure_s": 36.754639,
+        "date_obs": "2013-03-17",
+        "origin": "calibrated",
+        "footprint_fraction": 0.97212,
+        "core_mask_pixels": 0,
+        "finite_fraction": 0.905813,
+        "sha256": "96070652ea5510849aa461080a9452d8440231420cb68f2e052ed81b31863fa7",
+        "mast_uri": "mast:HST/product/iby840uoq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fiby840uoq_flt.fits"
+      },
+      {
+        "file": "iby840upq_flt.fits",
+        "proposal_id": "12903",
+        "instrument": "WFC3",
+        "detector": "IR",
+        "aperture": "IRSUB512",
+        "filter": "F105W",
+        "exposure_s": 36.754639,
+        "date_obs": "2013-03-17",
+        "origin": "calibrated",
+        "footprint_fraction": 0.969144,
+        "core_mask_pixels": 53,
+        "finite_fraction": 0.903522,
+        "sha256": "5e4fbc4da5781e25cb3f907583c252cb1ba161e1f3e82c77e34a7430049e0491",
+        "mast_uri": "mast:HST/product/iby840upq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fiby840upq_flt.fits"
+      },
+      {
+        "file": "iby840uqq_flt.fits",
+        "proposal_id": "12903",
+        "instrument": "WFC3",
+        "detector": "IR",
+        "aperture": "IRSUB512",
+        "filter": "F105W",
+        "exposure_s": 36.754639,
+        "date_obs": "2013-03-17",
+        "origin": "calibrated",
+        "footprint_fraction": 0.968168,
+        "core_mask_pixels": 0,
+        "finite_fraction": 0.903036,
+        "sha256": "ae47a4b9bf963f3065a3c0a32f6410130bdc284406b785647b90995a98b72b5d",
+        "mast_uri": "mast:HST/product/iby840uqq_flt.fits",
+        "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fiby840uqq_flt.fits"
+      }
+    ]
+  },
+  "quality": {
+    "F435W": {
+      "center_unmeasured_r3px": 0,
+      "short_replacements": 2100,
+      "valid_fraction": 0.9981202962962963,
+      "saturated_unfilled": 50,
+      "short_registration": {
+        "short_alignment_shift_yx_px": [
+          0.0,
+          0.0
+        ],
+        "control_sources": 0,
+        "rms_px": null,
+        "scale_short_to_deep": 1.0
+      },
+      "alignment_to_f606w": {
+        "shift_yx_px": [
+          8.19854658354194,
+          -5.124684033977223
+        ],
+        "control_sources": 6,
+        "rms_px": 1.282948312539451
+      },
+      "edge_pixels_reprojected_from_the_native_inputs": 16814
+    },
+    "F606W": {
+      "center_unmeasured_r3px": 18,
+      "short_replacements": 7301,
+      "valid_fraction": 0.9998151111111111,
+      "saturated_unfilled": 156,
+      "short_registration": {
+        "short_alignment_shift_yx_px": [
+          0.0,
+          0.0
+        ],
+        "control_sources": 1,
+        "rms_px": 0.0,
+        "scale_short_to_deep": 0.8190400004386902
+      }
+    },
+    "F850LP": {
+      "center_unmeasured_r3px": 0,
+      "short_replacements": 943,
+      "valid_fraction": 0.9986797037037037,
+      "saturated_unfilled": 31,
+      "short_registration": {
+        "short_alignment_shift_yx_px": [
+          0.0,
+          0.0
+        ],
+        "control_sources": 0,
+        "rms_px": null,
+        "scale_short_to_deep": 1.0
+      },
+      "alignment_to_f606w": {
+        "shift_yx_px": [
+          7.685651337215964,
+          -4.926358492094781
+        ],
+        "control_sources": 6,
+        "rms_px": 0.7490936674415031
+      },
+      "edge_pixels_reprojected_from_the_native_inputs": 14573
+    },
+    "F105W": {
+      "center_unmeasured_r3px": 0,
+      "short_replacements": 0,
+      "valid_fraction": 0.9606755555555555,
+      "saturated_unfilled": 0,
+      "short_registration": "no short exposure",
+      "alignment_to_f606w": {
+        "shift_yx_px": [
+          -1.3113236926538276,
+          -0.2884675634149693
+        ],
+        "control_sources": 3,
+        "rms_px": 1.7640802189809046
+      }
+    }
+  },
+  "units": "background-subtracted microjansky per output pixel",
+  "excluded_followup": {
+    "JWST_GO_9226": "F070W/F444W were checked via archive WCS and core cutouts. The core is partially invalid in both; F070W also crosses a short-wave detector boundary, so neither was used in the RGB.",
+    "HST_GO_17919": "January 2026 F606W files had zero exposure and reported excessive downtime.",
+    "WFPC2_GO_5849": "The 1.4 s F606W copies did not yield a supported common-source alignment and were excluded."
+  },
+  "note": "Bilinear resampling to a shared 40 mas grid does not establish a 40 mas PSF. NaN denotes no valid science measurement.",
+  "display_grade": "Background noise threshold per band. Robust luminance from measured channels, favoring valid deep samples. Smoothed color, with reduced saturation around the point spread function and near flagged pixels. No drawing or synthetic replacement in the FITS planes.",
+  "verified_output": {
+    "F435W": {
+      "valid_pct": 99.81203,
+      "short_replacements": 2100,
+      "masked_core_r3px": 0,
+      "output_sha256": "af9ee8fc6de7eecccd77097322ed1a3cc86448020040290c32781cf4047b59c7"
+    },
+    "F606W": {
+      "valid_pct": 99.98151,
+      "short_replacements": 7301,
+      "masked_core_r3px": 18,
+      "output_sha256": "138f83fdc7567414b84f4b9f8bdfa4ec3f089fb23d09d4d88a05cf50d877520a"
+    },
+    "F850LP": {
+      "valid_pct": 99.86797,
+      "short_replacements": 943,
+      "masked_core_r3px": 0,
+      "output_sha256": "aed540293a8879760e88ff6d804a02cec9f55220b0c8df30eb4a26ae00b606ec"
+    },
+    "F105W": {
+      "valid_pct": 96.06756,
+      "short_replacements": 0,
+      "masked_core_r3px": 0,
+      "output_sha256": "83dc9e9ed3e7b6dc4960dfc4dacf1113bf9f39d7dba428ca13d75310fc74907b"
+    }
+  },
+  "archive_sources": [
+    "https://archive.stsci.edu/",
+    "https://esahubble.org/images/potw1346a/",
+    "https://doi.org/10.3847/0004-637X/818/2/195",
+    "https://science.nasa.gov/asset/hubble/quasar-3c-273-compass-image/"
+  ],
+  "cosmic_context": {
+    "optical_field_arcsec": 45,
+    "radio_film_width_mas": 34,
+    "angular_width_ratio": 1323.5294117647059,
+    "note": "Widths refer to different observations and angular structures."
+  },
+  "limitations": [
+    "F606W still has a saturated gap at the nucleus. Diffraction spikes and some residual detector structure are visible.",
+    "F105W is ancillary and its footprint ends inside parts of the field. It is excluded from the default RGB.",
+    "The optical channels span more than one epoch and camera roll. Color is a display composite.",
+    "A sharper PSF than the ESA WFPC2 image was not established."
+  ],
+  "release": "https://github.com/junovhs/coadd/releases/tag/3c273-optical-v1"
+}
