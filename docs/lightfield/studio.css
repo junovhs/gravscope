@@ -37,14 +37,14 @@ h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 500; font-siz
 .title-copy p { color: var(--muted); font-size: .875rem; margin-top: .4rem; }
 .tabs { display: flex; gap: .38rem; flex-wrap: wrap; }
 .stage {
-  align-self: stretch; display: grid; place-items: center; position: relative; overflow: auto;
+  align-self: stretch; display: grid; place-items: center; position: relative; overflow: clip;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   background: #08090b; border: 1px solid #2b2b30; border-radius: 10px;
-  aspect-ratio: 1.65; min-height: 220px; max-height: 68vh;
+  height: clamp(220px, calc(100svh - 220px), 86svh);
 }
 .stage canvas { display: block; max-width: 100%; max-height: 100%; object-fit: contain; width: auto; height: auto; }
 .stage canvas:not(.ready) { display: none; }
-.stage.zoomed { display: block; }
+.stage.zoomed { display: block; overflow: auto; }
 .stage.zoomed canvas { max-width: none; max-height: none; cursor: grab; touch-action: none; }
 .stage.panning canvas { cursor: grabbing; }
 .stage > p { position: absolute; align-self: start; z-index: 1; color: var(--muted); padding: .7rem .9rem; background: #17171ce8; border-radius: 0 0 8px 8px; }
@@ -86,10 +86,11 @@ input[type="range"] { margin: 0; width: 100%; height: 1.1rem; accent-color: var(
   background: #222329; border: 1px solid var(--line); max-width: 100%;
 }
 .stage .image-wrap { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; width: 100%; height: 100%; }
+.stage:not(.zoomed) .image-wrap { grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
 .stage .image-wrap:has(canvas:not(.ready)) { display: none; }
 .stage canvas.ready { max-width: 100%; max-height: 100%; width: auto; height: auto; }
 .stage.zoomed .image-wrap { width: max-content; height: max-content; min-width: 100%; min-height: 100%; }
-.stage.zoomed canvas.ready { width: auto; height: auto; }
+.stage.zoomed canvas.ready { max-width: none; max-height: none; }
 .stage #native-image, .stage.native-view #image { display: none; }
 .stage.native-view #native-image { display: block; image-rendering: pixelated; }
 .stage.crop-view .image-wrap { display: block; }
